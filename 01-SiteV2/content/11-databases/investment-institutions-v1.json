@@ -1,11 +1,11 @@
 {
   "meta": {
     "schema_version": "INVESTMENT-INSTITUTION-V1.0",
-    "generated_at": "2026-11-28T00:39:51.651Z",
+    "generated_at": "2026-11-29T00:41:08.679Z",
     "source_contract": "FUNDING-INSIGHT-V1.3",
-    "institution_count": 3709,
-    "evidence_backed_count": 3709,
-    "current_round_activity_count": 4991,
+    "institution_count": 3727,
+    "evidence_backed_count": 3727,
+    "current_round_activity_count": 5009,
     "individual_investor_count": 222,
     "boundary": "融资应用证据投影，不自动写入 Data Center V4 规范实体或 RELATION-V2.1"
   },
@@ -283435,6 +283435,2162 @@
         "coverage_status": "researched",
         "coverage_note": "职位、学历和过往任职以Tracxn公司官网及年报为准；投资案例来自公司年报或融资来源记录，不能据此推断完整个人投资组合。",
         "last_verified_at": "2026-09-26"
+      }
+    },
+    {
+      "id": "INV-490ffae183039c",
+      "name": "Angels Way",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-11-27",
+      "latest_disclosed_at": "2026-11-27",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "undisclosed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-77b56c7a347f6e58",
+          "canonical_entity_id": "",
+          "name": "Lampsy Health"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-f18750d7cbfa637c",
+          "funding_insight_id": "FI-75f38c857ecb268d",
+          "event_ids": [
+            "EV-2c89595cdcd407a4"
+          ],
+          "company_entity_id": "EN-77b56c7a347f6e58",
+          "company_canonical_entity_id": "",
+          "company_name": "Lampsy Health",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "€1.1 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 1100000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "110 万欧元"
+          },
+          "announced_at": "2026-11-27",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+              "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote": "with participation from Angels Way, Phira Ventures and strategic business angels",
+              "quote_hash": "0be51e81f0751e8719bc6775bd105b7a8d13b67153bc615e31ee3def8da77735"
+            },
+            {
+              "source_id": "FISRC-eb501f8fc03e39b5",
+              "source_url": "https://www.portugalbusinessesnews.com/post/lampsy-health-raises-1-1-million-euros-in-a-funding-round?srsltid=AY6E963IVTAJJSXlQVdGeewQ1fax6KFlGog7WcqSSnij_ptwgGuZDHbe",
+              "source_title": "Lampsy Health raises 1.1 million euros in a funding round",
+              "source_content_hash": "6b938ba3e69b6fa1",
+              "quote": "of Angels Way that invested 50,000 euros",
+              "quote_hash": "aecc31f79821d9238a2c86d557b642bb4b9c8a029cdf86ac5bc0bb0a3eb469e6"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-6ce6f1d74f4f3638",
+          "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+          "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+          "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+          "quote": "with participation from Angels Way, Phira Ventures and strategic business angels",
+          "quote_hash": "0be51e81f0751e8719bc6775bd105b7a8d13b67153bc615e31ee3def8da77735"
+        },
+        {
+          "source_id": "FISRC-eb501f8fc03e39b5",
+          "source_url": "https://www.portugalbusinessesnews.com/post/lampsy-health-raises-1-1-million-euros-in-a-funding-round?srsltid=AY6E963IVTAJJSXlQVdGeewQ1fax6KFlGog7WcqSSnij_ptwgGuZDHbe",
+          "source_title": "Lampsy Health raises 1.1 million euros in a funding round",
+          "source_content_hash": "6b938ba3e69b6fa1",
+          "quote": "of Angels Way that invested 50,000 euros",
+          "quote_hash": "aecc31f79821d9238a2c86d557b642bb4b9c8a029cdf86ac5bc0bb0a3eb469e6"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "Angels Way 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-11-27；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Lampsy Health · 轮次未披露 · 2026-11-27 · 本轮参投 · €1.1 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-6ce6f1d74f4f3638"
+          },
+          {
+            "description": "融资来源记录：Lampsy Health · 轮次未披露 · 2026-11-27 · 本轮参投 · €1.1 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-eb501f8fc03e39b5"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-6ce6f1d74f4f3638",
+            "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+            "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+            "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+            "quote": "with participation from Angels Way, Phira Ventures and strategic business angels",
+            "quote_hash": "0be51e81f0751e8719bc6775bd105b7a8d13b67153bc615e31ee3def8da77735"
+          },
+          {
+            "source_id": "FISRC-eb501f8fc03e39b5",
+            "source_url": "https://www.portugalbusinessesnews.com/post/lampsy-health-raises-1-1-million-euros-in-a-funding-round?srsltid=AY6E963IVTAJJSXlQVdGeewQ1fax6KFlGog7WcqSSnij_ptwgGuZDHbe",
+            "source_title": "Lampsy Health raises 1.1 million euros in a funding round",
+            "source_content_hash": "6b938ba3e69b6fa1",
+            "quote": "of Angels Way that invested 50,000 euros",
+            "quote_hash": "aecc31f79821d9238a2c86d557b642bb4b9c8a029cdf86ac5bc0bb0a3eb469e6"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-e04887441ffc5c",
+      "name": "Edward Tomordy",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-11-27",
+      "latest_disclosed_at": "2026-11-27",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "undisclosed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-77b56c7a347f6e58",
+          "canonical_entity_id": "",
+          "name": "Lampsy Health"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-1af7cfc151e25bb3",
+          "funding_insight_id": "FI-75f38c857ecb268d",
+          "event_ids": [
+            "EV-2c89595cdcd407a4"
+          ],
+          "company_entity_id": "EN-77b56c7a347f6e58",
+          "company_canonical_entity_id": "",
+          "company_name": "Lampsy Health",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "€1.1 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 1100000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "110 万欧元"
+          },
+          "announced_at": "2026-11-27",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+              "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+              "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-6ce6f1d74f4f3638",
+          "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+          "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+          "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+          "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+          "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "Edward Tomordy 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-11-27；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Lampsy Health · 轮次未披露 · 2026-11-27 · 本轮参投 · €1.1 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-6ce6f1d74f4f3638"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-6ce6f1d74f4f3638",
+            "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+            "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+            "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+            "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+            "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-4080cb167d7487",
+      "name": "Ellie Asgari",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-11-27",
+      "latest_disclosed_at": "2026-11-27",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "undisclosed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-77b56c7a347f6e58",
+          "canonical_entity_id": "",
+          "name": "Lampsy Health"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-ddc0bc5f0b08edf7",
+          "funding_insight_id": "FI-75f38c857ecb268d",
+          "event_ids": [
+            "EV-2c89595cdcd407a4"
+          ],
+          "company_entity_id": "EN-77b56c7a347f6e58",
+          "company_canonical_entity_id": "",
+          "company_name": "Lampsy Health",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "€1.1 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 1100000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "110 万欧元"
+          },
+          "announced_at": "2026-11-27",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+              "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+              "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-6ce6f1d74f4f3638",
+          "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+          "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+          "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+          "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+          "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "Ellie Asgari 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-11-27；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Lampsy Health · 轮次未披露 · 2026-11-27 · 本轮参投 · €1.1 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-6ce6f1d74f4f3638"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-6ce6f1d74f4f3638",
+            "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+            "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+            "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+            "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+            "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-38097fcd569839",
+      "name": "European Innovation Council",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-11-27",
+      "latest_disclosed_at": "2026-11-27",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "undisclosed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-77b56c7a347f6e58",
+          "canonical_entity_id": "",
+          "name": "Lampsy Health"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-2a326644a0858ba4",
+          "funding_insight_id": "FI-75f38c857ecb268d",
+          "event_ids": [
+            "EV-2c89595cdcd407a4"
+          ],
+          "company_entity_id": "EN-77b56c7a347f6e58",
+          "company_canonical_entity_id": "",
+          "company_name": "Lampsy Health",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "€1.1 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 1100000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "110 万欧元"
+          },
+          "announced_at": "2026-11-27",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+              "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote": "The funding also includes EU financial support through the European Innovation Council’s Pre-Accelerator programme.",
+              "quote_hash": "c7681b9b859de3d38cc72afa53d2ab42dcf37310fc10ff647e112a0223dbe253"
+            },
+            {
+              "source_id": "FISRC-eb501f8fc03e39b5",
+              "source_url": "https://www.portugalbusinessesnews.com/post/lampsy-health-raises-1-1-million-euros-in-a-funding-round?srsltid=AY6E963IVTAJJSXlQVdGeewQ1fax6KFlGog7WcqSSnij_ptwgGuZDHbe",
+              "source_title": "Lampsy Health raises 1.1 million euros in a funding round",
+              "source_content_hash": "6b938ba3e69b6fa1",
+              "quote": "with the participation of the European Innovation Council's pre-accelerator that invested 350,000 euros",
+              "quote_hash": "337684c1dd53dfc1bf2f58b642a2d387a8e91a7e615e59201bcef0a6aaf50be5"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-6ce6f1d74f4f3638",
+          "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+          "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+          "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+          "quote": "The funding also includes EU financial support through the European Innovation Council’s Pre-Accelerator programme.",
+          "quote_hash": "c7681b9b859de3d38cc72afa53d2ab42dcf37310fc10ff647e112a0223dbe253"
+        },
+        {
+          "source_id": "FISRC-eb501f8fc03e39b5",
+          "source_url": "https://www.portugalbusinessesnews.com/post/lampsy-health-raises-1-1-million-euros-in-a-funding-round?srsltid=AY6E963IVTAJJSXlQVdGeewQ1fax6KFlGog7WcqSSnij_ptwgGuZDHbe",
+          "source_title": "Lampsy Health raises 1.1 million euros in a funding round",
+          "source_content_hash": "6b938ba3e69b6fa1",
+          "quote": "with the participation of the European Innovation Council's pre-accelerator that invested 350,000 euros",
+          "quote_hash": "337684c1dd53dfc1bf2f58b642a2d387a8e91a7e615e59201bcef0a6aaf50be5"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "European Innovation Council 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-11-27；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Lampsy Health · 轮次未披露 · 2026-11-27 · 本轮参投 · €1.1 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-6ce6f1d74f4f3638"
+          },
+          {
+            "description": "融资来源记录：Lampsy Health · 轮次未披露 · 2026-11-27 · 本轮参投 · €1.1 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-eb501f8fc03e39b5"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-6ce6f1d74f4f3638",
+            "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+            "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+            "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+            "quote": "The funding also includes EU financial support through the European Innovation Council’s Pre-Accelerator programme.",
+            "quote_hash": "c7681b9b859de3d38cc72afa53d2ab42dcf37310fc10ff647e112a0223dbe253"
+          },
+          {
+            "source_id": "FISRC-eb501f8fc03e39b5",
+            "source_url": "https://www.portugalbusinessesnews.com/post/lampsy-health-raises-1-1-million-euros-in-a-funding-round?srsltid=AY6E963IVTAJJSXlQVdGeewQ1fax6KFlGog7WcqSSnij_ptwgGuZDHbe",
+            "source_title": "Lampsy Health raises 1.1 million euros in a funding round",
+            "source_content_hash": "6b938ba3e69b6fa1",
+            "quote": "with the participation of the European Innovation Council's pre-accelerator that invested 350,000 euros",
+            "quote_hash": "337684c1dd53dfc1bf2f58b642a2d387a8e91a7e615e59201bcef0a6aaf50be5"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-dacfee8cb0d5b7",
+      "name": "European Just Transition Fund (JTF)",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-11-27",
+      "latest_disclosed_at": "2026-11-27",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "undisclosed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-e365f8479590fca3",
+          "canonical_entity_id": "",
+          "name": "SPCTR"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-e3fbf49f4c92a396",
+          "funding_insight_id": "FI-9ea27375f3c4d8f7",
+          "event_ids": [
+            "EV-9aab78838e078669"
+          ],
+          "company_entity_id": "EN-e365f8479590fca3",
+          "company_canonical_entity_id": "",
+          "company_name": "SPCTR",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "€2.8 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 2800000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "280 万欧元"
+          },
+          "announced_at": "2026-11-27",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-0863eff8cb9fd60d",
+              "source_url": "https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/",
+              "source_title": "荷兰初创公司SPCTR融资280万欧元，将实时肿瘤边缘评估引入癌症手术",
+              "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+              "quote": "The funding comes from the VGZ Voorop in Zorg fund, Future Tech Ventures, the Investment and Development Agency for the Northern Netherlands (NV NOM), a group of business angels, and the European Just Transition Fund (JTF).",
+              "quote_hash": "ca8b09af8ff5aebd8c4dc65c28d1701ee1135e549d13b7dfcd0a4aef72392442"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-0863eff8cb9fd60d",
+          "source_url": "https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/",
+          "source_title": "荷兰初创公司SPCTR融资280万欧元，将实时肿瘤边缘评估引入癌症手术",
+          "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+          "quote": "The funding comes from the VGZ Voorop in Zorg fund, Future Tech Ventures, the Investment and Development Agency for the Northern Netherlands (NV NOM), a group of business angels, and the European Just Transition Fund (JTF).",
+          "quote_hash": "ca8b09af8ff5aebd8c4dc65c28d1701ee1135e549d13b7dfcd0a4aef72392442"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "European Just Transition Fund (JTF) 当前按“投资组织”收录。最新融资披露记录日期为 2026-11-27；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：SPCTR · 轮次未披露 · 2026-11-27 · 本轮参投 · €2.8 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-0863eff8cb9fd60d"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-0863eff8cb9fd60d",
+            "source_url": "https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/",
+            "source_title": "荷兰初创公司SPCTR融资280万欧元，将实时肿瘤边缘评估引入癌症手术",
+            "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+            "quote": "The funding comes from the VGZ Voorop in Zorg fund, Future Tech Ventures, the Investment and Development Agency for the Northern Netherlands (NV NOM), a group of business angels, and the European Just Transition Fund (JTF).",
+            "quote_hash": "ca8b09af8ff5aebd8c4dc65c28d1701ee1135e549d13b7dfcd0a4aef72392442"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-6a5630ddc563da",
+      "name": "Fundação Ageas",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-11-27",
+      "latest_disclosed_at": "2026-11-27",
+      "role_counts": {
+        "lead": 1
+      },
+      "round_codes": [
+        "undisclosed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-77b56c7a347f6e58",
+          "canonical_entity_id": "",
+          "name": "Lampsy Health"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-7bada8659d606b7d",
+          "funding_insight_id": "FI-75f38c857ecb268d",
+          "event_ids": [
+            "EV-2c89595cdcd407a4"
+          ],
+          "company_entity_id": "EN-77b56c7a347f6e58",
+          "company_canonical_entity_id": "",
+          "company_name": "Lampsy Health",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "€1.1 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 1100000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "110 万欧元"
+          },
+          "announced_at": "2026-11-27",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮领投",
+          "role_code": "lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+              "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote": "The round was led by Fundação Ageas and Portugal Ventures",
+              "quote_hash": "f29cf4f56ffe93d2a4a082de000554d422fe6f11a531a2edad74e69e62989f46"
+            },
+            {
+              "source_id": "FISRC-eb501f8fc03e39b5",
+              "source_url": "https://www.portugalbusinessesnews.com/post/lampsy-health-raises-1-1-million-euros-in-a-funding-round?srsltid=AY6E963IVTAJJSXlQVdGeewQ1fax6KFlGog7WcqSSnij_ptwgGuZDHbe",
+              "source_title": "Lampsy Health raises 1.1 million euros in a funding round",
+              "source_content_hash": "6b938ba3e69b6fa1",
+              "quote": "led by the Ageas Foundation that invested 300,000 euros",
+              "quote_hash": "97568e3df659bcf67e4f626cfd5202e9aa3eebd8265e800991561865ad68de93"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-6ce6f1d74f4f3638",
+          "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+          "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+          "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+          "quote": "The round was led by Fundação Ageas and Portugal Ventures",
+          "quote_hash": "f29cf4f56ffe93d2a4a082de000554d422fe6f11a531a2edad74e69e62989f46"
+        },
+        {
+          "source_id": "FISRC-eb501f8fc03e39b5",
+          "source_url": "https://www.portugalbusinessesnews.com/post/lampsy-health-raises-1-1-million-euros-in-a-funding-round?srsltid=AY6E963IVTAJJSXlQVdGeewQ1fax6KFlGog7WcqSSnij_ptwgGuZDHbe",
+          "source_title": "Lampsy Health raises 1.1 million euros in a funding round",
+          "source_content_hash": "6b938ba3e69b6fa1",
+          "quote": "led by the Ageas Foundation that invested 300,000 euros",
+          "quote_hash": "97568e3df659bcf67e4f626cfd5202e9aa3eebd8265e800991561865ad68de93"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "Fundação Ageas 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-11-27；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Lampsy Health · 轮次未披露 · 2026-11-27 · 本轮领投 · €1.1 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-6ce6f1d74f4f3638"
+          },
+          {
+            "description": "融资来源记录：Lampsy Health · 轮次未披露 · 2026-11-27 · 本轮领投 · €1.1 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-eb501f8fc03e39b5"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-6ce6f1d74f4f3638",
+            "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+            "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+            "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+            "quote": "The round was led by Fundação Ageas and Portugal Ventures",
+            "quote_hash": "f29cf4f56ffe93d2a4a082de000554d422fe6f11a531a2edad74e69e62989f46"
+          },
+          {
+            "source_id": "FISRC-eb501f8fc03e39b5",
+            "source_url": "https://www.portugalbusinessesnews.com/post/lampsy-health-raises-1-1-million-euros-in-a-funding-round?srsltid=AY6E963IVTAJJSXlQVdGeewQ1fax6KFlGog7WcqSSnij_ptwgGuZDHbe",
+            "source_title": "Lampsy Health raises 1.1 million euros in a funding round",
+            "source_content_hash": "6b938ba3e69b6fa1",
+            "quote": "led by the Ageas Foundation that invested 300,000 euros",
+            "quote_hash": "97568e3df659bcf67e4f626cfd5202e9aa3eebd8265e800991561865ad68de93"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-582f16d5349121",
+      "name": "Future Tech Ventures",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-11-27",
+      "latest_disclosed_at": "2026-11-27",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "undisclosed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-e365f8479590fca3",
+          "canonical_entity_id": "",
+          "name": "SPCTR"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-53a95888a3e60839",
+          "funding_insight_id": "FI-9ea27375f3c4d8f7",
+          "event_ids": [
+            "EV-9aab78838e078669"
+          ],
+          "company_entity_id": "EN-e365f8479590fca3",
+          "company_canonical_entity_id": "",
+          "company_name": "SPCTR",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "€2.8 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 2800000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "280 万欧元"
+          },
+          "announced_at": "2026-11-27",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-0863eff8cb9fd60d",
+              "source_url": "https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/",
+              "source_title": "荷兰初创公司SPCTR融资280万欧元，将实时肿瘤边缘评估引入癌症手术",
+              "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+              "quote": "The funding comes from the VGZ Voorop in Zorg fund, Future Tech Ventures, the Investment and Development Agency for the Northern Netherlands (NV NOM), a group of business angels, and the European Just Transition Fund (JTF).",
+              "quote_hash": "ca8b09af8ff5aebd8c4dc65c28d1701ee1135e549d13b7dfcd0a4aef72392442"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-0863eff8cb9fd60d",
+          "source_url": "https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/",
+          "source_title": "荷兰初创公司SPCTR融资280万欧元，将实时肿瘤边缘评估引入癌症手术",
+          "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+          "quote": "The funding comes from the VGZ Voorop in Zorg fund, Future Tech Ventures, the Investment and Development Agency for the Northern Netherlands (NV NOM), a group of business angels, and the European Just Transition Fund (JTF).",
+          "quote_hash": "ca8b09af8ff5aebd8c4dc65c28d1701ee1135e549d13b7dfcd0a4aef72392442"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "Future Tech Ventures 当前按“投资组织”收录。最新融资披露记录日期为 2026-11-27；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：SPCTR · 轮次未披露 · 2026-11-27 · 本轮参投 · €2.8 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-0863eff8cb9fd60d"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-0863eff8cb9fd60d",
+            "source_url": "https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/",
+            "source_title": "荷兰初创公司SPCTR融资280万欧元，将实时肿瘤边缘评估引入癌症手术",
+            "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+            "quote": "The funding comes from the VGZ Voorop in Zorg fund, Future Tech Ventures, the Investment and Development Agency for the Northern Netherlands (NV NOM), a group of business angels, and the European Just Transition Fund (JTF).",
+            "quote_hash": "ca8b09af8ff5aebd8c4dc65c28d1701ee1135e549d13b7dfcd0a4aef72392442"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-a9504488cbd6db",
+      "name": "Gesa Reuter",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-11-27",
+      "latest_disclosed_at": "2026-11-27",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "undisclosed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-77b56c7a347f6e58",
+          "canonical_entity_id": "",
+          "name": "Lampsy Health"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-047c13d1746898ba",
+          "funding_insight_id": "FI-75f38c857ecb268d",
+          "event_ids": [
+            "EV-2c89595cdcd407a4"
+          ],
+          "company_entity_id": "EN-77b56c7a347f6e58",
+          "company_canonical_entity_id": "",
+          "company_name": "Lampsy Health",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "€1.1 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 1100000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "110 万欧元"
+          },
+          "announced_at": "2026-11-27",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+              "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+              "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-6ce6f1d74f4f3638",
+          "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+          "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+          "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+          "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+          "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "Gesa Reuter 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-11-27；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Lampsy Health · 轮次未披露 · 2026-11-27 · 本轮参投 · €1.1 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-6ce6f1d74f4f3638"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-6ce6f1d74f4f3638",
+            "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+            "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+            "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+            "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+            "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-ae90a391a47342",
+      "name": "Investment and Development Agency for the Northern Netherlands (NV NOM)",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-11-27",
+      "latest_disclosed_at": "2026-11-27",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "undisclosed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-e365f8479590fca3",
+          "canonical_entity_id": "",
+          "name": "SPCTR"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-2a3046e3ba1693ac",
+          "funding_insight_id": "FI-9ea27375f3c4d8f7",
+          "event_ids": [
+            "EV-9aab78838e078669"
+          ],
+          "company_entity_id": "EN-e365f8479590fca3",
+          "company_canonical_entity_id": "",
+          "company_name": "SPCTR",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "€2.8 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 2800000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "280 万欧元"
+          },
+          "announced_at": "2026-11-27",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-0863eff8cb9fd60d",
+              "source_url": "https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/",
+              "source_title": "荷兰初创公司SPCTR融资280万欧元，将实时肿瘤边缘评估引入癌症手术",
+              "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+              "quote": "The funding comes from the VGZ Voorop in Zorg fund, Future Tech Ventures, the Investment and Development Agency for the Northern Netherlands (NV NOM), a group of business angels, and the European Just Transition Fund (JTF).",
+              "quote_hash": "ca8b09af8ff5aebd8c4dc65c28d1701ee1135e549d13b7dfcd0a4aef72392442"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-0863eff8cb9fd60d",
+          "source_url": "https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/",
+          "source_title": "荷兰初创公司SPCTR融资280万欧元，将实时肿瘤边缘评估引入癌症手术",
+          "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+          "quote": "The funding comes from the VGZ Voorop in Zorg fund, Future Tech Ventures, the Investment and Development Agency for the Northern Netherlands (NV NOM), a group of business angels, and the European Just Transition Fund (JTF).",
+          "quote_hash": "ca8b09af8ff5aebd8c4dc65c28d1701ee1135e549d13b7dfcd0a4aef72392442"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "Investment and Development Agency for the Northern Netherlands (NV NOM) 当前按“投资组织”收录。最新融资披露记录日期为 2026-11-27；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：SPCTR · 轮次未披露 · 2026-11-27 · 本轮参投 · €2.8 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-0863eff8cb9fd60d"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-0863eff8cb9fd60d",
+            "source_url": "https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/",
+            "source_title": "荷兰初创公司SPCTR融资280万欧元，将实时肿瘤边缘评估引入癌症手术",
+            "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+            "quote": "The funding comes from the VGZ Voorop in Zorg fund, Future Tech Ventures, the Investment and Development Agency for the Northern Netherlands (NV NOM), a group of business angels, and the European Just Transition Fund (JTF).",
+            "quote_hash": "ca8b09af8ff5aebd8c4dc65c28d1701ee1135e549d13b7dfcd0a4aef72392442"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-88db21d3a7539b",
+      "name": "Izi Mizrahi",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-11-27",
+      "latest_disclosed_at": "2026-11-27",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "undisclosed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-77b56c7a347f6e58",
+          "canonical_entity_id": "",
+          "name": "Lampsy Health"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-323502393d91f35e",
+          "funding_insight_id": "FI-75f38c857ecb268d",
+          "event_ids": [
+            "EV-2c89595cdcd407a4"
+          ],
+          "company_entity_id": "EN-77b56c7a347f6e58",
+          "company_canonical_entity_id": "",
+          "company_name": "Lampsy Health",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "€1.1 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 1100000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "110 万欧元"
+          },
+          "announced_at": "2026-11-27",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+              "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+              "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-6ce6f1d74f4f3638",
+          "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+          "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+          "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+          "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+          "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "Izi Mizrahi 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-11-27；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Lampsy Health · 轮次未披露 · 2026-11-27 · 本轮参投 · €1.1 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-6ce6f1d74f4f3638"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-6ce6f1d74f4f3638",
+            "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+            "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+            "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+            "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+            "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-0f1b92cdd95966",
+      "name": "João Miguel Maia",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-11-27",
+      "latest_disclosed_at": "2026-11-27",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "undisclosed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-77b56c7a347f6e58",
+          "canonical_entity_id": "",
+          "name": "Lampsy Health"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-280c67d7635c7cb8",
+          "funding_insight_id": "FI-75f38c857ecb268d",
+          "event_ids": [
+            "EV-2c89595cdcd407a4"
+          ],
+          "company_entity_id": "EN-77b56c7a347f6e58",
+          "company_canonical_entity_id": "",
+          "company_name": "Lampsy Health",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "€1.1 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 1100000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "110 万欧元"
+          },
+          "announced_at": "2026-11-27",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+              "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+              "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-6ce6f1d74f4f3638",
+          "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+          "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+          "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+          "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+          "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "João Miguel Maia 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-11-27；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Lampsy Health · 轮次未披露 · 2026-11-27 · 本轮参投 · €1.1 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-6ce6f1d74f4f3638"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-6ce6f1d74f4f3638",
+            "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+            "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+            "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+            "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+            "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-9993a91de11577",
+      "name": "Jona Stark",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-11-27",
+      "latest_disclosed_at": "2026-11-27",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "undisclosed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-77b56c7a347f6e58",
+          "canonical_entity_id": "",
+          "name": "Lampsy Health"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-cd4478544962e05a",
+          "funding_insight_id": "FI-75f38c857ecb268d",
+          "event_ids": [
+            "EV-2c89595cdcd407a4"
+          ],
+          "company_entity_id": "EN-77b56c7a347f6e58",
+          "company_canonical_entity_id": "",
+          "company_name": "Lampsy Health",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "€1.1 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 1100000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "110 万欧元"
+          },
+          "announced_at": "2026-11-27",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+              "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+              "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-6ce6f1d74f4f3638",
+          "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+          "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+          "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+          "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+          "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "Jona Stark 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-11-27；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Lampsy Health · 轮次未披露 · 2026-11-27 · 本轮参投 · €1.1 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-6ce6f1d74f4f3638"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-6ce6f1d74f4f3638",
+            "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+            "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+            "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+            "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+            "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-ac1e943a866f73",
+      "name": "Peter Kirkham",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-11-27",
+      "latest_disclosed_at": "2026-11-27",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "undisclosed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-77b56c7a347f6e58",
+          "canonical_entity_id": "",
+          "name": "Lampsy Health"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-5dd479c1634bb9c7",
+          "funding_insight_id": "FI-75f38c857ecb268d",
+          "event_ids": [
+            "EV-2c89595cdcd407a4"
+          ],
+          "company_entity_id": "EN-77b56c7a347f6e58",
+          "company_canonical_entity_id": "",
+          "company_name": "Lampsy Health",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "€1.1 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 1100000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "110 万欧元"
+          },
+          "announced_at": "2026-11-27",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+              "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+              "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-6ce6f1d74f4f3638",
+          "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+          "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+          "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+          "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+          "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "Peter Kirkham 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-11-27；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Lampsy Health · 轮次未披露 · 2026-11-27 · 本轮参投 · €1.1 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-6ce6f1d74f4f3638"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-6ce6f1d74f4f3638",
+            "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+            "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+            "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+            "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+            "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-22d574d0524423",
+      "name": "Phira Ventures",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-11-27",
+      "latest_disclosed_at": "2026-11-27",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "undisclosed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-77b56c7a347f6e58",
+          "canonical_entity_id": "",
+          "name": "Lampsy Health"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-b6c51c6b155ec6ca",
+          "funding_insight_id": "FI-75f38c857ecb268d",
+          "event_ids": [
+            "EV-2c89595cdcd407a4"
+          ],
+          "company_entity_id": "EN-77b56c7a347f6e58",
+          "company_canonical_entity_id": "",
+          "company_name": "Lampsy Health",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "€1.1 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 1100000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "110 万欧元"
+          },
+          "announced_at": "2026-11-27",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+              "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote": "with participation from Angels Way, Phira Ventures and strategic business angels",
+              "quote_hash": "0be51e81f0751e8719bc6775bd105b7a8d13b67153bc615e31ee3def8da77735"
+            },
+            {
+              "source_id": "FISRC-eb501f8fc03e39b5",
+              "source_url": "https://www.portugalbusinessesnews.com/post/lampsy-health-raises-1-1-million-euros-in-a-funding-round?srsltid=AY6E963IVTAJJSXlQVdGeewQ1fax6KFlGog7WcqSSnij_ptwgGuZDHbe",
+              "source_title": "Lampsy Health raises 1.1 million euros in a funding round",
+              "source_content_hash": "6b938ba3e69b6fa1",
+              "quote": "and of Phira Ventures",
+              "quote_hash": "3f83c3c86a4b80025410e94e1c476505ac30afe77aceae5f51ce8904aa0d1fea"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-6ce6f1d74f4f3638",
+          "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+          "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+          "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+          "quote": "with participation from Angels Way, Phira Ventures and strategic business angels",
+          "quote_hash": "0be51e81f0751e8719bc6775bd105b7a8d13b67153bc615e31ee3def8da77735"
+        },
+        {
+          "source_id": "FISRC-eb501f8fc03e39b5",
+          "source_url": "https://www.portugalbusinessesnews.com/post/lampsy-health-raises-1-1-million-euros-in-a-funding-round?srsltid=AY6E963IVTAJJSXlQVdGeewQ1fax6KFlGog7WcqSSnij_ptwgGuZDHbe",
+          "source_title": "Lampsy Health raises 1.1 million euros in a funding round",
+          "source_content_hash": "6b938ba3e69b6fa1",
+          "quote": "and of Phira Ventures",
+          "quote_hash": "3f83c3c86a4b80025410e94e1c476505ac30afe77aceae5f51ce8904aa0d1fea"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "Phira Ventures 当前按“投资组织”收录。最新融资披露记录日期为 2026-11-27；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Lampsy Health · 轮次未披露 · 2026-11-27 · 本轮参投 · €1.1 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-6ce6f1d74f4f3638"
+          },
+          {
+            "description": "融资来源记录：Lampsy Health · 轮次未披露 · 2026-11-27 · 本轮参投 · €1.1 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-eb501f8fc03e39b5"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-6ce6f1d74f4f3638",
+            "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+            "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+            "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+            "quote": "with participation from Angels Way, Phira Ventures and strategic business angels",
+            "quote_hash": "0be51e81f0751e8719bc6775bd105b7a8d13b67153bc615e31ee3def8da77735"
+          },
+          {
+            "source_id": "FISRC-eb501f8fc03e39b5",
+            "source_url": "https://www.portugalbusinessesnews.com/post/lampsy-health-raises-1-1-million-euros-in-a-funding-round?srsltid=AY6E963IVTAJJSXlQVdGeewQ1fax6KFlGog7WcqSSnij_ptwgGuZDHbe",
+            "source_title": "Lampsy Health raises 1.1 million euros in a funding round",
+            "source_content_hash": "6b938ba3e69b6fa1",
+            "quote": "and of Phira Ventures",
+            "quote_hash": "3f83c3c86a4b80025410e94e1c476505ac30afe77aceae5f51ce8904aa0d1fea"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-0f2f55037af382",
+      "name": "Portugal Ventures",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-11-27",
+      "latest_disclosed_at": "2026-11-27",
+      "role_counts": {
+        "lead": 1
+      },
+      "round_codes": [
+        "undisclosed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-77b56c7a347f6e58",
+          "canonical_entity_id": "",
+          "name": "Lampsy Health"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-a01c8668c7ba72b7",
+          "funding_insight_id": "FI-75f38c857ecb268d",
+          "event_ids": [
+            "EV-2c89595cdcd407a4"
+          ],
+          "company_entity_id": "EN-77b56c7a347f6e58",
+          "company_canonical_entity_id": "",
+          "company_name": "Lampsy Health",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "€1.1 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 1100000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "110 万欧元"
+          },
+          "announced_at": "2026-11-27",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮领投",
+          "role_code": "lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+              "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote": "The round was led by Fundação Ageas and Portugal Ventures",
+              "quote_hash": "f29cf4f56ffe93d2a4a082de000554d422fe6f11a531a2edad74e69e62989f46"
+            },
+            {
+              "source_id": "FISRC-eb501f8fc03e39b5",
+              "source_url": "https://www.portugalbusinessesnews.com/post/lampsy-health-raises-1-1-million-euros-in-a-funding-round?srsltid=AY6E963IVTAJJSXlQVdGeewQ1fax6KFlGog7WcqSSnij_ptwgGuZDHbe",
+              "source_title": "Lampsy Health raises 1.1 million euros in a funding round",
+              "source_content_hash": "6b938ba3e69b6fa1",
+              "quote": "Portugal Ventures that invested 150,000 euros",
+              "quote_hash": "1740198fec5f853fb577548a36472f1e024237d52b4228ae328cabeec0b6abc1"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-6ce6f1d74f4f3638",
+          "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+          "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+          "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+          "quote": "The round was led by Fundação Ageas and Portugal Ventures",
+          "quote_hash": "f29cf4f56ffe93d2a4a082de000554d422fe6f11a531a2edad74e69e62989f46"
+        },
+        {
+          "source_id": "FISRC-eb501f8fc03e39b5",
+          "source_url": "https://www.portugalbusinessesnews.com/post/lampsy-health-raises-1-1-million-euros-in-a-funding-round?srsltid=AY6E963IVTAJJSXlQVdGeewQ1fax6KFlGog7WcqSSnij_ptwgGuZDHbe",
+          "source_title": "Lampsy Health raises 1.1 million euros in a funding round",
+          "source_content_hash": "6b938ba3e69b6fa1",
+          "quote": "Portugal Ventures that invested 150,000 euros",
+          "quote_hash": "1740198fec5f853fb577548a36472f1e024237d52b4228ae328cabeec0b6abc1"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "Portugal Ventures 当前按“投资组织”收录。最新融资披露记录日期为 2026-11-27；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Lampsy Health · 轮次未披露 · 2026-11-27 · 本轮领投 · €1.1 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-6ce6f1d74f4f3638"
+          },
+          {
+            "description": "融资来源记录：Lampsy Health · 轮次未披露 · 2026-11-27 · 本轮领投 · €1.1 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-eb501f8fc03e39b5"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-6ce6f1d74f4f3638",
+            "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+            "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+            "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+            "quote": "The round was led by Fundação Ageas and Portugal Ventures",
+            "quote_hash": "f29cf4f56ffe93d2a4a082de000554d422fe6f11a531a2edad74e69e62989f46"
+          },
+          {
+            "source_id": "FISRC-eb501f8fc03e39b5",
+            "source_url": "https://www.portugalbusinessesnews.com/post/lampsy-health-raises-1-1-million-euros-in-a-funding-round?srsltid=AY6E963IVTAJJSXlQVdGeewQ1fax6KFlGog7WcqSSnij_ptwgGuZDHbe",
+            "source_title": "Lampsy Health raises 1.1 million euros in a funding round",
+            "source_content_hash": "6b938ba3e69b6fa1",
+            "quote": "Portugal Ventures that invested 150,000 euros",
+            "quote_hash": "1740198fec5f853fb577548a36472f1e024237d52b4228ae328cabeec0b6abc1"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-fe1d2b97696027",
+      "name": "Susana de Sousa",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-11-27",
+      "latest_disclosed_at": "2026-11-27",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "undisclosed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-77b56c7a347f6e58",
+          "canonical_entity_id": "",
+          "name": "Lampsy Health"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-ec5b7b74bea03123",
+          "funding_insight_id": "FI-75f38c857ecb268d",
+          "event_ids": [
+            "EV-2c89595cdcd407a4"
+          ],
+          "company_entity_id": "EN-77b56c7a347f6e58",
+          "company_canonical_entity_id": "",
+          "company_name": "Lampsy Health",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "€1.1 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 1100000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "110 万欧元"
+          },
+          "announced_at": "2026-11-27",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+              "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+              "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-6ce6f1d74f4f3638",
+          "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+          "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+          "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+          "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+          "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "Susana de Sousa 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-11-27；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Lampsy Health · 轮次未披露 · 2026-11-27 · 本轮参投 · €1.1 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-6ce6f1d74f4f3638"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-6ce6f1d74f4f3638",
+            "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+            "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+            "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+            "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+            "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-6bfa14f6f8f041",
+      "name": "Toy Ogunkua",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-11-27",
+      "latest_disclosed_at": "2026-11-27",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "undisclosed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-77b56c7a347f6e58",
+          "canonical_entity_id": "",
+          "name": "Lampsy Health"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-7efc3c2eec614208",
+          "funding_insight_id": "FI-75f38c857ecb268d",
+          "event_ids": [
+            "EV-2c89595cdcd407a4"
+          ],
+          "company_entity_id": "EN-77b56c7a347f6e58",
+          "company_canonical_entity_id": "",
+          "company_name": "Lampsy Health",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "€1.1 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 1100000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "110 万欧元"
+          },
+          "announced_at": "2026-11-27",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+              "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+              "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-6ce6f1d74f4f3638",
+          "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+          "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+          "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+          "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+          "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "Toy Ogunkua 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-11-27；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Lampsy Health · 轮次未披露 · 2026-11-27 · 本轮参投 · €1.1 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-6ce6f1d74f4f3638"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-6ce6f1d74f4f3638",
+            "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+            "source_title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+            "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+            "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+            "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-b7b77393d2e140",
+      "name": "VGZ Voorop in Zorg fund",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-11-27",
+      "latest_disclosed_at": "2026-11-27",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "undisclosed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-e365f8479590fca3",
+          "canonical_entity_id": "",
+          "name": "SPCTR"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-7e988ee492938f09",
+          "funding_insight_id": "FI-9ea27375f3c4d8f7",
+          "event_ids": [
+            "EV-9aab78838e078669"
+          ],
+          "company_entity_id": "EN-e365f8479590fca3",
+          "company_canonical_entity_id": "",
+          "company_name": "SPCTR",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "€2.8 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 2800000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "280 万欧元"
+          },
+          "announced_at": "2026-11-27",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-0863eff8cb9fd60d",
+              "source_url": "https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/",
+              "source_title": "荷兰初创公司SPCTR融资280万欧元，将实时肿瘤边缘评估引入癌症手术",
+              "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+              "quote": "The funding comes from the VGZ Voorop in Zorg fund, Future Tech Ventures, the Investment and Development Agency for the Northern Netherlands (NV NOM), a group of business angels, and the European Just Transition Fund (JTF).",
+              "quote_hash": "ca8b09af8ff5aebd8c4dc65c28d1701ee1135e549d13b7dfcd0a4aef72392442"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-0863eff8cb9fd60d",
+          "source_url": "https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/",
+          "source_title": "荷兰初创公司SPCTR融资280万欧元，将实时肿瘤边缘评估引入癌症手术",
+          "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+          "quote": "The funding comes from the VGZ Voorop in Zorg fund, Future Tech Ventures, the Investment and Development Agency for the Northern Netherlands (NV NOM), a group of business angels, and the European Just Transition Fund (JTF).",
+          "quote_hash": "ca8b09af8ff5aebd8c4dc65c28d1701ee1135e549d13b7dfcd0a4aef72392442"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "VGZ Voorop in Zorg fund 当前按“投资组织”收录。最新融资披露记录日期为 2026-11-27；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：SPCTR · 轮次未披露 · 2026-11-27 · 本轮参投 · €2.8 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-0863eff8cb9fd60d"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-0863eff8cb9fd60d",
+            "source_url": "https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/",
+            "source_title": "荷兰初创公司SPCTR融资280万欧元，将实时肿瘤边缘评估引入癌症手术",
+            "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+            "quote": "The funding comes from the VGZ Voorop in Zorg fund, Future Tech Ventures, the Investment and Development Agency for the Northern Netherlands (NV NOM), a group of business angels, and the European Just Transition Fund (JTF).",
+            "quote_hash": "ca8b09af8ff5aebd8c4dc65c28d1701ee1135e549d13b7dfcd0a4aef72392442"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
       }
     },
     {
