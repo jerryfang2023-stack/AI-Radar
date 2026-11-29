@@ -1,6 +1,6 @@
-# WaveSight Weekly Health - 2026-11-17 to 2026-11-23
+# WaveSight Weekly Health - 2026-11-24 to 2026-11-30
 
-- generated_at: 2026-11-22T17:37:36.724Z
+- generated_at: 2026-11-29T18:29:16.613Z
 - status: review
 - days: 7
 
@@ -8,13 +8,13 @@
 
 | Date | Status | Lane statuses |
 |---|---|---|
-| 2026-11-17 | missing | none |
-| 2026-11-18 | missing | none |
-| 2026-11-19 | missing | none |
-| 2026-11-20 | missing | none |
-| 2026-11-21 | missing | none |
-| 2026-11-22 | missing | none |
-| 2026-11-23 | missing | none |
+| 2026-11-24 | missing | none |
+| 2026-11-25 | missing | none |
+| 2026-11-26 | missing | none |
+| 2026-11-27 | missing | none |
+| 2026-11-28 | missing | none |
+| 2026-11-29 | missing | none |
+| 2026-11-30 | missing | none |
 
 ## Lane Status Totals
 
@@ -71,4 +71,4 @@
 
 ## Recommended Actions
 
-- Backfill or intentionally skip missing daily supervision reports: 2026-11-17, 2026-11-18, 2026-11-19, 2026-11-20, 2026-11-21, 2026-11-22, 2026-11-23
+- Backfill or intentionally skip missing daily supervision reports: 2026-11-24, 2026-11-25, 2026-11-26, 2026-11-27, 2026-11-28, 2026-11-29, 2026-11-30
