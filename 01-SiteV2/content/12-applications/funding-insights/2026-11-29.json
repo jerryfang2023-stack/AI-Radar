@@ -1,0 +1,2912 @@
+{
+  "meta": {
+    "schema_version": "FUNDING-INSIGHT-V1.3",
+    "date": "2026-11-29",
+    "generated_at": "2026-11-29T00:41:08.679Z",
+    "trigger": "accepted_financing_event_research",
+    "research_provider": "search-gateway+direct-original+deepseek",
+    "model": "deepseek-flash",
+    "human_review_required": false,
+    "auto_publish_gate": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1",
+    "counts": {
+      "funding_events": 10,
+      "auto_published": 4,
+      "blocked": 0,
+      "pending": 0,
+      "deduplicated": 6,
+      "deferred_for_evidence": 0
+    }
+  },
+  "cards": [
+    {
+      "schema_version": "FUNDING-INSIGHT-V1.3",
+      "funding_insight_id": "FI-fd0b71b7e0c56249",
+      "triggered_by_event_id": "EV-f999053d4df423a6",
+      "as_of_date": "2026-11-29",
+      "company": {
+        "entity_id": "EN-b826d15912bf6543",
+        "name": "Embo",
+        "full_name": "Embo",
+        "website": "",
+        "summary": "Embo是一家机器人AI初创公司，正在构建面向机器人的统一世界模型AI，让机器人能更智能地应对日常任务。",
+        "headquarters": "",
+        "founders": [],
+        "team_size": {
+          "value": "",
+          "observed_at": "",
+          "evidence_refs": []
+        },
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-1988b1d8f85e1147",
+            "quote": "Robotics AI startup Embo has raised $110 million in seed funding to build AI models for smarter everyday robots.",
+            "source_content_hash": "d97d5ab39003cebf3e840e39d910034bf1a3b738b4219acd3b1715c6d5c5d24e",
+            "quote_hash": "6b44a08ad94472ff95f7414597a46e5d02a674b52bb695a9b944196a8ba3453c"
+          },
+          {
+            "source_id": "FISRC-c0448a2f473d2566",
+            "quote": "Embo is building a unified AI model pretrained on large amounts of internet video that learns motor skills in simulated scenarios and is then fine-tuned on experience from a humanoid robot fleet.",
+            "source_content_hash": "860b8b6793843909",
+            "quote_hash": "66c29e17b2b98a6cfd53f0f35fc4814f4f0c3055b03f5da8ae74d377bb05fc77"
+          }
+        ],
+        "application_entity_id": "EN-b826d15912bf6543",
+        "canonical_entity_consistent": false
+      },
+      "financing": {
+        "round": "种子轮",
+        "amount": "$110 million",
+        "total_raised": "",
+        "announced_at": "2026-11-28",
+        "investor_disclosure_status": "disclosed",
+        "investors": [
+          {
+            "name": "Andreessen Horowitz",
+            "role": "本轮领投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-1988b1d8f85e1147",
+                "quote": "Andreessen Horowitz led the round, joined by Khosla Ventures, DST Global, and Nvidia, Embo says.",
+                "source_content_hash": "d97d5ab39003cebf3e840e39d910034bf1a3b738b4219acd3b1715c6d5c5d24e",
+                "quote_hash": "41e0912ff741341933b1238b96f35f41f2a7ee569cc9b76121f0362ff17bdfea"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Khosla Ventures",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-1988b1d8f85e1147",
+                "quote": "Andreessen Horowitz led the round, joined by Khosla Ventures, DST Global, and Nvidia, Embo says.",
+                "source_content_hash": "d97d5ab39003cebf3e840e39d910034bf1a3b738b4219acd3b1715c6d5c5d24e",
+                "quote_hash": "41e0912ff741341933b1238b96f35f41f2a7ee569cc9b76121f0362ff17bdfea"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "DST Global",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-1988b1d8f85e1147",
+                "quote": "Andreessen Horowitz led the round, joined by Khosla Ventures, DST Global, and Nvidia, Embo says.",
+                "source_content_hash": "d97d5ab39003cebf3e840e39d910034bf1a3b738b4219acd3b1715c6d5c5d24e",
+                "quote_hash": "41e0912ff741341933b1238b96f35f41f2a7ee569cc9b76121f0362ff17bdfea"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Nvidia",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-1988b1d8f85e1147",
+                "quote": "Andreessen Horowitz led the round, joined by Khosla Ventures, DST Global, and Nvidia, Embo says.",
+                "source_content_hash": "d97d5ab39003cebf3e840e39d910034bf1a3b738b4219acd3b1715c6d5c5d24e",
+                "quote_hash": "41e0912ff741341933b1238b96f35f41f2a7ee569cc9b76121f0362ff17bdfea"
+              }
+            ],
+            "entity_id": "EN-8d4321d936320802"
+          }
+        ],
+        "other_round_investors": [],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-1988b1d8f85e1147",
+            "quote": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
+            "source_content_hash": "d97d5ab39003cebf3e840e39d910034bf1a3b738b4219acd3b1715c6d5c5d24e",
+            "quote_hash": "127a0e407ad9b8fdcb93b2c1824451268ec04ac753596904c23b3a1b732e2792"
+          },
+          {
+            "source_id": "FISRC-1988b1d8f85e1147",
+            "quote": "Robotics AI startup Embo has raised $110 million in seed funding to build AI models for smarter everyday robots.",
+            "source_content_hash": "d97d5ab39003cebf3e840e39d910034bf1a3b738b4219acd3b1715c6d5c5d24e",
+            "quote_hash": "6b44a08ad94472ff95f7414597a46e5d02a674b52bb695a9b944196a8ba3453c"
+          },
+          {
+            "source_id": "FISRC-c0448a2f473d2566",
+            "quote": "Robotics AI startup Embo has raised a $110 million seed round led by Andreessen Horowitz, with participation from Khosla Ventures, DST Global and NVIDIA.",
+            "source_content_hash": "860b8b6793843909",
+            "quote_hash": "07cde3b89a1558d821579a97611a44e7d91e3bbba1aa5dc57754b50f9a7cb825"
+          }
+        ],
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$110 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 110000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1.1 亿美元"
+        },
+        "total_raised_original": "",
+        "total_raised_normalized": {
+          "currency": "",
+          "value": null,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "undisclosed",
+          "display_zh": ""
+        },
+        "risk_markers": [],
+        "disclosures": [
+          {
+            "event_id": "EV-f999053d4df423a6",
+            "round_original": "种子轮",
+            "amount": "$110 million",
+            "announced_at": "2026-11-28",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-1988b1d8f85e1147",
+                "quote": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
+                "source_content_hash": "d97d5ab39003cebf3e840e39d910034bf1a3b738b4219acd3b1715c6d5c5d24e",
+                "quote_hash": "127a0e407ad9b8fdcb93b2c1824451268ec04ac753596904c23b3a1b732e2792"
+              },
+              {
+                "source_id": "FISRC-1988b1d8f85e1147",
+                "quote": "Robotics AI startup Embo has raised $110 million in seed funding to build AI models for smarter everyday robots.",
+                "source_content_hash": "d97d5ab39003cebf3e840e39d910034bf1a3b738b4219acd3b1715c6d5c5d24e",
+                "quote_hash": "6b44a08ad94472ff95f7414597a46e5d02a674b52bb695a9b944196a8ba3453c"
+              },
+              {
+                "source_id": "FISRC-c0448a2f473d2566",
+                "quote": "Robotics AI startup Embo has raised a $110 million seed round led by Andreessen Horowitz, with participation from Khosla Ventures, DST Global and NVIDIA.",
+                "source_content_hash": "860b8b6793843909",
+                "quote_hash": "07cde3b89a1558d821579a97611a44e7d91e3bbba1aa5dc57754b50f9a7cb825"
+              }
+            ]
+          }
+        ],
+        "disclosure_status": "disclosed"
+      },
+      "products": [
+        {
+          "name": "统一世界模型机器人AI",
+          "description": "一个统一AI模型，先在大规模互联网视频上预训练以学习物体与物理交互规律，再在模拟场景中练习运动技能，并用来自人形机器人机队的经验进行微调。",
+          "target_customers": "机器人（含人形机器人）",
+          "features": [
+            "基于互联网视频预训练的世界模型",
+            "在模拟场景中通过强化学习练习运动技能",
+            "用人形机器人机队经验微调",
+            "从零开始以强化学习训练"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-1988b1d8f85e1147",
+              "quote": "Its unified model pretrains on large amounts of internet video as a world model that learns how objects and physical interactions work.",
+              "source_content_hash": "d97d5ab39003cebf3e840e39d910034bf1a3b738b4219acd3b1715c6d5c5d24e",
+              "quote_hash": "076551c0f2abd15e95dcda43ae471307d14324b4db2bddf0cf3331e9df00d09c"
+            },
+            {
+              "source_id": "FISRC-c0448a2f473d2566",
+              "quote": "Embo is building a single unified AI model that is pretrained on large volumes of internet video; such world models learn from video how objects and physical interactions work.",
+              "source_content_hash": "860b8b6793843909",
+              "quote_hash": "f00054f624599d2f89b0585ca483b2b109c19eea40b8633330d7a2a502e6fbe9"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "customers": [],
+      "comparisons": [
+        {
+          "name": "World Labs",
+          "product": "空间智能",
+          "scenario": "",
+          "target_customer": "",
+          "funding_summary": "2024年成立，融资2.3亿美元",
+          "core_difference": "World Labs由李飞飞创立，聚焦空间智能，2024年融资2.3亿美元；Embo聚焦机器人世界模型，本轮为1.1亿美元种子轮。",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-1988b1d8f85e1147",
+              "quote": "Stanford professor Fei-Fei Li founded World Labs in 2024 and raised $230 million for spatial intelligence, also backed by Andreessen Horowitz and Nvidia.",
+              "source_content_hash": "d97d5ab39003cebf3e840e39d910034bf1a3b738b4219acd3b1715c6d5c5d24e",
+              "quote_hash": "d4b81272186986a4a30f49a421904444560f3181831560d720c868980eeb9d94"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "metrics": [
+        {
+          "label": "种子轮融资金额",
+          "value": "1.1亿美元",
+          "observed_at": "2026-11-28",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-1988b1d8f85e1147",
+              "quote": "Robotics AI startup Embo has raised $110 million in seed funding",
+              "source_content_hash": "d97d5ab39003cebf3e840e39d910034bf1a3b738b4219acd3b1715c6d5c5d24e",
+              "quote_hash": "8408c1655d2f26925eb0687c47cd9c9e7aa06366bb2f2e35d2dfacc1f53deda0"
+            }
+          ]
+        },
+        {
+          "label": "World Labs融资金额（对比参照）",
+          "value": "2.3亿美元",
+          "observed_at": "",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-1988b1d8f85e1147",
+              "quote": "raised $230 million for spatial intelligence",
+              "source_content_hash": "d97d5ab39003cebf3e840e39d910034bf1a3b738b4219acd3b1715c6d5c5d24e",
+              "quote_hash": "6f5e3423c4d489552618dc47c6176e05a12c72579eb4e9907f16f9b8560c79bf"
+            }
+          ]
+        }
+      ],
+      "quotes": [],
+      "analysis": {
+        "investment_rationale": [],
+        "capital_judgment": "资本押注的核心变量是：以互联网视频预训练的世界模型能否通过模拟强化学习与真机微调，转化为在陌生场景中可靠工作的机器人AI。当前已验证信号是公司完成1.1亿美元种子轮、由Andreessen Horowitz领投，并披露了从视频预训练到模拟练习再到人形机器人机队微调的技术路径；但来源未披露产品性能、客户合同或收入，技术效果与商业化仍待验证。",
+        "validated_signals": [
+          "完成1.1亿美元种子轮融资",
+          "投资方包括Andreessen Horowitz、Khosla Ventures、DST Global和Nvidia",
+          "披露统一世界模型的技术路径：互联网视频预训练、模拟场景强化学习、人形机器人机队微调"
+        ],
+        "risks": [
+          "来源未披露模型在真实机器人上的性能指标或客户验证结果",
+          "世界模型与模拟训练能否泛化到陌生真实场景仍待验证",
+          "来源未披露收入、订单或商业化进展",
+          "机器人世界模型赛道已有World Labs等竞争者，技术路线竞争激烈"
+        ],
+        "related_direction_id": "",
+        "taxonomy_version": "TAG-V4.1",
+        "product_form_id": "model",
+        "market_category_id": "infrastructure_compute",
+        "market_subcategory_id": "development_deployment",
+        "market_application_id": "models",
+        "use_case_ids": [
+          "physical_automation"
+        ],
+        "industry_ids": [],
+        "target_user_ids": [
+          "developer"
+        ],
+        "sector": "机器人世界模型AI",
+        "investment_thesis": {
+          "statement": "资本押注的核心变量是：以互联网视频预训练的世界模型能否通过模拟强化学习与真机微调，转化为在陌生场景中可靠工作的机器人AI。当前已验证信号是公司完成1.1亿美元种子轮、由Andreessen Horowitz领投，并披露了从视频预训练到模拟练习再到人形机器人机队微调的技术路径；但来源未披露产品性能、客户合同或收入，技术效果与商业化仍待验证。",
+          "evidence_signals": [
+            "完成1.1亿美元种子轮融资",
+            "投资方包括Andreessen Horowitz、Khosla Ventures、DST Global和Nvidia",
+            "披露统一世界模型的技术路径：互联网视频预训练、模拟场景强化学习、人形机器人机队微调"
+          ],
+          "risks": [
+            "来源未披露模型在真实机器人上的性能指标或客户验证结果",
+            "世界模型与模拟训练能否泛化到陌生真实场景仍待验证",
+            "来源未披露收入、订单或商业化进展",
+            "机器人世界模型赛道已有World Labs等竞争者，技术路线竞争激烈"
+          ],
+          "institutional_rationale_status": "not_disclosed"
+        }
+      },
+      "entity_links": [
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "统一世界模型机器人AI",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Andreessen Horowitz",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Khosla Ventures",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "DST Global",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Nvidia",
+          "canonical_entity_id": "EN-8d4321d936320802",
+          "canonical_name": "NVIDIA"
+        },
+        {
+          "relation_type": "compared_with",
+          "target_kind": "organization",
+          "research_name": "World Labs",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        }
+      ],
+      "funding_history": [
+        {
+          "event_id": "EV-f999053d4df423a6",
+          "date": "2026-11-28",
+          "title": "机器人初创公司Embo完成1.1亿美元种子轮融资，为机器人构建世界模型AI",
+          "amount": "$110 million",
+          "source_refs": [
+            "SA-0be0806b34fecebf"
+          ]
+        }
+      ],
+      "research_sources": [
+        {
+          "source_id": "FISRC-1988b1d8f85e1147",
+          "source_url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
+          "title": "机器人初创公司Embo完成1.1亿美元种子轮融资，为机器人构建世界模型AI",
+          "publisher": "the-decoder.com",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2026-11-29T00:38:56.968Z",
+          "content_hash": "d97d5ab39003cebf3e840e39d910034bf1a3b738b4219acd3b1715c6d5c5d24e",
+          "source_artifact_id": "SA-0be0806b34fecebf",
+          "raw_id": "RAW-0876ef9d35157f26"
+        },
+        {
+          "source_id": "FISRC-c0448a2f473d2566",
+          "source_url": "https://www.ai-digest-1.com/news/robotics-startup-embo-raises-110m-for-robot-ai-built-on-world-models-25831",
+          "title": "Robotics startup Embo raises $110M for robot AI built on world models",
+          "publisher": "ai-digest-1.com",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-11-29T00:40:50.507Z",
+          "content_hash": "860b8b6793843909",
+          "source_artifact_id": null,
+          "raw_id": null
+        }
+      ],
+      "model_provenance": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "attempts": 1,
+        "prompt_version": "FUNDING-INSIGHT-DEEPSEEK-V1.8",
+        "generated_at": "2026-11-29T00:41:08.347Z"
+      },
+      "auto_publish_gate": {
+        "passed": true,
+        "problems": [],
+        "gate_version": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1"
+      },
+      "publication_status": "auto_published",
+      "published_at": "2026-11-29T00:41:08.347Z",
+      "customer_research": {
+        "status": "no_verified_customer_found",
+        "verified_customer_count": 0,
+        "searched_source_count": 2
+      },
+      "entity_link_coverage": {
+        "products": {
+          "linked": 0,
+          "total": 1,
+          "unresolved_names": [
+            "统一世界模型机器人AI"
+          ]
+        },
+        "founders": {
+          "linked": 0,
+          "total": 0,
+          "unresolved_names": []
+        }
+      },
+      "source_event_ids": [
+        "EV-f999053d4df423a6"
+      ],
+      "aggregation": {
+        "key": "EN-b826d15912bf6543|seed",
+        "event_count": 1,
+        "strategy": "company_and_normalized_round"
+      }
+    },
+    {
+      "schema_version": "FUNDING-INSIGHT-V1.3",
+      "funding_insight_id": "FI-edd56ffcd78ada21",
+      "triggered_by_event_id": "EV-2c89595cdcd407a4",
+      "as_of_date": "2026-11-29",
+      "company": {
+        "entity_id": "EN-77b56c7a347f6e58",
+        "name": "Lampsy Health",
+        "full_name": "Lampsy Health",
+        "website": "https://lampsyhealth.com",
+        "summary": "Lampsy Health是一家总部位于里斯本的健康科技公司，开发集成在床头灯中的AI无接触癫痫监测设备，用于在睡眠期间识别强直-阵挛发作并自动通知紧急联系人。",
+        "headquarters": "葡萄牙里斯本",
+        "founders": [
+          {
+            "name": "Vicente Mayer Garção",
+            "role": "联合创始人兼首席执行官",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-6ce6f1d74f4f3638",
+                "quote": "said Vicente Mayer Garção, co-founder and CEO of Lampsy Health",
+                "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+                "quote_hash": "75f848bfdcbabde1e061503efc7c81aa99fa955fdb7234c6585ffda57e9391b4"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Leonor Pereira",
+            "role": "联合创始人兼首席技术官",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-6ce6f1d74f4f3638",
+                "quote": "Founded in 2024 by Mayer Garção, Leonor Pereira, and Joana Pinto",
+                "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+                "quote_hash": "5a66c5477c2c56eaa5522c7ca1f228855c1d9cc74e6ef256bf945a674877a9ac"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Joana Pinto",
+            "role": "联合创始人",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-6ce6f1d74f4f3638",
+                "quote": "Founded in 2024 by Mayer Garção, Leonor Pereira, and Joana Pinto",
+                "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+                "quote_hash": "5a66c5477c2c56eaa5522c7ca1f228855c1d9cc74e6ef256bf945a674877a9ac"
+              }
+            ],
+            "entity_id": null
+          }
+        ],
+        "team_size": {
+          "value": "7",
+          "observed_at": "2026-11-27",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-8deb58901d762054",
+              "quote": "Employee Range7",
+              "source_content_hash": "04e9caedb92f334f",
+              "quote_hash": "871956dbd37e76388e6f368900ee5279114d368ab16d7adcb712e198e9238bd5"
+            }
+          ]
+        },
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-6ce6f1d74f4f3638",
+            "quote": "Lampsy Health, a Lisbon-based HealthTech startup that has built a bedside lamp to monitor epileptic seizures during sleep",
+            "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+            "quote_hash": "665623ac9a26d45e9a2de19a6430d0492b4cd6d96668ab36c152ab4b049bc484"
+          },
+          {
+            "source_id": "FISRC-8deb58901d762054",
+            "quote": "Lampsy Health is a health technology company that develops an AI-powered, contactless epilepsy monitoring device integrated into a bedside lamp.",
+            "source_content_hash": "04e9caedb92f334f",
+            "quote_hash": "c78796efccdbf6b47b8e4ff743230725690483a01419d091f15f35282067e006"
+          }
+        ],
+        "application_entity_id": "EN-77b56c7a347f6e58",
+        "canonical_entity_consistent": false
+      },
+      "financing": {
+        "round": "轮次未披露",
+        "amount": "€1.1 million",
+        "total_raised": "",
+        "announced_at": "2026-11-27",
+        "investor_disclosure_status": "disclosed",
+        "investors": [
+          {
+            "name": "Fundação Ageas",
+            "role": "本轮领投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-6ce6f1d74f4f3638",
+                "quote": "The round was led by Fundação Ageas and Portugal Ventures",
+                "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+                "quote_hash": "f29cf4f56ffe93d2a4a082de000554d422fe6f11a531a2edad74e69e62989f46"
+              },
+              {
+                "source_id": "FISRC-eb501f8fc03e39b5",
+                "quote": "led by the Ageas Foundation that invested 300,000 euros",
+                "source_content_hash": "6b938ba3e69b6fa1",
+                "quote_hash": "97568e3df659bcf67e4f626cfd5202e9aa3eebd8265e800991561865ad68de93"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Portugal Ventures",
+            "role": "本轮领投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-6ce6f1d74f4f3638",
+                "quote": "The round was led by Fundação Ageas and Portugal Ventures",
+                "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+                "quote_hash": "f29cf4f56ffe93d2a4a082de000554d422fe6f11a531a2edad74e69e62989f46"
+              },
+              {
+                "source_id": "FISRC-eb501f8fc03e39b5",
+                "quote": "Portugal Ventures that invested 150,000 euros",
+                "source_content_hash": "6b938ba3e69b6fa1",
+                "quote_hash": "1740198fec5f853fb577548a36472f1e024237d52b4228ae328cabeec0b6abc1"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Angels Way",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-6ce6f1d74f4f3638",
+                "quote": "with participation from Angels Way, Phira Ventures and strategic business angels",
+                "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+                "quote_hash": "0be51e81f0751e8719bc6775bd105b7a8d13b67153bc615e31ee3def8da77735"
+              },
+              {
+                "source_id": "FISRC-eb501f8fc03e39b5",
+                "quote": "of Angels Way that invested 50,000 euros",
+                "source_content_hash": "6b938ba3e69b6fa1",
+                "quote_hash": "aecc31f79821d9238a2c86d557b642bb4b9c8a029cdf86ac5bc0bb0a3eb469e6"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Phira Ventures",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-6ce6f1d74f4f3638",
+                "quote": "with participation from Angels Way, Phira Ventures and strategic business angels",
+                "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+                "quote_hash": "0be51e81f0751e8719bc6775bd105b7a8d13b67153bc615e31ee3def8da77735"
+              },
+              {
+                "source_id": "FISRC-eb501f8fc03e39b5",
+                "quote": "and of Phira Ventures",
+                "source_content_hash": "6b938ba3e69b6fa1",
+                "quote_hash": "3f83c3c86a4b80025410e94e1c476505ac30afe77aceae5f51ce8904aa0d1fea"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "European Innovation Council",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-6ce6f1d74f4f3638",
+                "quote": "The funding also includes EU financial support through the European Innovation Council’s Pre-Accelerator programme.",
+                "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+                "quote_hash": "c7681b9b859de3d38cc72afa53d2ab42dcf37310fc10ff647e112a0223dbe253"
+              },
+              {
+                "source_id": "FISRC-eb501f8fc03e39b5",
+                "quote": "with the participation of the European Innovation Council's pre-accelerator that invested 350,000 euros",
+                "source_content_hash": "6b938ba3e69b6fa1",
+                "quote_hash": "337684c1dd53dfc1bf2f58b642a2d387a8e91a7e615e59201bcef0a6aaf50be5"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Edward Tomordy",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-6ce6f1d74f4f3638",
+                "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+                "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+                "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Izi Mizrahi",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-6ce6f1d74f4f3638",
+                "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+                "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+                "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "João Miguel Maia",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-6ce6f1d74f4f3638",
+                "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+                "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+                "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Susana de Sousa",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-6ce6f1d74f4f3638",
+                "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+                "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+                "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Ellie Asgari",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-6ce6f1d74f4f3638",
+                "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+                "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+                "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Peter Kirkham",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-6ce6f1d74f4f3638",
+                "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+                "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+                "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Toy Ogunkua",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-6ce6f1d74f4f3638",
+                "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+                "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+                "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Jona Stark",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-6ce6f1d74f4f3638",
+                "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+                "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+                "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Gesa Reuter",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-6ce6f1d74f4f3638",
+                "quote": "strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, Izi Mizrahi, João Miguel Maia, Susana de Sousa, Ellie Asgari, Peter Kirkham, Toy Ogunkua, Jona Stark and Gesa Reuter",
+                "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+                "quote_hash": "31a80a4cd65033c46253198df9573950e68ff1ad3081775a0e17f81cecfa0382"
+              }
+            ],
+            "entity_id": null
+          }
+        ],
+        "other_round_investors": [],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-6ce6f1d74f4f3638",
+            "quote": "Lisbon’s Lampsy Health raises €1.1 million for its AI bedside lamp that detects epileptic seizures during sleep",
+            "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+            "quote_hash": "2fda69ab4ab3be7fc713e30c564aa370ec9330837d2f387daa1d72451582dedf"
+          },
+          {
+            "source_id": "FISRC-6ce6f1d74f4f3638",
+            "quote": "Lampsy Health, a Lisbon-based HealthTech startup that has built a bedside lamp to monitor epileptic seizures during sleep, has raised €1.1 million.",
+            "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+            "quote_hash": "e9274da94aa3a4cfa1f0a7bf01721da9bc5a0e3909b0bf9a35d831170ffca255"
+          },
+          {
+            "source_id": "FISRC-eb501f8fc03e39b5",
+            "quote": "Lampsy Health has secured an investment of 1.1 million euros in a funding round",
+            "source_content_hash": "6b938ba3e69b6fa1",
+            "quote_hash": "ad084883ba6564c846858b90584db3b246a28ceb2b4913646be1abfb04de1a18"
+          }
+        ],
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "€1.1 million",
+        "amount_normalized": {
+          "currency": "EUR",
+          "value": 1100000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "110 万欧元"
+        },
+        "total_raised_original": "",
+        "total_raised_normalized": {
+          "currency": "",
+          "value": null,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "undisclosed",
+          "display_zh": ""
+        },
+        "risk_markers": [],
+        "disclosures": [
+          {
+            "event_id": "EV-2c89595cdcd407a4",
+            "round_original": "轮次未披露",
+            "amount": "€1.1 million",
+            "announced_at": "2026-11-27",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-6ce6f1d74f4f3638",
+                "quote": "Lisbon’s Lampsy Health raises €1.1 million for its AI bedside lamp that detects epileptic seizures during sleep",
+                "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+                "quote_hash": "2fda69ab4ab3be7fc713e30c564aa370ec9330837d2f387daa1d72451582dedf"
+              },
+              {
+                "source_id": "FISRC-6ce6f1d74f4f3638",
+                "quote": "Lampsy Health, a Lisbon-based HealthTech startup that has built a bedside lamp to monitor epileptic seizures during sleep, has raised €1.1 million.",
+                "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+                "quote_hash": "e9274da94aa3a4cfa1f0a7bf01721da9bc5a0e3909b0bf9a35d831170ffca255"
+              },
+              {
+                "source_id": "FISRC-eb501f8fc03e39b5",
+                "quote": "Lampsy Health has secured an investment of 1.1 million euros in a funding round",
+                "source_content_hash": "6b938ba3e69b6fa1",
+                "quote_hash": "ad084883ba6564c846858b90584db3b246a28ceb2b4913646be1abfb04de1a18"
+              }
+            ]
+          }
+        ],
+        "disclosure_status": "partially_disclosed"
+      },
+      "products": [
+        {
+          "name": "Lampsy智能床头灯",
+          "description": "外观类似普通台灯，内置带红外照明的小型摄像头，在黑暗中追踪睡眠中的动作；设备端运行计算机视觉与AI系统识别与强直-阵挛发作相关的模式，检测到后自动呼叫用户设定的联系人并向App发送警报。",
+          "target_customers": "癫痫患者及其照护者、家庭用户",
+          "features": [
+            "红外摄像头无接触监测，不使用穿戴式传感器",
+            "设备端计算机视觉与AI识别强直-阵挛发作相关动作",
+            "检测后自动呼叫紧急联系人并推送App警报",
+            "用户可在App中回看事件视频片段并设置视频展示范围"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "quote": "Its device looks like any ordinary lamp but features a small camera with infrared lighting inside to track movement during sleep, even in the dark.",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote_hash": "47f7b9f31908a627601b2807ffe20d59ea1330da84fe2d95f70dc270ea85c47a"
+            },
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "quote": "A computer vision and AI system running on the device recognises patterns associated with tonic-clonic seizures.",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote_hash": "202c9ad1b1e2d0df17d2514eae56379463bce3aa83860625daaad87a1dcb6424"
+            }
+          ],
+          "entity_id": null
+        },
+        {
+          "name": "Lampsy App订阅服务",
+          "description": "与床头灯配套的移动应用及订阅服务，提供异常动作检测通知、紧急联系人与次级用户管理、实时视频查看及事件录像回看等分档功能。",
+          "target_customers": "癫痫患者及其照护者",
+          "features": [
+            "Core、Standard、Family、Lifetime等订阅档位",
+            "不同档位对应不同数量的紧急联系人与次级用户",
+            "事件录像保存期限从15天到1年不等",
+            "订阅取消后仍保留异常动作检测与基础通知"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-300d66172048bba7",
+              "quote": "Core - Allows Abnormal Movement detection notifications up to one emergency contact and one secondary user.",
+              "source_content_hash": "507cba37cbfc6b3b",
+              "quote_hash": "877b0f3351ecc5b89f4e66eb45989079e27f305bf720722598b4595c540087c2"
+            },
+            {
+              "source_id": "FISRC-300d66172048bba7",
+              "quote": "If your subscription is canceled or expires, you will not be able to access most of its capabilities, but you'll still have access to Abnormal Movement detection, basic notifications, and essential setup and Device operation features.",
+              "source_content_hash": "507cba37cbfc6b3b",
+              "quote_hash": "899d9081d0a0cb87d2156380cc4970097d51aeb933e08e46457c52ba062df554"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "customers": [
+        {
+          "name": "里斯本都市区公立医院癫痫监测团队",
+          "industry": "医疗健康",
+          "use_case": "通过合作项目在癫痫监测病房中使用Lampsy床头灯进行夜间发作监测",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "quote": "Until now, its lamp has been available only to medical teams, through a partnership programme with the public hospitals in the Lisbon Metropolitan Area that monitor epilepsy.",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote_hash": "9bddfe5c596b982bff9ec65484a12c2315d28c1b1ec74e3ae7e0b57448f34bb7"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "comparisons": [],
+      "metrics": [
+        {
+          "label": "本轮融资金额",
+          "value": "€1.1 million",
+          "observed_at": "2026-11-27",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "quote": "has raised €1.1 million",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote_hash": "685e1d06d66277982cc835555b6bd3a37916c771583eca2cb24118deaaeb0ffc"
+            }
+          ]
+        },
+        {
+          "label": "强直-阵挛发作检测准确率",
+          "value": "above 97%",
+          "observed_at": "2026-11-27",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "quote": "It reported accuracy above 97% in detecting movements associated with tonic-clonic seizures",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote_hash": "aede43ab985f708734d35f50a64a43c1b17ce922f372d6031908f9fe18b23352"
+            }
+          ]
+        },
+        {
+          "label": "误报次数相对现有方案",
+          "value": "18 times fewer false alarms",
+          "observed_at": "2026-11-27",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "quote": "and 18 times fewer false alarms than existing alternatives",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote_hash": "d31faa7fb4a2f6971cf432906deb5b6ac9b3a8ed2048aedab5c859d9ec5f6015"
+            }
+          ]
+        },
+        {
+          "label": "研究覆盖视频时长",
+          "value": "more than 2,200 hours",
+          "observed_at": "2026-11-27",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "quote": "The study covered more than 2,200 hours of video and was published in IEEE Access.",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote_hash": "4f623ce8b72bc4a762753d5dc31a2bba486a6451a3c8bc5609f09c1bef97bc89"
+            }
+          ]
+        },
+        {
+          "label": "医院数据测试时长",
+          "value": "more than 9,200 hours",
+          "observed_at": "2026-11-27",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "quote": "The technology has also been tested on more than 9,200 hours of hospital data",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote_hash": "296f56c8a62915df371d00552e655ade8b1d0878a505d23f15b75c13c5b62c39"
+            }
+          ]
+        },
+        {
+          "label": "等候名单人数",
+          "value": "more than 7,500",
+          "observed_at": "2026-11-27",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "quote": "it will serve a waitlist of more than 7,500 people across 20 countries",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote_hash": "774340454c82b0a9d3d7c4fa316091537f864cf68d6e41e369b41700b3cc10ad"
+            }
+          ]
+        },
+        {
+          "label": "等候名单覆盖国家数",
+          "value": "20",
+          "observed_at": "2026-11-27",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "quote": "a waitlist of more than 7,500 people across 20 countries",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote_hash": "04ff4cfd755c607c7bc9a3f15daaf6ab2a8c0cd7a73f323d268f79434f234a86"
+            }
+          ]
+        },
+        {
+          "label": "产品售价",
+          "value": "274.90 euros",
+          "observed_at": "2026-11-27",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-eb501f8fc03e39b5",
+              "quote": "The epilepsy lamp from Lampsy Health will cost of 274.90 euros and comes with an additional monthly subscription.",
+              "source_content_hash": "6b938ba3e69b6fa1",
+              "quote_hash": "851b956f879a47cdfd6bac435ae3c62d260b9679ce4083608b7f36265628d941"
+            }
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "speaker": "Vicente Mayer Garção",
+          "quote": "This project began with a request from a medical team at Hospital de Santa Maria: to find out what happens to these patients at night without forcing them to sleep hooked up to a machine.",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "quote": "This project began with a request from a medical team at Hospital de Santa Maria: to find out what happens to these patients at night without forcing them to sleep hooked up to a machine.",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote_hash": "84ee0467202d32b640d3dd17fc8ecd21f2f675f3510ca0f31cc0371b5797d24d"
+            }
+          ]
+        },
+        {
+          "speaker": "Vicente Mayer Garção",
+          "quote": "Half of the people on our waiting list are in the UK. Demand came before we did.",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-6ce6f1d74f4f3638",
+              "quote": "Half of the people on our waiting list are in the UK. Demand came before we did.",
+              "source_content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+              "quote_hash": "26c25785a8731f1bb770fef176d169e330fdfb4e5ee0e044a902b65c43e72d0b"
+            }
+          ]
+        }
+      ],
+      "analysis": {
+        "investment_rationale": [],
+        "capital_judgment": "本轮资本押注的核心变量是：无接触床头灯形态能否在真实家庭场景中稳定替代夜间癫痫监测，并把已验证的医院数据转化为欧洲与英国商业化放量。当前可验证信号包括：设备已获欧盟医疗器械认证，在里斯本Santa Maria与Egas Moniz医院癫痫监测单元完成超过2,200小时视频研究并发表于IEEE Access，报告强直-阵挛发作相关动作检测准确率高于97%、误报比现有方案少18倍，另有超过9,200小时医院数据测试；公司称等候名单超过7,500人、覆盖20个国家。但来源未披露本轮估值、累计融资额及收入，等候名单不等于付费转化，商业化仍待2027年第一季度启动后验证。",
+        "validated_signals": [
+          "设备已获得欧盟医疗器械认证",
+          "在里斯本Santa Maria与Egas Moniz医院癫痫监测单元完成研究，覆盖超过2,200小时视频并发表于IEEE Access",
+          "研究报告强直-阵挛发作相关动作检测准确率高于97%，误报比现有方案少18倍",
+          "技术已在超过9,200小时医院数据上测试",
+          "公司称等候名单超过7,500人、覆盖20个国家"
+        ],
+        "risks": [
+          "来源未披露本轮估值与累计融资额，资本判断缺少定价锚点",
+          "等候名单超过7,500人只是公司口径的需求信号，尚未证明付费转化与留存",
+          "商业化计划定于2027年第一季度在欧洲与英国启动，收入与渠道表现仍待验证",
+          "美国市场需等待FDA认证，跨境扩张存在监管不确定性",
+          "产品依赖订阅模式，订阅续费与硬件+订阅的单位经济性未披露"
+        ],
+        "related_direction_id": "",
+        "taxonomy_version": "TAG-V4.1",
+        "product_form_id": "ai_device",
+        "market_category_id": "industry_applications",
+        "market_subcategory_id": "healthcare_life_sciences",
+        "market_application_id": "",
+        "use_case_ids": [
+          "research_discovery"
+        ],
+        "industry_ids": [
+          "healthcare_life_sciences"
+        ],
+        "target_user_ids": [
+          "consumer",
+          "researcher"
+        ],
+        "sector": "家庭无接触癫痫发作监测AI医疗设备",
+        "investment_thesis": {
+          "statement": "本轮资本押注的核心变量是：无接触床头灯形态能否在真实家庭场景中稳定替代夜间癫痫监测，并把已验证的医院数据转化为欧洲与英国商业化放量。当前可验证信号包括：设备已获欧盟医疗器械认证，在里斯本Santa Maria与Egas Moniz医院癫痫监测单元完成超过2,200小时视频研究并发表于IEEE Access，报告强直-阵挛发作相关动作检测准确率高于97%、误报比现有方案少18倍，另有超过9,200小时医院数据测试；公司称等候名单超过7,500人、覆盖20个国家。但来源未披露本轮估值、累计融资额及收入，等候名单不等于付费转化，商业化仍待2027年第一季度启动后验证。",
+          "evidence_signals": [
+            "设备已获得欧盟医疗器械认证",
+            "在里斯本Santa Maria与Egas Moniz医院癫痫监测单元完成研究，覆盖超过2,200小时视频并发表于IEEE Access",
+            "研究报告强直-阵挛发作相关动作检测准确率高于97%，误报比现有方案少18倍",
+            "技术已在超过9,200小时医院数据上测试",
+            "公司称等候名单超过7,500人、覆盖20个国家"
+          ],
+          "risks": [
+            "来源未披露本轮估值与累计融资额，资本判断缺少定价锚点",
+            "等候名单超过7,500人只是公司口径的需求信号，尚未证明付费转化与留存",
+            "商业化计划定于2027年第一季度在欧洲与英国启动，收入与渠道表现仍待验证",
+            "美国市场需等待FDA认证，跨境扩张存在监管不确定性",
+            "产品依赖订阅模式，订阅续费与硬件+订阅的单位经济性未披露"
+          ],
+          "institutional_rationale_status": "not_disclosed"
+        }
+      },
+      "entity_links": [
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "Lampsy智能床头灯",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "Lampsy App订阅服务",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "founded_by",
+          "target_kind": "person",
+          "research_name": "Vicente Mayer Garção",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "founded_by",
+          "target_kind": "person",
+          "research_name": "Leonor Pereira",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "founded_by",
+          "target_kind": "person",
+          "research_name": "Joana Pinto",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Fundação Ageas",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Portugal Ventures",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Angels Way",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Phira Ventures",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "European Innovation Council",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Edward Tomordy",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Izi Mizrahi",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "João Miguel Maia",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Susana de Sousa",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Ellie Asgari",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Peter Kirkham",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Toy Ogunkua",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Jona Stark",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Gesa Reuter",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "public_customer_case",
+          "target_kind": "organization",
+          "research_name": "里斯本都市区公立医院癫痫监测团队",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        }
+      ],
+      "funding_history": [
+        {
+          "event_id": "EV-2c89595cdcd407a4",
+          "date": "2026-11-27",
+          "title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+          "amount": "€1.1 million",
+          "source_refs": [
+            "SA-3b36d8bff657e23e"
+          ]
+        }
+      ],
+      "research_sources": [
+        {
+          "source_id": "FISRC-6ce6f1d74f4f3638",
+          "source_url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
+          "title": "里斯本Lampsy Health为其睡眠中检测癫痫发作的AI床头灯融资110万欧元",
+          "publisher": "www.eu-startups.com",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2026-11-29T00:18:21.024Z",
+          "content_hash": "3be028a60712058e40438c75c7b794d0bb16c3a7d0893ed51fa51496edaa5b11",
+          "source_artifact_id": "SA-3b36d8bff657e23e",
+          "raw_id": "RAW-286f78ad873d213b"
+        },
+        {
+          "source_id": "FISRC-8deb58901d762054",
+          "source_url": "https://www.caplight.com/company/lampsyhealth",
+          "title": "Lampsy Health Company Research | Caplight",
+          "publisher": "caplight.com",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-11-29T00:40:36.524Z",
+          "content_hash": "04e9caedb92f334f",
+          "source_artifact_id": null,
+          "raw_id": null
+        },
+        {
+          "source_id": "FISRC-eb501f8fc03e39b5",
+          "source_url": "https://www.portugalbusinessesnews.com/post/lampsy-health-raises-1-1-million-euros-in-a-funding-round?srsltid=AY6E963IVTAJJSXlQVdGeewQ1fax6KFlGog7WcqSSnij_ptwgGuZDHbe",
+          "title": "Lampsy Health raises 1.1 million euros in a funding round",
+          "publisher": "portugalbusinessesnews.com",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-11-29T00:40:38.230Z",
+          "content_hash": "6b938ba3e69b6fa1",
+          "source_artifact_id": null,
+          "raw_id": null
+        },
+        {
+          "source_id": "FISRC-300d66172048bba7",
+          "source_url": "https://www.lampsyhealth.com/terms",
+          "title": "Terms of Service | Lampsy Health",
+          "publisher": "lampsyhealth.com",
+          "source_class": "official_candidate",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-11-29T00:40:42.407Z",
+          "content_hash": "507cba37cbfc6b3b",
+          "source_artifact_id": null,
+          "raw_id": null
+        }
+      ],
+      "model_provenance": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "attempts": 1,
+        "prompt_version": "FUNDING-INSIGHT-DEEPSEEK-V1.8",
+        "generated_at": "2026-11-29T00:40:56.849Z"
+      },
+      "auto_publish_gate": {
+        "passed": true,
+        "problems": [],
+        "gate_version": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1"
+      },
+      "publication_status": "auto_published",
+      "published_at": "2026-11-29T00:40:56.849Z",
+      "customer_research": {
+        "status": "verified_customers_found",
+        "verified_customer_count": 1,
+        "searched_source_count": 4
+      },
+      "entity_link_coverage": {
+        "products": {
+          "linked": 0,
+          "total": 2,
+          "unresolved_names": [
+            "Lampsy App订阅服务",
+            "Lampsy智能床头灯"
+          ]
+        },
+        "founders": {
+          "linked": 0,
+          "total": 3,
+          "unresolved_names": [
+            "Joana Pinto",
+            "Leonor Pereira",
+            "Vicente Mayer Garção"
+          ]
+        }
+      },
+      "source_event_ids": [
+        "EV-2c89595cdcd407a4"
+      ],
+      "aggregation": {
+        "key": "EN-77b56c7a347f6e58|undisclosed",
+        "event_count": 1,
+        "strategy": "company_and_normalized_round"
+      }
+    },
+    {
+      "schema_version": "FUNDING-INSIGHT-V1.3",
+      "funding_insight_id": "FI-59fa6d556774049c",
+      "triggered_by_event_id": "EV-94825d8b7db2923b",
+      "as_of_date": "2026-11-29",
+      "company": {
+        "entity_id": "EN-00e3207c01dc55be",
+        "name": "Korben",
+        "full_name": "Korben",
+        "website": "korbenforpeople.com",
+        "summary": "总部位于巴黎的机器人软件与AI平台发行商，开发用AI自主运营机器人车队的控制软件，服务企业与公共部门客户，平台由OVH Cloud在法国托管。",
+        "headquarters": "巴黎，法国",
+        "founders": [
+          {
+            "name": "Lucas Goumarre",
+            "role": "联合创始人",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-5280cc31e2b44f0f",
+                "quote": "Co-founded by Goumarre in 2015, Korben develops control software designed to operate fleets of robots autonomously using AI.",
+                "source_content_hash": "a430d78243aa18037adccb2d3adf3e2bd643044e37771642c5957011711b3e79",
+                "quote_hash": "7e1ee2bdcb9620a433669478a4c154fce5720ad96c358d7181a4cd0ce2206300"
+              }
+            ],
+            "entity_id": null
+          }
+        ],
+        "team_size": {
+          "value": "",
+          "observed_at": "",
+          "evidence_refs": []
+        },
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-5280cc31e2b44f0f",
+            "quote": "Korben, a Paris-based robotics software and AI platform publisher for service robots",
+            "source_content_hash": "a430d78243aa18037adccb2d3adf3e2bd643044e37771642c5957011711b3e79",
+            "quote_hash": "2d72430176ac60f9883253f49c5f348718f748864999838f159bd28a34f2a591"
+          },
+          {
+            "source_id": "FISRC-e16308d2f9fc7ddf",
+            "quote": "Korben develops control software designed to operate fleets of robots autonomously using AI.",
+            "source_content_hash": "159a16efbf25db5d",
+            "quote_hash": "b6ea639af9bc88aef98c6e258cf76815b5f160034ccf271a3a064d471627b36f"
+          }
+        ],
+        "application_entity_id": "EN-00e3207c01dc55be",
+        "canonical_entity_consistent": false
+      },
+      "financing": {
+        "round": "种子轮",
+        "amount": "€10.2 million",
+        "total_raised": "",
+        "announced_at": "2026-11-27",
+        "investor_disclosure_status": "disclosed",
+        "investors": [
+          {
+            "name": "Tiresias Angels",
+            "role": "本轮领投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-e16308d2f9fc7ddf",
+                "quote": "Tiresias Angels led Paris-based Korben’s €10.2 million Seed round at a €36.2 million valuation, with BPIFrance adding €2 million and two private banks also participating.",
+                "source_content_hash": "159a16efbf25db5d",
+                "quote_hash": "a91f2535729023392ec65ba72b935c87bd68ae195859034da99e7b7c10144d0a"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "BPIFrance",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-5280cc31e2b44f0f",
+                "quote": "The round brings together Tiresias Angels, BPIFrance and two private banks.",
+                "source_content_hash": "a430d78243aa18037adccb2d3adf3e2bd643044e37771642c5957011711b3e79",
+                "quote_hash": "63047903030e079ca269e0205683ac00f0fc3426a0081eb1609c429ea6f2c70c"
+              }
+            ],
+            "entity_id": null
+          }
+        ],
+        "other_round_investors": [],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-5280cc31e2b44f0f",
+            "quote": "Profitable French startup Korben raises €10.2 million to give Europe control over its robots’ brains",
+            "source_content_hash": "a430d78243aa18037adccb2d3adf3e2bd643044e37771642c5957011711b3e79",
+            "quote_hash": "400ea9316b193388cf7a7d7eb4b4a2f94357e92796f35a9686a9d5bafd275c95"
+          },
+          {
+            "source_id": "FISRC-5280cc31e2b44f0f",
+            "quote": "Korben, a Paris-based robotics software and AI platform publisher for service robots, has raised €10.2 million in Seed funding at a €36.2 million valuation.",
+            "source_content_hash": "a430d78243aa18037adccb2d3adf3e2bd643044e37771642c5957011711b3e79",
+            "quote_hash": "ec9eb2f3e43b02898999bf7c597d741cb3620b0c9fe487624173ea4f6f8b00c2"
+          },
+          {
+            "source_id": "FISRC-e16308d2f9fc7ddf",
+            "quote": "€10.2 million Seed round at a €36.2 million valuation.",
+            "source_content_hash": "159a16efbf25db5d",
+            "quote_hash": "b42693e075a1d55570611d6a400ee9e16a6188ac9e2ecd53b861848e7fb687da"
+          }
+        ],
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "€10.2 million",
+        "amount_normalized": {
+          "currency": "EUR",
+          "value": 10200000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1020 万欧元"
+        },
+        "total_raised_original": "",
+        "total_raised_normalized": {
+          "currency": "",
+          "value": null,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "undisclosed",
+          "display_zh": ""
+        },
+        "risk_markers": [],
+        "disclosures": [
+          {
+            "event_id": "EV-94825d8b7db2923b",
+            "round_original": "种子轮",
+            "amount": "€10.2 million",
+            "announced_at": "2026-11-27",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-5280cc31e2b44f0f",
+                "quote": "Profitable French startup Korben raises €10.2 million to give Europe control over its robots’ brains",
+                "source_content_hash": "a430d78243aa18037adccb2d3adf3e2bd643044e37771642c5957011711b3e79",
+                "quote_hash": "400ea9316b193388cf7a7d7eb4b4a2f94357e92796f35a9686a9d5bafd275c95"
+              },
+              {
+                "source_id": "FISRC-5280cc31e2b44f0f",
+                "quote": "Korben, a Paris-based robotics software and AI platform publisher for service robots, has raised €10.2 million in Seed funding at a €36.2 million valuation.",
+                "source_content_hash": "a430d78243aa18037adccb2d3adf3e2bd643044e37771642c5957011711b3e79",
+                "quote_hash": "ec9eb2f3e43b02898999bf7c597d741cb3620b0c9fe487624173ea4f6f8b00c2"
+              },
+              {
+                "source_id": "FISRC-e16308d2f9fc7ddf",
+                "quote": "€10.2 million Seed round at a €36.2 million valuation.",
+                "source_content_hash": "159a16efbf25db5d",
+                "quote_hash": "b42693e075a1d55570611d6a400ee9e16a6188ac9e2ecd53b861848e7fb687da"
+              }
+            ]
+          }
+        ],
+        "disclosure_status": "disclosed"
+      },
+      "products": [
+        {
+          "name": "机器人车队AI控制软件",
+          "description": "用AI自主运营机器人车队的控制软件，使机器人协同工作、承担重复性任务而非替代员工，数据保留在法国。",
+          "target_customers": "企业与公共部门客户",
+          "features": [
+            "AI自主运营机器人车队",
+            "多机器人协同",
+            "数据保留在法国"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-5280cc31e2b44f0f",
+              "quote": "Korben develops control software designed to operate fleets of robots autonomously using AI.",
+              "source_content_hash": "a430d78243aa18037adccb2d3adf3e2bd643044e37771642c5957011711b3e79",
+              "quote_hash": "b6ea639af9bc88aef98c6e258cf76815b5f160034ccf271a3a064d471627b36f"
+            }
+          ],
+          "entity_id": null
+        },
+        {
+          "name": "清洁机器人系列",
+          "description": "清洁类机器人型号，包括Cleaning 55、Omnie、Mira、Cleaning Phantas与Cleaning Beetle。",
+          "target_customers": "企业与公共部门客户",
+          "features": [
+            "清洁作业"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-5280cc31e2b44f0f",
+              "quote": "Its cleaning robots include Cleaning 55, Omnie, Mira, Cleaning Phantas and Cleaning Beetle.",
+              "source_content_hash": "a430d78243aa18037adccb2d3adf3e2bd643044e37771642c5957011711b3e79",
+              "quote_hash": "72a2b31efa7121948c629d835c4cc04c0544ce312f6cfe7f08249d64f91e71b9"
+            }
+          ],
+          "entity_id": null
+        },
+        {
+          "name": "接待机器人系列",
+          "description": "接待类机器人型号，包括Welcome Nova、Welcome Mini与Welcome Plus。",
+          "target_customers": "企业与公共部门客户",
+          "features": [
+            "接待服务"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-5280cc31e2b44f0f",
+              "quote": "For reception, the company offers Welcome Nova, Welcome Mini, and Welcome Plus",
+              "source_content_hash": "a430d78243aa18037adccb2d3adf3e2bd643044e37771642c5957011711b3e79",
+              "quote_hash": "9822a5809560aa3136523dc13b0242cb13f18bf1ca9b613028c57aca1d189e9a"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "customers": [],
+      "comparisons": [],
+      "metrics": [
+        {
+          "label": "本轮融资金额",
+          "value": "€10.2 million",
+          "observed_at": "2026-11-27",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-5280cc31e2b44f0f",
+              "quote": "has raised €10.2 million in Seed funding",
+              "source_content_hash": "a430d78243aa18037adccb2d3adf3e2bd643044e37771642c5957011711b3e79",
+              "quote_hash": "50b614a73db8a76a012e329765b9c86e1cf3ed9c99de1de7e8196f94ec6f65bc"
+            }
+          ]
+        },
+        {
+          "label": "本轮估值",
+          "value": "€36.2 million",
+          "observed_at": "2026-11-27",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-5280cc31e2b44f0f",
+              "quote": "at a €36.2 million valuation",
+              "source_content_hash": "a430d78243aa18037adccb2d3adf3e2bd643044e37771642c5957011711b3e79",
+              "quote_hash": "c23370f2fad60d532cfaf95a34c7d4b860fe97499243e34219ccd5ad5e077469"
+            }
+          ]
+        },
+        {
+          "label": "BPIFrance本轮出资",
+          "value": "€2 million",
+          "observed_at": "2026-11-27",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-5280cc31e2b44f0f",
+              "quote": "BPIFrance contributed €2 million",
+              "source_content_hash": "a430d78243aa18037adccb2d3adf3e2bd643044e37771642c5957011711b3e79",
+              "quote_hash": "507714d2c28da4933d5aa3c8d6ff19d76732480a0e531c2c16f5b9e672baf1b1"
+            }
+          ]
+        },
+        {
+          "label": "过去八个月EBITDA",
+          "value": "€500k",
+          "observed_at": "2026-11-27",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-5280cc31e2b44f0f",
+              "quote": "generated €500k in EBITDA over its last eight months of activity",
+              "source_content_hash": "a430d78243aa18037adccb2d3adf3e2bd643044e37771642c5957011711b3e79",
+              "quote_hash": "0ab8c764c2af307b4212fdcd84df96cd95c20e9140503049190ea323d72d72f2"
+            }
+          ]
+        },
+        {
+          "label": "计划招聘人数",
+          "value": "70",
+          "observed_at": "2026-11-27",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-5280cc31e2b44f0f",
+              "quote": "The company plans to hire 70 people",
+              "source_content_hash": "a430d78243aa18037adccb2d3adf3e2bd643044e37771642c5957011711b3e79",
+              "quote_hash": "3ded2caaca152bdebec1f7d043e2db0be239864e7b35db8af0ca1223ae759071"
+            }
+          ]
+        },
+        {
+          "label": "Sowefund追加募资额度",
+          "value": "€500k",
+          "observed_at": "2026-11-27",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-5280cc31e2b44f0f",
+              "quote": "Korben announced plans to open an additional €500k allocation on the co-investment platform Sowefund",
+              "source_content_hash": "a430d78243aa18037adccb2d3adf3e2bd643044e37771642c5957011711b3e79",
+              "quote_hash": "fc4848682d561425a92bc7991c5ce80aa5408132e476565785fab21327dd58dc"
+            }
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "speaker": "Lucas Goumarre",
+          "quote": "We must respond to the boom in the global robotics market by asserting our technological sovereignty with software developed and hosted in France. After artificial intelligence, robotics is the next technology set to become part of our daily lives. It is essential that Europe controls its brain",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-5280cc31e2b44f0f",
+              "quote": "We must respond to the boom in the global robotics market by asserting our technological sovereignty with software developed and hosted in France.",
+              "source_content_hash": "a430d78243aa18037adccb2d3adf3e2bd643044e37771642c5957011711b3e79",
+              "quote_hash": "ded5c6db6089b091f295869ee1c33766cabad86d3153a6cc247aa087dc3ee3f2"
+            }
+          ]
+        },
+        {
+          "speaker": "Thierry Andrieux",
+          "quote": "Lucas Goumarre’s vision and his team’s ability to execute convinced us to invest in Korben For People. At Tiresias Angels, we believe in robotics that combines economic performance and social progress, allowing teams to spend more time on human relationships",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-5280cc31e2b44f0f",
+              "quote": "Lucas Goumarre’s vision and his team’s ability to execute convinced us to invest in Korben For People.",
+              "source_content_hash": "a430d78243aa18037adccb2d3adf3e2bd643044e37771642c5957011711b3e79",
+              "quote_hash": "1a6438cb157af44f8809ea28b4d7590071ddaac3b84c39e440ffce9b052619dd"
+            }
+          ]
+        }
+      ],
+      "analysis": {
+        "investment_rationale": [],
+        "capital_judgment": "资本押注的核心变量是Korben能否以法国开发与托管的机器人车队控制软件，成为欧洲在服务机器人软件层的本地替代方案，并借新AI模块实现机器人持续自动重编程与车队协同。当前€36.2 million估值所依赖的已验证信号包括：公司自称已“稳健盈利”、过去八个月产生€500k EBITDA，以及本轮€10.2 million种子融资由Tiresias Angels领投、BPIFrance出资€2 million。证据边界在于：盈利与EBITDA均为公司自述，未经独立审计披露；新AI模块仍属计划；欧洲市场扩张与70人招聘尚未发生。",
+        "validated_signals": [
+          "公司披露已“稳健盈利”，过去八个月EBITDA为€500k",
+          "完成€10.2 million种子轮融资，估值€36.2 million",
+          "BPIFrance在本轮出资€2 million",
+          "平台由OVH Cloud在法国托管",
+          "产品覆盖清洁、配送、接待及专业型号机器人"
+        ],
+        "risks": [
+          "盈利与€500k EBITDA为公司自述，缺少独立审计或财务披露",
+          "可持续自动重编程机器人的AI模块仍属计划，尚未验证落地效果",
+          "欧洲市场扩张与70人招聘为计划，执行与成本存在不确定性",
+          "来源未披露两家私人银行身份、投资份额、融资工具与交割条件",
+          "全球机器人市场由中美厂商主导，欧洲本地替代定位面临竞争压力"
+        ],
+        "related_direction_id": "",
+        "taxonomy_version": "TAG-V4.1",
+        "product_form_id": "ai_infrastructure_software",
+        "market_category_id": "infrastructure_compute",
+        "market_subcategory_id": "development_deployment",
+        "market_application_id": "ai_development_orchestration",
+        "use_case_ids": [
+          "physical_automation"
+        ],
+        "industry_ids": [],
+        "target_user_ids": [
+          "business_user",
+          "public_sector_user"
+        ],
+        "sector": "服务机器人车队AI控制软件",
+        "investment_thesis": {
+          "statement": "资本押注的核心变量是Korben能否以法国开发与托管的机器人车队控制软件，成为欧洲在服务机器人软件层的本地替代方案，并借新AI模块实现机器人持续自动重编程与车队协同。当前€36.2 million估值所依赖的已验证信号包括：公司自称已“稳健盈利”、过去八个月产生€500k EBITDA，以及本轮€10.2 million种子融资由Tiresias Angels领投、BPIFrance出资€2 million。证据边界在于：盈利与EBITDA均为公司自述，未经独立审计披露；新AI模块仍属计划；欧洲市场扩张与70人招聘尚未发生。",
+          "evidence_signals": [
+            "公司披露已“稳健盈利”，过去八个月EBITDA为€500k",
+            "完成€10.2 million种子轮融资，估值€36.2 million",
+            "BPIFrance在本轮出资€2 million",
+            "平台由OVH Cloud在法国托管",
+            "产品覆盖清洁、配送、接待及专业型号机器人"
+          ],
+          "risks": [
+            "盈利与€500k EBITDA为公司自述，缺少独立审计或财务披露",
+            "可持续自动重编程机器人的AI模块仍属计划，尚未验证落地效果",
+            "欧洲市场扩张与70人招聘为计划，执行与成本存在不确定性",
+            "来源未披露两家私人银行身份、投资份额、融资工具与交割条件",
+            "全球机器人市场由中美厂商主导，欧洲本地替代定位面临竞争压力"
+          ],
+          "institutional_rationale_status": "not_disclosed"
+        }
+      },
+      "entity_links": [
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "机器人车队AI控制软件",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "清洁机器人系列",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "接待机器人系列",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "founded_by",
+          "target_kind": "person",
+          "research_name": "Lucas Goumarre",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Tiresias Angels",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "BPIFrance",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        }
+      ],
+      "funding_history": [
+        {
+          "event_id": "EV-94825d8b7db2923b",
+          "date": "2026-11-27",
+          "title": "法国盈利初创公司Korben融资1020万欧元，让欧洲掌控其机器人的大脑",
+          "amount": "€10.2 million",
+          "source_refs": [
+            "SA-ad94a7b06d490ca1"
+          ]
+        }
+      ],
+      "research_sources": [
+        {
+          "source_id": "FISRC-5280cc31e2b44f0f",
+          "source_url": "https://www.eu-startups.com/2026/11/profitable-french-startup-korben-raises-e10-2-million-to-give-europe-control-over-its-robots-brains/",
+          "title": "法国盈利初创公司Korben融资1020万欧元，让欧洲掌控其机器人的大脑",
+          "publisher": "www.eu-startups.com",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2026-11-29T00:18:21.063Z",
+          "content_hash": "a430d78243aa18037adccb2d3adf3e2bd643044e37771642c5957011711b3e79",
+          "source_artifact_id": "SA-ad94a7b06d490ca1",
+          "raw_id": "RAW-134bbced882e65cd"
+        },
+        {
+          "source_id": "FISRC-e16308d2f9fc7ddf",
+          "source_url": "https://dealannouncements.com/articles/korben-raises-10-2-million-seed-at-36-2-million-valuation",
+          "title": "Korben raises €10.2 million Seed at €36.2 million valuation",
+          "publisher": "dealannouncements.com",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-11-29T00:40:16.343Z",
+          "content_hash": "159a16efbf25db5d",
+          "source_artifact_id": null,
+          "raw_id": null
+        }
+      ],
+      "model_provenance": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "attempts": 1,
+        "prompt_version": "FUNDING-INSIGHT-DEEPSEEK-V1.8",
+        "generated_at": "2026-11-29T00:40:36.810Z"
+      },
+      "auto_publish_gate": {
+        "passed": true,
+        "problems": [],
+        "gate_version": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1"
+      },
+      "publication_status": "auto_published",
+      "published_at": "2026-11-29T00:40:36.810Z",
+      "customer_research": {
+        "status": "no_verified_customer_found",
+        "verified_customer_count": 0,
+        "searched_source_count": 2
+      },
+      "entity_link_coverage": {
+        "products": {
+          "linked": 0,
+          "total": 3,
+          "unresolved_names": [
+            "接待机器人系列",
+            "机器人车队AI控制软件",
+            "清洁机器人系列"
+          ]
+        },
+        "founders": {
+          "linked": 0,
+          "total": 1,
+          "unresolved_names": [
+            "Lucas Goumarre"
+          ]
+        }
+      },
+      "source_event_ids": [
+        "EV-94825d8b7db2923b"
+      ],
+      "aggregation": {
+        "key": "EN-00e3207c01dc55be|seed",
+        "event_count": 1,
+        "strategy": "company_and_normalized_round"
+      }
+    },
+    {
+      "schema_version": "FUNDING-INSIGHT-V1.3",
+      "funding_insight_id": "FI-b2e71bd151e447a7",
+      "triggered_by_event_id": "EV-9aab78838e078669",
+      "as_of_date": "2026-11-29",
+      "company": {
+        "entity_id": "EN-e365f8479590fca3",
+        "name": "SPCTR",
+        "full_name": "SPCTR",
+        "website": "spctr.tech",
+        "summary": "荷兰医疗科技初创公司，开发结合光学成像与AI的术中肿瘤边缘评估系统SPCTRone，帮助外科医生在癌症手术过程中判断切除组织边缘是否残留肿瘤细胞。",
+        "headquarters": "荷兰乌得勒支和格罗宁根",
+        "founders": [
+          {
+            "name": "Wido Heeman",
+            "role": "首席执行官兼联合创始人",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-0863eff8cb9fd60d",
+                "quote": "Wido Heeman, CEO and co-founder of SPCTR",
+                "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+                "quote_hash": "5176516a12f5a3a43033935d814ef58533850df901667e378c5b265ae1f2982d"
+              },
+              {
+                "source_id": "FISRC-eef9d8b62347c087",
+                "quote": "founded in 2025 by CEO and co-founder Wido Heeman and Rowan Timmermans",
+                "source_content_hash": "67678dbf8586aabc",
+                "quote_hash": "f9d8b6789e500be8b4c268cf6ee91c4b1a4e792a9cc9a0134e490a75b99bfeab"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Rowan Timmermans",
+            "role": "联合创始人",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-0863eff8cb9fd60d",
+                "quote": "founded in 2025 by Wido Heeman and Rowan Timmermans",
+                "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+                "quote_hash": "27bcefcc949cc627f9c4a079aed52c672281c0b50b4bbc537a4d438de50fa581"
+              },
+              {
+                "source_id": "FISRC-eef9d8b62347c087",
+                "quote": "founded in 2025 by CEO and co-founder Wido Heeman and Rowan Timmermans",
+                "source_content_hash": "67678dbf8586aabc",
+                "quote_hash": "f9d8b6789e500be8b4c268cf6ee91c4b1a4e792a9cc9a0134e490a75b99bfeab"
+              }
+            ],
+            "entity_id": null
+          }
+        ],
+        "team_size": {
+          "value": "",
+          "observed_at": "",
+          "evidence_refs": []
+        },
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-0863eff8cb9fd60d",
+            "quote": "SPCTR, a Dutch MedTech startup developing AI-driven optical technology that enables surgeons to assess the margins of removed tissue during cancer surgery",
+            "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+            "quote_hash": "96337b8d0d710e9fb3daf53ee26c33c15565fab3fe96fe7a9e3cb4a2c5f840be"
+          }
+        ],
+        "application_entity_id": "EN-e365f8479590fca3",
+        "canonical_entity_consistent": false
+      },
+      "financing": {
+        "round": "轮次未披露",
+        "amount": "€2.8 million",
+        "total_raised": "",
+        "announced_at": "2026-11-27",
+        "investor_disclosure_status": "disclosed",
+        "investors": [
+          {
+            "name": "VGZ Voorop in Zorg fund",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-0863eff8cb9fd60d",
+                "quote": "The funding comes from the VGZ Voorop in Zorg fund, Future Tech Ventures, the Investment and Development Agency for the Northern Netherlands (NV NOM), a group of business angels, and the European Just Transition Fund (JTF).",
+                "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+                "quote_hash": "ca8b09af8ff5aebd8c4dc65c28d1701ee1135e549d13b7dfcd0a4aef72392442"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Future Tech Ventures",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-0863eff8cb9fd60d",
+                "quote": "The funding comes from the VGZ Voorop in Zorg fund, Future Tech Ventures, the Investment and Development Agency for the Northern Netherlands (NV NOM), a group of business angels, and the European Just Transition Fund (JTF).",
+                "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+                "quote_hash": "ca8b09af8ff5aebd8c4dc65c28d1701ee1135e549d13b7dfcd0a4aef72392442"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Investment and Development Agency for the Northern Netherlands (NV NOM)",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-0863eff8cb9fd60d",
+                "quote": "The funding comes from the VGZ Voorop in Zorg fund, Future Tech Ventures, the Investment and Development Agency for the Northern Netherlands (NV NOM), a group of business angels, and the European Just Transition Fund (JTF).",
+                "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+                "quote_hash": "ca8b09af8ff5aebd8c4dc65c28d1701ee1135e549d13b7dfcd0a4aef72392442"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "European Just Transition Fund (JTF)",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-0863eff8cb9fd60d",
+                "quote": "The funding comes from the VGZ Voorop in Zorg fund, Future Tech Ventures, the Investment and Development Agency for the Northern Netherlands (NV NOM), a group of business angels, and the European Just Transition Fund (JTF).",
+                "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+                "quote_hash": "ca8b09af8ff5aebd8c4dc65c28d1701ee1135e549d13b7dfcd0a4aef72392442"
+              }
+            ],
+            "entity_id": null
+          }
+        ],
+        "other_round_investors": [],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-0863eff8cb9fd60d",
+            "quote": "Dutch startup SPCTR raises €2.8 million to bring real-time tumour margin assessment to cancer surgery",
+            "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+            "quote_hash": "1ac0dabebaf2053a495155b0595786f76a570ce2cc0d137617b165931a6e4093"
+          },
+          {
+            "source_id": "FISRC-0863eff8cb9fd60d",
+            "quote": "has secured €2.8 million in funding",
+            "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+            "quote_hash": "31b511dee0661cc844fd9cf794b4b1eae2026550e9094253d244a6113538697a"
+          },
+          {
+            "source_id": "FISRC-eef9d8b62347c087",
+            "quote": "The announcement does not identify a lead investor or disclose whether the money is cash or another instrument, a valuation, ownership stakes, a closing date or advisers.",
+            "source_content_hash": "67678dbf8586aabc",
+            "quote_hash": "a7163c729effc9781fd22d07ac418a4bfe68578c8e80bee034a4a49cac3828d9"
+          }
+        ],
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "€2.8 million",
+        "amount_normalized": {
+          "currency": "EUR",
+          "value": 2800000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "280 万欧元"
+        },
+        "total_raised_original": "",
+        "total_raised_normalized": {
+          "currency": "",
+          "value": null,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "undisclosed",
+          "display_zh": ""
+        },
+        "risk_markers": [],
+        "disclosures": [
+          {
+            "event_id": "EV-9aab78838e078669",
+            "round_original": "轮次未披露",
+            "amount": "€2.8 million",
+            "announced_at": "2026-11-27",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-0863eff8cb9fd60d",
+                "quote": "Dutch startup SPCTR raises €2.8 million to bring real-time tumour margin assessment to cancer surgery",
+                "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+                "quote_hash": "1ac0dabebaf2053a495155b0595786f76a570ce2cc0d137617b165931a6e4093"
+              },
+              {
+                "source_id": "FISRC-0863eff8cb9fd60d",
+                "quote": "has secured €2.8 million in funding",
+                "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+                "quote_hash": "31b511dee0661cc844fd9cf794b4b1eae2026550e9094253d244a6113538697a"
+              },
+              {
+                "source_id": "FISRC-eef9d8b62347c087",
+                "quote": "The announcement does not identify a lead investor or disclose whether the money is cash or another instrument, a valuation, ownership stakes, a closing date or advisers.",
+                "source_content_hash": "67678dbf8586aabc",
+                "quote_hash": "a7163c729effc9781fd22d07ac418a4bfe68578c8e80bee034a4a49cac3828d9"
+              }
+            ]
+          }
+        ],
+        "disclosure_status": "partially_disclosed"
+      },
+      "products": [
+        {
+          "name": "SPCTRone",
+          "description": "结合光学成像与AI的术中肿瘤边缘评估系统，旨在让外科医生在手术过程中判断切除组织边缘是否残留肿瘤细胞。",
+          "target_customers": "癌症手术外科医生及医院",
+          "features": [
+            "光学成像与AI结合",
+            "术中实时评估肿瘤边缘",
+            "初期聚焦乳腺癌，计划扩展至其他癌症类型"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-0863eff8cb9fd60d",
+              "quote": "its SPCTRone combines optical imaging with AI and is designed to give surgeons that insight during the operation itself",
+              "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+              "quote_hash": "983b03b7d957189fc90f7605c15f6dec8b313e45af90d7794a1bc4af15b1d8f9"
+            },
+            {
+              "source_id": "FISRC-bf7600b8bf51d014",
+              "quote": "The startup's SPCTRone provides this insight during the operation, combining optical imaging and AI.",
+              "source_content_hash": "96b88b5a355175c2",
+              "quote_hash": "d51c034cc193941a33752d33bdcc0940375efb784775f6d6f6a136c4be315357"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "customers": [],
+      "comparisons": [],
+      "metrics": [
+        {
+          "label": "本轮融资金额",
+          "value": "€2.8 million",
+          "observed_at": "2026-11-27",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-0863eff8cb9fd60d",
+              "quote": "has secured €2.8 million in funding",
+              "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+              "quote_hash": "31b511dee0661cc844fd9cf794b4b1eae2026550e9094253d244a6113538697a"
+            }
+          ]
+        },
+        {
+          "label": "首项研究入组患者数",
+          "value": "超过200名患者",
+          "observed_at": "2026-11-27",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-0863eff8cb9fd60d",
+              "quote": "SPCTRone has been evaluated in a first study of more than 200 patients at UMC Utrecht and the Academic Breast Centre Groningen",
+              "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+              "quote_hash": "cd498ed27eefa83d5720c378504349f2b8365c9f099d5f5bacd0b51d94ef050f"
+            }
+          ]
+        },
+        {
+          "label": "荷兰保乳手术切缘发现肿瘤细胞比例",
+          "value": "10.8%",
+          "observed_at": "2026-11-27",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-0863eff8cb9fd60d",
+              "quote": "In 10.8% of breast-conserving surgeries in the Netherlands, tumour cells are found at the surgical margin",
+              "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+              "quote_hash": "d0f3e91e84d05002b1c63e43d5d05230eb80ac1b5eb4aac2a7a70122e4101a66"
+            }
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "speaker": "Wido Heeman",
+          "quote": "Surgeons have to judge during the operation whether they have removed enough tissue, and only find out days later whether they were right. With SPCTRone, we want to bring that answer into the operating room. This funding enables us to evaluate the technology in multiple hospitals and to further expand our team.",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-0863eff8cb9fd60d",
+              "quote": "Surgeons have to judge during the operation whether they have removed enough tissue, and only find out days later whether they were right. With SPCTRone, we want to bring that answer into the operating room. This funding enables us to evaluate the technology in multiple hospitals and to further expand our team.",
+              "source_content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+              "quote_hash": "194b5fb819301b1d2a22fdbe20d0677f798735aa90e1d2e7dcc8f693edbf6fd5"
+            }
+          ]
+        }
+      ],
+      "analysis": {
+        "investment_rationale": [],
+        "capital_judgment": "本轮€2.8 million资金押注的核心变量是SPCTRone能否从首项200余名患者的临床研究推进到多医院随访研究，并取得支持CE认证的证据。已验证信号包括：SPCTRone已在UMC Utrecht与格罗宁根学术乳腺中心完成首项研究，公司称初步结果积极；资金明确用于筹备多医院随访研究、制造首批设备和推进CE认证。证据边界在于：SPCTRone仍处于研发阶段且仅限临床研究使用，随访研究启动取决于METC及参与医院批准，公告未披露领投方、估值、股权、交割日或资金形式，因此无法判断资本对该项目的定价与治理安排。",
+        "validated_signals": [
+          "SPCTRone已在UMC Utrecht和格罗宁根学术乳腺中心的首项研究中评估超过200名患者",
+          "公司称首项研究初步结果积极",
+          "本轮资金将用于筹备多医院随访研究、制造首批设备和推进CE认证"
+        ],
+        "risks": [
+          "SPCTRone仍处于研发阶段，仅限临床研究使用，尚未获批常规临床使用",
+          "计划于2026年末启动的随访研究取决于METC和参与医院批准，时间窗口并非保证",
+          "公告未披露领投方、估值、股权比例、资金形式与交割日，投资条款透明度有限",
+          "10.8%切缘阳性比例为公司引用的荷兰数据，SPCTRone能否实际减少再次手术仍待临床验证"
+        ],
+        "related_direction_id": "",
+        "taxonomy_version": "TAG-V4.1",
+        "product_form_id": "ai_device",
+        "market_category_id": "industry_applications",
+        "market_subcategory_id": "healthcare_life_sciences",
+        "market_application_id": "",
+        "use_case_ids": [
+          "research_discovery"
+        ],
+        "industry_ids": [
+          "healthcare_life_sciences"
+        ],
+        "target_user_ids": [
+          "researcher"
+        ],
+        "sector": "术中肿瘤边缘光学成像与AI辅助评估",
+        "investment_thesis": {
+          "statement": "本轮€2.8 million资金押注的核心变量是SPCTRone能否从首项200余名患者的临床研究推进到多医院随访研究，并取得支持CE认证的证据。已验证信号包括：SPCTRone已在UMC Utrecht与格罗宁根学术乳腺中心完成首项研究，公司称初步结果积极；资金明确用于筹备多医院随访研究、制造首批设备和推进CE认证。证据边界在于：SPCTRone仍处于研发阶段且仅限临床研究使用，随访研究启动取决于METC及参与医院批准，公告未披露领投方、估值、股权、交割日或资金形式，因此无法判断资本对该项目的定价与治理安排。",
+          "evidence_signals": [
+            "SPCTRone已在UMC Utrecht和格罗宁根学术乳腺中心的首项研究中评估超过200名患者",
+            "公司称首项研究初步结果积极",
+            "本轮资金将用于筹备多医院随访研究、制造首批设备和推进CE认证"
+          ],
+          "risks": [
+            "SPCTRone仍处于研发阶段，仅限临床研究使用，尚未获批常规临床使用",
+            "计划于2026年末启动的随访研究取决于METC和参与医院批准，时间窗口并非保证",
+            "公告未披露领投方、估值、股权比例、资金形式与交割日，投资条款透明度有限",
+            "10.8%切缘阳性比例为公司引用的荷兰数据，SPCTRone能否实际减少再次手术仍待临床验证"
+          ],
+          "institutional_rationale_status": "not_disclosed"
+        }
+      },
+      "entity_links": [
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "SPCTRone",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "founded_by",
+          "target_kind": "person",
+          "research_name": "Wido Heeman",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "founded_by",
+          "target_kind": "person",
+          "research_name": "Rowan Timmermans",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "VGZ Voorop in Zorg fund",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Future Tech Ventures",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Investment and Development Agency for the Northern Netherlands (NV NOM)",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "European Just Transition Fund (JTF)",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        }
+      ],
+      "funding_history": [
+        {
+          "event_id": "EV-9aab78838e078669",
+          "date": "2026-11-27",
+          "title": "荷兰初创公司SPCTR融资280万欧元，将实时肿瘤边缘评估引入癌症手术",
+          "amount": "€2.8 million",
+          "source_refs": [
+            "SA-a55f30e7a9c200ea"
+          ]
+        }
+      ],
+      "research_sources": [
+        {
+          "source_id": "FISRC-0863eff8cb9fd60d",
+          "source_url": "https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/",
+          "title": "荷兰初创公司SPCTR融资280万欧元，将实时肿瘤边缘评估引入癌症手术",
+          "publisher": "www.eu-startups.com",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2026-11-29T00:18:21.099Z",
+          "content_hash": "35540a87a68c4eff9bb7ae71a8332c89947dd111a100059983cd0f2268fe97ba",
+          "source_artifact_id": "SA-a55f30e7a9c200ea",
+          "raw_id": "RAW-8cae5d0aef3c4659"
+        },
+        {
+          "source_id": "FISRC-bf7600b8bf51d014",
+          "source_url": "https://ioplus.nl/en/posts/dutch-startup-spctr-raises-28m-for-ai-guided-cancer-surgery",
+          "title": "Dutch startup SPCTR raises €2.8M for AI-guided cancer surgery",
+          "publisher": "ioplus.nl",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-11-29T00:40:11.684Z",
+          "content_hash": "96b88b5a355175c2",
+          "source_artifact_id": null,
+          "raw_id": null
+        },
+        {
+          "source_id": "FISRC-eef9d8b62347c087",
+          "source_url": "https://dealannouncements.com/articles/spctr-secures-2-8-million-for-real-time-tumour-margin-checks",
+          "title": "SPCTR secures €2.8 million for real-time tumour margin checks",
+          "publisher": "dealannouncements.com",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-11-29T00:40:13.517Z",
+          "content_hash": "67678dbf8586aabc",
+          "source_artifact_id": null,
+          "raw_id": null
+        }
+      ],
+      "model_provenance": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "attempts": 1,
+        "prompt_version": "FUNDING-INSIGHT-DEEPSEEK-V1.8",
+        "generated_at": "2026-11-29T00:40:34.660Z"
+      },
+      "auto_publish_gate": {
+        "passed": true,
+        "problems": [],
+        "gate_version": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1"
+      },
+      "publication_status": "auto_published",
+      "published_at": "2026-11-29T00:40:34.660Z",
+      "customer_research": {
+        "status": "no_verified_customer_found",
+        "verified_customer_count": 0,
+        "searched_source_count": 3
+      },
+      "entity_link_coverage": {
+        "products": {
+          "linked": 0,
+          "total": 1,
+          "unresolved_names": [
+            "SPCTRone"
+          ]
+        },
+        "founders": {
+          "linked": 0,
+          "total": 2,
+          "unresolved_names": [
+            "Rowan Timmermans",
+            "Wido Heeman"
+          ]
+        }
+      },
+      "source_event_ids": [
+        "EV-9aab78838e078669"
+      ],
+      "aggregation": {
+        "key": "EN-e365f8479590fca3|undisclosed",
+        "event_count": 1,
+        "strategy": "company_and_normalized_round"
+      }
+    }
+  ],
+  "queue": [
+    {
+      "event_id": "EV-81b0b4ba7a31be41",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-11-29T00:41:08.468Z"
+    },
+    {
+      "event_id": "EV-72f7f97d9e977246",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-11-29T00:41:08.468Z"
+    },
+    {
+      "event_id": "EV-394bc5ac70f3d714",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-11-29T00:41:08.468Z"
+    },
+    {
+      "event_id": "EV-23218a138d7c5227",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-11-29T00:41:08.468Z"
+    },
+    {
+      "event_id": "EV-73b16181361a7991",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-11-29T00:41:08.468Z"
+    },
+    {
+      "event_id": "EV-94825d8b7db2923b",
+      "company_name": "Profitable French startup Korben",
+      "status": "auto_published",
+      "problems": [],
+      "queries": [
+        "\"Profitable French startup Korben\" 2026 funding round investors",
+        "\"Profitable French startup Korben\" official product customers",
+        "\"Profitable French startup Korben\" \"why we invested\"",
+        "\"Profitable French startup Korben\" founders headquarters product"
+      ],
+      "attempts": [
+        {
+          "provider": "anysearch",
+          "query": "\"Profitable French startup Korben\" 2026 funding round investors",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "original",
+          "url": "https://www.linkedin.com/posts/eu-startups-menlo-media_profitable-french-startup-korben-raises-102-activity-7532026437239861248-tJBS",
+          "status": "excluded",
+          "reason": "company_not_in_original"
+        },
+        {
+          "provider": "original",
+          "url": "https://www.facebook.com/EUStartups/posts/korben-a-paris-based-robotics-software-and-ai-platform-publisher-for-service-rob/1578932750927995/",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "original",
+          "url": "https://hollister.ventureradar.com/funding/Automation%20Control",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "original",
+          "url": "https://www.eu-startups.com/category/fundin/",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "original",
+          "url": "https://www.eu-startups.com/",
+          "status": "excluded",
+          "reason": "company_not_in_original"
+        },
+        {
+          "provider": "original",
+          "url": "https://x.com/EU_Startups/all",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "original",
+          "url": "https://www.facebook.com/EUStartups/",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "planner",
+          "query": "\"Profitable French startup Korben\" €10.2 million funding announcement",
+          "status": "skipped",
+          "reason": "accepted_originals_cover_gap"
+        },
+        {
+          "provider": "anysearch",
+          "query": "\"Profitable French startup Korben\" official product customers",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "original",
+          "url": "https://www.eu-startups.com/tag/korben/",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "anysearch",
+          "query": "\"Profitable French startup Korben\" \"why we invested\"",
+          "status": "empty",
+          "count": 0
+        },
+        {
+          "provider": "tavily",
+          "query": "\"Profitable French startup Korben\" \"why we invested\"",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "exa",
+          "query": "\"Profitable French startup Korben\" \"why we invested\"",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"Profitable French startup Korben\" \"why we invested\"",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "planner",
+          "query": "\"Profitable French startup Korben\" 2026 raises led by",
+          "status": "skipped",
+          "reason": "accepted_originals_cover_gap"
+        },
+        {
+          "provider": "anysearch",
+          "query": "\"Profitable French startup Korben\" founders headquarters product",
+          "status": "completed",
+          "count": 7
+        },
+        {
+          "provider": "tavily",
+          "query": "\"Profitable French startup Korben\" founders headquarters product",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"Profitable French startup Korben\" founders headquarters product",
+          "status": "completed",
+          "count": 8
+        }
+      ],
+      "updated_at": "2026-11-29T00:41:08.468Z"
+    },
+    {
+      "event_id": "EV-9aab78838e078669",
+      "company_name": "Dutch startup SPCTR",
+      "status": "auto_published",
+      "problems": [],
+      "queries": [
+        "\"Dutch startup SPCTR\" 2026 funding round investors",
+        "\"Dutch startup SPCTR\" official product customers",
+        "\"Dutch startup SPCTR\" \"why we invested\"",
+        "\"Dutch startup SPCTR\" founders headquarters product"
+      ],
+      "attempts": [
+        {
+          "provider": "anysearch",
+          "query": "\"Dutch startup SPCTR\" 2026 funding round investors",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "original",
+          "url": "https://ctoinabox.us/news?story=2026-11-27-spctr-raises-2-8-million-for-cancer-surgery-innovation",
+          "status": "excluded",
+          "reason": "company_not_in_original"
+        },
+        {
+          "provider": "original",
+          "url": "https://www.deezer.com/sl/episode/969554751",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "original",
+          "url": "https://www.eu-startups.com/category/fundin/",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "original",
+          "url": "https://www.eu-startups.com/",
+          "status": "excluded",
+          "reason": "company_not_in_original"
+        },
+        {
+          "provider": "planner",
+          "query": "\"Dutch startup SPCTR\" €2.8 million funding announcement",
+          "status": "skipped",
+          "reason": "accepted_originals_cover_gap"
+        },
+        {
+          "provider": "anysearch",
+          "query": "\"Dutch startup SPCTR\" official product customers",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "original",
+          "url": "https://nexuswild.com/news/lampsy-health-epilepsy-monitoring-lamp-funding/",
+          "status": "excluded",
+          "reason": "company_not_in_original"
+        },
+        {
+          "provider": "original",
+          "url": "https://www.deezer.com/ar/episode/969554791",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "original",
+          "url": "https://makeaieverywhere.com/",
+          "status": "excluded",
+          "reason": "company_not_in_original"
+        },
+        {
+          "provider": "original",
+          "url": "https://www.eu-startups.com/2025/11/with-users-reporting-24-productivity-gains-lative-secures-e6-4-million-to-scale-its-ai-driven-sales-planning-tool/",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "anysearch",
+          "query": "\"Dutch startup SPCTR\" \"why we invested\"",
+          "status": "empty",
+          "count": 0
+        },
+        {
+          "provider": "tavily",
+          "query": "\"Dutch startup SPCTR\" \"why we invested\"",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "exa",
+          "query": "\"Dutch startup SPCTR\" \"why we invested\"",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"Dutch startup SPCTR\" \"why we invested\"",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "original",
+          "url": "https://www.dutch.com/",
+          "status": "excluded",
+          "reason": "company_not_in_original"
+        },
+        {
+          "provider": "original",
+          "url": "https://www.dutch.com/pages/hp-lander",
+          "status": "excluded",
+          "reason": "company_not_in_original"
+        },
+        {
+          "provider": "planner",
+          "query": "\"Dutch startup SPCTR\" 2026 raises led by",
+          "status": "skipped",
+          "reason": "accepted_originals_cover_gap"
+        },
+        {
+          "provider": "anysearch",
+          "query": "\"Dutch startup SPCTR\" founders headquarters product",
+          "status": "empty",
+          "count": 0
+        },
+        {
+          "provider": "tavily",
+          "query": "\"Dutch startup SPCTR\" founders headquarters product",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"Dutch startup SPCTR\" founders headquarters product",
+          "status": "completed",
+          "count": 8
+        }
+      ],
+      "updated_at": "2026-11-29T00:41:08.468Z"
+    },
+    {
+      "event_id": "EV-2c89595cdcd407a4",
+      "company_name": "Lampsy Health",
+      "status": "auto_published",
+      "problems": [],
+      "queries": [
+        "\"Lampsy Health\" 2026 funding round investors",
+        "\"Lampsy Health\" official product customers",
+        "\"Lampsy Health\" \"why we invested\""
+      ],
+      "attempts": [
+        {
+          "provider": "anysearch",
+          "query": "\"Lampsy Health\" 2026 funding round investors",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "original",
+          "url": "https://seedtable.com/companies/lampsy-health/funding-rounds/seed-2026-11",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "original",
+          "url": "https://tracxn.com/d/companies/lampsy-health/__VFSO87_bdvwVGsqB0H-4BZ-QWUbWGJPQZpPBYZD8GP0",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "planner",
+          "query": "\"Lampsy Health\" €1.1 million funding announcement",
+          "status": "skipped",
+          "reason": "accepted_originals_cover_gap"
+        },
+        {
+          "provider": "anysearch",
+          "query": "\"Lampsy Health\" official product customers",
+          "status": "completed",
+          "count": 7
+        },
+        {
+          "provider": "tavily",
+          "query": "\"Lampsy Health\" official product customers",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "exa",
+          "query": "\"Lampsy Health\" official product customers",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"Lampsy Health\" official product customers",
+          "status": "completed",
+          "count": 7
+        },
+        {
+          "provider": "original",
+          "url": "https://www.lampsyhealth.com/",
+          "status": "excluded",
+          "reason": "company_not_in_original"
+        },
+        {
+          "provider": "anysearch",
+          "query": "\"Lampsy Health\" \"why we invested\"",
+          "status": "completed",
+          "count": 2
+        },
+        {
+          "provider": "tavily",
+          "query": "\"Lampsy Health\" \"why we invested\"",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"Lampsy Health\" \"why we invested\"",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "original",
+          "url": "https://techfundingnews.com/vessla-raises-3m-seedcamp-ai-operating-system-property-management/",
+          "status": "excluded",
+          "reason": "company_not_in_original"
+        },
+        {
+          "provider": "original",
+          "url": "https://www.linkedin.com/posts/dgneusheva_big-day-super-excited-to-welcome-activity-7316014666516758528-w38n",
+          "status": "excluded",
+          "reason": "company_not_in_original"
+        },
+        {
+          "provider": "planner",
+          "query": "\"Lampsy Health\" 2026 raises led by",
+          "status": "skipped",
+          "reason": "accepted_originals_cover_gap"
+        },
+        {
+          "provider": "planner",
+          "query": "\"Lampsy Health\" founders headquarters product",
+          "status": "skipped",
+          "reason": "accepted_originals_cover_gap"
+        }
+      ],
+      "updated_at": "2026-11-29T00:41:08.468Z"
+    },
+    {
+      "event_id": "EV-c0096e363d19588f",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-11-29T00:41:08.468Z"
+    },
+    {
+      "event_id": "EV-f999053d4df423a6",
+      "company_name": "Robotics startup Embo",
+      "status": "auto_published",
+      "problems": [],
+      "queries": [
+        "\"Robotics startup Embo\" 2026 funding round investors",
+        "\"Robotics startup Embo\" $110 million funding announcement",
+        "\"Robotics startup Embo\" official product customers",
+        "\"Robotics startup Embo\" \"why we invested\"",
+        "\"Robotics startup Embo\" founders headquarters product"
+      ],
+      "attempts": [
+        {
+          "provider": "anysearch",
+          "query": "\"Robotics startup Embo\" 2026 funding round investors",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "original",
+          "url": "https://www.polaris7.io/signals/a16z-leads-funding-in-robotics-startup-embo",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "original",
+          "url": "https://www.instagram.com/p/DgF_XNmMU2G/",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "original",
+          "url": "https://www.instagram.com/p/DgR42CWlb9X/",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "original",
+          "url": "https://www.facebook.com/61557453106220/posts/embo-raises-110-million-to-help-robots-adapt-to-the-unexpectedrobotics-startup-e/122308152806248436/",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "original",
+          "url": "https://www.instagram.com/p/DgKxlXYETCO/",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "original",
+          "url": "https://www.facebook.com/groups/351994643955858/posts/1178192951336019/",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "anysearch",
+          "query": "\"Robotics startup Embo\" $110 million funding announcement",
+          "status": "completed",
+          "count": 7
+        },
+        {
+          "provider": "tavily",
+          "query": "\"Robotics startup Embo\" $110 million funding announcement",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "exa",
+          "query": "\"Robotics startup Embo\" $110 million funding announcement",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"Robotics startup Embo\" $110 million funding announcement",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "original",
+          "url": "https://frnt.com/story/94630/robotics-startup-embo-secures-110-million-to-develop-ai-world-models",
+          "status": "excluded",
+          "reason": "company_not_in_original"
+        },
+        {
+          "provider": "original",
+          "url": "https://embo.com/introducing-embo",
+          "status": "excluded",
+          "reason": "company_not_in_original"
+        },
+        {
+          "provider": "original",
+          "url": "https://www.konsulteer.com/article/embo-raises-110-million-seed-round-to-build-ai-models-for-general-purpose-robots",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "anysearch",
+          "query": "\"Robotics startup Embo\" official product customers",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "original",
+          "url": "https://cryptovka.com/news/ai-robotics-startup-embo-raises-110m-seed-led-by-andreessen-horowitz",
+          "status": "excluded",
+          "reason": "company_not_in_original"
+        },
+        {
+          "provider": "original",
+          "url": "https://foorilla.com/media/items/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots-710368/",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "anysearch",
+          "query": "\"Robotics startup Embo\" \"why we invested\"",
+          "status": "empty",
+          "count": 0
+        },
+        {
+          "provider": "tavily",
+          "query": "\"Robotics startup Embo\" \"why we invested\"",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"Robotics startup Embo\" \"why we invested\"",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "planner",
+          "query": "\"Robotics startup Embo\" 2026 raises led by",
+          "status": "skipped",
+          "reason": "accepted_originals_cover_gap"
+        },
+        {
+          "provider": "anysearch",
+          "query": "\"Robotics startup Embo\" founders headquarters product",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "original",
+          "url": "https://www.facebook.com/groups/296472452103986/posts/1448824206868799/",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "original",
+          "url": "https://www.instagram.com/p/DgJKO7Al1gt/",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "original",
+          "url": "https://www.spke.com/en/ai/news",
+          "status": "excluded",
+          "reason": "company_not_in_original"
+        },
+        {
+          "provider": "original",
+          "url": "https://techmeme.com/index.html",
+          "status": "excluded",
+          "reason": "company_not_in_original"
+        }
+      ],
+      "updated_at": "2026-11-29T00:41:08.468Z"
+    }
+  ]
+}

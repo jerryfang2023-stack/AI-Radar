@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-11-28",
-    "currentDate": "2026-11-28",
-    "eventCount": 4568,
+    "latestDataDate": "2026-11-29",
+    "currentDate": "2026-11-29",
+    "eventCount": 4574,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,6 +63,7 @@
       "canonical"
     ],
     "eventIds": [
+      "EV-69156d3028707e0d",
       "EV-c0b4aadfa9d48427"
     ],
     "viewpointIds": [],
@@ -71,10 +72,11 @@
     ],
     "relatedEntityIds": [],
     "firstSeen": "2026-11-25",
-    "lastSeen": "2026-11-28",
+    "lastSeen": "2026-11-29",
     "relationIds": [],
     "groupedEventIds": {
       "fundingAcquisition": [
+        "EV-69156d3028707e0d",
         "EV-c0b4aadfa9d48427"
       ],
       "deployments": [],
@@ -85,6 +87,35 @@
       "other": []
     },
     "timeline": [
+      {
+        "id": "EV-69156d3028707e0d",
+        "dataDate": "2026-11-29",
+        "date": "2026-11-25",
+        "eventType": "financial_performance",
+        "eventTypeLabel": "财务表现",
+        "eventGroup": "融资与并购",
+        "status": "announced",
+        "statusLabel": "已公布",
+        "title": "ING、汇丰、法兴出售AI数据中心贷款，合计约11亿美元",
+        "displayTags": [
+          {
+            "dimensionId": "industry",
+            "dimensionName": "行业",
+            "id": "financial_services",
+            "name": "金融服务",
+            "entityIds": [
+              "EN-5b8422ea525b4c47"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "entityIds": [
+          "EN-91af7d847f80f22c",
+          "EN-b6aaf4d58914bf5c",
+          "EN-5b8422ea525b4c47"
+        ]
+      },
       {
         "id": "EV-c0b4aadfa9d48427",
         "dataDate": "2026-11-28",
@@ -243,6 +274,7 @@
         "EV-3dc8d5c373ddd1f3",
         "EV-9cd1cb31e2adf5dc",
         "EV-5caf7f83664b1a2c",
+        "EV-69156d3028707e0d",
         "EV-c0b4aadfa9d48427",
         "EV-2406bc3d29c09326",
         "EV-7a3a3754522828e1",
@@ -377,7 +409,7 @@
         "HW-a033b945449628d5"
       ],
       "firstSeen": "2025-08-27",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-11-29"
     }
   ],
   "fde": [],
