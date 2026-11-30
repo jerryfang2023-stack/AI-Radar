@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-11-29",
-    "currentDate": "2026-11-29",
-    "eventCount": 4574,
+    "latestDataDate": "2026-11-30",
+    "currentDate": "2026-11-30",
+    "eventCount": 4577,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,18 +63,19 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 39,
+    "current_round_count": 40,
     "historical_or_ambiguous_count": 15,
-    "portfolio_company_count": 33,
+    "portfolio_company_count": 34,
     "market_regions": [
+      "CN",
       "GLOBAL"
     ],
-    "china_market_activity_count": 0,
-    "china_market_company_count": 0,
+    "china_market_activity_count": 1,
+    "china_market_company_count": 1,
     "first_disclosed_at": "2024-09",
-    "latest_disclosed_at": "2026-11-23",
+    "latest_disclosed_at": "2026-11-27",
     "role_counts": {
-      "co_lead": 5,
+      "co_lead": 6,
       "historical_or_ambiguous": 15,
       "lead": 14,
       "other_current_round": 1,
@@ -185,6 +186,11 @@
         "name": "Instinct"
       },
       {
+        "entity_id": "EN-79c0b01d7258dd9a",
+        "canonical_entity_id": "",
+        "name": "Isomorphic Labs"
+      },
+      {
         "entity_id": "EN-a2039b2db07c1ad6",
         "canonical_entity_id": "",
         "name": "Isomorphic Labs"
@@ -261,6 +267,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-0f0419e7a9096680",
+        "funding_insight_id": "FI-c469fc56ed0f868c",
+        "event_ids": [
+          "EV-37033773022d2d39"
+        ],
+        "company_entity_id": "EN-79c0b01d7258dd9a",
+        "company_canonical_entity_id": "",
+        "company_name": "Isomorphic Labs",
+        "round": "C轮",
+        "round_code": "series_c",
+        "round_original": "C轮",
+        "amount_original": "50亿美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 5000000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "50 亿美元"
+        },
+        "announced_at": "2026-11-27",
+        "market_region": "CN",
+        "china_market_match": true,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮联合领投",
+        "role_code": "co_lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-2cce17f778912ab3",
+            "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
+            "source_title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
+            "source_content_hash": "3e7f17016bb74b55",
+            "quote": "The round was co-led by Greenoaks and Sequoia Capital",
+            "quote_hash": "d6154167c0a299c06b42e1f595574692b8c169e0ff817e7698c090af66bbce67"
+          }
+        ]
+      },
       {
         "activity_id": "IA-a5c9088de33ef936",
         "funding_insight_id": "FI-a4c54e0a0719d2bf",
@@ -2348,6 +2394,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-2cce17f778912ab3",
+        "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
+        "source_title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
+        "source_content_hash": "3e7f17016bb74b55",
+        "quote": "The round was co-led by Greenoaks and Sequoia Capital",
+        "quote_hash": "d6154167c0a299c06b42e1f595574692b8c169e0ff817e7698c090af66bbce67"
+      },
+      {
         "source_id": "FISRC-10ed8c9647ecbbfb",
         "source_url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
         "source_title": "Sierra估值六个月内翻倍至300亿美元，CX领域AI需求激增",
@@ -2855,12 +2909,12 @@
           "source_id": "sequoia_history"
         },
         {
-          "description": "融资来源记录：Sierra · F轮 · 2026-11-23 · 本轮参投 · $1.75 billion。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-10ed8c9647ecbbfb"
+          "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-27 · 本轮联合领投 · 50亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-2cce17f778912ab3"
         },
         {
-          "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-17 · 本轮联合领投 · €4.5 billion。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-172c6eda5dfd3979"
+          "description": "融资来源记录：Sierra · F轮 · 2026-11-23 · 本轮参投 · $1.75 billion。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-10ed8c9647ecbbfb"
         }
       ],
       "contacts": [
@@ -2890,6 +2944,14 @@
           "quote_hash": "4a2f68c042b10690a950656cdd8c8d78ddbacadab8cdf2e8a4566b83347cc5ac"
         },
         {
+          "source_id": "FISRC-2cce17f778912ab3",
+          "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
+          "source_title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
+          "source_content_hash": "3e7f17016bb74b55",
+          "quote": "The round was co-led by Greenoaks and Sequoia Capital",
+          "quote_hash": "d6154167c0a299c06b42e1f595574692b8c169e0ff817e7698c090af66bbce67"
+        },
+        {
           "source_id": "FISRC-10ed8c9647ecbbfb",
           "source_url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
           "source_title": "Sierra估值六个月内翻倍至300亿美元，CX领域AI需求激增",
@@ -2904,14 +2966,6 @@
           "source_content_hash": "203b319d8f4eb3d0",
           "quote": "all our previous lead investors — Benchmark, Sequoia, Greenoaks, GV, and Tiger Global — are doubling down on Sierra",
           "quote_hash": "8ca5e383cb7eb85ba54eb7eb04e3ea5dd99c46f9fdd7043260d8a8704b16ce32"
-        },
-        {
-          "source_id": "FISRC-172c6eda5dfd3979",
-          "source_url": "https://www.eu-startups.com/2026/11/ai-drug-discovery-giant-isomorphic-labs-raises-e4-5-billion-in-blockbuster-funding-round/",
-          "source_title": "AI 药物发现巨头 Isomorphic Labs 完成 45 亿欧元重磅融资",
-          "source_content_hash": "affc7898baa312c39d8222f02042df59a4a4522d6d56eae3ebac64b71609aa3d",
-          "quote": "The round was co-led by Greenoaks and Sequoia Capital",
-          "quote_hash": "d6154167c0a299c06b42e1f595574692b8c169e0ff817e7698c090af66bbce67"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -2922,7 +2976,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[39].role": {
+        "activities[40].role": {
           "text": "Seed / Series A 参投（2024年9月）",
           "source_hash": "c3411402f1e86d2923c68d0e84abce44f0b95f63b0018ba2043bab5a9d621936",
           "provider": "deepseek",
@@ -2930,7 +2984,7 @@
           "translated_at": "2026-10-06T00:56:36.371Z",
           "status": "translated"
         },
-        "activities[41].role": {
+        "activities[42].role": {
           "text": "Series D 领投",
           "source_hash": "b1ad54c261addee1c044320cc302024b488ee22b0810e11ab5f9b281dda6d2b7",
           "provider": "deepseek",
@@ -2938,7 +2992,7 @@
           "translated_at": "2026-10-03T00:37:44.351Z",
           "status": "translated"
         },
-        "activities[43].role": {
+        "activities[44].role": {
           "text": "Series C 参投",
           "source_hash": "40d04e04356cbd3cf6d4e583f8da1f4327d1e6750db0b1f0d3397000376f8f4d",
           "provider": "deepseek",
@@ -2946,7 +3000,7 @@
           "translated_at": "2026-10-01T19:38:36.584Z",
           "status": "translated"
         },
-        "activities[44].role": {
+        "activities[45].role": {
           "text": "Series E 领投",
           "source_hash": "690f798efb7982fbdc4a1f48772d7084ecdb7c19aa13a5ca0c6a2b5ade634927",
           "provider": "deepseek",
@@ -2954,7 +3008,7 @@
           "translated_at": "2026-11-04T00:53:48.846Z",
           "status": "translated"
         },
-        "activities[47].role": {
+        "activities[48].role": {
           "text": "Series A 领投",
           "source_hash": "9dc315c2d030c9a91d0875c615446b332950b1124b561ac00b2f3978572ccf24",
           "provider": "deepseek",

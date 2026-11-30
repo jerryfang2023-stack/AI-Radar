@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-11-29",
-    "currentDate": "2026-11-29",
-    "eventCount": 4574,
+    "latestDataDate": "2026-11-30",
+    "currentDate": "2026-11-30",
+    "eventCount": 4577,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,21 +61,21 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 8,
+    "current_round_count": 9,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 8,
+    "portfolio_company_count": 9,
     "market_regions": [
       "CN",
       "GLOBAL"
     ],
-    "china_market_activity_count": 1,
-    "china_market_company_count": 1,
+    "china_market_activity_count": 2,
+    "china_market_company_count": 2,
     "first_disclosed_at": "2026-05-12",
-    "latest_disclosed_at": "2026-11-23",
+    "latest_disclosed_at": "2026-11-27",
     "role_counts": {
       "historical_or_ambiguous": 1,
       "lead": 2,
-      "participant": 6
+      "participant": 7
     },
     "round_codes": [
       "series_b",
@@ -87,6 +87,11 @@
         "entity_id": "EN-8da5eafb322ee86e",
         "canonical_entity_id": "",
         "name": "Fractile"
+      },
+      {
+        "entity_id": "EN-79c0b01d7258dd9a",
+        "canonical_entity_id": "",
+        "name": "Isomorphic Labs"
       },
       {
         "entity_id": "EN-f1c097b0522496da",
@@ -125,6 +130,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-fd6aee845a499599",
+        "funding_insight_id": "FI-c469fc56ed0f868c",
+        "event_ids": [
+          "EV-37033773022d2d39"
+        ],
+        "company_entity_id": "EN-79c0b01d7258dd9a",
+        "company_canonical_entity_id": "",
+        "company_name": "Isomorphic Labs",
+        "round": "C轮",
+        "round_code": "series_c",
+        "round_original": "C轮",
+        "amount_original": "50亿美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 5000000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "50 亿美元"
+        },
+        "announced_at": "2026-11-27",
+        "market_region": "CN",
+        "china_market_match": true,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-2cce17f778912ab3",
+            "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
+            "source_title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
+            "source_content_hash": "3e7f17016bb74b55",
+            "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
+            "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
+          }
+        ]
+      },
       {
         "activity_id": "IA-21700d2086f28959",
         "funding_insight_id": "FI-d81e7294e3c1af01",
@@ -488,6 +533,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-2cce17f778912ab3",
+        "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
+        "source_title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
+        "source_content_hash": "3e7f17016bb74b55",
+        "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
+        "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
+      },
+      {
         "source_id": "FISRC-69368d0d67198c92",
         "source_url": "https://m.sohu.com/a/1104649692_532789?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
         "source_title": "333亿！全球AI制药最大单笔融资诞生",
@@ -583,16 +636,16 @@
       "milestones": [],
       "track_record": [
         {
+          "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-27 · 本轮参投 · 50亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-2cce17f778912ab3"
+        },
+        {
           "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-23 · 本轮参投 · 50亿美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-69368d0d67198c92"
         },
         {
           "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-17 · 本轮参投 · €4.5 billion。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-172c6eda5dfd3979"
-        },
-        {
-          "description": "融资来源记录：LangChain · C轮 · 2026-11-13 · 本轮领投 · $300 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-b96c8f1ce3eaba55"
         }
       ],
       "contacts": [],
@@ -614,6 +667,14 @@
           "quote_hash": "d1f01c08b7bf92e45da97c19404e3963c55dc4d82e1e95345cbe00aecb33ade6"
         },
         {
+          "source_id": "FISRC-2cce17f778912ab3",
+          "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
+          "source_title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
+          "source_content_hash": "3e7f17016bb74b55",
+          "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
+          "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
+        },
+        {
           "source_id": "FISRC-69368d0d67198c92",
           "source_url": "https://m.sohu.com/a/1104649692_532789?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
           "source_title": "333亿！全球AI制药最大单笔融资诞生",
@@ -628,14 +689,6 @@
           "source_content_hash": "affc7898baa312c39d8222f02042df59a4a4522d6d56eae3ebac64b71609aa3d",
           "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
           "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
-        },
-        {
-          "source_id": "FISRC-b96c8f1ce3eaba55",
-          "source_url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
-          "source_title": "AI 智能体初创公司 LangChain 估值达 $3B",
-          "source_content_hash": "00ef7d62dbe695886728380ea03789cc769d555a4578000e86caaf374645f9ea",
-          "quote": "raised a $300 million Series C at a $3 billion valuation led by CapitalG",
-          "quote_hash": "82e0ab360239cfe8e483e05f23f5d2f6dc472d551c618d4ac38390353d04d3fb"
         }
       ],
       "last_verified_at": "2026-10-04",

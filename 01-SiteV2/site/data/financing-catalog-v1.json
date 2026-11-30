@@ -5,17 +5,17 @@
     "site_version": "SITE-V4.6.1-research-retirement",
     "column_version": "FUNDING-INSIGHT-V1.5.0-china-market",
     "taxonomy_version": "AI-FUNDING-TAGS-1.0",
-    "latest_date": "2026-11-29",
-    "last_checked_date": "2026-11-29",
+    "latest_date": "2026-11-30",
+    "last_checked_date": "2026-11-30",
     "latest_financing_date": "2026-11-27",
-    "generated_at": "2026-11-29T00:41:08.679Z",
-    "card_count": 761,
-    "china_market_card_count": 165,
+    "generated_at": "2026-11-30T00:40:04.569Z",
+    "card_count": 763,
+    "china_market_card_count": 166,
     "duplicate_rounds_removed": 27,
     "automatic_publication": true,
     "translation_registry": {
       "schema_version": "PUBLIC-ZH-TRANSLATION-V1.0",
-      "generated_at": "2026-11-29T00:42:12.661Z"
+      "generated_at": "2026-11-30T00:41:07.027Z"
     },
     "market_category_framework": {
       "name": "观澜 AI 融资分类",
@@ -35,7 +35,7 @@
         }
       ]
     },
-    "event_count": 813,
+    "event_count": 815,
     "aggregation_strategy": "reviewed_funding_subject",
     "scope": "all_ai_financing_except_embodied_and_robotics",
     "excluded_count": 103,
@@ -2679,6 +2679,1671 @@
       },
       "source_card_ids": [
         "FI-9ea27375f3c4d8f7"
+      ]
+    },
+    {
+      "schema_version": "FUNDING-INSIGHT-V1.3",
+      "funding_insight_id": "FI-c469fc56ed0f868c",
+      "triggered_by_event_id": "EV-37033773022d2d39",
+      "as_of_date": "2026-11-30",
+      "company": {
+        "entity_id": "EN-79c0b01d7258dd9a",
+        "name": "Isomorphic Labs",
+        "full_name": "Isomorphic Labs",
+        "website": "https://www.isomorphiclabs.com/",
+        "summary": "谷歌DeepMind旗下的AI制药公司，专注于用AI设计和开发新药。",
+        "headquarters": "伦敦",
+        "founders": [
+          {
+            "name": "Demis Hassabis",
+            "role": "创始人兼CEO",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-1d53e70850d4f23d",
+                "quote": "由 DeepMind 创始人 Sir Demis Hassabis 亲自挂帅担任 CEO",
+                "source_content_hash": "ed06c83316e80765",
+                "quote_hash": "9635801faa14cb8485bd8ab57b6cb616357b15d67907293c92710644e2b93f1a"
+              }
+            ],
+            "entity_id": null
+          }
+        ],
+        "team_size": {
+          "value": "",
+          "observed_at": "",
+          "evidence_refs": []
+        },
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-f6380e22b0c00789",
+            "quote": "谷歌DeepMind旗下的AI制药公司IsomorphicLabs",
+            "source_content_hash": "39948d1c3a356fa91248bb90294d4b7586ea3dd3dd942f6adbc467bc4333ce41",
+            "quote_hash": "146183941063068ebee8f20611d286de7ad48419fecf6b84ec961a719828b718"
+          },
+          {
+            "source_id": "FISRC-2cce17f778912ab3",
+            "quote": "Isomorphic Labs is focussed on designing and developing new medicines with AI",
+            "source_content_hash": "3e7f17016bb74b55",
+            "quote_hash": "e08b7ebb224b794e06605f3d02e1bdb57a6bf302d54af453805e0761db7427ca"
+          }
+        ],
+        "application_entity_id": "EN-79c0b01d7258dd9a",
+        "canonical_entity_consistent": false
+      },
+      "financing": {
+        "round": "C轮",
+        "amount": "50亿美元",
+        "total_raised": "约77亿美元",
+        "announced_at": "2026-11-27",
+        "investor_disclosure_status": "disclosed",
+        "investors": [
+          {
+            "name": "Greenoaks",
+            "role": "本轮联合领投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-2cce17f778912ab3",
+                "quote": "The round was co-led by Greenoaks and Sequoia Capital",
+                "source_content_hash": "3e7f17016bb74b55",
+                "quote_hash": "d6154167c0a299c06b42e1f595574692b8c169e0ff817e7698c090af66bbce67"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-97bea5e589d4d7"
+          },
+          {
+            "name": "Sequoia Capital",
+            "role": "本轮联合领投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-2cce17f778912ab3",
+                "quote": "The round was co-led by Greenoaks and Sequoia Capital",
+                "source_content_hash": "3e7f17016bb74b55",
+                "quote_hash": "d6154167c0a299c06b42e1f595574692b8c169e0ff817e7698c090af66bbce67"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-862e0e7d2ba5cf"
+          },
+          {
+            "name": "Andreessen Horowitz (a16z)",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-2cce17f778912ab3",
+                "quote": "alongside Andreessen Horowitz (a16z) and several other new investors",
+                "source_content_hash": "3e7f17016bb74b55",
+                "quote_hash": "6da991f0583b9efe74164a18b6542c8f7081a2a5b292aa482c166fe16cb84279"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-b8a0e793124952"
+          },
+          {
+            "name": "Alphabet",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-2cce17f778912ab3",
+                "quote": "with continued significant investment from Alphabet",
+                "source_content_hash": "3e7f17016bb74b55",
+                "quote_hash": "f4dbb6bb853a91cf98b9602718f63c023d254d09a0a7ca27fcc2d939471d6de8"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-7cba4d104aba24"
+          },
+          {
+            "name": "Thrive Capital",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-2cce17f778912ab3",
+                "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
+                "source_content_hash": "3e7f17016bb74b55",
+                "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-5f293d18e41f5e"
+          },
+          {
+            "name": "MGX",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-2cce17f778912ab3",
+                "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
+                "source_content_hash": "3e7f17016bb74b55",
+                "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-e32837677acc56"
+          },
+          {
+            "name": "GV",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-2cce17f778912ab3",
+                "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
+                "source_content_hash": "3e7f17016bb74b55",
+                "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-90d5bb78e64004"
+          },
+          {
+            "name": "CapitalG",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-2cce17f778912ab3",
+                "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
+                "source_content_hash": "3e7f17016bb74b55",
+                "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-afc832a9562443"
+          },
+          {
+            "name": "Temasek",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-2cce17f778912ab3",
+                "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
+                "source_content_hash": "3e7f17016bb74b55",
+                "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-91885d8d9e5635"
+          },
+          {
+            "name": "UK Sovereign AI Fund",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-2cce17f778912ab3",
+                "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
+                "source_content_hash": "3e7f17016bb74b55",
+                "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-266f437b7afea1"
+          }
+        ],
+        "other_round_investors": [],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-f6380e22b0c00789",
+            "quote": "谷歌DeepMind旗下的AI制药公司IsomorphicLabs发布公告称，完成50亿美元的C轮融资。",
+            "source_content_hash": "39948d1c3a356fa91248bb90294d4b7586ea3dd3dd942f6adbc467bc4333ce41",
+            "quote_hash": "413ceffd1eee03355a299537315369ee6642feab6c9c9e23a59a08c53fb65837"
+          },
+          {
+            "source_id": "FISRC-f6380e22b0c00789",
+            "quote": "完成50亿美元的C轮融资。Greenoaks和红杉资本联合领投，a16z等一批新投资人跟投，Alphabet继续追投。",
+            "source_content_hash": "39948d1c3a356fa91248bb90294d4b7586ea3dd3dd942f6adbc467bc4333ce41",
+            "quote_hash": "bd49b1e6aadb6028df5db673bd18bba531e2b6942f2c258e2a9d335b958ab99a"
+          },
+          {
+            "source_id": "FISRC-2cce17f778912ab3",
+            "quote": "Isomorphic Labs announces it has raised $5 Billion in Series C funding.",
+            "source_content_hash": "3e7f17016bb74b55",
+            "quote_hash": "e48ae8d3e50d3ffa22197db4cbc8aa7fa06002f6f7d1c4511af6a8b8aa61e7d5"
+          }
+        ],
+        "round_code": "series_c",
+        "round_original": "C轮",
+        "amount_original": "50亿美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 5000000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "50 亿美元"
+        },
+        "total_raised_original": "约77亿美元",
+        "total_raised_normalized": {
+          "currency": "USD",
+          "value": 7700000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "approximate",
+          "display_zh": "约 77 亿美元"
+        },
+        "risk_markers": [],
+        "disclosures": [
+          {
+            "event_id": "EV-37033773022d2d39",
+            "round_original": "C轮",
+            "amount": "50亿美元",
+            "announced_at": "2026-11-27",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-f6380e22b0c00789",
+                "quote": "谷歌DeepMind旗下的AI制药公司IsomorphicLabs发布公告称，完成50亿美元的C轮融资。",
+                "source_content_hash": "39948d1c3a356fa91248bb90294d4b7586ea3dd3dd942f6adbc467bc4333ce41",
+                "quote_hash": "413ceffd1eee03355a299537315369ee6642feab6c9c9e23a59a08c53fb65837"
+              },
+              {
+                "source_id": "FISRC-f6380e22b0c00789",
+                "quote": "完成50亿美元的C轮融资。Greenoaks和红杉资本联合领投，a16z等一批新投资人跟投，Alphabet继续追投。",
+                "source_content_hash": "39948d1c3a356fa91248bb90294d4b7586ea3dd3dd942f6adbc467bc4333ce41",
+                "quote_hash": "bd49b1e6aadb6028df5db673bd18bba531e2b6942f2c258e2a9d335b958ab99a"
+              },
+              {
+                "source_id": "FISRC-2cce17f778912ab3",
+                "quote": "Isomorphic Labs announces it has raised $5 Billion in Series C funding.",
+                "source_content_hash": "3e7f17016bb74b55",
+                "quote_hash": "e48ae8d3e50d3ffa22197db4cbc8aa7fa06002f6f7d1c4511af6a8b8aa61e7d5"
+              }
+            ]
+          }
+        ],
+        "disclosure_status": "disclosed",
+        "cumulative_amount": {
+          "original": "约77亿美元",
+          "normalized": {
+            "currency": "USD",
+            "value": 7700000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "approximate",
+            "display_zh": "约 77 亿美元"
+          },
+          "basis": "source_disclosed",
+          "known_round_totals": [
+            {
+              "currency": "USD",
+              "value": 5000000000,
+              "min_value": null,
+              "max_value": null,
+              "unit": "base",
+              "round_count": 1,
+              "status": "exact",
+              "display_zh": "50 亿美元"
+            }
+          ],
+          "historical_round_count": 1
+        },
+        "current_source_ids": [
+          "FISRC-f6380e22b0c00789",
+          "FISRC-2cce17f778912ab3"
+        ]
+      },
+      "products": [
+        {
+          "name": "IsoDDE",
+          "description": "专有的AI药物设计引擎，用于设计和开发新药。",
+          "target_customers": "制药企业及内部药物研发管线",
+          "features": [
+            "AI药物设计",
+            "候选药物识别"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-2cce17f778912ab3",
+              "quote": "scaling its proprietary drug design engine (IsoDDE)",
+              "source_content_hash": "3e7f17016bb74b55",
+              "quote_hash": "38c96c99eb48d859e37ea82c27fccc425e511348f4b27ad42b45f39ebcb5ec3e"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "customers": [],
+      "comparisons": [],
+      "metrics": [
+        {
+          "label": "C轮融资金额",
+          "value": "50亿美元",
+          "observed_at": "2026-11-17",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-f6380e22b0c00789",
+              "quote": "完成50亿美元的C轮融资",
+              "source_content_hash": "39948d1c3a356fa91248bb90294d4b7586ea3dd3dd942f6adbc467bc4333ce41",
+              "quote_hash": "061fe9272ac8c34497a9b2a3b012e268f91f783725df97c06f42c832a03663ef"
+            }
+          ]
+        },
+        {
+          "label": "三轮融资累计金额",
+          "value": "约77亿美元",
+          "observed_at": "2026-11-27",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-f6380e22b0c00789",
+              "quote": "三轮融资累计约77亿美元",
+              "source_content_hash": "39948d1c3a356fa91248bb90294d4b7586ea3dd3dd942f6adbc467bc4333ce41",
+              "quote_hash": "6c4ac9fca09ba41a7620ca1a07522b1ad5835942de29e910ed4392146e6dc395"
+            }
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "speaker": "德邦证券",
+          "quote": "本次50亿美元的融资刷新了全球biotech的C轮融资纪录，还打破了biotech行业单轮融资的历史纪录；证明了海外资本对AIDD领域的高关注度。",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-f6380e22b0c00789",
+              "quote": "本次50亿美元的融资刷新了全球biotech的C轮融资纪录，还打破了biotech行业单轮融资的历史纪录；证明了海外资本对AIDD领域的高关注度。",
+              "source_content_hash": "39948d1c3a356fa91248bb90294d4b7586ea3dd3dd942f6adbc467bc4333ce41",
+              "quote_hash": "b1e7735b543a9bb652aaec53bae02667829936b14250bda27fe58fb83211cf14"
+            }
+          ]
+        }
+      ],
+      "analysis": {
+        "investment_rationale": [],
+        "capital_judgment": "资本押注的核心变量是Isomorphic Labs的AI药物设计引擎（IsoDDE）能否持续产出候选药物并推进至临床阶段。当前50亿美元C轮融资刷新全球biotech单轮纪录，验证了海外资本对AIDD领域的高关注度，但来源未披露估值、临床成功率或商业化收入等关键验证信号，判断边界限于融资事件本身及公司研发目标表述。",
+        "validated_signals": [
+          "完成50亿美元C轮融资，由Greenoaks和Sequoia Capital联合领投，a16z等新投资人跟投，Alphabet继续追投。",
+          "三轮融资累计约77亿美元。",
+          "公司正在扩展其专有药物设计引擎（IsoDDE）和AI设计的治疗候选管线。"
+        ],
+        "risks": [
+          "来源未披露临床成功率、候选药物进展或商业化收入，融资规模不直接等同于研发成果验证。",
+          "AI药物设计引擎的实际产出效率及临床转化效果仍需时间验证。"
+        ],
+        "sector": "药物研发与生命科学",
+        "investment_thesis": {
+          "statement": "资本押注的核心变量是Isomorphic Labs的AI药物设计引擎（IsoDDE）能否持续产出候选药物并推进至临床阶段。当前50亿美元C轮融资刷新全球biotech单轮纪录，验证了海外资本对AIDD领域的高关注度，但来源未披露估值、临床成功率或商业化收入等关键验证信号，判断边界限于融资事件本身及公司研发目标表述。",
+          "evidence_signals": [
+            "完成50亿美元C轮融资，由Greenoaks和Sequoia Capital联合领投，a16z等新投资人跟投，Alphabet继续追投。",
+            "三轮融资累计约77亿美元。",
+            "公司正在扩展其专有药物设计引擎（IsoDDE）和AI设计的治疗候选管线。"
+          ],
+          "risks": [
+            "来源未披露临床成功率、候选药物进展或商业化收入，融资规模不直接等同于研发成果验证。",
+            "AI药物设计引擎的实际产出效率及临床转化效果仍需时间验证。"
+          ],
+          "institutional_rationale_status": "not_disclosed"
+        }
+      },
+      "entity_links": [
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "IsoDDE",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "founded_by",
+          "target_kind": "person",
+          "research_name": "Demis Hassabis",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Greenoaks",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Sequoia Capital",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Andreessen Horowitz (a16z)",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Alphabet",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Thrive Capital",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "MGX",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "GV",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "CapitalG",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Temasek",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "UK Sovereign AI Fund",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        }
+      ],
+      "funding_history": [
+        {
+          "event_id": "EV-37033773022d2d39",
+          "date": "2026-11-27",
+          "title": "AI制药大额融资刷新纪录，出海商业化与验证环节有望打开增量空间",
+          "amount": "50亿美元",
+          "source_refs": [
+            "SA-baeea2bfb7e323e2"
+          ]
+        }
+      ],
+      "research_sources": [
+        {
+          "source_id": "FISRC-f6380e22b0c00789",
+          "source_url": "https://m.sohu.com/a/1107338826_122014422",
+          "title": "AI制药大额融资刷新纪录，出海商业化与验证环节有望打开增量空间",
+          "publisher": "m.sohu.com",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2026-11-30T00:16:28.835Z",
+          "content_hash": "39948d1c3a356fa91248bb90294d4b7586ea3dd3dd942f6adbc467bc4333ce41",
+          "source_artifact_id": "SA-baeea2bfb7e323e2",
+          "raw_id": "RAW-6bc972f70af71c14",
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-2cce17f778912ab3",
+          "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
+          "title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
+          "publisher": "isomorphiclabs.com",
+          "source_class": "official_candidate",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-11-27T00:41:17.413Z",
+          "content_hash": "3e7f17016bb74b55",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-1d53e70850d4f23d",
+          "source_url": "https://x.com/yuyy614893671/status/2054216172330258661",
+          "title": "金融汪 (@yuyy614893671) on X",
+          "publisher": "x.com",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-11-30T00:39:42.179Z",
+          "content_hash": "ed06c83316e80765",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "unverified"
+        }
+      ],
+      "model_provenance": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "attempts": 1,
+        "prompt_version": "FUNDING-INSIGHT-DEEPSEEK-V1.8",
+        "generated_at": "2026-11-30T00:39:56.138Z"
+      },
+      "auto_publish_gate": {
+        "passed": true,
+        "problems": [],
+        "gate_version": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1"
+      },
+      "publication_status": "auto_published",
+      "published_at": "2026-11-30T00:39:56.138Z",
+      "customer_research": {
+        "status": "no_verified_customer_found",
+        "verified_customer_count": 0,
+        "searched_source_count": 3
+      },
+      "entity_link_coverage": {
+        "products": {
+          "linked": 0,
+          "total": 1,
+          "unresolved_names": [
+            "IsoDDE"
+          ]
+        },
+        "founders": {
+          "linked": 0,
+          "total": 1,
+          "unresolved_names": [
+            "Demis Hassabis"
+          ]
+        }
+      },
+      "source_event_ids": [
+        "EV-37033773022d2d39"
+      ],
+      "aggregation": {
+        "key": "EN-79c0b01d7258dd9a|series_c|USD:exact:5000000000:::|2026-11-27",
+        "event_count": 1,
+        "strategy": "reviewed_funding_subject",
+        "subject_id": "EN-79c0b01d7258dd9a",
+        "source_card_count": 1
+      },
+      "historical_rounds": [
+        {
+          "funding_insight_id": "FI-c469fc56ed0f868c",
+          "event_ids": [
+            "EV-37033773022d2d39"
+          ],
+          "round": "C轮",
+          "round_code": "series_c",
+          "round_original": "C轮",
+          "amount_original": "50亿美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 5000000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "50 亿美元"
+          },
+          "announced_at": "2026-11-27",
+          "disclosure_status": "disclosed",
+          "is_summary": false,
+          "counts_toward_known_total": true,
+          "is_current": true,
+          "investors": [
+            {
+              "name": "Greenoaks",
+              "role": "本轮联合领投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-2cce17f778912ab3",
+                  "quote": "The round was co-led by Greenoaks and Sequoia Capital",
+                  "source_content_hash": "3e7f17016bb74b55",
+                  "quote_hash": "d6154167c0a299c06b42e1f595574692b8c169e0ff817e7698c090af66bbce67"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-97bea5e589d4d7"
+            },
+            {
+              "name": "Sequoia Capital",
+              "role": "本轮联合领投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-2cce17f778912ab3",
+                  "quote": "The round was co-led by Greenoaks and Sequoia Capital",
+                  "source_content_hash": "3e7f17016bb74b55",
+                  "quote_hash": "d6154167c0a299c06b42e1f595574692b8c169e0ff817e7698c090af66bbce67"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-862e0e7d2ba5cf"
+            },
+            {
+              "name": "Andreessen Horowitz (a16z)",
+              "role": "本轮参投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-2cce17f778912ab3",
+                  "quote": "alongside Andreessen Horowitz (a16z) and several other new investors",
+                  "source_content_hash": "3e7f17016bb74b55",
+                  "quote_hash": "6da991f0583b9efe74164a18b6542c8f7081a2a5b292aa482c166fe16cb84279"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-b8a0e793124952"
+            },
+            {
+              "name": "Alphabet",
+              "role": "本轮参投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-2cce17f778912ab3",
+                  "quote": "with continued significant investment from Alphabet",
+                  "source_content_hash": "3e7f17016bb74b55",
+                  "quote_hash": "f4dbb6bb853a91cf98b9602718f63c023d254d09a0a7ca27fcc2d939471d6de8"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-7cba4d104aba24"
+            },
+            {
+              "name": "Thrive Capital",
+              "role": "本轮参投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-2cce17f778912ab3",
+                  "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
+                  "source_content_hash": "3e7f17016bb74b55",
+                  "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-5f293d18e41f5e"
+            },
+            {
+              "name": "MGX",
+              "role": "本轮参投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-2cce17f778912ab3",
+                  "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
+                  "source_content_hash": "3e7f17016bb74b55",
+                  "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-e32837677acc56"
+            },
+            {
+              "name": "GV",
+              "role": "本轮参投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-2cce17f778912ab3",
+                  "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
+                  "source_content_hash": "3e7f17016bb74b55",
+                  "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-90d5bb78e64004"
+            },
+            {
+              "name": "CapitalG",
+              "role": "本轮参投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-2cce17f778912ab3",
+                  "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
+                  "source_content_hash": "3e7f17016bb74b55",
+                  "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-afc832a9562443"
+            },
+            {
+              "name": "Temasek",
+              "role": "本轮参投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-2cce17f778912ab3",
+                  "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
+                  "source_content_hash": "3e7f17016bb74b55",
+                  "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-91885d8d9e5635"
+            },
+            {
+              "name": "UK Sovereign AI Fund",
+              "role": "本轮参投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-2cce17f778912ab3",
+                  "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
+                  "source_content_hash": "3e7f17016bb74b55",
+                  "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-266f437b7afea1"
+            }
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-f6380e22b0c00789",
+              "quote": "谷歌DeepMind旗下的AI制药公司IsomorphicLabs发布公告称，完成50亿美元的C轮融资。",
+              "source_content_hash": "39948d1c3a356fa91248bb90294d4b7586ea3dd3dd942f6adbc467bc4333ce41",
+              "quote_hash": "413ceffd1eee03355a299537315369ee6642feab6c9c9e23a59a08c53fb65837"
+            },
+            {
+              "source_id": "FISRC-f6380e22b0c00789",
+              "quote": "完成50亿美元的C轮融资。Greenoaks和红杉资本联合领投，a16z等一批新投资人跟投，Alphabet继续追投。",
+              "source_content_hash": "39948d1c3a356fa91248bb90294d4b7586ea3dd3dd942f6adbc467bc4333ce41",
+              "quote_hash": "bd49b1e6aadb6028df5db673bd18bba531e2b6942f2c258e2a9d335b958ab99a"
+            },
+            {
+              "source_id": "FISRC-2cce17f778912ab3",
+              "quote": "Isomorphic Labs announces it has raised $5 Billion in Series C funding.",
+              "source_content_hash": "3e7f17016bb74b55",
+              "quote_hash": "e48ae8d3e50d3ffa22197db4cbc8aa7fa06002f6f7d1c4511af6a8b8aa61e7d5"
+            }
+          ]
+        }
+      ],
+      "market_scope": {
+        "market_region": "CN",
+        "china_market_match": true,
+        "china_market_basis": [
+          "event_market"
+        ],
+        "source_registry_ids": []
+      },
+      "product_form": {
+        "id": "model-api",
+        "name": "模型与 API",
+        "dimension": "financing_product_form"
+      },
+      "market_category": {
+        "id": "industry",
+        "name": "行业 AI",
+        "dimension": "financing_sector"
+      },
+      "market_subcategory": {
+        "id": "life-sciences",
+        "name": "药物研发与生命科学",
+        "dimension": "financing_subsector"
+      },
+      "market_application": null,
+      "links": {
+        "company": "",
+        "relation_map": "",
+        "funding_event": "data-center.html?view=events&detail=event&id=EV-37033773022d2d39"
+      },
+      "financing_tags": {
+        "version": "AI-FUNDING-TAGS-1.0",
+        "scope": "included",
+        "status": "classified",
+        "sector": {
+          "id": "industry",
+          "name": "行业 AI"
+        },
+        "subsector": {
+          "id": "life-sciences",
+          "name": "药物研发与生命科学"
+        },
+        "product_form": {
+          "id": "model-api",
+          "name": "模型与 API"
+        },
+        "customers": [],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-2cce17f778912ab3",
+            "quote": "Isomorphic Labs is focussed on designing and developing new medicines with AI"
+          },
+          {
+            "source_id": "FISRC-2cce17f778912ab3",
+            "quote": "scaling its proprietary drug design engine (IsoDDE)"
+          }
+        ],
+        "rationale": "Isomorphic Labs 用 AI 设计开发新药，核心产品为药物设计引擎，属于生命科学行业 AI。"
+      },
+      "source_card_ids": [
+        "FI-c469fc56ed0f868c"
+      ]
+    },
+    {
+      "schema_version": "FUNDING-INSIGHT-V1.3",
+      "funding_insight_id": "FI-d0734d05676dad8b",
+      "triggered_by_event_id": "EV-59067b4234f40506",
+      "as_of_date": "2026-11-30",
+      "company": {
+        "entity_id": "EN-55ea079a5f276b45",
+        "name": "nextesy",
+        "full_name": "nextesy",
+        "website": "",
+        "summary": "苏黎世AI初创公司，开发AI软件自动化中小企业、自由职业者和信托机构的行政业务流程，包括簿记和年终结账。",
+        "headquarters": "苏黎世",
+        "founders": [
+          {
+            "name": "Aleks Grujic",
+            "role": "",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-385746562d5e759c",
+                "quote": "It was founded in 2023 by Aleks Grujic, Dario Fazlic, Milan Kuzmanovic, Stefan Mitrovic and Milos Calija.",
+                "source_content_hash": "d68cb843bb556050",
+                "quote_hash": "c2e91242203ae17b73cc2a0ddf38b0e69f1fd62b9cbe8ff26f9c86e2d9145eb8"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Dario Fazlic",
+            "role": "",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-385746562d5e759c",
+                "quote": "It was founded in 2023 by Aleks Grujic, Dario Fazlic, Milan Kuzmanovic, Stefan Mitrovic and Milos Calija.",
+                "source_content_hash": "d68cb843bb556050",
+                "quote_hash": "c2e91242203ae17b73cc2a0ddf38b0e69f1fd62b9cbe8ff26f9c86e2d9145eb8"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Milan Kuzmanovic",
+            "role": "联合首席执行官",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-385746562d5e759c",
+                "quote": "It was founded in 2023 by Aleks Grujic, Dario Fazlic, Milan Kuzmanovic, Stefan Mitrovic and Milos Calija.",
+                "source_content_hash": "d68cb843bb556050",
+                "quote_hash": "c2e91242203ae17b73cc2a0ddf38b0e69f1fd62b9cbe8ff26f9c86e2d9145eb8"
+              },
+              {
+                "source_id": "FISRC-11b9fc268650f470",
+                "quote": "said Dr. Milan Kuzmanovic, who takes on the role of Co-CEO of nextesy with the close of the round.",
+                "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+                "quote_hash": "8ddb39f62056b8362bdbea77162ee901872bd7515668023aa8bf2669472c96ad"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Stefan Mitrovic",
+            "role": "",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-385746562d5e759c",
+                "quote": "It was founded in 2023 by Aleks Grujic, Dario Fazlic, Milan Kuzmanovic, Stefan Mitrovic and Milos Calija.",
+                "source_content_hash": "d68cb843bb556050",
+                "quote_hash": "c2e91242203ae17b73cc2a0ddf38b0e69f1fd62b9cbe8ff26f9c86e2d9145eb8"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Milos Calija",
+            "role": "",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-385746562d5e759c",
+                "quote": "It was founded in 2023 by Aleks Grujic, Dario Fazlic, Milan Kuzmanovic, Stefan Mitrovic and Milos Calija.",
+                "source_content_hash": "d68cb843bb556050",
+                "quote_hash": "c2e91242203ae17b73cc2a0ddf38b0e69f1fd62b9cbe8ff26f9c86e2d9145eb8"
+              }
+            ],
+            "entity_id": null
+          }
+        ],
+        "team_size": {
+          "value": "11-50人",
+          "observed_at": "2026-11-26",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-acb2ecba87869b50",
+              "quote": "Team\n 11-50 people",
+              "source_content_hash": "af01b0e5653f4d99",
+              "quote_hash": "6f2125b6b334f1fbc56962f53b708463f49e1e0dc3b4c71c16d46229a6c4967f"
+            }
+          ]
+        },
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-11b9fc268650f470",
+            "quote": "nextesy, a Zurich-based AI startup automating business administration",
+            "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+            "quote_hash": "18d40f608b0baa97443c37786801c89f5fabd0f69d49cd56c20315d2fee07374"
+          },
+          {
+            "source_id": "FISRC-385746562d5e759c",
+            "quote": "Zurich-based nextesy, which automates bookkeeping and business administration for SMEs, freelancers and fiduciaries",
+            "source_content_hash": "d68cb843bb556050",
+            "quote_hash": "9e1a842658c2ca5a2edebb0b1fc2e60de5877f07cedcab5e57316702fc5d3250"
+          }
+        ],
+        "application_entity_id": "EN-55ea079a5f276b45",
+        "canonical_entity_consistent": false
+      },
+      "financing": {
+        "round": "种子轮",
+        "amount": "€9.48 million",
+        "total_raised": "",
+        "announced_at": "2026-11-27",
+        "investor_disclosure_status": "disclosed",
+        "investors": [
+          {
+            "name": "Swisscom Ventures",
+            "role": "本轮领投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-11b9fc268650f470",
+                "quote": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors, among others.",
+                "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+                "quote_hash": "4f4c66166042d3b9e2c583560951383723aad13485c0bddbefadd8891bbd88a6"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-b1b26397395849"
+          },
+          {
+            "name": "HIAG Beteiligung Holding AG",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-11b9fc268650f470",
+                "quote": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors, among others.",
+                "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+                "quote_hash": "4f4c66166042d3b9e2c583560951383723aad13485c0bddbefadd8891bbd88a6"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-afb0c82e37d260"
+          },
+          {
+            "name": "Fifth Quarter Ventures",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-11b9fc268650f470",
+                "quote": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors, among others.",
+                "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+                "quote_hash": "4f4c66166042d3b9e2c583560951383723aad13485c0bddbefadd8891bbd88a6"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-23250ef0c9481f"
+          },
+          {
+            "name": "Herbert VC",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-11b9fc268650f470",
+                "quote": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors, among others.",
+                "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+                "quote_hash": "4f4c66166042d3b9e2c583560951383723aad13485c0bddbefadd8891bbd88a6"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-c290c481c45786"
+          },
+          {
+            "name": "Look AI Ventures",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-11b9fc268650f470",
+                "quote": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors, among others.",
+                "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+                "quote_hash": "4f4c66166042d3b9e2c583560951383723aad13485c0bddbefadd8891bbd88a6"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-d1d38163e5f222"
+          }
+        ],
+        "other_round_investors": [
+          {
+            "name": "Fifth Quarter Ventures",
+            "role": "前种子轮领投方之一",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-385746562d5e759c",
+                "quote": "It is also a big step up from nextesy’s €3.5M (CHF 3.3M) pre-seed round in February 2025, led by business angels and Fifth Quarter Ventures.",
+                "source_content_hash": "d68cb843bb556050",
+                "quote_hash": "d1f9e1e8676ca5d126bc30d653195b36d2acd0e2c3f1d877ead20ed4350a2c11"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-23250ef0c9481f"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-11b9fc268650f470",
+            "quote": "Zurich-based nextesy raises €9.48 million to put business administration on autopilot with AI agents",
+            "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+            "quote_hash": "8f8d6fe0fce9623382ef321a37ec5e8200d2f81530c2640da93fbbe810c0ff2a"
+          },
+          {
+            "source_id": "FISRC-11b9fc268650f470",
+            "quote": "nextesy, a Zurich-based AI startup automating business administration, has closed a €9.48 million ($10.4 million) Seed round",
+            "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+            "quote_hash": "d70da3bcd50e8770e5422972ce90066ad2135e3b69e95d115f465096ef0b20a5"
+          },
+          {
+            "source_id": "FISRC-385746562d5e759c",
+            "quote": "Nextesy, a Zurich-based AI startup that automates business administration, has closed a €9M ($10.4M) seed round.",
+            "source_content_hash": "d68cb843bb556050",
+            "quote_hash": "df266dc02eaa172e9aefbb13b83134fb02996c9d6250f11561eee94c3bb4caae"
+          }
+        ],
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "€9.48 million",
+        "amount_normalized": {
+          "currency": "EUR",
+          "value": 9480000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "948 万欧元"
+        },
+        "total_raised_original": "",
+        "total_raised_normalized": {
+          "currency": "",
+          "value": null,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "undisclosed",
+          "display_zh": ""
+        },
+        "risk_markers": [],
+        "disclosures": [
+          {
+            "event_id": "EV-59067b4234f40506",
+            "round_original": "种子轮",
+            "amount": "€9.48 million",
+            "announced_at": "2026-11-27",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-11b9fc268650f470",
+                "quote": "Zurich-based nextesy raises €9.48 million to put business administration on autopilot with AI agents",
+                "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+                "quote_hash": "8f8d6fe0fce9623382ef321a37ec5e8200d2f81530c2640da93fbbe810c0ff2a"
+              },
+              {
+                "source_id": "FISRC-11b9fc268650f470",
+                "quote": "nextesy, a Zurich-based AI startup automating business administration, has closed a €9.48 million ($10.4 million) Seed round",
+                "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+                "quote_hash": "d70da3bcd50e8770e5422972ce90066ad2135e3b69e95d115f465096ef0b20a5"
+              },
+              {
+                "source_id": "FISRC-385746562d5e759c",
+                "quote": "Nextesy, a Zurich-based AI startup that automates business administration, has closed a €9M ($10.4M) seed round.",
+                "source_content_hash": "d68cb843bb556050",
+                "quote_hash": "df266dc02eaa172e9aefbb13b83134fb02996c9d6250f11561eee94c3bb4caae"
+              }
+            ]
+          }
+        ],
+        "disclosure_status": "disclosed",
+        "cumulative_amount": {
+          "original": "",
+          "normalized": {
+            "currency": "",
+            "value": null,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "undisclosed",
+            "display_zh": ""
+          },
+          "basis": "known_rounds_only",
+          "known_round_totals": [
+            {
+              "currency": "EUR",
+              "value": 9480000,
+              "min_value": null,
+              "max_value": null,
+              "unit": "base",
+              "round_count": 1,
+              "status": "exact",
+              "display_zh": "948 万欧元"
+            }
+          ],
+          "historical_round_count": 1
+        },
+        "current_source_ids": [
+          "FISRC-11b9fc268650f470",
+          "FISRC-385746562d5e759c"
+        ]
+      },
+      "products": [
+        {
+          "name": "nextesy平台",
+          "description": "AI驱动的簿记与行政自动化平台，可分类收据、提取数据、匹配银行交易，端到端处理簿记。",
+          "target_customers": "瑞士中小企业、自由职业者和信托机构",
+          "features": [
+            "分类收据",
+            "提取数据",
+            "匹配银行交易",
+            "端到端簿记"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-acb2ecba87869b50",
+              "quote": "The platform classifies receipts, extracts the data, matches bank transactions and carries the bookkeeping end to end for SMEs, freelancers and fiduciaries.",
+              "source_content_hash": "af01b0e5653f4d99",
+              "quote_hash": "41fdc0bb977ac992d3b3a7edefa2842938dffa6eb3dc45db7b42f42218c41c2e"
+            }
+          ],
+          "entity_id": null
+        },
+        {
+          "name": "eOS",
+          "description": "下一代操作系统，旨在帮助企业以数据为基础进行AI驱动的增长。",
+          "target_customers": "企业",
+          "features": [
+            "以企业数据为基础",
+            "支持AI驱动增长"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-11b9fc268650f470",
+              "quote": "The Swiss startup states that it is developing the next-generation operating system (eOS) that empowers companies to use their data as the foundation for AI-driven growth.",
+              "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+              "quote_hash": "1ef85eb4eb5cff3cd70e6402880681f0d670dbe6de797e4457a271d68df54e94"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "customers": [],
+      "comparisons": [
+        {
+          "name": "Kabilio",
+          "product": "西班牙会计事务所AI",
+          "scenario": "西班牙会计事务所",
+          "target_customer": "西班牙会计事务所",
+          "funding_summary": "1000万欧元",
+          "core_difference": "Kabilio面向西班牙会计事务所，nextesy面向瑞士中小企业、自由职业者和信托机构。",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-acb2ecba87869b50",
+              "quote": "just under Kabilio’s €10M for Spanish accounting firms",
+              "source_content_hash": "af01b0e5653f4d99",
+              "quote_hash": "f848bbe588291d8a3bc02352d0b1acd73768ad87cecc6841d8afb4a9ccf3ebb6"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "metrics": [
+        {
+          "label": "本轮融资金额",
+          "value": "948万欧元（1040万美元）",
+          "observed_at": "2026-11-27",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-11b9fc268650f470",
+              "quote": "has closed a €9.48 million ($10.4 million) Seed round",
+              "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+              "quote_hash": "2d63a87905af5f4d1fe59f2a1e8ab8e444d980939ed8a1d016fb6dbe961e8ed5"
+            }
+          ]
+        },
+        {
+          "label": "活跃客户数",
+          "value": "超过2000",
+          "observed_at": "2026-08",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-11b9fc268650f470",
+              "quote": "In August this year, it announced it had surpassed 2,000 active customers.",
+              "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+              "quote_hash": "2be95cf5ca53fa37233316e76f1a6adae29b6ea061b451e39905441e1176492c"
+            }
+          ]
+        },
+        {
+          "label": "前种子轮融资额",
+          "value": "360万欧元（330万瑞士法郎）",
+          "observed_at": "2025",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-11b9fc268650f470",
+              "quote": "In 2025, the company raised € 3.6 million (CHF 3.3 million) in a pre-Seed round.",
+              "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+              "quote_hash": "2b985896db805b47471c7615066a8e9f2d78e70e2152cf469d87ba980f95e726"
+            }
+          ]
+        },
+        {
+          "label": "成立年份",
+          "value": "2023",
+          "observed_at": "2026-11-27",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-11b9fc268650f470",
+              "quote": "Founded in 2023, nextesy is a recognised startup within the ETH Zurich and HSG ecosystems.",
+              "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+              "quote_hash": "ec8fdb0fa41d1e48f4eda02a75a15b95e91b922a150a71c7651f9fe2c8c92d30"
+            }
+          ]
+        }
+      ],
+      "quotes": [],
+      "analysis": {
+        "investment_rationale": [],
+        "capital_judgment": "资本押注的核心变量是nextesy能否将瑞士簿记自动化能力转化为可规模化的AI智能体，并实现年终结账全自动。已验证信号包括：2026年4月底公开上市后不久客户数超过2000，以及本轮由瑞士电信旗下Swisscom Ventures领投的948万欧元种子轮。证据边界在于：来源未披露本轮估值、收入或留存数据，客户数仅为时点披露，年终结账全自动仍处于开发目标阶段。",
+        "validated_signals": [
+          "2026年8月披露活跃客户超过2000",
+          "2026年4月底公开上市",
+          "完成948万欧元种子轮融资"
+        ],
+        "risks": [
+          "年终结账全自动仍为开发目标，尚未验证可完全无人化运行",
+          "来源未披露收入、留存或估值数据，客户数仅为时点披露",
+          "国际扩张计划尚处早期，跨境簿记规则适配能力待验证"
+        ],
+        "sector": "财务、人力与企业管理",
+        "investment_thesis": {
+          "statement": "资本押注的核心变量是nextesy能否将瑞士簿记自动化能力转化为可规模化的AI智能体，并实现年终结账全自动。已验证信号包括：2026年4月底公开上市后不久客户数超过2000，以及本轮由瑞士电信旗下Swisscom Ventures领投的948万欧元种子轮。证据边界在于：来源未披露本轮估值、收入或留存数据，客户数仅为时点披露，年终结账全自动仍处于开发目标阶段。",
+          "evidence_signals": [
+            "2026年8月披露活跃客户超过2000",
+            "2026年4月底公开上市",
+            "完成948万欧元种子轮融资"
+          ],
+          "risks": [
+            "年终结账全自动仍为开发目标，尚未验证可完全无人化运行",
+            "来源未披露收入、留存或估值数据，客户数仅为时点披露",
+            "国际扩张计划尚处早期，跨境簿记规则适配能力待验证"
+          ],
+          "institutional_rationale_status": "not_disclosed"
+        }
+      },
+      "entity_links": [
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "nextesy平台",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "eOS",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "founded_by",
+          "target_kind": "person",
+          "research_name": "Aleks Grujic",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "founded_by",
+          "target_kind": "person",
+          "research_name": "Dario Fazlic",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "founded_by",
+          "target_kind": "person",
+          "research_name": "Milan Kuzmanovic",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "founded_by",
+          "target_kind": "person",
+          "research_name": "Stefan Mitrovic",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "founded_by",
+          "target_kind": "person",
+          "research_name": "Milos Calija",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Swisscom Ventures",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "HIAG Beteiligung Holding AG",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Fifth Quarter Ventures",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Herbert VC",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Look AI Ventures",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_other_round",
+          "target_kind": "organization",
+          "research_name": "Fifth Quarter Ventures",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "compared_with",
+          "target_kind": "organization",
+          "research_name": "Kabilio",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        }
+      ],
+      "funding_history": [
+        {
+          "event_id": "EV-59067b4234f40506",
+          "date": "2026-11-27",
+          "title": "苏黎世nextesy融资948万欧元，用AI智能体实现企业管理自动化",
+          "amount": "€9.48 million",
+          "source_refs": [
+            "SA-34fff15d5f9d6a46"
+          ]
+        }
+      ],
+      "research_sources": [
+        {
+          "source_id": "FISRC-11b9fc268650f470",
+          "source_url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
+          "title": "苏黎世nextesy融资948万欧元，用AI智能体实现企业管理自动化",
+          "publisher": "www.eu-startups.com",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2026-11-30T00:17:49.692Z",
+          "content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+          "source_artifact_id": "SA-34fff15d5f9d6a46",
+          "raw_id": "RAW-adc12dfed7360040",
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-acb2ecba87869b50",
+          "source_url": "https://www.sesamers.com/funding/nextesy-raises-10-4m-seed-swisscom-ventures-ai-bookkeeping/",
+          "title": "nextesy raises $10.4M seed led by Swisscom Ventures for AI bookkeeping",
+          "publisher": "sesamers.com",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-11-30T00:39:36.955Z",
+          "content_hash": "af01b0e5653f4d99",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "unverified"
+        },
+        {
+          "source_id": "FISRC-385746562d5e759c",
+          "source_url": "https://www.therecursive.com/nextesy-swiss-ai-startup-with-balkan-roots-raises-eur9m-seed-led-by-swisscom-ventures/",
+          "title": "Nextesy Raises €9M Seed Led by Swisscom Ventures",
+          "publisher": "therecursive.com",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-11-30T00:39:41.113Z",
+          "content_hash": "d68cb843bb556050",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "current_round"
+        }
+      ],
+      "model_provenance": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "attempts": 1,
+        "prompt_version": "FUNDING-INSIGHT-DEEPSEEK-V1.8",
+        "generated_at": "2026-11-30T00:40:04.227Z"
+      },
+      "auto_publish_gate": {
+        "passed": true,
+        "problems": [],
+        "gate_version": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1"
+      },
+      "publication_status": "auto_published",
+      "published_at": "2026-11-30T00:40:04.227Z",
+      "customer_research": {
+        "status": "no_verified_customer_found",
+        "verified_customer_count": 0,
+        "searched_source_count": 3
+      },
+      "entity_link_coverage": {
+        "products": {
+          "linked": 0,
+          "total": 2,
+          "unresolved_names": [
+            "eOS",
+            "nextesy平台"
+          ]
+        },
+        "founders": {
+          "linked": 0,
+          "total": 5,
+          "unresolved_names": [
+            "Aleks Grujic",
+            "Dario Fazlic",
+            "Milan Kuzmanovic",
+            "Milos Calija",
+            "Stefan Mitrovic"
+          ]
+        }
+      },
+      "source_event_ids": [
+        "EV-59067b4234f40506"
+      ],
+      "aggregation": {
+        "key": "EN-55ea079a5f276b45|seed|EUR:exact:9480000:::|2026-11-27",
+        "event_count": 1,
+        "strategy": "reviewed_funding_subject",
+        "subject_id": "EN-55ea079a5f276b45",
+        "source_card_count": 1
+      },
+      "historical_rounds": [
+        {
+          "funding_insight_id": "FI-d0734d05676dad8b",
+          "event_ids": [
+            "EV-59067b4234f40506"
+          ],
+          "round": "种子轮",
+          "round_code": "seed",
+          "round_original": "种子轮",
+          "amount_original": "€9.48 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 9480000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "948 万欧元"
+          },
+          "announced_at": "2026-11-27",
+          "disclosure_status": "disclosed",
+          "is_summary": false,
+          "counts_toward_known_total": true,
+          "is_current": true,
+          "investors": [
+            {
+              "name": "Swisscom Ventures",
+              "role": "本轮领投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-11b9fc268650f470",
+                  "quote": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors, among others.",
+                  "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+                  "quote_hash": "4f4c66166042d3b9e2c583560951383723aad13485c0bddbefadd8891bbd88a6"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-b1b26397395849"
+            },
+            {
+              "name": "HIAG Beteiligung Holding AG",
+              "role": "本轮参投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-11b9fc268650f470",
+                  "quote": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors, among others.",
+                  "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+                  "quote_hash": "4f4c66166042d3b9e2c583560951383723aad13485c0bddbefadd8891bbd88a6"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-afb0c82e37d260"
+            },
+            {
+              "name": "Fifth Quarter Ventures",
+              "role": "本轮参投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-11b9fc268650f470",
+                  "quote": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors, among others.",
+                  "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+                  "quote_hash": "4f4c66166042d3b9e2c583560951383723aad13485c0bddbefadd8891bbd88a6"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-23250ef0c9481f"
+            },
+            {
+              "name": "Herbert VC",
+              "role": "本轮参投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-11b9fc268650f470",
+                  "quote": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors, among others.",
+                  "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+                  "quote_hash": "4f4c66166042d3b9e2c583560951383723aad13485c0bddbefadd8891bbd88a6"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-c290c481c45786"
+            },
+            {
+              "name": "Look AI Ventures",
+              "role": "本轮参投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-11b9fc268650f470",
+                  "quote": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors, among others.",
+                  "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+                  "quote_hash": "4f4c66166042d3b9e2c583560951383723aad13485c0bddbefadd8891bbd88a6"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-d1d38163e5f222"
+            }
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-11b9fc268650f470",
+              "quote": "Zurich-based nextesy raises €9.48 million to put business administration on autopilot with AI agents",
+              "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+              "quote_hash": "8f8d6fe0fce9623382ef321a37ec5e8200d2f81530c2640da93fbbe810c0ff2a"
+            },
+            {
+              "source_id": "FISRC-11b9fc268650f470",
+              "quote": "nextesy, a Zurich-based AI startup automating business administration, has closed a €9.48 million ($10.4 million) Seed round",
+              "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+              "quote_hash": "d70da3bcd50e8770e5422972ce90066ad2135e3b69e95d115f465096ef0b20a5"
+            },
+            {
+              "source_id": "FISRC-385746562d5e759c",
+              "quote": "Nextesy, a Zurich-based AI startup that automates business administration, has closed a €9M ($10.4M) seed round.",
+              "source_content_hash": "d68cb843bb556050",
+              "quote_hash": "df266dc02eaa172e9aefbb13b83134fb02996c9d6250f11561eee94c3bb4caae"
+            }
+          ]
+        }
+      ],
+      "market_scope": {
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "china_market_basis": [],
+        "source_registry_ids": []
+      },
+      "product_form": {
+        "id": "enterprise-software",
+        "name": "企业软件",
+        "dimension": "financing_product_form"
+      },
+      "market_category": {
+        "id": "enterprise",
+        "name": "企业通用 AI",
+        "dimension": "financing_sector"
+      },
+      "market_subcategory": {
+        "id": "finance-hr",
+        "name": "财务、人力与企业管理",
+        "dimension": "financing_subsector"
+      },
+      "market_application": null,
+      "links": {
+        "company": "",
+        "relation_map": "",
+        "funding_event": "data-center.html?view=events&detail=event&id=EV-59067b4234f40506"
+      },
+      "financing_tags": {
+        "version": "AI-FUNDING-TAGS-1.0",
+        "scope": "included",
+        "status": "classified",
+        "sector": {
+          "id": "enterprise",
+          "name": "企业通用 AI"
+        },
+        "subsector": {
+          "id": "finance-hr",
+          "name": "财务、人力与企业管理"
+        },
+        "product_form": {
+          "id": "enterprise-software",
+          "name": "企业软件"
+        },
+        "customers": [
+          {
+            "id": "business",
+            "name": "企业"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-385746562d5e759c",
+            "quote": "Zurich-based nextesy, which automates bookkeeping and business administration for SMEs, freelancers and fiduciaries"
+          },
+          {
+            "source_id": "FISRC-acb2ecba87869b50",
+            "quote": "The platform classifies receipts, extracts the data, matches bank transactions and carries the bookkeeping end to end for SMEs, freelancers and fiduciaries."
+          }
+        ],
+        "rationale": "nextesy 为中小企业、自由职业者和受托机构自动完成记账与业务管理，属于企业财务流程软件。"
+      },
+      "source_card_ids": [
+        "FI-d0734d05676dad8b"
       ]
     },
     {
@@ -712360,6 +714025,632 @@
       "products": [
         {
           "name": "SPCTRone"
+        }
+      ]
+    },
+    {
+      "funding_insight_id": "FI-c469fc56ed0f868c",
+      "triggered_by_event_id": "EV-37033773022d2d39",
+      "source_event_ids": [
+        "EV-37033773022d2d39"
+      ],
+      "subject_card_id": "FI-c469fc56ed0f868c",
+      "as_of_date": "2026-11-30",
+      "market_scope": {
+        "market_region": "CN",
+        "china_market_match": true,
+        "china_market_basis": [
+          "event_market"
+        ],
+        "source_registry_ids": []
+      },
+      "company": {
+        "entity_id": "EN-79c0b01d7258dd9a",
+        "application_entity_id": "EN-79c0b01d7258dd9a",
+        "name": "Isomorphic Labs",
+        "full_name": "Isomorphic Labs",
+        "summary": "谷歌DeepMind旗下的AI制药公司，专注于用AI设计和开发新药。",
+        "website": "https://www.isomorphiclabs.com/",
+        "headquarters": "伦敦",
+        "founders": [
+          {
+            "name": "Demis Hassabis",
+            "role": "创始人兼CEO",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-1d53e70850d4f23d",
+                "quote": "由 DeepMind 创始人 Sir Demis Hassabis 亲自挂帅担任 CEO",
+                "source_content_hash": "ed06c83316e80765",
+                "quote_hash": "9635801faa14cb8485bd8ab57b6cb616357b15d67907293c92710644e2b93f1a"
+              }
+            ],
+            "entity_id": null
+          }
+        ]
+      },
+      "financing": {
+        "round": "C轮",
+        "round_code": "series_c",
+        "round_original": "C轮",
+        "amount": "50亿美元",
+        "amount_original": "50亿美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 5000000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "50 亿美元"
+        },
+        "announced_at": "2026-11-27",
+        "disclosure_status": "disclosed",
+        "investor_disclosure_status": "disclosed",
+        "investors": [
+          {
+            "name": "Greenoaks",
+            "role": "本轮联合领投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-2cce17f778912ab3",
+                "quote": "The round was co-led by Greenoaks and Sequoia Capital",
+                "source_content_hash": "3e7f17016bb74b55",
+                "quote_hash": "d6154167c0a299c06b42e1f595574692b8c169e0ff817e7698c090af66bbce67"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-97bea5e589d4d7"
+          },
+          {
+            "name": "Sequoia Capital",
+            "role": "本轮联合领投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-2cce17f778912ab3",
+                "quote": "The round was co-led by Greenoaks and Sequoia Capital",
+                "source_content_hash": "3e7f17016bb74b55",
+                "quote_hash": "d6154167c0a299c06b42e1f595574692b8c169e0ff817e7698c090af66bbce67"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-862e0e7d2ba5cf"
+          },
+          {
+            "name": "Andreessen Horowitz (a16z)",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-2cce17f778912ab3",
+                "quote": "alongside Andreessen Horowitz (a16z) and several other new investors",
+                "source_content_hash": "3e7f17016bb74b55",
+                "quote_hash": "6da991f0583b9efe74164a18b6542c8f7081a2a5b292aa482c166fe16cb84279"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-b8a0e793124952"
+          },
+          {
+            "name": "Alphabet",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-2cce17f778912ab3",
+                "quote": "with continued significant investment from Alphabet",
+                "source_content_hash": "3e7f17016bb74b55",
+                "quote_hash": "f4dbb6bb853a91cf98b9602718f63c023d254d09a0a7ca27fcc2d939471d6de8"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-7cba4d104aba24"
+          },
+          {
+            "name": "Thrive Capital",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-2cce17f778912ab3",
+                "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
+                "source_content_hash": "3e7f17016bb74b55",
+                "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-5f293d18e41f5e"
+          },
+          {
+            "name": "MGX",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-2cce17f778912ab3",
+                "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
+                "source_content_hash": "3e7f17016bb74b55",
+                "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-e32837677acc56"
+          },
+          {
+            "name": "GV",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-2cce17f778912ab3",
+                "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
+                "source_content_hash": "3e7f17016bb74b55",
+                "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-90d5bb78e64004"
+          },
+          {
+            "name": "CapitalG",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-2cce17f778912ab3",
+                "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
+                "source_content_hash": "3e7f17016bb74b55",
+                "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-afc832a9562443"
+          },
+          {
+            "name": "Temasek",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-2cce17f778912ab3",
+                "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
+                "source_content_hash": "3e7f17016bb74b55",
+                "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-91885d8d9e5635"
+          },
+          {
+            "name": "UK Sovereign AI Fund",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-2cce17f778912ab3",
+                "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
+                "source_content_hash": "3e7f17016bb74b55",
+                "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-266f437b7afea1"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-f6380e22b0c00789",
+            "quote": "谷歌DeepMind旗下的AI制药公司IsomorphicLabs发布公告称，完成50亿美元的C轮融资。",
+            "source_content_hash": "39948d1c3a356fa91248bb90294d4b7586ea3dd3dd942f6adbc467bc4333ce41",
+            "quote_hash": "413ceffd1eee03355a299537315369ee6642feab6c9c9e23a59a08c53fb65837"
+          },
+          {
+            "source_id": "FISRC-f6380e22b0c00789",
+            "quote": "完成50亿美元的C轮融资。Greenoaks和红杉资本联合领投，a16z等一批新投资人跟投，Alphabet继续追投。",
+            "source_content_hash": "39948d1c3a356fa91248bb90294d4b7586ea3dd3dd942f6adbc467bc4333ce41",
+            "quote_hash": "bd49b1e6aadb6028df5db673bd18bba531e2b6942f2c258e2a9d335b958ab99a"
+          },
+          {
+            "source_id": "FISRC-2cce17f778912ab3",
+            "quote": "Isomorphic Labs announces it has raised $5 Billion in Series C funding.",
+            "source_content_hash": "3e7f17016bb74b55",
+            "quote_hash": "e48ae8d3e50d3ffa22197db4cbc8aa7fa06002f6f7d1c4511af6a8b8aa61e7d5"
+          }
+        ],
+        "current_source_ids": [
+          "FISRC-f6380e22b0c00789",
+          "FISRC-2cce17f778912ab3"
+        ]
+      },
+      "research_sources": [
+        {
+          "source_id": "FISRC-f6380e22b0c00789",
+          "source_url": "https://m.sohu.com/a/1107338826_122014422",
+          "title": "AI制药大额融资刷新纪录，出海商业化与验证环节有望打开增量空间",
+          "publisher": "m.sohu.com",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2026-11-30T00:16:28.835Z",
+          "content_hash": "39948d1c3a356fa91248bb90294d4b7586ea3dd3dd942f6adbc467bc4333ce41",
+          "source_artifact_id": "SA-baeea2bfb7e323e2",
+          "raw_id": "RAW-6bc972f70af71c14",
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-2cce17f778912ab3",
+          "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
+          "title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
+          "publisher": "isomorphiclabs.com",
+          "source_class": "official_candidate",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-11-27T00:41:17.413Z",
+          "content_hash": "3e7f17016bb74b55",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-1d53e70850d4f23d",
+          "source_url": "https://x.com/yuyy614893671/status/2054216172330258661",
+          "title": "金融汪 (@yuyy614893671) on X",
+          "publisher": "x.com",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-11-30T00:39:42.179Z",
+          "content_hash": "ed06c83316e80765",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "unverified"
+        }
+      ],
+      "financing_tags": {
+        "version": "AI-FUNDING-TAGS-1.0",
+        "scope": "included",
+        "status": "classified",
+        "sector": {
+          "id": "industry",
+          "name": "行业 AI"
+        },
+        "subsector": {
+          "id": "life-sciences",
+          "name": "药物研发与生命科学"
+        },
+        "product_form": {
+          "id": "model-api",
+          "name": "模型与 API"
+        },
+        "customers": [],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-2cce17f778912ab3",
+            "quote": "Isomorphic Labs is focussed on designing and developing new medicines with AI"
+          },
+          {
+            "source_id": "FISRC-2cce17f778912ab3",
+            "quote": "scaling its proprietary drug design engine (IsoDDE)"
+          }
+        ],
+        "rationale": "Isomorphic Labs 用 AI 设计开发新药，核心产品为药物设计引擎，属于生命科学行业 AI。"
+      },
+      "market_category": {
+        "id": "industry",
+        "name": "行业 AI",
+        "dimension": "financing_sector"
+      },
+      "market_subcategory": {
+        "id": "life-sciences",
+        "name": "药物研发与生命科学",
+        "dimension": "financing_subsector"
+      },
+      "product_form": {
+        "id": "model-api",
+        "name": "模型与 API",
+        "dimension": "financing_product_form"
+      },
+      "products": [
+        {
+          "name": "IsoDDE"
+        }
+      ]
+    },
+    {
+      "funding_insight_id": "FI-d0734d05676dad8b",
+      "triggered_by_event_id": "EV-59067b4234f40506",
+      "source_event_ids": [
+        "EV-59067b4234f40506"
+      ],
+      "subject_card_id": "FI-d0734d05676dad8b",
+      "as_of_date": "2026-11-30",
+      "market_scope": {
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "china_market_basis": [],
+        "source_registry_ids": []
+      },
+      "company": {
+        "entity_id": "EN-55ea079a5f276b45",
+        "application_entity_id": "EN-55ea079a5f276b45",
+        "name": "nextesy",
+        "full_name": "nextesy",
+        "summary": "苏黎世AI初创公司，开发AI软件自动化中小企业、自由职业者和信托机构的行政业务流程，包括簿记和年终结账。",
+        "website": "",
+        "headquarters": "苏黎世",
+        "founders": [
+          {
+            "name": "Aleks Grujic",
+            "role": "",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-385746562d5e759c",
+                "quote": "It was founded in 2023 by Aleks Grujic, Dario Fazlic, Milan Kuzmanovic, Stefan Mitrovic and Milos Calija.",
+                "source_content_hash": "d68cb843bb556050",
+                "quote_hash": "c2e91242203ae17b73cc2a0ddf38b0e69f1fd62b9cbe8ff26f9c86e2d9145eb8"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Dario Fazlic",
+            "role": "",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-385746562d5e759c",
+                "quote": "It was founded in 2023 by Aleks Grujic, Dario Fazlic, Milan Kuzmanovic, Stefan Mitrovic and Milos Calija.",
+                "source_content_hash": "d68cb843bb556050",
+                "quote_hash": "c2e91242203ae17b73cc2a0ddf38b0e69f1fd62b9cbe8ff26f9c86e2d9145eb8"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Milan Kuzmanovic",
+            "role": "联合首席执行官",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-385746562d5e759c",
+                "quote": "It was founded in 2023 by Aleks Grujic, Dario Fazlic, Milan Kuzmanovic, Stefan Mitrovic and Milos Calija.",
+                "source_content_hash": "d68cb843bb556050",
+                "quote_hash": "c2e91242203ae17b73cc2a0ddf38b0e69f1fd62b9cbe8ff26f9c86e2d9145eb8"
+              },
+              {
+                "source_id": "FISRC-11b9fc268650f470",
+                "quote": "said Dr. Milan Kuzmanovic, who takes on the role of Co-CEO of nextesy with the close of the round.",
+                "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+                "quote_hash": "8ddb39f62056b8362bdbea77162ee901872bd7515668023aa8bf2669472c96ad"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Stefan Mitrovic",
+            "role": "",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-385746562d5e759c",
+                "quote": "It was founded in 2023 by Aleks Grujic, Dario Fazlic, Milan Kuzmanovic, Stefan Mitrovic and Milos Calija.",
+                "source_content_hash": "d68cb843bb556050",
+                "quote_hash": "c2e91242203ae17b73cc2a0ddf38b0e69f1fd62b9cbe8ff26f9c86e2d9145eb8"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Milos Calija",
+            "role": "",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-385746562d5e759c",
+                "quote": "It was founded in 2023 by Aleks Grujic, Dario Fazlic, Milan Kuzmanovic, Stefan Mitrovic and Milos Calija.",
+                "source_content_hash": "d68cb843bb556050",
+                "quote_hash": "c2e91242203ae17b73cc2a0ddf38b0e69f1fd62b9cbe8ff26f9c86e2d9145eb8"
+              }
+            ],
+            "entity_id": null
+          }
+        ]
+      },
+      "financing": {
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount": "€9.48 million",
+        "amount_original": "€9.48 million",
+        "amount_normalized": {
+          "currency": "EUR",
+          "value": 9480000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "948 万欧元"
+        },
+        "announced_at": "2026-11-27",
+        "disclosure_status": "disclosed",
+        "investor_disclosure_status": "disclosed",
+        "investors": [
+          {
+            "name": "Swisscom Ventures",
+            "role": "本轮领投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-11b9fc268650f470",
+                "quote": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors, among others.",
+                "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+                "quote_hash": "4f4c66166042d3b9e2c583560951383723aad13485c0bddbefadd8891bbd88a6"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-b1b26397395849"
+          },
+          {
+            "name": "HIAG Beteiligung Holding AG",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-11b9fc268650f470",
+                "quote": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors, among others.",
+                "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+                "quote_hash": "4f4c66166042d3b9e2c583560951383723aad13485c0bddbefadd8891bbd88a6"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-afb0c82e37d260"
+          },
+          {
+            "name": "Fifth Quarter Ventures",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-11b9fc268650f470",
+                "quote": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors, among others.",
+                "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+                "quote_hash": "4f4c66166042d3b9e2c583560951383723aad13485c0bddbefadd8891bbd88a6"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-23250ef0c9481f"
+          },
+          {
+            "name": "Herbert VC",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-11b9fc268650f470",
+                "quote": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors, among others.",
+                "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+                "quote_hash": "4f4c66166042d3b9e2c583560951383723aad13485c0bddbefadd8891bbd88a6"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-c290c481c45786"
+          },
+          {
+            "name": "Look AI Ventures",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-11b9fc268650f470",
+                "quote": "The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, Herbert VC, Look AI Ventures, and several angel investors, among others.",
+                "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+                "quote_hash": "4f4c66166042d3b9e2c583560951383723aad13485c0bddbefadd8891bbd88a6"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-d1d38163e5f222"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-11b9fc268650f470",
+            "quote": "Zurich-based nextesy raises €9.48 million to put business administration on autopilot with AI agents",
+            "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+            "quote_hash": "8f8d6fe0fce9623382ef321a37ec5e8200d2f81530c2640da93fbbe810c0ff2a"
+          },
+          {
+            "source_id": "FISRC-11b9fc268650f470",
+            "quote": "nextesy, a Zurich-based AI startup automating business administration, has closed a €9.48 million ($10.4 million) Seed round",
+            "source_content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+            "quote_hash": "d70da3bcd50e8770e5422972ce90066ad2135e3b69e95d115f465096ef0b20a5"
+          },
+          {
+            "source_id": "FISRC-385746562d5e759c",
+            "quote": "Nextesy, a Zurich-based AI startup that automates business administration, has closed a €9M ($10.4M) seed round.",
+            "source_content_hash": "d68cb843bb556050",
+            "quote_hash": "df266dc02eaa172e9aefbb13b83134fb02996c9d6250f11561eee94c3bb4caae"
+          }
+        ],
+        "current_source_ids": [
+          "FISRC-11b9fc268650f470",
+          "FISRC-385746562d5e759c"
+        ]
+      },
+      "research_sources": [
+        {
+          "source_id": "FISRC-11b9fc268650f470",
+          "source_url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
+          "title": "苏黎世nextesy融资948万欧元，用AI智能体实现企业管理自动化",
+          "publisher": "www.eu-startups.com",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2026-11-30T00:17:49.692Z",
+          "content_hash": "bdaf772bab751d4601307aca58c8ac36a3e4dfc14734e7e5286a1a5b1b0d5177",
+          "source_artifact_id": "SA-34fff15d5f9d6a46",
+          "raw_id": "RAW-adc12dfed7360040",
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-acb2ecba87869b50",
+          "source_url": "https://www.sesamers.com/funding/nextesy-raises-10-4m-seed-swisscom-ventures-ai-bookkeeping/",
+          "title": "nextesy raises $10.4M seed led by Swisscom Ventures for AI bookkeeping",
+          "publisher": "sesamers.com",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-11-30T00:39:36.955Z",
+          "content_hash": "af01b0e5653f4d99",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "unverified"
+        },
+        {
+          "source_id": "FISRC-385746562d5e759c",
+          "source_url": "https://www.therecursive.com/nextesy-swiss-ai-startup-with-balkan-roots-raises-eur9m-seed-led-by-swisscom-ventures/",
+          "title": "Nextesy Raises €9M Seed Led by Swisscom Ventures",
+          "publisher": "therecursive.com",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-11-30T00:39:41.113Z",
+          "content_hash": "d68cb843bb556050",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "current_round"
+        }
+      ],
+      "financing_tags": {
+        "version": "AI-FUNDING-TAGS-1.0",
+        "scope": "included",
+        "status": "classified",
+        "sector": {
+          "id": "enterprise",
+          "name": "企业通用 AI"
+        },
+        "subsector": {
+          "id": "finance-hr",
+          "name": "财务、人力与企业管理"
+        },
+        "product_form": {
+          "id": "enterprise-software",
+          "name": "企业软件"
+        },
+        "customers": [
+          {
+            "id": "business",
+            "name": "企业"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-385746562d5e759c",
+            "quote": "Zurich-based nextesy, which automates bookkeeping and business administration for SMEs, freelancers and fiduciaries"
+          },
+          {
+            "source_id": "FISRC-acb2ecba87869b50",
+            "quote": "The platform classifies receipts, extracts the data, matches bank transactions and carries the bookkeeping end to end for SMEs, freelancers and fiduciaries."
+          }
+        ],
+        "rationale": "nextesy 为中小企业、自由职业者和受托机构自动完成记账与业务管理，属于企业财务流程软件。"
+      },
+      "market_category": {
+        "id": "enterprise",
+        "name": "企业通用 AI",
+        "dimension": "financing_sector"
+      },
+      "market_subcategory": {
+        "id": "finance-hr",
+        "name": "财务、人力与企业管理",
+        "dimension": "financing_subsector"
+      },
+      "product_form": {
+        "id": "enterprise-software",
+        "name": "企业软件",
+        "dimension": "financing_product_form"
+      },
+      "products": [
+        {
+          "name": "nextesy平台"
+        },
+        {
+          "name": "eOS"
         }
       ]
     },
