@@ -1,6 +1,6 @@
 {
   "version": "FINANCING-CARD-REVIEW-1",
-  "reviewed_at": "2026-11-13T04:56:22.511580+00:00",
+  "reviewed_at": "2026-11-30T02:42:36.166646+00:00",
   "subjects": {
     "EN-0e8fc8beffbe3307": {
       "display_name": "迅杰光远",
@@ -749,12 +749,24 @@
     "EN-37f52323f7361ee9": {
       "application_ids": [
         "EN-37f52323f7361ee9",
-        "EN-37799d436602eaf1"
+        "EN-37799d436602eaf1",
+        "EN-79c0b01d7258dd9a",
+        "EN-a2039b2db07c1ad6"
       ],
       "display_name": "Isomorphic Labs",
-      "source_url": "https://finance.sina.com.cn/wm/2026-10-04/doc-initzvpm7191778.shtml",
-      "quote": "Isomorphic Labs",
-      "reason": "同一 Isomorphic Labs 21 亿美元 B 轮，十月综述回顾已在五月收录的融资，保留原始事件日期，不把新文章日期当融资日期。"
+      "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
+      "quote": "Isomorphic Labs announces it has raised $5 Billion in Series C funding.",
+      "reason": "同一 Isomorphic Labs 21 亿美元 B 轮，十月综述回顾已在五月收录的融资，保留原始事件日期，不把新文章日期当融资日期。",
+      "reviewed_by": "Codex responsible financing source review",
+      "reviewed_at": "2026-11-30T02:42:36.166646+00:00",
+      "identity_review": {
+        "source_event_ids": [
+          "EV-86165eebaf4622fd",
+          "EV-37033773022d2d39"
+        ],
+        "canonical_entity_merge": false,
+        "reason": "Application identity reviewed against the same named DeepMind spinout, November 17 announcement, Greenoaks/Sequoia leaders and explicit €4.5 billion ($5 billion) Series C equivalence. Canonical entity records are not merged."
+      }
     },
     "EN-aab373badaa83178": {
       "display_name": "Valon",
@@ -1598,6 +1610,32 @@
           "quote_hash": "f8b30e0f76107ff300789fc0d2512c84e5c78e7be24e9eda037b41e5bea73a29"
         }
       ]
+    },
+    {
+      "canonical_id": "FI-9647078abba53f06",
+      "canonical_event_id": "EV-86165eebaf4622fd",
+      "duplicate_ids": [
+        "FI-c469fc56ed0f868c",
+        "FI-1c7a6290f4a522a8"
+      ],
+      "duplicate_event_ids": [
+        "EV-37033773022d2d39",
+        "EV-104419284ab31dea"
+      ],
+      "reason": "11月27日ETF评论原文明确回述11月17日同一50亿美元C轮；与已发布公司、轮次、金额、领投方及官方公告一致，保留全部来源、披露与旧链接，只计一轮。 历史EUR来源明确€4.5 billion ($5 billion)为同轮等值，亦归并至既有USD卡；不按汇率猜测。",
+      "source_url": "https://m.sohu.com/a/1107338826_122014422",
+      "source_content_hash": "39948d1c3a356fa91248bb90294d4b7586ea3dd3dd942f6adbc467bc4333ce41",
+      "quote": "11月17日，谷歌DeepMind旗下的AI制药公司IsomorphicLabs发布公告称，完成50亿美元的C轮融资。",
+      "quote_hash": "8b47d2803788cbf0972a005dff9e2f9cba1b2e44f9deae33e3acd3bc01338b74",
+      "reviewed_by": "Codex responsible financing source review",
+      "reviewed_at": "2026-11-30T02:42:36.166646+00:00",
+      "currency_equivalence_source": {
+        "source_id": "FISRC-172c6eda5dfd3979",
+        "source_url": "https://www.eu-startups.com/2026/11/ai-drug-discovery-giant-isomorphic-labs-raises-e4-5-billion-in-blockbuster-funding-round/",
+        "body_sha256": "affc7898baa312c39d8222f02042df59a4a4522d6d56eae3ebac64b71609aa3d",
+        "quote": "today announced a €4.5 billion ($5 billion) Series C financing round",
+        "quote_sha256": "e7e38661605f3e27b9ff84546bb92c68e34a53f00c796869094f484f85cb524d"
+      }
     }
   ],
   "card_aliases": [

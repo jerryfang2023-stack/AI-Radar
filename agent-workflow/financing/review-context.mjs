@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {spawnSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
+import {publicationAdmissionProblems} from './admission-invariants.mjs';
 
 const catalogPath='01-SiteV2/site/data/financing-catalog-v1.json';
 const hash=value=>createHash('sha256').update(JSON.stringify(value)).digest('hex');
@@ -146,6 +147,8 @@ export function writePublicationReviewContext({checkout,directory,base,head,date
   if(result.status!==0)throw new Error('review_base_catalog_unavailable');
   const currentCatalog=fs.readFileSync(path.join(checkout,catalogPath),'utf8');
   const before=JSON.parse(fs.readFileSync(baseFile,'utf8')),after=JSON.parse(currentCatalog);
+  const admissionProblems=publicationAdmissionProblems(before,after);
+  if(admissionProblems.length)throw new Error('financing_publication_invariants:'+JSON.stringify(admissionProblems));
   const delta=publicationReviewDelta(before,after),files=[];
   const emit=(name,data)=>{const file=path.join(directory,name);fs.mkdirSync(path.dirname(file),{recursive:true});fs.writeFileSync(file,JSON.stringify(data,null,2)+'\n',{mode:0o600});files.push(name);};
   for(const kind of ['subjects','events'])for(const status of ['added','removed','changed'])for(const row of delta[kind][status]){
