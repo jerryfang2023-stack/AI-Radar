@@ -16,6 +16,21 @@ export function publicationReviewDelta(before,after) {
   return {subjects:compare(before.cards,after.cards),events:compare(before.event_cards,after.event_cards)};
 }
 
+// Presence is mechanical retention evidence, not a factual identity approval.
+export function publicationPreservationAudit(before,after) {
+ const ids=new Set((after.event_cards||[]).map(c=>c.funding_insight_id)),aliases=after.card_aliases||{};
+ const resolve=id=>{const seen=new Set();while(aliases[id]){if(seen.has(id))throw new Error('review_alias_cycle');seen.add(id);id=aliases[id];}return id;};
+ return (before.event_cards||[]).filter(c=>!ids.has(c.funding_insight_id)).map(old=>{
+  const target=resolve(old.funding_insight_id),subject=(after.cards||[]).find(c=>c.funding_insight_id===target);
+  return {removed_event_card_id:old.funding_insight_id,current_card_id:subject?.funding_insight_id||null,
+   old_link_alias_present:Boolean(subject&&target!==old.funding_insight_id),
+   retained_source_event_ids:subject?.source_event_ids||[],retained_source_card_ids:subject?.source_card_ids||[],
+   current_disclosures:(subject?.financing?.disclosures||[]).map(row=>({event_id:row.event_id,amount:row.amount,announced_at:row.announced_at})),
+   current_research_source_ids:(subject?.research_sources||[]).map(row=>row.source_id),
+   former_company_alias_target:(after.company_aliases||{})[old.company?.application_entity_id||old.company?.entity_id]||null};
+ });
+}
+
 // Layer identity and complete-array counts are mechanical audit evidence, not approval.
 export function publicationProjectionAudit(before, after, {research = {}, candidates = [], institutions = [], verificationCounts = null} = {}) {
   const applicationId = card => card.company?.application_entity_id || card.company?.entity_id || '';
@@ -155,6 +170,7 @@ export function writePublicationReviewContext({checkout,directory,base,head,date
     const id=(row.after || row).funding_insight_id;
     if(!/^FI-[a-zA-Z0-9-]+$/u.test(id))throw new Error('review_card_id_invalid');
     emit(`publication-delta/${kind}-${status}-${id}.json`,row);
+    if(status==='changed')emit('current-publication/'+kind+'-'+id+'.json',row.after);
   }
   const publication=JSON.parse(fs.readFileSync(path.join(checkout,`agent-workflow/reports/financing/${date}/publication.json`),'utf8'));
   const required_originals={},quote_audit={};
@@ -201,11 +217,13 @@ export function writePublicationReviewContext({checkout,directory,base,head,date
   }
   const factual_layer_delta={file:dailyPath,added:addedFacts.map(row=>row.event_id),changed:changedFacts.map(row=>row.event_id),removed:oldFacts.filter(row=>!currentById.has(row.event_id)).map(row=>row.event_id),contract:'Raw/Claim/canonical changes are distinct from public financing admissions. Inspect factual-delta and non-admitted-research packets even with zero public delta. A withheld candidate is not an approved financing fact; any defect affecting public outputs or history still blocks.'};
   const summary={version:'FINANCING-PUBLICATION-REVIEW-CONTEXT-1',date,base_commit:base,head_commit:head,projection_audit,
+    preservation_audit:publicationPreservationAudit(before,after),
+    current_publication_files:files.filter(file=>file.startsWith('current-publication/')),
     catalog_integrity:{path:catalogPath,parse_status:'valid_json',sha256:createHash('sha256').update(currentCatalog).digest('hex'),subjects:after.cards.length,events:after.event_cards.length,contract:'The complete committed catalog was parsed; excerpts are not a serialization test. Valid JSON does not approve semantic facts.'},
     before:{subjects:before.cards.length,events:before.event_cards.length},after:{subjects:after.cards.length,events:after.event_cards.length},
     delta:Object.fromEntries(Object.entries(delta).map(([kind,rows])=>[kind,Object.fromEntries(Object.entries(rows).map(([status,items])=>[status,items.length]))])),
     files,required_originals,quote_audit,non_admitted_originals,factual_layer_delta,verification_queue_counts:publication.verification?.counts,
-    boundary:'Queue verification counts are not publication delta counts. Monitoring date is not financing announcement date. This packet is navigation and comparison metadata, not factual approval. Read captured originals and claims for every admitted addition or factual change. Catalog review exclusions/holds must remain excluded. Raw canonical verified status does not itself establish financing publication eligibility.',
+    boundary:'Queue verification counts are not publication delta counts. Monitoring date is not financing announcement date. Changed publication-delta packets contain before and after; current-publication files contain only the complete current after object. Use preservation_audit to locate actual current aliases, disclosures and registered sources. A publication hold excludes that input; mentioning an existing admitted round does not admit the held source. This packet is navigation and comparison metadata, not factual approval. Read captured originals and claims for every admitted addition or factual change. Catalog review exclusions/holds must remain excluded. Raw canonical verified status does not itself establish financing publication eligibility.',
     pending_publication:after.review?.publication_pending || [],excluded_count:after.review?.excluded?.length,pending_classification_count:after.review?.pending?.length};
   fs.writeFileSync(path.join(directory,'publication-review-context.json'),JSON.stringify(summary,null,2)+'\n',{mode:0o600});
   return summary;

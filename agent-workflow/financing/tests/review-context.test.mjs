@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
-import {publicationReviewDelta,writePublicationReviewContext,originalLocators,publicationQuoteAudit,publicationProjectionAudit} from '../review-context.mjs';
+import {publicationReviewDelta,writePublicationReviewContext,originalLocators,publicationQuoteAudit,publicationProjectionAudit,publicationPreservationAudit} from '../review-context.mjs';
 const card=(id,amount=10)=>({funding_insight_id:id,company:{name:id},financing:{amount},financing_tags:{sector:'ai'},products:[]});
 test('private original hints bind the exact captured hash and omit stale research cache',()=>{
  const root=fs.mkdtempSync(path.join(os.tmpdir(),'financing-original-hints-'));
@@ -153,4 +153,33 @@ test('verification queue and selected research counts have explicit independent 
  assert.equal(audit.count_scopes.public_catalog.population,'cumulative_public_subjects_and_rounds');
  assert.equal(audit.count_scopes.comparable_totals,false);
  assert.equal(Object.hasOwn(audit,'fact_approval'),false);
+});
+
+
+test('reviewed retention audit uses complete current subjects, not compact event or before excerpts',()=>{
+ const old={funding_insight_id:'FI-eur',triggered_by_event_id:'EV-eur',company:{application_entity_id:'EN-eur'}};
+ const current={funding_insight_id:'FI-usd',source_event_ids:['EV-usd','EV-eur'],source_card_ids:['FI-usd','FI-eur'],
+ financing:{disclosures:[{event_id:'EV-usd',amount:'$5 billion'},{event_id:'EV-eur',amount:'€4.5 billion'}]},
+ research_sources:[{source_id:'FISRC-usd'},{source_id:'FISRC-eur'}]};
+ const out=publicationPreservationAudit({event_cards:[old]},{event_cards:[{funding_insight_id:'FI-usd'}],cards:[current],
+ card_aliases:{'FI-eur':'FI-usd'},company_aliases:{'EN-eur':'EN-usd'}});
+ assert.equal(out[0].old_link_alias_present,true);assert.equal(out[0].current_card_id,'FI-usd');
+ assert.equal(out[0].current_disclosures.length,2);assert.ok(out[0].current_research_source_ids.includes('FISRC-eur'));
+ assert.equal(out[0].former_company_alias_target,'EN-usd');
+});
+test('changed cards have an unambiguous complete after-only snapshot',()=>{
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'financing-current-snapshot-'));
+ try{
+  execFileSync('git',['init','--quiet',root]);const file='01-SiteV2/site/data/financing-catalog-v1.json';
+  fs.mkdirSync(path.dirname(path.join(root,file)),{recursive:true});
+  fs.writeFileSync(path.join(root,file),JSON.stringify({cards:[card('FI-old')],event_cards:[card('FI-old')]}));
+  execFileSync('git',['add',file],{cwd:root});const base=execFileSync('git',['write-tree'],{cwd:root,encoding:'utf8'}).trim();
+  fs.writeFileSync(path.join(root,file),JSON.stringify({cards:[card('FI-old',20)],event_cards:[card('FI-old',20)]}));
+  const report=path.join(root,'agent-workflow/reports/financing/2026-11-30/publication.json');
+  fs.mkdirSync(path.dirname(report),{recursive:true});fs.writeFileSync(report,JSON.stringify({verification:{counts:{verified:0}}}));
+  const directory=path.join(root,'review'),summary=writePublicationReviewContext({checkout:root,directory,base,head:'current-head',date:'2026-11-30'});
+  assert.equal(summary.current_publication_files.length,2);
+  for(const f of summary.current_publication_files){const value=JSON.parse(fs.readFileSync(path.join(directory,f)));
+   assert.equal(value.financing.amount,20);assert.equal(Object.hasOwn(value,'before'),false);}
+ }finally{fs.rmSync(root,{recursive:true,force:true});}
 });
