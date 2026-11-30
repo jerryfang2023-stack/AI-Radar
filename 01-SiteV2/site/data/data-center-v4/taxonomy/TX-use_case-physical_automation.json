@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-11-29",
-    "currentDate": "2026-11-29",
-    "eventCount": 4574,
+    "latestDataDate": "2026-11-30",
+    "currentDate": "2026-11-30",
+    "eventCount": 4577,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -62,6 +62,7 @@
       "EV-f999053d4df423a6",
       "EV-94825d8b7db2923b",
       "EV-e0d0a57df0d64210",
+      "EV-fef71bd1ef83682a",
       "EV-d03ad90e15e62533",
       "EV-dc09c82dcc6d5e13",
       "EV-1bfa49b4ab9e1ac2",
@@ -315,6 +316,7 @@
       "EN-b826d15912bf6543",
       "EN-00e3207c01dc55be",
       "EN-5e285f2b2f73ebb8",
+      "EN-101728598901182a",
       "EN-8729c58fc661e5db",
       "EN-e7cff3bfc36dcad1",
       "EN-2ebfb37b3d52054c",
@@ -525,12 +527,12 @@
       "HW-dca442211b264bbe"
     ],
     "firstSeen": "2026-01-12",
-    "lastSeen": "2026-11-29"
+    "lastSeen": "2026-11-30"
   },
   "events": [
     {
       "id": "EV-f999053d4df423a6",
-      "dataDate": "2026-11-29",
+      "dataDate": "2026-11-30",
       "date": "2026-11-28",
       "updatedDate": "2026-11-28",
       "eventType": "funding",
@@ -649,7 +651,7 @@
     },
     {
       "id": "EV-94825d8b7db2923b",
-      "dataDate": "2026-11-29",
+      "dataDate": "2026-11-30",
       "date": "2026-11-27",
       "updatedDate": "2026-11-27",
       "eventType": "funding",
@@ -893,6 +895,89 @@
       "products": [],
       "sourceUrl": "https://www.eu-startups.com/2026/11/swiss-startup-coprod-raises-e5-45-million-to-solve-integration-hell-in-robotics-and-physical-ai-hardware/",
       "publisher": "www.eu-startups.com"
+    },
+    {
+      "id": "EV-fef71bd1ef83682a",
+      "dataDate": "2026-11-30",
+      "date": "2026-11-23",
+      "updatedDate": "2026-11-23",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "🇫🇷 法国科技融资快讯 11月23日：Genesis AI 的 €450M 领衔 10 笔交易，总额 €501.6M",
+      "originalTitle": "🇫🇷 French Tech Funding Wire November 23: Genesis AI's €450M Led 10 Deals For €501.6M",
+      "subject": "Genesis AI",
+      "action": "funding",
+      "object": "$500M Series A financing",
+      "metrics": [
+        "$500M",
+        "$3.5B"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [
+          {
+            "dimensionId": "use_case",
+            "dimensionName": "应用场景",
+            "id": "physical_automation",
+            "name": "物理自动化",
+            "entityIds": [
+              "EN-101728598901182a"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "physical_automation",
+          "name": "物理自动化",
+          "entityIds": [
+            "EN-101728598901182a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "physical_automation",
+          "name": "物理自动化",
+          "entityIds": [
+            "EN-101728598901182a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-101728598901182a"
+      ],
+      "entityNames": [
+        "Genesis AI"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.frenchtechjournal.com/french-tech-funding-wire-november-23-genesis-ais-eur450m-led-10-deals-for-eur501-6m/",
+      "publisher": "www.frenchtechjournal.com"
     },
     {
       "id": "EV-d03ad90e15e62533",
@@ -58964,7 +59049,7 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-11-28",
-      "lastSeen": "2026-11-29"
+      "lastSeen": "2026-11-30"
     },
     {
       "id": "EN-00e3207c01dc55be",
@@ -58986,7 +59071,7 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-11-27",
-      "lastSeen": "2026-11-29"
+      "lastSeen": "2026-11-30"
     },
     {
       "id": "EN-5e285f2b2f73ebb8",
@@ -59009,6 +59094,27 @@
       "relatedEntityIds": [],
       "firstSeen": "2026-11-23",
       "lastSeen": "2026-11-25"
+    },
+    {
+      "id": "EN-101728598901182a",
+      "name": "Genesis AI",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-fef71bd1ef83682a"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-use_case-physical_automation"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-11-23",
+      "lastSeen": "2026-11-30"
     },
     {
       "id": "EN-8729c58fc661e5db",
@@ -59348,8 +59454,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-use_case-physical_automation",
-        "TX-product_form-enterprise_software_platform",
         "TX-technology-agentic_execution",
+        "TX-product_form-enterprise_software_platform",
         "TX-technology-embodied_ai",
         "TX-industry-manufacturing",
         "TX-use_case-content_creation",
@@ -61538,8 +61644,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-use_case-physical_automation",
-        "TX-product_form-enterprise_software_platform",
         "TX-industry-healthcare_life_sciences",
+        "TX-product_form-enterprise_software_platform",
         "TX-target_user-business_user",
         "TX-ai_market_category-industry_applications",
         "TX-ai_market_subcategory-healthcare_life_sciences",
@@ -61933,9 +62039,9 @@
       "classificationRefs": [
         "TX-use_case-physical_automation",
         "TX-product_form-model",
-        "TX-product_form-enterprise_software_platform",
-        "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
+        "TX-technology-agentic_execution",
+        "TX-product_form-enterprise_software_platform",
         "TX-technology-embodied_ai",
         "TX-use_case-research_discovery",
         "TX-industry-manufacturing",
@@ -62015,7 +62121,7 @@
         "EN-171fa23d27b5894b"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-11-29"
+      "lastSeen": "2026-11-30"
     },
     {
       "id": "EN-6749a84e188b9301",
@@ -62148,8 +62254,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-use_case-physical_automation",
-        "TX-product_form-enterprise_software_platform",
         "TX-technology-agentic_execution",
+        "TX-product_form-enterprise_software_platform",
         "TX-use_case-productivity_enterprise_workflows"
       ],
       "relatedEntityIds": [],
@@ -62448,7 +62554,7 @@
         "EN-6fcba5d96a4fadfd"
       ],
       "firstSeen": "2026-02-17",
-      "lastSeen": "2026-11-29"
+      "lastSeen": "2026-11-30"
     },
     {
       "id": "EN-998255d915da8953",
@@ -62926,8 +63032,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-use_case-physical_automation",
-        "TX-product_form-enterprise_software_platform",
         "TX-industry-healthcare_life_sciences",
+        "TX-product_form-enterprise_software_platform",
         "TX-use_case-research_discovery",
         "TX-technology-multimodal"
       ],
@@ -63835,13 +63941,15 @@
       "aliases": [
         "DeepMind",
         "谷歌 DeepMind",
-        "Deepmind"
+        "Deepmind",
+        "谷歌DeepMind"
       ],
       "verificationStatus": "verified",
       "datasetScopes": [
         "canonical"
       ],
       "eventIds": [
+        "EV-37033773022d2d39",
         "EV-86165eebaf4622fd",
         "EV-c96705c69e11c520",
         "EV-59870accd54d5efd",
@@ -63913,8 +64021,8 @@
       "classificationRefs": [
         "TX-use_case-physical_automation",
         "TX-product_form-model",
-        "TX-product_form-enterprise_software_platform",
         "TX-technology-agentic_execution",
+        "TX-product_form-enterprise_software_platform",
         "TX-technology-embodied_ai",
         "TX-use_case-research_discovery",
         "TX-technology-speech_audio",
@@ -63940,7 +64048,7 @@
         "EN-a3c3b987b09fc1bb"
       ],
       "firstSeen": "2026-06-02",
-      "lastSeen": "2026-11-24"
+      "lastSeen": "2026-11-30"
     },
     {
       "id": "EN-364df82f85761d58",
