@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-11-30",
-    "currentDate": "2026-11-30",
-    "eventCount": 4577,
+    "latestDataDate": "2026-12-01",
+    "currentDate": "2026-12-01",
+    "eventCount": 4579,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,26 +61,33 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 2,
+    "current_round_count": 3,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 2,
+    "portfolio_company_count": 3,
     "market_regions": [
       "CN"
     ],
-    "china_market_activity_count": 2,
-    "china_market_company_count": 2,
+    "china_market_activity_count": 3,
+    "china_market_company_count": 3,
     "first_disclosed_at": "2026-09-14",
-    "latest_disclosed_at": "2026-10-22",
+    "latest_disclosed_at": "2026-11-30",
     "role_counts": {
       "historical_or_ambiguous": 1,
       "lead": 1,
+      "other_current_round": 1,
       "participant": 1
     },
     "round_codes": [
+      "angel",
       "multi_round",
       "series_b"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-35d8abd10df92219",
+        "canonical_entity_id": "",
+        "name": "华脑安全"
+      },
       {
         "entity_id": "EN-9ec8c6ad047edf5a",
         "canonical_entity_id": "",
@@ -93,6 +100,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-c392f2dcebb044bf",
+        "funding_insight_id": "FI-7f2296d53b78f724",
+        "event_ids": [
+          "EV-c6376a098bb9e926"
+        ],
+        "company_entity_id": "EN-35d8abd10df92219",
+        "company_canonical_entity_id": "",
+        "company_name": "华脑安全",
+        "round": "天使轮",
+        "round_code": "angel",
+        "round_original": "天使轮",
+        "amount_original": "近亿元",
+        "amount_normalized": {
+          "currency": "CNY",
+          "value": 100000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "approximate",
+          "display_zh": "约 1 亿元"
+        },
+        "announced_at": "2026-11-30",
+        "market_region": "CN",
+        "china_market_match": true,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮投资方",
+        "role_code": "other_current_round",
+        "evidence": [
+          {
+            "source_id": "FISRC-c1df9d0f40846c0f",
+            "source_url": "https://news.pedaily.cn/202611/572585.shtml",
+            "source_title": "华脑安全宣布完成近亿元天使轮融资，上海国投先导、道彤投资入局",
+            "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+            "quote": "华脑安全宣布完成近亿元天使轮融资，由上海国投先导、道彤投资等机构投资",
+            "quote_hash": "c34761ebecbfcfce268fe63f5e0058d888f5b4a3352b5922f407910ea9af8384"
+          }
+        ]
+      },
       {
         "activity_id": "IA-5b0b87d6f42bbc29",
         "funding_insight_id": "FI-ddefd4a9f0ffb2f4",
@@ -209,6 +256,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-c1df9d0f40846c0f",
+        "source_url": "https://news.pedaily.cn/202611/572585.shtml",
+        "source_title": "华脑安全宣布完成近亿元天使轮融资，上海国投先导、道彤投资入局",
+        "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+        "quote": "华脑安全宣布完成近亿元天使轮融资，由上海国投先导、道彤投资等机构投资",
+        "quote_hash": "c34761ebecbfcfce268fe63f5e0058d888f5b4a3352b5922f407910ea9af8384"
+      },
+      {
         "source_id": "FISRC-27c3776c7b3aedc0",
         "source_url": "https://news.qq.com/rain/a/20261022A0445U00?ptag=ima",
         "source_title": "「元示科技」连续完成两轮融资，聚焦通用细胞模型构建 AI 生物学底座 | 光源伙伴_腾讯新闻",
@@ -258,16 +313,16 @@
       "milestones": [],
       "track_record": [
         {
+          "description": "融资来源记录：华脑安全 · 天使轮 · 2026-11-30 · 本轮投资方 · 近亿元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-c1df9d0f40846c0f"
+        },
+        {
           "description": "融资来源记录：元示科技 · 多轮融资 · 2026-10-22 · 天使+轮参投 · 近亿元人民币。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-27c3776c7b3aedc0"
         },
         {
           "description": "融资来源记录：威邦震电 · B轮 · 2026-09-14 · 本轮领投 · 近亿元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-f9c8fdd671d3e193"
-        },
-        {
-          "description": "融资来源记录：如身机器人 · 历史轮次未披露 · 天使+轮投资。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-a6c76bf98227d92c"
         }
       ],
       "profile_type": "organization",
@@ -305,6 +360,14 @@
           "quote_hash": "fdafb27ac3d4c063530b63c52ff855ad8e073592df896e95c03349971d6d239d"
         },
         {
+          "source_id": "FISRC-c1df9d0f40846c0f",
+          "source_url": "https://news.pedaily.cn/202611/572585.shtml",
+          "source_title": "华脑安全宣布完成近亿元天使轮融资，上海国投先导、道彤投资入局",
+          "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+          "quote": "华脑安全宣布完成近亿元天使轮融资，由上海国投先导、道彤投资等机构投资",
+          "quote_hash": "c34761ebecbfcfce268fe63f5e0058d888f5b4a3352b5922f407910ea9af8384"
+        },
+        {
           "source_id": "FISRC-27c3776c7b3aedc0",
           "source_url": "https://news.qq.com/rain/a/20261022A0445U00?ptag=ima",
           "source_title": "「元示科技」连续完成两轮融资，聚焦通用细胞模型构建 AI 生物学底座 | 光源伙伴_腾讯新闻",
@@ -319,14 +382,6 @@
           "source_content_hash": "b77e2b4e3f147ce2a11962774d610e4452e112a260a22904f82729e47b346c49",
           "quote": "本轮融资由道彤投资领投，IDG资本共同参与。",
           "quote_hash": "54b911518820bd90fc70f3f722879f5450857f2a1a38681d085498cd2a20573f"
-        },
-        {
-          "source_id": "FISRC-a6c76bf98227d92c",
-          "source_url": "https://pitchhub.36kr.com/project/2288218038024320",
-          "source_title": "如身机器人 | 项目信息-36氪",
-          "source_content_hash": "e0633690ea582b36",
-          "quote": "天使+ 2025-09 数千万人民币 道彤投资",
-          "quote_hash": "641a3aec1c4e06220eb91f69c8811d49d1f202a77590a6c0642d38b87321818a"
         }
       ],
       "last_verified_at": "2026-10-03"

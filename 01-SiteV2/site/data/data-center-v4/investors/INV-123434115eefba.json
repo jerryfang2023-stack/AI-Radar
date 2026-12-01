@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-11-30",
-    "currentDate": "2026-11-30",
-    "eventCount": 4577,
+    "latestDataDate": "2026-12-01",
+    "currentDate": "2026-12-01",
+    "eventCount": 4579,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,23 +61,28 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-10-06",
-    "latest_disclosed_at": "2026-10-06",
+    "latest_disclosed_at": "2026-11-30",
     "role_counts": {
-      "lead": 1
+      "lead": 2
     },
     "round_codes": [
       "pre_seed"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-d27b87575923a031",
+        "canonical_entity_id": "",
+        "name": "Now Vision"
+      },
       {
         "entity_id": "EN-111840cf28d166c5",
         "canonical_entity_id": "",
@@ -85,6 +90,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-5534fa6db238cb40",
+        "funding_insight_id": "FI-767fb1e686506e04",
+        "event_ids": [
+          "EV-fce607ef37ff3cf8"
+        ],
+        "company_entity_id": "EN-d27b87575923a031",
+        "company_canonical_entity_id": "",
+        "company_name": "Now Vision",
+        "round": "预种子轮",
+        "round_code": "pre_seed",
+        "round_original": "预种子轮",
+        "amount_original": "€2 million",
+        "amount_normalized": {
+          "currency": "EUR",
+          "value": 2000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "200 万欧元"
+        },
+        "announced_at": "2026-11-30",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-90b67ffccefeb030",
+            "source_url": "https://tech.eu/2026/11/30/now-vision-secures-eur2m-in-pre-seed-funding-for-ai-powered-construction-site-monitoring/",
+            "source_title": "Now Vision 获 €2M 预种子轮融资，用于 AI 驱动的建筑工地监控",
+            "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+            "quote": "led by Techshop Capital",
+            "quote_hash": "99c15e1369f8cd098d27b93b2f38f969cf8d13bcd9093d4402e73084977ba534"
+          }
+        ]
+      },
       {
         "activity_id": "IA-83b70ac540f0ba50",
         "funding_insight_id": "FI-085a9293fe53d49e",
@@ -128,6 +173,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-90b67ffccefeb030",
+        "source_url": "https://tech.eu/2026/11/30/now-vision-secures-eur2m-in-pre-seed-funding-for-ai-powered-construction-site-monitoring/",
+        "source_title": "Now Vision 获 €2M 预种子轮融资，用于 AI 驱动的建筑工地监控",
+        "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+        "quote": "led by Techshop Capital",
+        "quote_hash": "99c15e1369f8cd098d27b93b2f38f969cf8d13bcd9093d4402e73084977ba534"
+      },
+      {
         "source_id": "FISRC-fbc320e5a295c02b",
         "source_url": "https://tech.eu/2026/10/06/italian-simpl-raises-eur12m-to-power-b2b-sales-with-ai/",
         "source_title": "意大利 SimpL 融资 120 万欧元，用 AI 赋能 B2B 销售",
@@ -141,10 +194,14 @@
       "identity_status": "verified",
       "coverage_status": "activity_only",
       "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
-      "summary": "Techshop Capital 当前按“投资组织”收录。最新融资披露记录日期为 2026-10-06；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+      "summary": "Techshop Capital 当前按“投资组织”收录。最新融资披露记录日期为 2026-11-30；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
       "facts": [],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：Now Vision · 预种子轮 · 2026-11-30 · 本轮领投 · €2 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-90b67ffccefeb030"
+        },
         {
           "description": "融资来源记录：SimpL · 预种子轮 · 2026-10-06 · 本轮领投 · €1.2 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-fbc320e5a295c02b"
@@ -152,6 +209,14 @@
       ],
       "contacts": [],
       "sources": [
+        {
+          "source_id": "FISRC-90b67ffccefeb030",
+          "source_url": "https://tech.eu/2026/11/30/now-vision-secures-eur2m-in-pre-seed-funding-for-ai-powered-construction-site-monitoring/",
+          "source_title": "Now Vision 获 €2M 预种子轮融资，用于 AI 驱动的建筑工地监控",
+          "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+          "quote": "led by Techshop Capital",
+          "quote_hash": "99c15e1369f8cd098d27b93b2f38f969cf8d13bcd9093d4402e73084977ba534"
+        },
         {
           "source_id": "FISRC-fbc320e5a295c02b",
           "source_url": "https://tech.eu/2026/10/06/italian-simpl-raises-eur12m-to-power-b2b-sales-with-ai/",

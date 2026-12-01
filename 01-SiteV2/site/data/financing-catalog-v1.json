@@ -5,17 +5,17 @@
     "site_version": "SITE-V4.6.1-research-retirement",
     "column_version": "FUNDING-INSIGHT-V1.5.0-china-market",
     "taxonomy_version": "AI-FUNDING-TAGS-1.0",
-    "latest_date": "2026-11-30",
-    "last_checked_date": "2026-11-30",
-    "latest_financing_date": "2026-11-27",
-    "generated_at": "2026-11-30T00:40:04.569Z",
-    "card_count": 761,
-    "china_market_card_count": 165,
+    "latest_date": "2026-12-01",
+    "last_checked_date": "2026-12-01",
+    "latest_financing_date": "2026-11-30",
+    "generated_at": "2026-12-01T00:40:27.435Z",
+    "card_count": 763,
+    "china_market_card_count": 166,
     "duplicate_rounds_removed": 29,
     "automatic_publication": true,
     "translation_registry": {
       "schema_version": "PUBLIC-ZH-TRANSLATION-V1.0",
-      "generated_at": "2026-11-30T00:41:07.027Z"
+      "generated_at": "2026-12-01T00:41:22.696Z"
     },
     "market_category_framework": {
       "name": "观澜 AI 融资分类",
@@ -35,7 +35,7 @@
         }
       ]
     },
-    "event_count": 813,
+    "event_count": 815,
     "aggregation_strategy": "reviewed_funding_subject",
     "scope": "all_ai_financing_except_embodied_and_robotics",
     "excluded_count": 103,
@@ -738,6 +738,1480 @@
     ]
   },
   "cards": [
+    {
+      "schema_version": "FUNDING-INSIGHT-V1.3",
+      "funding_insight_id": "FI-767fb1e686506e04",
+      "triggered_by_event_id": "EV-fce607ef37ff3cf8",
+      "as_of_date": "2026-12-01",
+      "company": {
+        "entity_id": "EN-d27b87575923a031",
+        "name": "Now Vision",
+        "full_name": "Now Vision",
+        "website": "https://nowvision.ai/",
+        "summary": "意大利建筑科技初创公司，开发AI智能体，通过360度相机和智能手机拍摄的工地图像，与合同、图纸、工程量清单和进度计划比对，实时发现质量、成本和工期偏差。",
+        "headquarters": "意大利佩斯卡拉",
+        "founders": [
+          {
+            "name": "Alessandro Tagliamonte",
+            "role": "联合创始人",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-90b67ffccefeb030",
+                "quote": "Founded in Pescara in 2025 by Alessandro Tagliamonte, Aniruddh Loya and Domenico Cerbone",
+                "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+                "quote_hash": "701cc0d456ef095085d1d19b8dd4843f2650e92239ba870117c783a8de23278f"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Aniruddh Loya",
+            "role": "联合创始人",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-90b67ffccefeb030",
+                "quote": "Founded in Pescara in 2025 by Alessandro Tagliamonte, Aniruddh Loya and Domenico Cerbone",
+                "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+                "quote_hash": "701cc0d456ef095085d1d19b8dd4843f2650e92239ba870117c783a8de23278f"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Domenico Cerbone",
+            "role": "联合创始人",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-90b67ffccefeb030",
+                "quote": "Founded in Pescara in 2025 by Alessandro Tagliamonte, Aniruddh Loya and Domenico Cerbone",
+                "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+                "quote_hash": "701cc0d456ef095085d1d19b8dd4843f2650e92239ba870117c783a8de23278f"
+              }
+            ],
+            "entity_id": null
+          }
+        ],
+        "team_size": {
+          "value": "",
+          "observed_at": "",
+          "evidence_refs": []
+        },
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-90b67ffccefeb030",
+            "quote": "Italian construction technology startup Now Vision has raised €2 million in a pre-seed funding round",
+            "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+            "quote_hash": "20c24b3dcc60f9a0d29b569f110e0108a469686d402cd4047d65b59042bfe29d"
+          },
+          {
+            "source_id": "FISRC-ce5005e8497fdc05",
+            "quote": "Now Vision's platform uses AI agents to analyse site images captured by 360-degree cameras and smartphones",
+            "source_content_hash": "db177469e3e4ee02",
+            "quote_hash": "dd33c91b04418044165e75fceaadc99a0a2067b6207856d522e5848f3d228db1"
+          }
+        ],
+        "application_entity_id": "EN-d27b87575923a031",
+        "canonical_entity_consistent": false
+      },
+      "financing": {
+        "round": "预种子轮",
+        "amount": "€2 million",
+        "total_raised": "",
+        "announced_at": "2026-11-30",
+        "investor_disclosure_status": "disclosed",
+        "investors": [
+          {
+            "name": "Techshop Capital",
+            "role": "本轮领投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-90b67ffccefeb030",
+                "quote": "led by Techshop Capital",
+                "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+                "quote_hash": "99c15e1369f8cd098d27b93b2f38f969cf8d13bcd9093d4402e73084977ba534"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-123434115eefba"
+          },
+          {
+            "name": "CDP Venture Capital",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-90b67ffccefeb030",
+                "quote": "with participation from CDP Venture Capital through CrossConnect, its infratech accelerator programme",
+                "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+                "quote_hash": "502d904a93ee11d6362ab991f58fa635edbe8a66389a31bb6f9d56bf600e5d34"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-00d6046d5cd998"
+          }
+        ],
+        "other_round_investors": [],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-90b67ffccefeb030",
+            "quote": "Italian construction technology startup Now Vision has raised €2 million in a pre-seed funding round led by Techshop Capital, with participation",
+            "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+            "quote_hash": "11b84d99a8d3a9154bf73c134768565adbb724470034db6d1c96de30b73a8a44"
+          },
+          {
+            "source_id": "FISRC-90b67ffccefeb030",
+            "quote": "Now Vision has raised €2 million in a pre-seed funding round led by Techshop Capital",
+            "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+            "quote_hash": "7a589411047d64bf0fb40d944f90bcf9be116c5ec14c5c3388da96710d856e3e"
+          },
+          {
+            "source_id": "FISRC-ce5005e8497fdc05",
+            "quote": "Italian construction technology startup Now Vision has raised €2 million in a pre-seed round led by Techshop Capital",
+            "source_content_hash": "db177469e3e4ee02",
+            "quote_hash": "7d5e861dae3148b6c9831f81472f39645c5f3d4a8e01c328bf3b54743ef43690"
+          }
+        ],
+        "round_code": "pre_seed",
+        "round_original": "预种子轮",
+        "amount_original": "€2 million",
+        "amount_normalized": {
+          "currency": "EUR",
+          "value": 2000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "200 万欧元"
+        },
+        "total_raised_original": "",
+        "total_raised_normalized": {
+          "currency": "",
+          "value": null,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "undisclosed",
+          "display_zh": ""
+        },
+        "risk_markers": [],
+        "disclosures": [
+          {
+            "event_id": "EV-fce607ef37ff3cf8",
+            "round_original": "预种子轮",
+            "amount": "€2 million",
+            "announced_at": "2026-11-30",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-90b67ffccefeb030",
+                "quote": "Italian construction technology startup Now Vision has raised €2 million in a pre-seed funding round led by Techshop Capital, with participation",
+                "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+                "quote_hash": "11b84d99a8d3a9154bf73c134768565adbb724470034db6d1c96de30b73a8a44"
+              },
+              {
+                "source_id": "FISRC-90b67ffccefeb030",
+                "quote": "Now Vision has raised €2 million in a pre-seed funding round led by Techshop Capital",
+                "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+                "quote_hash": "7a589411047d64bf0fb40d944f90bcf9be116c5ec14c5c3388da96710d856e3e"
+              },
+              {
+                "source_id": "FISRC-ce5005e8497fdc05",
+                "quote": "Italian construction technology startup Now Vision has raised €2 million in a pre-seed round led by Techshop Capital",
+                "source_content_hash": "db177469e3e4ee02",
+                "quote_hash": "7d5e861dae3148b6c9831f81472f39645c5f3d4a8e01c328bf3b54743ef43690"
+              }
+            ]
+          }
+        ],
+        "disclosure_status": "disclosed",
+        "cumulative_amount": {
+          "original": "",
+          "normalized": {
+            "currency": "",
+            "value": null,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "undisclosed",
+            "display_zh": ""
+          },
+          "basis": "known_rounds_only",
+          "known_round_totals": [
+            {
+              "currency": "EUR",
+              "value": 2000000,
+              "min_value": null,
+              "max_value": null,
+              "unit": "base",
+              "round_count": 1,
+              "status": "exact",
+              "display_zh": "200 万欧元"
+            }
+          ],
+          "historical_round_count": 1
+        },
+        "current_source_ids": [
+          "FISRC-90b67ffccefeb030",
+          "FISRC-ce5005e8497fdc05"
+        ]
+      },
+      "products": [
+        {
+          "name": "Now Vision AI agents for construction supervision",
+          "description": "AI智能体读取工地图像，与合同、图纸、工程量清单和进度计划比对，输出质量、成本和时间三个维度的实时偏差。",
+          "target_customers": "建筑与基础设施项目的施工监理和承包商",
+          "features": [
+            "质量智能体：将已完成工作与图纸比对，标记差异并附照片证据",
+            "成本智能体：从图像测量已建工程量，逐项匹配工程量清单",
+            "时间智能体：将检测到的工作匹配进度活动，更新完成百分比并预测延误"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-114369d646380c5f",
+              "quote": "Now Vision’s AI agents read the state of the works from images captured with 360° cameras and smartphones, and compare it with the contract, drawings, bill of quantities and schedule.",
+              "source_content_hash": "2069a65bf82a21ef",
+              "quote_hash": "016db51d9e9b2ebd9bb920361e798ef260c3eef40ac3766dfb8ea7443ef83e75"
+            },
+            {
+              "source_id": "FISRC-ce5005e8497fdc05",
+              "quote": "The system flags deviations in quality, cost, and timelines in real time, and automates progress reporting.",
+              "source_content_hash": "db177469e3e4ee02",
+              "quote_hash": "e77aa11682c3a997a82338f51bfee6eac343554af46b93ab4e6ee0040f09c58b"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "customers": [
+        {
+          "name": "FS Group",
+          "industry": "基础设施/铁路",
+          "use_case": "试点应用Now Vision平台进行工地监控",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-ce5005e8497fdc05",
+              "quote": "has run a pilot with the FS Group",
+              "source_content_hash": "db177469e3e4ee02",
+              "quote_hash": "5329acacbe75b31cf9ffe873f5f2418c8af988b9ae08c4c84fd0051945615de3"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "comparisons": [],
+      "metrics": [
+        {
+          "label": "融资额",
+          "value": "€2M",
+          "observed_at": "2026-11-30",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-90b67ffccefeb030",
+              "quote": "raised €2 million in a pre-seed funding round",
+              "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+              "quote_hash": "8ba7492ad6c7474820a600390d492669bad65882ba2befb78b93c33242c68b1a"
+            }
+          ]
+        },
+        {
+          "label": "进度报告时间缩减（公司声称）",
+          "value": "最高80%",
+          "observed_at": "2026-11-30",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-ce5005e8497fdc05",
+              "quote": "The company says its technology can cut time spent on progress reporting by up to 80%.",
+              "source_content_hash": "db177469e3e4ee02",
+              "quote_hash": "759f2bb8d4cd5c2ccc83bfe45d68af6edc1de67767c6d7310f627097ce2dbaa0"
+            }
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "speaker": "Alessandro Tagliamonte",
+          "quote": "The new funding will enable us to accelerate the development of our technology",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-ce5005e8497fdc05",
+              "quote": "\"The new funding will enable us to accelerate the development of our technology,\" Tagliamonte said.",
+              "source_content_hash": "db177469e3e4ee02",
+              "quote_hash": "116f9df3930d2d180f8ef7b0ec275dfa4cb532ae85655c73d8c4aed5edc8de5c"
+            }
+          ]
+        }
+      ],
+      "analysis": {
+        "investment_rationale": [],
+        "capital_judgment": "资本押注的核心变量是Now Vision能否将工地图像AI监控从试点转化为可量化的客户采用与节省。当前已验证信号包括：完成€2M pre-seed融资、与FS Group开展试点、产品已覆盖质量/成本/时间三类智能体。证据边界在于：公司声称的80%进度报告时间缩减尚未有第三方验证，商业化扩展至意大利和英国仍待执行。",
+        "validated_signals": [
+          "完成€2M pre-seed融资，由Techshop Capital领投",
+          "与FS Group开展试点",
+          "产品已定义质量、成本、时间三类AI智能体"
+        ],
+        "risks": [
+          "公司声称的进度报告时间缩减最高80%仍待独立验证",
+          "试点能否转化为付费客户和可衡量的节省尚不明确",
+          "向意大利和英国商业扩展的执行风险"
+        ],
+        "sector": "建筑与房地产",
+        "investment_thesis": {
+          "statement": "资本押注的核心变量是Now Vision能否将工地图像AI监控从试点转化为可量化的客户采用与节省。当前已验证信号包括：完成€2M pre-seed融资、与FS Group开展试点、产品已覆盖质量/成本/时间三类智能体。证据边界在于：公司声称的80%进度报告时间缩减尚未有第三方验证，商业化扩展至意大利和英国仍待执行。",
+          "evidence_signals": [
+            "完成€2M pre-seed融资，由Techshop Capital领投",
+            "与FS Group开展试点",
+            "产品已定义质量、成本、时间三类AI智能体"
+          ],
+          "risks": [
+            "公司声称的进度报告时间缩减最高80%仍待独立验证",
+            "试点能否转化为付费客户和可衡量的节省尚不明确",
+            "向意大利和英国商业扩展的执行风险"
+          ],
+          "institutional_rationale_status": "not_disclosed"
+        }
+      },
+      "entity_links": [
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "Now Vision AI agents for construction supervision",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "founded_by",
+          "target_kind": "person",
+          "research_name": "Alessandro Tagliamonte",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "founded_by",
+          "target_kind": "person",
+          "research_name": "Aniruddh Loya",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "founded_by",
+          "target_kind": "person",
+          "research_name": "Domenico Cerbone",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Techshop Capital",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "CDP Venture Capital",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "public_customer_case",
+          "target_kind": "organization",
+          "research_name": "FS Group",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        }
+      ],
+      "funding_history": [
+        {
+          "event_id": "EV-fce607ef37ff3cf8",
+          "date": "2026-11-30",
+          "title": "Now Vision 获 €2M 预种子轮融资，用于 AI 驱动的建筑工地监控",
+          "amount": "€2 million",
+          "source_refs": [
+            "SA-d594a7139d42c7ee"
+          ]
+        }
+      ],
+      "research_sources": [
+        {
+          "source_id": "FISRC-90b67ffccefeb030",
+          "source_url": "https://tech.eu/2026/11/30/now-vision-secures-eur2m-in-pre-seed-funding-for-ai-powered-construction-site-monitoring/",
+          "title": "Now Vision 获 €2M 预种子轮融资，用于 AI 驱动的建筑工地监控",
+          "publisher": "tech.eu",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2026-12-01T00:18:58.185Z",
+          "content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+          "source_artifact_id": "SA-d594a7139d42c7ee",
+          "raw_id": "RAW-5d5fe9fa764241cd",
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-ce5005e8497fdc05",
+          "source_url": "https://dealroom.co/news/177067-italy-s-now-vision-raises-2m-to-monitor-construction-sites-with-ai/",
+          "title": "Italy's Now Vision raises €2M to monitor construction sites with AI",
+          "publisher": "dealroom.co",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-12-01T00:39:55.827Z",
+          "content_hash": "db177469e3e4ee02",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-114369d646380c5f",
+          "source_url": "https://nowvision.ai/product/",
+          "title": "Product · Now Vision",
+          "publisher": "nowvision.ai",
+          "source_class": "official_candidate",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-12-01T00:40:01.353Z",
+          "content_hash": "2069a65bf82a21ef",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "unverified"
+        }
+      ],
+      "model_provenance": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "attempts": 1,
+        "prompt_version": "FUNDING-INSIGHT-DEEPSEEK-V1.8",
+        "generated_at": "2026-12-01T00:40:12.995Z"
+      },
+      "auto_publish_gate": {
+        "passed": true,
+        "problems": [],
+        "gate_version": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1"
+      },
+      "publication_status": "auto_published",
+      "published_at": "2026-12-01T00:40:12.995Z",
+      "customer_research": {
+        "status": "verified_customers_found",
+        "verified_customer_count": 1,
+        "searched_source_count": 3
+      },
+      "entity_link_coverage": {
+        "products": {
+          "linked": 0,
+          "total": 1,
+          "unresolved_names": [
+            "Now Vision AI agents for construction supervision"
+          ]
+        },
+        "founders": {
+          "linked": 0,
+          "total": 3,
+          "unresolved_names": [
+            "Alessandro Tagliamonte",
+            "Aniruddh Loya",
+            "Domenico Cerbone"
+          ]
+        }
+      },
+      "source_event_ids": [
+        "EV-fce607ef37ff3cf8"
+      ],
+      "aggregation": {
+        "key": "EN-d27b87575923a031|pre_seed|EUR:exact:2000000:::|2026-11-30",
+        "event_count": 1,
+        "strategy": "reviewed_funding_subject",
+        "subject_id": "EN-d27b87575923a031",
+        "source_card_count": 1
+      },
+      "historical_rounds": [
+        {
+          "funding_insight_id": "FI-767fb1e686506e04",
+          "event_ids": [
+            "EV-fce607ef37ff3cf8"
+          ],
+          "round": "预种子轮",
+          "round_code": "pre_seed",
+          "round_original": "预种子轮",
+          "amount_original": "€2 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 2000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "200 万欧元"
+          },
+          "announced_at": "2026-11-30",
+          "disclosure_status": "disclosed",
+          "is_summary": false,
+          "counts_toward_known_total": true,
+          "is_current": true,
+          "investors": [
+            {
+              "name": "Techshop Capital",
+              "role": "本轮领投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-90b67ffccefeb030",
+                  "quote": "led by Techshop Capital",
+                  "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+                  "quote_hash": "99c15e1369f8cd098d27b93b2f38f969cf8d13bcd9093d4402e73084977ba534"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-123434115eefba"
+            },
+            {
+              "name": "CDP Venture Capital",
+              "role": "本轮参投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-90b67ffccefeb030",
+                  "quote": "with participation from CDP Venture Capital through CrossConnect, its infratech accelerator programme",
+                  "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+                  "quote_hash": "502d904a93ee11d6362ab991f58fa635edbe8a66389a31bb6f9d56bf600e5d34"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-00d6046d5cd998"
+            }
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-90b67ffccefeb030",
+              "quote": "Italian construction technology startup Now Vision has raised €2 million in a pre-seed funding round led by Techshop Capital, with participation",
+              "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+              "quote_hash": "11b84d99a8d3a9154bf73c134768565adbb724470034db6d1c96de30b73a8a44"
+            },
+            {
+              "source_id": "FISRC-90b67ffccefeb030",
+              "quote": "Now Vision has raised €2 million in a pre-seed funding round led by Techshop Capital",
+              "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+              "quote_hash": "7a589411047d64bf0fb40d944f90bcf9be116c5ec14c5c3388da96710d856e3e"
+            },
+            {
+              "source_id": "FISRC-ce5005e8497fdc05",
+              "quote": "Italian construction technology startup Now Vision has raised €2 million in a pre-seed round led by Techshop Capital",
+              "source_content_hash": "db177469e3e4ee02",
+              "quote_hash": "7d5e861dae3148b6c9831f81472f39645c5f3d4a8e01c328bf3b54743ef43690"
+            }
+          ]
+        }
+      ],
+      "market_scope": {
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "china_market_basis": [],
+        "source_registry_ids": []
+      },
+      "product_form": {
+        "id": "enterprise-software",
+        "name": "企业软件",
+        "dimension": "financing_product_form"
+      },
+      "market_category": {
+        "id": "industry",
+        "name": "行业 AI",
+        "dimension": "financing_sector"
+      },
+      "market_subcategory": {
+        "id": "property",
+        "name": "建筑与房地产",
+        "dimension": "financing_subsector"
+      },
+      "market_application": null,
+      "links": {
+        "company": "",
+        "relation_map": "",
+        "funding_event": "data-center.html?view=events&detail=event&id=EV-fce607ef37ff3cf8"
+      },
+      "translations": {
+        "zh-CN": {
+          "company.headquarters": {
+            "text": "意大利佩斯卡拉",
+            "source_hash": "707e7103cc8fd01bc2449b1d702221c405f1c3596ae94205f774f156de3342c9",
+            "provider": "deepseek",
+            "model": "deepseek-flash",
+            "translated_at": "2026-12-01T00:41:22.696Z",
+            "status": "translated"
+          }
+        }
+      },
+      "financing_tags": {
+        "version": "AI-FUNDING-TAGS-1.0",
+        "scope": "included",
+        "status": "classified",
+        "sector": {
+          "id": "industry",
+          "name": "行业 AI"
+        },
+        "subsector": {
+          "id": "property",
+          "name": "建筑与房地产"
+        },
+        "product_form": {
+          "id": "enterprise-software",
+          "name": "企业软件"
+        },
+        "customers": [
+          {
+            "id": "business",
+            "name": "企业"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-ce5005e8497fdc05",
+            "quote": "Now Vision's platform uses AI agents to analyse site images captured by 360-degree cameras and smartphones"
+          },
+          {
+            "source_id": "FISRC-114369d646380c5f",
+            "quote": "Now Vision’s AI agents read the state of the works from images captured with 360° cameras and smartphones, and compare it with the contract, drawings, bill of quantities and schedule."
+          },
+          {
+            "source_id": "FISRC-ce5005e8497fdc05",
+            "quote": "The system flags deviations in quality, cost, and timelines in real time, and automates progress reporting."
+          }
+        ],
+        "rationale": "其AI智能体通过图像分析比对合同图纸与进度，服务建筑施工监理，属建筑行业AI软件。"
+      },
+      "source_card_ids": [
+        "FI-767fb1e686506e04"
+      ]
+    },
+    {
+      "schema_version": "FUNDING-INSIGHT-V1.3",
+      "funding_insight_id": "FI-7f2296d53b78f724",
+      "triggered_by_event_id": "EV-c6376a098bb9e926",
+      "as_of_date": "2026-12-01",
+      "company": {
+        "entity_id": "EN-35d8abd10df92219",
+        "name": "华脑安全",
+        "full_name": "华脑（上海）科技发展有限公司",
+        "website": "",
+        "summary": "以非侵入式脑机接口技术为工业安全管理提供作业人员状态监测与预警，并向医疗级精准闭环神经调控延伸。",
+        "headquarters": "上海",
+        "founders": [],
+        "team_size": {
+          "value": "",
+          "observed_at": "",
+          "evidence_refs": []
+        },
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-c1df9d0f40846c0f",
+            "quote": "华脑（上海）科技发展有限公司（以下简称“华脑安全”）成立于2026年10月，以脑机接口技术为先进制造赋能",
+            "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+            "quote_hash": "6c3835cafec42e5fa8dedd305fea49dfe0faa7bfb43104e9b947b5eef53d8bc6"
+          },
+          {
+            "source_id": "FISRC-e6509fdb3dc5ca5f",
+            "quote": "华脑（上海）科技发展有限公司（以下简称“华脑安全”）以脑机接口技术为先进制造赋能",
+            "source_content_hash": "d0d72c1d43c7f0a5",
+            "quote_hash": "804b8d16b7c9c178bbef6b9ce3492452772be94384ccd29b7416a0c91cad06a2"
+          }
+        ],
+        "application_entity_id": "EN-35d8abd10df92219",
+        "canonical_entity_consistent": false
+      },
+      "financing": {
+        "round": "天使轮",
+        "amount": "近亿元",
+        "total_raised": "",
+        "announced_at": "2026-11-30",
+        "investor_disclosure_status": "disclosed",
+        "investors": [
+          {
+            "name": "上海国投先导",
+            "role": "本轮投资方",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-c1df9d0f40846c0f",
+                "quote": "华脑安全宣布完成近亿元天使轮融资，由上海国投先导、道彤投资等机构投资",
+                "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+                "quote_hash": "c34761ebecbfcfce268fe63f5e0058d888f5b4a3352b5922f407910ea9af8384"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-023d61a9ea9c9b"
+          },
+          {
+            "name": "道彤投资",
+            "role": "本轮投资方",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-c1df9d0f40846c0f",
+                "quote": "华脑安全宣布完成近亿元天使轮融资，由上海国投先导、道彤投资等机构投资",
+                "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+                "quote_hash": "c34761ebecbfcfce268fe63f5e0058d888f5b4a3352b5922f407910ea9af8384"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-a92207fe996535"
+          }
+        ],
+        "other_round_investors": [],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-c1df9d0f40846c0f",
+            "quote": "投资界（ID：pedaily2012）11月30日消息，华脑安全宣布完成近亿元天使轮融资，由上海国投先导、道彤投资等机构投资，资金将主要用于销售体系建设、工业安全脑机专用大模型深度研发，以及医疗级产品的型式检验和研究性临床工作。",
+            "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+            "quote_hash": "fb4af969cf34915324027de9d974801292a738909ee1c5ac3583549d24396f71"
+          },
+          {
+            "source_id": "FISRC-c1df9d0f40846c0f",
+            "quote": "华脑安全宣布完成近亿元天使轮融资，由上海国投先导、道彤投资等机构投资，资金将主要用于销售体系建设、工业安全脑机专用大模型深度研发，以及医疗级产品的型式检验和研究性临床工作。",
+            "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+            "quote_hash": "e48bc810bf37c183327a3229f133b31ecab26effb586a9b4a4d6fd2f262d97dd"
+          },
+          {
+            "source_id": "FISRC-7bff48659b8188e0",
+            "quote": "华脑(上海)科技发展有限公司宣布完成近亿元天使轮融资，由上海国投先导、道彤投资等机构投资。",
+            "source_content_hash": "4611a7647f360f99",
+            "quote_hash": "6b6dccc44ef76f424eef18554b9102bcc04438d1af39c74600b5ca08fdd3fade"
+          }
+        ],
+        "round_code": "angel",
+        "round_original": "天使轮",
+        "amount_original": "近亿元",
+        "amount_normalized": {
+          "currency": "CNY",
+          "value": 100000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "approximate",
+          "display_zh": "约 1 亿元"
+        },
+        "total_raised_original": "",
+        "total_raised_normalized": {
+          "currency": "",
+          "value": null,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "undisclosed",
+          "display_zh": ""
+        },
+        "risk_markers": [],
+        "disclosures": [
+          {
+            "event_id": "EV-c6376a098bb9e926",
+            "round_original": "天使轮",
+            "amount": "近亿元",
+            "announced_at": "2026-11-30",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-c1df9d0f40846c0f",
+                "quote": "投资界（ID：pedaily2012）11月30日消息，华脑安全宣布完成近亿元天使轮融资，由上海国投先导、道彤投资等机构投资，资金将主要用于销售体系建设、工业安全脑机专用大模型深度研发，以及医疗级产品的型式检验和研究性临床工作。",
+                "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+                "quote_hash": "fb4af969cf34915324027de9d974801292a738909ee1c5ac3583549d24396f71"
+              },
+              {
+                "source_id": "FISRC-c1df9d0f40846c0f",
+                "quote": "华脑安全宣布完成近亿元天使轮融资，由上海国投先导、道彤投资等机构投资，资金将主要用于销售体系建设、工业安全脑机专用大模型深度研发，以及医疗级产品的型式检验和研究性临床工作。",
+                "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+                "quote_hash": "e48bc810bf37c183327a3229f133b31ecab26effb586a9b4a4d6fd2f262d97dd"
+              },
+              {
+                "source_id": "FISRC-7bff48659b8188e0",
+                "quote": "华脑(上海)科技发展有限公司宣布完成近亿元天使轮融资，由上海国投先导、道彤投资等机构投资。",
+                "source_content_hash": "4611a7647f360f99",
+                "quote_hash": "6b6dccc44ef76f424eef18554b9102bcc04438d1af39c74600b5ca08fdd3fade"
+              }
+            ]
+          }
+        ],
+        "disclosure_status": "disclosed",
+        "cumulative_amount": {
+          "original": "",
+          "normalized": {
+            "currency": "",
+            "value": null,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "undisclosed",
+            "display_zh": ""
+          },
+          "basis": "known_rounds_only",
+          "known_round_totals": [
+            {
+              "currency": "CNY",
+              "value": 100000000,
+              "min_value": 100000000,
+              "max_value": null,
+              "unit": "base",
+              "round_count": 1,
+              "status": "approximate",
+              "display_zh": "约 1 亿元"
+            }
+          ],
+          "historical_round_count": 1
+        },
+        "current_source_ids": [
+          "FISRC-c1df9d0f40846c0f",
+          "FISRC-7bff48659b8188e0"
+        ]
+      },
+      "products": [
+        {
+          "name": "多模态脑机接口作业人员安全监测预警装置及系统",
+          "description": "将非侵入式脑电采集模组嵌入安全帽等端侧设备，同步采集脉率、血氧、体态等多维生理体征，实时识别疲劳、注意力涣散等风险并预警。",
+          "target_customers": "矿山、电力、石油石化、冶金、基建、港口、交通运输驾驶等高危行业企业",
+          "features": [
+            "非侵入式脑电采集",
+            "多模态生理体征交叉验证",
+            "边缘端本地闭环预警",
+            "已取得煤安、矿安资质"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-c1df9d0f40846c0f",
+              "quote": "设备同步采集脉率、血氧、体态等多维生理体征，与脑电在时间戳及空间维度上严格对齐，多源信号交叉验证，有效降低误报漏报。",
+              "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+              "quote_hash": "3fae7dab92e646b4544a5a228944bb327dfd99f511f8e9fa83f168dee6403f4a"
+            },
+            {
+              "source_id": "FISRC-e6509fdb3dc5ca5f",
+              "quote": "硬件端，高耐磨干电极与极致轻量化设计（仅重108g，续航超12小时），让设备即戴即用、无需改变作业习惯，已形成标准、化工、电力、矿用、驾驶五大产品矩阵",
+              "source_content_hash": "d0d72c1d43c7f0a5",
+              "quote_hash": "915a6fbca45a7162f1b9c87384b7bfc17411d1cc95dad09301fd47b599d3e04a"
+            }
+          ],
+          "entity_id": null
+        },
+        {
+          "name": "工业安全脑机专用大模型",
+          "description": "面向工业安全场景的脑机专用大模型，本轮融资资金将用于其深度研发。",
+          "target_customers": "工业安全场景客户",
+          "features": [
+            "工业安全专用",
+            "脑电信号解码"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-c1df9d0f40846c0f",
+              "quote": "资金将主要用于销售体系建设、工业安全脑机专用大模型深度研发",
+              "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+              "quote_hash": "8cedd2f5b543836e398298649deb6e0a732327abfde6549e45d4f7cffce37da0"
+            }
+          ],
+          "entity_id": null
+        },
+        {
+          "name": "医疗级精准闭环神经调控产品",
+          "description": "基于工业场景打磨的脑电解码能力，储备新一代精准神经调控技术，处于型式检验和研究性临床阶段。",
+          "target_customers": "精神类疾病、睡眠障碍等医疗适应症患者",
+          "features": [
+            "脑电逆算法实时推算",
+            "一人一策刺激频率匹配",
+            "异常风险即时停止刺激"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-e6509fdb3dc5ca5f",
+              "quote": "通过“脑电逆算法”实时推算，确保刺激精准到达深部核团；基于患者脑电特征“一人一策”匹配刺激频率，锁定脑电相位精确触发",
+              "source_content_hash": "d0d72c1d43c7f0a5",
+              "quote_hash": "9b7812ab2af290f69ea394126f5cb0fd6b534b163df4556afbde04c8cb003539"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "customers": [
+        {
+          "name": "国家能源集团",
+          "industry": "能源",
+          "use_case": "高危作业人员疲劳与健康风险连续监测预警",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-7bff48659b8188e0",
+              "quote": "已服务国家能源集团、南方电网、中煤集团、中国石化等央国企客户。",
+              "source_content_hash": "4611a7647f360f99",
+              "quote_hash": "bb69208f35af20ba58fcf09cbcdb917be3603472bf5caa337a5061a9b828b2d5"
+            }
+          ],
+          "entity_id": null
+        },
+        {
+          "name": "南方电网",
+          "industry": "电力",
+          "use_case": "高危作业人员疲劳与健康风险连续监测预警",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-7bff48659b8188e0",
+              "quote": "已服务国家能源集团、南方电网、中煤集团、中国石化等央国企客户。",
+              "source_content_hash": "4611a7647f360f99",
+              "quote_hash": "bb69208f35af20ba58fcf09cbcdb917be3603472bf5caa337a5061a9b828b2d5"
+            }
+          ],
+          "entity_id": null
+        },
+        {
+          "name": "中煤集团",
+          "industry": "矿山",
+          "use_case": "高危作业人员疲劳与健康风险连续监测预警",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-7bff48659b8188e0",
+              "quote": "已服务国家能源集团、南方电网、中煤集团、中国石化等央国企客户。",
+              "source_content_hash": "4611a7647f360f99",
+              "quote_hash": "bb69208f35af20ba58fcf09cbcdb917be3603472bf5caa337a5061a9b828b2d5"
+            }
+          ],
+          "entity_id": null
+        },
+        {
+          "name": "中国石化",
+          "industry": "石油石化",
+          "use_case": "高危作业人员疲劳与健康风险连续监测预警",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-7bff48659b8188e0",
+              "quote": "已服务国家能源集团、南方电网、中煤集团、中国石化等央国企客户。",
+              "source_content_hash": "4611a7647f360f99",
+              "quote_hash": "bb69208f35af20ba58fcf09cbcdb917be3603472bf5caa337a5061a9b828b2d5"
+            }
+          ],
+          "entity_id": null
+        },
+        {
+          "name": "包钢集团",
+          "industry": "冶金",
+          "use_case": "高危作业人员疲劳与健康风险连续监测预警",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-e6509fdb3dc5ca5f",
+              "quote": "其服务网络已深度覆盖国家能源集团、南方电网、中煤集团、中国石化、包钢集团、四川自然资源集团、山东科创集团等各大央国企龙头",
+              "source_content_hash": "d0d72c1d43c7f0a5",
+              "quote_hash": "45d1db36df3275f938b17333ed56031c93f6580b3548d8cb32048cbccc9a5031"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "comparisons": [],
+      "metrics": [
+        {
+          "label": "本轮融资金额",
+          "value": "近亿元",
+          "observed_at": "2026-11-30",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-c1df9d0f40846c0f",
+              "quote": "华脑安全宣布完成近亿元天使轮融资",
+              "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+              "quote_hash": "16ac3e9fc0e80a81f9f8e1717f4e56bd7fffa3f5fdd2793a1f5ef64174275dd1"
+            }
+          ]
+        },
+        {
+          "label": "设备重量",
+          "value": "108g",
+          "observed_at": "",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-e6509fdb3dc5ca5f",
+              "quote": "仅重108g，续航超12小时",
+              "source_content_hash": "d0d72c1d43c7f0a5",
+              "quote_hash": "b092db5a16fe53f74e59b6c115da27891bd5aae0299fd5c9ba0f245fe71393c7"
+            }
+          ]
+        },
+        {
+          "label": "续航",
+          "value": "超12小时",
+          "observed_at": "",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-e6509fdb3dc5ca5f",
+              "quote": "仅重108g，续航超12小时",
+              "source_content_hash": "d0d72c1d43c7f0a5",
+              "quote_hash": "b092db5a16fe53f74e59b6c115da27891bd5aae0299fd5c9ba0f245fe71393c7"
+            }
+          ]
+        },
+        {
+          "label": "核心指标准确率",
+          "value": "超90%",
+          "observed_at": "",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-e6509fdb3dc5ca5f",
+              "quote": "核心指标准确率超90%，高风险预警准确率超95%",
+              "source_content_hash": "d0d72c1d43c7f0a5",
+              "quote_hash": "5544b6b390989fa0956e2731f45eaa67bc9f259c33b71f65fe672412611af47f"
+            }
+          ]
+        },
+        {
+          "label": "高风险预警准确率",
+          "value": "超95%",
+          "observed_at": "",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-e6509fdb3dc5ca5f",
+              "quote": "核心指标准确率超90%，高风险预警准确率超95%",
+              "source_content_hash": "d0d72c1d43c7f0a5",
+              "quote_hash": "5544b6b390989fa0956e2731f45eaa67bc9f259c33b71f65fe672412611af47f"
+            }
+          ]
+        },
+        {
+          "label": "真实工况标注数据",
+          "value": "30+万小时",
+          "observed_at": "",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-e6509fdb3dc5ca5f",
+              "quote": "30+万小时真实工况下积累的标注数据",
+              "source_content_hash": "d0d72c1d43c7f0a5",
+              "quote_hash": "10b909ab0e7682e01eee6b8894c4728c20003b1165bff07745eca6a5975368d6"
+            }
+          ]
+        },
+        {
+          "label": "牵头起草国家标准",
+          "value": "十余项",
+          "observed_at": "",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-c1df9d0f40846c0f",
+              "quote": "牵头起草《脑机接口 非侵入式设备作业人员状态监测报警系统》系列十余项国家标准",
+              "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+              "quote_hash": "70ecc308aa6ce8845258edbe2c9803edcddfcaa592424b21d6309dde5172049d"
+            }
+          ]
+        },
+        {
+          "label": "参与行业标准制订项目",
+          "value": "6项",
+          "observed_at": "",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-c1df9d0f40846c0f",
+              "quote": "参与6项脑机接口行业标准制订项目立项",
+              "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+              "quote_hash": "132b139d4f48e35aec6fd02cf2d4d3c78ee60a74c8fc51b53e478220226f14c2"
+            }
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "speaker": "上海国投先导",
+          "quote": "脑机接口工业与医疗双线落地：工业AI正从“感知设备”走向“感知人”，高危场景中疲劳、注意力是盲区，脑电是唯 一能连续获取内部状态的通路，把人的状态变成可管理的数据，安全管理才能从经验判断走向量化闭环；商业化是脑机的第 一性原理，工业安全具备强制佩戴装备、法定刚性投入、可计量风险收益三个条件，最 先跑通闭环。",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-c1df9d0f40846c0f",
+              "quote": "脑机接口工业与医疗双线落地：工业AI正从“感知设备”走向“感知人”，高危场景中疲劳、注意力是盲区，脑电是唯 一能连续获取内部状态的通路，把人的状态变成可管理的数据，安全管理才能从经验判断走向量化闭环；商业化是脑机的第 一性原理，工业安全具备强制佩戴装备、法定刚性投入、可计量风险收益三个条件，最 先跑通闭环。",
+              "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+              "quote_hash": "e273d40f197ed1df1b45c36d5dc021bfed242dd90f15d0c0629fef38a2160d7a"
+            }
+          ]
+        },
+        {
+          "speaker": "道彤投资",
+          "quote": "工业安全可能是脑机接口技术较早形成商业闭环的场景之一。需求刚性，付费方清晰，价值可以被直接衡量。",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-c1df9d0f40846c0f",
+              "quote": "工业安全可能是脑机接口技术较早形成商业闭环的场景之一。需求刚性，付费方清晰，价值可以被直接衡量。",
+              "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+              "quote_hash": "d19585e9f0123fdd2d78231ee3b3eda335de3af19b8ebfebed9efb647b67d106"
+            }
+          ]
+        },
+        {
+          "speaker": "道彤投资",
+          "quote": "我们看好团队在脑电采集、算法和工业级产品化方面的综合积累。",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-c1df9d0f40846c0f",
+              "quote": "我们看好团队在脑电采集、算法和工业级产品化方面的综合积累。",
+              "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+              "quote_hash": "3b0f12ad42e776684d74c5c3ca966f5a401b449be91458f4b68422b68f1228fa"
+            }
+          ]
+        }
+      ],
+      "analysis": {
+        "investment_rationale": [
+          {
+            "institution": "上海国投先导",
+            "speaker": "上海国投先导",
+            "speaker_role": "投资方",
+            "rationale": "工业安全具备强制佩戴、法定刚性投入和可计量风险收益，脑电能连续获取作业人员内部状态，华脑安全已打通电极到应用的能力链并实现量产投用。",
+            "quote": "脑机接口工业与医疗双线落地：工业AI正从“感知设备”走向“感知人”，高危场景中疲劳、注意力是盲区，脑电是唯 一能连续获取内部状态的通路，把人的状态变成可管理的数据，安全管理才能从经验判断走向量化闭环；商业化是脑机的第 一性原理，工业安全具备强制佩戴装备、法定刚性投入、可计量风险收益三个条件，最 先跑通闭环。",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-c1df9d0f40846c0f",
+                "quote": "脑机接口工业与医疗双线落地：工业AI正从“感知设备”走向“感知人”，高危场景中疲劳、注意力是盲区，脑电是唯 一能连续获取内部状态的通路，把人的状态变成可管理的数据，安全管理才能从经验判断走向量化闭环；商业化是脑机的第 一性原理，工业安全具备强制佩戴装备、法定刚性投入、可计量风险收益三个条件，最 先跑通闭环。",
+                "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+                "quote_hash": "e273d40f197ed1df1b45c36d5dc021bfed242dd90f15d0c0629fef38a2160d7a"
+              }
+            ]
+          },
+          {
+            "institution": "道彤投资",
+            "speaker": "道彤投资",
+            "speaker_role": "投资方",
+            "rationale": "工业安全需求刚性、付费方清晰、价值可衡量，华脑安全以安全帽非侵入脑机为载体进入真实工业现场并取得准入资质，团队在脑电采集、算法和工业级产品化上有综合积累。",
+            "quote": "工业安全可能是脑机接口技术较早形成商业闭环的场景之一。需求刚性，付费方清晰，价值可以被直接衡量。",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-c1df9d0f40846c0f",
+                "quote": "工业安全可能是脑机接口技术较早形成商业闭环的场景之一。需求刚性，付费方清晰，价值可以被直接衡量。",
+                "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+                "quote_hash": "d19585e9f0123fdd2d78231ee3b3eda335de3af19b8ebfebed9efb647b67d106"
+              }
+            ]
+          }
+        ],
+        "capital_judgment": "资本押注的核心变量是工业安全场景能否把非侵入式脑电监测从技术验证推进到规模化放量，并以标准与资质形成准入壁垒。当前已验证信号包括：本轮近亿元天使轮资金明确投向销售体系、工业安全脑机专用大模型和医疗级产品检验临床；公司已取得煤安、矿安资质并在工业场景量产投用，服务多家央国企。证据边界在于：来源未披露本轮估值、累计融资额和具体收入，医疗级产品仍处型式检验和研究性临床阶段，商业化放量程度需后续验证。",
+        "validated_signals": [
+          "完成近亿元天使轮融资，资金用于销售体系、工业安全脑机专用大模型及医疗级产品检验临床",
+          "已取得煤安、矿安资质并在工业场景量产投用",
+          "服务国家能源集团、南方电网、中煤集团、中国石化等央国企客户",
+          "牵头起草十余项国家标准并参与6项行业标准制订项目立项",
+          "30+万小时真实工况标注数据积累"
+        ],
+        "risks": [
+          "医疗级产品仍处型式检验和研究性临床阶段，落地进度存在不确定性",
+          "来源未披露本轮估值、累计融资额及具体收入，商业化放量程度待验证",
+          "工业场景需开放更多场景并通过联合开发积累真实作业数据",
+          "脑机接口赛道竞争可能加剧"
+        ],
+        "sector": "工业软件与制造",
+        "investment_thesis": {
+          "statement": "资本押注的核心变量是工业安全场景能否把非侵入式脑电监测从技术验证推进到规模化放量，并以标准与资质形成准入壁垒。当前已验证信号包括：本轮近亿元天使轮资金明确投向销售体系、工业安全脑机专用大模型和医疗级产品检验临床；公司已取得煤安、矿安资质并在工业场景量产投用，服务多家央国企。证据边界在于：来源未披露本轮估值、累计融资额和具体收入，医疗级产品仍处型式检验和研究性临床阶段，商业化放量程度需后续验证。",
+          "evidence_signals": [
+            "完成近亿元天使轮融资，资金用于销售体系、工业安全脑机专用大模型及医疗级产品检验临床",
+            "已取得煤安、矿安资质并在工业场景量产投用",
+            "服务国家能源集团、南方电网、中煤集团、中国石化等央国企客户",
+            "牵头起草十余项国家标准并参与6项行业标准制订项目立项",
+            "30+万小时真实工况标注数据积累"
+          ],
+          "risks": [
+            "医疗级产品仍处型式检验和研究性临床阶段，落地进度存在不确定性",
+            "来源未披露本轮估值、累计融资额及具体收入，商业化放量程度待验证",
+            "工业场景需开放更多场景并通过联合开发积累真实作业数据",
+            "脑机接口赛道竞争可能加剧"
+          ],
+          "institutional_rationale_status": "disclosed"
+        }
+      },
+      "entity_links": [
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "多模态脑机接口作业人员安全监测预警装置及系统",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "工业安全脑机专用大模型",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "医疗级精准闭环神经调控产品",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "上海国投先导",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "道彤投资",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "public_customer_case",
+          "target_kind": "organization",
+          "research_name": "国家能源集团",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "public_customer_case",
+          "target_kind": "organization",
+          "research_name": "南方电网",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "public_customer_case",
+          "target_kind": "organization",
+          "research_name": "中煤集团",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "public_customer_case",
+          "target_kind": "organization",
+          "research_name": "中国石化",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "public_customer_case",
+          "target_kind": "organization",
+          "research_name": "包钢集团",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        }
+      ],
+      "funding_history": [
+        {
+          "event_id": "EV-c6376a098bb9e926",
+          "date": "2026-11-30",
+          "title": "华脑安全宣布完成近亿元天使轮融资，上海国投先导、道彤投资入局",
+          "amount": "近亿元",
+          "source_refs": [
+            "SA-867d6d028e904f0b"
+          ]
+        }
+      ],
+      "research_sources": [
+        {
+          "source_id": "FISRC-c1df9d0f40846c0f",
+          "source_url": "https://news.pedaily.cn/202611/572585.shtml",
+          "title": "华脑安全宣布完成近亿元天使轮融资，上海国投先导、道彤投资入局",
+          "publisher": "news.pedaily.cn",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2026-12-01T00:18:07.925Z",
+          "content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+          "source_artifact_id": "SA-867d6d028e904f0b",
+          "raw_id": "RAW-068b2982b23863a7",
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-7bff48659b8188e0",
+          "source_url": "https://feng.ifeng.com/c/8yTfia9m2Kz",
+          "title": "华脑安全完成近亿元天使轮融资 聚焦工业脑机接口_大风号",
+          "publisher": "feng.ifeng.com",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-12-01T00:39:56.623Z",
+          "content_hash": "4611a7647f360f99",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-e6509fdb3dc5ca5f",
+          "source_url": "https://www.36kr.com/p/4092007680457352",
+          "title": "上海国投重磅入局，华脑安全领跑工业脑机接口商业化闭环-36氪",
+          "publisher": "36kr.com",
+          "source_class": "secondary",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-12-01T00:39:58.979Z",
+          "content_hash": "d0d72c1d43c7f0a5",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "unverified"
+        }
+      ],
+      "model_provenance": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "attempts": 1,
+        "prompt_version": "FUNDING-INSIGHT-DEEPSEEK-V1.8",
+        "generated_at": "2026-12-01T00:40:27.125Z"
+      },
+      "auto_publish_gate": {
+        "passed": true,
+        "problems": [],
+        "gate_version": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1"
+      },
+      "publication_status": "auto_published",
+      "published_at": "2026-12-01T00:40:27.125Z",
+      "customer_research": {
+        "status": "verified_customers_found",
+        "verified_customer_count": 5,
+        "searched_source_count": 3
+      },
+      "entity_link_coverage": {
+        "products": {
+          "linked": 0,
+          "total": 3,
+          "unresolved_names": [
+            "医疗级精准闭环神经调控产品",
+            "多模态脑机接口作业人员安全监测预警装置及系统",
+            "工业安全脑机专用大模型"
+          ]
+        },
+        "founders": {
+          "linked": 0,
+          "total": 0,
+          "unresolved_names": []
+        }
+      },
+      "source_event_ids": [
+        "EV-c6376a098bb9e926"
+      ],
+      "aggregation": {
+        "key": "EN-35d8abd10df92219|angel|CNY:approximate:100000000:::|2026-11-30",
+        "event_count": 1,
+        "strategy": "reviewed_funding_subject",
+        "subject_id": "EN-35d8abd10df92219",
+        "source_card_count": 1
+      },
+      "historical_rounds": [
+        {
+          "funding_insight_id": "FI-7f2296d53b78f724",
+          "event_ids": [
+            "EV-c6376a098bb9e926"
+          ],
+          "round": "天使轮",
+          "round_code": "angel",
+          "round_original": "天使轮",
+          "amount_original": "近亿元",
+          "amount_normalized": {
+            "currency": "CNY",
+            "value": 100000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "approximate",
+            "display_zh": "约 1 亿元"
+          },
+          "announced_at": "2026-11-30",
+          "disclosure_status": "disclosed",
+          "is_summary": false,
+          "counts_toward_known_total": true,
+          "is_current": true,
+          "investors": [
+            {
+              "name": "上海国投先导",
+              "role": "本轮投资方",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-c1df9d0f40846c0f",
+                  "quote": "华脑安全宣布完成近亿元天使轮融资，由上海国投先导、道彤投资等机构投资",
+                  "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+                  "quote_hash": "c34761ebecbfcfce268fe63f5e0058d888f5b4a3352b5922f407910ea9af8384"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-023d61a9ea9c9b"
+            },
+            {
+              "name": "道彤投资",
+              "role": "本轮投资方",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-c1df9d0f40846c0f",
+                  "quote": "华脑安全宣布完成近亿元天使轮融资，由上海国投先导、道彤投资等机构投资",
+                  "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+                  "quote_hash": "c34761ebecbfcfce268fe63f5e0058d888f5b4a3352b5922f407910ea9af8384"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-a92207fe996535"
+            }
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-c1df9d0f40846c0f",
+              "quote": "投资界（ID：pedaily2012）11月30日消息，华脑安全宣布完成近亿元天使轮融资，由上海国投先导、道彤投资等机构投资，资金将主要用于销售体系建设、工业安全脑机专用大模型深度研发，以及医疗级产品的型式检验和研究性临床工作。",
+              "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+              "quote_hash": "fb4af969cf34915324027de9d974801292a738909ee1c5ac3583549d24396f71"
+            },
+            {
+              "source_id": "FISRC-c1df9d0f40846c0f",
+              "quote": "华脑安全宣布完成近亿元天使轮融资，由上海国投先导、道彤投资等机构投资，资金将主要用于销售体系建设、工业安全脑机专用大模型深度研发，以及医疗级产品的型式检验和研究性临床工作。",
+              "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+              "quote_hash": "e48bc810bf37c183327a3229f133b31ecab26effb586a9b4a4d6fd2f262d97dd"
+            },
+            {
+              "source_id": "FISRC-7bff48659b8188e0",
+              "quote": "华脑(上海)科技发展有限公司宣布完成近亿元天使轮融资，由上海国投先导、道彤投资等机构投资。",
+              "source_content_hash": "4611a7647f360f99",
+              "quote_hash": "6b6dccc44ef76f424eef18554b9102bcc04438d1af39c74600b5ca08fdd3fade"
+            }
+          ]
+        }
+      ],
+      "market_scope": {
+        "market_region": "CN",
+        "china_market_match": true,
+        "china_market_basis": [
+          "regulatory_jurisdiction",
+          "funding_company_evidence:china_legal_entity:华脑（上海）科技发展有限公司"
+        ],
+        "source_registry_ids": []
+      },
+      "product_form": null,
+      "market_category": {
+        "id": "industry",
+        "name": "行业 AI",
+        "dimension": "financing_sector"
+      },
+      "market_subcategory": {
+        "id": "manufacturing",
+        "name": "工业软件与制造",
+        "dimension": "financing_subsector"
+      },
+      "market_application": null,
+      "links": {
+        "company": "",
+        "relation_map": "",
+        "funding_event": "data-center.html?view=events&detail=event&id=EV-c6376a098bb9e926"
+      },
+      "financing_tags": {
+        "version": "AI-FUNDING-TAGS-1.0",
+        "scope": "included",
+        "status": "classified",
+        "sector": {
+          "id": "industry",
+          "name": "行业 AI"
+        },
+        "subsector": {
+          "id": "manufacturing",
+          "name": "工业软件与制造"
+        },
+        "product_form": null,
+        "customers": [
+          {
+            "id": "business",
+            "name": "企业"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-c1df9d0f40846c0f",
+            "quote": "华脑（上海）科技发展有限公司（以下简称“华脑安全”）成立于2026年10月，以脑机接口技术为先进制造赋能"
+          },
+          {
+            "source_id": "FISRC-c1df9d0f40846c0f",
+            "quote": "设备同步采集脉率、血氧、体态等多维生理体征，与脑电在时间戳及空间维度上严格对齐，多源信号交叉验证，有效降低误报漏报。"
+          },
+          {
+            "source_id": "FISRC-e6509fdb3dc5ca5f",
+            "quote": "硬件端，高耐磨干电极与极致轻量化设计（仅重108g，续航超12小时），让设备即戴即用、无需改变作业习惯，已形成标准、化工、电力、矿用、驾驶五大产品矩阵"
+          },
+          {
+            "source_id": "FISRC-c1df9d0f40846c0f",
+            "quote": "资金将主要用于销售体系建设、工业安全脑机专用大模型深度研发"
+          }
+        ],
+        "rationale": "原文交付为面向高危行业企业的工业安全脑机装置及系统，属于工业制造行业AI；现行辅助形态无对应项，暂不赋消费终端或未经证实的软件/服务标签。"
+      },
+      "source_card_ids": [
+        "FI-7f2296d53b78f724"
+      ]
+    },
     {
       "schema_version": "FUNDING-INSIGHT-V1.3",
       "funding_insight_id": "FI-75f38c857ecb268d",
@@ -711844,6 +713318,446 @@
     }
   ],
   "event_cards": [
+    {
+      "funding_insight_id": "FI-767fb1e686506e04",
+      "triggered_by_event_id": "EV-fce607ef37ff3cf8",
+      "source_event_ids": [
+        "EV-fce607ef37ff3cf8"
+      ],
+      "subject_card_id": "FI-767fb1e686506e04",
+      "as_of_date": "2026-12-01",
+      "market_scope": {
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "china_market_basis": [],
+        "source_registry_ids": []
+      },
+      "company": {
+        "entity_id": "EN-d27b87575923a031",
+        "application_entity_id": "EN-d27b87575923a031",
+        "name": "Now Vision",
+        "full_name": "Now Vision",
+        "summary": "意大利建筑科技初创公司，开发AI智能体，通过360度相机和智能手机拍摄的工地图像，与合同、图纸、工程量清单和进度计划比对，实时发现质量、成本和工期偏差。",
+        "website": "https://nowvision.ai/",
+        "headquarters": "意大利佩斯卡拉",
+        "founders": [
+          {
+            "name": "Alessandro Tagliamonte",
+            "role": "联合创始人",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-90b67ffccefeb030",
+                "quote": "Founded in Pescara in 2025 by Alessandro Tagliamonte, Aniruddh Loya and Domenico Cerbone",
+                "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+                "quote_hash": "701cc0d456ef095085d1d19b8dd4843f2650e92239ba870117c783a8de23278f"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Aniruddh Loya",
+            "role": "联合创始人",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-90b67ffccefeb030",
+                "quote": "Founded in Pescara in 2025 by Alessandro Tagliamonte, Aniruddh Loya and Domenico Cerbone",
+                "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+                "quote_hash": "701cc0d456ef095085d1d19b8dd4843f2650e92239ba870117c783a8de23278f"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Domenico Cerbone",
+            "role": "联合创始人",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-90b67ffccefeb030",
+                "quote": "Founded in Pescara in 2025 by Alessandro Tagliamonte, Aniruddh Loya and Domenico Cerbone",
+                "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+                "quote_hash": "701cc0d456ef095085d1d19b8dd4843f2650e92239ba870117c783a8de23278f"
+              }
+            ],
+            "entity_id": null
+          }
+        ]
+      },
+      "financing": {
+        "round": "预种子轮",
+        "round_code": "pre_seed",
+        "round_original": "预种子轮",
+        "amount": "€2 million",
+        "amount_original": "€2 million",
+        "amount_normalized": {
+          "currency": "EUR",
+          "value": 2000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "200 万欧元"
+        },
+        "announced_at": "2026-11-30",
+        "disclosure_status": "disclosed",
+        "investor_disclosure_status": "disclosed",
+        "investors": [
+          {
+            "name": "Techshop Capital",
+            "role": "本轮领投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-90b67ffccefeb030",
+                "quote": "led by Techshop Capital",
+                "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+                "quote_hash": "99c15e1369f8cd098d27b93b2f38f969cf8d13bcd9093d4402e73084977ba534"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-123434115eefba"
+          },
+          {
+            "name": "CDP Venture Capital",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-90b67ffccefeb030",
+                "quote": "with participation from CDP Venture Capital through CrossConnect, its infratech accelerator programme",
+                "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+                "quote_hash": "502d904a93ee11d6362ab991f58fa635edbe8a66389a31bb6f9d56bf600e5d34"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-00d6046d5cd998"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-90b67ffccefeb030",
+            "quote": "Italian construction technology startup Now Vision has raised €2 million in a pre-seed funding round led by Techshop Capital, with participation",
+            "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+            "quote_hash": "11b84d99a8d3a9154bf73c134768565adbb724470034db6d1c96de30b73a8a44"
+          },
+          {
+            "source_id": "FISRC-90b67ffccefeb030",
+            "quote": "Now Vision has raised €2 million in a pre-seed funding round led by Techshop Capital",
+            "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+            "quote_hash": "7a589411047d64bf0fb40d944f90bcf9be116c5ec14c5c3388da96710d856e3e"
+          },
+          {
+            "source_id": "FISRC-ce5005e8497fdc05",
+            "quote": "Italian construction technology startup Now Vision has raised €2 million in a pre-seed round led by Techshop Capital",
+            "source_content_hash": "db177469e3e4ee02",
+            "quote_hash": "7d5e861dae3148b6c9831f81472f39645c5f3d4a8e01c328bf3b54743ef43690"
+          }
+        ],
+        "current_source_ids": [
+          "FISRC-90b67ffccefeb030",
+          "FISRC-ce5005e8497fdc05"
+        ]
+      },
+      "research_sources": [
+        {
+          "source_id": "FISRC-90b67ffccefeb030",
+          "source_url": "https://tech.eu/2026/11/30/now-vision-secures-eur2m-in-pre-seed-funding-for-ai-powered-construction-site-monitoring/",
+          "title": "Now Vision 获 €2M 预种子轮融资，用于 AI 驱动的建筑工地监控",
+          "publisher": "tech.eu",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2026-12-01T00:18:58.185Z",
+          "content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
+          "source_artifact_id": "SA-d594a7139d42c7ee",
+          "raw_id": "RAW-5d5fe9fa764241cd",
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-ce5005e8497fdc05",
+          "source_url": "https://dealroom.co/news/177067-italy-s-now-vision-raises-2m-to-monitor-construction-sites-with-ai/",
+          "title": "Italy's Now Vision raises €2M to monitor construction sites with AI",
+          "publisher": "dealroom.co",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-12-01T00:39:55.827Z",
+          "content_hash": "db177469e3e4ee02",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-114369d646380c5f",
+          "source_url": "https://nowvision.ai/product/",
+          "title": "Product · Now Vision",
+          "publisher": "nowvision.ai",
+          "source_class": "official_candidate",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-12-01T00:40:01.353Z",
+          "content_hash": "2069a65bf82a21ef",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "unverified"
+        }
+      ],
+      "financing_tags": {
+        "version": "AI-FUNDING-TAGS-1.0",
+        "scope": "included",
+        "status": "classified",
+        "sector": {
+          "id": "industry",
+          "name": "行业 AI"
+        },
+        "subsector": {
+          "id": "property",
+          "name": "建筑与房地产"
+        },
+        "product_form": {
+          "id": "enterprise-software",
+          "name": "企业软件"
+        },
+        "customers": [
+          {
+            "id": "business",
+            "name": "企业"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-ce5005e8497fdc05",
+            "quote": "Now Vision's platform uses AI agents to analyse site images captured by 360-degree cameras and smartphones"
+          },
+          {
+            "source_id": "FISRC-114369d646380c5f",
+            "quote": "Now Vision’s AI agents read the state of the works from images captured with 360° cameras and smartphones, and compare it with the contract, drawings, bill of quantities and schedule."
+          },
+          {
+            "source_id": "FISRC-ce5005e8497fdc05",
+            "quote": "The system flags deviations in quality, cost, and timelines in real time, and automates progress reporting."
+          }
+        ],
+        "rationale": "其AI智能体通过图像分析比对合同图纸与进度，服务建筑施工监理，属建筑行业AI软件。"
+      },
+      "market_category": {
+        "id": "industry",
+        "name": "行业 AI",
+        "dimension": "financing_sector"
+      },
+      "market_subcategory": {
+        "id": "property",
+        "name": "建筑与房地产",
+        "dimension": "financing_subsector"
+      },
+      "product_form": {
+        "id": "enterprise-software",
+        "name": "企业软件",
+        "dimension": "financing_product_form"
+      },
+      "products": [
+        {
+          "name": "Now Vision AI agents for construction supervision"
+        }
+      ]
+    },
+    {
+      "funding_insight_id": "FI-7f2296d53b78f724",
+      "triggered_by_event_id": "EV-c6376a098bb9e926",
+      "source_event_ids": [
+        "EV-c6376a098bb9e926"
+      ],
+      "subject_card_id": "FI-7f2296d53b78f724",
+      "as_of_date": "2026-12-01",
+      "market_scope": {
+        "market_region": "CN",
+        "china_market_match": true,
+        "china_market_basis": [
+          "regulatory_jurisdiction",
+          "funding_company_evidence:china_legal_entity:华脑（上海）科技发展有限公司"
+        ],
+        "source_registry_ids": []
+      },
+      "company": {
+        "entity_id": "EN-35d8abd10df92219",
+        "application_entity_id": "EN-35d8abd10df92219",
+        "name": "华脑安全",
+        "full_name": "华脑（上海）科技发展有限公司",
+        "summary": "以非侵入式脑机接口技术为工业安全管理提供作业人员状态监测与预警，并向医疗级精准闭环神经调控延伸。",
+        "website": "",
+        "headquarters": "上海",
+        "founders": []
+      },
+      "financing": {
+        "round": "天使轮",
+        "round_code": "angel",
+        "round_original": "天使轮",
+        "amount": "近亿元",
+        "amount_original": "近亿元",
+        "amount_normalized": {
+          "currency": "CNY",
+          "value": 100000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "approximate",
+          "display_zh": "约 1 亿元"
+        },
+        "announced_at": "2026-11-30",
+        "disclosure_status": "disclosed",
+        "investor_disclosure_status": "disclosed",
+        "investors": [
+          {
+            "name": "上海国投先导",
+            "role": "本轮投资方",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-c1df9d0f40846c0f",
+                "quote": "华脑安全宣布完成近亿元天使轮融资，由上海国投先导、道彤投资等机构投资",
+                "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+                "quote_hash": "c34761ebecbfcfce268fe63f5e0058d888f5b4a3352b5922f407910ea9af8384"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-023d61a9ea9c9b"
+          },
+          {
+            "name": "道彤投资",
+            "role": "本轮投资方",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-c1df9d0f40846c0f",
+                "quote": "华脑安全宣布完成近亿元天使轮融资，由上海国投先导、道彤投资等机构投资",
+                "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+                "quote_hash": "c34761ebecbfcfce268fe63f5e0058d888f5b4a3352b5922f407910ea9af8384"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-a92207fe996535"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-c1df9d0f40846c0f",
+            "quote": "投资界（ID：pedaily2012）11月30日消息，华脑安全宣布完成近亿元天使轮融资，由上海国投先导、道彤投资等机构投资，资金将主要用于销售体系建设、工业安全脑机专用大模型深度研发，以及医疗级产品的型式检验和研究性临床工作。",
+            "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+            "quote_hash": "fb4af969cf34915324027de9d974801292a738909ee1c5ac3583549d24396f71"
+          },
+          {
+            "source_id": "FISRC-c1df9d0f40846c0f",
+            "quote": "华脑安全宣布完成近亿元天使轮融资，由上海国投先导、道彤投资等机构投资，资金将主要用于销售体系建设、工业安全脑机专用大模型深度研发，以及医疗级产品的型式检验和研究性临床工作。",
+            "source_content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+            "quote_hash": "e48bc810bf37c183327a3229f133b31ecab26effb586a9b4a4d6fd2f262d97dd"
+          },
+          {
+            "source_id": "FISRC-7bff48659b8188e0",
+            "quote": "华脑(上海)科技发展有限公司宣布完成近亿元天使轮融资，由上海国投先导、道彤投资等机构投资。",
+            "source_content_hash": "4611a7647f360f99",
+            "quote_hash": "6b6dccc44ef76f424eef18554b9102bcc04438d1af39c74600b5ca08fdd3fade"
+          }
+        ],
+        "current_source_ids": [
+          "FISRC-c1df9d0f40846c0f",
+          "FISRC-7bff48659b8188e0"
+        ]
+      },
+      "research_sources": [
+        {
+          "source_id": "FISRC-c1df9d0f40846c0f",
+          "source_url": "https://news.pedaily.cn/202611/572585.shtml",
+          "title": "华脑安全宣布完成近亿元天使轮融资，上海国投先导、道彤投资入局",
+          "publisher": "news.pedaily.cn",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2026-12-01T00:18:07.925Z",
+          "content_hash": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+          "source_artifact_id": "SA-867d6d028e904f0b",
+          "raw_id": "RAW-068b2982b23863a7",
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-7bff48659b8188e0",
+          "source_url": "https://feng.ifeng.com/c/8yTfia9m2Kz",
+          "title": "华脑安全完成近亿元天使轮融资 聚焦工业脑机接口_大风号",
+          "publisher": "feng.ifeng.com",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-12-01T00:39:56.623Z",
+          "content_hash": "4611a7647f360f99",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-e6509fdb3dc5ca5f",
+          "source_url": "https://www.36kr.com/p/4092007680457352",
+          "title": "上海国投重磅入局，华脑安全领跑工业脑机接口商业化闭环-36氪",
+          "publisher": "36kr.com",
+          "source_class": "secondary",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-12-01T00:39:58.979Z",
+          "content_hash": "d0d72c1d43c7f0a5",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "unverified"
+        }
+      ],
+      "financing_tags": {
+        "version": "AI-FUNDING-TAGS-1.0",
+        "scope": "included",
+        "status": "classified",
+        "sector": {
+          "id": "industry",
+          "name": "行业 AI"
+        },
+        "subsector": {
+          "id": "manufacturing",
+          "name": "工业软件与制造"
+        },
+        "product_form": null,
+        "customers": [
+          {
+            "id": "business",
+            "name": "企业"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-c1df9d0f40846c0f",
+            "quote": "华脑（上海）科技发展有限公司（以下简称“华脑安全”）成立于2026年10月，以脑机接口技术为先进制造赋能"
+          },
+          {
+            "source_id": "FISRC-c1df9d0f40846c0f",
+            "quote": "设备同步采集脉率、血氧、体态等多维生理体征，与脑电在时间戳及空间维度上严格对齐，多源信号交叉验证，有效降低误报漏报。"
+          },
+          {
+            "source_id": "FISRC-e6509fdb3dc5ca5f",
+            "quote": "硬件端，高耐磨干电极与极致轻量化设计（仅重108g，续航超12小时），让设备即戴即用、无需改变作业习惯，已形成标准、化工、电力、矿用、驾驶五大产品矩阵"
+          },
+          {
+            "source_id": "FISRC-c1df9d0f40846c0f",
+            "quote": "资金将主要用于销售体系建设、工业安全脑机专用大模型深度研发"
+          }
+        ],
+        "rationale": "原文交付为面向高危行业企业的工业安全脑机装置及系统，属于工业制造行业AI；现行辅助形态无对应项，暂不赋消费终端或未经证实的软件/服务标签。"
+      },
+      "market_category": {
+        "id": "industry",
+        "name": "行业 AI",
+        "dimension": "financing_sector"
+      },
+      "market_subcategory": {
+        "id": "manufacturing",
+        "name": "工业软件与制造",
+        "dimension": "financing_subsector"
+      },
+      "product_form": null,
+      "products": [
+        {
+          "name": "多模态脑机接口作业人员安全监测预警装置及系统"
+        },
+        {
+          "name": "工业安全脑机专用大模型"
+        },
+        {
+          "name": "医疗级精准闭环神经调控产品"
+        }
+      ]
+    },
     {
       "funding_insight_id": "FI-75f38c857ecb268d",
       "triggered_by_event_id": "EV-2c89595cdcd407a4",
