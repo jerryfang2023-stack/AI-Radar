@@ -40953,7 +40953,7 @@
       "exclusion_reason": "",
       "sector_id": "industry",
       "subsector_id": "manufacturing",
-      "product_form_id": "consumer-device",
+      "product_form_id": "",
       "customer_ids": [
         "business"
       ],
@@ -40963,7 +40963,7 @@
         3,
         4
       ],
-      "rationale": "公司以脑机接口硬件与工业安全专用大模型为先进制造提供作业人员安全监测，属工业制造行业AI。",
+      "rationale": "原文交付为面向高危行业企业的工业安全脑机装置及系统，属于工业制造行业AI；现行辅助形态无对应项，暂不赋消费终端或未经证实的软件/服务标签。",
       "input_hash": "6ebea810ceac5e9c1e849bea0049546dcb0f4024c191a69615ce94325c26543b",
       "evidence_refs": [
         {
@@ -40985,7 +40985,29 @@
       ],
       "provider": "deepseek",
       "model": "deepseek-flash",
-      "generated_at": "2026-12-01T00:42:17.595Z"
+      "generated_at": "2026-12-01T00:42:17.595Z",
+      "source_review": {
+        "reviewed_by": "Codex responsible financing classification review",
+        "reviewed_at": "2026-12-01T02:43:24.097655+00:00",
+        "disposition": "unsupported_consumer_device_tag_removed_optional_form_unassigned",
+        "previous_decision_sha256": "c4434ae3b29af4504a811582b79902494b6c192b7f37afafebb4305c47a1f16f",
+        "previous_product_form_id": "consumer-device",
+        "source_binding": [
+          {
+            "source_id": "FISRC-c1df9d0f40846c0f",
+            "body_sha256": "31f111b831da1ca8725135de70f1c4b5e2b68cbaa5ced4f311790122accd6a56",
+            "quote": "华脑安全已将非侵入式脑电集成进安全帽以及其他端侧设备",
+            "quote_sha256": "510833acaa4ce53dfef476515747a9d0a72fc4d361a17e4bc2711aa788ec3f12"
+          },
+          {
+            "source_id": "FISRC-e6509fdb3dc5ca5f",
+            "content_hash": "d0d72c1d43c7f0a5",
+            "body_sha256": "d0d72c1d43c7f0a52aaebec738d10a3889b27338e80b78f0d00182baf251e669",
+            "quote": "覆盖基建、电力、港口、石油石化、矿井、冶金、交通运输驾驶七大高危行业",
+            "quote_sha256": "006effebce30f0ccd93d540b33f0df0b44d0062088ddd6bd9447bfec283be272"
+          }
+        ]
+      }
     },
     "EV-fce607ef37ff3cf8": {
       "id": "EV-fce607ef37ff3cf8",
