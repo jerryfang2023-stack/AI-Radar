@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-01",
-    "currentDate": "2026-12-01",
-    "eventCount": 4579,
+    "latestDataDate": "2026-12-02",
+    "currentDate": "2026-12-02",
+    "eventCount": 4594,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,21 +61,22 @@
     "investor_kind_label": "个人投资者",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-09-30",
-    "latest_disclosed_at": "2026-09-30",
+    "latest_disclosed_at": "2026-12-01",
     "role_counts": {
       "historical_or_ambiguous": 1,
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
+      "other",
       "series_b"
     ],
     "portfolio_companies": [
@@ -83,9 +84,54 @@
         "entity_id": "EN-50d7f4250bdd8888",
         "canonical_entity_id": "",
         "name": "Flow Engineering"
+      },
+      {
+        "entity_id": "EN-7a1c3f2cca1f9903",
+        "canonical_entity_id": "",
+        "name": "Visium"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-7b53accd246e3b02",
+        "funding_insight_id": "FI-3b0b1c37ff77ca8f",
+        "event_ids": [
+          "EV-b41c99fc19867300"
+        ],
+        "company_entity_id": "EN-7a1c3f2cca1f9903",
+        "company_canonical_entity_id": "",
+        "company_name": "Visium",
+        "round": "其他融资",
+        "round_code": "other",
+        "round_original": "首轮机构融资",
+        "amount_original": "$9 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 9000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "900 万美元"
+        },
+        "announced_at": "2026-12-01",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-0ef1143031f9e2e4",
+            "source_url": "https://tech.eu/2026/12/01/visium-raises-9m-to-scale-agentic-ai-across-life-sciences-and-specialty-chemicals/",
+            "source_title": "Visium 融资 900 万美元，以在生命科学和特种化学品领域扩展智能体 AI",
+            "source_content_hash": "bc9ac4e328a5e25164c8e17440762162287e85dbd4c884df1f866a033e513547",
+            "quote": "with participation from Thomas Wolf, co-founder of Hugging Face, Peter Sarlin, co-founder of Silo AI, Peter Lindholm, founder of Frontier Car Group, and Sam Bourton, co-founder of QuantumBlack",
+            "quote_hash": "3a7f982f9e6179bdc3ab7ae0e6348d7c0719e0830e42f2b7248b5f5783fd550c"
+          }
+        ]
+      },
       {
         "activity_id": "IA-96694ded0f4b4d93",
         "funding_insight_id": "FI-2309843d76ae81f9",
@@ -161,6 +207,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-0ef1143031f9e2e4",
+        "source_url": "https://tech.eu/2026/12/01/visium-raises-9m-to-scale-agentic-ai-across-life-sciences-and-specialty-chemicals/",
+        "source_title": "Visium 融资 900 万美元，以在生命科学和特种化学品领域扩展智能体 AI",
+        "source_content_hash": "bc9ac4e328a5e25164c8e17440762162287e85dbd4c884df1f866a033e513547",
+        "quote": "with participation from Thomas Wolf, co-founder of Hugging Face, Peter Sarlin, co-founder of Silo AI, Peter Lindholm, founder of Frontier Car Group, and Sam Bourton, co-founder of QuantumBlack",
+        "quote_hash": "3a7f982f9e6179bdc3ab7ae0e6348d7c0719e0830e42f2b7248b5f5783fd550c"
+      },
+      {
         "source_id": "FISRC-3511f7baf76701e3",
         "source_url": "https://www.flowengineering.com/blog/series-b-press-release",
         "source_title": "Press Release: Flow Engineering Raises $50M Series B at $750M Valuation to Make Hardware Iteration as Fast as Software — Flow Engineering",
@@ -198,6 +252,10 @@
           "source_id": "PROFILE-B6-INV-8cbd8544b83d9e-1"
         },
         {
+          "description": "融资来源记录：Visium · 其他融资 · 2026-12-01 · 本轮参投 · $9 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-0ef1143031f9e2e4"
+        },
+        {
           "description": "融资来源记录：Flow Engineering · B轮 · 2026-09-30 · 本轮参投 · $50 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-3511f7baf76701e3"
         },
@@ -215,6 +273,14 @@
           "source_content_hash": "40c9452232df5d4ee5c444e1a39668a4b19c2c2f59e43252f283a9188dd4f488",
           "quote": "with contributions from Hugging Face co-founder Thomas Wolf, Mercedes-Benz CIO Jonas von Malottki, and Formula 1 world champion Nico Rosberg.",
           "quote_hash": "9734a4024254d13fbb3f27bc1a933dc1db0c34db20a5bd3d05d07764c1ba3577"
+        },
+        {
+          "source_id": "FISRC-0ef1143031f9e2e4",
+          "source_url": "https://tech.eu/2026/12/01/visium-raises-9m-to-scale-agentic-ai-across-life-sciences-and-specialty-chemicals/",
+          "source_title": "Visium 融资 900 万美元，以在生命科学和特种化学品领域扩展智能体 AI",
+          "source_content_hash": "bc9ac4e328a5e25164c8e17440762162287e85dbd4c884df1f866a033e513547",
+          "quote": "with participation from Thomas Wolf, co-founder of Hugging Face, Peter Sarlin, co-founder of Silo AI, Peter Lindholm, founder of Frontier Car Group, and Sam Bourton, co-founder of QuantumBlack",
+          "quote_hash": "3a7f982f9e6179bdc3ab7ae0e6348d7c0719e0830e42f2b7248b5f5783fd550c"
         },
         {
           "source_id": "FISRC-3511f7baf76701e3",

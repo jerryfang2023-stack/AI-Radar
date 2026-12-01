@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-01",
-    "currentDate": "2026-12-01",
-    "eventCount": 4579,
+    "latestDataDate": "2026-12-02",
+    "currentDate": "2026-12-02",
+    "eventCount": 4594,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,23 +61,29 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-09-30",
-    "latest_disclosed_at": "2026-09-30",
+    "latest_disclosed_at": "2026-12-01",
     "role_counts": {
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
-      "seed"
+      "seed",
+      "series_a"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-80b1982645f49268",
+        "canonical_entity_id": "",
+        "name": "FoodMarble"
+      },
       {
         "entity_id": "EN-4332124bdf7da478",
         "canonical_entity_id": "",
@@ -85,6 +91,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-3de80193fecafe53",
+        "funding_insight_id": "FI-4538d0eb5723c104",
+        "event_ids": [
+          "EV-f60602889b545cda"
+        ],
+        "company_entity_id": "EN-80b1982645f49268",
+        "company_canonical_entity_id": "",
+        "company_name": "FoodMarble",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount_original": "$8.9 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 8900000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "890 万美元"
+        },
+        "announced_at": "2026-12-01",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-80d45f56748b03f3",
+            "source_url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+            "source_title": "FoodMarble 融资 890 万美元，利用呼气检测与 AI 解码肠道微生物组",
+            "source_content_hash": "a96f95a78ecaf033b449acf2dfe361cace86e420980cd82f40287a2151ef010e",
+            "quote": "The startup’s funding round was co-led by Kharis Capital and food tech investor Bramble Investments, with participation from Kirin, Pixel Perfect Ventures, and existing investors SOSV, Delta Partners, and Enterprise Ireland.",
+            "quote_hash": "76ff0a09257593a565dd8bc02a2ef993defa6c901ef2b16d2e856a730ed3077a"
+          }
+        ]
+      },
       {
         "activity_id": "IA-debbe974950d4a8e",
         "funding_insight_id": "FI-91bf8b7cc61d35df",
@@ -128,6 +174,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-80d45f56748b03f3",
+        "source_url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+        "source_title": "FoodMarble 融资 890 万美元，利用呼气检测与 AI 解码肠道微生物组",
+        "source_content_hash": "a96f95a78ecaf033b449acf2dfe361cace86e420980cd82f40287a2151ef010e",
+        "quote": "The startup’s funding round was co-led by Kharis Capital and food tech investor Bramble Investments, with participation from Kirin, Pixel Perfect Ventures, and existing investors SOSV, Delta Partners, and Enterprise Ireland.",
+        "quote_hash": "76ff0a09257593a565dd8bc02a2ef993defa6c901ef2b16d2e856a730ed3077a"
+      },
+      {
         "source_id": "FISRC-51e4efce7466f2fd",
         "source_url": "https://seraphim.vc/news/zenithon-raises-10m-ai-world-models-engineering-physics/",
         "source_title": "Zenithon Raises $10M For AI Engineering Models",
@@ -161,6 +215,10 @@
         {
           "description": "Seraphim Space 公告将 SOSV 列为 Zenithon 种子轮参投方；未披露单独金额。",
           "source_id": "PROFILE-B10-INV-ac9268f0f92f39-3"
+        },
+        {
+          "description": "融资来源记录：FoodMarble · A轮 · 2026-12-01 · 本轮参投 · $8.9 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-80d45f56748b03f3"
         },
         {
           "description": "融资来源记录：Zenithon · 种子轮 · 2026-09-30 · 本轮参投 · $10 million。这是本库收录的披露案例，不代表完整投资组合。",
@@ -200,6 +258,14 @@
           "source_content_hash": "3b9e47f9376b40707339f5ac0b038a2624c0b79c5dc51d37dbf334ad75fd7a5b",
           "quote": "Zenithon AI, a UK-based company developing AI world models for extreme physics has raised $10 million in initial funding. The round was led by Backed VC with participation from Seraphim, Lunar Ventures, MMC, SOSV and more.",
           "quote_hash": "c768cd7de5e297ace014613c4f9d609ef43af4930e73a6b360f3c7f5d1dbb85a"
+        },
+        {
+          "source_id": "FISRC-80d45f56748b03f3",
+          "source_url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+          "source_title": "FoodMarble 融资 890 万美元，利用呼气检测与 AI 解码肠道微生物组",
+          "source_content_hash": "a96f95a78ecaf033b449acf2dfe361cace86e420980cd82f40287a2151ef010e",
+          "quote": "The startup’s funding round was co-led by Kharis Capital and food tech investor Bramble Investments, with participation from Kirin, Pixel Perfect Ventures, and existing investors SOSV, Delta Partners, and Enterprise Ireland.",
+          "quote_hash": "76ff0a09257593a565dd8bc02a2ef993defa6c901ef2b16d2e856a730ed3077a"
         },
         {
           "source_id": "FISRC-51e4efce7466f2fd",

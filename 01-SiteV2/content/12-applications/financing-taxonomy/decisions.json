@@ -41043,7 +41043,271 @@
       "provider": "deepseek",
       "model": "deepseek-flash",
       "generated_at": "2026-12-01T00:42:17.595Z"
+    },
+    "EV-b52b7705dc07d839": {
+      "id": "EV-b52b7705dc07d839",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "models",
+      "subsector_id": "general-models",
+      "product_form_id": "model-api",
+      "customer_ids": [],
+      "evidence_indices": [
+        2,
+        3,
+        5
+      ],
+      "rationale": "公司自研并发布 Eka-1 等大语言模型，主营基础模型。",
+      "input_hash": "ae0c427f85dce7668fdbc67f4d69ca264fff41dcbee690b9f2cf4153462a4541",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-13feb7d0d786a33e",
+          "quote": "Soket has developed a 26.3-billion-parameter AI model called Eka-1"
+        },
+        {
+          "source_id": "FISRC-d922db705af42144",
+          "quote": "EKA-1 has 26.3 billion parameters and was trained on nearly 7.5 trillion tokens"
+        },
+        {
+          "source_id": "FISRC-4603b07588b57535",
+          "quote": "LoopOpen-source agentic harness; platform for banking, cybersecurity, defense AI agents"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-01T20:25:41.449Z"
+    },
+    "EV-43717dea3c80f75e": {
+      "id": "EV-43717dea3c80f75e",
+      "scope": "review",
+      "exclusion_reason": "",
+      "sector_id": "",
+      "subsector_id": "",
+      "product_form_id": "",
+      "customer_ids": [],
+      "evidence_indices": [
+        0,
+        6
+      ],
+      "rationale": "公司同时经营 C 端 AI 终端与 B 端智能体平台，主营边界不清需复核。",
+      "input_hash": "bb32b6aad18d3ae7b28dc9c9e9b297be98594babe6989fd2c06e9e6d051b261d",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-0d2e911cb9ed5d91",
+          "quote": "HALI BUTTONS 已升级为一家以自研 AI 智能体为核心、依托端边云协同架构，布局 C 端 AI 消费产品与 B 端 HALI OS 解决方案的双栖科技公司。"
+        },
+        {
+          "source_id": "FISRC-0d2e911cb9ed5d91",
+          "quote": "围绕 HALI，公司打造了 CLIP 系列 AI 耳机、Sight AR 眼镜、Solemate 家庭影音机器人、HALI CUBE 家庭 AI 大脑、AI NAS 等 AI 终端产品"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-01T20:25:41.449Z"
+    },
+    "EV-20dc21c108c4c660": {
+      "id": "EV-20dc21c108c4c660",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "industry",
+      "subsector_id": "manufacturing",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        2,
+        3,
+        4
+      ],
+      "rationale": "公司将工程仿真转化为可在微控制器上运行的轻量模型软件，服务工业电机与电池等场景。",
+      "input_hash": "18cdb483a3d5dc26b83950068437ad2c5808d2d0a0da63bb8c8c67ee429a8b62",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-b93aecdc4f7de841",
+          "quote": "The company develops software that converts complex engineering simulations into lightweight runtime models that operate directly on microcontrollers."
+        },
+        {
+          "source_id": "FISRC-b93aecdc4f7de841",
+          "quote": "The platform supports physics-based models, AI models and combinations of both."
+        },
+        {
+          "source_id": "FISRC-317d744ce77d349b",
+          "quote": "Al momento siamo concentrati sullo sviluppo dei nostri software: MotorTWEN, i nuovi PowerTWEN e ControlTWEN, e BatteryTWEN, dedicato alle batterie agli ioni di litio."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-01T20:25:42.903Z"
+    },
+    "EV-f91e8e8947c64027": {
+      "id": "EV-f91e8e8947c64027",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "industry",
+      "subsector_id": "energy",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "面向太阳能与热泵安装商提供报价、设计与项目管理的行业AI平台。",
+      "input_hash": "93999e4f38702ac89a9644587f4312504367350c09c52510ece53bf441621b1d",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-efab7efe7ac9eea5",
+          "quote": "Reonic, a Berlin-based startup that uses AI to help solar and heat pump installers prepare quotes, design systems and manage projects, says it has raised more than €40m in a Series B round."
+        },
+        {
+          "source_id": "FISRC-42372192d7bd07f4",
+          "quote": "CRM, solar design, offers, installation management, mobile app, and integrations in one platform."
+        },
+        {
+          "source_id": "FISRC-42372192d7bd07f4",
+          "quote": "AI agents that handle tasks autonomously"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-01T20:25:42.903Z"
+    },
+    "EV-b41c99fc19867300": {
+      "id": "EV-b41c99fc19867300",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "enterprise",
+      "subsector_id": "operations",
+      "product_form_id": "ai-service",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        2,
+        3
+      ],
+      "rationale": "为企业提供AI战略、平台开发与定制解决方案的专业服务。",
+      "input_hash": "4d1d71e5526a7275f28d20f46248f473bdfcc2a755f7bbd41317ac7c66c7eec6",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-c16b90ac86d85381",
+          "quote": "Visium SA is an artificial intelligence and data services company that provides enterprise AI strategy, platform development, and tailored AI solutions for highly regulated industries such as life sciences and specialty chemicals."
+        },
+        {
+          "source_id": "FISRC-2686fec24bed2c2e",
+          "quote": "an integrated operating model that combines a first-class strategy team, forward-deployed AI engineers and data scientists, and domain experts"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-01T20:25:42.903Z"
+    },
+    "EV-6e3c480c0576a90e": {
+      "id": "EV-6e3c480c0576a90e",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "enterprise",
+      "subsector_id": "cybersecurity",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "提供AI欺诈调查工作空间，辅助团队审阅文档并溯源证据。",
+      "input_hash": "7f6d35acc1ece4bf1d3c827eadbfc02e1661aa2e66bbf28187bcb80c6720963f",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-ea3cf59ad70da1b2",
+          "quote": "UK-based AI fraud detection platform Veridox"
+        },
+        {
+          "source_id": "FISRC-520cebcc78f80b19",
+          "quote": "The AI fraud investigation workspace"
+        },
+        {
+          "source_id": "FISRC-520cebcc78f80b19",
+          "quote": "Veridox gives your team an AI investigator that reads every document and shows its evidence."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-01T20:25:42.903Z"
+    },
+    "EV-ff4d1caedabc0bf8": {
+      "id": "EV-ff4d1caedabc0bf8",
+      "scope": "review",
+      "exclusion_reason": "",
+      "sector_id": "",
+      "subsector_id": "",
+      "product_form_id": "",
+      "customer_ids": [],
+      "evidence_indices": [
+        0,
+        2,
+        5
+      ],
+      "rationale": "主营3D视觉与机器人引导软硬件，涉及具身/机器人边界，主营归属不明确需复核。",
+      "input_hash": "83bd708e802e81212908f6ad3e9c179d061ad99afd0743cdb023782d8b1951e5",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-3a4cff1b63a68ac6",
+          "quote": "徐州迁移科技有限公司（以下简称“迁移科技”）成立于2020年，是一家扎根工业一线的3D视觉与通用物理智能企业。"
+        },
+        {
+          "source_id": "FISRC-3a4cff1b63a68ac6",
+          "quote": "Epic Agent不是试图包揽一切的端到端模型，而是一套经过严格工程验证的三层解耦架构"
+        },
+        {
+          "source_id": "FISRC-7b19267f2a6bae7a",
+          "quote": "迁移科技Epic Eye系列相机采用完全自主研发的软硬件底层技术，适合各类机器人引导需求，且已经获得CE、FCC、KC、VCCI等国际化认证"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-01T20:25:42.903Z"
+    },
+    "EV-f60602889b545cda": {
+      "id": "EV-f60602889b545cda",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "consumer-devices",
+      "subsector_id": "home-devices",
+      "product_form_id": "consumer-device",
+      "customer_ids": [
+        "consumer"
+      ],
+      "evidence_indices": [
+        1,
+        2,
+        3
+      ],
+      "rationale": "面向个人的消化健康追踪设备与配套应用，属消费AI硬件。",
+      "input_hash": "eb320c9ed3b6401da154a944aff55aa15d272dd177d654302943f8ea8469958b",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-0f8d9b35da44c0bc",
+          "quote": "FoodMarble, a Dublin start-up that has developed what it claims is the world’s first personal digestive tracker"
+        },
+        {
+          "source_id": "FISRC-80d45f56748b03f3",
+          "quote": "The startup’s device, called AIRE 2, measures biomarkers associated with microbial fermentation in the gut, such as hydrogen and methane."
+        },
+        {
+          "source_id": "FISRC-80d45f56748b03f3",
+          "quote": "The FoodMarble app helps users build a personalized digestive profile by combining breath readings with meal and symptom logs."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-01T20:25:42.903Z"
     }
   },
-  "generated_at": "2026-12-01T00:42:17.595Z"
+  "generated_at": "2026-12-01T20:25:42.903Z"
 }
