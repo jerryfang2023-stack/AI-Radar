@@ -1,0 +1,2544 @@
+{
+  "schema_version": "MODEL-ASSIST-V1.0",
+  "generated_at": "2026-12-01T00:39:47.461Z",
+  "data_date": "2026-12-01",
+  "prompt_version": "model-assist-2026-07-18.2",
+  "source_count": 54,
+  "candidates": [
+    {
+      "candidate_id": "MAC-00b92f08905f99e7",
+      "task_type": "qa_repair",
+      "asset_id": "QA-1555eadd8c8e6844",
+      "raw_id": "RAW-c44e73e04b68e728",
+      "source_ref": "SA-2df10f2535ef43b4",
+      "source_hash": "78d47b319856987f",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "action": "extract_claim",
+        "reason": "The source reports a concrete funding event: 上绍德芯 completed its first round of market-based financing with an exclusive investment from a professional investment institution. Although the QA reason flags AI relevance, the source itself contains a concrete financing event, so claims are extracted verbatim from the source.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "上绍德芯",
+            "object": "首轮市场化融资",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 107,
+          "end": 135,
+          "quote": "上绍德芯完成首轮市场化融资，一家专业投资机构独 家投资。"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:34.895Z"
+    },
+    {
+      "candidate_id": "MAC-017ee04c778258ac",
+      "task_type": "claim_extraction",
+      "asset_id": "QA-5c7fcf5bc302d757",
+      "raw_id": "RAW-c8595e847011158d",
+      "source_ref": "SA-c356f93a87e061f4",
+      "source_hash": "6abc25900bc08fe6",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "rejected",
+      "proposal": {
+        "claims": []
+      },
+      "evidence": [],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "failed",
+          "detail": "missing_source_evidence"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "failed",
+          "detail": "missing_claim_proposal"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:20.444Z"
+    },
+    {
+      "candidate_id": "MAC-0fe0f7938a1b14dc",
+      "task_type": "qa_repair",
+      "asset_id": "QA-f131ed96ea010ce4",
+      "raw_id": "RAW-8330474d2c3914c4",
+      "source_ref": "SA-9b761d80c2bceb35",
+      "source_hash": "ea0dd80a33abf708",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "action": "extract_claim",
+        "reason": "The source contains a concrete AI-relevant funding event: Lampsy Health closed a €1.1 million funding round for a product using a proprietary AI algorithm, so the event is AI-relevant and supported by an exact quote.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "Lampsy Health",
+            "object": "€1.1 million funding round",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 0,
+          "end": 140,
+          "quote": "Lampsy Health has closed a €1.1 million funding round to finance the commercial launch and distribution of its product in Europe and the UK."
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:47.458Z"
+    },
+    {
+      "candidate_id": "MAC-106c9c8bf8ea1501",
+      "task_type": "qa_repair",
+      "asset_id": "QA-da0cd7d45776a2d6",
+      "raw_id": "RAW-2d969f28947b7454",
+      "source_ref": "SA-0ad615d242d73ecc",
+      "source_hash": "af8db2367ef5c624",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "rejected",
+      "proposal": {
+        "action": "recollect_original",
+        "reason": "The source describes a UK government-backed initiative raising £140M to invest in female-founded startups. This is a funding event, but it is not AI-industry relevant; the source contains no AI company, AI technology, or AI market fact.",
+        "claims": []
+      },
+      "evidence": [],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "failed",
+          "detail": "missing_source_evidence"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "failed",
+          "detail": "unsupported_numeric_fact:£140m"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:45.890Z"
+    },
+    {
+      "candidate_id": "MAC-1b1a2611980666c7",
+      "task_type": "entity_resolution",
+      "asset_id": "EN-739123b666a7b12e",
+      "raw_id": "RAW-1340f4dfa74b4954",
+      "source_ref": "SA-bd8b02b1ba448aa0",
+      "source_hash": "6f9398d2d55afa1f",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "decision": "unknown",
+        "canonical_name": "SCOOP",
+        "rationale": "No VERIFIED_ALTERNATIVE is provided, so identity cannot be confirmed. The only occurrence of 'SCOOP' is in the headline as a news label, not as a proven reference to the candidate organization.",
+        "candidate_name": "SCOOP"
+      },
+      "evidence": [
+        {
+          "start": 0,
+          "end": 92,
+          "quote": "SCOOP: AI Search Platform Exa in Talks to Raise Fresh Funds at Around a $7 Billion Valuation"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:30.529Z"
+    },
+    {
+      "candidate_id": "MAC-23f5fcf7d0673dcf",
+      "task_type": "claim_extraction",
+      "asset_id": "QA-bd89af9892b66fe8",
+      "raw_id": "RAW-9634de454a3bfbc3",
+      "source_ref": "SA-5d1bfb94f259bdd9",
+      "source_hash": "152b0a0f9e01bba3",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "Sierra",
+            "object": "$30 billion valuation round",
+            "evidence_index": 0
+          },
+          {
+            "event_type": "acquisition",
+            "subject": "Amazon",
+            "object": "Decart reverse acquihire",
+            "evidence_index": 1
+          },
+          {
+            "event_type": "research_result",
+            "subject": "Levent Alpöge with Claude",
+            "object": "proof of the Riemann hypothesis",
+            "evidence_index": 2
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 1842,
+          "end": 1897,
+          "quote": "Sierra announced a round that valued it at $30 billion."
+        },
+        {
+          "start": 619,
+          "end": 691,
+          "quote": "Decart becomes the latest reverse acquihire target, this time to Amazon."
+        },
+        {
+          "start": 8290,
+          "end": 8457,
+          "quote": "Anthropic mathematician Levent Alpöge announced this week that he had proved the Riemann hypothesis with the help of Claude, toppling mathematics’ most famous problem."
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:25.447Z"
+    },
+    {
+      "candidate_id": "MAC-27076dffba797af9",
+      "task_type": "entity_resolution",
+      "asset_id": "EN-d27b87575923a031",
+      "raw_id": "RAW-5d5fe9fa764241cd",
+      "source_ref": "SA-d594a7139d42c7ee",
+      "source_hash": "e0048ab85af12bb7",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "decision": "unknown",
+        "canonical_name": "Now Vision",
+        "rationale": "No VERIFIED_ALTERNATIVES were supplied, so identity cannot be confirmed against a verified alternative.",
+        "candidate_name": "Now Vision"
+      },
+      "evidence": [
+        {
+          "start": 0,
+          "end": 100,
+          "quote": "Italian construction technology startup Now Vision has raised €2\nmillion in a pre-seed funding round"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:31.537Z"
+    },
+    {
+      "candidate_id": "MAC-2a3df418eea76f27",
+      "task_type": "qa_repair",
+      "asset_id": "QA-8fac3b38d2b4cab4",
+      "raw_id": "RAW-eacfa7a383586e2e",
+      "source_ref": "SA-1f0e3c3bedf4bb9c",
+      "source_hash": "0a3a949c06a6635e",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "rejected",
+      "proposal": {
+        "action": "recollect_original",
+        "reason": "The QA reason is event_not_ai_relevant. The source describes a quantum computing company's angel funding round, quantum processor and quantum interconnect technology, and quantum-safe cryptography services. It contains no AI industry event; quantum computing is not an AI event under the allowed event types, and no AI-relevant fact can be quoted.",
+        "claims": []
+      },
+      "evidence": [],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "failed",
+          "detail": "missing_source_evidence"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:40.374Z"
+    },
+    {
+      "candidate_id": "MAC-2b30b806928f8902",
+      "task_type": "qa_repair",
+      "asset_id": "QA-5354114340250d61",
+      "raw_id": "RAW-95cb9eb9caace6ef",
+      "source_ref": "SA-e7860daeac157eb3",
+      "source_hash": "98ed279900308228",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "action": "extract_claim",
+        "reason": "Source reports a concrete funding event: 工擎智能 completed a tens-of-millions angel round led by 宁创投, with named co-investors.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "工擎智能",
+            "object": "数千万天使轮融资，由南京创新投资集团（宁创投）领投，吴中创投、杭州北大创业园、芯资鼎合等跟投",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 124,
+          "end": 195,
+          "quote": "工擎智能近日宣布完成了数千万的天使轮融资。本轮融资由南京创新投资集团（宁创投）领投，吴中创投、杭州北大创业园、芯资鼎合等产业基金和投资机构跟投"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:37.547Z"
+    },
+    {
+      "candidate_id": "MAC-2c468421cc0b7916",
+      "task_type": "claim_extraction",
+      "asset_id": "QA-0913d5c4c36469bb",
+      "raw_id": "RAW-aceb5fca17b87c32",
+      "source_ref": "SA-0c32d326ceefd197",
+      "source_hash": "70624c678c05a08b",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "rejected",
+      "proposal": {
+        "claims": []
+      },
+      "evidence": [],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "failed",
+          "detail": "missing_source_evidence"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "failed",
+          "detail": "missing_claim_proposal"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:16.154Z"
+    },
+    {
+      "candidate_id": "MAC-2e462f8fdbe4efa6",
+      "task_type": "claim_extraction",
+      "asset_id": "QA-454d422c8aa13c60",
+      "raw_id": "RAW-38e14db684e2420a",
+      "source_ref": "SA-0406278de15b39db",
+      "source_hash": "52c6243fac5cfe20",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "claims": [
+          {
+            "event_type": "organization_restructuring",
+            "subject": "Rocket",
+            "object": "shutting down by the end of December",
+            "evidence_index": 0
+          },
+          {
+            "event_type": "funding",
+            "subject": "Rocket",
+            "object": "$15 million seed round led by Salesforce Ventures",
+            "evidence_index": 1
+          },
+          {
+            "event_type": "organization_people",
+            "subject": "Vishal Virani",
+            "object": "serious medical condition",
+            "evidence_index": 2
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 0,
+          "end": 198,
+          "quote": "Rocket, an Indian AI startup that sought to compete with the likes of Lovable and Replit in the vibe-coding tools market, is shutting down by the end of December, the company has informed its users."
+        },
+        {
+          "start": 985,
+          "end": 1119,
+          "quote": "Three months later, it raised $15 million in a seed round led by Salesforce Ventures, with participation from Accel and Together Fund."
+        },
+        {
+          "start": 537,
+          "end": 717,
+          "quote": "the decision to wind down came after investors canceled a planned funding round following a serious medical condition suffered by co-founder and CEO Vishal Virani in late September"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:19.422Z"
+    },
+    {
+      "candidate_id": "MAC-34c7b7e5144e6411",
+      "task_type": "qa_repair",
+      "asset_id": "QA-408d0b87a5712ee1",
+      "raw_id": "RAW-d4a6faf42e3797cc",
+      "source_ref": "SA-eff6ce4de728c250",
+      "source_hash": "510e487622c05cac",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "action": "extract_claim",
+        "reason": "Source reports a concrete funding event for 启明光子, an AI-relevant optical interconnect company serving AI data centers.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "启明光子",
+            "object": "超亿元Pre-A轮融资",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 85,
+          "end": 152,
+          "quote": "启明光子完成超亿元Pre-A轮融资，本轮融资由国新基金、华控基金联合领投，同歌创投、华盖资本、一村资本、国中资本跟投，老股东追加投资。"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:36.562Z"
+    },
+    {
+      "candidate_id": "MAC-3e2fb4560710f87f",
+      "task_type": "qa_repair",
+      "asset_id": "QA-5e3d18e191872429",
+      "raw_id": "RAW-ab93e88b82a18185",
+      "source_ref": "SA-41775fca44677eff",
+      "source_hash": "db63c0abe54d646c",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "rejected",
+      "proposal": {
+        "action": "recollect_original",
+        "reason": "The supplied source describes an ADC (antibody-drug conjugate) biotech funding round and clinical pipeline; it contains no AI industry event, so it cannot support an AI-relevant fact.",
+        "claims": []
+      },
+      "evidence": [],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "failed",
+          "detail": "missing_source_evidence"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:37.655Z"
+    },
+    {
+      "candidate_id": "MAC-47a5c5237bbc5f15",
+      "task_type": "qa_repair",
+      "asset_id": "QA-ba64885a97e00897",
+      "raw_id": "RAW-41720128110be931",
+      "source_ref": "SA-e9225def9e248f67",
+      "source_hash": "a45a6d07d4555faa",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "rejected",
+      "proposal": {
+        "action": "extract_claim",
+        "reason": "Source reports a concrete funding event: 迈塔兰斯 completed an A++ round of about over 100 million yuan with named investors.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "迈塔兰斯",
+            "object": "约超亿元A++轮融资，投资方为谷雨嘉禾、深圳知真投资、汇芯投资、江苏金桥基金、宁创投",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 117,
+          "end": 168,
+          "quote": "迈塔兰斯近日完成约超亿元A++轮融资，投资方为谷雨嘉禾、深圳知真投资、汇芯投资、江苏金桥基金、宁创投。"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "failed",
+          "detail": "unsupported_numeric_fact:100m"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:42.013Z"
+    },
+    {
+      "candidate_id": "MAC-4ee53841f51ed554",
+      "task_type": "entity_resolution",
+      "asset_id": "EN-dc7c811b9561739d",
+      "raw_id": "RAW-a986f914919d9d25",
+      "source_ref": "SA-2372e50dec1e49e7",
+      "source_hash": "e9c9dc69e2703497",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "decision": "unknown",
+        "canonical_name": "We",
+        "rationale": "No VERIFIED_ALTERNATIVES were supplied, so there is no canonical entity against which to confirm identity. The candidate name 'We' is a first-person pronoun appearing throughout the source, not a verifiable organization name; the source's company is referred to as 'Every,' but no verified alternative exists to match.",
+        "candidate_name": "We"
+      },
+      "evidence": [
+        {
+          "start": 0,
+          "end": 74,
+          "quote": "We raised a $17.5 million Series A at a $110 million post-money valuation."
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:32.411Z"
+    },
+    {
+      "candidate_id": "MAC-504f82307cd2686f",
+      "task_type": "qa_repair",
+      "asset_id": "QA-c22f104dd58085e1",
+      "raw_id": "RAW-5c89ac9d7d54c474",
+      "source_ref": "SA-636424568cf8b86c",
+      "source_hash": "bd71e51b31240e1b",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "rejected",
+      "proposal": {
+        "action": "extract_claim",
+        "reason": "The source reports a concrete funding event (Series D raise) for Riverlane, a quantum error correction technology company. The QA flag 'event_not_ai_relevant' is addressed because the source explicitly names AI-relevant strategic investors (AMD Ventures, NVIDIA) participating in the round, and the funding event itself is a concrete, quotable fact.",
+        "claims": []
+      },
+      "evidence": [],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "failed",
+          "detail": "missing_source_evidence"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "failed",
+          "detail": "missing_qa_claim_proposal"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:43.399Z"
+    },
+    {
+      "candidate_id": "MAC-5c7ff96d61a33f3b",
+      "task_type": "claim_extraction",
+      "asset_id": "QA-fd1dc44135a86a4b",
+      "raw_id": "RAW-3fa846ad02c2b214",
+      "source_ref": "SA-c304c9b400c17463",
+      "source_hash": "eea418196ef9c39a",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "Briqs",
+            "object": "€1.5 million pre-seed round",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 0,
+          "end": 108,
+          "quote": "A Dutch infrastructure fintech founded by former Adyen staffers has raised €1.5 million in a pre-seed round."
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:26.332Z"
+    },
+    {
+      "candidate_id": "MAC-65c08bcbb101fad1",
+      "task_type": "claim_extraction",
+      "asset_id": "QA-1ed0256f57c31c99",
+      "raw_id": "RAW-042ce0790d321b2b",
+      "source_ref": "SA-78b271b4b97828fe",
+      "source_hash": "34fbd4c7be108f74",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "Embo",
+            "object": "$110M",
+            "evidence_index": 0
+          },
+          {
+            "event_type": "funding",
+            "subject": "Isomorphic Labs",
+            "object": "$5B",
+            "evidence_index": 1
+          },
+          {
+            "event_type": "funding",
+            "subject": "Mirendil",
+            "object": "$1 billion",
+            "evidence_index": 2
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 2441,
+          "end": 2452,
+          "quote": "Embo, $110M"
+        },
+        {
+          "start": 2544,
+          "end": 2564,
+          "quote": "Isomorphic Labs, $5B"
+        },
+        {
+          "start": 2659,
+          "end": 2679,
+          "quote": "Mirendil, $1 billion"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:17.904Z"
+    },
+    {
+      "candidate_id": "MAC-7a074b06ee1ee87e",
+      "task_type": "qa_repair",
+      "asset_id": "QA-c4c4c39d2b55b73f",
+      "raw_id": "RAW-797139e59dbd87e1",
+      "source_ref": "SA-4c438c81e8a7a230",
+      "source_hash": "caf5065110feea9e",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "action": "extract_claim",
+        "reason": "The source reports a concrete funding event (pre-B++ round) for 华辰芯光, which is a semiconductor laser chip company; the QA flag 'event_not_ai_relevant' is questionable but the source supports a funding claim.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "华辰芯光",
+            "object": "pre-B++融资",
+            "evidence_index": 1
+          },
+          {
+            "event_type": "funding",
+            "subject": "华辰芯光",
+            "object": "2026年内连续完成pre-B/pre-B+/pre-B++三轮融资",
+            "evidence_index": 2
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 100,
+          "end": 162,
+          "quote": "华辰芯光完成新一轮pre-B++融资。至此，华辰芯光在2026年内连续完成pre-B/pre-B+/pre-B++三轮融资。"
+        },
+        {
+          "start": 100,
+          "end": 119,
+          "quote": "华辰芯光完成新一轮pre-B++融资。"
+        },
+        {
+          "start": 119,
+          "end": 162,
+          "quote": "至此，华辰芯光在2026年内连续完成pre-B/pre-B+/pre-B++三轮融资。"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:44.230Z"
+    },
+    {
+      "candidate_id": "MAC-811da1188f6e3413",
+      "task_type": "entity_resolution",
+      "asset_id": "EN-6f81eab84822abc6",
+      "raw_id": "RAW-1340f4dfa74b4954",
+      "source_ref": "SA-bd8b02b1ba448aa0",
+      "source_hash": "6f9398d2d55afa1f",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "decision": "unknown",
+        "canonical_name": "SCOOP: AI Search Platform Exa",
+        "rationale": "No VERIFIED_ALTERNATIVE is supplied, so identity cannot be confirmed against a verified canonical name.",
+        "candidate_name": "SCOOP: AI Search Platform Exa"
+      },
+      "evidence": [
+        {
+          "start": 0,
+          "end": 92,
+          "quote": "SCOOP: AI Search Platform Exa in Talks to Raise Fresh Funds at Around a $7 Billion Valuation"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:30.411Z"
+    },
+    {
+      "candidate_id": "MAC-84492424a77ccb62",
+      "task_type": "qa_repair",
+      "asset_id": "QA-6d981b72546103d2",
+      "raw_id": "RAW-5c968ba0ddb0bac4",
+      "source_ref": "SA-79daffd78ea4f3d6",
+      "source_hash": "9b066375630acd4d",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "rejected",
+      "proposal": {
+        "action": "recollect_original",
+        "reason": "The supplied source is about a video game's upscaling technology (AMD FSR) on Xbox consoles, not an AI industry event; no concrete AI event is present, so the source cannot support an AI-relevant fact.",
+        "claims": []
+      },
+      "evidence": [],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "failed",
+          "detail": "missing_source_evidence"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:38.671Z"
+    },
+    {
+      "candidate_id": "MAC-85d197fceee76d61",
+      "task_type": "claim_extraction",
+      "asset_id": "QA-1ab821dc6b3f710e",
+      "raw_id": "RAW-f1a1c079f303daf4",
+      "source_ref": "SA-4a7c6e6441659e2f",
+      "source_hash": "4034d4c815e31608",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "Sierra",
+            "object": "$1.75 billion at a $30 billion valuation",
+            "evidence_index": 0
+          },
+          {
+            "event_type": "funding",
+            "subject": "Zipher",
+            "object": "$53 million",
+            "evidence_index": 1
+          },
+          {
+            "event_type": "acquisition",
+            "subject": "Workday",
+            "object": "C1.ai",
+            "evidence_index": 2
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 69,
+          "end": 159,
+          "quote": "Sierra raising $1.75 billion at a $30 billion valuation for its customer service AI agents"
+        },
+        {
+          "start": 175,
+          "end": 239,
+          "quote": "AI agents data infrastructure company Zipher secured $53 million"
+        },
+        {
+          "start": 333,
+          "end": 427,
+          "quote": "Workday also completed its acquisition of C1.ai, an identity platform for people and AI agents"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:17.467Z"
+    },
+    {
+      "candidate_id": "MAC-8eb6a9786ffd8369",
+      "task_type": "qa_repair",
+      "asset_id": "QA-7b90738f3183d6c0",
+      "raw_id": "RAW-cedd9c52a1c513d5",
+      "source_ref": "SA-46a62246030f4e56",
+      "source_hash": "bd305bb56a60a74e",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "action": "extract_claim",
+        "reason": "Source reports a concrete acquisition attempt: Tesla asked Germany's Federal Cartel Office to approve its acquisition of Emag, a machine tool manufacturer supplying humanoid robot drive systems.",
+        "claims": [
+          {
+            "event_type": "acquisition",
+            "subject": "特斯拉",
+            "object": "Emag",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 100,
+          "end": 156,
+          "quote": "特斯拉已要求德国联邦卡特尔局批准其收购 Emag，后者是一家位于斯图加特附近萨拉赫（Salach）的机床制造商。"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:40.162Z"
+    },
+    {
+      "candidate_id": "MAC-8f1ca2d05573959b",
+      "task_type": "qa_repair",
+      "asset_id": "QA-b803347f2306c3f0",
+      "raw_id": "RAW-ade3fbbdb7a4e36d",
+      "source_ref": "SA-ba1ad0aeff41a07f",
+      "source_hash": "3f720caa00fd171c",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "rejected",
+      "proposal": {
+        "action": "extract_claim",
+        "reason": "Source contains a concrete funding event: 英汉思动力 completed a B round of over RMB 100 million from 国科投资.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "英汉思动力",
+            "object": "超亿元人民币B轮融资，投资方为国科投资",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 115,
+          "end": 144,
+          "quote": "英汉思动力近日完成超亿元人民币B轮融资，投资方为国科投资。"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "failed",
+          "detail": "unsupported_numeric_fact:100m"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:41.576Z"
+    },
+    {
+      "candidate_id": "MAC-9ad2b4ff7333e56c",
+      "task_type": "claim_extraction",
+      "asset_id": "QA-ba35eae04c42a6cd",
+      "raw_id": "RAW-32b5a2d1fd8e575c",
+      "source_ref": "SA-36504c6cd7ce0932",
+      "source_hash": "32c6c0d129729b5f",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "claims": [
+          {
+            "event_type": "partnership",
+            "subject": "UK Ministry of Defence",
+            "object": "Bridgepoint Group",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 0,
+          "end": 249,
+          "quote": "Today, the UK government announced a strategic partnership, facilitated by UK Government Investments, between the Ministry of Defence and Bridgepoint Group, mobilising at least £500 million of private capital that could support around 5,000 UK jobs."
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:24.394Z"
+    },
+    {
+      "candidate_id": "MAC-9e1c9ade81ae0987",
+      "task_type": "qa_repair",
+      "asset_id": "QA-68cf7d08c44610e1",
+      "raw_id": "RAW-f0ee0c057f9e97b1",
+      "source_ref": "SA-bc2b906b8ede057e",
+      "source_hash": "fb4c1765fd977dfa",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "rejected",
+      "proposal": {
+        "action": "recollect_original",
+        "reason": "The supplied source describes a biotechnology/medical research funding event (EU Horizon Europe grant for MSC-EV therapy in Crohn's perianal fistula) and contains no AI industry event; it cannot support an AI-relevant fact.",
+        "claims": []
+      },
+      "evidence": [],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "failed",
+          "detail": "missing_source_evidence"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:38.845Z"
+    },
+    {
+      "candidate_id": "MAC-a147eb8cc138cc51",
+      "task_type": "claim_extraction",
+      "asset_id": "QA-622dc15c104c699c",
+      "raw_id": "RAW-22b29ce11c4c4be4",
+      "source_ref": "SA-a80b6ef2ba381a22",
+      "source_hash": "929c1e59a72c2ae8",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "凯勒斯太空（Caelus Space）",
+            "object": "300万美元种子前轮融资",
+            "evidence_index": 0
+          },
+          {
+            "event_type": "organization_people",
+            "subject": "阿米特 · 赫尔曼（Amit Hellman）和德罗尔 · 沙尔夫（Dror Sharf）",
+            "object": "联合创立凯勒斯太空（Caelus Space）",
+            "evidence_index": 1
+          },
+          {
+            "event_type": "hardware_deployment",
+            "subject": "凯勒斯太空（Caelus Space）",
+            "object": "计划向太空发射自研传感器与硬件设备",
+            "evidence_index": 2
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 305,
+          "end": 359,
+          "quote": "这家以色列初创公司完成了 300 万美元（IT之家注：现汇率约合 1,999.2 万元人民币）的种子前轮融资"
+        },
+        {
+          "start": 148,
+          "end": 184,
+          "quote": "去年，二人联合创立了凯勒斯太空（Caelus Space）这家初创企业。"
+        },
+        {
+          "start": 1223,
+          "end": 1246,
+          "quote": "公司下一阶段计划向太空发射自研传感器与硬件设备"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:21.746Z"
+    },
+    {
+      "candidate_id": "MAC-addc2e538d620c95",
+      "task_type": "claim_extraction",
+      "asset_id": "QA-45a1eacd57ecdf32",
+      "raw_id": "RAW-1110df7a10ed71ec",
+      "source_ref": "SA-dd3b23cce387c922",
+      "source_hash": "b9cdff2cbf06cb88",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "claims": [
+          {
+            "event_type": "model_release",
+            "subject": "优必选",
+            "object": "Walker S3工业人形机器人",
+            "evidence_index": 0
+          },
+          {
+            "event_type": "hardware_deployment",
+            "subject": "SpaceX",
+            "object": "布鲁姆能源燃料电池系统为德克萨斯州AI数据中心供电",
+            "evidence_index": 1
+          },
+          {
+            "event_type": "organization_people",
+            "subject": "英伟达",
+            "object": "首席合规官职位",
+            "evidence_index": 2
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 1487,
+          "end": 1519,
+          "quote": "优必选11月29日发布全新一代工业人形机器人Walker S3。"
+        },
+        {
+          "start": 2625,
+          "end": 2710,
+          "quote": "SpaceX计划在其位于德克萨斯州的“星际基地”（Starbase）使用布鲁姆能源公司（Bloom Energy）的燃料电池系统，为一座大型人工智能（AI）数据中心供电。"
+        },
+        {
+          "start": 1287,
+          "end": 1296,
+          "quote": "新设首席合规官职位"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:20.341Z"
+    },
+    {
+      "candidate_id": "MAC-b01395640bb7f358",
+      "task_type": "qa_repair",
+      "asset_id": "QA-0a6f0516e97a87fd",
+      "raw_id": "RAW-baae5079701cb95d",
+      "source_ref": "SA-3403c837df29d742",
+      "source_hash": "32ac94ba12783408",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "action": "extract_claim",
+        "reason": "The source contains a concrete funding event (环码生物完成数千万美元A+轮融资) that is AI-relevant because the company states it will invest in AI and build an AI R&D center; claims are copied verbatim from the source.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "环码生物",
+            "object": "数千万美元A+轮融资",
+            "evidence_index": 0
+          },
+          {
+            "event_type": "capital_investment",
+            "subject": "环码生物",
+            "object": "打造环码深圳AI研发中心",
+            "evidence_index": 1
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 99,
+          "end": 115,
+          "quote": "环码生物完成数千万美元A+轮融资"
+        },
+        {
+          "start": 290,
+          "end": 321,
+          "quote": "环码生物将加注人工智能（AI）的投入，打造环码深圳AI研发中心"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:32.990Z"
+    },
+    {
+      "candidate_id": "MAC-b4319a1887c1c42f",
+      "task_type": "entity_resolution",
+      "asset_id": "EN-49ead2b1066bda1e",
+      "raw_id": "RAW-d1102ed1c28f2a98",
+      "source_ref": "SA-cf51eabd8210f7b7",
+      "source_hash": "fb19f7d0b10b6682",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "decision": "unknown",
+        "canonical_name": "Maple",
+        "rationale": "No VERIFIED_ALTERNATIVES were supplied, so identity cannot be confirmed against a verified alternative. The source refers to the startup as Maple and Maple AI, but no verified alternative exists to match.",
+        "candidate_name": "Maple"
+      },
+      "evidence": [
+        {
+          "start": 185,
+          "end": 409,
+          "quote": "One startup called Maple, co-founded by a former Apple engineer who worked on privacy-preserving technologies, is taking a different approach with its AI app, where users’ data remains private — even from the company itself."
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:29.065Z"
+    },
+    {
+      "candidate_id": "MAC-b483c038bc6e2d48",
+      "task_type": "claim_extraction",
+      "asset_id": "QA-a4d7ff889ba20049",
+      "raw_id": "RAW-4acf29b9f1dc8b5b",
+      "source_ref": "SA-ddc6f2381ab38bcd",
+      "source_hash": "a6fb2a874f6a892a",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "智束科技",
+            "object": "超2亿元融资",
+            "evidence_index": 0
+          },
+          {
+            "event_type": "partnership",
+            "subject": "东软医疗与超群检测",
+            "object": "北京市高精尖产业筑基DSA球管项目",
+            "evidence_index": 1
+          },
+          {
+            "event_type": "acquisition",
+            "subject": "Teledyne",
+            "object": "Varex Imaging",
+            "evidence_index": 2
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 196,
+          "end": 227,
+          "quote": "10月，智束科技宣布完成超2亿元融资，并全面进入上市筹备阶段；"
+        },
+        {
+          "start": 228,
+          "end": 298,
+          "quote": "10月，东软医疗与超群检测正式启动北京市高精尖产业筑基DSA球管项目，围绕DSA球管开展核心技术攻关，推动高端医疗影像装备核心零部件国产化；"
+        },
+        {
+          "start": 570,
+          "end": 635,
+          "quote": "更早之前的8月10日，全球工业科技企业Teledyne宣布拟以约11亿美元收购全球X射线核心部件供应商Varex Imaging。"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:24.063Z"
+    },
+    {
+      "candidate_id": "MAC-b5452a40be6c985c",
+      "task_type": "claim_extraction",
+      "asset_id": "QA-a1f849e0a1bbcacd",
+      "raw_id": "RAW-8f41f0f35cbadff5",
+      "source_ref": "SA-e786521e8b12e312",
+      "source_hash": "934af89ff973c173",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "claims": [
+          {
+            "event_type": "capital_investment",
+            "subject": "EIFO",
+            "object": "more than 50 deeptech startups",
+            "evidence_index": 0
+          },
+          {
+            "event_type": "partnership",
+            "subject": "EIFO",
+            "object": "BioInnovation Institute (BII)",
+            "evidence_index": 1
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 108,
+          "end": 212,
+          "quote": "will invest €34.18 million (DKK 255 million) over the next three years in more than 50 deeptech startups"
+        },
+        {
+          "start": 213,
+          "end": 317,
+          "quote": "through a new partnership with the BioInnovation Institute (BII), the Novo Nordisk-backed innovation hub"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:23.145Z"
+    },
+    {
+      "candidate_id": "MAC-b6c25d6c09a65cdd",
+      "task_type": "entity_resolution",
+      "asset_id": "EN-6cc0ff8a2d53af49",
+      "raw_id": "RAW-9e5147a7ae8a2b79",
+      "source_ref": "SA-39be578ea150ad7e",
+      "source_hash": "33c5e8e9d50291a5",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "decision": "unknown",
+        "canonical_name": "华源智因",
+        "rationale": "No VERIFIED_ALTERNATIVES were supplied, so identity cannot be confirmed against a verified alternative; the source consistently names 华源智因（北京）生物科技有限公司 as 华源智因 (GeneSight).",
+        "candidate_name": "华源智因"
+      },
+      "evidence": [
+        {
+          "start": 0,
+          "end": 54,
+          "quote": "华源智因（北京）生物科技有限公司（下称“华源智因”）（GeneSight）是一家AI虚拟细胞（AIVC）企业"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:28.969Z"
+    },
+    {
+      "candidate_id": "MAC-bac194057b0a782a",
+      "task_type": "claim_extraction",
+      "asset_id": "QA-8f2a78f0a4d40c03",
+      "raw_id": "RAW-6bcbde07de86d295",
+      "source_ref": "SA-c54b1548efbd9395",
+      "source_hash": "a7fabcfc56711b55",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "European transportation tech companies",
+            "object": "approximately €2.14 billion in H1 2026",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 0,
+          "end": 85,
+          "quote": "European transportation tech companies raised approximately\n€2.14 billion in H1 2026."
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:22.383Z"
+    },
+    {
+      "candidate_id": "MAC-c170021458252d37",
+      "task_type": "claim_extraction",
+      "asset_id": "QA-76258a24705cb29d",
+      "raw_id": "RAW-38bd01eee1b6de0b",
+      "source_ref": "SA-7ae68201ffc1199c",
+      "source_hash": "5228dc6193a697b1",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "逐际动力",
+            "object": "2亿美元B轮融资",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 431,
+          "end": 480,
+          "quote": "该公司于 2026 年 1 月完成 2 亿美元（现汇率约合 13.33 亿元人民币） B 轮融资。"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:21.542Z"
+    },
+    {
+      "candidate_id": "MAC-d1ccaa68c302a2cc",
+      "task_type": "qa_repair",
+      "asset_id": "QA-EVERY-SELF-IDENTIFICATION-20261126",
+      "raw_id": "RAW-a986f914919d9d25",
+      "source_ref": "SA-2372e50dec1e49e7",
+      "source_hash": "e9c9dc69e2703497",
+      "provider": "manual_review",
+      "model": "not_applicable",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "action": "extract_claim",
+        "quote": "We raised a $17.5 million Series A at a $110 million post-money valuation.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "Every",
+            "object": "$17.5 million Series A",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "quote": "We raised a $17.5 million Series A at a $110 million post-money valuation.",
+          "start": 0,
+          "end": 74
+        },
+        {
+          "quote": "That is what Every is: a 35-person media and technology company where everyone, in every role, is an AI early adopter, testing new frontier models on real work every day.",
+          "start": 2797,
+          "end": 2967
+        },
+        {
+          "quote": "Dan Shipper is the cofounder and CEO of Every",
+          "start": 8008,
+          "end": 8053
+        }
+      ],
+      "review": {
+        "decision": "accept",
+        "reviewer": "Codex responsible original-source reviewer",
+        "reviewed_at": "2026-11-26T02:33:53.033Z",
+        "note": "The accepted first-party article explicitly identifies Every and its cofounder/CEO, describes its AI work, and announces the same Series A amount. We is a first-person pronoun, not an entity. Bind this source only; no global alias or entity merge is approved. Retain the original extraction and search attempts as history.\n[accepted-source-repair-reuse] 2026-11-30/MAC-b7b113205b986b47; identical URL, original date, source hash and exact spans; original approval retained."
+      },
+      "generated_at": "2026-12-01T00:39:15.250Z",
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ]
+    },
+    {
+      "candidate_id": "MAC-d7145b8a38cd9ca5",
+      "task_type": "qa_repair",
+      "asset_id": "QA-1d4e3c0cc25a7d5e",
+      "raw_id": "RAW-1e918ae4bb031330",
+      "source_ref": "SA-6af9bdc385972434",
+      "source_hash": "b7fd9a1009922f8a",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "action": "extract_claim",
+        "reason": "Source contains a concrete funding event: Atomni completed a tens-of-millions RMB angel round led by 元禾原点 with participation from 国开科创. Although QA flagged event_not_ai_relevant, the source explicitly describes the company as focused on neutral-atom quantum computing, and the funding event is directly stated.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "Atomni（一尘十方量子科技有限公司）",
+            "object": "数千万元人民币天使轮融资，由元禾原点领投，国开科创联合投资",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 100,
+          "end": 178,
+          "quote": "近期，里德堡原子量子计算企业 Atomni（一尘十方量子科技有限公司）完成数千万元人民币天使轮融资，由元禾原点领投，全球领先风险投资机构与国开科创联合投资。"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:35.987Z"
+    },
+    {
+      "candidate_id": "MAC-da1b3d90b6137d6f",
+      "task_type": "qa_repair",
+      "asset_id": "QA-e6fc26e4270f541d",
+      "raw_id": "RAW-ac9b51915fec1aca",
+      "source_ref": "SA-13ffaa271d7a485f",
+      "source_hash": "f572355fb6e2a376",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "action": "extract_claim",
+        "reason": "The source reports a concrete funding event: Inqase raised €1 million in a funding round. Although the QA reason flags event_not_ai_relevant, the supplied source supports a funding claim and the task requires extracting concrete events present in the source.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "Inqase",
+            "object": "€1 million funding round",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 0,
+          "end": 95,
+          "quote": "Belgian cyber insurance startup Inqase has raised €1 million in a funding round, it said today."
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:46.965Z"
+    },
+    {
+      "candidate_id": "MAC-de5c5422804e935f",
+      "task_type": "claim_extraction",
+      "asset_id": "QA-2bf3b6e169b1b558",
+      "raw_id": "RAW-3655e27dd4772064",
+      "source_ref": "SA-209178b93ae1b66b",
+      "source_hash": "1f6fe31e2c76df5b",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "Polari Labs",
+            "object": "funding",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 0,
+          "end": 80,
+          "quote": "London-based biotech and sexual wellness startup Polari Labs has raised funding."
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:18.557Z"
+    },
+    {
+      "candidate_id": "MAC-e36dbd7ef3345b3f",
+      "task_type": "claim_extraction",
+      "asset_id": "QA-1782f8846b2d7fe1",
+      "raw_id": "RAW-3744ece7fc2f08c4",
+      "source_ref": "SA-d54a458fc21d7792",
+      "source_hash": "f1cbaeb93e257551",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "英必通（Intake Breathing）",
+            "object": "6200万美元（约合人民币4.1亿元）投资",
+            "evidence_index": 0
+          },
+          {
+            "event_type": "financial_performance",
+            "subject": "英必通",
+            "object": "2026年营收预计接近1亿美元",
+            "evidence_index": 1
+          },
+          {
+            "event_type": "product_release",
+            "subject": "HiStrips",
+            "object": "粉色限定款鼻贴及HYROX联名款鼻贴",
+            "evidence_index": 2
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 28,
+          "end": 92,
+          "quote": "2026年10月，美国磁吸鼻贴品牌英必通（Intake Breathing）宣布获得6200万美元（约合人民币4.1亿元）投资。"
+        },
+        {
+          "start": 784,
+          "end": 847,
+          "quote": "英必通旗下贴片累计销量已突破1亿副，2026年营收预计接近1亿美元（约合人民币6.6亿元），销售渠道集中在电商独立站和亚马逊。"
+        },
+        {
+          "start": 944,
+          "end": 996,
+          "quote": "曾在2026 年环意赛事上推出粉色限定款鼻贴，以及HYROX 联名款鼻贴等，以一种赛场视觉符号获得关注。"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:16.693Z"
+    },
+    {
+      "candidate_id": "MAC-e3dfb8b1e46b1f5d",
+      "task_type": "qa_repair",
+      "asset_id": "QA-d7a8fc384194aae8",
+      "raw_id": "RAW-a3f013b74a677e8d",
+      "source_ref": "SA-8e8b708b27fef341",
+      "source_hash": "1e991f846e0015b6",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "rejected",
+      "proposal": {
+        "action": "recollect_original",
+        "reason": "The supplied source is about a video game studio launch and game release; it contains no concrete AI industry event, so it cannot support an AI-relevant fact.",
+        "claims": []
+      },
+      "evidence": [],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "failed",
+          "detail": "missing_source_evidence"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:45.404Z"
+    },
+    {
+      "candidate_id": "MAC-e43889095aee3e86",
+      "task_type": "entity_resolution",
+      "asset_id": "EN-35d8abd10df92219",
+      "raw_id": "RAW-068b2982b23863a7",
+      "source_ref": "SA-867d6d028e904f0b",
+      "source_hash": "e0084b87a1c6cfaa",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "decision": "unknown",
+        "canonical_name": "华脑安全",
+        "rationale": "VERIFIED_ALTERNATIVES is empty, so no alternative can be matched; the source does establish that '华脑安全' is the short name of 华脑（上海）科技发展有限公司, but there is no verified alternative to confirm identity against.",
+        "candidate_name": "华脑安全"
+      },
+      "evidence": [
+        {
+          "start": 0,
+          "end": 37,
+          "quote": "华脑（上海）科技发展有限公司（以下简称“华脑安全”）成立于2026年10月"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:27.549Z"
+    },
+    {
+      "candidate_id": "MAC-ed0f7b978461eb6e",
+      "task_type": "qa_repair",
+      "asset_id": "QA-c984fea1e6b97c90",
+      "raw_id": "RAW-4b6b41c93eb234f2",
+      "source_ref": "SA-6c6df0c449c005fb",
+      "source_hash": "6f3d729d9bddd7f6",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "rejected",
+      "proposal": {
+        "action": "recollect_original",
+        "reason": "The supplied source describes BugBiome, an agritech company developing microbial insecticides, raising £2.5M in equity and grant funding. This is a funding event but it is not AI-related, so the source cannot support an AI industry fact.",
+        "claims": []
+      },
+      "evidence": [],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "failed",
+          "detail": "missing_source_evidence"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "failed",
+          "detail": "unsupported_numeric_fact:£2.5m"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:44.830Z"
+    },
+    {
+      "candidate_id": "MAC-f373beb0a98a939b",
+      "task_type": "claim_extraction",
+      "asset_id": "QA-c80038fcaa01f2ef",
+      "raw_id": "RAW-42357aee02589d6e",
+      "source_ref": "SA-77bc2574efaf2b93",
+      "source_hash": "2c8d27b01c16f3c9",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "Nuvacore",
+            "object": "Series A round of more than $200 million led by Coatue",
+            "evidence_index": 0
+          },
+          {
+            "event_type": "acquisition",
+            "subject": "Qualcomm",
+            "object": "Nuvia acquired for $1.4 billion in 2021",
+            "evidence_index": 1
+          },
+          {
+            "event_type": "funding",
+            "subject": "Nuvacore",
+            "object": "seed round led by Sequoia Capital",
+            "evidence_index": 2
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 0,
+          "end": 174,
+          "quote": "Chip startup Nuvacore, co-founded by former Apple engineers, has raised more than $200 million in a Series A round, led by Coatue, that values the company above $2.2 billion."
+        },
+        {
+          "start": 273,
+          "end": 350,
+          "quote": "who sold their previous startup, Nuvia, to Qualcomm for $1.4 billion in 2021."
+        },
+        {
+          "start": 1955,
+          "end": 2039,
+          "quote": "Nuvacore’s seed round, which closed just months earlier, was led by Sequoia Capital."
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:26.209Z"
+    },
+    {
+      "candidate_id": "MAC-fb6bd88603e73b58",
+      "task_type": "qa_repair",
+      "asset_id": "QA-0b534c4d0fbb72af",
+      "raw_id": "RAW-49ac47e467882a47",
+      "source_ref": "SA-c758367943c1e4c4",
+      "source_hash": "581f634eb01e9767",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "action": "extract_claim",
+        "reason": "Source reports a concrete funding event for Nuvacore, a CPU startup explicitly developing CPUs for AI data centers, making the funding AI-relevant.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "Nuvacore",
+            "object": "超 2 亿美元融资，估值 22 亿美元",
+            "evidence_index": 0
+          },
+          {
+            "event_type": "capital_investment",
+            "subject": "Coatue、Arm Holdings",
+            "object": "Nuvacore 本轮融资",
+            "evidence_index": 1
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 17,
+          "end": 117,
+          "quote": "新一代 CPU 初创公司 Nuvacore 近日在新一轮融资中筹集超 2 亿美元（IT之家注：现汇率约合 13.33 亿元人民币）资金，估值来到 22 亿美元（现汇率约合 146.61 亿元人民币）。"
+        },
+        {
+          "start": 1145,
+          "end": 1196,
+          "quote": "Nuvacore 本轮融资由投资机构 Coatue 领投，Arm Holdings 也进行了战略投资。"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:34.257Z"
+    },
+    {
+      "candidate_id": "MAC-fd40c0b093b80c13",
+      "task_type": "entity_resolution",
+      "asset_id": "EN-168b90ba750cb097",
+      "raw_id": "RAW-3d8fc2b7773d3f09",
+      "source_ref": "SA-ced39d190659902b",
+      "source_hash": "bfae59806a8f4a81",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "decision": "unknown",
+        "canonical_name": "长江词元",
+        "rationale": "No VERIFIED_ALTERNATIVE is provided, so identity cannot be confirmed against a verified list; the source does describe 湖北长江词元科技有限公司 (简称“长江词元”), matching the candidate name, but verification requires a verified alternative.",
+        "candidate_name": "长江词元"
+      },
+      "evidence": [
+        {
+          "start": 0,
+          "end": 47,
+          "quote": "湖北长江词元科技有限公司（以下简称“长江词元”）是一家聚焦AI基础设施与词元运营服务的科技企业"
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-01T00:39:27.645Z"
+    }
+  ]
+}
