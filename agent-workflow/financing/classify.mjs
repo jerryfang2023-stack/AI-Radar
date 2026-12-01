@@ -24,6 +24,7 @@ const prompt=[
   'Apply scope before sector: when the funded core business is explicitly a purpose-built Physical AI hardware-and-software platform for autonomous physical systems, do not bypass the embodied/robotics exclusion by assigning it to AI chips. Merely mentioning robotics customers does not establish this boundary; general AI chips and software remain eligible. Unclear core-business boundaries require review.',
   'Consumer toy/companion devices take precedence over the word robot in a company name or marketing copy: facial expressions, head turns and emotional interaction do not establish robot-body business. Exclusion requires evidence of embodied action, locomotion/manipulation or robot components as the core delivered product. Mixed consumer-companion and humanoid/robot-dog portfolios with unclear primary business must use review.',
   'Return {decisions:[{id,scope:"included"|"excluded"|"review",exclusion_reason:""|"embodied_robotics"|"not_ai_business",sector_id,subsector_id,product_form_id,customer_ids:[],evidence_indices:[],rationale}]} in input order. evidence_indices are zero-based indices into that company\'s evidence array; every included/excluded decision must cite supporting quotes. Optional form/customers stay empty unless directly supported. Rationale: one concise Chinese sentence. Do not quote long passages.',
+  'Product form is optional and independent from sector/customers. consumer-device means a consumer-facing terminal, not every wearable or AI device. Industrial worker safety hats and other business-only hardware are not consumer devices. When no listed form is supported, leave product_form_id empty; do not invent an enterprise-software or ai-service delivery model.',
   JSON.stringify(taxonomy),
 ].join('\n');
 let next=0,done=0;
@@ -34,7 +35,7 @@ await Promise.all(Array.from({length:Math.min(2,Math.ceil(pending.length/6))},as
     try {
       const result=await deepSeekJsonCompletion({messages:[{role:'system',content:prompt},{role:'user',content:JSON.stringify(batch)}],maxTokens:4500,timeoutMs:120000,validate:payload=>{
         if(!Array.isArray(payload?.decisions) || payload.decisions.length!==batch.length)return['wrong_decision_count'];
-        return batch.flatMap((input,i)=>classificationProblems(payload.decisions[i],input).map(issue=>`${input.id}:${issue}`));
+        return batch.flatMap((input,i)=>classificationProblems(payload.decisions[i],input,{validateAudience:true}).map(issue=>`${input.id}:${issue}`));
       }});
       for(let i=0;i<batch.length;i++){
         const row=result.payload.decisions[i],input=batch[i];

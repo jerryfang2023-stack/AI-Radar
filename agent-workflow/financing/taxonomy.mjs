@@ -7,7 +7,11 @@ export function classificationInput(card) {
   const input={id:card.triggered_by_event_id,company:card.company?.name || '',products:(card.products || []).map(row=>row.name),evidence};
   return {...input,input_hash:digest([taxonomy,input])};
 }
-export function classificationProblems(row,input) {
+export function classificationAudienceProblems(row) {
+ return row?.product_form_id==='consumer-device' && row.customer_ids?.includes('business')
+  && !row.customer_ids.includes('consumer') ? ['consumer_device_business_only'] : [];
+}
+export function classificationProblems(row,input,{validateAudience=false}={}) {
   const issues=[];
   if(row?.id!==input.id) return ['event_identity_mismatch'];
   if(!['included','excluded','review'].includes(row.scope)) issues.push('scope_invalid');
@@ -22,6 +26,7 @@ export function classificationProblems(row,input) {
   }
   if(row.scope==='excluded' && !['embodied_robotics','not_ai_business'].includes(row.exclusion_reason)) issues.push('invalid_exclusion_reason');
   if(!String(row.rationale || '').trim()) issues.push('rationale_required');
+  if(validateAudience && row.scope==='included')issues.push(...classificationAudienceProblems(row));
   return issues;
 }
 export function displayClassification(decision) {

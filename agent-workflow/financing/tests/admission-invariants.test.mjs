@@ -38,3 +38,12 @@ test('China funding admission requires company evidence, not only event-market c
  c.market_scope.china_market_basis=[basis];assert.deepEqual(publicationAdmissionProblems(catalog([]),catalog([c])),[]);
  }
 });
+
+test('incremental admission blocks business-only consumer-device classification without rewriting history',()=>{
+ const c=card('FI-industrial','EN-industrial','2026-11-30');
+ c.financing_tags={product_form:{id:'consumer-device'},customers:[{id:'business'}]};
+ assert.deepEqual(publicationAdmissionProblems(catalog([]),catalog([c])).map(p=>p.code),['consumer_device_business_only']);
+ assert.deepEqual(publicationAdmissionProblems(catalog([c]),catalog([c])),[]);
+ const fixed=structuredClone(c);fixed.financing_tags.product_form=null;
+ assert.deepEqual(publicationAdmissionProblems(catalog([]),catalog([fixed])),[]);
+});
