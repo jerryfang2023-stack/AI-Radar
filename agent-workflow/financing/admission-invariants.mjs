@@ -1,3 +1,4 @@
+import {classificationAudienceProblems} from './taxonomy.mjs';
 // Incremental checks raise review blockers; they never approve or merge facts.
 const normalized=value=>String(value||'').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
 const namedRound=card=>String(card.financing?.round_code||'');
@@ -6,6 +7,8 @@ export function publicationAdmissionProblems(before,after) {
  const prior=before.event_cards||[],oldIds=new Set(prior.map(row=>row.funding_insight_id)),problems=[];
  for(const card of after.event_cards||[]) {
   if(oldIds.has(card.funding_insight_id))continue;
+  for(const code of classificationAudienceProblems({product_form_id:card.financing_tags?.product_form?.id,customer_ids:(card.financing_tags?.customers||[]).map(row=>row.id)}))
+   problems.push({code,added_card_id:card.funding_insight_id,event_id:card.triggered_by_event_id});
   const scope=card.market_scope||{},basis=scope.china_market_basis||[];
   if(scope.market_region==='CN'&&!basis.some(row=>/^(?:actor_origin$|china_entity_alias:|funding_company_evidence:|reviewed_company_market:|confirmed_company_market:)/u.test(row)))
    problems.push({code:'unbound_china_funding_market',added_card_id:card.funding_insight_id,event_id:card.triggered_by_event_id});

@@ -51,3 +51,17 @@ test('classification cannot use stale legacy labels or invented evidence and par
   assert.equal(displayClassification(good).sector.name,'AI 开发与数据');
   assert.notEqual(classificationInput({...card,company:{...card.company,evidence_refs:[{source_id:'S1',quote:'Changed company evidence'}]}}).input_hash,input.input_hash);
 });
+
+test('new model responses cannot label business-only industrial wearables as consumer devices',()=>{
+ const input=classificationInput({triggered_by_event_id:'EV-industrial',company:{name:'Industrial BCI',evidence_refs:[
+  {source_id:'S-industrial',quote:'安全帽中的脑机接口装置为矿山、电力、石化等高危行业企业监测作业人员状态。'}]}});
+ const row={id:input.id,scope:'included',sector_id:'industry',subsector_id:'manufacturing',product_form_id:'consumer-device',customer_ids:['business'],evidence_indices:[0],rationale:'工业安全脑机装置'};
+ assert.ok(classificationProblems(row,input,{validateAudience:true}).includes('consumer_device_business_only'));
+ // Existing accepted decisions are not silently reclassified by the response-only check.
+ assert.deepEqual(classificationProblems(row,input),[]);
+ assert.deepEqual(classificationProblems({...row,product_form_id:''},input,{validateAudience:true}),[]);
+ assert.deepEqual(classificationProblems({...row,product_form_id:'enterprise-software'},input,{validateAudience:true}),[]);
+ assert.deepEqual(classificationProblems({...row,customer_ids:['consumer']},input,{validateAudience:true}),[]);
+ assert.deepEqual(classificationProblems({...row,customer_ids:['business','consumer']},input,{validateAudience:true}),[]);
+ assert.ok(classificationProblems({...row,customer_ids:{customer:'business'}},input,{validateAudience:true}).includes('invalid_customer'));
+});
