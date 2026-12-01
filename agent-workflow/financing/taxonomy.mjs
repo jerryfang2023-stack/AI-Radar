@@ -8,7 +8,7 @@ export function classificationInput(card) {
   return {...input,input_hash:digest([taxonomy,input])};
 }
 export function classificationAudienceProblems(row) {
- return row?.product_form_id==='consumer-device' && row.customer_ids?.includes('business')
+ return row?.product_form_id==='consumer-device' && Array.isArray(row.customer_ids) && row.customer_ids.includes('business')
   && !row.customer_ids.includes('consumer') ? ['consumer_device_business_only'] : [];
 }
 export function classificationProblems(row,input,{validateAudience=false}={}) {

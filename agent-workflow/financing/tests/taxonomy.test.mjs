@@ -63,4 +63,5 @@ test('new model responses cannot label business-only industrial wearables as con
  assert.deepEqual(classificationProblems({...row,product_form_id:'enterprise-software'},input,{validateAudience:true}),[]);
  assert.deepEqual(classificationProblems({...row,customer_ids:['consumer']},input,{validateAudience:true}),[]);
  assert.deepEqual(classificationProblems({...row,customer_ids:['business','consumer']},input,{validateAudience:true}),[]);
+ assert.ok(classificationProblems({...row,customer_ids:{customer:'business'}},input,{validateAudience:true}).includes('invalid_customer'));
 });
