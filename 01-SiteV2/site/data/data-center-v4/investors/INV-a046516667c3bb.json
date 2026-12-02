@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-02",
-    "currentDate": "2026-12-02",
-    "eventCount": 4593,
+    "latestDataDate": "2026-12-03",
+    "currentDate": "2026-12-03",
+    "eventCount": 4607,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,21 +61,21 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 31,
+    "current_round_count": 32,
     "historical_or_ambiguous_count": 4,
-    "portfolio_company_count": 29,
+    "portfolio_company_count": 30,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2024-03-12",
-    "latest_disclosed_at": "2026-11-23",
+    "latest_disclosed_at": "2026-11-30",
     "role_counts": {
       "co_lead": 2,
       "historical_or_ambiguous": 4,
       "lead": 16,
-      "participant": 13
+      "participant": 14
     },
     "round_codes": [
       "multi_round",
@@ -211,6 +211,11 @@
         "name": "Pramaana Labs"
       },
       {
+        "entity_id": "EN-44705205d8621d45",
+        "canonical_entity_id": "",
+        "name": "Ripik.ai"
+      },
+      {
         "entity_id": "EN-18a96fb4e49cd0e1",
         "canonical_entity_id": "",
         "name": "Sabi"
@@ -237,6 +242,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-ecb9b0de4453d894",
+        "funding_insight_id": "FI-cc9b0cf39eeb8ddb",
+        "event_ids": [
+          "EV-21a2262e03b4de2d"
+        ],
+        "company_entity_id": "EN-44705205d8621d45",
+        "company_canonical_entity_id": "",
+        "company_name": "Ripik.ai",
+        "round": "B轮",
+        "round_code": "series_b",
+        "round_original": "B轮",
+        "amount_original": "$14 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 14000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1400 万美元"
+        },
+        "announced_at": "2026-11-30",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-2767bce721488b97",
+            "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+            "source_title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
+            "source_content_hash": "2bdb5c9b22528dbb09df32b3d8d3d7d7e002bd3c9dd8cdd44b62889d48150042",
+            "quote": "Industrial AI startup Ripik.ai has raised $14 million in its Series B funding round led by Gaja Capital, with participation from existing investors Accel and Force Ventures.",
+            "quote_hash": "322ced51f103dccf5741da242c0ee698acd42c4e4ff960ead5669d7fe8c21708"
+          }
+        ]
+      },
       {
         "activity_id": "IA-82b85943649b8df2",
         "funding_insight_id": "FI-998965868b46a9e3",
@@ -1621,6 +1666,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-2767bce721488b97",
+        "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+        "source_title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
+        "source_content_hash": "2bdb5c9b22528dbb09df32b3d8d3d7d7e002bd3c9dd8cdd44b62889d48150042",
+        "quote": "Industrial AI startup Ripik.ai has raised $14 million in its Series B funding round led by Gaja Capital, with participation from existing investors Accel and Force Ventures.",
+        "quote_hash": "322ced51f103dccf5741da242c0ee698acd42c4e4ff960ead5669d7fe8c21708"
+      },
+      {
         "source_id": "FISRC-82180269ecea6321",
         "source_url": "https://www.accel.com/news/our-investment-in-marlowe-the-multi-silicon-ai-factory",
         "source_title": "我们对Marlowe的投资：多芯片AI工厂",
@@ -1943,16 +1996,16 @@
           "source_id": "accel_europe"
         },
         {
+          "description": "融资来源记录：Ripik.ai · B轮 · 2026-11-30 · 本轮参投 · $14 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-2767bce721488b97"
+        },
+        {
           "description": "融资来源记录：Marlowe · 种子轮 · 2026-11-23 · 本轮领投 · $277M。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-82180269ecea6321"
         },
         {
           "description": "融资来源记录：Humyn Labs · A轮 · 2026-11-18 · 本轮股权领投 · $47 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-7910f56b348bc37f"
-        },
-        {
-          "description": "融资来源记录：Dreamteam · 多轮融资 · 2026-11-16 · 本轮领投 · $53 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-67067103992ebfe0"
         }
       ],
       "contacts": [
@@ -2025,6 +2078,14 @@
           "quote_hash": "596b1ee652763f3ce41bb638fabd7df2a7d7c189a53631ad6dd499bf0d48e2bc"
         },
         {
+          "source_id": "FISRC-2767bce721488b97",
+          "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+          "source_title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
+          "source_content_hash": "2bdb5c9b22528dbb09df32b3d8d3d7d7e002bd3c9dd8cdd44b62889d48150042",
+          "quote": "Industrial AI startup Ripik.ai has raised $14 million in its Series B funding round led by Gaja Capital, with participation from existing investors Accel and Force Ventures.",
+          "quote_hash": "322ced51f103dccf5741da242c0ee698acd42c4e4ff960ead5669d7fe8c21708"
+        },
+        {
           "source_id": "FISRC-82180269ecea6321",
           "source_url": "https://www.accel.com/news/our-investment-in-marlowe-the-multi-silicon-ai-factory",
           "source_title": "我们对Marlowe的投资：多芯片AI工厂",
@@ -2039,14 +2100,6 @@
           "source_content_hash": "a19d0a3921c300396d657136f9a9e5eafdf5c6cf83b5eea2bf3eb6f76515c1ef",
           "quote": "The funding comprises $26 million in equity led by Accel, with participation from Prosus Ventures, BeeGlobal, Bajaj Finance’s Finserv Intelligence and Bajaj Alts AI Opportunities Fund, Dallas Venture Capital, Lighthouse Canton, and Jump Trading.",
           "quote_hash": "31084b03eba3b4e14dc3675656b585f03b5a5a8c8dce3ecd6143bbc2a79bba94"
-        },
-        {
-          "source_id": "FISRC-67067103992ebfe0",
-          "source_url": "https://techcrunch.com/2026/11/16/freshworks-alums-raise-53m-to-take-on-salesforce-hubspot-with-ai-native-crm/",
-          "source_title": "Freshworks校友筹集5300万美元，以AI原生CRM挑战Salesforce和HubSpot",
-          "source_content_hash": "d28adbe2957be9222baa64bfec86d74c3d67baaf04baaeab71773c49ae877d89",
-          "quote": "The funding comprises seed and Series A rounds, led by Together Fund and Accel respectively, with participation from Premji Invest.",
-          "quote_hash": "c81fc8a90f6bf710a40892523ff7682e4c7a23001cc84c0395b5f31397c99946"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -2057,7 +2110,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[32].role": {
+        "activities[33].role": {
           "text": "Series C 参投",
           "source_hash": "40d04e04356cbd3cf6d4e583f8da1f4327d1e6750db0b1f0d3397000376f8f4d",
           "provider": "deepseek",

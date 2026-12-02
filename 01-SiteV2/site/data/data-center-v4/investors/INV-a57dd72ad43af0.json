@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-02",
-    "currentDate": "2026-12-02",
-    "eventCount": 4593,
+    "latestDataDate": "2026-12-03",
+    "currentDate": "2026-12-03",
+    "eventCount": 4607,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -62,7 +62,7 @@
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
     "current_round_count": 1,
-    "historical_or_ambiguous_count": 1,
+    "historical_or_ambiguous_count": 2,
     "portfolio_company_count": 1,
     "market_regions": [
       "GLOBAL"
@@ -72,7 +72,7 @@
     "first_disclosed_at": "2025-07-30",
     "latest_disclosed_at": "2025-07-30",
     "role_counts": {
-      "historical_or_ambiguous": 1,
+      "historical_or_ambiguous": 2,
       "lead": 1
     },
     "round_codes": [
@@ -157,6 +157,38 @@
             "quote_hash": "70c72bf7f784800b19bb4d3f76d69f788b2e74c725cb710f5fb2488b41585256"
           }
         ]
+      },
+      {
+        "activity_id": "IA-bd961612dc2947ac",
+        "funding_insight_id": "FI-cc9b0cf39eeb8ddb",
+        "event_ids": [
+          "EV-21a2262e03b4de2d"
+        ],
+        "company_entity_id": "EN-44705205d8621d45",
+        "company_canonical_entity_id": "",
+        "company_name": "Ripik.ai",
+        "round": "历史轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "",
+        "amount_original": "",
+        "amount_normalized": null,
+        "announced_at": "",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "unknown",
+        "scope": "historical_or_ambiguous",
+        "role": "pre-Series A 轮投资方",
+        "role_code": "historical_or_ambiguous",
+        "evidence": [
+          {
+            "source_id": "FISRC-2767bce721488b97",
+            "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+            "source_title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
+            "source_content_hash": "2bdb5c9b22528dbb09df32b3d8d3d7d7e002bd3c9dd8cdd44b62889d48150042",
+            "quote": "The round also saw participation from Titan Capital, Force Ventures and several angel investors.",
+            "quote_hash": "fd8cd391d3b8fbaaefcedd675ce40e8176b6a52b019015555f254a5452fca303"
+          }
+        ]
       }
     ],
     "evidence": [
@@ -175,6 +207,14 @@
         "source_content_hash": "7821aafe08e9c8d7",
         "quote": "Before this round, the company had pulled in roughly $600,000 from Titan Capital and angel investors at the seed stage.",
         "quote_hash": "70c72bf7f784800b19bb4d3f76d69f788b2e74c725cb710f5fb2488b41585256"
+      },
+      {
+        "source_id": "FISRC-2767bce721488b97",
+        "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+        "source_title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
+        "source_content_hash": "2bdb5c9b22528dbb09df32b3d8d3d7d7e002bd3c9dd8cdd44b62889d48150042",
+        "quote": "The round also saw participation from Titan Capital, Force Ventures and several angel investors.",
+        "quote_hash": "fd8cd391d3b8fbaaefcedd675ce40e8176b6a52b019015555f254a5452fca303"
       }
     ],
     "public_profile": {
@@ -247,6 +287,10 @@
         {
           "description": "融资来源记录：ContraVault AI · 种子轮 · 种子轮领投。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-78278ca61a2d245e"
+        },
+        {
+          "description": "融资来源记录：Ripik.ai · 历史轮次未披露 · pre-Series A 轮投资方。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-2767bce721488b97"
         }
       ],
       "contacts": [
@@ -413,12 +457,28 @@
           "source_content_hash": "7821aafe08e9c8d7",
           "quote": "Before this round, the company had pulled in roughly $600,000 from Titan Capital and angel investors at the seed stage.",
           "quote_hash": "70c72bf7f784800b19bb4d3f76d69f788b2e74c725cb710f5fb2488b41585256"
+        },
+        {
+          "source_id": "FISRC-2767bce721488b97",
+          "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+          "source_title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
+          "source_content_hash": "2bdb5c9b22528dbb09df32b3d8d3d7d7e002bd3c9dd8cdd44b62889d48150042",
+          "quote": "The round also saw participation from Titan Capital, Force Ventures and several angel investors.",
+          "quote_hash": "fd8cd391d3b8fbaaefcedd675ce40e8176b6a52b019015555f254a5452fca303"
         }
       ],
       "last_verified_at": "2026-09-26"
     },
     "translations": {
       "zh-CN": {
+        "activities[2].role": {
+          "text": "pre-Series A 轮投资方",
+          "source_hash": "88804f9b0e96ce03f0c5bf6d0f17bb2b0fd826408c48dcf50f0d63fc59f05606",
+          "provider": "deepseek",
+          "model": "deepseek-flash",
+          "translated_at": "2026-12-02T22:14:55.088Z",
+          "status": "translated"
+        },
         "public_profile.facts[3].label": {
           "text": "Kunal Bahl 履历",
           "source_hash": "8e1d4160a3c359e7a9075c6f0be74f8af955a9f371c02ea10c82536fe19e18a1",

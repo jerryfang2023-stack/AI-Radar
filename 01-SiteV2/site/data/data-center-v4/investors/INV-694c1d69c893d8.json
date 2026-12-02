@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-02",
-    "currentDate": "2026-12-02",
-    "eventCount": 4593,
+    "latestDataDate": "2026-12-03",
+    "currentDate": "2026-12-03",
+    "eventCount": 4607,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,23 +61,24 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 16,
+    "current_round_count": 17,
     "historical_or_ambiguous_count": 3,
-    "portfolio_company_count": 14,
+    "portfolio_company_count": 15,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2019-03",
-    "latest_disclosed_at": "2026-10-21",
+    "latest_disclosed_at": "2026-12-02",
     "role_counts": {
       "co_lead": 4,
       "historical_or_ambiguous": 3,
-      "lead": 4,
+      "lead": 5,
       "participant": 8
     },
     "round_codes": [
+      "multi_round",
       "seed",
       "series_a",
       "series_b",
@@ -137,6 +138,11 @@
         "name": "Opply"
       },
       {
+        "entity_id": "EN-1ec63275753fb19a",
+        "canonical_entity_id": "",
+        "name": "Ora"
+      },
+      {
         "entity_id": "EN-ef292e56955a1c10",
         "canonical_entity_id": "",
         "name": "PointFive Inc."
@@ -158,6 +164,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-38e51687d97c792c",
+        "funding_insight_id": "FI-27cc6d684c797e02",
+        "event_ids": [
+          "EV-1221f6cad26653e4"
+        ],
+        "company_entity_id": "EN-1ec63275753fb19a",
+        "company_canonical_entity_id": "",
+        "company_name": "Ora",
+        "round": "多轮融资",
+        "round_code": "multi_round",
+        "round_original": "多轮融资",
+        "amount_original": "$75M",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 75000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "7500 万美元"
+        },
+        "announced_at": "2026-12-02",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-a161ba2847e66989",
+            "source_url": "https://www.indexventures.com/perspectives/building-the-infrastructure-for-the-agentic-web-our-investment-in-ora/",
+            "source_title": "构建智能体网络的基础设施：我们对 Ora 的投资",
+            "source_content_hash": "8dab2dcc77e8d58fa9abfc0714265b156ba20f9ab031085de3c131c50d3c89a5",
+            "quote": "a seed round led by Index Ventures and Sequoia",
+            "quote_hash": "12570aa1a13fb5297237629076e90cd310c9f6c9aea6a59293f745137f4ac6e7"
+          }
+        ]
+      },
       {
         "activity_id": "IA-7ff87c6db3fc933b",
         "funding_insight_id": "FI-f6024633a1bff4e3",
@@ -903,6 +949,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-a161ba2847e66989",
+        "source_url": "https://www.indexventures.com/perspectives/building-the-infrastructure-for-the-agentic-web-our-investment-in-ora/",
+        "source_title": "构建智能体网络的基础设施：我们对 Ora 的投资",
+        "source_content_hash": "8dab2dcc77e8d58fa9abfc0714265b156ba20f9ab031085de3c131c50d3c89a5",
+        "quote": "a seed round led by Index Ventures and Sequoia",
+        "quote_hash": "12570aa1a13fb5297237629076e90cd310c9f6c9aea6a59293f745137f4ac6e7"
+      },
+      {
         "source_id": "FISRC-d40817bd8696706a",
         "source_url": "https://techcrunch.com/2026/10/21/year-old-ai-lab-flapping-airplanes-raises-1b-at-a-6b-valuation/",
         "source_title": "Year-old AI lab Flapping Airplanes raises $1B at a $6B valuation",
@@ -1105,16 +1159,16 @@
           "source_id": "index_companies"
         },
         {
+          "description": "融资来源记录：Ora · 多轮融资 · 2026-12-02 · 本轮领投 · $75M。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-a161ba2847e66989"
+        },
+        {
           "description": "融资来源记录：Flapping Airplanes · A轮 · 2026-10-21 · 本轮联合领投 · $1B。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-d40817bd8696706a"
         },
         {
           "description": "融资来源记录：Opply · 轮次未披露 · 2026-10-21 · 本轮参投 · $7.5 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-2ca21eb263dc4078"
-        },
-        {
-          "description": "融资来源记录：Hone · 种子轮 · 2026-10-08 · 本轮领投 · $60 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-8c0d1c03dad4f31e"
         }
       ],
       "contacts": [
@@ -1187,6 +1241,14 @@
           "quote_hash": "bc6cf3a73c5e4cb585af2fb2c8eff4b8e5d50acc30b9b2ab934de8377b9689cc"
         },
         {
+          "source_id": "FISRC-a161ba2847e66989",
+          "source_url": "https://www.indexventures.com/perspectives/building-the-infrastructure-for-the-agentic-web-our-investment-in-ora/",
+          "source_title": "构建智能体网络的基础设施：我们对 Ora 的投资",
+          "source_content_hash": "8dab2dcc77e8d58fa9abfc0714265b156ba20f9ab031085de3c131c50d3c89a5",
+          "quote": "a seed round led by Index Ventures and Sequoia",
+          "quote_hash": "12570aa1a13fb5297237629076e90cd310c9f6c9aea6a59293f745137f4ac6e7"
+        },
+        {
           "source_id": "FISRC-d40817bd8696706a",
           "source_url": "https://techcrunch.com/2026/10/21/year-old-ai-lab-flapping-airplanes-raises-1b-at-a-6b-valuation/",
           "source_title": "Year-old AI lab Flapping Airplanes raises $1B at a $6B valuation",
@@ -1201,14 +1263,6 @@
           "source_content_hash": "1042c65e64d982798af4c5a549d07a4fc11da7ed18278045a4a2eab91c3a67f9",
           "quote": "has raised $7.5 million in a funding round led by Chalfen Ventures, with participation from Index Ventures, Anthemis, Entrepreneurs First, In This Together and Ventures Together",
           "quote_hash": "c3a01fae6fa83d7f992e1ba0dd47f8dcf4b8b3a4fd8e36e46fb5117bf0363e06"
-        },
-        {
-          "source_id": "FISRC-8c0d1c03dad4f31e",
-          "source_url": "https://m.economictimes.com/tech/artificial-intelligence/former-openai-cognition-staffers-want-ai-agents-running-businesses/amp_articleshow/134794471.cms",
-          "source_title": "前OpenAI、Cognition员工希望AI智能体运营企业",
-          "source_content_hash": "a9357446332666762ff606b668b8241d81676f13bdfe55719ba3f413c3f3f0bb",
-          "quote": "Benchmark and Index Ventures led the financing",
-          "quote_hash": "e18707e5b2b7067aced012102e016be904e4a344e13751575f5ab06cb45b01cb"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -1219,7 +1273,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[17].role": {
+        "activities[18].role": {
           "text": "Series B 联合领投",
           "source_hash": "df85403fc7ccc1dfc164ef363e563fceb9055deb495ed979d8fbb70df3719147",
           "provider": "deepseek",
