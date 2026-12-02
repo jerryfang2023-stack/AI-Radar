@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-01",
-    "currentDate": "2026-12-01",
-    "eventCount": 4579,
+    "latestDataDate": "2026-12-02",
+    "currentDate": "2026-12-02",
+    "eventCount": 4593,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,22 +61,71 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 0,
+    "current_round_count": 1,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 0,
+    "portfolio_company_count": 1,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
-    "first_disclosed_at": "",
-    "latest_disclosed_at": "",
+    "first_disclosed_at": "2026-12-01",
+    "latest_disclosed_at": "2026-12-01",
     "role_counts": {
-      "historical_or_ambiguous": 1
+      "historical_or_ambiguous": 1,
+      "participant": 1
     },
-    "round_codes": [],
-    "portfolio_companies": [],
+    "round_codes": [
+      "seed"
+    ],
+    "portfolio_companies": [
+      {
+        "entity_id": "EN-b383f47d3955e3cd",
+        "canonical_entity_id": "",
+        "name": "Soket AI"
+      }
+    ],
     "activities": [
+      {
+        "activity_id": "IA-fafcaf6f0c6e6e66",
+        "funding_insight_id": "FI-0714cdb68342376f",
+        "event_ids": [
+          "EV-b52b7705dc07d839"
+        ],
+        "company_entity_id": "EN-b383f47d3955e3cd",
+        "company_canonical_entity_id": "",
+        "company_name": "Soket AI",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$27 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 27000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "2700 万美元"
+        },
+        "announced_at": "2026-12-01",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-13feb7d0d786a33e",
+            "source_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+            "source_title": "印度领投Soket 2700万美元融资轮，此前风投对其AI模型雄心犹豫不决",
+            "source_content_hash": "7042c5777e6ba00d287539344b8197d83ef0b4770ae7f4e13e041fcd79d6514f",
+            "quote": "$6 million in private investment from Bajaj Finserv, Pennant Technologies, and Finvolve",
+            "quote_hash": "2f2fcc390b4cfa05bc1de457194af93c091d78c8f266d16040951c9cf1d95453"
+          }
+        ]
+      },
       {
         "activity_id": "IA-58d853849391ce4f",
         "funding_insight_id": "FI-1c8ea9f2981fceee",
@@ -112,6 +161,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-13feb7d0d786a33e",
+        "source_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+        "source_title": "印度领投Soket 2700万美元融资轮，此前风投对其AI模型雄心犹豫不决",
+        "source_content_hash": "7042c5777e6ba00d287539344b8197d83ef0b4770ae7f4e13e041fcd79d6514f",
+        "quote": "$6 million in private investment from Bajaj Finserv, Pennant Technologies, and Finvolve",
+        "quote_hash": "2f2fcc390b4cfa05bc1de457194af93c091d78c8f266d16040951c9cf1d95453"
+      },
+      {
         "source_id": "FISRC-7386ce9d5540e0e9",
         "source_url": "https://www.digitalhealthnews.com/medtech-startup-sunfox-technologies-raises-7-mn-in-series-a-round-to-expand-its-footprint",
         "source_title": "医疗科技初创公司Sunfox Technologies在A轮融资中筹集700万美元，以扩大其业务版图",
@@ -122,7 +179,7 @@
     ],
     "translations": {
       "zh-CN": {
-        "activities[0].role": {
+        "activities[1].role": {
           "text": "pre-Series A轮参投（通过IA Growth Opportunities Fund I和Brew Opportunities Fund）",
           "source_hash": "6a819cb0ac00bb9fbbd7a1c3467d24995e1081744e6924536ce013b7e7d16d32",
           "provider": "deepseek",
@@ -137,10 +194,14 @@
       "identity_status": "verified",
       "coverage_status": "activity_only",
       "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
-      "summary": "Finvolve 当前按“投资组织”收录。最新融资披露记录日期为 来源未披露日期；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+      "summary": "Finvolve 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-01；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
       "facts": [],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：Soket AI · 种子轮 · 2026-12-01 · 本轮参投 · $27 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-13feb7d0d786a33e"
+        },
         {
           "description": "融资来源记录：Sunfox Technologies · 历史轮次未披露 · pre-Series A轮参投（通过IA Growth Opportunities Fund I和Brew Opportunities Fund）。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-7386ce9d5540e0e9"
@@ -148,6 +209,14 @@
       ],
       "contacts": [],
       "sources": [
+        {
+          "source_id": "FISRC-13feb7d0d786a33e",
+          "source_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+          "source_title": "印度领投Soket 2700万美元融资轮，此前风投对其AI模型雄心犹豫不决",
+          "source_content_hash": "7042c5777e6ba00d287539344b8197d83ef0b4770ae7f4e13e041fcd79d6514f",
+          "quote": "$6 million in private investment from Bajaj Finserv, Pennant Technologies, and Finvolve",
+          "quote_hash": "2f2fcc390b4cfa05bc1de457194af93c091d78c8f266d16040951c9cf1d95453"
+        },
         {
           "source_id": "FISRC-7386ce9d5540e0e9",
           "source_url": "https://www.digitalhealthnews.com/medtech-startup-sunfox-technologies-raises-7-mn-in-series-a-round-to-expand-its-footprint",

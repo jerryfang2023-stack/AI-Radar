@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-01",
-    "currentDate": "2026-12-01",
-    "eventCount": 4579,
+    "latestDataDate": "2026-12-02",
+    "currentDate": "2026-12-02",
+    "eventCount": 4593,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -54,8 +54,757 @@
   },
   "events": [
     {
+      "id": "EV-20dc21c108c4c660",
+      "dataDate": "2026-12-02",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "Newtwen 获 €7.5M 融资，扩展其面向嵌入式物理 AI 的 Twin Fabrica 平台",
+      "originalTitle": "Newtwen secures €7.5M to expand its Twin Fabrica platform for embedded physical AI",
+      "subject": "Newtwen",
+      "action": "secures",
+      "object": "€7.5M to expand its Twin Fabrica platform for embedded physical AI",
+      "metrics": [
+        "€7.5 million",
+        "€7 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-2dd6e927a7d67cee"
+      ],
+      "entityNames": [
+        "Newtwen"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-1f3a1a093ca97014",
+          "subject": "Newtwen",
+          "object": "€7.5M to expand its Twin Fabrica platform for embedded physical AI",
+          "quote": "Italian technology company Newtwen has raised €7.5 million in an"
+        },
+        {
+          "id": "CL-59b22e136376b03d",
+          "subject": "Newtwen",
+          "object": "€7.5M to expand its Twin Fabrica platform for embedded physical AI",
+          "quote": "Newtwen previously raised €7 million in seed funding in 2023."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-eb97628c1de37c2b",
+          "publisher": "tech.eu",
+          "url": "https://tech.eu/2026/12/01/newtwen-secures-eur75m-to-expand-its-twin-fabrica-platform-for-embedded-physical-ai/"
+        }
+      ],
+      "sourceUrl": "https://tech.eu/2026/12/01/newtwen-secures-eur75m-to-expand-its-twin-fabrica-platform-for-embedded-physical-ai/",
+      "publisher": "tech.eu",
+      "sourceExcerpt": "Italian technology company Newtwen has raised €7.5 million in an"
+    },
+    {
+      "id": "EV-43717dea3c80f75e",
+      "dataDate": "2026-12-02",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "HALI BUTTONS完成近千万美元天使轮融资，打造 Physical AI 时代双栖智能体生态",
+      "originalTitle": "",
+      "subject": "HALI BUTTONS",
+      "action": "完成近千万美元天使轮融资",
+      "object": "，打造 Physical AI 时代双栖智能体生态",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-22bce14df231ec70"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-22bce14df231ec70"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-22bce14df231ec70"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-22bce14df231ec70"
+      ],
+      "entityNames": [
+        "HALI BUTTONS"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-eac87d8cb79d2b47",
+          "subject": "HALI BUTTONS",
+          "object": "，打造 Physical AI 时代双栖智能体生态",
+          "quote": "投资界（ID：pedaily2012）12月1日消息，近日，Physical AI 科技企业 HALI BUTTONS 完成近千万美元天使轮融资，由源一资本、真知创投、MULAN VENTURES 领投。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-abc02eebe5058713",
+          "publisher": "news.pedaily.cn",
+          "url": "https://news.pedaily.cn/202612/572632.shtml"
+        }
+      ],
+      "sourceUrl": "https://news.pedaily.cn/202612/572632.shtml",
+      "publisher": "news.pedaily.cn",
+      "sourceExcerpt": "投资界（ID：pedaily2012）12月1日消息，近日，Physical AI 科技企业 HALI BUTTONS 完成近千万美元天使轮融资，由源一资本、真知创投、MULAN VENTURES 领投。"
+    },
+    {
+      "id": "EV-4868603ba0199061",
+      "dataDate": "2026-12-02",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "acquisition",
+      "eventTypeLabel": "并购",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "AI 聚合初创公司 Aries Global 从 General Catalyst 获得 5 亿美元非稀释性融资",
+      "originalTitle": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+      "subject": "Aries Global",
+      "action": "acquisition",
+      "object": "more than 10 businesses, including IS Decisions",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-9b89efcd4708217c"
+      ],
+      "entityNames": [
+        "Aries Global"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-f9182cfd14771d38",
+          "subject": "Aries Global",
+          "object": "more than 10 businesses, including IS Decisions",
+          "quote": "To date, the startup has acquired more than 10 businesses, including IS Decisions, a 26-year-old French security and access management software company."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-38464aa2f0a2c9b5",
+          "publisher": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+        }
+      ],
+      "sourceUrl": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "publisher": "techcrunch.com",
+      "sourceExcerpt": "To date, the startup has acquired more than 10 businesses, including IS Decisions, a 26-year-old French security and access management software company."
+    },
+    {
+      "id": "EV-6e3c480c0576a90e",
+      "dataDate": "2026-12-02",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "Veridox 融资 650 万美元，以扩展 AI 驱动的欺诈预防并拓展加拿大和欧洲市场",
+      "originalTitle": "Veridox raises $6.5M to scale AI-powered fraud prevention and expand across Canada and Europe",
+      "subject": "Veridox",
+      "action": "raises",
+      "object": "$6.5M to scale AI-powered fraud prevention and expand across Canada and Europe",
+      "metrics": [
+        "$6.5 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-8c2a773dcc1be05b"
+      ],
+      "entityNames": [
+        "Veridox"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-c2fd61a4181e0e13",
+          "subject": "Veridox",
+          "object": "$6.5M to scale AI-powered fraud prevention and expand across Canada and Europe",
+          "quote": "AI fraud detection platform Veridox has raised $6.5 million in a seed funding"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-d8db12a12a21c278",
+          "publisher": "tech.eu",
+          "url": "https://tech.eu/2026/12/01/veridox-raises-65m-to-scale-ai-powered-fraud-prevention-and-expand-across-canada-and-europe/"
+        }
+      ],
+      "sourceUrl": "https://tech.eu/2026/12/01/veridox-raises-65m-to-scale-ai-powered-fraud-prevention-and-expand-across-canada-and-europe/",
+      "publisher": "tech.eu",
+      "sourceExcerpt": "AI fraud detection platform Veridox has raised $6.5 million in a seed funding"
+    },
+    {
+      "id": "EV-8a739805e61f17ee",
+      "dataDate": "2026-12-02",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "planned",
+      "statusLabel": "计划中",
+      "publicationStatus": "partial",
+      "title": "OceanBase 首轮融资将完成，CEO 杨冰发全员信剑指全球化 AI Data Infra 公司",
+      "originalTitle": "",
+      "subject": "OceanBase 首轮",
+      "action": "融资",
+      "object": "将完成，CEO 杨冰发全员信剑指全球化 AI Data Infra 公司",
+      "metrics": [
+        "40 亿"
+      ],
+      "locations": [
+        "中国"
+      ],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-dc892061ab002c4d"
+      ],
+      "entityNames": [
+        "OceanBase 首轮"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-82aeda856c9c8e8f",
+          "subject": "OceanBase 首轮",
+          "object": "将完成，CEO 杨冰发全员信剑指全球化 AI Data Infra 公司",
+          "quote": "IT之家 12 月 1 日消息，据新浪科技今天报道，OceanBase 首轮融资规模预计超过 40 亿元，有望创下中国数据库行业单轮融资纪录。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-967d9e92f0eeff62",
+          "publisher": "www.ithome.com",
+          "url": "https://www.ithome.com/1/035/320.htm"
+        }
+      ],
+      "sourceUrl": "https://www.ithome.com/1/035/320.htm",
+      "publisher": "www.ithome.com",
+      "sourceExcerpt": "IT之家 12 月 1 日消息，据新浪科技今天报道，OceanBase 首轮融资规模预计超过 40 亿元，有望创下中国数据库行业单轮融资纪录。"
+    },
+    {
+      "id": "EV-9b814b870a214d12",
+      "dataDate": "2026-12-02",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "rumored",
+      "statusLabel": "rumored",
+      "publicationStatus": "disputed",
+      "title": "OpenAI 难以完成 200 亿美元融资，投资者对其估值和 135 亿美元亏损望而却步",
+      "originalTitle": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+      "subject": "OpenAI struggles to",
+      "action": "close",
+      "object": "$20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+      "metrics": [
+        "$20 billion",
+        "$13.5 billion",
+        "$30 billion",
+        "$1.4 trillion",
+        "$11 billion"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-d068257be69522a6",
+        "EN-cb539c8469246061",
+        "EN-7d3194f79e645c42"
+      ],
+      "entityNames": [
+        "OpenAI struggles to",
+        "OpenAI struggles",
+        "OpenAI"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-99f360671914ee7a",
+          "subject": "OpenAI struggles to",
+          "object": "$20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+          "quote": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss"
+        },
+        {
+          "id": "CL-a37a6d8f694103ac",
+          "subject": "OpenAI struggles to",
+          "object": "$20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+          "quote": "OpenAI is reportedly struggling to close a planned $20 billion funding round, even though it has already scaled back its original target."
+        },
+        {
+          "id": "CL-2778d5470da45b3e",
+          "subject": "OpenAI struggles to",
+          "object": "$20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+          "quote": "OpenAI originally aimed to raise $30 billion at a valuation of at least $1.4 trillion, but weak demand forced it to lower the target."
+        },
+        {
+          "id": "CL-4a0b51cb897ce6b3",
+          "subject": "OpenAI struggles to",
+          "object": "$20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+          "quote": "OpenAI raises just $11 billion of its $30 billion target as big investors lose their AI appetite"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-ad6c41f31ec544f9",
+          "publisher": "the-decoder.com",
+          "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
+        }
+      ],
+      "sourceUrl": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
+      "publisher": "the-decoder.com",
+      "sourceExcerpt": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss"
+    },
+    {
+      "id": "EV-b52b7705dc07d839",
+      "dataDate": "2026-12-02",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "印度领投Soket 2700万美元融资轮，此前风投对其AI模型雄心犹豫不决",
+      "originalTitle": "India leads Soket&#8217;s $27M round after VCs balked at its AI model ambitions",
+      "subject": "Soket AI",
+      "action": "funding",
+      "object": "$27 million seed financing round led by the Indian government",
+      "metrics": [
+        "$27 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-b383f47d3955e3cd"
+      ],
+      "entityNames": [
+        "Soket AI"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-b3ab7c78b7ec0c1f",
+          "subject": "Soket AI",
+          "object": "$27 million seed financing round led by the Indian government",
+          "quote": "the Indian government has led a $27 million seed financing round for Bengaluru-based Soket AI"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-53ee5ca82e3e52dd",
+          "publisher": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+        }
+      ],
+      "sourceUrl": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "publisher": "techcrunch.com",
+      "sourceExcerpt": "the Indian government has led a $27 million seed financing round for Bengaluru-based Soket AI"
+    },
+    {
+      "id": "EV-f60602889b545cda",
+      "dataDate": "2026-12-02",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "FoodMarble 融资 890 万美元，利用呼气检测与 AI 解码肠道微生物组",
+      "originalTitle": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "subject": "FoodMarble",
+      "action": "raises",
+      "object": "$8.9M to use breath tests and AI to decode the gut microbiome",
+      "metrics": [
+        "$8.9 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-80b1982645f49268"
+      ],
+      "entityNames": [
+        "FoodMarble"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-82ba273d67decec2",
+          "subject": "FoodMarble",
+          "object": "$8.9M to use breath tests and AI to decode the gut microbiome",
+          "quote": "FoodMarble, a digestive health startup, announced on Tuesday it’s raised $8.9 million in Series A funding to expand its gut-sensing technology platform."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-f572657bbcee5f07",
+          "publisher": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/"
+        }
+      ],
+      "sourceUrl": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "publisher": "techcrunch.com",
+      "sourceExcerpt": "FoodMarble, a digestive health startup, announced on Tuesday it’s raised $8.9 million in Series A funding to expand its gut-sensing technology platform."
+    },
+    {
+      "id": "EV-f91e8e8947c64027",
+      "dataDate": "2026-12-02",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "面向安装人员的 AI 操作系统 Reonic 融资 €40M",
+      "originalTitle": "AI operating system for installers Reonic raises €40M",
+      "subject": "AI operating system for installers Reonic",
+      "action": "raises",
+      "object": "€40M",
+      "metrics": [
+        "€40m"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-7dc674656711503c"
+      ],
+      "entityNames": [
+        "Reonic"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-1f56ab48cff8bff3",
+          "subject": "AI operating system for installers Reonic",
+          "object": "€40M",
+          "quote": "Reonic, a Berlin-based startup that uses AI to help solar and heat pump installers prepare quotes, design systems and manage projects, says it has raised more than €40m in a Series B round."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-969e06dc619ece1c",
+          "publisher": "tech.eu",
+          "url": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/"
+        }
+      ],
+      "sourceUrl": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/",
+      "publisher": "tech.eu",
+      "sourceExcerpt": "Reonic, a Berlin-based startup that uses AI to help solar and heat pump installers prepare quotes, design systems and manage projects, says it has raised more than €40m in a Series B round."
+    },
+    {
+      "id": "EV-ff4d1caedabc0bf8",
+      "dataDate": "2026-12-02",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "迁移科技完成新一轮近2亿元融资，推动物理智能体全球落地",
+      "originalTitle": "",
+      "subject": "迁移科技",
+      "action": "完成新一轮近2亿元融资",
+      "object": "，推动物理智能体全球落地",
+      "metrics": [
+        "2亿"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-de06acee0a4dc5d0"
+      ],
+      "entityNames": [
+        "迁移科技"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-2ecaab3e0972e6ba",
+          "subject": "迁移科技",
+          "object": "，推动物理智能体全球落地",
+          "quote": "投资界（ID：pedaily2012）12月1日消息，近日，迁移科技宣布完成Pre-C轮系列融资，累计融资金额近2亿元人民币。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-506ce284e2024a6c",
+          "publisher": "news.pedaily.cn",
+          "url": "https://news.pedaily.cn/202612/572624.shtml"
+        }
+      ],
+      "sourceUrl": "https://news.pedaily.cn/202612/572624.shtml",
+      "publisher": "news.pedaily.cn",
+      "sourceExcerpt": "投资界（ID：pedaily2012）12月1日消息，近日，迁移科技宣布完成Pre-C轮系列融资，累计融资金额近2亿元人民币。"
+    },
+    {
+      "id": "EV-baaefb4d68a9f83d",
+      "dataDate": "2026-12-02",
+      "date": "2026-11-30",
+      "updatedDate": "2026-11-30",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "completed",
+      "researchDeferral": "subject_company_unresolved",
+      "title": "英集动力完成亿元级C轮融资，能源系统 Physical AI 进化并落地应用",
+      "originalTitle": "首发|英集动力完成亿元级C轮融资，能源系统 Physical AI 进化并落地应用",
+      "subject": "首发|英集动力",
+      "action": "完成亿元级C轮融资",
+      "object": "，能源系统 Physical AI 进化并落地应用",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-37d4fea5dab853ef"
+      ],
+      "entityNames": [
+        "首发|英集动力"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-fb22e960e2b74fda",
+          "subject": "首发|英集动力",
+          "object": "，能源系统 Physical AI 进化并落地应用",
+          "quote": "投资界（ID：pedaily2012）11月30日消息，英集动力宣布完成C轮亿元融资。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-1c1142a50659a090",
+          "publisher": "news.pedaily.cn",
+          "url": "https://news.pedaily.cn/202611/572606.shtml"
+        }
+      ],
+      "sourceUrl": "https://news.pedaily.cn/202611/572606.shtml",
+      "publisher": "news.pedaily.cn",
+      "sourceExcerpt": "投资界（ID：pedaily2012）11月30日消息，英集动力宣布完成C轮亿元融资。"
+    },
+    {
       "id": "EV-c6376a098bb9e926",
-      "dataDate": "2026-12-01",
+      "dataDate": "2026-12-02",
       "date": "2026-11-30",
       "updatedDate": "2026-11-30",
       "eventType": "funding",
@@ -79,7 +828,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-1eb23bf53a718ffc"
+          "CL-52ab7ee0da6ddd82"
         ]
       },
       "missingFields": [],
@@ -177,7 +926,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-1eb23bf53a718ffc",
+          "id": "CL-52ab7ee0da6ddd82",
           "subject": "华脑安全",
           "object": "近亿元天使轮",
           "quote": "投资界（ID：pedaily2012）11月30日消息，华脑安全宣布完成近亿元天使轮融资，由上海国投先导、道彤投资等机构投资，资金将主要用于销售体系建设、工业安全脑机专用大模型深度研发，以及医疗级产品的型式检验和研究性临床工作。"
@@ -196,7 +945,7 @@
     },
     {
       "id": "EV-fce607ef37ff3cf8",
-      "dataDate": "2026-12-01",
+      "dataDate": "2026-12-02",
       "date": "2026-11-30",
       "updatedDate": "2026-11-30",
       "eventType": "funding",
@@ -239,7 +988,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-931dacb7e01db0fc",
+          "id": "CL-2696aba4ac9c6266",
           "subject": "Now Vision",
           "object": "€2M in pre-seed funding for AI-powered construction site monitoring",
           "quote": "Italian construction technology startup Now Vision has raised €2 million in a pre-seed funding round led by Techshop Capital, with participation"
@@ -258,7 +1007,7 @@
     },
     {
       "id": "EV-f999053d4df423a6",
-      "dataDate": "2026-11-30",
+      "dataDate": "2026-12-02",
       "date": "2026-11-28",
       "updatedDate": "2026-11-28",
       "eventType": "funding",
@@ -374,19 +1123,19 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-4d32bc58b2bdeb20",
+          "id": "CL-e2cc86bdbfd92b82",
           "subject": "Robotics startup Embo",
           "object": "$110 million in seed funding to build world-model AI for robots",
           "quote": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots"
         },
         {
-          "id": "CL-504ccedbdebce4d6",
+          "id": "CL-3ca35f91d8c954b8",
           "subject": "Robotics startup Embo",
           "object": "$110 million in seed funding to build world-model AI for robots",
           "quote": "Robotics AI startup Embo has raised $110 million in seed funding to build AI models for smarter everyday robots."
         },
         {
-          "id": "CL-a08fbebd5eef1d88",
+          "id": "CL-464b8cc74e735b36",
           "subject": "Robotics startup Embo",
           "object": "$110 million in seed funding to build world-model AI for robots",
           "quote": "In robotics, world action models are seen as the next paradigm, where world models feed imagined future frames into a pretrained robotics AI. Stanford professor Fei-Fei Li founded World Labs in 2024 and raised $230 million for spatial intelligence, also backed by Andreessen Horowitz and Nvidia."
@@ -402,6 +1151,113 @@
       "sourceUrl": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
       "publisher": "the-decoder.com",
       "sourceExcerpt": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots"
+    },
+    {
+      "id": "EV-0ac288b0e04bbd13",
+      "dataDate": "2026-12-02",
+      "date": "2026-11-27",
+      "updatedDate": "2026-11-27",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "AI制药大额融资刷新纪录，出海商业化与验证环节有望打开增量空间",
+      "originalTitle": "",
+      "subject": "AI制药大额",
+      "action": "融资",
+      "object": "刷新纪录，出海商业化与验证环节有望打开增量空间",
+      "metrics": [],
+      "locations": [],
+      "marketScope": {
+        "market_region": "CN",
+        "china_market_match": true,
+        "china_market_basis": [
+          "event_market"
+        ],
+        "source_registry_ids": [],
+        "claim_refs": [
+          "CL-551921fa4b8126ef"
+        ]
+      },
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [
+          {
+            "dimensionId": "industry",
+            "dimensionName": "行业",
+            "id": "healthcare_life_sciences",
+            "name": "医疗与生命科学",
+            "entityIds": [
+              "EN-f9ed4ef0fa01703c"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "industry",
+          "dimensionName": "行业",
+          "id": "healthcare_life_sciences",
+          "name": "医疗与生命科学",
+          "entityIds": [
+            "EN-f9ed4ef0fa01703c"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "industry",
+          "dimensionName": "行业",
+          "id": "healthcare_life_sciences",
+          "name": "医疗与生命科学",
+          "entityIds": [
+            "EN-f9ed4ef0fa01703c"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-f9ed4ef0fa01703c"
+      ],
+      "entityNames": [
+        "AI制药大额"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-551921fa4b8126ef",
+          "subject": "AI制药大额",
+          "object": "刷新纪录，出海商业化与验证环节有望打开增量空间",
+          "quote": "AI制药大额融资刷新纪录，出海商业化与验证环节有望打开增量空间"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-b5a0d03b01eb3f64",
+          "publisher": "www.sohu.com",
+          "url": "https://www.sohu.com/a/1107334748_121157270"
+        }
+      ],
+      "sourceUrl": "https://www.sohu.com/a/1107334748_121157270",
+      "publisher": "www.sohu.com",
+      "sourceExcerpt": "AI制药大额融资刷新纪录，出海商业化与验证环节有望打开增量空间"
     },
     {
       "id": "EV-2c89595cdcd407a4",
@@ -919,7 +1775,7 @@
     },
     {
       "id": "EV-73b16181361a7991",
-      "dataDate": "2026-12-01",
+      "dataDate": "2026-12-02",
       "date": "2026-11-26",
       "updatedDate": "2026-11-26",
       "eventType": "funding",
@@ -962,19 +1818,19 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-c982af97906efbf7",
+          "id": "CL-fbb64cd2b546e275",
           "subject": "华源智因",
           "object": "超亿元天使轮",
           "quote": "投资界（ID：pedaily2012）11月26日消息，华源智因宣布完成超亿元天使轮融资。"
         },
         {
-          "id": "CL-6fc719826c2e072f",
+          "id": "CL-1d466cb582f2a4df",
           "subject": "华源智因",
           "object": "超亿元天使轮",
           "quote": "从成立之初，华源智因就致力于成为“新药研发的探照灯，患者选药的试金石”，而它的终 极形态，是一台\"人体的模拟器\"：在计算机里先完成一轮虚拟临床试验，预判药效与安全性，再决定药物如何走进真实人体。"
         },
         {
-          "id": "CL-a2a9037d201e410a",
+          "id": "CL-154e13430fceca82",
           "subject": "华源智因",
           "object": "超亿元天使轮",
           "quote": "药物研发投融资华盖资本AI虚拟细胞华源智因杜润诗"
@@ -993,7 +1849,7 @@
     },
     {
       "id": "EV-23218a138d7c5227",
-      "dataDate": "2026-12-01",
+      "dataDate": "2026-12-02",
       "date": "2026-11-25",
       "updatedDate": "2026-11-25",
       "eventType": "funding",
@@ -1036,7 +1892,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-540ef9d7203ff568",
+          "id": "CL-09ab083678f29c94",
           "subject": "长江词元",
           "object": "，聚焦AI基础设施与词元运营服务",
           "quote": "投资界（ID：pedaily2012）11月25日消息，长江词元完成超3000万元天使轮融资。"
@@ -1055,7 +1911,7 @@
     },
     {
       "id": "EV-81b0b4ba7a31be41",
-      "dataDate": "2026-12-01",
+      "dataDate": "2026-12-02",
       "date": "2026-11-25",
       "updatedDate": "2026-11-25",
       "eventType": "funding",
@@ -1099,7 +1955,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-741b150b548ba436",
+          "id": "CL-3156a7c90fda3818",
           "subject": "Every",
           "object": "$17.5 million Series A",
           "quote": "We raised a $17.5 million Series A at a $110 million post-money valuation."
@@ -1118,7 +1974,7 @@
     },
     {
       "id": "EV-e16ea24e86235bcb",
-      "dataDate": "2026-12-01",
+      "dataDate": "2026-12-02",
       "date": "2026-11-25",
       "updatedDate": "2026-11-25",
       "eventType": "funding",
@@ -1163,7 +2019,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-819ed9a80ccf0cdf",
+          "id": "CL-f0faafa179288a2c",
           "subject": "Sierra",
           "object": "$30 billion valuation round",
           "quote": "Sierra announced a round that valued it at $30 billion."
@@ -314608,7 +315464,9 @@
         {
           "name": "Baseten",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -325711,7 +326569,9 @@
         {
           "name": "GLM-5.3",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "DeepSeek"
+          ]
         }
       ],
       "claims": [
@@ -326018,7 +326878,9 @@
         {
           "name": "V4 Pro",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "DeepSeek"
+          ]
         }
       ],
       "claims": [
@@ -373438,7 +374300,9 @@
         {
           "name": "Jensen Huang",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -376384,12 +377248,16 @@
         {
           "name": "AI TOP 100",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "AI TOP 100 B850",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -376511,7 +377379,9 @@
         {
           "name": "Kumo Tabular",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -378597,7 +379467,9 @@
         {
           "name": "AI Inference",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -378701,7 +379573,9 @@
         {
           "name": "Nemotron 3 Diarization",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -380022,7 +380896,7 @@
           "name": "WorkBuddy",
           "type": "产品/服务",
           "ownerNames": [
-            "Salesforce"
+            "Alibaba"
           ]
         }
       ],
@@ -380578,7 +381452,9 @@
         {
           "name": "Nemotron 3 Diarization",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -381592,7 +382468,9 @@
         {
           "name": "QwenNote A2",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -381716,7 +382594,9 @@
         {
           "name": "Nemotron 3 Diarization",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -382020,7 +382900,9 @@
         {
           "name": "Qwen Audio 3.1",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -383613,12 +384495,16 @@
         {
           "name": "SoL-Pi",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Pi coding",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -383774,7 +384660,9 @@
         {
           "name": "Isaac ROS 5.0",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -384105,7 +384993,9 @@
         {
           "name": "QwenNote A2",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -384628,7 +385518,9 @@
         {
           "name": "DSX Ready",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -384757,7 +385649,7 @@
           "name": "Qwen-Image-2.1",
           "type": "模型",
           "ownerNames": [
-            "SGLang"
+            "Alibaba"
           ]
         }
       ],
@@ -386060,7 +386952,9 @@
         {
           "name": "Qwen-Image-2.1",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -386731,7 +387625,9 @@
         {
           "name": "Qwen-Image-2.1",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -387377,7 +388273,9 @@
         {
           "name": "Gander",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Tencent"
+          ]
         }
       ],
       "claims": [
@@ -387873,7 +388771,9 @@
         {
           "name": "Qwen3.8-LiveTranslate",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -389144,17 +390044,23 @@
         {
           "name": "Production Branch",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Docs",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "August 2026.",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -389272,17 +390178,23 @@
         {
           "name": "AI Server",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "RTX Pro Server",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "AI Server for Enterprise",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -389433,7 +390345,9 @@
         {
           "name": "Damo Radar",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -391036,7 +391950,9 @@
         {
           "name": "MLPerf Inference v6.1",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -393919,7 +394835,7 @@
           "name": "Nemotron",
           "type": "模型",
           "ownerNames": [
-            "Salesforce"
+            "NVIDIA"
           ]
         }
       ],
@@ -394786,7 +395702,9 @@
         {
           "name": "DeepSeek-V4.1-Flash",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "DeepSeek"
+          ]
         }
       ],
       "claims": [
@@ -395178,7 +396096,9 @@
         {
           "name": "OSMO",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -395294,17 +396214,23 @@
         {
           "name": "GeForce RTX PCs",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "RTX PRO Workstations",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Portable",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -397541,12 +398467,16 @@
         {
           "name": "AI Linux",
           "type": "AI 硬件",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Thelio Mira AI Linux",
           "type": "AI 硬件",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -398465,7 +399395,9 @@
         {
           "name": "A.I",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -399544,7 +400476,7 @@
           "name": "ABot-Earth 0.7",
           "type": "产品/服务",
           "ownerNames": [
-            "Gaode"
+            "Alibaba"
           ]
         }
       ],
@@ -399674,7 +400606,9 @@
         {
           "name": "V4.1-Flash",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "DeepSeek"
+          ]
         }
       ],
       "claims": [
@@ -402948,7 +403882,9 @@
         {
           "name": "Hy4",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Tencent"
+          ]
         }
       ],
       "claims": [
@@ -403348,7 +404284,9 @@
         {
           "name": "Qwen-Drive 1.0",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -404224,12 +405162,16 @@
         {
           "name": "Jetson Thor",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "HomeAgent",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -404521,7 +405463,9 @@
         {
           "name": "Qwen-Drive-1.0-4B",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -409866,7 +410810,9 @@
         {
           "name": "Tech Industry Intelligence",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -410019,7 +410965,7 @@
           "name": "Switchyard",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenAI"
+            "NVIDIA"
           ]
         }
       ],
@@ -417052,14 +417998,14 @@
           "name": "Hy4",
           "type": "产品/服务",
           "ownerNames": [
-            "Tencent Cloud"
+            "Tencent"
           ]
         },
         {
           "name": "Hy4 Preview",
           "type": "产品/服务",
           "ownerNames": [
-            "Tencent Cloud"
+            "Tencent"
           ]
         }
       ],
@@ -418987,7 +419933,9 @@
         {
           "name": "GLM-5.3-Flash",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -420536,7 +421484,9 @@
         {
           "name": "NVHBM",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -420969,12 +421919,16 @@
         {
           "name": "Jetson Orin Nano 2",
           "type": "AI 硬件",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Jetson Orin Nano",
           "type": "AI 硬件",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -421986,7 +422940,9 @@
         {
           "name": "Qwen3.8-Flash-Next",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -422396,7 +423352,9 @@
         {
           "name": "Jetson Orin Nano 2",
           "type": "AI 硬件",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -425143,17 +426101,23 @@
         {
           "name": "Groq 3",
           "type": "AI 硬件",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Groq 3 LPX",
           "type": "AI 硬件",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Vera Rubin",
           "type": "AI 硬件",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -428170,7 +429134,7 @@
           "name": "Opus 4.8",
           "type": "模型",
           "ownerNames": [
-            "OpenAI"
+            "DeepSeek"
           ]
         }
       ],
@@ -433943,7 +434907,9 @@
         {
           "name": "HappyShrimp",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -435115,7 +436081,9 @@
         {
           "name": "Qwen 3.8",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -435847,12 +436815,16 @@
         {
           "name": "Qwen 3.8",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         },
         {
           "name": "Apache 2.0",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -436152,7 +437124,9 @@
         {
           "name": "Harness",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "DeepSeek"
+          ]
         }
       ],
       "claims": [
@@ -437659,7 +438633,9 @@
         {
           "name": "Harness",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "DeepSeek"
+          ]
         }
       ],
       "claims": [
@@ -438554,7 +439530,9 @@
         {
           "name": "V4 Pro",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "DeepSeek"
+          ]
         }
       ],
       "claims": [
@@ -438994,7 +439972,9 @@
         {
           "name": "Harness",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "DeepSeek"
+          ]
         }
       ],
       "claims": [
@@ -439758,17 +440738,23 @@
         {
           "name": "Nemotron 3.5",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Nemotron 3.5 Lightning",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Oracle AI",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -441144,17 +442130,23 @@
         {
           "name": "NeMo Switchyard",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Nemotron 3.5 Lightning",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "MoE",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -441647,7 +442639,9 @@
         {
           "name": "Nemotron 3.5 Lightning",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -442010,17 +443004,23 @@
         {
           "name": "AI GPU Cluster Powered",
           "type": "AI 硬件",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "H200 GPUs",
           "type": "AI 硬件",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Master Group",
           "type": "AI 硬件",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -442310,7 +443310,7 @@
           "name": "Nemotron 3.5 Lightning",
           "type": "产品/服务",
           "ownerNames": [
-            "SGLang"
+            "NVIDIA"
           ]
         }
       ],
@@ -442816,7 +443816,9 @@
         {
           "name": "LTX-2.5",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -444030,7 +445032,9 @@
         {
           "name": "Nemotron 3.5 Lightning",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -444508,12 +445512,16 @@
         {
           "name": "NeMo Switchyard",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Nemotron 3.5 Lightning",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -447783,7 +448791,9 @@
         {
           "name": "WorkBuddy",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Tencent"
+          ]
         }
       ],
       "claims": [
@@ -448745,17 +449755,23 @@
         {
           "name": "RTX Pro Server",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "RTX PRO Servers",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "AI Factories",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -449281,7 +450297,9 @@
         {
           "name": "CosyVoice Studio",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -449674,7 +450692,9 @@
         {
           "name": "Wan3.0",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -451107,12 +452127,16 @@
         {
           "name": "Hy3",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Tencent"
+          ]
         },
         {
           "name": "Hy3 Now Available",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Tencent"
+          ]
         }
       ],
       "claims": [
@@ -451627,7 +452651,7 @@
           "name": "Alpamayo 2 Super",
           "type": "模型",
           "ownerNames": [
-            "Meta"
+            "NVIDIA"
           ]
         }
       ],
@@ -453620,17 +454644,23 @@
         {
           "name": "White House",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Chinese AI",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Silicon Valley",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -453898,12 +454928,16 @@
         {
           "name": "Alpamayo 2",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Alpamayo 2 Super",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -454315,7 +455349,9 @@
         {
           "name": "V4 Flash",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "DeepSeek"
+          ]
         }
       ],
       "claims": [
@@ -455414,7 +456450,7 @@
           "name": "Qwen3.8-Max",
           "type": "模型",
           "ownerNames": [
-            "OpenAI"
+            "Alibaba"
           ]
         }
       ],
@@ -456261,7 +457297,9 @@
         {
           "name": "Qwen3.8",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -458749,7 +459787,9 @@
         {
           "name": "DeepSeek-V4-Flash-0731",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "DeepSeek"
+          ]
         }
       ],
       "claims": [
@@ -459765,7 +460805,9 @@
         {
           "name": "AngelSpec",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Tencent"
+          ]
         }
       ],
       "claims": [
@@ -461539,7 +462581,9 @@
         {
           "name": "Better Harness",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -465200,7 +466244,9 @@
         {
           "name": "GPU MI355X",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -467172,14 +468218,14 @@
           "name": "WorkBuddy",
           "type": "产品/服务",
           "ownerNames": [
-            "Huawei"
+            "Tencent"
           ]
         },
         {
           "name": "App Gallery",
           "type": "产品/服务",
           "ownerNames": [
-            "Huawei"
+            "Tencent"
           ]
         }
       ],
@@ -471144,7 +472190,9 @@
         {
           "name": "Qwen3.8",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -471499,7 +472547,7 @@
           "name": "Helios AI",
           "type": "产品/服务",
           "ownerNames": [
-            "Microsoft"
+            "NVIDIA"
           ]
         }
       ],
@@ -471691,7 +472739,9 @@
         {
           "name": "CodeBuddy NPC",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Tencent"
+          ]
         }
       ],
       "claims": [
@@ -472154,7 +473204,9 @@
         {
           "name": "Physical AI",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -472244,12 +473296,16 @@
         {
           "name": "Venice CPU",
           "type": "AI 硬件",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Helios",
           "type": "AI 硬件",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -474778,7 +475834,7 @@
           "name": "SVD",
           "type": "产品/服务",
           "ownerNames": [
-            "Meta"
+            "NVIDIA"
           ]
         }
       ],
@@ -475706,7 +476762,9 @@
         {
           "name": "Laguna S 2.1",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -476605,7 +477663,9 @@
         {
           "name": "Vera CPU",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -477586,7 +478646,9 @@
         {
           "name": "Qwen-Image-3.0",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -479076,7 +480138,9 @@
         {
           "name": "Qwen-Image-3.0",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -479189,7 +480253,7 @@
           "name": "AI 材料工厂",
           "type": "产品/服务",
           "ownerNames": [
-            "Meta"
+            "NVIDIA"
           ]
         }
       ],
@@ -479314,7 +480378,9 @@
         {
           "name": "Hyra-1.0",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Tencent"
+          ]
         }
       ],
       "claims": [
@@ -480259,7 +481325,9 @@
         {
           "name": "Qwen-Audio-3.0-TTS",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -481134,7 +482202,9 @@
         {
           "name": "Cosmos 3 Edge",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -481798,12 +482868,16 @@
         {
           "name": "Qwen3.8",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         },
         {
           "name": "Qwen 3.8",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -482140,7 +483214,9 @@
         {
           "name": "Qwen-Audio-3.0-TTS",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -486932,7 +488008,9 @@
         {
           "name": "T-Head SAIL",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -487514,7 +488592,9 @@
         {
           "name": "Nemotron 3 Embed",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -488294,12 +489374,16 @@
         {
           "name": "Wan-Streamer",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         },
         {
           "name": "Wan-Streamer v0.2",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -489105,7 +490189,9 @@
         {
           "name": "Hy-Embodied-VLM-1.0",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Tencent"
+          ]
         }
       ],
       "claims": [
@@ -490549,14 +491635,14 @@
           "name": "SiliconANGLE",
           "type": "模型",
           "ownerNames": [
-            "Intel"
+            "NVIDIA"
           ]
         },
         {
           "name": "Cosmos 3 Edge",
           "type": "模型",
           "ownerNames": [
-            "Intel"
+            "NVIDIA"
           ]
         }
       ],
@@ -493315,21 +494401,21 @@
           "name": "Jetson Thor",
           "type": "AI 硬件",
           "ownerNames": [
-            "Amazon"
+            "NVIDIA"
           ]
         },
         {
           "name": "Advance Mainstream Robotics",
           "type": "AI 硬件",
           "ownerNames": [
-            "Amazon"
+            "NVIDIA"
           ]
         },
         {
           "name": "Edge AI",
           "type": "AI 硬件",
           "ownerNames": [
-            "Amazon"
+            "NVIDIA"
           ]
         }
       ],
@@ -493851,7 +494937,7 @@
           "name": "Cosmos 3 Edge",
           "type": "产品/服务",
           "ownerNames": [
-            "Intel"
+            "NVIDIA"
           ]
         }
       ],
@@ -496008,7 +497094,9 @@
         {
           "name": "Qwen-Audio-3.0-Realtime",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -500432,7 +501520,9 @@
         {
           "name": "Nexus",
           "type": "AI 硬件",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -503866,7 +504956,9 @@
         {
           "name": "Booster T2",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -506353,7 +507445,9 @@
         {
           "name": "Agent Bucket",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Tencent"
+          ]
         }
       ],
       "claims": [
@@ -507085,7 +508179,9 @@
         {
           "name": "Hot French",
           "type": "AI 硬件",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -509421,14 +510517,14 @@
           "name": "Nemotron-Labs-Audex-30B-A3B",
           "type": "产品/服务",
           "ownerNames": [
-            "Intel"
+            "NVIDIA"
           ]
         },
         {
           "name": "Audex",
           "type": "产品/服务",
           "ownerNames": [
-            "Intel"
+            "NVIDIA"
           ]
         }
       ],
@@ -511542,7 +512638,9 @@
         {
           "name": "Hy3",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Tencent"
+          ]
         }
       ],
       "claims": [
@@ -513902,12 +515000,16 @@
         {
           "name": "Advance Autonomous Vehicle Ecosystem",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Releases New AI",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -514976,7 +516078,9 @@
         {
           "name": "Nemotron-Labs-TwoTower",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -515140,7 +516244,9 @@
         {
           "name": "DeepSeek-V4",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "DeepSeek"
+          ]
         }
       ],
       "claims": [
@@ -515264,7 +516370,9 @@
         {
           "name": "FPC-9309W-G5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -515977,7 +517085,9 @@
         {
           "name": "Elements Claw",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -516913,12 +518023,16 @@
         {
           "name": "QoderWork",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         },
         {
           "name": "MuleRun",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -521024,7 +522138,7 @@
           "name": "Claude",
           "type": "产品/服务",
           "ownerNames": [
-            "Microsoft"
+            "NVIDIA"
           ]
         }
       ],
@@ -526183,12 +527297,16 @@
         {
           "name": "Jetson Thor",
           "type": "AI 硬件",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "MS-NAT5000",
           "type": "AI 硬件",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -526941,7 +528059,9 @@
         {
           "name": "峰谷 Token",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -527658,7 +528778,9 @@
         {
           "name": "Agently Mail",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Tencent"
+          ]
         }
       ],
       "claims": [
@@ -528824,7 +529946,9 @@
         {
           "name": "PowerEdge XE8812",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -530313,7 +531437,9 @@
         {
           "name": "HappyHorse 1.1",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -530761,7 +531887,9 @@
         {
           "name": "Halos for Robotics",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -530929,7 +532057,9 @@
         {
           "name": "RTX Spark",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -532248,17 +533378,23 @@
         {
           "name": "BioNeMo",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Massive Foundation Model for",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Biomolecular Sciences Now Available",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -532585,21 +533721,21 @@
           "name": "GPT-5.2",
           "type": "模型",
           "ownerNames": [
-            "OpenAI"
+            "NVIDIA"
           ]
         },
         {
           "name": "AI Grows More Complex",
           "type": "模型",
           "ownerNames": [
-            "OpenAI"
+            "NVIDIA"
           ]
         },
         {
           "name": "As AI Grows More",
           "type": "模型",
           "ownerNames": [
-            "OpenAI"
+            "NVIDIA"
           ]
         }
       ],
@@ -537321,7 +538457,9 @@
         {
           "name": "Qwen-RobotSuite",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -538277,17 +539415,23 @@
         {
           "name": "AI Factory",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "RTX PRO Blackwell",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Server Edition GPUs",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -538881,7 +540025,9 @@
         {
           "name": "DeepSeek-V3.2",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "DeepSeek"
+          ]
         }
       ],
       "claims": [
@@ -541931,7 +543077,7 @@
           "name": "AWS Marketplace",
           "type": "产品/服务",
           "ownerNames": [
-            "Rime"
+            "DeepSeek"
           ]
         }
       ],
@@ -547672,7 +548818,9 @@
         {
           "name": "MusaCoder",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "DeepSeek"
+          ]
         }
       ],
       "claims": [
@@ -547822,7 +548970,9 @@
         {
           "name": "国内首个全周期高考志愿填报",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -552408,7 +553558,7 @@
           "name": "Agentic AI",
           "type": "模型",
           "ownerNames": [
-            "Huawei"
+            "DeepSeek"
           ]
         }
       ],
@@ -552671,7 +553821,9 @@
         {
           "name": "RTX Spark",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -553077,14 +554229,14 @@
           "name": "Blackwell",
           "type": "产品/服务",
           "ownerNames": [
-            "Intel"
+            "NVIDIA"
           ]
         },
         {
           "name": "Open Source",
           "type": "产品/服务",
           "ownerNames": [
-            "Intel"
+            "NVIDIA"
           ]
         }
       ],
@@ -554004,7 +555156,9 @@
         {
           "name": "Nemotron 3.5 ASR",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -554453,7 +555607,9 @@
         {
           "name": "Qwen3.7-Plus",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Alibaba"
+          ]
         }
       ],
       "claims": [
@@ -554976,7 +556132,9 @@
         {
           "name": "Nemotron 3 Ultra",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -556789,7 +557947,9 @@
         {
           "name": "NemoClaw",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -558104,12 +559264,16 @@
         {
           "name": "EdgeMesa N AI",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "RTX Spark",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -558415,12 +559579,16 @@
         {
           "name": "OpenShell",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "RTX Spark",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -558799,7 +559967,9 @@
         {
           "name": "Cosmos 3",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -558972,7 +560142,9 @@
         {
           "name": "Alpamayo 2 Super",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -559192,7 +560364,9 @@
         {
           "name": "Nemotron 3 Ultra",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -559453,7 +560627,9 @@
         {
           "name": "Cosmos 3 Edge",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -559690,21 +560866,21 @@
           "name": "Real-Time AI Inference",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenAI"
+            "Alibaba"
           ]
         },
         {
           "name": "AI Inference",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenAI"
+            "Alibaba"
           ]
         },
         {
           "name": "Pipeshift Launch Real-Time AI",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenAI"
+            "Alibaba"
           ]
         }
       ],
@@ -563788,21 +564964,21 @@
           "name": "AI Processing Chip",
           "type": "AI 硬件",
           "ownerNames": [
-            "OpenAI"
+            "NVIDIA"
           ]
         },
         {
           "name": "Set",
           "type": "AI 硬件",
           "ownerNames": [
-            "OpenAI"
+            "NVIDIA"
           ]
         },
         {
           "name": "It Plans",
           "type": "AI 硬件",
           "ownerNames": [
-            "OpenAI"
+            "NVIDIA"
           ]
         }
       ],
@@ -565176,21 +566352,21 @@
           "name": "RTX PRO 6000",
           "type": "AI 硬件",
           "ownerNames": [
-            "Intel"
+            "NVIDIA"
           ]
         },
         {
           "name": "H200 NVL",
           "type": "AI 硬件",
           "ownerNames": [
-            "Intel"
+            "NVIDIA"
           ]
         },
         {
           "name": "Optimized Systems Supporting",
           "type": "AI 硬件",
           "ownerNames": [
-            "Intel"
+            "NVIDIA"
           ]
         }
       ],
@@ -565510,8 +566686,168 @@
       "sourceExcerpt": "one thing we’d like to do soon is to create a language model with the approximate capability of GPT-3 that can run locally on consumer hardware and release that."
     },
     {
+      "id": "EV-5ce52c02dc22c5e2",
+      "dataDate": "2026-12-02",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "ipo_listing",
+      "eventTypeLabel": "IPO 与上市",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "梁文锋加快布局物理 AI，DeepSeek 被曝小规模招聘具身智能人才",
+      "originalTitle": "",
+      "subject": "DeepSeek",
+      "action": "ipo_listing",
+      "object": "宇树科技 IPO 战略配售",
+      "metrics": [
+        "93.34 万",
+        "1.41 亿"
+      ],
+      "locations": [],
+      "marketScope": {
+        "market_region": "CN",
+        "china_market_match": true,
+        "china_market_basis": [
+          "actor_origin"
+        ],
+        "source_registry_ids": [],
+        "claim_refs": [
+          "CL-a59e150345fb86db"
+        ]
+      },
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-6f7ac1823da81d2e"
+      ],
+      "entityNames": [
+        "DeepSeek"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-a59e150345fb86db",
+          "subject": "DeepSeek",
+          "object": "宇树科技 IPO 战略配售",
+          "quote": "2026 年 8 月，DeepSeek 现身宇树科技 IPO 战略配售名单，获配 93.34 万股，获配金额 1.41 亿元，限售期 36 个月。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-8db028dfa7f24c9a",
+          "publisher": "www.ithome.com",
+          "url": "https://www.ithome.com/1/035/296.htm"
+        }
+      ],
+      "sourceUrl": "https://www.ithome.com/1/035/296.htm",
+      "publisher": "www.ithome.com",
+      "sourceExcerpt": "2026 年 8 月，DeepSeek 现身宇树科技 IPO 战略配售名单，获配 93.34 万股，获配金额 1.41 亿元，限售期 36 个月。"
+    },
+    {
+      "id": "EV-72b676aadec50714",
+      "dataDate": "2026-12-02",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "financial_performance",
+      "eventTypeLabel": "财务表现",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "AI收入，至少有三本账-36氪",
+      "originalTitle": "",
+      "subject": "腾讯",
+      "action": "financial_performance",
+      "object": "2026年第三季度资本开支814.33亿元，同比增长527%",
+      "metrics": [
+        "814.33亿",
+        "527%",
+        "609.73亿",
+        "53%",
+        "179.18亿"
+      ],
+      "locations": [],
+      "marketScope": {
+        "market_region": "CN",
+        "china_market_match": true,
+        "china_market_basis": [
+          "actor_origin"
+        ],
+        "source_registry_ids": [],
+        "claim_refs": [
+          "CL-9f74f233ded62932",
+          "CL-ea3ab56e71c5c421"
+        ]
+      },
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-9c8ae69b84f21a2e",
+        "EN-047364b9be67f665"
+      ],
+      "entityNames": [
+        "Tencent",
+        "Alibaba"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-9f74f233ded62932",
+          "subject": "腾讯",
+          "object": "2026年第三季度资本开支814.33亿元，同比增长527%",
+          "quote": "2026年第三季度，腾讯资本开支达到814.33亿元，同比增长527%，一个季度的资本开支已经超过2025年全年"
+        },
+        {
+          "id": "CL-ea3ab56e71c5c421",
+          "subject": "阿里",
+          "object": "2026年第三季度AI云与算力服务收入609.73亿元，同比增长53%",
+          "quote": "2026年第三季度，阿里AI云与算力服务收入达到609.73亿元，同比增长53%，其中AI相关产品收入达到179.18亿元，连续十三个季度实现三位数同比增长。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-192b4f725f05576a",
+          "publisher": "www.36kr.com",
+          "url": "https://www.36kr.com/p/4092319207998217"
+        }
+      ],
+      "sourceUrl": "https://www.36kr.com/p/4092319207998217",
+      "publisher": "www.36kr.com",
+      "sourceExcerpt": "2026年第三季度，腾讯资本开支达到814.33亿元，同比增长527%，一个季度的资本开支已经超过2025年全年"
+    },
+    {
       "id": "EV-b93061e5890d8bd3",
-      "dataDate": "2026-12-01",
+      "dataDate": "2026-12-02",
       "date": "2026-11-29",
       "updatedDate": "2026-11-29",
       "eventType": "organization_restructuring",
@@ -565552,7 +566888,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-7c7737f80c6079f0",
+          "id": "CL-45dfeae797e0f0ec",
           "subject": "Rocket",
           "object": "shutting down by the end of December",
           "quote": "Rocket, an Indian AI startup that sought to compete with the likes of Lovable and Replit in the vibe-coding tools market, is shutting down by the end of December, the company has informed its users."
@@ -565560,7 +566896,7 @@
       ],
       "sources": [
         {
-          "id": "SA-0406278de15b39db",
+          "id": "SA-4500df74920b913e",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
         }
@@ -574355,7 +575691,9 @@
         {
           "name": "SWE-Serve",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -577862,7 +579200,9 @@
         {
           "name": "AIPerf",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -579120,12 +580460,16 @@
         {
           "name": "TensorRT Edge-LLM",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "AGX Thor",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "claims": [
@@ -604395,12 +605739,16 @@
         {
           "name": "Rubin NVL72",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "DeepSeek"
+          ]
         },
         {
           "name": "Vera Rubin NVL72",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "DeepSeek"
+          ]
         }
       ],
       "claims": [
@@ -608208,7 +609556,7 @@
           "name": "Mozilla 2026",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenRouter"
+            "DeepSeek"
           ]
         }
       ],

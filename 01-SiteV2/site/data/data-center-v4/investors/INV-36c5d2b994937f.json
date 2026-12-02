@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-01",
-    "currentDate": "2026-12-01",
-    "eventCount": 4579,
+    "latestDataDate": "2026-12-02",
+    "currentDate": "2026-12-02",
+    "eventCount": 4593,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,20 +61,21 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-11-18",
-    "latest_disclosed_at": "2026-11-18",
+    "latest_disclosed_at": "2026-12-01",
     "role_counts": {
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
+      "series_a",
       "undisclosed"
     ],
     "portfolio_companies": [
@@ -82,9 +83,54 @@
         "entity_id": "EN-46c6311bd2de6d11",
         "canonical_entity_id": "",
         "name": "Disseqt AI"
+      },
+      {
+        "entity_id": "EN-80b1982645f49268",
+        "canonical_entity_id": "",
+        "name": "FoodMarble"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-f84f46fd5a542801",
+        "funding_insight_id": "FI-4538d0eb5723c104",
+        "event_ids": [
+          "EV-f60602889b545cda"
+        ],
+        "company_entity_id": "EN-80b1982645f49268",
+        "company_canonical_entity_id": "",
+        "company_name": "FoodMarble",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount_original": "$8.9 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 8900000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "890 万美元"
+        },
+        "announced_at": "2026-12-01",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-80d45f56748b03f3",
+            "source_url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+            "source_title": "FoodMarble 融资 890 万美元，利用呼气检测与 AI 解码肠道微生物组",
+            "source_content_hash": "a96f95a78ecaf033b449acf2dfe361cace86e420980cd82f40287a2151ef010e",
+            "quote": "The startup’s funding round was co-led by Kharis Capital and food tech investor Bramble Investments, with participation from Kirin, Pixel Perfect Ventures, and existing investors SOSV, Delta Partners, and Enterprise Ireland.",
+            "quote_hash": "76ff0a09257593a565dd8bc02a2ef993defa6c901ef2b16d2e856a730ed3077a"
+          }
+        ]
+      },
       {
         "activity_id": "IA-a35e9fa29d2f1163",
         "funding_insight_id": "FI-35202eb3393f6730",
@@ -128,6 +174,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-80d45f56748b03f3",
+        "source_url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+        "source_title": "FoodMarble 融资 890 万美元，利用呼气检测与 AI 解码肠道微生物组",
+        "source_content_hash": "a96f95a78ecaf033b449acf2dfe361cace86e420980cd82f40287a2151ef010e",
+        "quote": "The startup’s funding round was co-led by Kharis Capital and food tech investor Bramble Investments, with participation from Kirin, Pixel Perfect Ventures, and existing investors SOSV, Delta Partners, and Enterprise Ireland.",
+        "quote_hash": "76ff0a09257593a565dd8bc02a2ef993defa6c901ef2b16d2e856a730ed3077a"
+      },
+      {
         "source_id": "FISRC-7d29c53fb0419b3d",
         "source_url": "https://www.eu-startups.com/2026/11/irelands-disseqt-ai-raises-e7-3-million-to-safely-deploy-ai-agents/",
         "source_title": "爱尔兰 Disseqt AI 融资 730 万欧元，用于安全部署 AI 智能体",
@@ -141,10 +195,14 @@
       "identity_status": "verified",
       "coverage_status": "activity_only",
       "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
-      "summary": "Delta Partners 当前按“投资组织”收录。最新融资披露记录日期为 2026-11-18；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+      "summary": "Delta Partners 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-01；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
       "facts": [],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：FoodMarble · A轮 · 2026-12-01 · 本轮参投 · $8.9 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-80d45f56748b03f3"
+        },
         {
           "description": "融资来源记录：Disseqt AI · 轮次未披露 · 2026-11-18 · 本轮参投 · €7.3 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-7d29c53fb0419b3d"
@@ -152,6 +210,14 @@
       ],
       "contacts": [],
       "sources": [
+        {
+          "source_id": "FISRC-80d45f56748b03f3",
+          "source_url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+          "source_title": "FoodMarble 融资 890 万美元，利用呼气检测与 AI 解码肠道微生物组",
+          "source_content_hash": "a96f95a78ecaf033b449acf2dfe361cace86e420980cd82f40287a2151ef010e",
+          "quote": "The startup’s funding round was co-led by Kharis Capital and food tech investor Bramble Investments, with participation from Kirin, Pixel Perfect Ventures, and existing investors SOSV, Delta Partners, and Enterprise Ireland.",
+          "quote_hash": "76ff0a09257593a565dd8bc02a2ef993defa6c901ef2b16d2e856a730ed3077a"
+        },
         {
           "source_id": "FISRC-7d29c53fb0419b3d",
           "source_url": "https://www.eu-startups.com/2026/11/irelands-disseqt-ai-raises-e7-3-million-to-safely-deploy-ai-agents/",

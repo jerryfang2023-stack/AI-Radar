@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-01",
-    "currentDate": "2026-12-01",
-    "eventCount": 4579,
+    "latestDataDate": "2026-12-02",
+    "currentDate": "2026-12-02",
+    "eventCount": 4593,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,18 +61,20 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 2,
-    "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 2,
+    "current_round_count": 3,
+    "historical_or_ambiguous_count": 1,
+    "portfolio_company_count": 3,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
-    "first_disclosed_at": "2026-11-03",
-    "latest_disclosed_at": "2026-11-03",
+    "first_disclosed_at": "2025-09",
+    "latest_disclosed_at": "2026-12-01",
     "role_counts": {
-      "co_lead": 2
+      "co_lead": 2,
+      "historical_or_ambiguous": 1,
+      "participant": 1
     },
     "round_codes": [
       "seed"
@@ -87,9 +89,54 @@
         "entity_id": "EN-e1b40c3ec534d8fd",
         "canonical_entity_id": "",
         "name": "Tallia"
+      },
+      {
+        "entity_id": "EN-8c2a773dcc1be05b",
+        "canonical_entity_id": "",
+        "name": "Veridox"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-f8dfb4b68d15d9ab",
+        "funding_insight_id": "FI-44c9b4938fb05c26",
+        "event_ids": [
+          "EV-6e3c480c0576a90e"
+        ],
+        "company_entity_id": "EN-8c2a773dcc1be05b",
+        "company_canonical_entity_id": "",
+        "company_name": "Veridox",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$6.5 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 6500000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "650 万美元"
+        },
+        "announced_at": "2026-12-01",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-ea3cf59ad70da1b2",
+            "source_url": "https://tech.eu/2026/12/01/veridox-raises-65m-to-scale-ai-powered-fraud-prevention-and-expand-across-canada-and-europe/",
+            "source_title": "Veridox 融资 650 万美元，以扩展 AI 驱动的欺诈预防并拓展加拿大和欧洲市场",
+            "source_content_hash": "633f0287b93f63cb040d1983002f4291f6da98dbdf60da451a57e04861161167",
+            "quote": "Existing investor Outward VC also participated",
+            "quote_hash": "4567072fff024bdffc423a223dcf19426f6050d495e6237d2da7369777ac37b9"
+          }
+        ]
+      },
       {
         "activity_id": "IA-e5fda04a543eb7f2",
         "funding_insight_id": "FI-bd27258cf2762d79",
@@ -169,9 +216,49 @@
             "quote_hash": "d8acd6255b1f6e2ab1e332e8f5ab162df343ab9104dcc862e0b294de0099fcd5"
           }
         ]
+      },
+      {
+        "activity_id": "IA-555b40158132c0aa",
+        "funding_insight_id": "FI-44c9b4938fb05c26",
+        "event_ids": [
+          "EV-6e3c480c0576a90e"
+        ],
+        "company_entity_id": "EN-8c2a773dcc1be05b",
+        "company_canonical_entity_id": "",
+        "company_name": "Veridox",
+        "round": "历史轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "",
+        "amount_original": "",
+        "amount_normalized": null,
+        "announced_at": "2025-09",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "unknown",
+        "scope": "historical_or_ambiguous",
+        "role": "2025年9月种子轮领投",
+        "role_code": "historical_or_ambiguous",
+        "evidence": [
+          {
+            "source_id": "FISRC-941fc22f45f69743",
+            "source_url": "https://www.soapbox.vc/feed/veridox-1m-equity",
+            "source_title": "Veridox raises £1m in funding led by Outward VC to combat insurance fraud with intelligent document and image analysis",
+            "source_content_hash": "7f3c918a6fa1737a",
+            "quote": "Outward VC led the round",
+            "quote_hash": "f029e589df552845dac843d3a33860421537285306cd0c57f1c0836e7f0c320b"
+          }
+        ]
       }
     ],
     "evidence": [
+      {
+        "source_id": "FISRC-ea3cf59ad70da1b2",
+        "source_url": "https://tech.eu/2026/12/01/veridox-raises-65m-to-scale-ai-powered-fraud-prevention-and-expand-across-canada-and-europe/",
+        "source_title": "Veridox 融资 650 万美元，以扩展 AI 驱动的欺诈预防并拓展加拿大和欧洲市场",
+        "source_content_hash": "633f0287b93f63cb040d1983002f4291f6da98dbdf60da451a57e04861161167",
+        "quote": "Existing investor Outward VC also participated",
+        "quote_hash": "4567072fff024bdffc423a223dcf19426f6050d495e6237d2da7369777ac37b9"
+      },
       {
         "source_id": "FISRC-f6d5240c737cf2ca",
         "source_url": "https://www.eu-startups.com/2026/11/london-based-tallia-raises-e4-million-to-bring-ai-powered-research-and-review-to-tax-firms/",
@@ -187,6 +274,14 @@
         "source_content_hash": "e977c0cfb1559d1668b5d9332458e588161cf87b92857364f5dd7ab3e45ddd0a",
         "quote": "The round was co-led by Outward VC and the Institute of Chartered Accountants in England and Wales (ICAEW), with participation from Portfolio Ventures, Expedite Capital, Paul Forster, Angus Miln and several angel investors.",
         "quote_hash": "d8acd6255b1f6e2ab1e332e8f5ab162df343ab9104dcc862e0b294de0099fcd5"
+      },
+      {
+        "source_id": "FISRC-941fc22f45f69743",
+        "source_url": "https://www.soapbox.vc/feed/veridox-1m-equity",
+        "source_title": "Veridox raises £1m in funding led by Outward VC to combat insurance fraud with intelligent document and image analysis",
+        "source_content_hash": "7f3c918a6fa1737a",
+        "quote": "Outward VC led the round",
+        "quote_hash": "f029e589df552845dac843d3a33860421537285306cd0c57f1c0836e7f0c320b"
       }
     ],
     "public_profile": {
@@ -194,10 +289,14 @@
       "identity_status": "verified",
       "coverage_status": "activity_only",
       "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
-      "summary": "Outward VC 当前按“投资组织”收录。最新融资披露记录日期为 2026-11-03；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+      "summary": "Outward VC 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-01；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
       "facts": [],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：Veridox · 种子轮 · 2026-12-01 · 本轮参投 · $6.5 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-ea3cf59ad70da1b2"
+        },
         {
           "description": "融资来源记录：Tallia · 种子轮 · 2026-11-03 · 本轮联合领投 · €4 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-f6d5240c737cf2ca"
@@ -209,6 +308,14 @@
       ],
       "contacts": [],
       "sources": [
+        {
+          "source_id": "FISRC-ea3cf59ad70da1b2",
+          "source_url": "https://tech.eu/2026/12/01/veridox-raises-65m-to-scale-ai-powered-fraud-prevention-and-expand-across-canada-and-europe/",
+          "source_title": "Veridox 融资 650 万美元，以扩展 AI 驱动的欺诈预防并拓展加拿大和欧洲市场",
+          "source_content_hash": "633f0287b93f63cb040d1983002f4291f6da98dbdf60da451a57e04861161167",
+          "quote": "Existing investor Outward VC also participated",
+          "quote_hash": "4567072fff024bdffc423a223dcf19426f6050d495e6237d2da7369777ac37b9"
+        },
         {
           "source_id": "FISRC-f6d5240c737cf2ca",
           "source_url": "https://www.eu-startups.com/2026/11/london-based-tallia-raises-e4-million-to-bring-ai-powered-research-and-review-to-tax-firms/",

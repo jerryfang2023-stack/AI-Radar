@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-01",
-    "currentDate": "2026-12-01",
-    "eventCount": 4579,
+    "latestDataDate": "2026-12-02",
+    "currentDate": "2026-12-02",
+    "eventCount": 4593,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,19 +61,19 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 3,
+    "current_round_count": 4,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 2,
+    "portfolio_company_count": 3,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-11-04",
-    "latest_disclosed_at": "2026-11-18",
+    "latest_disclosed_at": "2026-12-01",
     "role_counts": {
       "lead": 2,
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
       "seed"
@@ -88,9 +88,54 @@
         "entity_id": "EN-be9188611b6952ad",
         "canonical_entity_id": "",
         "name": "Perry AI"
+      },
+      {
+        "entity_id": "EN-8c2a773dcc1be05b",
+        "canonical_entity_id": "",
+        "name": "Veridox"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-fafa175f682549ea",
+        "funding_insight_id": "FI-44c9b4938fb05c26",
+        "event_ids": [
+          "EV-6e3c480c0576a90e"
+        ],
+        "company_entity_id": "EN-8c2a773dcc1be05b",
+        "company_canonical_entity_id": "",
+        "company_name": "Veridox",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$6.5 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 6500000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "650 万美元"
+        },
+        "announced_at": "2026-12-01",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-ea3cf59ad70da1b2",
+            "source_url": "https://tech.eu/2026/12/01/veridox-raises-65m-to-scale-ai-powered-fraud-prevention-and-expand-across-canada-and-europe/",
+            "source_title": "Veridox 融资 650 万美元，以扩展 AI 驱动的欺诈预防并拓展加拿大和欧洲市场",
+            "source_content_hash": "633f0287b93f63cb040d1983002f4291f6da98dbdf60da451a57e04861161167",
+            "quote": "new investors Seed X Liechtenstein and Haatch",
+            "quote_hash": "d0d2001e4777e34f498328e8aec40d1e3cf0ad07c658508f2f2c1ebebafd9a8a"
+          }
+        ]
+      },
       {
         "activity_id": "IA-aa27074337e1e754",
         "funding_insight_id": "FI-cf9db9c73bdb7163",
@@ -214,6 +259,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-ea3cf59ad70da1b2",
+        "source_url": "https://tech.eu/2026/12/01/veridox-raises-65m-to-scale-ai-powered-fraud-prevention-and-expand-across-canada-and-europe/",
+        "source_title": "Veridox 融资 650 万美元，以扩展 AI 驱动的欺诈预防并拓展加拿大和欧洲市场",
+        "source_content_hash": "633f0287b93f63cb040d1983002f4291f6da98dbdf60da451a57e04861161167",
+        "quote": "new investors Seed X Liechtenstein and Haatch",
+        "quote_hash": "d0d2001e4777e34f498328e8aec40d1e3cf0ad07c658508f2f2c1ebebafd9a8a"
+      },
+      {
         "source_id": "FISRC-11faac8c8448faa7",
         "source_url": "https://www.eu-startups.com/2026/11/londons-perry-ai-raises-e2-million-to-bring-ai-powered-legal-intelligence-to-private-capital-funds/",
         "source_title": "伦敦 Perry AI 融资 200 万欧元，为私募资本基金带来 AI 驱动的法律智能",
@@ -243,10 +296,14 @@
       "identity_status": "pending_verification",
       "coverage_status": "identity_unverified",
       "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
-      "summary": "Haatch 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-11-18；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+      "summary": "Haatch 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-12-01；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
       "facts": [],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：Veridox · 种子轮 · 2026-12-01 · 本轮参投 · $6.5 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-ea3cf59ad70da1b2"
+        },
         {
           "description": "融资来源记录：Perry AI · 种子轮 · 2026-11-18 · 本轮领投 · €2 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-11faac8c8448faa7"
@@ -254,14 +311,18 @@
         {
           "description": "融资来源记录：Perry AI · 种子轮 · 2026-11-18 · 本轮领投 · $2.2 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-f9e088b21c3de630"
-        },
-        {
-          "description": "融资来源记录：Crediflow AI · 种子轮 · 2026-11-04 · 本轮参投 · €1.8 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-d4bcdda87f7a3bf5"
         }
       ],
       "contacts": [],
       "sources": [
+        {
+          "source_id": "FISRC-ea3cf59ad70da1b2",
+          "source_url": "https://tech.eu/2026/12/01/veridox-raises-65m-to-scale-ai-powered-fraud-prevention-and-expand-across-canada-and-europe/",
+          "source_title": "Veridox 融资 650 万美元，以扩展 AI 驱动的欺诈预防并拓展加拿大和欧洲市场",
+          "source_content_hash": "633f0287b93f63cb040d1983002f4291f6da98dbdf60da451a57e04861161167",
+          "quote": "new investors Seed X Liechtenstein and Haatch",
+          "quote_hash": "d0d2001e4777e34f498328e8aec40d1e3cf0ad07c658508f2f2c1ebebafd9a8a"
+        },
         {
           "source_id": "FISRC-11faac8c8448faa7",
           "source_url": "https://www.eu-startups.com/2026/11/londons-perry-ai-raises-e2-million-to-bring-ai-powered-legal-intelligence-to-private-capital-funds/",
@@ -277,14 +338,6 @@
           "source_content_hash": "2c88b64f4631120ff641fe6f46984ea4360b57dda69a18bad27245a2869af676",
           "quote": "led by Haatch, with participation from Antler, Syncorp Ventures, Araya Ventures, US angel investors including Kelsey Chase, and other strategic angel investors",
           "quote_hash": "d147c62ac358cdc408227b24904502109aa418d2001046a0119bd31cd7d4ce57"
-        },
-        {
-          "source_id": "FISRC-d4bcdda87f7a3bf5",
-          "source_url": "https://www.eu-startups.com/2026/11/manchester-based-crediflow-ai-secures-e1-8-million-to-automate-commercial-loan-processing",
-          "source_title": "总部位于曼彻斯特的Crediflow AI获得180万欧元融资，用于自动化商业贷款处理",
-          "source_content_hash": "0c7042a5d20e37e17dcd513d37d4fc8265090fd0987ceeaad0950881758d2709",
-          "quote": "The round also saw participation from early-stage venture firm Haatch and a group of angel investors.",
-          "quote_hash": "68cc947904b7bc4d5826368f08263d1312c1ee3902153f91ee0088f906a7e000"
         }
       ],
       "last_verified_at": "2026-10-06"

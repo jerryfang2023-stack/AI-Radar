@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-01",
-    "currentDate": "2026-12-01",
-    "eventCount": 4579,
+    "latestDataDate": "2026-12-02",
+    "currentDate": "2026-12-02",
+    "eventCount": 4593,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -62,7 +62,7 @@
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
     "current_round_count": 2,
-    "historical_or_ambiguous_count": 0,
+    "historical_or_ambiguous_count": 1,
     "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
@@ -72,7 +72,8 @@
     "first_disclosed_at": "2026-10-21",
     "latest_disclosed_at": "2026-10-21",
     "role_counts": {
-      "co_lead": 2
+      "co_lead": 2,
+      "historical_or_ambiguous": 1
     },
     "round_codes": [
       "undisclosed"
@@ -177,6 +178,38 @@
             "quote_hash": "c24de11e502ebb707203c8319112ab671b2ccb71b174b1be4adb908e9f6d5640"
           }
         ]
+      },
+      {
+        "activity_id": "IA-bb3e86495b4322b6",
+        "funding_insight_id": "FI-2fd5997518ee5b54",
+        "event_ids": [
+          "EV-20dc21c108c4c660"
+        ],
+        "company_entity_id": "EN-2dd6e927a7d67cee",
+        "company_canonical_entity_id": "",
+        "company_name": "Newtwen",
+        "round": "历史轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "",
+        "amount_original": "",
+        "amount_normalized": null,
+        "announced_at": "",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "unknown",
+        "scope": "historical_or_ambiguous",
+        "role": "2023年轮次投资方",
+        "role_code": "historical_or_ambiguous",
+        "evidence": [
+          {
+            "source_id": "FISRC-b93aecdc4f7de841",
+            "source_url": "https://techfundingnews.com/newtwen-raises-e7-5m-led-by-future-energy-ventures-to-run-physical-ai-inside-microcontrollers",
+            "source_title": "Newtwen raises €7.5M led by Future Energy Ventures to run physical AI inside microcontrollers",
+            "source_content_hash": "36b16807d0f11182",
+            "quote": "Trade press reported it at the time as a Series A led by 360 Capital.",
+            "quote_hash": "f8116e7aab696f99d5b3c3fb3ad57d2472e4cb7699a15522e72beddc915c0abe"
+          }
+        ]
       }
     ],
     "evidence": [
@@ -203,6 +236,14 @@
         "source_content_hash": "92bfdf8610588d07e19a47d652ecc0a36477d6e888f09713ed91499912af525b",
         "quote": "New investors, the Amadeus APEX Technology Fund and 360 Capital, co-led the round",
         "quote_hash": "c24de11e502ebb707203c8319112ab671b2ccb71b174b1be4adb908e9f6d5640"
+      },
+      {
+        "source_id": "FISRC-b93aecdc4f7de841",
+        "source_url": "https://techfundingnews.com/newtwen-raises-e7-5m-led-by-future-energy-ventures-to-run-physical-ai-inside-microcontrollers",
+        "source_title": "Newtwen raises €7.5M led by Future Energy Ventures to run physical AI inside microcontrollers",
+        "source_content_hash": "36b16807d0f11182",
+        "quote": "Trade press reported it at the time as a Series A led by 360 Capital.",
+        "quote_hash": "f8116e7aab696f99d5b3c3fb3ad57d2472e4cb7699a15522e72beddc915c0abe"
       }
     ],
     "public_profile": {

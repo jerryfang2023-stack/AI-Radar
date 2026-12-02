@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-01",
-    "currentDate": "2026-12-01",
-    "eventCount": 4579,
+    "latestDataDate": "2026-12-02",
+    "currentDate": "2026-12-02",
+    "eventCount": 4593,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,6 +63,7 @@
       "canonical"
     ],
     "eventIds": [
+      "EV-9b814b870a214d12",
       "EV-03676f6d56167104",
       "EV-937b99126cc4df09",
       "EV-3bc1af8409d16f9b",
@@ -710,7 +711,7 @@
       "EN-b9db1ff13ae8496e"
     ],
     "firstSeen": "2022-10-01",
-    "lastSeen": "2026-11-26",
+    "lastSeen": "2026-12-02",
     "relationIds": [
       "REL2-59587a82f0b820bc",
       "REL2-39c721b66f466667",
@@ -777,6 +778,7 @@
     ],
     "groupedEventIds": {
       "fundingAcquisition": [
+        "EV-9b814b870a214d12",
         "EV-03676f6d56167104",
         "EV-937b99126cc4df09",
         "EV-3bc1af8409d16f9b",
@@ -1368,6 +1370,23 @@
       ]
     },
     "timeline": [
+      {
+        "id": "EV-9b814b870a214d12",
+        "dataDate": "2026-12-02",
+        "date": "2026-12-01",
+        "eventType": "funding",
+        "eventTypeLabel": "融资",
+        "eventGroup": "融资与并购",
+        "status": "rumored",
+        "statusLabel": "rumored",
+        "title": "OpenAI 难以完成 200 亿美元融资，投资者对其估值和 135 亿美元亏损望而却步",
+        "displayTags": [],
+        "entityIds": [
+          "EN-d068257be69522a6",
+          "EN-cb539c8469246061",
+          "EN-7d3194f79e645c42"
+        ]
+      },
       {
         "id": "EV-c006d06db6838014",
         "dataDate": "2026-11-26",
@@ -18598,12 +18617,12 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-product_form-model",
         "TX-industry-healthcare_life_sciences",
         "TX-use_case-physical_automation",
         "TX-technology-agentic_execution",
         "TX-product_form-enterprise_software_platform",
-        "TX-technology-embodied_ai",
         "TX-use_case-research_discovery",
         "TX-industry-manufacturing",
         "TX-industry-food_hospitality",
@@ -18682,7 +18701,7 @@
         "EN-171fa23d27b5894b"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-01"
+      "lastSeen": "2026-12-02"
     },
     {
       "id": "EN-7839fb10a8f14c70",
@@ -19318,11 +19337,11 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-product_form-model",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-agentic_execution",
         "TX-product_form-enterprise_software_platform",
-        "TX-technology-embodied_ai",
         "TX-use_case-research_discovery",
         "TX-industry-financial_services",
         "TX-technology-open_weights",
@@ -21962,7 +21981,7 @@
         "HW-19692cd9428f2e0f"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-01"
+      "lastSeen": "2026-12-02"
     },
     {
       "id": "TX-industry-healthcare_life_sciences",
@@ -21972,6 +21991,7 @@
       "valueId": "healthcare_life_sciences",
       "eventIds": [
         "EV-c6376a098bb9e926",
+        "EV-0ac288b0e04bbd13",
         "EV-37033773022d2d39",
         "EV-d8cbf20053f2afe5",
         "EV-588d12fcfaaf7527",
@@ -22118,6 +22138,7 @@
       ],
       "entityIds": [
         "EN-35d8abd10df92219",
+        "EN-f9ed4ef0fa01703c",
         "EN-79c0b01d7258dd9a",
         "EN-f1c097b0522496da",
         "EN-b1931783b7e0bd06",
@@ -22260,7 +22281,7 @@
         "HW-ceb55d9bc637c1d3"
       ],
       "firstSeen": "2026-01-20",
-      "lastSeen": "2026-12-01"
+      "lastSeen": "2026-12-02"
     },
     {
       "id": "TX-technology-agentic_execution",
