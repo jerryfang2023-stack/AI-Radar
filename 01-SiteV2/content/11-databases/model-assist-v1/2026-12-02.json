@@ -1,10 +1,86 @@
 {
   "schema_version": "MODEL-ASSIST-V1.0",
-  "generated_at": "2026-12-01T20:21:47.984Z",
+  "generated_at": "2026-12-02T02:35:30.395Z",
   "data_date": "2026-12-02",
   "prompt_version": "model-assist-2026-07-18.2",
   "source_count": 71,
   "candidates": [
+    {
+      "candidate_id": "MAC-079c04f7d62609bf",
+      "task_type": "qa_repair",
+      "asset_id": "QA-b6fbbd17b52b6f37",
+      "raw_id": "RAW-fb3574ad6b835190",
+      "source_ref": "SA-e4f1e531268ae976",
+      "source_hash": "0518239bf03d5680",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "action": "extract_claim",
+        "reason": "The source contains concrete AI-related events: an acquisition of an AI-powered regulatory intelligence platform, a fund launch focused on AI infrastructure, and a layoff tied to adopting generative AI.",
+        "claims": [
+          {
+            "event_type": "acquisition",
+            "subject": "CredAble",
+            "object": "Reql",
+            "evidence_index": 0
+          },
+          {
+            "event_type": "funding",
+            "subject": "Nexent Capital IFSC",
+            "object": "$1 billion closed-end fund focused on quantum-ready AI infrastructure and advanced energy investments",
+            "evidence_index": 1
+          },
+          {
+            "event_type": "organization_restructuring",
+            "subject": "Swiggy's quick commerce arm Instamart",
+            "object": "lay off around 340 employees as part of an organisational restructuring aimed at adopting new ways of working and increasing the use of generative AI (GenAI)",
+            "evidence_index": 2
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 4204,
+          "end": 4358,
+          "quote": "working capital and banking tech platform CredAble has acquired a 70% stake in AI-powered regulatory intelligence platform Reql for an undisclosed amount."
+        },
+        {
+          "start": 4916,
+          "end": 5082,
+          "quote": "Nexent Capital IFSC has launched a $1 billion closed-end fund, expandable to $1.6 billion, focused on quantum-ready AI infrastructure and advanced energy investments."
+        },
+        {
+          "start": 5254,
+          "end": 5460,
+          "quote": "Swiggy's quick commerce arm Instamart is set to lay off around 340 employees as part of an organisational restructuring aimed at adopting new ways of working and increasing the use of generative AI (GenAI)."
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-02T02:35:30.207Z"
+    },
     {
       "candidate_id": "MAC-17d924d9d3c40129",
       "task_type": "entity_resolution",
@@ -634,6 +710,47 @@
       "generated_at": "2026-12-01T20:21:23.435Z"
     },
     {
+      "candidate_id": "MAC-47995d2039b38b5e",
+      "task_type": "qa_repair",
+      "asset_id": "QA-66f4440c709421ac",
+      "raw_id": "RAW-6fa6a80ce0dc134b",
+      "source_ref": "SA-58a3360e5d156099",
+      "source_hash": "a3995b29af58c622",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "rejected",
+      "proposal": {
+        "action": "recollect_original",
+        "reason": "The supplied source describes a biomedical cancer research grant and T cell therapy clinical trial; it contains no AI industry event, so it cannot support an AI-relevant fact.",
+        "claims": []
+      },
+      "evidence": [],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "failed",
+          "detail": "missing_source_evidence"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-02T02:35:28.091Z"
+    },
+    {
       "candidate_id": "MAC-49b17f232e04f814",
       "task_type": "claim_extraction",
       "asset_id": "QA-2de02f4b679410cc",
@@ -749,6 +866,54 @@
         }
       ],
       "generated_at": "2026-12-01T20:21:45.033Z"
+    },
+    {
+      "candidate_id": "MAC-4edffec11214635e",
+      "task_type": "entity_resolution",
+      "asset_id": "EN-9b89efcd4708217c",
+      "raw_id": "RAW-4155ffd27cd72c7d",
+      "source_ref": "SA-38464aa2f0a2c9b5",
+      "source_hash": "4f70c5081de7ceb6",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "decision": "unknown",
+        "canonical_name": "Aries Global",
+        "rationale": "No VERIFIED_ALTERNATIVES were supplied, so identity cannot be confirmed against a verified alternative. The source names the candidate as 'Aries Global,' but the required matching condition cannot be satisfied.",
+        "candidate_name": "Aries Global"
+      },
+      "evidence": [
+        {
+          "start": 0,
+          "end": 239,
+          "quote": "Aries Global, a U.K.-based startup that buys established software companies and uses AI to improve their products and profitability, has raised $500 million in nondilutive growth financing from General Catalyst’s Customer Value Fund (CVF)."
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-02T02:35:25.968Z"
     },
     {
       "candidate_id": "MAC-54aaf2c43884c783",
@@ -979,6 +1144,47 @@
         }
       ],
       "generated_at": "2026-12-01T20:21:12.872Z"
+    },
+    {
+      "candidate_id": "MAC-650e06a23c2c9694",
+      "task_type": "qa_repair",
+      "asset_id": "QA-1e722c42a687ae1f",
+      "raw_id": "RAW-2c2470f645537787",
+      "source_ref": "SA-e506389f4aa16e0f",
+      "source_hash": "ef1d6703d9fe3c41",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "rejected",
+      "proposal": {
+        "action": "recollect_original",
+        "reason": "The supplied source is a general financial news roundup whose QA reason is event_not_ai_relevant; it contains no concrete AI industry event that can be extracted as a bounded factual claim under the allowed event types.",
+        "claims": []
+      },
+      "evidence": [],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "failed",
+          "detail": "missing_source_evidence"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-02T02:35:28.548Z"
     },
     {
       "candidate_id": "MAC-65657156a681dada",
@@ -1902,6 +2108,54 @@
       "generated_at": "2026-12-01T20:21:13.863Z"
     },
     {
+      "candidate_id": "MAC-9bf0501dbf185a12",
+      "task_type": "entity_resolution",
+      "asset_id": "EN-b383f47d3955e3cd",
+      "raw_id": "RAW-58700dacc6bb4d83",
+      "source_ref": "SA-53ee5ca82e3e52dd",
+      "source_hash": "a6992987111e335b",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "decision": "distinct_entity",
+        "canonical_name": "Soket AI",
+        "rationale": "The candidate mention 'Soket AI' refers to a Bengaluru-based startup, not to either verified alternative (OpenAI or NVIDIA). The source mentions OpenAI separately as a different entity.",
+        "candidate_name": "Soket AI"
+      },
+      "evidence": [
+        {
+          "start": 120,
+          "end": 296,
+          "quote": "the Indian government has led a $27 million seed financing round for Bengaluru-based Soket AI, a 20-person startup pursuing the South Asian nation’s ambitions for sovereign AI."
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-02T02:35:27.329Z"
+    },
+    {
       "candidate_id": "MAC-9d4d66c0f7f14fd9",
       "task_type": "entity_resolution",
       "asset_id": "EN-80b1982645f49268",
@@ -2351,6 +2605,60 @@
         }
       ],
       "generated_at": "2026-12-01T20:21:24.747Z"
+    },
+    {
+      "candidate_id": "MAC-b9e106e8be7b3151",
+      "task_type": "qa_repair",
+      "asset_id": "QA-c11c7bbe203b45df",
+      "raw_id": "RAW-f39def9ec76b47f4",
+      "source_ref": "SA-61925b01888e57fd",
+      "source_hash": "2c8d27b01c16f3c9",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "action": "extract_claim",
+        "reason": "The source contains a concrete funding event: Nuvacore raised more than $200 million in a Series A round led by Coatue at a valuation above $2.2 billion. The quote is copied exactly and contiguously from SOURCE_TEXT.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "Nuvacore",
+            "object": "more than $200 million Series A round led by Coatue at a valuation above $2.2 billion",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 0,
+          "end": 174,
+          "quote": "Chip startup Nuvacore, co-founded by former Apple engineers, has raised more than $200 million in a Series A round, led by Coatue, that values the company above $2.2 billion."
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-02T02:35:30.388Z"
     },
     {
       "candidate_id": "MAC-bb4b6088adc1c1da",
@@ -2824,6 +3132,47 @@
       "generated_at": "2026-12-01T20:21:44.282Z"
     },
     {
+      "candidate_id": "MAC-e29d14a172dd5d67",
+      "task_type": "qa_repair",
+      "asset_id": "QA-9d5f6546c7d81e62",
+      "raw_id": "RAW-f472da12a65107bd",
+      "source_ref": "SA-d54a458fc21d7792",
+      "source_hash": "f1cbaeb93e257551",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "rejected",
+      "proposal": {
+        "action": "recollect_original",
+        "reason": "The supplied source is about a sports nasal strip brand (Intake Breathing) receiving investment and the nasal strip market; it contains no concrete AI industry event, so it cannot support an AI-relevant fact.",
+        "claims": []
+      },
+      "evidence": [],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "failed",
+          "detail": "missing_source_evidence"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-02T02:35:29.185Z"
+    },
+    {
       "candidate_id": "MAC-e6baf22120608fe4",
       "task_type": "qa_repair",
       "asset_id": "QA-53db7ea3d89aa320",
@@ -2991,6 +3340,54 @@
       "generated_at": "2026-12-01T20:21:32.269Z"
     },
     {
+      "candidate_id": "MAC-ed8f7c99f7b555e8",
+      "task_type": "entity_resolution",
+      "asset_id": "EN-66a424a9a958b152",
+      "raw_id": "RAW-da48608a3e808fad",
+      "source_ref": "SA-2372e50dec1e49e7",
+      "source_hash": "e9c9dc69e2703497",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "decision": "unknown",
+        "canonical_name": "Every",
+        "rationale": "No VERIFIED_ALTERNATIVE is supplied, so identity cannot be confirmed against a verified list; the source does describe Every as a company, but the required matching alternative is absent.",
+        "candidate_name": "Every"
+      },
+      "evidence": [
+        {
+          "start": 2797,
+          "end": 2967,
+          "quote": "That is what Every is: a 35-person media and technology company where everyone, in every role, is an AI early adopter, testing new frontier models on real work every day."
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-02T02:35:26.211Z"
+    },
+    {
       "candidate_id": "MAC-f1ca8e7aef40e45c",
       "task_type": "entity_resolution",
       "asset_id": "EN-dc892061ab002c4d",
@@ -3085,6 +3482,54 @@
         }
       ],
       "generated_at": "2026-12-01T20:21:25.897Z"
+    },
+    {
+      "candidate_id": "MAC-f7e8f8f9b3fe3d2f",
+      "task_type": "entity_resolution",
+      "asset_id": "EN-c58dd0a3760008c9",
+      "raw_id": "RAW-f9abd53d8f779a5a",
+      "source_ref": "SA-4500df74920b913e",
+      "source_hash": "52c6243fac5cfe20",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "decision": "unknown",
+        "canonical_name": "Rocket",
+        "rationale": "No VERIFIED_ALTERNATIVES were supplied, so identity cannot be confirmed against a verified alternative.",
+        "candidate_name": "Rocket"
+      },
+      "evidence": [
+        {
+          "start": 0,
+          "end": 198,
+          "quote": "Rocket, an Indian AI startup that sought to compete with the likes of Lovable and Replit in the vibe-coding tools market, is shutting down by the end of December, the company has informed its users."
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-02T02:35:27.369Z"
     },
     {
       "candidate_id": "MAC-faa833264a5be1b6",

@@ -2,15 +2,15 @@
   "meta": {
     "schema_version": "FUNDING-INSIGHT-V1.3",
     "date": "2026-12-02",
-    "generated_at": "2026-12-01T20:23:48.257Z",
+    "generated_at": "2026-12-02T02:35:41.372Z",
     "trigger": "accepted_financing_event_research",
     "research_provider": "search-gateway+direct-original+deepseek",
     "model": "deepseek-flash",
     "human_review_required": false,
     "auto_publish_gate": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1",
     "counts": {
-      "funding_events": 15,
-      "auto_published": 8,
+      "funding_events": 14,
+      "auto_published": 7,
       "blocked": 1,
       "pending": 0,
       "deduplicated": 6,
@@ -1514,632 +1514,6 @@
       ],
       "aggregation": {
         "key": "EN-7dc674656711503c|series_b",
-        "event_count": 1,
-        "strategy": "company_and_normalized_round"
-      }
-    },
-    {
-      "schema_version": "FUNDING-INSIGHT-V1.3",
-      "funding_insight_id": "FI-ede5be35ebf347fa",
-      "triggered_by_event_id": "EV-b41c99fc19867300",
-      "as_of_date": "2026-12-02",
-      "company": {
-        "entity_id": "EN-7a1c3f2cca1f9903",
-        "name": "Visium",
-        "full_name": "Visium",
-        "website": "https://visium.com",
-        "summary": "Visium是一家总部位于瑞士洛桑的AI与数据服务公司，面向生命科学、特种化学品等高度监管行业的企业提供AI战略、平台开发与定制化AI解决方案。",
-        "headquarters": "Lausanne, Switzerland",
-        "founders": [
-          {
-            "name": "Alen Arslanagic",
-            "role": "创始人兼CEO",
-            "evidence_refs": [
-              {
-                "source_id": "FISRC-0ef1143031f9e2e4",
-                "quote": "Founded in 2018 by Alen Arslanagic",
-                "source_content_hash": "bc9ac4e328a5e25164c8e17440762162287e85dbd4c884df1f866a033e513547",
-                "quote_hash": "b4ab9d8b6d47d1aec7b5880c98f3508bb1ac874b14a49f74dabb32ef35fea5ab"
-              },
-              {
-                "source_id": "FISRC-2686fec24bed2c2e",
-                "quote": "Alen Arslanagic, CEO and Founder, Visium SA",
-                "source_content_hash": "477ea16ef62eb13e",
-                "quote_hash": "19d5c03f7631da0af432e4df11f4d9581637a49a4a0cca0b03f40b4736d54db0"
-              }
-            ],
-            "entity_id": null
-          }
-        ],
-        "team_size": {
-          "value": "100 AI experts",
-          "observed_at": "2026-05-20",
-          "evidence_refs": [
-            {
-              "source_id": "FISRC-2686fec24bed2c2e",
-              "quote": "Visium has grown from a fully bootstrapped company to 100 AI experts across Europe",
-              "source_content_hash": "477ea16ef62eb13e",
-              "quote_hash": "1168daa255d9714c6ccd62e774f2cb1a2c509772000734b5bc998195b8fd3dc8"
-            }
-          ]
-        },
-        "evidence_refs": [
-          {
-            "source_id": "FISRC-0ef1143031f9e2e4",
-            "quote": "Lausanne-based AI company Visium has raised $9 million in its first institutional funding round.",
-            "source_content_hash": "bc9ac4e328a5e25164c8e17440762162287e85dbd4c884df1f866a033e513547",
-            "quote_hash": "5ff8cbd2e5586572042a7a6ee79f03885feb2ea641d773a01e199f3bb0440c61"
-          },
-          {
-            "source_id": "FISRC-2686fec24bed2c2e",
-            "quote": "Visium SA, the leading AI and data partner for enterprises in highly regulated industries",
-            "source_content_hash": "477ea16ef62eb13e",
-            "quote_hash": "626b1b3ebb1f5f34211bf80fd8400493892c7cb7767260bb74338ba75743f0d5"
-          }
-        ],
-        "application_entity_id": "EN-7a1c3f2cca1f9903",
-        "canonical_entity_consistent": false
-      },
-      "financing": {
-        "round": "其他融资",
-        "amount": "$9 million",
-        "total_raised": "",
-        "announced_at": "2026-12-01",
-        "investor_disclosure_status": "disclosed",
-        "investors": [
-          {
-            "name": "Columbus Venture Partners",
-            "role": "本轮联合领投",
-            "evidence_refs": [
-              {
-                "source_id": "FISRC-0ef1143031f9e2e4",
-                "quote": "The round was co-led by Columbus Venture Partners and Concentric",
-                "source_content_hash": "bc9ac4e328a5e25164c8e17440762162287e85dbd4c884df1f866a033e513547",
-                "quote_hash": "6ed6fd3a985512bfdea4b873b75e32c6b17edae4b970f8b9fd5a89e4243f8a9b"
-              }
-            ],
-            "entity_id": null
-          },
-          {
-            "name": "Concentric",
-            "role": "本轮联合领投",
-            "evidence_refs": [
-              {
-                "source_id": "FISRC-0ef1143031f9e2e4",
-                "quote": "The round was co-led by Columbus Venture Partners and Concentric",
-                "source_content_hash": "bc9ac4e328a5e25164c8e17440762162287e85dbd4c884df1f866a033e513547",
-                "quote_hash": "6ed6fd3a985512bfdea4b873b75e32c6b17edae4b970f8b9fd5a89e4243f8a9b"
-              }
-            ],
-            "entity_id": null
-          },
-          {
-            "name": "Thomas Wolf",
-            "role": "本轮参投",
-            "evidence_refs": [
-              {
-                "source_id": "FISRC-0ef1143031f9e2e4",
-                "quote": "with participation from Thomas Wolf, co-founder of Hugging Face, Peter Sarlin, co-founder of Silo AI, Peter Lindholm, founder of Frontier Car Group, and Sam Bourton, co-founder of QuantumBlack",
-                "source_content_hash": "bc9ac4e328a5e25164c8e17440762162287e85dbd4c884df1f866a033e513547",
-                "quote_hash": "3a7f982f9e6179bdc3ab7ae0e6348d7c0719e0830e42f2b7248b5f5783fd550c"
-              }
-            ],
-            "entity_id": null
-          },
-          {
-            "name": "Peter Sarlin",
-            "role": "本轮参投",
-            "evidence_refs": [
-              {
-                "source_id": "FISRC-0ef1143031f9e2e4",
-                "quote": "with participation from Thomas Wolf, co-founder of Hugging Face, Peter Sarlin, co-founder of Silo AI, Peter Lindholm, founder of Frontier Car Group, and Sam Bourton, co-founder of QuantumBlack",
-                "source_content_hash": "bc9ac4e328a5e25164c8e17440762162287e85dbd4c884df1f866a033e513547",
-                "quote_hash": "3a7f982f9e6179bdc3ab7ae0e6348d7c0719e0830e42f2b7248b5f5783fd550c"
-              }
-            ],
-            "entity_id": null
-          },
-          {
-            "name": "Peter Lindholm",
-            "role": "本轮参投",
-            "evidence_refs": [
-              {
-                "source_id": "FISRC-0ef1143031f9e2e4",
-                "quote": "with participation from Thomas Wolf, co-founder of Hugging Face, Peter Sarlin, co-founder of Silo AI, Peter Lindholm, founder of Frontier Car Group, and Sam Bourton, co-founder of QuantumBlack",
-                "source_content_hash": "bc9ac4e328a5e25164c8e17440762162287e85dbd4c884df1f866a033e513547",
-                "quote_hash": "3a7f982f9e6179bdc3ab7ae0e6348d7c0719e0830e42f2b7248b5f5783fd550c"
-              }
-            ],
-            "entity_id": null
-          },
-          {
-            "name": "Sam Bourton",
-            "role": "本轮参投",
-            "evidence_refs": [
-              {
-                "source_id": "FISRC-0ef1143031f9e2e4",
-                "quote": "with participation from Thomas Wolf, co-founder of Hugging Face, Peter Sarlin, co-founder of Silo AI, Peter Lindholm, founder of Frontier Car Group, and Sam Bourton, co-founder of QuantumBlack",
-                "source_content_hash": "bc9ac4e328a5e25164c8e17440762162287e85dbd4c884df1f866a033e513547",
-                "quote_hash": "3a7f982f9e6179bdc3ab7ae0e6348d7c0719e0830e42f2b7248b5f5783fd550c"
-              }
-            ],
-            "entity_id": null
-          }
-        ],
-        "other_round_investors": [],
-        "evidence_refs": [
-          {
-            "source_id": "FISRC-0ef1143031f9e2e4",
-            "quote": "Lausanne-based AI company Visium has raised $9 million",
-            "source_content_hash": "bc9ac4e328a5e25164c8e17440762162287e85dbd4c884df1f866a033e513547",
-            "quote_hash": "87175af37e7cfb6091f0bbd1d7ca058065620feefeed3beacabceec59d9bc621"
-          },
-          {
-            "source_id": "FISRC-0ef1143031f9e2e4",
-            "quote": "Lausanne-based AI company Visium has raised $9 million in its first institutional funding round.",
-            "source_content_hash": "bc9ac4e328a5e25164c8e17440762162287e85dbd4c884df1f866a033e513547",
-            "quote_hash": "5ff8cbd2e5586572042a7a6ee79f03885feb2ea641d773a01e199f3bb0440c61"
-          },
-          {
-            "source_id": "FISRC-0ef1143031f9e2e4",
-            "quote": "The round was co-led by Columbus Venture Partners and Concentric",
-            "source_content_hash": "bc9ac4e328a5e25164c8e17440762162287e85dbd4c884df1f866a033e513547",
-            "quote_hash": "6ed6fd3a985512bfdea4b873b75e32c6b17edae4b970f8b9fd5a89e4243f8a9b"
-          }
-        ],
-        "round_code": "other",
-        "round_original": "首轮机构融资",
-        "amount_original": "$9 million",
-        "amount_normalized": {
-          "currency": "USD",
-          "value": 9000000,
-          "min_value": null,
-          "max_value": null,
-          "unit": "base",
-          "status": "exact",
-          "display_zh": "900 万美元"
-        },
-        "total_raised_original": "",
-        "total_raised_normalized": {
-          "currency": "",
-          "value": null,
-          "min_value": null,
-          "max_value": null,
-          "unit": "base",
-          "status": "undisclosed",
-          "display_zh": ""
-        },
-        "risk_markers": [],
-        "disclosures": [
-          {
-            "event_id": "EV-b41c99fc19867300",
-            "round_original": "首轮机构融资",
-            "amount": "$9 million",
-            "announced_at": "2026-12-01",
-            "evidence_refs": [
-              {
-                "source_id": "FISRC-0ef1143031f9e2e4",
-                "quote": "Lausanne-based AI company Visium has raised $9 million",
-                "source_content_hash": "bc9ac4e328a5e25164c8e17440762162287e85dbd4c884df1f866a033e513547",
-                "quote_hash": "87175af37e7cfb6091f0bbd1d7ca058065620feefeed3beacabceec59d9bc621"
-              },
-              {
-                "source_id": "FISRC-0ef1143031f9e2e4",
-                "quote": "Lausanne-based AI company Visium has raised $9 million in its first institutional funding round.",
-                "source_content_hash": "bc9ac4e328a5e25164c8e17440762162287e85dbd4c884df1f866a033e513547",
-                "quote_hash": "5ff8cbd2e5586572042a7a6ee79f03885feb2ea641d773a01e199f3bb0440c61"
-              },
-              {
-                "source_id": "FISRC-0ef1143031f9e2e4",
-                "quote": "The round was co-led by Columbus Venture Partners and Concentric",
-                "source_content_hash": "bc9ac4e328a5e25164c8e17440762162287e85dbd4c884df1f866a033e513547",
-                "quote_hash": "6ed6fd3a985512bfdea4b873b75e32c6b17edae4b970f8b9fd5a89e4243f8a9b"
-              }
-            ]
-          }
-        ],
-        "disclosure_status": "disclosed"
-      },
-      "products": [
-        {
-          "name": "企业AI战略与平台开发服务",
-          "description": "面向高度监管行业企业提供AI战略、平台开发与定制化AI解决方案，结合咨询与产品化组件。",
-          "target_customers": "生命科学、特种化学品等高度监管行业的大型企业",
-          "features": [
-            "AI战略咨询",
-            "平台开发",
-            "定制化AI解决方案",
-            "前部署AI工程师与数据科学家"
-          ],
-          "evidence_refs": [
-            {
-              "source_id": "FISRC-c16b90ac86d85381",
-              "quote": "Visium SA is an artificial intelligence and data services company that provides enterprise AI strategy, platform development, and tailored AI solutions for highly regulated industries such as life sciences and specialty chemicals.",
-              "source_content_hash": "8438c612357ef0ec",
-              "quote_hash": "763b6fa6f09aa5801b3e63cee2da23dbf4da203c73213306c12affe788017af5"
-            },
-            {
-              "source_id": "FISRC-2686fec24bed2c2e",
-              "quote": "an integrated operating model that combines a first-class strategy team, forward-deployed AI engineers and data scientists, and domain experts",
-              "source_content_hash": "477ea16ef62eb13e",
-              "quote_hash": "832e6d864f82ec60113f240977fce96f5615f138ebb97349ab8a3b449b852fae"
-            }
-          ],
-          "entity_id": null
-        }
-      ],
-      "customers": [
-        {
-          "name": "Roche",
-          "industry": "生命科学",
-          "use_case": "企业AI与数据解决方案",
-          "evidence_refs": [
-            {
-              "source_id": "FISRC-2686fec24bed2c2e",
-              "quote": "Its clients include Roche, Novartis, and several top 20 pharmaceutical companies",
-              "source_content_hash": "477ea16ef62eb13e",
-              "quote_hash": "6e74edf000c5233bf39ebe984bb975376eff5bab0e373b047f4e7703b563132e"
-            }
-          ],
-          "entity_id": null
-        },
-        {
-          "name": "Novartis",
-          "industry": "生命科学",
-          "use_case": "企业AI与数据解决方案",
-          "evidence_refs": [
-            {
-              "source_id": "FISRC-2686fec24bed2c2e",
-              "quote": "Its clients include Roche, Novartis, and several top 20 pharmaceutical companies",
-              "source_content_hash": "477ea16ef62eb13e",
-              "quote_hash": "6e74edf000c5233bf39ebe984bb975376eff5bab0e373b047f4e7703b563132e"
-            }
-          ],
-          "entity_id": null
-        },
-        {
-          "name": "DSM-Firmenich",
-          "industry": "特种化学品",
-          "use_case": "前沿AI创新合作",
-          "evidence_refs": [
-            {
-              "source_id": "FISRC-2686fec24bed2c2e",
-              "quote": "specialty chemicals leaders, including DSM-Firmenich, where Visium collaborated on a frontier AI innovation recognized at the Swiss Digital Economy Awards 2021",
-              "source_content_hash": "477ea16ef62eb13e",
-              "quote_hash": "37081f6bda56345c386793a9df3bb7428a3382a8a3c1b5a1c5c15668d317d66e"
-            }
-          ],
-          "entity_id": null
-        }
-      ],
-      "comparisons": [],
-      "metrics": [
-        {
-          "label": "本轮融资金额",
-          "value": "$9 million",
-          "observed_at": "2026-12-01",
-          "evidence_refs": [
-            {
-              "source_id": "FISRC-0ef1143031f9e2e4",
-              "quote": "Visium has raised $9 million in its first institutional funding round",
-              "source_content_hash": "bc9ac4e328a5e25164c8e17440762162287e85dbd4c884df1f866a033e513547",
-              "quote_hash": "34248886eafc32c7bfe1fd35de58eafbe24409e263a5833e89861a9bb3147a20"
-            }
-          ]
-        },
-        {
-          "label": "累计交付AI与数据解决方案数",
-          "value": "more than 250",
-          "observed_at": "2026-05-20",
-          "evidence_refs": [
-            {
-              "source_id": "FISRC-2686fec24bed2c2e",
-              "quote": "delivering more than 250 AI and data solutions for global leaders",
-              "source_content_hash": "477ea16ef62eb13e",
-              "quote_hash": "eda34a26b8e82d3fa5e04d099fd8813ab854a49a9a274ad57620e831d0cb06ee"
-            }
-          ]
-        },
-        {
-          "label": "AI专家人数",
-          "value": "100",
-          "observed_at": "2026-05-20",
-          "evidence_refs": [
-            {
-              "source_id": "FISRC-2686fec24bed2c2e",
-              "quote": "100 AI experts across Europe",
-              "source_content_hash": "477ea16ef62eb13e",
-              "quote_hash": "825fbd40e3d8e668dc2e30ae7b7a9d0d906cbd9eb55397e85c70c1ada313e6eb"
-            }
-          ]
-        }
-      ],
-      "quotes": [
-        {
-          "speaker": "Damià Tormo",
-          "quote": "Our investment in Visium is driven by the clear thesis that generative AI is redefining operational processes across the pharmaceutical and biotechnology industries.",
-          "evidence_refs": [
-            {
-              "source_id": "FISRC-2686fec24bed2c2e",
-              "quote": "Our investment in Visium is driven by the clear thesis that generative AI is redefining operational processes across the pharmaceutical and biotechnology industries.",
-              "source_content_hash": "477ea16ef62eb13e",
-              "quote_hash": "44e55bdbd6ce59621297350d6fd7f098ad4b8a2eea4bfe2df8b4388ad03e5ac2"
-            }
-          ]
-        },
-        {
-          "speaker": "Denis Shafranik",
-          "quote": "Great companies are built by great founders, and Alen is one of them.",
-          "evidence_refs": [
-            {
-              "source_id": "FISRC-2686fec24bed2c2e",
-              "quote": "Great companies are built by great founders, and Alen is one of them.",
-              "source_content_hash": "477ea16ef62eb13e",
-              "quote_hash": "31cc17fcf7aa387b6de27dc76d436cca66436f4995c4c884fa580aad369423f3"
-            }
-          ]
-        },
-        {
-          "speaker": "Alen Arslanagic",
-          "quote": "We bootstrapped Visium for eight years, knowing from the outset that creating transformative and sustainable value with AI would be much harder than most expected, especially across regulated industries.",
-          "evidence_refs": [
-            {
-              "source_id": "FISRC-2686fec24bed2c2e",
-              "quote": "We bootstrapped Visium for eight years, knowing from the outset that creating transformative and sustainable value with AI would be much harder than most expected, especially across regulated industries.",
-              "source_content_hash": "477ea16ef62eb13e",
-              "quote_hash": "ad589590ec9bad41360dd5741de421973b9d7a45119640a78256de0946758094"
-            }
-          ]
-        }
-      ],
-      "analysis": {
-        "investment_rationale": [
-          {
-            "institution": "Columbus Venture Partners",
-            "speaker": "Damià Tormo",
-            "speaker_role": "General Partner",
-            "rationale": "生成式AI正在重塑制药与生物技术行业的运营流程，Visium能够设计、自动化并优化复杂工作流，帮助药企、CRO与研发团队缩短周期并加速数据驱动决策。",
-            "quote": "Our investment in Visium is driven by the clear thesis that generative AI is redefining operational processes across the pharmaceutical and biotechnology industries. Its ability to design, automate, and optimize complex workflows in an agile manner enables pharma companies, CROs, and R&D teams to significantly reduce timelines and the operational burden associated with drug development.",
-            "evidence_refs": [
-              {
-                "source_id": "FISRC-2686fec24bed2c2e",
-                "quote": "Our investment in Visium is driven by the clear thesis that generative AI is redefining operational processes across the pharmaceutical and biotechnology industries. Its ability to design, automate, and optimize complex workflows in an agile manner enables pharma companies, CROs, and R&D teams to significantly reduce timelines and the operational burden associated with drug development.",
-                "source_content_hash": "477ea16ef62eb13e",
-                "quote_hash": "47aaf48949e88b825f432a6f45840dcbce7e0a4bfe128455a49b1b3471ce3e95"
-              }
-            ]
-          },
-          {
-            "institution": "Concentric",
-            "speaker": "Denis Shafranik",
-            "speaker_role": "Co-founder and Partner",
-            "rationale": "认可创始人Alen及其团队，认为Visium将世界级工程师嵌入复杂企业交付可用AI的模式，是传统行业转型的范本，契合Concentric的activist投资方式。",
-            "quote": "Great companies are built by great founders, and Alen is one of them. From our very first conversation, his ambition and the outstanding team he has built made the decision easy. What Visium is doing — embedding world-class engineers deep inside complex enterprises to deliver AI that actually works — is a blueprint for how traditional industries will be transformed.",
-            "evidence_refs": [
-              {
-                "source_id": "FISRC-2686fec24bed2c2e",
-                "quote": "Great companies are built by great founders, and Alen is one of them. From our very first conversation, his ambition and the outstanding team he has built made the decision easy. What Visium is doing — embedding world-class engineers deep inside complex enterprises to deliver AI that actually works — is a blueprint for how traditional industries will be transformed.",
-                "source_content_hash": "477ea16ef62eb13e",
-                "quote_hash": "deec612b5a5d3d3d7b51fb0a7d47e5953980803ec0f0113682b632550df6f48f"
-              }
-            ]
-          }
-        ],
-        "capital_judgment": "资本押注的核心变量是Visium能否把面向高度监管行业的咨询式交付转化为可规模化的产品能力，并在欧洲与美国扩张中复制。已验证信号包括：公司自2018年起自筹资金运营，已积累100名AI专家、交付超过250个AI与数据解决方案，客户涵盖Roche、Novartis及DSM-Firmenich等；本轮由Columbus Venture Partners与Concentric联合领投，并获多位AI与科技公司创始人参投。证据边界在于：来源未披露本轮估值、收入或合同金额，累计融资额亦无明确披露，因此无法据此判断商业化质量与增长可持续性。",
-        "validated_signals": [
-          "公司自2018年起以自筹资金运营，至本轮为首轮机构融资",
-          "已积累100名AI专家，交付超过250个AI与数据解决方案",
-          "客户包括Roche、Novartis及DSM-Firmenich等生命科学与特种化学品企业",
-          "本轮由Columbus Venture Partners与Concentric联合领投"
-        ],
-        "risks": [
-          "来源未披露本轮估值、收入与合同金额，商业化质量无法量化验证",
-          "公司以咨询与产品组合双结构运营，产品化收入占比与可复制性未披露",
-          "欧洲与美国扩张计划尚处执行阶段，跨区域交付能力有待验证"
-        ],
-        "related_direction_id": "",
-        "taxonomy_version": "TAG-V4.1",
-        "product_form_id": "enterprise_software_platform",
-        "market_category_id": "enterprise_applications",
-        "market_subcategory_id": "productivity_enterprise_workflows",
-        "market_application_id": "",
-        "use_case_ids": [
-          "data_analysis",
-          "research_discovery",
-          "productivity_enterprise_workflows"
-        ],
-        "industry_ids": [
-          "healthcare_life_sciences"
-        ],
-        "target_user_ids": [
-          "business_user",
-          "researcher"
-        ],
-        "sector": "面向生命科学与特种化学品等高度监管行业的企业AI与数据解决方案",
-        "investment_thesis": {
-          "statement": "资本押注的核心变量是Visium能否把面向高度监管行业的咨询式交付转化为可规模化的产品能力，并在欧洲与美国扩张中复制。已验证信号包括：公司自2018年起自筹资金运营，已积累100名AI专家、交付超过250个AI与数据解决方案，客户涵盖Roche、Novartis及DSM-Firmenich等；本轮由Columbus Venture Partners与Concentric联合领投，并获多位AI与科技公司创始人参投。证据边界在于：来源未披露本轮估值、收入或合同金额，累计融资额亦无明确披露，因此无法据此判断商业化质量与增长可持续性。",
-          "evidence_signals": [
-            "公司自2018年起以自筹资金运营，至本轮为首轮机构融资",
-            "已积累100名AI专家，交付超过250个AI与数据解决方案",
-            "客户包括Roche、Novartis及DSM-Firmenich等生命科学与特种化学品企业",
-            "本轮由Columbus Venture Partners与Concentric联合领投"
-          ],
-          "risks": [
-            "来源未披露本轮估值、收入与合同金额，商业化质量无法量化验证",
-            "公司以咨询与产品组合双结构运营，产品化收入占比与可复制性未披露",
-            "欧洲与美国扩张计划尚处执行阶段，跨区域交付能力有待验证"
-          ],
-          "institutional_rationale_status": "disclosed"
-        }
-      },
-      "entity_links": [
-        {
-          "relation_type": "product_of",
-          "target_kind": "product",
-          "research_name": "企业AI战略与平台开发服务",
-          "canonical_entity_id": null,
-          "canonical_name": ""
-        },
-        {
-          "relation_type": "founded_by",
-          "target_kind": "person",
-          "research_name": "Alen Arslanagic",
-          "canonical_entity_id": null,
-          "canonical_name": ""
-        },
-        {
-          "relation_type": "invested_in_round",
-          "target_kind": "organization",
-          "research_name": "Columbus Venture Partners",
-          "canonical_entity_id": null,
-          "canonical_name": ""
-        },
-        {
-          "relation_type": "invested_in_round",
-          "target_kind": "organization",
-          "research_name": "Concentric",
-          "canonical_entity_id": null,
-          "canonical_name": ""
-        },
-        {
-          "relation_type": "invested_in_round",
-          "target_kind": "organization",
-          "research_name": "Thomas Wolf",
-          "canonical_entity_id": null,
-          "canonical_name": ""
-        },
-        {
-          "relation_type": "invested_in_round",
-          "target_kind": "organization",
-          "research_name": "Peter Sarlin",
-          "canonical_entity_id": null,
-          "canonical_name": ""
-        },
-        {
-          "relation_type": "invested_in_round",
-          "target_kind": "organization",
-          "research_name": "Peter Lindholm",
-          "canonical_entity_id": null,
-          "canonical_name": ""
-        },
-        {
-          "relation_type": "invested_in_round",
-          "target_kind": "organization",
-          "research_name": "Sam Bourton",
-          "canonical_entity_id": null,
-          "canonical_name": ""
-        },
-        {
-          "relation_type": "public_customer_case",
-          "target_kind": "organization",
-          "research_name": "Roche",
-          "canonical_entity_id": null,
-          "canonical_name": ""
-        },
-        {
-          "relation_type": "public_customer_case",
-          "target_kind": "organization",
-          "research_name": "Novartis",
-          "canonical_entity_id": null,
-          "canonical_name": ""
-        },
-        {
-          "relation_type": "public_customer_case",
-          "target_kind": "organization",
-          "research_name": "DSM-Firmenich",
-          "canonical_entity_id": null,
-          "canonical_name": ""
-        }
-      ],
-      "funding_history": [
-        {
-          "event_id": "EV-b41c99fc19867300",
-          "date": "2026-12-01",
-          "title": "Visium 融资 900 万美元，以在生命科学和特种化学品领域扩展智能体 AI",
-          "amount": "$9 million",
-          "source_refs": [
-            "SA-b446eaf68b90ab57"
-          ]
-        }
-      ],
-      "research_sources": [
-        {
-          "source_id": "FISRC-0ef1143031f9e2e4",
-          "source_url": "https://tech.eu/2026/12/01/visium-raises-9m-to-scale-agentic-ai-across-life-sciences-and-specialty-chemicals/",
-          "title": "Visium 融资 900 万美元，以在生命科学和特种化学品领域扩展智能体 AI",
-          "publisher": "tech.eu",
-          "source_class": "canonical_event_source",
-          "capture_method": "data_center_v4_source_artifact",
-          "captured_at": "2026-12-01T19:58:09.081Z",
-          "content_hash": "bc9ac4e328a5e25164c8e17440762162287e85dbd4c884df1f866a033e513547",
-          "source_artifact_id": "SA-b446eaf68b90ab57",
-          "raw_id": "RAW-e9c8afed6b11634e"
-        },
-        {
-          "source_id": "FISRC-c16b90ac86d85381",
-          "source_url": "https://www.caplight.com/company/visium-sa",
-          "title": "Visium SA Company Research | Caplight",
-          "publisher": "caplight.com",
-          "source_class": "independent",
-          "capture_method": "direct_fetch",
-          "captured_at": "2026-12-01T20:22:53.032Z",
-          "content_hash": "8438c612357ef0ec",
-          "source_artifact_id": null,
-          "raw_id": null
-        },
-        {
-          "source_id": "FISRC-2686fec24bed2c2e",
-          "source_url": "https://www.visium.com/articles/visium-secures-strategic-funding-round-backed-by-top-tier-investors-and-unicorn-founders",
-          "title": "Visium secures strategic funding round backed by top-tier investors and unicorn founders",
-          "publisher": "visium.com",
-          "source_class": "official_candidate",
-          "capture_method": "direct_fetch",
-          "captured_at": "2026-12-01T20:22:55.679Z",
-          "content_hash": "477ea16ef62eb13e",
-          "source_artifact_id": null,
-          "raw_id": null
-        }
-      ],
-      "model_provenance": {
-        "provider": "deepseek",
-        "model": "deepseek-flash",
-        "attempts": 2,
-        "prompt_version": "FUNDING-INSIGHT-DEEPSEEK-V1.8",
-        "generated_at": "2026-12-01T20:23:24.224Z"
-      },
-      "auto_publish_gate": {
-        "passed": true,
-        "problems": [],
-        "gate_version": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1"
-      },
-      "publication_status": "auto_published",
-      "published_at": "2026-12-01T20:23:24.224Z",
-      "customer_research": {
-        "status": "verified_customers_found",
-        "verified_customer_count": 3,
-        "searched_source_count": 3
-      },
-      "entity_link_coverage": {
-        "products": {
-          "linked": 0,
-          "total": 1,
-          "unresolved_names": [
-            "企业AI战略与平台开发服务"
-          ]
-        },
-        "founders": {
-          "linked": 0,
-          "total": 1,
-          "unresolved_names": [
-            "Alen Arslanagic"
-          ]
-        }
-      },
-      "source_event_ids": [
-        "EV-b41c99fc19867300"
-      ],
-      "aggregation": {
-        "key": "EN-7a1c3f2cca1f9903|other",
         "event_count": 1,
         "strategy": "company_and_normalized_round"
       }
@@ -5536,7 +4910,7 @@
           "reason": "original_capture_failed"
         }
       ],
-      "updated_at": "2026-12-01T20:23:48.063Z"
+      "updated_at": "2026-12-02T02:35:40.890Z"
     },
     {
       "event_id": "EV-81b0b4ba7a31be41",
@@ -5545,7 +4919,7 @@
       "problems": [],
       "queries": [],
       "attempts": [],
-      "updated_at": "2026-12-01T20:23:48.063Z"
+      "updated_at": "2026-12-02T02:35:40.890Z"
     },
     {
       "event_id": "EV-23218a138d7c5227",
@@ -5554,7 +4928,7 @@
       "problems": [],
       "queries": [],
       "attempts": [],
-      "updated_at": "2026-12-01T20:23:48.063Z"
+      "updated_at": "2026-12-02T02:35:40.890Z"
     },
     {
       "event_id": "EV-73b16181361a7991",
@@ -5563,7 +4937,7 @@
       "problems": [],
       "queries": [],
       "attempts": [],
-      "updated_at": "2026-12-01T20:23:48.063Z"
+      "updated_at": "2026-12-02T02:35:40.890Z"
     },
     {
       "event_id": "EV-c6376a098bb9e926",
@@ -5572,7 +4946,7 @@
       "problems": [],
       "queries": [],
       "attempts": [],
-      "updated_at": "2026-12-01T20:23:48.063Z"
+      "updated_at": "2026-12-02T02:35:40.890Z"
     },
     {
       "event_id": "EV-43717dea3c80f75e",
@@ -5637,11 +5011,11 @@
           "count": 8
         }
       ],
-      "updated_at": "2026-12-01T20:23:48.063Z"
+      "updated_at": "2026-12-02T02:35:40.890Z"
     },
     {
       "event_id": "EV-ff4d1caedabc0bf8",
-      "company_name": "迁移科技",
+      "company_name": "徐州迁移科技有限公司",
       "status": "auto_published",
       "problems": [],
       "queries": [
@@ -5742,7 +5116,7 @@
           "count": 8
         }
       ],
-      "updated_at": "2026-12-01T20:23:48.063Z"
+      "updated_at": "2026-12-02T02:35:40.890Z"
     },
     {
       "event_id": "EV-baaefb4d68a9f83d",
@@ -5753,7 +5127,7 @@
       ],
       "queries": [],
       "attempts": [],
-      "updated_at": "2026-12-01T20:23:48.063Z",
+      "updated_at": "2026-12-02T02:35:40.890Z",
       "deferral": {
         "version": "FINANCING-RESEARCH-DEFERRAL-1",
         "event_id": "EV-baaefb4d68a9f83d",
@@ -5870,7 +5244,7 @@
           "reason": "accepted_originals_cover_gap"
         }
       ],
-      "updated_at": "2026-12-01T20:23:48.063Z"
+      "updated_at": "2026-12-02T02:35:40.890Z"
     },
     {
       "event_id": "EV-6e3c480c0576a90e",
@@ -5963,100 +5337,7 @@
           "reason": "accepted_originals_cover_gap"
         }
       ],
-      "updated_at": "2026-12-01T20:23:48.063Z"
-    },
-    {
-      "event_id": "EV-b41c99fc19867300",
-      "company_name": "Visium",
-      "status": "auto_published",
-      "problems": [],
-      "queries": [
-        "\"Visium\" 2026 funding round investors",
-        "\"Visium\" official product customers",
-        "\"Visium\" \"why we invested\""
-      ],
-      "attempts": [
-        {
-          "provider": "anysearch",
-          "query": "\"Visium\" 2026 funding round investors",
-          "status": "quota_exhausted",
-          "http_status": 402,
-          "retry_after": ""
-        },
-        {
-          "provider": "tavily",
-          "query": "\"Visium\" 2026 funding round investors",
-          "status": "completed",
-          "count": 8
-        },
-        {
-          "provider": "original",
-          "url": "https://finance.yahoo.com/technology/ai/articles/visium-bootstrapped-eight-years-now-070000100.html",
-          "status": "failed",
-          "reason": "original_capture_failed"
-        },
-        {
-          "provider": "original",
-          "url": "https://tracxn.com/d/companies/visiumtechnologies/__3qCQVvaGi4H4dalC611PzfQfi3_AOqOkKUKbyU7CBOw/funding-and-investors",
-          "status": "failed",
-          "reason": "original_capture_failed"
-        },
-        {
-          "provider": "original",
-          "url": "https://tracxn.com/d/companies/visium-technologies/__3qCQVvaGi4H4dalC611PzfQfi3_AOqOkKUKbyU7CBOw/funding-and-investors",
-          "status": "failed",
-          "reason": "original_capture_failed"
-        },
-        {
-          "provider": "original",
-          "url": "https://pitchbook.com/profiles/company/565707-52",
-          "status": "failed",
-          "reason": "original_capture_failed"
-        },
-        {
-          "provider": "planner",
-          "query": "\"Visium\" $9 million funding announcement",
-          "status": "skipped",
-          "reason": "accepted_originals_cover_gap"
-        },
-        {
-          "provider": "tavily",
-          "query": "\"Visium\" official product customers",
-          "status": "completed",
-          "count": 8
-        },
-        {
-          "provider": "original",
-          "url": "https://visiumprohealth.shop/visium-pro",
-          "status": "failed",
-          "reason": "original_capture_failed"
-        },
-        {
-          "provider": "tavily",
-          "query": "\"Visium\" \"why we invested\"",
-          "status": "completed",
-          "count": 8
-        },
-        {
-          "provider": "original",
-          "url": "https://www.visium.com/ae/articles/visium-secures-strategic-funding-round-backed-by-top-tier-investors-and-unicorn-founders",
-          "status": "failed",
-          "reason": "original_capture_failed"
-        },
-        {
-          "provider": "planner",
-          "query": "\"Visium\" 2026 raises led by",
-          "status": "skipped",
-          "reason": "accepted_originals_cover_gap"
-        },
-        {
-          "provider": "planner",
-          "query": "\"Visium\" founders headquarters product",
-          "status": "skipped",
-          "reason": "accepted_originals_cover_gap"
-        }
-      ],
-      "updated_at": "2026-12-01T20:23:48.063Z"
+      "updated_at": "2026-12-02T02:35:40.890Z"
     },
     {
       "event_id": "EV-f91e8e8947c64027",
@@ -6143,7 +5424,7 @@
           "reason": "accepted_originals_cover_gap"
         }
       ],
-      "updated_at": "2026-12-01T20:23:48.063Z"
+      "updated_at": "2026-12-02T02:35:40.890Z"
     },
     {
       "event_id": "EV-20dc21c108c4c660",
@@ -6231,7 +5512,7 @@
           "count": 8
         }
       ],
-      "updated_at": "2026-12-01T20:23:48.063Z"
+      "updated_at": "2026-12-02T02:35:40.890Z"
     },
     {
       "event_id": "EV-fce607ef37ff3cf8",
@@ -6240,7 +5521,7 @@
       "problems": [],
       "queries": [],
       "attempts": [],
-      "updated_at": "2026-12-01T20:23:48.063Z"
+      "updated_at": "2026-12-02T02:35:40.890Z"
     },
     {
       "event_id": "EV-f999053d4df423a6",
@@ -6249,7 +5530,7 @@
       "problems": [],
       "queries": [],
       "attempts": [],
-      "updated_at": "2026-12-01T20:23:48.063Z"
+      "updated_at": "2026-12-02T02:35:40.890Z"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "SOURCE-FACT-REVIEW-1",
-  "date": "2026-11-19",
+  "date": "2026-12-02",
   "sources": {
     "SA-2cd686a2fdc2bbd4": {
       "disposition": "lead_only",
@@ -149,6 +149,31 @@
       "reviewed_by": "Codex responsible financing reviewer",
       "reviewed_at": "2026-11-24T02:44:39.567Z",
       "reason": "标题以创始人履历代替企业名，既有提取还把Gimlet Labs及General Compute历史轮次并入同一事件，不能批准该结构化融资。保留旧原文和模型回执为线索，Marlowe公司及当日种子轮改由投资方正式公告独立提取；不批准规范实体合并。"
+    },
+    "SA-b446eaf68b90ab57": {
+      "disposition": "lead_only",
+      "source_url": "https://tech.eu/2026/12/01/visium-raises-9m-to-scale-agentic-ai-across-life-sciences-and-specialty-chemicals/",
+      "content_hash": "bc9ac4e328a5e25164c8e17440762162287e85dbd4c884df1f866a033e513547",
+      "source_quote": "Lausanne-based AI company Visium has raised $9 million",
+      "quote_sha256": "87175af37e7cfb6091f0bbd1d7ca058065620feefeed3beacabceec59d9bc621",
+      "reviewed_by": "Codex responsible financing reviewer",
+      "reviewed_at": "2026-12-02T02:34:47.025415+00:00",
+      "reason": "tech.eu正文确有900万美元，金额并非无引文；但该文与5月20日公司公告同称首轮机构融资、由Columbus Venture Partners和Concentric共同领投且四名天使投资方相同。12月1日可能是旧轮金额的后续披露，尚无独立新轮次依据；保留原文、媒体日期和旧研究为线索，不将媒体日当作新的融资日，不批准同轮归并或历史补录。",
+      "supporting_evidence": [
+        {
+          "source_id": "FISRC-2686fec24bed2c2e",
+          "source_url": "https://www.visium.com/articles/visium-secures-strategic-funding-round-backed-by-top-tier-investors-and-unicorn-founders",
+          "body_sha256": "477ea16ef62eb13ecab405fe65208aeb60025c9d28dbd6f7c1d36894b07fe498",
+          "native_content_hash": "477ea16ef62eb13e",
+          "publication_date_evidence": {
+            "date": "2026-05-20",
+            "method": "jsonld:datePublished",
+            "value": "2026-05-20"
+          },
+          "quote": "The amount raised is not being disclosed.",
+          "quote_sha256": "50cf09c34c5fd74a26cfe514cbdde7bb8c67607d5cb421e3a633773a1104a10c"
+        }
+      ]
     }
   }
 }
