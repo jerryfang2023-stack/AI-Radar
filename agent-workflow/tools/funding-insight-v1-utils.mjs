@@ -1228,11 +1228,20 @@ function fundingAmountsEquivalent(left = "", right = "") {
 }
 
 export function fundingCombinedRoundsNeedReview(event = {}, claims = []) {
-  return claims.some((claim) => (event.claim_refs || []).includes(claim.claim_id)
-    && claim.claim_type === "funding" && claim.verification_status === "accepted"
-    && (/天使轮(?:及|和|与)天使\+轮融资[，,、\s]*(?:累计|合计)融资金额/u.test(claim.source_quote || "")
+  return claims.some((claim) => {
+    if (!(event.claim_refs || []).includes(claim.claim_id)
+      || claim.claim_type !== "funding" || claim.verification_status !== "accepted") return false;
+    const boundAmounts = [event.object, claim.object, ...(event.metrics || [])].flatMap(fundingAmountMentions).map(mention => mention.raw);
+    if (!boundAmounts.length) boundAmounts.push(canonicalFundingEventAmount(event, [claim]));
+    const namedEnglishAggregate = quoteClauses(claim.source_quote || "")
+      .flatMap(part => part.split(/(?<=[.!?])\s+(?=[A-Z])/u))
+      .some(part => /\b(?:funding|financing)\s+(?:across|spanning)\s+(?:a\s+)?(?:pre[- ]?seed|seed|series\s+[a-z])\s+round\b[^.!?]{0,220}\band\s+(?:a\s+)?(?:pre[- ]?seed|seed|series\s+[a-z])\b/iu.test(part)
+        && fundingAmountMentions(part).some(mention => boundAmounts.some(amount => fundingAmountsEquivalent(mention.raw, amount))));
+    return namedEnglishAggregate
+      || /天使轮(?:及|和|与)天使\+轮融资[，,、\s]*(?:累计|合计)融资金额/u.test(claim.source_quote || "")
       || (claim.qualifiers?.funding_amount_scope !== 'combined_rounds'
-        && /(?:完成|获得|获)(?:连续)?(?:两|三|多|[2-9])轮(?:融资)?[，,、\s]*(?:共计|累计|合计)/u.test(claim.source_quote || ""))));
+        && /(?:完成|获得|获)(?:连续)?(?:两|三|多|[2-9])轮(?:融资)?[，,、\s]*(?:共计|累计|合计)/u.test(claim.source_quote || ""));
+  });
 }
 
 export function fundingTrancheDisclosureNeedsReview(event = {}, claims = []) {

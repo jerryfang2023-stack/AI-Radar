@@ -1260,6 +1260,28 @@ test("combined angel rounds with cumulative amount remain review-only", () => {
   assert.equal(isEligibleFundingInsightEvent(event, [{ ...claims[0], source_quote: "公司完成天使+轮融资近4亿元。" }]), true);
 });
 
+test("named English funding rounds with one aggregate remain review-only", () => {
+  const event = { event_id: "EV-NAMED", event_type: "funding", publication_status: "verified", event_status: "announced", display_title_zh: "Acme融资7500万美元", object: "$75M", metrics: ["$75M"], claim_refs: ["CL-NAMED"] };
+  const original = structuredClone(event);
+  for (const join of ["across", "spanning"]) {
+    const claim = { claim_id: "CL-NAMED", claim_type: "funding", verification_status: "accepted", object: "$75M", source_quote: `Acme raised $75M in funding ${join} a seed round led by First VC and a Series A led by Second VC.` };
+    assert.equal(isEligibleFundingInsightEvent(event, [claim]), false);
+    assert.deepEqual(fundingEventCardConsistencyProblems({ company: { entity_id: "EN-NAMED" } }, event, [claim]), ["funding_combined_rounds_requires_review"]);
+    assert.equal(isEligibleFundingInsightEvent(event, [{ ...claim, qualifiers: { funding_amount_scope: "combined_rounds" } }]), false);
+    assert.deepEqual(fundingEventCardConsistencyProblems({ company: { entity_id: "EN-NAMED" } }, event, [{ ...claim, qualifiers: { funding_amount_scope: "combined_rounds" } }]), ["funding_combined_rounds_requires_review"]);
+    assert.equal(isEligibleFundingInsightEvent(event, [{ ...claim, claim_id: "UNRELATED" }]), true);
+    assert.equal(isEligibleFundingInsightEvent(event, [{ ...claim, verification_status: "rejected" }]), true);
+  }
+  assert.deepEqual(event, original);
+});
+
+test("historical named-round summary does not override current proceeds", () => {
+  const event = { event_id: "EV-CURRENT", event_type: "funding", publication_status: "verified", event_status: "completed", display_title_zh: "Acme完成2500万美元B轮融资", object: "$25 million Series B", metrics: ["$25 million"], claim_refs: ["CL-CURRENT"] };
+  const claim = { claim_id: "CL-CURRENT", claim_type: "funding", verification_status: "accepted", object: "$25 million Series B", source_quote: "Acme raised $25 million in Series B funding. It previously secured $75M in funding across a seed round led by First VC and a Series A led by Second VC." };
+  assert.equal(isEligibleFundingInsightEvent(event, [claim]), true);
+  assert.equal(canonicalFundingEventAmount(event, [claim]), "$25 million");
+});
+
 test("创始人常见英文职位统一为中文公开展示", () => {
   assert.equal(normalizeFounderRole("Founder"), "创始人");
   assert.equal(normalizeFounderRole("Co-Founder"), "联合创始人");
