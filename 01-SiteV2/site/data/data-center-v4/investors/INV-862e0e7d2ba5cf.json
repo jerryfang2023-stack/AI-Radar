@@ -63,20 +63,20 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 41,
+    "current_round_count": 40,
     "historical_or_ambiguous_count": 15,
-    "portfolio_company_count": 35,
+    "portfolio_company_count": 34,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2024-09",
-    "latest_disclosed_at": "2026-12-02",
+    "latest_disclosed_at": "2026-11-27",
     "role_counts": {
       "co_lead": 6,
       "historical_or_ambiguous": 15,
-      "lead": 15,
+      "lead": 14,
       "other_current_round": 1,
       "participant": 19
     },
@@ -225,11 +225,6 @@
         "name": "OpenAI"
       },
       {
-        "entity_id": "EN-1ec63275753fb19a",
-        "canonical_entity_id": "",
-        "name": "Ora"
-      },
-      {
         "entity_id": "EN-03abf933127f01f3",
         "canonical_entity_id": "",
         "name": "Probook"
@@ -271,46 +266,6 @@
       }
     ],
     "activities": [
-      {
-        "activity_id": "IA-7b3cf31c7d073f7e",
-        "funding_insight_id": "FI-27cc6d684c797e02",
-        "event_ids": [
-          "EV-1221f6cad26653e4"
-        ],
-        "company_entity_id": "EN-1ec63275753fb19a",
-        "company_canonical_entity_id": "",
-        "company_name": "Ora",
-        "round": "多轮融资",
-        "round_code": "multi_round",
-        "round_original": "多轮融资",
-        "amount_original": "$75M",
-        "amount_normalized": {
-          "currency": "USD",
-          "value": 75000000,
-          "min_value": null,
-          "max_value": null,
-          "unit": "base",
-          "status": "exact",
-          "display_zh": "7500 万美元"
-        },
-        "announced_at": "2026-12-02",
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "disclosure_status": "disclosed",
-        "scope": "current_round",
-        "role": "本轮领投",
-        "role_code": "lead",
-        "evidence": [
-          {
-            "source_id": "FISRC-a161ba2847e66989",
-            "source_url": "https://www.indexventures.com/perspectives/building-the-infrastructure-for-the-agentic-web-our-investment-in-ora/",
-            "source_title": "构建智能体网络的基础设施：我们对 Ora 的投资",
-            "source_content_hash": "8dab2dcc77e8d58fa9abfc0714265b156ba20f9ab031085de3c131c50d3c89a5",
-            "quote": "a seed round led by Index Ventures and Sequoia",
-            "quote_hash": "12570aa1a13fb5297237629076e90cd310c9f6c9aea6a59293f745137f4ac6e7"
-          }
-        ]
-      },
       {
         "activity_id": "IA-0f0419e7a9096680",
         "funding_insight_id": "FI-c469fc56ed0f868c",
@@ -2438,14 +2393,6 @@
     ],
     "evidence": [
       {
-        "source_id": "FISRC-a161ba2847e66989",
-        "source_url": "https://www.indexventures.com/perspectives/building-the-infrastructure-for-the-agentic-web-our-investment-in-ora/",
-        "source_title": "构建智能体网络的基础设施：我们对 Ora 的投资",
-        "source_content_hash": "8dab2dcc77e8d58fa9abfc0714265b156ba20f9ab031085de3c131c50d3c89a5",
-        "quote": "a seed round led by Index Ventures and Sequoia",
-        "quote_hash": "12570aa1a13fb5297237629076e90cd310c9f6c9aea6a59293f745137f4ac6e7"
-      },
-      {
         "source_id": "FISRC-2cce17f778912ab3",
         "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
         "source_title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
@@ -2961,10 +2908,6 @@
           "source_id": "sequoia_history"
         },
         {
-          "description": "融资来源记录：Ora · 多轮融资 · 2026-12-02 · 本轮领投 · $75M。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-a161ba2847e66989"
-        },
-        {
           "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-27 · 本轮联合领投 · 50亿美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-2cce17f778912ab3"
         },
@@ -3000,14 +2943,6 @@
           "quote_hash": "4a2f68c042b10690a950656cdd8c8d78ddbacadab8cdf2e8a4566b83347cc5ac"
         },
         {
-          "source_id": "FISRC-a161ba2847e66989",
-          "source_url": "https://www.indexventures.com/perspectives/building-the-infrastructure-for-the-agentic-web-our-investment-in-ora/",
-          "source_title": "构建智能体网络的基础设施：我们对 Ora 的投资",
-          "source_content_hash": "8dab2dcc77e8d58fa9abfc0714265b156ba20f9ab031085de3c131c50d3c89a5",
-          "quote": "a seed round led by Index Ventures and Sequoia",
-          "quote_hash": "12570aa1a13fb5297237629076e90cd310c9f6c9aea6a59293f745137f4ac6e7"
-        },
-        {
           "source_id": "FISRC-2cce17f778912ab3",
           "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
           "source_title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
@@ -3022,6 +2957,14 @@
           "source_content_hash": "a9b6da66e5a7960a722fb3401c5946f7fec1a80a95a68511b0104c5dd75656b7",
           "quote": "with participation from existing investors who have led previous rounds, including Benchmark, Sequoia, Greenoaks, GV, and Tiger Global",
           "quote_hash": "0fbc2c10112dcac602d49cb090d7b608cc16470eeb6bd393f6eec7b76ed28f98"
+        },
+        {
+          "source_id": "FISRC-95ff370bf7bf1e30",
+          "source_url": "https://sierra.ai/blog/series-f-30b",
+          "source_title": "Building the digital front door",
+          "source_content_hash": "203b319d8f4eb3d0",
+          "quote": "all our previous lead investors — Benchmark, Sequoia, Greenoaks, GV, and Tiger Global — are doubling down on Sierra",
+          "quote_hash": "8ca5e383cb7eb85ba54eb7eb04e3ea5dd99c46f9fdd7043260d8a8704b16ce32"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -3032,7 +2975,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[41].role": {
+        "activities[40].role": {
           "text": "Seed / Series A 参投（2024年9月）",
           "source_hash": "c3411402f1e86d2923c68d0e84abce44f0b95f63b0018ba2043bab5a9d621936",
           "provider": "deepseek",
@@ -3040,7 +2983,7 @@
           "translated_at": "2026-10-06T00:56:36.371Z",
           "status": "translated"
         },
-        "activities[43].role": {
+        "activities[42].role": {
           "text": "Series D 领投",
           "source_hash": "b1ad54c261addee1c044320cc302024b488ee22b0810e11ab5f9b281dda6d2b7",
           "provider": "deepseek",
@@ -3048,7 +2991,7 @@
           "translated_at": "2026-10-03T00:37:44.351Z",
           "status": "translated"
         },
-        "activities[45].role": {
+        "activities[44].role": {
           "text": "Series C 参投",
           "source_hash": "40d04e04356cbd3cf6d4e583f8da1f4327d1e6750db0b1f0d3397000376f8f4d",
           "provider": "deepseek",
@@ -3056,7 +2999,7 @@
           "translated_at": "2026-10-01T19:38:36.584Z",
           "status": "translated"
         },
-        "activities[46].role": {
+        "activities[45].role": {
           "text": "Series E 领投",
           "source_hash": "690f798efb7982fbdc4a1f48772d7084ecdb7c19aa13a5ca0c6a2b5ade634927",
           "provider": "deepseek",
@@ -3064,7 +3007,7 @@
           "translated_at": "2026-11-04T00:53:48.846Z",
           "status": "translated"
         },
-        "activities[49].role": {
+        "activities[48].role": {
           "text": "Series A 领投",
           "source_hash": "9dc315c2d030c9a91d0875c615446b332950b1124b561ac00b2f3978572ccf24",
           "provider": "deepseek",
