@@ -364,3 +364,26 @@ test("event-title upgrades replace a generic-only cache entry without changing R
     assert.equal(upsertSourceTitleTranslations(file,[{sourceTitle:'News archive',zhTitle:'新闻存档',method:'deepseek_title_translation'}]),1);
   } finally {fs.rmSync(dir,{recursive:true,force:true});}
 });
+
+
+test("Australian-dollar title spans preserve qualified currency and scale", () => {
+  for (const amount of ["A$183m", "AU$183 million", "AUD 183 million", "183 million Australian dollars", "1.83亿澳元", "1.83亿澳大利亚元"]) {
+    const text = `Re-Leased raises ${amount} to grow its AI offering`;
+    const money = extractMoneyAmounts(text);
+    assert.equal(money.length, 1, amount);
+    assert.equal(money[0].currency, "AUD", amount);
+    assert.equal(money[0].value, 183e6, amount);
+    assert.equal(text.slice(money[0].start, money[0].end), money[0].raw);
+  }
+});
+
+test("Re-Leased's accepted AUD title translation retains amount and currency", () => {
+  const source = "Property software firm Re-Leased raises A$183m to grow its AI offering";
+  const translated = "房地产软件公司Re-Leased融资1.83亿澳元，以扩展其AI产品";
+  assert.equal(generatedTitleTranslationLooksUsable(source, translated, { requirePublicTitle: true }), true);
+  for (const wrong of [translated.replace("澳元", "美元"), translated.replace("澳元", "人民币"), translated.replace("澳元", "欧元"), translated.replace("1.83", "18.3")]) {
+    assert.equal(sourceTitleFactsPreserved(source, wrong), false, wrong);
+  }
+  assert.equal(sourceTitleFactsPreserved("Acme raises $183 million", "Acme融资1.83亿美元"), true);
+  assert.equal(sourceTitleFactsPreserved("Acme raises $183 million", "Acme融资1.83亿澳元"), false);
+});
