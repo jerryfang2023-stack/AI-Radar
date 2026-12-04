@@ -1560,7 +1560,9 @@ function linkedCompanyAnchoredInFundingQuote(event, entities, claims) {
   const matches = new Map();
   const acceptedClaims = claims.filter((claim) => claim?.claim_type === "funding" && claim?.verification_status === "accepted");
   for (const claim of acceptedClaims) {
-    for (const clause of quoteClauses(claim.source_quote)) {
+    // A wire dateline is location metadata, not an organization mention.
+    const narrative = clean(claim.source_quote).replace(/^[A-Z][A-Z .'-]{1,60},\s*[^/]{0,100}\b\d{4}\s*\/PRNewswire\/\s*--\s*/u, "");
+    for (const clause of quoteClauses(narrative)) {
       if (!clauseHasEventFundingAmount(clause, claim, event)
         || !/(?:融资|募资|筹集|完成|获得|获|raised|funding|financing|round|\bseries\s+[a-h]\b)/iu.test(clause)) continue;
       for (const entity of linked) {
@@ -1664,6 +1666,20 @@ function canonicalSourceRecipient(event, entities, entityIndex, claims, sourceQu
     for (const clause of quoteClauses(quote)) {
       if (!/(?:融资|募资|筹集|完成|获得|获|raised|funding|financing|round)/iu.test(clause)
         || !acceptedClaims.some((claim) => clauseHasEventFundingAmount(clause, claim, event))) continue;
+      // English descriptive headlines can differ from the company's proper
+      // name. Require an accepted subject binding and its own current proceeds.
+      const namedCompany = /\b(?:[Cc]ompany|[Ss]tartup|[Ff]irm)\s+([A-Z][A-Za-z0-9.&'-]*(?:[ \t]+[A-Z][A-Za-z0-9.&'-]*){0,3})\s+(?:(?:has|had)\s+)?(?:raised|raises|secured|closed)\b/gu;
+      const expectedAmount = fundingAmountMentions(event.object || "")
+        .find(amount => !amount.valuation && !amount.cumulative)?.raw
+        || canonicalFundingEventAmount(event, acceptedClaims);
+      for (const match of clause.matchAll(namedCompany)) {
+        const name = clean(match[1]);
+        if (!acceptedClaims.some(claim => normalizedName(descriptiveCompanyTail(claim.subject) || claim.subject) === normalizedName(name))) continue;
+        const after = clean(clause.slice(match.index + match[0].length)).normalize("NFKC");
+        const amount = fundingAmountMentions(after).find(row => !row.valuation && !row.cumulative);
+        if (!amount || after.indexOf(amount.raw) < 0 || !/^\s*(?:(?:about|approximately|roughly|nearly|more than|over|at least)\s+)?$/iu.test(after.slice(0, after.indexOf(amount.raw)))) continue;
+        if (fundingAmountsEquivalent(expectedAmount, amount.raw)) names.add(name);
+      }
       // Some sources expose the recipient only in the full article body, e.g.
       // “AI基础设施公司Fluidstack完成15亿美元融资”. Bind the proper name to
       // the same amount-bearing clause and action; do not infer from an investor

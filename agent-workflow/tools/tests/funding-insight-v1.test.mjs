@@ -3903,3 +3903,25 @@ test("current AUD funding survives a lossy dollar metric and secondary USD equiv
   assert.equal(parsed.currency,"AUD");
   assert.equal(parsed.value,183000000);
 });
+
+
+test("a wire dateline is not the named company's funding recipient", () => {
+  const entities=[{entity_id:"EN-title",entity_type:"organization_candidate",canonical_name:"Property software firm Re-Leased",aliases:[]},{entity_id:"EN-city",entity_type:"organization_candidate",canonical_name:"AUCKLAND",aliases:[]}];
+  const event={event_id:"EV-wire",event_type:"funding",object:"A$183m to grow its AI offering",metrics:["$183m"],entities:entities.map(e=>e.entity_id),claim_refs:["CL-wire"]};
+  const quote="AUCKLAND, New Zealand, Dec. 2, 2026 /PRNewswire/ -- Commercial property software company Re-Leased has raised A$183m (US 120m) in a Series C round led by US growth equity firm FTV Capital.";
+  const claim={claim_id:"CL-wire",claim_type:"funding",verification_status:"accepted",subject:"Property software firm Re-Leased",object:event.object,source_quote:quote};
+  assert.equal(subjectCompanyForEvent(event,entities,{},[claim],[quote]).canonical_name,"Re-Leased");
+  for(const wrong of [quote.replace("raised A$183m","raised $183m"),quote.replace("has raised","has not raised")]) {
+    assert.notEqual(subjectCompanyForEvent(event,entities,{},[{...claim,source_quote:wrong}],[wrong])?.canonical_name,"Re-Leased");
+  }
+});
+
+test("named-company recovery binds the proceeds immediately after its own funding verb", () => {
+  const entities=[{entity_id:"EN-title",entity_type:"organization_candidate",canonical_name:"Property software firm Re-Leased",aliases:[]},{entity_id:"EN-city",entity_type:"organization_candidate",canonical_name:"AUCKLAND",aliases:[]}];
+  const event={event_id:"EV-wire",event_type:"funding",object:"A$183m",metrics:["$183m"],entities:entities.map(e=>e.entity_id),claim_refs:["CL-wire"]};
+  const quote="AUCKLAND, New Zealand, Dec. 2, 2026 /PRNewswire/ -- Software company Rival has raised A$1m and property company Re-Leased has raised A$183m.";
+  const claim={claim_id:"CL-wire",claim_type:"funding",verification_status:"accepted",subject:"Property software firm Re-Leased",object:event.object,source_quote:quote};
+  assert.equal(subjectCompanyForEvent(event,entities,{},[claim],[quote]).canonical_name,"Re-Leased");
+  const namedCity="Software company AUCKLAND has raised A$183m.";
+  assert.equal(subjectCompanyForEvent(event,entities,{},[{...claim,subject:"AUCKLAND",source_quote:namedCity}],[namedCity]).canonical_name,"AUCKLAND");
+});
