@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-03",
-    "currentDate": "2026-12-03",
-    "eventCount": 4607,
+    "latestDataDate": "2026-12-04",
+    "currentDate": "2026-12-04",
+    "eventCount": 4619,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -53,6 +53,310 @@
     ]
   },
   "events": [
+    {
+      "id": "EV-36aa7553721c8699",
+      "dataDate": "2026-12-04",
+      "date": "2026-12-03",
+      "updatedDate": "2026-12-03",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "announced",
+      "researchDeferral": "research_sources_insufficient",
+      "title": "NHS医生与前Palantir工程师创办的Assuric融资€2.29 million，加速医疗领域安全AI应用",
+      "originalTitle": "NHS doctor and ex-Palantir engineer’s Assuric raises €2.29 million to accelerate safe AI adoption in healthcare",
+      "subject": "Assuric",
+      "action": "funding",
+      "object": "£2 million Seed round",
+      "metrics": [
+        "€2.39 million",
+        "£2 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-61d8788bec8d013f"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [
+          {
+            "dimensionId": "industry",
+            "dimensionName": "行业",
+            "id": "healthcare_life_sciences",
+            "name": "医疗与生命科学",
+            "entityIds": [
+              "EN-61d8788bec8d013f"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-61d8788bec8d013f"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "industry",
+          "dimensionName": "行业",
+          "id": "healthcare_life_sciences",
+          "name": "医疗与生命科学",
+          "entityIds": [
+            "EN-61d8788bec8d013f"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-61d8788bec8d013f"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "industry",
+          "dimensionName": "行业",
+          "id": "healthcare_life_sciences",
+          "name": "医疗与生命科学",
+          "entityIds": [
+            "EN-61d8788bec8d013f"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-61d8788bec8d013f"
+      ],
+      "entityNames": [
+        "Assuric"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-00bb40f1bc865955",
+          "subject": "Assuric",
+          "object": "£2 million Seed round",
+          "quote": "Assuric, a London-based agentic compliance platform for HealthTech and healthcare, today announced a €2.39 million (£2 million) Seed round to help healthcare adopt AI at speed, without compromising safety and security."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-3cfa220f4f9afa61",
+          "publisher": "www.eu-startups.com",
+          "url": "https://www.eu-startups.com/2026/12/nhs-doctor-and-ex-palantir-engineers-assuric-raises-e2-29-million-to-accelerate-safe-ai-adoption-in-healthcare/"
+        }
+      ],
+      "sourceUrl": "https://www.eu-startups.com/2026/12/nhs-doctor-and-ex-palantir-engineers-assuric-raises-e2-29-million-to-accelerate-safe-ai-adoption-in-healthcare/",
+      "publisher": "www.eu-startups.com",
+      "sourceExcerpt": "Assuric, a London-based agentic compliance platform for HealthTech and healthcare, today announced a €2.39 million (£2 million) Seed round to help healthcare adopt AI at speed, without compromising safety and security."
+    },
+    {
+      "id": "EV-af93d6771dbf473c",
+      "dataDate": "2026-12-04",
+      "date": "2026-12-03",
+      "updatedDate": "2026-12-03",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "Aikido 估值翻两番至 $4B，成为欧洲最有价值的网络安全初创公司",
+      "originalTitle": "Aikido quadruples its valuation to $4B, becoming Europe&#8217;s most valuable cybersecurity startup",
+      "subject": "Aikido Security",
+      "action": "funding",
+      "object": "$370 million Series C funding round",
+      "metrics": [
+        "$370 million",
+        "$4 billion"
+      ],
+      "locations": [
+        "Europe"
+      ],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [
+          {
+            "dimensionId": "use_case",
+            "dimensionName": "应用场景",
+            "id": "security_operations",
+            "name": "安全运营",
+            "entityIds": [
+              "EN-bbfb7ac3e7bb9771"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "security_operations",
+          "name": "安全运营",
+          "entityIds": [
+            "EN-bbfb7ac3e7bb9771"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "security_operations",
+          "name": "安全运营",
+          "entityIds": [
+            "EN-bbfb7ac3e7bb9771"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-bbfb7ac3e7bb9771"
+      ],
+      "entityNames": [
+        "Aikido Security"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-f17fac0676897b97",
+          "subject": "Aikido Security",
+          "object": "$370 million Series C funding round",
+          "quote": "Aikido Security, a Belgium-based startup offering AI-powered security tools, announced Thursday that it raised $370 million in a new funding round, valuing it at $4 billion and making it Europe’s most valuable cybersecurity startup."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-59864ec184d322b8",
+          "publisher": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+        }
+      ],
+      "sourceUrl": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "publisher": "techcrunch.com",
+      "sourceExcerpt": "Aikido Security, a Belgium-based startup offering AI-powered security tools, announced Thursday that it raised $370 million in a new funding round, valuing it at $4 billion and making it Europe’s most valuable cybersecurity startup."
+    },
+    {
+      "id": "EV-b5d8c1b0b162cc72",
+      "dataDate": "2026-12-04",
+      "date": "2026-12-03",
+      "updatedDate": "2026-12-03",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "Suprema 融资 2500 万欧元，以扩大用于聚变、电网和 AI 数据中心的高温超导带材生产",
+      "originalTitle": "Suprema raises €25 million to scale superconducting tape production for fusion, power grids and AI data centres",
+      "subject": "Suprema",
+      "action": "raises",
+      "object": "€25 million to scale superconducting tape production for fusion, power grids and AI data centres",
+      "metrics": [
+        "€25 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-5d81c9fe74334407"
+      ],
+      "entityNames": [
+        "Suprema"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-1d15b5a4b9a4a9b3",
+          "subject": "Suprema",
+          "object": "€25 million to scale superconducting tape production for fusion, power grids and AI data centres",
+          "quote": "Suprema raises €25 million to scale superconducting tape production for fusion, power grids and AI data centres"
+        },
+        {
+          "id": "CL-b91034028eab62e8",
+          "subject": "Suprema",
+          "object": "€25 million to scale superconducting tape production for fusion, power grids and AI data centres",
+          "quote": "Suprema, a Rome-based startup producing high-temperature superconducting (HTS) tape, has raised €25 million in an oversubscribed Seed round."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-d1e80dc9c77b49fc",
+          "publisher": "www.eu-startups.com",
+          "url": "https://www.eu-startups.com/2026/12/italys-suprema-raises-e25-million-to-scale-production-of-superconducting-tape-critical-to-fusion-energy-power-grids-and-ai-data-centres/"
+        }
+      ],
+      "sourceUrl": "https://www.eu-startups.com/2026/12/italys-suprema-raises-e25-million-to-scale-production-of-superconducting-tape-critical-to-fusion-energy-power-grids-and-ai-data-centres/",
+      "publisher": "www.eu-startups.com",
+      "sourceExcerpt": "Suprema raises €25 million to scale superconducting tape production for fusion, power grids and AI data centres"
+    },
     {
       "id": "EV-daa760b5a1146bc0",
       "dataDate": "2026-12-03",
@@ -121,7 +425,7 @@
     },
     {
       "id": "EV-1221f6cad26653e4",
-      "dataDate": "2026-12-03",
+      "dataDate": "2026-12-04",
       "date": "2026-12-02",
       "updatedDate": "2026-12-02",
       "eventType": "funding",
@@ -166,7 +470,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-f57c4a9f84e8e4fc",
+          "id": "CL-b7be7277fefd9828",
           "subject": "Ora",
           "object": "$75M in funding across a seed round led by Index Ventures and Sequoia and a Series A led by Bessemer Venture Partners",
           "quote": "Ora emerged from stealth with $75M in funding across a seed round led by Index Ventures and Sequoia and a Series A led by Bessemer Venture Partners, with backing from prominent operators and investors, including Andrew Ng, Marc Benioff (Salesforce), and Aravind Srinivas (Perplexity)."
@@ -185,7 +489,7 @@
     },
     {
       "id": "EV-21c4a3b4d8e5bb2a",
-      "dataDate": "2026-12-03",
+      "dataDate": "2026-12-04",
       "date": "2026-12-02",
       "updatedDate": "2026-12-02",
       "eventType": "funding",
@@ -262,7 +566,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-abcb0dff69b3687d",
+          "id": "CL-fb48df8b79dac3a2",
           "subject": "OmAI联汇",
           "object": "，专注物理AI基础模型",
           "quote": "投资界（ID：pedaily2012）12月2日消息，OmAI联汇宣布完成新一轮融资，本轮融资获得多家产业资本及专业投资机构的共同支持。"
@@ -342,8 +646,76 @@
       "sourceExcerpt": "helps companies develop AI skills and improve productivity, has raised €2 million in a pre-seed funding round led by 360 Capital."
     },
     {
+      "id": "EV-57150b77a5ea9b8c",
+      "dataDate": "2026-12-04",
+      "date": "2026-12-02",
+      "updatedDate": "2026-12-02",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "announced",
+      "researchDeferral": "deepseek_json_quality_failed:cited_research_sources_insufficient",
+      "title": "GovAI 融资 1800 万美元，将 AI 智能体引入北美各地地方政府",
+      "originalTitle": "GovAI raises $18M to bring AI Agents to local governments across North America",
+      "subject": "GovAI",
+      "action": "funding",
+      "object": "US$10 million Series A led by Inovia",
+      "metrics": [
+        "$10 million"
+      ],
+      "locations": [
+        "US"
+      ],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-6ca72ab40098a70c",
+        "EN-b9776d7ddf459c9a"
+      ],
+      "entityNames": [
+        "GovAI",
+        "The"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-c27919a73dd18ac7",
+          "subject": "GovAI",
+          "object": "US$10 million Series A led by Inovia",
+          "quote": "The raise includes a US$10 million Series A led by Inovia, with participation from Spider, FCVC, Garage and nearly all of the company's earlier investors."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-d84bdc4dd63044f5",
+          "publisher": "www.prnewswire.com",
+          "url": "https://www.prnewswire.com/news-releases/govai-raises-18m-to-bring-ai-agents-to-local-governments-across-north-america-302954704.html"
+        }
+      ],
+      "sourceUrl": "https://www.prnewswire.com/news-releases/govai-raises-18m-to-bring-ai-agents-to-local-governments-across-north-america-302954704.html",
+      "publisher": "www.prnewswire.com",
+      "sourceExcerpt": "The raise includes a US$10 million Series A led by Inovia, with participation from Spider, FCVC, Garage and nearly all of the company's earlier investors."
+    },
+    {
       "id": "EV-d8d76f8b67bfcdb9",
-      "dataDate": "2026-12-03",
+      "dataDate": "2026-12-04",
       "date": "2026-12-02",
       "updatedDate": "2026-12-02",
       "eventType": "acquisition",
@@ -420,7 +792,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-c7ef947115e5620b",
+          "id": "CL-93f362ce8f204aa6",
           "subject": "Nebius",
           "object": "Tavily",
           "quote": "Elovic saw the problem firsthand at Tavily, a search engine for AI agents that he co-founded and that Nebius acquired in February."
@@ -428,7 +800,7 @@
       ],
       "sources": [
         {
-          "id": "SA-fdced81d5cf92f66",
+          "id": "SA-708f0ebeb67bdcdb",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
         }
@@ -436,6 +808,74 @@
       "sourceUrl": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
       "publisher": "techcrunch.com",
       "sourceExcerpt": "Elovic saw the problem firsthand at Tavily, a search engine for AI agents that he co-founded and that Nebius acquired in February."
+    },
+    {
+      "id": "EV-f8ee04e6bafa7352",
+      "dataDate": "2026-12-04",
+      "date": "2026-12-02",
+      "updatedDate": "2026-12-02",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "completed",
+      "researchDeferral": "research_sources_insufficient",
+      "title": "房地产软件公司Re-Leased融资1.83亿澳元，以扩展其AI产品",
+      "originalTitle": "Property software firm Re-Leased raises A$183m to grow its AI offering",
+      "subject": "Property software firm Re-Leased",
+      "action": "raises",
+      "object": "A$183m to grow its AI offering",
+      "metrics": [
+        "$183m"
+      ],
+      "locations": [
+        "US"
+      ],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-f2aeb08eacbcab2b",
+        "EN-dc930d31d2ac87e5"
+      ],
+      "entityNames": [
+        "Property software firm Re-Leased",
+        "AUCKLAND"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-44826adbacfcd8f3",
+          "subject": "Property software firm Re-Leased",
+          "object": "A$183m to grow its AI offering",
+          "quote": "AUCKLAND, New Zealand, Dec. 2, 2026 /PRNewswire/ -- Commercial property software company Re-Leased has raised A$183m (US 120m) in a Series C round led by US growth equity firm FTV Capital, as it develops AI that can take over the day-to-day admin of running property portfolios."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-c615d210fe3ca24a",
+          "publisher": "www.prnewswire.com",
+          "url": "https://www.prnewswire.com/apac/news-releases/property-software-firm-re-leased-raises-a183m-to-grow-its-ai-offering-302954558.html"
+        }
+      ],
+      "sourceUrl": "https://www.prnewswire.com/apac/news-releases/property-software-firm-re-leased-raises-a183m-to-grow-its-ai-offering-302954558.html",
+      "publisher": "www.prnewswire.com",
+      "sourceExcerpt": "AUCKLAND, New Zealand, Dec. 2, 2026 /PRNewswire/ -- Commercial property software company Re-Leased has raised A$183m (US 120m) in a Series C round led by US growth equity firm FTV Capital, as it develops AI that can take over the day-to-day admin of running property portfolios."
     },
     {
       "id": "EV-16b0a1b2bd8501c4",
@@ -569,8 +1009,121 @@
       "sourceExcerpt": "Italian technology company Newtwen has raised €7.5 million in an"
     },
     {
+      "id": "EV-2afd1c73713ed3ab",
+      "dataDate": "2026-12-04",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "completed",
+      "researchDeferral": "research_sources_insufficient",
+      "title": "意大利Newtwen融资750万欧元，推动其Twin Fabrica平台成为片上物理AI的首选解决方案",
+      "originalTitle": "Italy’s Newtwen raises €7.5 million to make its Twin Fabrica platform the go-to solution for on-chip Physical AI",
+      "subject": "Italy’s Newtwen",
+      "action": "raises",
+      "object": "€7.5 million to make its Twin Fabrica platform the go-to solution for on-chip Physical AI",
+      "metrics": [
+        "€7.5 million",
+        "€7 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-569ea658b687862d"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-569ea658b687862d"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-569ea658b687862d"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-569ea658b687862d"
+      ],
+      "entityNames": [
+        "Italy’s Newtwen"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-d10eaee639470124",
+          "subject": "Italy’s Newtwen",
+          "object": "€7.5 million to make its Twin Fabrica platform the go-to solution for on-chip Physical AI",
+          "quote": "Italy’s Newtwen raises €7.5 million to make its Twin Fabrica platform the go-to solution for on-chip Physical AI"
+        },
+        {
+          "id": "CL-fe79fc394c1128e8",
+          "subject": "Italy’s Newtwen",
+          "object": "€7.5 million to make its Twin Fabrica platform the go-to solution for on-chip Physical AI",
+          "quote": "Newtwen, a Padua-based DeepTech startup developing embedded intelligence software that enables hardware to monitor and predict its internal physical conditions in real time, has raised €7.5 million in an oversubscribed funding round."
+        },
+        {
+          "id": "CL-731c992714cf9772",
+          "subject": "Italy’s Newtwen",
+          "object": "€7.5 million to make its Twin Fabrica platform the go-to solution for on-chip Physical AI",
+          "quote": "This funding round follows Newtwen’s €7 million Seed round in 2023."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-c45bb9c338b0b702",
+          "publisher": "www.eu-startups.com",
+          "url": "https://www.eu-startups.com/2026/12/italys-newtwen-raises-e7-5-million-to-make-its-twin-fabrica-platform-the-go-to-solution-for-on-chip-physical-ai"
+        }
+      ],
+      "sourceUrl": "https://www.eu-startups.com/2026/12/italys-newtwen-raises-e7-5-million-to-make-its-twin-fabrica-platform-the-go-to-solution-for-on-chip-physical-ai",
+      "publisher": "www.eu-startups.com",
+      "sourceExcerpt": "Italy’s Newtwen raises €7.5 million to make its Twin Fabrica platform the go-to solution for on-chip Physical AI"
+    },
+    {
       "id": "EV-3c87656e3a9f56b9",
-      "dataDate": "2026-12-03",
+      "dataDate": "2026-12-04",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
@@ -615,7 +1168,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-afca3f44b354ddf0",
+          "id": "CL-2f879976f558bdaf",
           "subject": "首发| 友机技术",
           "object": "，中国移动链长基金领投",
           "quote": "投资界获悉，专注于机加工的工业AI公司友机技术已完成由中国移动链长基金领投的近三亿元B轮融资。"
@@ -634,7 +1187,7 @@
     },
     {
       "id": "EV-43717dea3c80f75e",
-      "dataDate": "2026-12-03",
+      "dataDate": "2026-12-04",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
@@ -711,7 +1264,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-8042fa7d5e10f740",
+          "id": "CL-ceac9ae73378b1f3",
           "subject": "HALI BUTTONS",
           "object": "，打造 Physical AI 时代双栖智能体生态",
           "quote": "投资界（ID：pedaily2012）12月1日消息，近日，Physical AI 科技企业 HALI BUTTONS 完成近千万美元天使轮融资，由源一资本、真知创投、MULAN VENTURES 领投。"
@@ -730,7 +1283,7 @@
     },
     {
       "id": "EV-4868603ba0199061",
-      "dataDate": "2026-12-03",
+      "dataDate": "2026-12-04",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "acquisition",
@@ -771,7 +1324,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-e2edf16efd575425",
+          "id": "CL-fb71a425d3d32a50",
           "subject": "Aries Global",
           "object": "more than 10 businesses, including IS Decisions",
           "quote": "To date, the startup has acquired more than 10 businesses, including IS Decisions, a 26-year-old French security and access management software company."
@@ -779,7 +1332,7 @@
       ],
       "sources": [
         {
-          "id": "SA-eff3a54ed0d06256",
+          "id": "SA-6b627a535a3f9d0d",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
         }
@@ -787,6 +1340,117 @@
       "sourceUrl": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
       "publisher": "techcrunch.com",
       "sourceExcerpt": "To date, the startup has acquired more than 10 businesses, including IS Decisions, a 26-year-old French security and access management software company."
+    },
+    {
+      "id": "EV-6cfd616213869b4d",
+      "dataDate": "2026-12-04",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "Northzone 投资的 Reonic 融资超 4000 万欧元，以扩展面向可再生能源安装商的 AI 平台",
+      "originalTitle": "Northzone-backed Reonic raises over €40 million to scale its AI platform for renewable energy installers",
+      "subject": "Northzone-backed Reonic",
+      "action": "raises",
+      "object": "over €40 million to scale its AI platform for renewable energy installers",
+      "metrics": [
+        "€40 million",
+        "€13 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [
+          {
+            "dimensionId": "product_form",
+            "dimensionName": "产品形态",
+            "id": "enterprise_software_platform",
+            "name": "企业软件平台",
+            "entityIds": [
+              "EN-3a80455d5300b722"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "enterprise_software_platform",
+          "name": "企业软件平台",
+          "entityIds": [
+            "EN-3a80455d5300b722"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "enterprise_software_platform",
+          "name": "企业软件平台",
+          "entityIds": [
+            "EN-3a80455d5300b722"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-3a80455d5300b722"
+      ],
+      "entityNames": [
+        "Northzone-backed Reonic"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-f31063166401d2f4",
+          "subject": "Northzone-backed Reonic",
+          "object": "over €40 million to scale its AI platform for renewable energy installers",
+          "quote": "Northzone-backed Reonic raises over €40 million to scale its AI platform for renewable energy installers"
+        },
+        {
+          "id": "CL-7c5981cde88692ac",
+          "subject": "Northzone-backed Reonic",
+          "object": "over €40 million to scale its AI platform for renewable energy installers",
+          "quote": "Reonic, a Berlin-based startup building an AI operating system for renewable energy installers, has raised more than €40 million in Series B funding to enhance its AI capabilities and expand to new customers and markets."
+        },
+        {
+          "id": "CL-01537509ba05767c",
+          "subject": "Northzone-backed Reonic",
+          "object": "over €40 million to scale its AI platform for renewable energy installers",
+          "quote": "In September 2024, it announced a €13 million Series A funding round led by Northzone."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-15f8c20e922fc57c",
+          "publisher": "www.eu-startups.com",
+          "url": "https://www.eu-startups.com/2026/12/northzone-backed-reonic-raises-over-e40-million-to-scale-its-ai-platform-for-renewable-energy-installers"
+        }
+      ],
+      "sourceUrl": "https://www.eu-startups.com/2026/12/northzone-backed-reonic-raises-over-e40-million-to-scale-its-ai-platform-for-renewable-energy-installers",
+      "publisher": "www.eu-startups.com",
+      "sourceExcerpt": "Northzone-backed Reonic raises over €40 million to scale its AI platform for renewable energy installers"
     },
     {
       "id": "EV-6e3c480c0576a90e",
@@ -851,8 +1515,113 @@
       "sourceExcerpt": "AI fraud detection platform Veridox has raised $6.5 million in a seed funding"
     },
     {
+      "id": "EV-739eaf9ff29c30e9",
+      "dataDate": "2026-12-04",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "Augment 融资 1 亿美元，以在货运与分销领域扩展 AI 智能体",
+      "originalTitle": "Augment raises $100 million to expand AI agents across freight and distribution",
+      "subject": "Augment",
+      "action": "raises",
+      "object": "$100 million to expand AI agents across freight and distribution",
+      "metrics": [
+        "$100 million",
+        "$85 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-5d69825fe9a39338"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-5d69825fe9a39338"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-5d69825fe9a39338"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-5d69825fe9a39338"
+      ],
+      "entityNames": [
+        "Augment"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-a15d62e6223c3fb1",
+          "subject": "Augment",
+          "object": "$100 million to expand AI agents across freight and distribution",
+          "quote": "Augment, a San Francisco-based startup developing AI agents for freight and wholesale distribution, raised $100 million in a Series B round led by Generation Investment Management, the company announced Tuesday, Dec. 1."
+        },
+        {
+          "id": "CL-dd12f52044f6eaa1",
+          "subject": "Augment",
+          "object": "$100 million to expand AI agents across freight and distribution",
+          "quote": "The funding comes about 15 months after Augment announced an $85 million Series A round led by Redpoint Ventures in September 2025."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-29b6a9df74fe78ff",
+          "publisher": "www.freightwaves.com",
+          "url": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution"
+        }
+      ],
+      "sourceUrl": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution",
+      "publisher": "www.freightwaves.com",
+      "sourceExcerpt": "Augment, a San Francisco-based startup developing AI agents for freight and wholesale distribution, raised $100 million in a Series B round led by Generation Investment Management, the company announced Tuesday, Dec. 1."
+    },
+    {
       "id": "EV-8a739805e61f17ee",
-      "dataDate": "2026-12-03",
+      "dataDate": "2026-12-04",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
@@ -897,7 +1666,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-2e9dc56984f8df24",
+          "id": "CL-0f86e14ff2825772",
           "subject": "OceanBase 首轮",
           "object": "将完成，CEO 杨冰发全员信剑指全球化 AI Data Infra 公司",
           "quote": "IT之家 12 月 1 日消息，据新浪科技今天报道，OceanBase 首轮融资规模预计超过 40 亿元，有望创下中国数据库行业单轮融资纪录。"
@@ -1037,7 +1806,7 @@
     },
     {
       "id": "EV-9b814b870a214d12",
-      "dataDate": "2026-12-03",
+      "dataDate": "2026-12-04",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
@@ -1085,13 +1854,13 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-f91078b5137febe9",
+          "id": "CL-6ec55350ab7e4336",
           "subject": "OpenAI struggles to",
           "object": "$20 billion funding round as investors balk at its valuation and $13.5 billion loss",
           "quote": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss"
         },
         {
-          "id": "CL-fce49c5a2db6a429",
+          "id": "CL-aae67a286cc26c37",
           "subject": "OpenAI struggles to",
           "object": "$20 billion funding round as investors balk at its valuation and $13.5 billion loss",
           "quote": "OpenAI is reportedly struggling to close a planned $20 billion funding round, even though it has already scaled back its original target."
@@ -1110,20 +1879,20 @@
     },
     {
       "id": "EV-b52b7705dc07d839",
-      "dataDate": "2026-12-03",
+      "dataDate": "2026-12-04",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
       "eventTypeLabel": "融资",
       "eventGroup": "融资与并购",
-      "status": "completed",
-      "statusLabel": "已完成",
+      "status": "announced",
+      "statusLabel": "已公布",
       "publicationStatus": "verified",
-      "title": "Soket AI 完成 2700 万美元种子轮融资",
-      "originalTitle": "Soket AI raises $27 Mn seed round",
+      "title": "印度领投Soket 2700万美元融资轮，此前风投对其AI模型雄心犹豫不决",
+      "originalTitle": "India leads Soket&#8217;s $27M round after VCs balked at its AI model ambitions",
       "subject": "Soket AI",
-      "action": "raises",
-      "object": "$27 Mn seed round",
+      "action": "funding",
+      "object": "$27 million seed financing round led by the Indian government",
       "metrics": [
         "$27 million",
         "Rs 249 crore"
@@ -1154,7 +1923,13 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-e45d8b2bafe82f5c",
+          "id": "CL-e4904b8bca896cda",
+          "subject": "Soket AI",
+          "object": "$27 million seed financing round led by the Indian government",
+          "quote": "the Indian government has led a $27 million seed financing round for Bengaluru-based Soket AI"
+        },
+        {
+          "id": "CL-07f7be4cc208224b",
           "subject": "Soket AI",
           "object": "$27 Mn seed round",
           "quote": "Bengaluru-based artificial intelligence startup Soket AI has raised $27 million (around Rs 249 crore) in a seed funding round, combining government-backed support under the IndiaAI Mission with investments from Bajaj Finance, Pennant Technologies and Finvolve."
@@ -1162,14 +1937,19 @@
       ],
       "sources": [
         {
+          "id": "SA-9bc2e0acddbc3a0e",
+          "publisher": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+        },
+        {
           "id": "SA-8dffbad6bc13ce10",
           "publisher": "entrackr.com",
           "url": "https://entrackr.com/news/soket-ai-raises-27-mn-seed-round-12856725"
         }
       ],
-      "sourceUrl": "https://entrackr.com/news/soket-ai-raises-27-mn-seed-round-12856725",
-      "publisher": "entrackr.com",
-      "sourceExcerpt": "Bengaluru-based artificial intelligence startup Soket AI has raised $27 million (around Rs 249 crore) in a seed funding round, combining government-backed support under the IndiaAI Mission with investments from Bajaj Finance, Pennant Technologies and Finvolve."
+      "sourceUrl": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+      "publisher": "techcrunch.com",
+      "sourceExcerpt": "the Indian government has led a $27 million seed financing round for Bengaluru-based Soket AI"
     },
     {
       "id": "EV-bef124a12f02a29b",
@@ -1382,7 +2162,7 @@
     },
     {
       "id": "EV-f60602889b545cda",
-      "dataDate": "2026-12-03",
+      "dataDate": "2026-12-04",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
@@ -1425,7 +2205,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-caaf93d964b905e9",
+          "id": "CL-c5802c06cbd4f84f",
           "subject": "FoodMarble",
           "object": "$8.9M to use breath tests and AI to decode the gut microbiome",
           "quote": "FoodMarble, a digestive health startup, announced on Tuesday it’s raised $8.9 million in Series A funding to expand its gut-sensing technology platform."
@@ -1433,7 +2213,7 @@
       ],
       "sources": [
         {
-          "id": "SA-dc51d038cf619ded",
+          "id": "SA-2d801c1b9b59ce42",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/"
         }
@@ -1506,7 +2286,7 @@
     },
     {
       "id": "EV-ff4d1caedabc0bf8",
-      "dataDate": "2026-12-03",
+      "dataDate": "2026-12-04",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
@@ -1549,7 +2329,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-c85f35f74ce213c8",
+          "id": "CL-1b72b031ef25d3a9",
           "subject": "迁移科技",
           "object": "，推动物理智能体全球落地",
           "quote": "投资界（ID：pedaily2012）12月1日消息，近日，迁移科技宣布完成Pre-C轮系列融资，累计融资金额近2亿元人民币。"
@@ -1707,7 +2487,7 @@
     },
     {
       "id": "EV-baaefb4d68a9f83d",
-      "dataDate": "2026-12-03",
+      "dataDate": "2026-12-04",
       "date": "2026-11-30",
       "updatedDate": "2026-11-30",
       "eventType": "funding",
@@ -1750,7 +2530,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-8fd7c800c7498942",
+          "id": "CL-967f9a6dd1049c6f",
           "subject": "首发|英集动力",
           "object": "，能源系统 Physical AI 进化并落地应用",
           "quote": "投资界（ID：pedaily2012）11月30日消息，英集动力宣布完成C轮亿元融资。"
@@ -1768,8 +2548,104 @@
       "sourceExcerpt": "投资界（ID：pedaily2012）11月30日消息，英集动力宣布完成C轮亿元融资。"
     },
     {
+      "id": "EV-bf713444cc6b56d3",
+      "dataDate": "2026-12-04",
+      "date": "2026-11-30",
+      "updatedDate": "2026-11-30",
+      "eventType": "acquisition",
+      "eventTypeLabel": "并购",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "AI 智能体新闻简报：融资、新工具与行业变革",
+      "originalTitle": "AI Agents News Brief: Funding, New Tools, and Industry Shifts",
+      "subject": "Prefect",
+      "action": "acquisition",
+      "object": "ThruWire",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-f344a3efa4668566"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-f344a3efa4668566"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-f344a3efa4668566"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-f344a3efa4668566"
+      ],
+      "entityNames": [
+        "Prefect"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-c47c9fe62987a838",
+          "subject": "Prefect",
+          "object": "ThruWire",
+          "quote": "Prefect acquired ThruWire to integrate checkpoint technology for long-running AI agents"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-801c91b906cb2de9",
+          "publisher": "aiagentsdirectory.com",
+          "url": "https://aiagentsdirectory.com/news/ai-agents-news-brief-funding-new-tools-and-industry-shifts"
+        }
+      ],
+      "sourceUrl": "https://aiagentsdirectory.com/news/ai-agents-news-brief-funding-new-tools-and-industry-shifts",
+      "publisher": "aiagentsdirectory.com",
+      "sourceExcerpt": "Prefect acquired ThruWire to integrate checkpoint technology for long-running AI agents"
+    },
+    {
       "id": "EV-c6376a098bb9e926",
-      "dataDate": "2026-12-03",
+      "dataDate": "2026-12-04",
       "date": "2026-11-30",
       "updatedDate": "2026-11-30",
       "eventType": "funding",
@@ -1793,7 +2669,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-803ef76ae11ab66c"
+          "CL-9d084ac1df953954"
         ]
       },
       "missingFields": [],
@@ -1891,7 +2767,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-803ef76ae11ab66c",
+          "id": "CL-9d084ac1df953954",
           "subject": "华脑安全",
           "object": "近亿元天使轮",
           "quote": "投资界（ID：pedaily2012）11月30日消息，华脑安全宣布完成近亿元天使轮融资，由上海国投先导、道彤投资等机构投资，资金将主要用于销售体系建设、工业安全脑机专用大模型深度研发，以及医疗级产品的型式检验和研究性临床工作。"
@@ -2323,7 +3199,7 @@
     },
     {
       "id": "EV-11328b5d1c9282f8",
-      "dataDate": "2026-12-03",
+      "dataDate": "2026-12-04",
       "date": "2026-11-27",
       "updatedDate": "2026-11-27",
       "eventType": "funding",
@@ -2349,7 +3225,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-aab8c0ecb3c7b597"
+          "CL-db3bcc780d49ea8a"
         ]
       },
       "missingFields": [],
@@ -2417,7 +3293,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-aab8c0ecb3c7b597",
+          "id": "CL-db3bcc780d49ea8a",
           "subject": "IsomorphicLabs",
           "object": "50亿美元的C轮融资",
           "quote": "11月17日，谷歌DeepMind旗下的AI制药公司IsomorphicLabs发布公告称，完成50亿美元的C轮融资。"
@@ -375271,6 +376147,66 @@
       "sourceExcerpt": "OpenAI发布MedChemBench，通用大模型逼近药物化学专家任务医曜2026-11-23"
     },
     {
+      "id": "EV-ae5ef80fa439ec1c",
+      "dataDate": "2026-12-04",
+      "date": "2026-12-02",
+      "updatedDate": "2026-12-02",
+      "eventType": "product_release",
+      "eventTypeLabel": "产品发布",
+      "eventGroup": "模型、产品与服务",
+      "status": "disputed",
+      "statusLabel": "存在争议",
+      "publicationStatus": "disputed",
+      "title": "早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月",
+      "originalTitle": "",
+      "subject": "undisclosed_subject",
+      "action": "product_release",
+      "object": "早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-2c348893efb2316e"
+      ],
+      "entityNames": [
+        "StepFun"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-938a3db86ced7363",
+          "subject": "undisclosed_subject",
+          "object": "早报｜巴菲特逝世，享年96岁/「词元」「手搓」领衔十大流行语/追觅否认业务停摆两个月",
+          "quote": "✨阶跃星辰发布旗舰模型 Step 5，推理耗用更少 Token"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-6156c624ee3b5487",
+          "publisher": "www.163.com",
+          "url": "https://www.163.com/dy/article/LD4L87KS05118O8G.html"
+        }
+      ],
+      "sourceUrl": "https://www.163.com/dy/article/LD4L87KS05118O8G.html",
+      "publisher": "www.163.com",
+      "sourceExcerpt": "✨阶跃星辰发布旗舰模型 Step 5，推理耗用更少 Token"
+    },
+    {
       "id": "EV-1c4939371a435f9f",
       "dataDate": "2026-11-23",
       "date": "2026-11-17",
@@ -567860,6 +568796,186 @@
       "sourceExcerpt": "one thing we’d like to do soon is to create a language model with the approximate capability of GPT-3 that can run locally on consumer hardware and release that."
     },
     {
+      "id": "EV-8211936e30c4eee9",
+      "dataDate": "2026-12-04",
+      "date": "2026-12-03",
+      "updatedDate": "2026-12-03",
+      "eventType": "ipo_listing",
+      "eventTypeLabel": "IPO 与上市",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "AI四周年，人类在焦虑什么？",
+      "originalTitle": "",
+      "subject": "MiniMax",
+      "action": "ipo_listing",
+      "object": "港交所",
+      "metrics": [],
+      "locations": [],
+      "marketScope": {
+        "market_region": "CN",
+        "china_market_match": true,
+        "china_market_basis": [
+          "actor_origin"
+        ],
+        "source_registry_ids": [],
+        "claim_refs": [
+          "CL-0e172aa73955cc2b"
+        ]
+      },
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-1d79127e9d90e89b",
+        "EN-e1517be14d06cdb7"
+      ],
+      "entityNames": [
+        "智谱AI",
+        "MiniMax"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-0e172aa73955cc2b",
+          "subject": "MiniMax",
+          "object": "港交所",
+          "quote": "今年1月，智谱和MiniMax前后脚登陆港交所，随后又迅速启动回A进程。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-8d3e536e9d717773",
+          "publisher": "m.pedaily.cn",
+          "url": "https://m.pedaily.cn/news/572759"
+        }
+      ],
+      "sourceUrl": "https://m.pedaily.cn/news/572759",
+      "publisher": "m.pedaily.cn",
+      "sourceExcerpt": "今年1月，智谱和MiniMax前后脚登陆港交所，随后又迅速启动回A进程。"
+    },
+    {
+      "id": "EV-4b4848b79d816585",
+      "dataDate": "2026-12-04",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "organization_people",
+      "eventTypeLabel": "组织与人员",
+      "eventGroup": "组织、政策与法律",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "梁文锋加快布局物理 AI，DeepSeek 被曝小规模招聘具身智能人才",
+      "originalTitle": "",
+      "subject": "DeepSeek",
+      "action": "organization_people",
+      "object": "具身智能方向人才招聘",
+      "metrics": [],
+      "locations": [],
+      "marketScope": {
+        "market_region": "CN",
+        "china_market_match": true,
+        "china_market_basis": [
+          "actor_origin"
+        ],
+        "source_registry_ids": [],
+        "claim_refs": [
+          "CL-5a0ccc398ba93904"
+        ]
+      },
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-6f7ac1823da81d2e"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-6f7ac1823da81d2e"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-6f7ac1823da81d2e"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-6f7ac1823da81d2e"
+      ],
+      "entityNames": [
+        "DeepSeek"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-5a0ccc398ba93904",
+          "subject": "DeepSeek",
+          "object": "具身智能方向人才招聘",
+          "quote": "有猎头人士透露 DeepSeek 团队正在招聘具身智能方向人才，岗位“除了模型，也有本体层面的”。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-8db028dfa7f24c9a",
+          "publisher": "www.ithome.com",
+          "url": "https://www.ithome.com/1/035/296.htm"
+        }
+      ],
+      "sourceUrl": "https://www.ithome.com/1/035/296.htm",
+      "publisher": "www.ithome.com",
+      "sourceExcerpt": "有猎头人士透露 DeepSeek 团队正在招聘具身智能方向人才，岗位“除了模型，也有本体层面的”。"
+    },
+    {
       "id": "EV-5ce52c02dc22c5e2",
       "dataDate": "2026-12-02",
       "date": "2026-12-01",
@@ -568021,7 +569137,7 @@
     },
     {
       "id": "EV-b93061e5890d8bd3",
-      "dataDate": "2026-12-03",
+      "dataDate": "2026-12-04",
       "date": "2026-11-29",
       "updatedDate": "2026-11-29",
       "eventType": "organization_restructuring",
@@ -568062,7 +569178,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-276896f4ce62477f",
+          "id": "CL-3065fd88638c1455",
           "subject": "Rocket",
           "object": "shutting down by the end of December",
           "quote": "Rocket, an Indian AI startup that sought to compete with the likes of Lovable and Replit in the vibe-coding tools market, is shutting down by the end of December, the company has informed its users."
@@ -568070,7 +569186,7 @@
       ],
       "sources": [
         {
-          "id": "SA-d8961a5afe84320b",
+          "id": "SA-464bb1b1cca9f01b",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
         }

@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-03",
-    "currentDate": "2026-12-03",
-    "eventCount": 4607,
+    "latestDataDate": "2026-12-04",
+    "currentDate": "2026-12-04",
+    "eventCount": 4619,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,27 +61,33 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 4,
-    "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 4,
+    "current_round_count": 5,
+    "historical_or_ambiguous_count": 2,
+    "portfolio_company_count": 5,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-06-25",
-    "latest_disclosed_at": "2026-10-21",
+    "latest_disclosed_at": "2026-12-01",
     "role_counts": {
-      "historical_or_ambiguous": 1,
+      "historical_or_ambiguous": 2,
       "lead": 1,
-      "participant": 3
+      "participant": 4
     },
     "round_codes": [
       "multi_round",
       "series_a",
+      "series_b",
       "series_e"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-5d69825fe9a39338",
+        "canonical_entity_id": "",
+        "name": "Augment"
+      },
       {
         "entity_id": "EN-d27608cca9b65f91",
         "canonical_entity_id": "",
@@ -104,6 +110,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-55fce48403dda68c",
+        "funding_insight_id": "FI-aa089468e53f5127",
+        "event_ids": [
+          "EV-739eaf9ff29c30e9"
+        ],
+        "company_entity_id": "EN-5d69825fe9a39338",
+        "company_canonical_entity_id": "",
+        "company_name": "Augment",
+        "round": "B轮",
+        "round_code": "series_b",
+        "round_original": "B轮",
+        "amount_original": "$100 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 100000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1 亿美元"
+        },
+        "announced_at": "2026-12-01",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-61a92528b97405b6",
+            "source_url": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution",
+            "source_title": "Augment 融资 1 亿美元，以在货运与分销领域扩展 AI 智能体",
+            "source_content_hash": "ebd5fd580c651be0011e2cc9d6eafb9aafaa7e7becde5d8c1dbf4ffe5469211b",
+            "quote": "Existing investors such as Redpoint Ventures, 8VC, Shopify Ventures, Autotech Ventures and Socium Ventures also participated.",
+            "quote_hash": "98b1c202d3448484f1ba2f4e59367ed2455f6da8ca6d439c394554d5bf41fc34"
+          }
+        ]
+      },
       {
         "activity_id": "IA-b7086053cefd4915",
         "funding_insight_id": "FI-b875723282f11479",
@@ -265,6 +311,38 @@
         ]
       },
       {
+        "activity_id": "IA-fd9d6c7c8e01a9a4",
+        "funding_insight_id": "FI-aa089468e53f5127",
+        "event_ids": [
+          "EV-739eaf9ff29c30e9"
+        ],
+        "company_entity_id": "EN-5d69825fe9a39338",
+        "company_canonical_entity_id": "",
+        "company_name": "Augment",
+        "round": "历史轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "",
+        "amount_original": "",
+        "amount_normalized": null,
+        "announced_at": "",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "unknown",
+        "scope": "historical_or_ambiguous",
+        "role": "Series A 领投",
+        "role_code": "historical_or_ambiguous",
+        "evidence": [
+          {
+            "source_id": "FISRC-61a92528b97405b6",
+            "source_url": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution",
+            "source_title": "Augment 融资 1 亿美元，以在货运与分销领域扩展 AI 智能体",
+            "source_content_hash": "ebd5fd580c651be0011e2cc9d6eafb9aafaa7e7becde5d8c1dbf4ffe5469211b",
+            "quote": "an $85 million Series A round led by Redpoint Ventures in September 2025",
+            "quote_hash": "d7b399b957bcbc9b9d4c5ef05555d4510646cd57cdf1dc08a27753b8f9e7c981"
+          }
+        ]
+      },
+      {
         "activity_id": "IA-660b0f64474a2f8f",
         "funding_insight_id": "FI-36310666a49716b1",
         "event_ids": [
@@ -299,6 +377,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-61a92528b97405b6",
+        "source_url": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution",
+        "source_title": "Augment 融资 1 亿美元，以在货运与分销领域扩展 AI 智能体",
+        "source_content_hash": "ebd5fd580c651be0011e2cc9d6eafb9aafaa7e7becde5d8c1dbf4ffe5469211b",
+        "quote": "Existing investors such as Redpoint Ventures, 8VC, Shopify Ventures, Autotech Ventures and Socium Ventures also participated.",
+        "quote_hash": "98b1c202d3448484f1ba2f4e59367ed2455f6da8ca6d439c394554d5bf41fc34"
+      },
+      {
         "source_id": "FISRC-c4c53e6f607010be",
         "source_url": "https://legora.com/blog/series-e",
         "source_title": "Legora raises $550 million Series E at $8.8 billion valuation to accelerate growth",
@@ -329,6 +415,14 @@
         "source_content_hash": "314c02d8610d1604",
         "quote": "Other participating investors included Redpoint Ventures",
         "quote_hash": "8ec1c22dd9b07ac33c842f8d3fe5044c8e05058b99d4fa15511e9ce60c5a20c2"
+      },
+      {
+        "source_id": "FISRC-61a92528b97405b6",
+        "source_url": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution",
+        "source_title": "Augment 融资 1 亿美元，以在货运与分销领域扩展 AI 智能体",
+        "source_content_hash": "ebd5fd580c651be0011e2cc9d6eafb9aafaa7e7becde5d8c1dbf4ffe5469211b",
+        "quote": "an $85 million Series A round led by Redpoint Ventures in September 2025",
+        "quote_hash": "d7b399b957bcbc9b9d4c5ef05555d4510646cd57cdf1dc08a27753b8f9e7c981"
       },
       {
         "source_id": "FISRC-897ee0f062e50b23",
@@ -366,16 +460,16 @@
           "source_id": "redpoint_scott_case"
         },
         {
+          "description": "融资来源记录：Augment · B轮 · 2026-12-01 · 本轮参投 · $100 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-61a92528b97405b6"
+        },
+        {
           "description": "融资来源记录：Legora · E轮 · 2026-10-21 · 本轮参投 · €489 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-c4c53e6f607010be"
         },
         {
           "description": "融资来源记录：Restate · A轮 · 2026-09-30 · 本轮参投 · $20 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-32de5b12bdde4fb9"
-        },
-        {
-          "description": "融资来源记录：Glow · A轮 · 2026-07-22 · 本轮领投 · $180 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-e192dd3fe1a72590"
         }
       ],
       "contacts": [
@@ -421,6 +515,14 @@
           "quote_hash": "e30584648a0302fd0003eff79ad376e340036737d6597da397d309434eb14bdc"
         },
         {
+          "source_id": "FISRC-61a92528b97405b6",
+          "source_url": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution",
+          "source_title": "Augment 融资 1 亿美元，以在货运与分销领域扩展 AI 智能体",
+          "source_content_hash": "ebd5fd580c651be0011e2cc9d6eafb9aafaa7e7becde5d8c1dbf4ffe5469211b",
+          "quote": "Existing investors such as Redpoint Ventures, 8VC, Shopify Ventures, Autotech Ventures and Socium Ventures also participated.",
+          "quote_hash": "98b1c202d3448484f1ba2f4e59367ed2455f6da8ca6d439c394554d5bf41fc34"
+        },
+        {
           "source_id": "FISRC-c4c53e6f607010be",
           "source_url": "https://legora.com/blog/series-e",
           "source_title": "Legora raises $550 million Series E at $8.8 billion valuation to accelerate growth",
@@ -435,17 +537,21 @@
           "source_content_hash": "ce24b87fe266c679159d33ab6c8259293300502d15d5bad088c96b5066cd55da",
           "quote": "That momentum has led Restate to secure a $20 million Series A led by Singular with participation from Redpoint Ventures and Capital One Ventures.",
           "quote_hash": "1af7de2513626c0c9424a5489c8c777f2cab19344ad912266c0f7e458ddae4fe"
-        },
-        {
-          "source_id": "FISRC-e192dd3fe1a72590",
-          "source_url": "https://www.glow.io/news/glow-emerges-from-stealth-with-180-million",
-          "source_title": "Glow 结束隐身模式，融资 1.8 亿美元，旨在 AI 时代重塑终端安全",
-          "source_content_hash": "7a2e33a3e219eacb969730930bf8937540244e2a11faaace4cdc936155dbce17",
-          "quote": "The round was led by Sequoia, Cyberstarts, Greenoaks, and Redpoint Ventures, with participation from Index Ventures, Swish Ventures, Lux Capital, Operator Collective, and Holly Ventures.",
-          "quote_hash": "fb002ae0379ebf35e28fce1f6938f77aa1f0a20cd1f7b5ac48fd381f8c2bc702"
         }
       ],
       "last_verified_at": "2026-10-02"
+    },
+    "translations": {
+      "zh-CN": {
+        "activities[5].role": {
+          "text": "Series A 领投",
+          "source_hash": "9dc315c2d030c9a91d0875c615446b332950b1124b561ac00b2f3978572ccf24",
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash",
+          "translated_at": "2026-10-01T16:28:16.913Z",
+          "status": "translated"
+        }
+      }
     }
   }
 }

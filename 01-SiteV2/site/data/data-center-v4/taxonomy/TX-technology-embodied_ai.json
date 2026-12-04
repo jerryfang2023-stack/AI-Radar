@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-03",
-    "currentDate": "2026-12-03",
-    "eventCount": 4607,
+    "latestDataDate": "2026-12-04",
+    "currentDate": "2026-12-04",
+    "eventCount": 4619,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -59,6 +59,7 @@
     "typeLabel": "技术",
     "valueId": "embodied_ai",
     "eventIds": [
+      "EV-2afd1c73713ed3ab",
       "EV-43717dea3c80f75e",
       "EV-e0d0a57df0d64210",
       "EV-d03ad90e15e62533",
@@ -195,10 +196,12 @@
       "EV-24a536bc53a87050",
       "EV-e2d4132c671e3d41",
       "EV-3f8ba5855b64dd1a",
+      "EV-4b4848b79d816585",
       "EV-8082f31e5b1fabc6",
       "EV-08f736f61f2b46f3"
     ],
     "entityIds": [
+      "EN-569ea658b687862d",
       "EN-22bce14df231ec70",
       "EN-5e285f2b2f73ebb8",
       "EN-8729c58fc661e5db",
@@ -308,6 +311,7 @@
       "EN-7f6333102da9e8bd",
       "EN-89e3f0711b76932c",
       "EN-5e1fcba4c9f1cf69",
+      "EN-6f7ac1823da81d2e",
       "EN-5d29ba33b45111a1"
     ],
     "fdeIds": [
@@ -332,12 +336,97 @@
       "HW-1450585d9cd5879f"
     ],
     "firstSeen": "2026-01-12",
-    "lastSeen": "2026-12-03"
+    "lastSeen": "2026-12-04"
   },
   "events": [
     {
+      "id": "EV-2afd1c73713ed3ab",
+      "dataDate": "2026-12-04",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "completed",
+      "researchDeferral": "research_sources_insufficient",
+      "title": "意大利Newtwen融资750万欧元，推动其Twin Fabrica平台成为片上物理AI的首选解决方案",
+      "originalTitle": "Italy’s Newtwen raises €7.5 million to make its Twin Fabrica platform the go-to solution for on-chip Physical AI",
+      "subject": "Italy’s Newtwen",
+      "action": "raises",
+      "object": "€7.5 million to make its Twin Fabrica platform the go-to solution for on-chip Physical AI",
+      "metrics": [
+        "€7.5 million",
+        "€7 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-569ea658b687862d"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-569ea658b687862d"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-569ea658b687862d"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-569ea658b687862d"
+      ],
+      "entityNames": [
+        "Italy’s Newtwen"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.eu-startups.com/2026/12/italys-newtwen-raises-e7-5-million-to-make-its-twin-fabrica-platform-the-go-to-solution-for-on-chip-physical-ai",
+      "publisher": "www.eu-startups.com"
+    },
+    {
       "id": "EV-43717dea3c80f75e",
-      "dataDate": "2026-12-03",
+      "dataDate": "2026-12-04",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
@@ -27604,6 +27693,97 @@
       "publisher": "TechCrunch：AI（RSS）"
     },
     {
+      "id": "EV-4b4848b79d816585",
+      "dataDate": "2026-12-04",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "organization_people",
+      "eventTypeLabel": "组织与人员",
+      "eventGroup": "组织、政策与法律",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "梁文锋加快布局物理 AI，DeepSeek 被曝小规模招聘具身智能人才",
+      "originalTitle": "",
+      "subject": "DeepSeek",
+      "action": "organization_people",
+      "object": "具身智能方向人才招聘",
+      "metrics": [],
+      "locations": [],
+      "marketScope": {
+        "market_region": "CN",
+        "china_market_match": true,
+        "china_market_basis": [
+          "actor_origin"
+        ],
+        "source_registry_ids": [],
+        "claim_refs": [
+          "CL-5a0ccc398ba93904"
+        ]
+      },
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-6f7ac1823da81d2e"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-6f7ac1823da81d2e"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-6f7ac1823da81d2e"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-6f7ac1823da81d2e"
+      ],
+      "entityNames": [
+        "DeepSeek"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.ithome.com/1/035/296.htm",
+      "publisher": "www.ithome.com"
+    },
+    {
       "id": "EV-8082f31e5b1fabc6",
       "dataDate": "2026-11-10",
       "date": "2026-11-03",
@@ -28014,6 +28194,27 @@
   ],
   "entities": [
     {
+      "id": "EN-569ea658b687862d",
+      "name": "Italy’s Newtwen",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-2afd1c73713ed3ab"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-technology-embodied_ai"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-01",
+      "lastSeen": "2026-12-04"
+    },
+    {
       "id": "EN-22bce14df231ec70",
       "name": "HALI BUTTONS",
       "entityType": "organization_candidate",
@@ -28032,7 +28233,7 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-03"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "EN-5e285f2b2f73ebb8",
@@ -28365,8 +28566,8 @@
       "classificationRefs": [
         "TX-technology-agentic_execution",
         "TX-technology-embodied_ai",
-        "TX-use_case-physical_automation",
         "TX-product_form-enterprise_software_platform",
+        "TX-use_case-physical_automation",
         "TX-industry-manufacturing",
         "TX-use_case-content_creation",
         "TX-product_form-chip_accelerator",
@@ -29140,9 +29341,9 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
+        "TX-industry-healthcare_life_sciences",
         "TX-technology-embodied_ai",
         "TX-industry-media_entertainment",
-        "TX-industry-healthcare_life_sciences",
         "TX-technology-multimodal"
       ],
       "relatedEntityIds": [],
@@ -29370,8 +29571,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-embodied_ai",
         "TX-industry-healthcare_life_sciences",
+        "TX-technology-embodied_ai",
         "TX-use_case-physical_automation",
         "TX-target_user-business_user",
         "TX-product_form-robotic_system",
@@ -29903,19 +30104,19 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-industry-financial_services",
         "TX-technology-agentic_execution",
+        "TX-industry-healthcare_life_sciences",
+        "TX-use_case-security_operations",
+        "TX-industry-financial_services",
         "TX-technology-embodied_ai",
+        "TX-product_form-enterprise_software_platform",
         "TX-product_form-model",
         "TX-industry-media_entertainment",
-        "TX-industry-healthcare_life_sciences",
-        "TX-product_form-enterprise_software_platform",
         "TX-use_case-research_discovery",
         "TX-industry-manufacturing",
         "TX-technology-speech_audio",
         "TX-use_case-content_creation",
         "TX-technology-open_weights",
-        "TX-use_case-security_operations",
         "TX-product_form-end_user_application",
         "TX-ai_market_category-infrastructure_compute",
         "TX-ai_market_subcategory-hardware_computing",
@@ -30246,8 +30447,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-embodied_ai",
         "TX-industry-healthcare_life_sciences",
+        "TX-technology-embodied_ai",
         "TX-use_case-physical_automation",
         "TX-use_case-research_discovery",
         "TX-industry-manufacturing",
@@ -30887,21 +31088,21 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-industry-financial_services",
         "TX-technology-agentic_execution",
+        "TX-industry-healthcare_life_sciences",
+        "TX-use_case-security_operations",
+        "TX-industry-financial_services",
         "TX-technology-embodied_ai",
+        "TX-product_form-enterprise_software_platform",
         "TX-product_form-model",
         "TX-industry-media_entertainment",
-        "TX-industry-healthcare_life_sciences",
         "TX-use_case-physical_automation",
-        "TX-product_form-enterprise_software_platform",
         "TX-use_case-research_discovery",
         "TX-industry-manufacturing",
         "TX-industry-food_hospitality",
         "TX-technology-speech_audio",
         "TX-technology-open_weights",
         "TX-industry-legal_services",
-        "TX-use_case-security_operations",
         "TX-product_form-compute_cloud_service",
         "TX-product_form-chip_accelerator",
         "TX-ai_market_application-chips",
@@ -31652,17 +31853,17 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-industry-financial_services",
         "TX-technology-agentic_execution",
+        "TX-industry-healthcare_life_sciences",
+        "TX-use_case-security_operations",
+        "TX-industry-financial_services",
         "TX-technology-embodied_ai",
+        "TX-product_form-enterprise_software_platform",
         "TX-product_form-model",
         "TX-industry-media_entertainment",
-        "TX-industry-healthcare_life_sciences",
-        "TX-product_form-enterprise_software_platform",
         "TX-use_case-research_discovery",
         "TX-technology-open_weights",
         "TX-industry-legal_services",
-        "TX-use_case-security_operations",
         "TX-product_form-compute_cloud_service",
         "TX-product_form-chip_accelerator",
         "TX-ai_market_category-infrastructure_compute",
@@ -31929,14 +32130,14 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-technology-embodied_ai",
+        "TX-product_form-enterprise_software_platform",
         "TX-product_form-model",
         "TX-industry-media_entertainment",
         "TX-use_case-physical_automation",
-        "TX-product_form-enterprise_software_platform",
         "TX-use_case-research_discovery",
         "TX-technology-speech_audio",
-        "TX-use_case-security_operations",
         "TX-product_form-chip_accelerator",
         "TX-use_case-software_development",
         "TX-technology-on_device",
@@ -31957,7 +32158,7 @@
         "EN-a3c3b987b09fc1bb"
       ],
       "firstSeen": "2026-06-02",
-      "lastSeen": "2026-12-03"
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "EN-b47de584b4515427",
@@ -32188,6 +32389,123 @@
       ],
       "firstSeen": "2026-06-10",
       "lastSeen": "2026-06-11"
+    },
+    {
+      "id": "EN-6f7ac1823da81d2e",
+      "name": "DeepSeek",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [
+        "深度求索"
+      ],
+      "verificationStatus": "verified",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-aab8ed97f5bf814a",
+        "EV-4ce6b9d2f519e224",
+        "EV-ac30333388e0d00a",
+        "EV-b25b5c902c92a0b2",
+        "EV-c964f7646ad88c1e",
+        "EV-211e8b43741abead",
+        "EV-e1a99aa97c73cc9c",
+        "EV-2cddd05c747f0ee7",
+        "EV-01b0f26cf6ff034c",
+        "EV-bada0d929d2b70ac",
+        "EV-3a7e1e2c46daaa76",
+        "EV-383a1cc6f0c68d6a",
+        "EV-ea64ab88a85eabd0",
+        "EV-87432dbb99cd6033",
+        "EV-ed65f3187aa6aa40",
+        "EV-d4d7b019ff0015df",
+        "EV-27b69ea604475b72",
+        "EV-8ea9e79f7edcb94f",
+        "EV-f8c3a83d883c9b22",
+        "EV-622f5d9407564ae3",
+        "EV-010d9a80536b3f11",
+        "EV-5a1cfb0d6e47e552",
+        "EV-4fe0a7f6c02e9df5",
+        "EV-a72d111131f8de60",
+        "EV-40dbd71782c11373",
+        "EV-b69f78a4919cb1bc",
+        "EV-0fc718ab409cdcf5",
+        "EV-0121f0a9e9a975ec",
+        "EV-eda9fcba2f9fe358",
+        "EV-3664fd6826c319bb",
+        "EV-d56a4707a2456970",
+        "EV-94d9c9c5f225ccca",
+        "EV-0990ee74c4bc9c1a",
+        "EV-e9dedb02ac93d997",
+        "EV-0044c8acb4733273",
+        "EV-c74cc1e3155a00c9",
+        "EV-3d7fb729ebce66cb",
+        "EV-ba091f86fba39da0",
+        "EV-d69d239fd5bcc319",
+        "EV-911e7e2722aa5ebc",
+        "EV-a09f6e93ad868a57",
+        "EV-5ede0f85a672441c",
+        "EV-7b4c53084828d7e8",
+        "EV-3fb3e2730da143f4",
+        "EV-b8fbfa3405d10bb4",
+        "EV-088870c111b4e968",
+        "EV-ef8ff7b3f76f140a",
+        "EV-6ce6bebf0d6408d9",
+        "EV-6374a712070b1f8c",
+        "EV-b27f2e417d779e5f",
+        "EV-8f2787ceb5224cc9",
+        "EV-f01a57b8fbd2518e",
+        "EV-5b193a038ab4ea22",
+        "EV-2fea1664807824ce",
+        "EV-70cbf25f7ec2cc3a",
+        "EV-4e54b77583b0a83e",
+        "EV-f8ba1728de6a4899",
+        "EV-caec65aef89d3b4a",
+        "EV-57e6392fe3bb69cd",
+        "EV-eddb4330fed15762",
+        "EV-2aca9a810ea65555",
+        "EV-a498b12f3fa2197e",
+        "EV-d064939235825765",
+        "EV-6af31d42885e0361",
+        "EV-8e6f9c324aa0b2f3",
+        "EV-4dfd7233c8c69b0b",
+        "EV-657837763764c869",
+        "EV-388a53fe918389b0",
+        "EV-4b4848b79d816585",
+        "EV-5ce52c02dc22c5e2",
+        "EV-46395af28fc6189e",
+        "EV-8fdae692cc4fb28b",
+        "EV-8082f31e5b1fabc6",
+        "EV-770a599defdaf792",
+        "EV-648208bc2a74cb56",
+        "EV-c44f8fbab9e200ca",
+        "EV-59b7ba3d079ad09a",
+        "EV-3aefbdfa5df2fd6a",
+        "EV-c14e5185fd6bbe30",
+        "EV-48e17a3ba4b73550",
+        "EV-848bdd13f319c516",
+        "EV-86537be17d50ff20",
+        "EV-b6970cb396a7b1ed"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-technology-agentic_execution",
+        "TX-technology-embodied_ai",
+        "TX-product_form-model",
+        "TX-use_case-research_discovery",
+        "TX-ai_market_category-infrastructure_compute",
+        "TX-target_user-developer",
+        "TX-use_case-software_development",
+        "TX-technology-on_device",
+        "TX-deployment_model-edge_device",
+        "TX-target_user-researcher",
+        "TX-ai_market_application-models",
+        "TX-ai_market_subcategory-development_deployment",
+        "TX-technology-multimodal"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-04-24",
+      "lastSeen": "2026-12-04"
     },
     {
       "id": "EN-5d29ba33b45111a1",

@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-03",
-    "currentDate": "2026-12-03",
-    "eventCount": 4607,
+    "latestDataDate": "2026-12-04",
+    "currentDate": "2026-12-04",
+    "eventCount": 4619,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,9 +61,9 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
@@ -72,12 +72,17 @@
     "first_disclosed_at": "2026-12-01",
     "latest_disclosed_at": "2026-12-01",
     "role_counts": {
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
       "series_b"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-3a80455d5300b722",
+        "canonical_entity_id": "",
+        "name": "Reonic"
+      },
       {
         "entity_id": "EN-7dc674656711503c",
         "canonical_entity_id": "",
@@ -85,6 +90,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-eebd724908fc71c2",
+        "funding_insight_id": "FI-12eea724c4286066",
+        "event_ids": [
+          "EV-6cfd616213869b4d"
+        ],
+        "company_entity_id": "EN-3a80455d5300b722",
+        "company_canonical_entity_id": "",
+        "company_name": "Reonic",
+        "round": "B轮",
+        "round_code": "series_b",
+        "round_original": "Series B",
+        "amount_original": "over €40 million",
+        "amount_normalized": {
+          "currency": "EUR",
+          "value": 40000000,
+          "min_value": 40000000,
+          "max_value": null,
+          "unit": "base",
+          "status": "lower_bound",
+          "display_zh": "超过 4000 万欧元"
+        },
+        "announced_at": "2026-12-01",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-ac162ca58c286fda",
+            "source_url": "https://www.eu-startups.com/2026/12/northzone-backed-reonic-raises-over-e40-million-to-scale-its-ai-platform-for-renewable-energy-installers",
+            "source_title": "Northzone 投资的 Reonic 融资超 4000 万欧元，以扩展面向可再生能源安装商的 AI 平台",
+            "source_content_hash": "f16599e8f50f8a495d3d42bc0d30389800e50772ef51ed924a1ea5e730940cfd",
+            "quote": "The round was led by Lazard Elaia Capital (LEC) alongside Acton Capital and Rabo Investments",
+            "quote_hash": "9f4539e037ea9a55b9005c996998239d0bb047b359cfac97a55d0a9c2865b039"
+          }
+        ]
+      },
       {
         "activity_id": "IA-730d70119813448e",
         "funding_insight_id": "FI-2d46670421d1ce20",
@@ -128,6 +173,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-ac162ca58c286fda",
+        "source_url": "https://www.eu-startups.com/2026/12/northzone-backed-reonic-raises-over-e40-million-to-scale-its-ai-platform-for-renewable-energy-installers",
+        "source_title": "Northzone 投资的 Reonic 融资超 4000 万欧元，以扩展面向可再生能源安装商的 AI 平台",
+        "source_content_hash": "f16599e8f50f8a495d3d42bc0d30389800e50772ef51ed924a1ea5e730940cfd",
+        "quote": "The round was led by Lazard Elaia Capital (LEC) alongside Acton Capital and Rabo Investments",
+        "quote_hash": "9f4539e037ea9a55b9005c996998239d0bb047b359cfac97a55d0a9c2865b039"
+      },
+      {
         "source_id": "FISRC-8f1786fa6bc7c874",
         "source_url": "https://www.scalablepod.it/en/startup/reonic",
         "source_title": "Reonic: software for solar installers | Scalable",
@@ -146,12 +199,24 @@
       "milestones": [],
       "track_record": [
         {
+          "description": "融资来源记录：Reonic · B轮 · 2026-12-01 · 本轮参投 · over €40 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-ac162ca58c286fda"
+        },
+        {
           "description": "融资来源记录：Reonic · B轮 · 2026-12-01 · 本轮参投 · €40m。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-8f1786fa6bc7c874"
         }
       ],
       "contacts": [],
       "sources": [
+        {
+          "source_id": "FISRC-ac162ca58c286fda",
+          "source_url": "https://www.eu-startups.com/2026/12/northzone-backed-reonic-raises-over-e40-million-to-scale-its-ai-platform-for-renewable-energy-installers",
+          "source_title": "Northzone 投资的 Reonic 融资超 4000 万欧元，以扩展面向可再生能源安装商的 AI 平台",
+          "source_content_hash": "f16599e8f50f8a495d3d42bc0d30389800e50772ef51ed924a1ea5e730940cfd",
+          "quote": "The round was led by Lazard Elaia Capital (LEC) alongside Acton Capital and Rabo Investments",
+          "quote_hash": "9f4539e037ea9a55b9005c996998239d0bb047b359cfac97a55d0a9c2865b039"
+        },
         {
           "source_id": "FISRC-8f1786fa6bc7c874",
           "source_url": "https://www.scalablepod.it/en/startup/reonic",

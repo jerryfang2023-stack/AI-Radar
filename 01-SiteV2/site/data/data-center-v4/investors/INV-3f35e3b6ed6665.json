@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-03",
-    "currentDate": "2026-12-03",
-    "eventCount": 4607,
+    "latestDataDate": "2026-12-04",
+    "currentDate": "2026-12-04",
+    "eventCount": 4619,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,23 +61,30 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-09-08",
-    "latest_disclosed_at": "2026-09-08",
+    "latest_disclosed_at": "2026-12-03",
     "role_counts": {
-      "co_lead": 1
+      "co_lead": 1,
+      "lead": 1
     },
     "round_codes": [
+      "series_c",
       "series_d"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-bbfb7ac3e7bb9771",
+        "canonical_entity_id": "",
+        "name": "Aikido Security"
+      },
       {
         "entity_id": "EN-c04bd5ebd10ab696",
         "canonical_entity_id": "EN-c04bd5ebd10ab696",
@@ -85,6 +92,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-f32d9aaeda282dab",
+        "funding_insight_id": "FI-3a51f86bcad301f1",
+        "event_ids": [
+          "EV-af93d6771dbf473c"
+        ],
+        "company_entity_id": "EN-bbfb7ac3e7bb9771",
+        "company_canonical_entity_id": "",
+        "company_name": "Aikido Security",
+        "round": "C轮",
+        "round_code": "series_c",
+        "round_original": "C轮",
+        "amount_original": "$370 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 370000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "3.7 亿美元"
+        },
+        "announced_at": "2026-12-03",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-84c0f1c5bed17988",
+            "source_url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+            "source_title": "Aikido 估值翻两番至 $4B，成为欧洲最有价值的网络安全初创公司",
+            "source_content_hash": "10209770cecf868c56900aaad89ea2f9767fbf8a173b711df6ccd51c7999f89e",
+            "quote": "Led by existing investor PSG Equity, a U.S. private equity firm, the Series C round brought in new investors",
+            "quote_hash": "211ae8d2530a52a77e044444ef27bcf68580b1c92b00350f6397b0862cd1691c"
+          }
+        ]
+      },
       {
         "activity_id": "IA-deb6b2ccea8b9074",
         "funding_insight_id": "FI-e0e22d70a91e704e",
@@ -138,6 +185,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-84c0f1c5bed17988",
+        "source_url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+        "source_title": "Aikido 估值翻两番至 $4B，成为欧洲最有价值的网络安全初创公司",
+        "source_content_hash": "10209770cecf868c56900aaad89ea2f9767fbf8a173b711df6ccd51c7999f89e",
+        "quote": "Led by existing investor PSG Equity, a U.S. private equity firm, the Series C round brought in new investors",
+        "quote_hash": "211ae8d2530a52a77e044444ef27bcf68580b1c92b00350f6397b0862cd1691c"
+      },
+      {
         "source_id": "FISRC-056e24fe41ba3e93",
         "source_url": "https://www.ithome.com/0/999/657.htm",
         "source_title": "Mistral AI 完成 30 亿欧元 D 轮融资，投后估值超 210 亿欧元，三星电子领投",
@@ -172,6 +227,10 @@
       ],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：Aikido Security · C轮 · 2026-12-03 · 本轮领投 · $370 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-84c0f1c5bed17988"
+        },
         {
           "description": "融资来源记录：Mistral AI · D轮 · 2026-09-08 · 本轮联合领投 · €3 billion。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-056e24fe41ba3e93"
@@ -210,6 +269,14 @@
           "source_content_hash": "2d5bd1a1d2c5394c0cea4d6bc921484bca09467cf8152a5748262565e81b84aa",
           "quote": "Copyright 2026, PSG Equity",
           "quote_hash": "aed8502c61ac980fdcabe552a421e8ad54021d652216b8421057e75f65f7f39c"
+        },
+        {
+          "source_id": "FISRC-84c0f1c5bed17988",
+          "source_url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+          "source_title": "Aikido 估值翻两番至 $4B，成为欧洲最有价值的网络安全初创公司",
+          "source_content_hash": "10209770cecf868c56900aaad89ea2f9767fbf8a173b711df6ccd51c7999f89e",
+          "quote": "Led by existing investor PSG Equity, a U.S. private equity firm, the Series C round brought in new investors",
+          "quote_hash": "211ae8d2530a52a77e044444ef27bcf68580b1c92b00350f6397b0862cd1691c"
         },
         {
           "source_id": "FISRC-056e24fe41ba3e93",

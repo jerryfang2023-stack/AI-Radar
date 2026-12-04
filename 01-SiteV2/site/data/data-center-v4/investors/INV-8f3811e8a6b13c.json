@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-03",
-    "currentDate": "2026-12-03",
-    "eventCount": 4607,
+    "latestDataDate": "2026-12-04",
+    "currentDate": "2026-12-04",
+    "eventCount": 4619,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -62,7 +62,7 @@
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
     "current_round_count": 9,
-    "historical_or_ambiguous_count": 4,
+    "historical_or_ambiguous_count": 5,
     "portfolio_company_count": 9,
     "market_regions": [
       "CN",
@@ -74,7 +74,7 @@
     "latest_disclosed_at": "2026-11-11",
     "role_counts": {
       "co_lead": 1,
-      "historical_or_ambiguous": 4,
+      "historical_or_ambiguous": 5,
       "lead": 1,
       "participant": 7
     },
@@ -538,6 +538,38 @@
         ]
       },
       {
+        "activity_id": "IA-a66e8d8f8e61e2d5",
+        "funding_insight_id": "FI-3a51f86bcad301f1",
+        "event_ids": [
+          "EV-af93d6771dbf473c"
+        ],
+        "company_entity_id": "EN-bbfb7ac3e7bb9771",
+        "company_canonical_entity_id": "",
+        "company_name": "Aikido Security",
+        "round": "历史轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "",
+        "amount_original": "",
+        "amount_normalized": null,
+        "announced_at": "",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "unknown",
+        "scope": "historical_or_ambiguous",
+        "role": "Series B 领投",
+        "role_code": "historical_or_ambiguous",
+        "evidence": [
+          {
+            "source_id": "FISRC-a9ec0be89568983a",
+            "source_url": "https://psgequity.com/news/aikido-security-raises-370m-at-4b-valuation-to-advance-autonomous-cybersecurity-defense",
+            "source_title": "PSG",
+            "source_content_hash": "a51bebe172a5e724",
+            "quote": "quadrupling Aikido’s valuation since its DST Global-led Series B earlier this year",
+            "quote_hash": "935ae8f9d593fa4cc02684f8ad02d62599b328ee2d069bade2ad523b0dc83fc2"
+          }
+        ]
+      },
+      {
         "activity_id": "IA-2fd232ea7f8dace5",
         "funding_insight_id": "FI-e8d4a2ba10a99308",
         "event_ids": [
@@ -726,6 +758,14 @@
         "quote_hash": "96e8cf430081b04c3137a111411f52f89f7c7241db0673206bfbdb23f7ed6027"
       },
       {
+        "source_id": "FISRC-a9ec0be89568983a",
+        "source_url": "https://psgequity.com/news/aikido-security-raises-370m-at-4b-valuation-to-advance-autonomous-cybersecurity-defense",
+        "source_title": "PSG",
+        "source_content_hash": "a51bebe172a5e724",
+        "quote": "quadrupling Aikido’s valuation since its DST Global-led Series B earlier this year",
+        "quote_hash": "935ae8f9d593fa4cc02684f8ad02d62599b328ee2d069bade2ad523b0dc83fc2"
+      },
+      {
         "source_id": "FISRC-94676d99b2defaa4",
         "source_url": "https://lovable.dev/blog/series-c",
         "source_title": "We just raised $400M in Series C funding to help people run their businesses | Lovable",
@@ -872,6 +912,14 @@
           "provider": "deepseek",
           "model": "deepseek-flash",
           "translated_at": "2026-10-06T00:56:36.371Z",
+          "status": "translated"
+        },
+        "activities[10].role": {
+          "text": "Series B 领投",
+          "source_hash": "c0369efbbec304e2393dfa7c92af040f8e3a41190a3fb71b346dc0ff3f230193",
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash",
+          "translated_at": "2026-10-01T16:28:20.336Z",
           "status": "translated"
         },
         "public_profile.summary": {
