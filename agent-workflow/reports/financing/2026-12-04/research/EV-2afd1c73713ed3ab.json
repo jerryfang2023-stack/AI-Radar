@@ -62,107 +62,40 @@
   ],
   "attempts": [
     {
-      "provider": "anysearch",
+      "provider": "cache",
       "query": "\"Italy’s Newtwen\" 2026 funding round investors",
-      "status": "quota_exhausted",
-      "http_status": 402,
-      "retry_after": ""
+      "status": "cached",
+      "count": 7
     },
     {
-      "provider": "tavily",
-      "query": "\"Italy’s Newtwen\" 2026 funding round investors",
-      "status": "failed",
-      "http_status": 432,
-      "retry_after": ""
-    },
-    {
-      "provider": "exa",
-      "query": "\"Italy’s Newtwen\" 2026 funding round investors",
-      "status": "completed",
-      "count": 8
-    },
-    {
-      "provider": "tavily",
+      "provider": "cache",
       "query": "\"Italy’s Newtwen\" €7.5 million funding announcement",
-      "status": "failed",
-      "http_status": 432,
-      "retry_after": ""
+      "status": "cached",
+      "count": 7
     },
     {
-      "provider": "exa",
-      "query": "\"Italy’s Newtwen\" €7.5 million funding announcement",
-      "status": "completed",
-      "count": 8
-    },
-    {
-      "provider": "tavily",
+      "provider": "cache",
       "query": "\"Italy’s Newtwen\" official product customers",
-      "status": "failed",
-      "http_status": 432,
-      "retry_after": ""
+      "status": "cached",
+      "count": 7
     },
     {
-      "provider": "exa",
-      "query": "\"Italy’s Newtwen\" official product customers",
-      "status": "completed",
-      "count": 6
-    },
-    {
-      "provider": "bing_rss",
-      "query": "\"Italy’s Newtwen\" official product customers",
-      "status": "completed",
-      "count": 8
-    },
-    {
-      "provider": "original",
-      "url": "https://www.newtwen.com/",
-      "status": "failed",
-      "reason": "original_capture_failed"
-    },
-    {
-      "provider": "original",
-      "url": "https://www.newtwen.com/platform",
-      "status": "excluded",
-      "reason": "company_not_in_original"
-    },
-    {
-      "provider": "tavily",
+      "provider": "cache",
       "query": "\"Italy’s Newtwen\" \"why we invested\"",
-      "status": "failed",
-      "http_status": 432,
-      "retry_after": ""
+      "status": "cached",
+      "count": 7
     },
     {
-      "provider": "exa",
-      "query": "\"Italy’s Newtwen\" \"why we invested\"",
-      "status": "completed",
-      "count": 8
-    },
-    {
-      "provider": "tavily",
+      "provider": "cache",
       "query": "\"Italy’s Newtwen\" 2026 raises led by",
-      "status": "failed",
-      "http_status": 432,
-      "retry_after": ""
+      "status": "cached",
+      "count": 7
     },
     {
-      "provider": "exa",
-      "query": "\"Italy’s Newtwen\" 2026 raises led by",
-      "status": "completed",
-      "count": 8
-    },
-    {
-      "provider": "tavily",
+      "provider": "cache",
       "query": "\"Italy’s Newtwen\" founders headquarters product",
-      "status": "failed",
-      "http_status": 432,
-      "retry_after": ""
-    },
-    {
-      "provider": "exa",
-      "query": "\"Italy’s Newtwen\" founders headquarters product",
-      "status": "completed",
-      "count": 8
+      "status": "cached",
+      "count": 7
     }
   ]
 }

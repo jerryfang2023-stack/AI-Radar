@@ -36143,7 +36143,7 @@
         "version": "FINANCING-RESEARCH-DEFERRAL-1",
         "event_id": "EV-f8ee04e6bafa7352",
         "status": "pending_verification",
-        "reason": "deepseek_json_quality_failed:cited_research_sources_insufficient",
+        "reason": "research_sources_insufficient",
         "sources": [
           {
             "raw_id": "RAW-7f0bb0a32d672d80",
@@ -36162,7 +36162,7 @@
       ],
       "qa_hints": [],
       "pending_reasons": [
-        "deepseek_json_quality_failed:cited_research_sources_insufficient"
+        "research_sources_insufficient"
       ],
       "results": [],
       "review_refs": [
@@ -125983,8 +125983,8 @@
     "responsible_review": 89
   },
   "followup_queue": {
-    "pending": 1040,
-    "needs_attention": 2031
+    "pending": 1033,
+    "needs_attention": 2037
   },
   "review_budget": {
     "leads": 3116,
@@ -125996,13 +125996,13 @@
     }
   },
   "review_queue": {
-    "total": 3071,
+    "total": 3070,
     "stages": {
       "evidence_review": 295,
-      "fact_review": 215,
+      "fact_review": 207,
       "needs_original": 1565,
       "source_identity_review": 932,
-      "fact_conflict_review": 64
+      "fact_conflict_review": 71
     }
   },
   "prepared": true,

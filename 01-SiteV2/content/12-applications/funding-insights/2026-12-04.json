@@ -2,7 +2,7 @@
   "meta": {
     "schema_version": "FUNDING-INSIGHT-V1.3",
     "date": "2026-12-04",
-    "generated_at": "2026-12-04T08:10:55.096Z",
+    "generated_at": "2026-12-04T09:52:54.613Z",
     "trigger": "accepted_financing_event_research",
     "research_provider": "search-gateway+direct-original+deepseek",
     "model": "deepseek-flash",
@@ -4454,7 +4454,7 @@
           "reason": "accepted_originals_cover_gap"
         }
       ],
-      "updated_at": "2026-12-04T08:10:54.872Z"
+      "updated_at": "2026-12-04T09:52:54.178Z"
     },
     {
       "event_id": "EV-b52b7705dc07d839",
@@ -4463,7 +4463,7 @@
       "problems": [],
       "queries": [],
       "attempts": [],
-      "updated_at": "2026-12-04T08:10:54.872Z"
+      "updated_at": "2026-12-04T09:52:54.178Z"
     },
     {
       "event_id": "EV-11328b5d1c9282f8",
@@ -4472,11 +4472,11 @@
       "problems": [],
       "queries": [],
       "attempts": [],
-      "updated_at": "2026-12-04T08:10:54.872Z"
+      "updated_at": "2026-12-04T09:52:54.178Z"
     },
     {
       "event_id": "EV-7ecb1121165fc45f",
-      "company_name": "The",
+      "company_name": "GovAI",
       "status": "auto_published",
       "problems": [],
       "queries": [
@@ -4606,84 +4606,67 @@
           "reason": "original_capture_failed"
         }
       ],
-      "updated_at": "2026-12-04T08:10:54.872Z"
+      "updated_at": "2026-12-04T09:52:54.178Z"
     },
     {
       "event_id": "EV-f8ee04e6bafa7352",
-      "company_name": "AUCKLAND",
+      "company_name": "Re-Leased",
       "status": "blocked",
       "problems": [
-        "deepseek_json_quality_failed:cited_research_sources_insufficient"
+        "research_sources_insufficient"
       ],
       "queries": [
-        "\"AUCKLAND\" 2026 funding round investors",
-        "\"AUCKLAND\" \"why we invested\""
+        "\"Re-Leased\" 2026 funding round investors",
+        "\"Re-Leased\" A$183m funding announcement",
+        "\"Re-Leased\" official product customers",
+        "\"Re-Leased\" \"why we invested\"",
+        "\"Re-Leased\" 2026 raises led by",
+        "\"Re-Leased\" founders headquarters product"
       ],
       "attempts": [
         {
-          "provider": "anysearch",
-          "query": "\"AUCKLAND\" 2026 funding round investors",
-          "status": "quota_exhausted",
-          "http_status": 402,
-          "retry_after": ""
-        },
-        {
-          "provider": "tavily",
-          "query": "\"AUCKLAND\" 2026 funding round investors",
-          "status": "failed",
-          "http_status": 432,
-          "retry_after": ""
-        },
-        {
-          "provider": "exa",
-          "query": "\"AUCKLAND\" 2026 funding round investors",
+          "provider": "bing_rss",
+          "query": "\"Re-Leased\" 2026 funding round investors",
           "status": "completed",
           "count": 8
         },
         {
-          "provider": "planner",
-          "query": "\"AUCKLAND\" A$183m funding announcement",
-          "status": "skipped",
-          "reason": "accepted_originals_cover_gap"
-        },
-        {
-          "provider": "planner",
-          "query": "\"AUCKLAND\" official product customers",
-          "status": "skipped",
-          "reason": "accepted_originals_cover_gap"
-        },
-        {
-          "provider": "tavily",
-          "query": "\"AUCKLAND\" \"why we invested\"",
-          "status": "failed",
-          "http_status": 432,
-          "retry_after": ""
-        },
-        {
-          "provider": "exa",
-          "query": "\"AUCKLAND\" \"why we invested\"",
+          "provider": "bing_rss",
+          "query": "\"Re-Leased\" A$183m funding announcement",
           "status": "completed",
           "count": 8
         },
         {
-          "provider": "planner",
-          "query": "\"AUCKLAND\" 2026 raises led by",
-          "status": "skipped",
-          "reason": "accepted_originals_cover_gap"
+          "provider": "bing_rss",
+          "query": "\"Re-Leased\" official product customers",
+          "status": "completed",
+          "count": 5
         },
         {
-          "provider": "planner",
-          "query": "\"AUCKLAND\" founders headquarters product",
-          "status": "skipped",
-          "reason": "accepted_originals_cover_gap"
+          "provider": "bing_rss",
+          "query": "\"Re-Leased\" \"why we invested\"",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"Re-Leased\" 2026 raises led by",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"Re-Leased\" founders headquarters product",
+          "status": "completed",
+          "count": 8
         }
       ],
-      "updated_at": "2026-12-04T08:10:54.872Z",
+      "updated_at": "2026-12-04T09:52:54.178Z",
       "deferral": {
         "version": "FINANCING-RESEARCH-DEFERRAL-1",
         "event_id": "EV-f8ee04e6bafa7352",
         "status": "pending_verification",
-        "reason": "deepseek_json_quality_failed:cited_research_sources_insufficient",
+        "reason": "research_sources_insufficient",
         "sources": [
           {
             "raw_id": "RAW-7f0bb0a32d672d80",
@@ -4699,7 +4682,7 @@
     },
     {
       "event_id": "EV-6cfd616213869b4d",
-      "company_name": "Northzone-backed Reonic",
+      "company_name": "Reonic",
       "status": "auto_published",
       "problems": [],
       "queries": [
@@ -4843,7 +4826,7 @@
           "reason": "company_not_in_original"
         }
       ],
-      "updated_at": "2026-12-04T08:10:54.872Z"
+      "updated_at": "2026-12-04T09:52:54.178Z"
     },
     {
       "event_id": "EV-2afd1c73713ed3ab",
@@ -4862,110 +4845,43 @@
       ],
       "attempts": [
         {
-          "provider": "anysearch",
+          "provider": "cache",
           "query": "\"Italy’s Newtwen\" 2026 funding round investors",
-          "status": "quota_exhausted",
-          "http_status": 402,
-          "retry_after": ""
+          "status": "cached",
+          "count": 7
         },
         {
-          "provider": "tavily",
-          "query": "\"Italy’s Newtwen\" 2026 funding round investors",
-          "status": "failed",
-          "http_status": 432,
-          "retry_after": ""
-        },
-        {
-          "provider": "exa",
-          "query": "\"Italy’s Newtwen\" 2026 funding round investors",
-          "status": "completed",
-          "count": 8
-        },
-        {
-          "provider": "tavily",
+          "provider": "cache",
           "query": "\"Italy’s Newtwen\" €7.5 million funding announcement",
-          "status": "failed",
-          "http_status": 432,
-          "retry_after": ""
+          "status": "cached",
+          "count": 7
         },
         {
-          "provider": "exa",
-          "query": "\"Italy’s Newtwen\" €7.5 million funding announcement",
-          "status": "completed",
-          "count": 8
-        },
-        {
-          "provider": "tavily",
+          "provider": "cache",
           "query": "\"Italy’s Newtwen\" official product customers",
-          "status": "failed",
-          "http_status": 432,
-          "retry_after": ""
+          "status": "cached",
+          "count": 7
         },
         {
-          "provider": "exa",
-          "query": "\"Italy’s Newtwen\" official product customers",
-          "status": "completed",
-          "count": 6
-        },
-        {
-          "provider": "bing_rss",
-          "query": "\"Italy’s Newtwen\" official product customers",
-          "status": "completed",
-          "count": 8
-        },
-        {
-          "provider": "original",
-          "url": "https://www.newtwen.com/",
-          "status": "failed",
-          "reason": "original_capture_failed"
-        },
-        {
-          "provider": "original",
-          "url": "https://www.newtwen.com/platform",
-          "status": "excluded",
-          "reason": "company_not_in_original"
-        },
-        {
-          "provider": "tavily",
+          "provider": "cache",
           "query": "\"Italy’s Newtwen\" \"why we invested\"",
-          "status": "failed",
-          "http_status": 432,
-          "retry_after": ""
+          "status": "cached",
+          "count": 7
         },
         {
-          "provider": "exa",
-          "query": "\"Italy’s Newtwen\" \"why we invested\"",
-          "status": "completed",
-          "count": 8
-        },
-        {
-          "provider": "tavily",
+          "provider": "cache",
           "query": "\"Italy’s Newtwen\" 2026 raises led by",
-          "status": "failed",
-          "http_status": 432,
-          "retry_after": ""
+          "status": "cached",
+          "count": 7
         },
         {
-          "provider": "exa",
-          "query": "\"Italy’s Newtwen\" 2026 raises led by",
-          "status": "completed",
-          "count": 8
-        },
-        {
-          "provider": "tavily",
+          "provider": "cache",
           "query": "\"Italy’s Newtwen\" founders headquarters product",
-          "status": "failed",
-          "http_status": 432,
-          "retry_after": ""
-        },
-        {
-          "provider": "exa",
-          "query": "\"Italy’s Newtwen\" founders headquarters product",
-          "status": "completed",
-          "count": 8
+          "status": "cached",
+          "count": 7
         }
       ],
-      "updated_at": "2026-12-04T08:10:54.872Z",
+      "updated_at": "2026-12-04T09:52:54.178Z",
       "deferral": {
         "version": "FINANCING-RESEARCH-DEFERRAL-1",
         "event_id": "EV-2afd1c73713ed3ab",
@@ -5058,7 +4974,7 @@
           "reason": "accepted_originals_cover_gap"
         }
       ],
-      "updated_at": "2026-12-04T08:10:54.872Z"
+      "updated_at": "2026-12-04T09:52:54.178Z"
     },
     {
       "event_id": "EV-c6376a098bb9e926",
@@ -5067,7 +4983,7 @@
       "problems": [],
       "queries": [],
       "attempts": [],
-      "updated_at": "2026-12-04T08:10:54.872Z"
+      "updated_at": "2026-12-04T09:52:54.178Z"
     },
     {
       "event_id": "EV-43717dea3c80f75e",
@@ -5076,7 +4992,7 @@
       "problems": [],
       "queries": [],
       "attempts": [],
-      "updated_at": "2026-12-04T08:10:54.872Z"
+      "updated_at": "2026-12-04T09:52:54.178Z"
     },
     {
       "event_id": "EV-ff4d1caedabc0bf8",
@@ -5085,7 +5001,7 @@
       "problems": [],
       "queries": [],
       "attempts": [],
-      "updated_at": "2026-12-04T08:10:54.872Z"
+      "updated_at": "2026-12-04T09:52:54.178Z"
     },
     {
       "event_id": "EV-baaefb4d68a9f83d",
@@ -5096,7 +5012,7 @@
       ],
       "queries": [],
       "attempts": [],
-      "updated_at": "2026-12-04T08:10:54.872Z",
+      "updated_at": "2026-12-04T09:52:54.178Z",
       "deferral": {
         "version": "FINANCING-RESEARCH-DEFERRAL-1",
         "event_id": "EV-baaefb4d68a9f83d",
@@ -5135,11 +5051,11 @@
       "problems": [],
       "queries": [],
       "attempts": [],
-      "updated_at": "2026-12-04T08:10:54.872Z"
+      "updated_at": "2026-12-04T09:52:54.178Z"
     },
     {
       "event_id": "EV-f6a19af4b2a1ace6",
-      "company_name": "NHS doctor and ex-Palantir engineer’s Assuric",
+      "company_name": "Assuric",
       "status": "auto_published",
       "problems": [],
       "queries": [
@@ -5271,7 +5187,7 @@
           "count": 8
         }
       ],
-      "updated_at": "2026-12-04T08:10:54.872Z"
+      "updated_at": "2026-12-04T09:52:54.178Z"
     },
     {
       "event_id": "EV-b5d8c1b0b162cc72",
@@ -5373,7 +5289,7 @@
           "reason": "accepted_originals_cover_gap"
         }
       ],
-      "updated_at": "2026-12-04T08:10:54.872Z"
+      "updated_at": "2026-12-04T09:52:54.178Z"
     },
     {
       "event_id": "EV-1221f6cad26653e4",

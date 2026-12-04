@@ -1,6 +1,6 @@
 {
   "version": "FINANCING-CARD-REVIEW-1",
-  "reviewed_at": "2026-11-30T02:42:36.166646+00:00",
+  "reviewed_at": "2026-12-04T08:26:14.446880+00:00",
   "subjects": {
     "EN-0e8fc8beffbe3307": {
       "display_name": "迅杰光远",
@@ -1249,6 +1249,33 @@
           "assertion_sha256": "c8fcc3fc44d3f5837c0784099e27243667aab9b86270c7e59d17c382c4b87722"
         }
       ]
+    },
+    "EN-7dc674656711503c": {
+      "application_ids": [
+        "EN-7dc674656711503c",
+        "EN-3a80455d5300b722"
+      ],
+      "source_url": "https://www.eu-startups.com/2026/12/northzone-backed-reonic-raises-over-e40-million-to-scale-its-ai-platform-for-renewable-energy-installers",
+      "quote": "a Berlin-based startup building an AI operating system for renewable energy installers",
+      "reviewed_by": "Codex responsible financing reviewer",
+      "reviewed_at": "2026-12-04T08:26:14.446880+00:00",
+      "reason": "Application-only identity: both captured sources identify Berlin-based Reonic and the same AI operating system for renewable installers, same 1 December Series B and investor group. Preserve existing application identity; no canonical entity merge is approved.",
+      "identity_evidence": [
+        {
+          "application_id": "EN-7dc674656711503c",
+          "source_id": "FISRC-efab7efe7ac9eea5",
+          "source_url": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/",
+          "body_sha256": "6032443c21b2b3e770216d79a5d2f7e912bdcf6e728bfa5e25331e0c49af383b",
+          "quote": "uses AI to help solar and heat pump installers"
+        },
+        {
+          "application_id": "EN-3a80455d5300b722",
+          "source_id": "FISRC-ac162ca58c286fda",
+          "source_url": "https://www.eu-startups.com/2026/12/northzone-backed-reonic-raises-over-e40-million-to-scale-its-ai-platform-for-renewable-energy-installers",
+          "body_sha256": "f16599e8f50f8a495d3d42bc0d30389800e50772ef51ed924a1ea5e730940cfd",
+          "quote": "a Berlin-based startup building an AI operating system for renewable energy installers"
+        }
+      ]
     }
   },
   "duplicate_rounds": [
@@ -1636,6 +1663,39 @@
         "quote": "today announced a €4.5 billion ($5 billion) Series C financing round",
         "quote_sha256": "e7e38661605f3e27b9ff84546bb92c68e34a53f00c796869094f484f85cb524d"
       }
+    },
+    {
+      "canonical_id": "FI-2d46670421d1ce20",
+      "canonical_event_id": "EV-f91e8e8947c64027",
+      "duplicate_ids": [
+        "FI-12eea724c4286066"
+      ],
+      "duplicate_event_ids": [
+        "EV-6cfd616213869b4d"
+      ],
+      "source_url": "https://www.eu-startups.com/2026/12/northzone-backed-reonic-raises-over-e40-million-to-scale-its-ai-platform-for-renewable-energy-installers",
+      "quote": "has raised more than €40 million in Series B funding",
+      "body_sha256": "f16599e8f50f8a495d3d42bc0d30389800e50772ef51ed924a1ea5e730940cfd",
+      "quote_hash": "8ab9d52e1f35c141042c5696f9b53f3c2ba25021c341c6727d4ef862736e37cb",
+      "reviewed_by": "Codex responsible financing reviewer",
+      "reviewed_at": "2026-12-04T08:26:14.446880+00:00",
+      "reason": "Same Reonic 1 December 2026 Series B, same Berlin renewable-installation AI platform and Lazard Elaia Capital/Acton Capital/Rabo Investments round. The new article says more than €40M and retells the already published round; preserve both source disclosures and the existing card, do not add or sum another round. Application identity and same-round review only; canonical entities remain independent.",
+      "source_bindings": [
+        {
+          "source_id": "FISRC-efab7efe7ac9eea5",
+          "source_url": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/",
+          "body_sha256": "6032443c21b2b3e770216d79a5d2f7e912bdcf6e728bfa5e25331e0c49af383b",
+          "quote": "has raised more than €40m in a Series B round.",
+          "quote_sha256": "ec7ec3c19c35bf588ed1c10e5f1cf6a3bbc38e452ba0b019c17a17fca65f518d"
+        },
+        {
+          "source_id": "FISRC-ac162ca58c286fda",
+          "source_url": "https://www.eu-startups.com/2026/12/northzone-backed-reonic-raises-over-e40-million-to-scale-its-ai-platform-for-renewable-energy-installers",
+          "body_sha256": "f16599e8f50f8a495d3d42bc0d30389800e50772ef51ed924a1ea5e730940cfd",
+          "quote": "has raised more than €40 million in Series B funding",
+          "quote_sha256": "8ab9d52e1f35c141042c5696f9b53f3c2ba25021c341c6727d4ef862736e37cb"
+        }
+      ]
     }
   ],
   "card_aliases": [
