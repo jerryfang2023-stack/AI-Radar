@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-03",
-    "currentDate": "2026-12-03",
-    "eventCount": 4607,
+    "latestDataDate": "2026-12-04",
+    "currentDate": "2026-12-04",
+    "eventCount": 4619,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -62,7 +62,7 @@
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
     "current_round_count": 2,
-    "historical_or_ambiguous_count": 1,
+    "historical_or_ambiguous_count": 2,
     "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
@@ -72,7 +72,7 @@
     "first_disclosed_at": "2026-09-24",
     "latest_disclosed_at": "2026-09-30",
     "role_counts": {
-      "historical_or_ambiguous": 1,
+      "historical_or_ambiguous": 2,
       "lead": 1,
       "participant": 1
     },
@@ -174,6 +174,38 @@
         ]
       },
       {
+        "activity_id": "IA-88d835a5f462cdbd",
+        "funding_insight_id": "FI-3a51f86bcad301f1",
+        "event_ids": [
+          "EV-af93d6771dbf473c"
+        ],
+        "company_entity_id": "EN-bbfb7ac3e7bb9771",
+        "company_canonical_entity_id": "",
+        "company_name": "Aikido Security",
+        "round": "历史轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "",
+        "amount_original": "",
+        "amount_normalized": null,
+        "announced_at": "",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "unknown",
+        "scope": "historical_or_ambiguous",
+        "role": "Series A 领投",
+        "role_code": "historical_or_ambiguous",
+        "evidence": [
+          {
+            "source_id": "FISRC-ca8dd5b3d3f5e90c",
+            "source_url": "https://www.connectventures.co/opinions/venture-is-about-velocity",
+            "source_title": "Connect Ventures Opinions - Venture is about Velocity",
+            "source_content_hash": "9ebe0d0eeb17459a",
+            "quote": "Today they announce the Series A funding led by Singular and Henri Tilloy.",
+            "quote_hash": "dd865af3c181692a4938f1654b9dc96c5279c38619faf424e53976127e73687b"
+          }
+        ]
+      },
+      {
         "activity_id": "IA-dfd4f3161095cfef",
         "funding_insight_id": "FI-d00cadc2bcc871e6",
         "event_ids": [
@@ -224,6 +256,14 @@
         "quote_hash": "e8d789ab249fa928e0d66a63bbb6147e2d0006d2594656c7bfc6ce20b6d4d3ee"
       },
       {
+        "source_id": "FISRC-ca8dd5b3d3f5e90c",
+        "source_url": "https://www.connectventures.co/opinions/venture-is-about-velocity",
+        "source_title": "Connect Ventures Opinions - Venture is about Velocity",
+        "source_content_hash": "9ebe0d0eeb17459a",
+        "quote": "Today they announce the Series A funding led by Singular and Henri Tilloy.",
+        "quote_hash": "dd865af3c181692a4938f1654b9dc96c5279c38619faf424e53976127e73687b"
+      },
+      {
         "source_id": "FISRC-6421d8860f804048",
         "source_url": "https://www.clay.com/dossier/basecamp-research-funding",
         "source_title": "How Much Did Basecamp Research Raise? Funding & Key Investors | Clay",
@@ -269,8 +309,8 @@
           "source_id": "FISRC-ecd2ea74974f4ff3"
         },
         {
-          "description": "融资来源记录：Basecamp Research · 历史轮次未披露 · 领投B轮融资。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-6421d8860f804048"
+          "description": "融资来源记录：Aikido Security · 历史轮次未披露 · Series A 领投。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-ca8dd5b3d3f5e90c"
         }
       ],
       "contacts": [],
@@ -316,12 +356,12 @@
           "quote_hash": "e8d789ab249fa928e0d66a63bbb6147e2d0006d2594656c7bfc6ce20b6d4d3ee"
         },
         {
-          "source_id": "FISRC-6421d8860f804048",
-          "source_url": "https://www.clay.com/dossier/basecamp-research-funding",
-          "source_title": "How Much Did Basecamp Research Raise? Funding & Key Investors | Clay",
-          "source_content_hash": "a71c3b2105115961",
-          "quote": "Series B Amount Raised : USD 60,000,000 Date : October 2024 Lead Investors : Singular",
-          "quote_hash": "4fd6c20159de0081bc240a85daf8ede7522618927525f1598af658891dfd2277"
+          "source_id": "FISRC-ca8dd5b3d3f5e90c",
+          "source_url": "https://www.connectventures.co/opinions/venture-is-about-velocity",
+          "source_title": "Connect Ventures Opinions - Venture is about Velocity",
+          "source_content_hash": "9ebe0d0eeb17459a",
+          "quote": "Today they announce the Series A funding led by Singular and Henri Tilloy.",
+          "quote_hash": "dd865af3c181692a4938f1654b9dc96c5279c38619faf424e53976127e73687b"
         }
       ],
       "last_verified_at": "2026-10-04",
@@ -332,6 +372,14 @@
     },
     "translations": {
       "zh-CN": {
+        "activities[2].role": {
+          "text": "Series A 领投",
+          "source_hash": "9dc315c2d030c9a91d0875c615446b332950b1124b561ac00b2f3978572ccf24",
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash",
+          "translated_at": "2026-10-01T16:28:16.913Z",
+          "status": "translated"
+        },
         "public_profile.summary": {
           "text": "Singular 是欧洲早期风险投资机构，官网称其从 Seed 投至 Series B，并列出 Basecamp Research 等组合公司。TechCrunch 报道其领投 Restate 的 2,000 万美元 Series A，另有 Redpoint Ventures 与 Capital One Ventures 参与。",
           "source_hash": "21d38db41a5dc8e23b63c6d0c8ee7c6e18f58931eed8d475be469ce9657f7f60",

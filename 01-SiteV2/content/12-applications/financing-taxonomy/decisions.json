@@ -41591,7 +41591,211 @@
       "provider": "deepseek",
       "model": "deepseek-flash",
       "generated_at": "2026-12-02T22:15:51.484Z"
+    },
+    "EV-b5d8c1b0b162cc72": {
+      "id": "EV-b5d8c1b0b162cc72",
+      "scope": "excluded",
+      "exclusion_reason": "not_ai_business",
+      "sector_id": "",
+      "subsector_id": "",
+      "product_form_id": "",
+      "customer_ids": [],
+      "evidence_indices": [
+        0,
+        2
+      ],
+      "rationale": "公司主营高温超导带材，属材料制造，证据未显示 AI 业务。",
+      "input_hash": "51fa084bc051f91c91d518446a4c2834cff17aff29b17c877baa7ec5ef3bbcd1",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-aa84e82b6b25cb95",
+          "quote": "Suprema, a Rome-based startup producing high-temperature superconducting (HTS) tape, has raised €25 million in an oversubscribed Seed round."
+        },
+        {
+          "source_id": "FISRC-aa84e82b6b25cb95",
+          "quote": "The high-temperature superconducting (HTS) tape is a thin, flexible ribbon that carries extremely high electrical currents with virtually no resistance when cooled below its critical temperature."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-04T08:12:48.814Z"
+    },
+    "EV-f6a19af4b2a1ace6": {
+      "id": "EV-f6a19af4b2a1ace6",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "industry",
+      "subsector_id": "healthcare",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        2,
+        3
+      ],
+      "rationale": "面向医疗健康机构的代理式合规平台，属医疗行业 AI 软件。",
+      "input_hash": "93f4688c5e3b3a29ea8ef171707291bd1f3df4e72da53601bacac8c114a0df65",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-ef3e67c0c82f5d9a",
+          "quote": "Assuric, a London-based agentic compliance platform for HealthTech and healthcare"
+        },
+        {
+          "source_id": "FISRC-ef3e67c0c82f5d9a",
+          "quote": "The company brings clinical safety, data protection, cyber security, quality management and medical device regulation into one platform."
+        },
+        {
+          "source_id": "FISRC-ef3e67c0c82f5d9a",
+          "quote": "AI agents do the heavy lifting, including tracking product changes, pulling in evidence, drafting documents and flagging what matters."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-04T08:12:48.814Z"
+    },
+    "EV-739eaf9ff29c30e9": {
+      "id": "EV-739eaf9ff29c30e9",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "industry",
+      "subsector_id": "commerce",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        2,
+        3
+      ],
+      "rationale": "为货运与批发分销执行订单、报价等流程的供应链 AI 平台。",
+      "input_hash": "bf4de5664ccc27d1448c483e62a04a6aa00612de270fe81308276ab5399a2079",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-61a92528b97405b6",
+          "quote": "Augment, a San Francisco-based startup developing AI agents for freight and wholesale distribution"
+        },
+        {
+          "source_id": "FISRC-61a92528b97405b6",
+          "quote": "Augie works across phone calls, emails, carrier portals and enterprise software to execute tasks for logistics and distribution employees, including quoting, load booking, shipment tracking, customer service and accounts payable."
+        },
+        {
+          "source_id": "FISRC-7006a2369b9896f1",
+          "quote": "In wholesale distribution, Augie executes workflows including sales orders, accounts payable, customer service and more."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-04T08:12:48.814Z"
+    },
+    "EV-6cfd616213869b4d": {
+      "id": "EV-6cfd616213869b4d",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "industry",
+      "subsector_id": "energy",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        2,
+        3
+      ],
+      "rationale": "面向可再生能源安装商的 AI 运营平台，属能源行业软件。",
+      "input_hash": "bf6a95375522c97d4c57d399a60fae5952d2f21d03e38f48da85086b8ccc804b",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-ac162ca58c286fda",
+          "quote": "Reonic, a Berlin-based startup building an AI operating system for renewable energy installers"
+        },
+        {
+          "source_id": "FISRC-ac162ca58c286fda",
+          "quote": "Reonic provides an all-in-one AI platform for installers. The company says its software connects an installer’s technical knowledge and business context to AI agents that handle work behind the scenes."
+        },
+        {
+          "source_id": "FISRC-ac162ca58c286fda",
+          "quote": "handling a range of specialist, compliance-heavy tasks, from managing customer enquiries and generating quotations to supporting technical project designs"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-04T08:12:48.814Z"
+    },
+    "EV-7ecb1121165fc45f": {
+      "id": "EV-7ecb1121165fc45f",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "industry",
+      "subsector_id": "public-services",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "public-sector"
+      ],
+      "evidence_indices": [
+        0,
+        3,
+        4
+      ],
+      "rationale": "面向地方政府员工的 AI 工作平台与公文、信息公开智能体。",
+      "input_hash": "db5fc88704a165c60613d75a4534d52614c9d981d027f916bd4b8b3f5171d099",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-a7f150c7cde71f22",
+          "quote": "GovAI, the AI work platform for local government"
+        },
+        {
+          "source_id": "FISRC-a7f150c7cde71f22",
+          "quote": "Staff Report Agent: Every council agenda item needs a staff report, pulled from several departments and systems before the deadline. The agent gathers the material, drafts it in council's format and flags what's missing."
+        },
+        {
+          "source_id": "FISRC-a7f150c7cde71f22",
+          "quote": "Public Records Request Agent: Records requests come with legal deadlines and need staff to search across departments manually. Instead, the Public Records Request Agent searches every place a request covers, lists what it found and proposes each redaction. The clerk decides and approves every release before it goes out."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-04T08:12:48.814Z"
+    },
+    "EV-af93d6771dbf473c": {
+      "id": "EV-af93d6771dbf473c",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "enterprise",
+      "subsector_id": "cybersecurity",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "business",
+        "developer"
+      ],
+      "evidence_indices": [
+        1,
+        2,
+        3
+      ],
+      "rationale": "AI 原生网络安全平台，覆盖代码、云与终端安全，属企业通用安全。",
+      "input_hash": "effddcdd3e2fd5acde445b67ef92595856c1347cfeea99afa580939d86d320ef",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-a9ec0be89568983a",
+          "quote": "Founded in Ghent, Belgium, Aikido Security is building self-securing software for modern development teams."
+        },
+        {
+          "source_id": "FISRC-a9ec0be89568983a",
+          "quote": "Aikido is an AI-native cybersecurity platform that secures source code, cloud infrastructure, running applications and endpoints in one system."
+        },
+        {
+          "source_id": "FISRC-a9ec0be89568983a",
+          "quote": "Since its Series B, Aikido has also launched Noon, a workforce security platform that protects employees and their devices against AI-powered phishing and deepfakes and helps organizations govern employee use of AI."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-04T08:12:48.814Z"
     }
   },
-  "generated_at": "2026-12-02T22:15:51.484Z"
+  "generated_at": "2026-12-04T08:12:48.815Z"
 }

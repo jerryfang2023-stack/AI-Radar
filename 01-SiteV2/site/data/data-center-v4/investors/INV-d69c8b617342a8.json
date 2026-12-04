@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-03",
-    "currentDate": "2026-12-03",
-    "eventCount": 4607,
+    "latestDataDate": "2026-12-04",
+    "currentDate": "2026-12-04",
+    "eventCount": 4619,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,23 +61,30 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-06-11",
-    "latest_disclosed_at": "2026-06-11",
+    "latest_disclosed_at": "2026-12-02",
     "role_counts": {
-      "lead": 1
+      "lead": 1,
+      "participant": 1
     },
     "round_codes": [
-      "seed"
+      "seed",
+      "series_a"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-b9776d7ddf459c9a",
+        "canonical_entity_id": "",
+        "name": "GovAI"
+      },
       {
         "entity_id": "EN-8bb4f88fd3cf9b29",
         "canonical_entity_id": "",
@@ -85,6 +92,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-58cb3040720e4c13",
+        "funding_insight_id": "FI-cbade77b50fa55bf",
+        "event_ids": [
+          "EV-7ecb1121165fc45f"
+        ],
+        "company_entity_id": "EN-b9776d7ddf459c9a",
+        "company_canonical_entity_id": "",
+        "company_name": "GovAI",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount_original": "$18 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 18000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1800 万美元"
+        },
+        "announced_at": "2026-12-02",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-a7f150c7cde71f22",
+            "source_url": "https://www.prnewswire.com/news-releases/govai-raises-18m-to-bring-ai-agents-to-local-governments-across-north-america-302954704.html",
+            "source_title": "GovAI 融资 1800 万美元，将 AI 智能体引入北美各地地方政府",
+            "source_content_hash": "c9d2daae876a6622356351d6fd74b08e11d2088055403f99fadc3e9935cd64c8",
+            "quote": "The raise includes a US$10 million Series A led by Inovia, with participation from Spider, FCVC, Garage and nearly all of the company's earlier investors.",
+            "quote_hash": "82dd218231ec6f32ad9124c455fb2d6dba09380d80f1fcd58ec8aa4a9e216678"
+          }
+        ]
+      },
       {
         "activity_id": "IA-bf4ba3f37c4acb97",
         "funding_insight_id": "FI-82d1e99998c69025",
@@ -128,6 +175,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-a7f150c7cde71f22",
+        "source_url": "https://www.prnewswire.com/news-releases/govai-raises-18m-to-bring-ai-agents-to-local-governments-across-north-america-302954704.html",
+        "source_title": "GovAI 融资 1800 万美元，将 AI 智能体引入北美各地地方政府",
+        "source_content_hash": "c9d2daae876a6622356351d6fd74b08e11d2088055403f99fadc3e9935cd64c8",
+        "quote": "The raise includes a US$10 million Series A led by Inovia, with participation from Spider, FCVC, Garage and nearly all of the company's earlier investors.",
+        "quote_hash": "82dd218231ec6f32ad9124c455fb2d6dba09380d80f1fcd58ec8aa4a9e216678"
+      },
+      {
         "source_id": "FISRC-7568031d64eac5fa",
         "source_url": "https://getstructured.ai/blog/structured-ai-4-2m-seed-round/",
         "source_title": "Structured AI 获420万美元种子轮融资，为建筑世界构建质量层",
@@ -161,6 +216,10 @@
         {
           "description": "Structured AI 官方公告称 FCVC 领投其 420 万美元种子轮；未披露 FCVC 单独出资金额。",
           "source_id": "B26-FCVC-STRUCTURED"
+        },
+        {
+          "description": "融资来源记录：GovAI · A轮 · 2026-12-02 · 本轮参投 · $18 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-a7f150c7cde71f22"
         },
         {
           "description": "融资来源记录：Structured AI · 种子轮 · 2026-06-11 · 本轮领投 · $4.2M。这是本库收录的披露案例，不代表完整投资组合。",
@@ -200,6 +259,14 @@
           "source_content_hash": "670b7294ea67bc748fa12a13008b35219c6fd6d0bc1d941b7f0a0a53012a26ad",
           "quote": "We support founders with Seed and follow-on capital, warm introductions, advice and connections.",
           "quote_hash": "414b43c35440c3eb601ff5c7a7318ac623bc7316dbda1b1bc642bc2ad7e00145"
+        },
+        {
+          "source_id": "FISRC-a7f150c7cde71f22",
+          "source_url": "https://www.prnewswire.com/news-releases/govai-raises-18m-to-bring-ai-agents-to-local-governments-across-north-america-302954704.html",
+          "source_title": "GovAI 融资 1800 万美元，将 AI 智能体引入北美各地地方政府",
+          "source_content_hash": "c9d2daae876a6622356351d6fd74b08e11d2088055403f99fadc3e9935cd64c8",
+          "quote": "The raise includes a US$10 million Series A led by Inovia, with participation from Spider, FCVC, Garage and nearly all of the company's earlier investors.",
+          "quote_hash": "82dd218231ec6f32ad9124c455fb2d6dba09380d80f1fcd58ec8aa4a9e216678"
         },
         {
           "source_id": "FISRC-7568031d64eac5fa",

@@ -1,0 +1,71 @@
+{
+  "event_id": "EV-f8ee04e6bafa7352",
+  "company_name": "AUCKLAND",
+  "status": "blocked",
+  "problems": [
+    "deepseek_json_quality_failed:cited_research_sources_insufficient"
+  ],
+  "queries": [
+    "\"AUCKLAND\" 2026 funding round investors",
+    "\"AUCKLAND\" \"why we invested\""
+  ],
+  "attempts": [
+    {
+      "provider": "anysearch",
+      "query": "\"AUCKLAND\" 2026 funding round investors",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "tavily",
+      "query": "\"AUCKLAND\" 2026 funding round investors",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"AUCKLAND\" 2026 funding round investors",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "planner",
+      "query": "\"AUCKLAND\" A$183m funding announcement",
+      "status": "skipped",
+      "reason": "accepted_originals_cover_gap"
+    },
+    {
+      "provider": "planner",
+      "query": "\"AUCKLAND\" official product customers",
+      "status": "skipped",
+      "reason": "accepted_originals_cover_gap"
+    },
+    {
+      "provider": "tavily",
+      "query": "\"AUCKLAND\" \"why we invested\"",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"AUCKLAND\" \"why we invested\"",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "planner",
+      "query": "\"AUCKLAND\" 2026 raises led by",
+      "status": "skipped",
+      "reason": "accepted_originals_cover_gap"
+    },
+    {
+      "provider": "planner",
+      "query": "\"AUCKLAND\" founders headquarters product",
+      "status": "skipped",
+      "reason": "accepted_originals_cover_gap"
+    }
+  ]
+}

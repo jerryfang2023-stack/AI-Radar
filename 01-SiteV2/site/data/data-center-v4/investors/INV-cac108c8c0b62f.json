@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-03",
-    "currentDate": "2026-12-03",
-    "eventCount": 4607,
+    "latestDataDate": "2026-12-04",
+    "currentDate": "2026-12-04",
+    "eventCount": 4619,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,28 +61,34 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 5,
+    "current_round_count": 6,
     "historical_or_ambiguous_count": 3,
-    "portfolio_company_count": 5,
+    "portfolio_company_count": 6,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-02-12",
-    "latest_disclosed_at": "2026-11-10",
+    "latest_disclosed_at": "2026-12-03",
     "role_counts": {
       "co_lead": 1,
       "historical_or_ambiguous": 3,
       "lead": 2,
-      "participant": 2
+      "participant": 3
     },
     "round_codes": [
       "series_a",
       "series_b",
+      "series_c",
       "series_d"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-bbfb7ac3e7bb9771",
+        "canonical_entity_id": "",
+        "name": "Aikido Security"
+      },
       {
         "entity_id": "EN-15516525ca2aa1a4",
         "canonical_entity_id": "",
@@ -110,6 +116,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-d5e2026ff71ce61a",
+        "funding_insight_id": "FI-3a51f86bcad301f1",
+        "event_ids": [
+          "EV-af93d6771dbf473c"
+        ],
+        "company_entity_id": "EN-bbfb7ac3e7bb9771",
+        "company_canonical_entity_id": "",
+        "company_name": "Aikido Security",
+        "round": "C轮",
+        "round_code": "series_c",
+        "round_original": "C轮",
+        "amount_original": "$370 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 370000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "3.7 亿美元"
+        },
+        "announced_at": "2026-12-03",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-84c0f1c5bed17988",
+            "source_url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+            "source_title": "Aikido 估值翻两番至 $4B，成为欧洲最有价值的网络安全初创公司",
+            "source_content_hash": "10209770cecf868c56900aaad89ea2f9767fbf8a173b711df6ccd51c7999f89e",
+            "quote": "including a subsidiary of the Abu Dhabi Investment Authority, Teachers’ Venture Growth, Headline, and Macquarie Capital Venture Capital",
+            "quote_hash": "18fb0a2b511089734d25b5ae310ba55cf99dba5e65e51d2dbd1fc4c3e0c62ca3"
+          }
+        ]
+      },
       {
         "activity_id": "IA-ca486c8d6a2ee1e4",
         "funding_insight_id": "FI-2702b3c0fa471182",
@@ -429,6 +475,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-84c0f1c5bed17988",
+        "source_url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+        "source_title": "Aikido 估值翻两番至 $4B，成为欧洲最有价值的网络安全初创公司",
+        "source_content_hash": "10209770cecf868c56900aaad89ea2f9767fbf8a173b711df6ccd51c7999f89e",
+        "quote": "including a subsidiary of the Abu Dhabi Investment Authority, Teachers’ Venture Growth, Headline, and Macquarie Capital Venture Capital",
+        "quote_hash": "18fb0a2b511089734d25b5ae310ba55cf99dba5e65e51d2dbd1fc4c3e0c62ca3"
+      },
+      {
         "source_id": "FISRC-124895804c23694c",
         "source_url": "https://www.prnewswire.com/fi/lehdistotiedotteet/sparetech-raises-20m-series-b-to-help-manufacturers-cut-industrial-spare-parts-inventory-by-60-302935084.html",
         "source_title": "SPARETECH 完成 2000 万美元 B 轮融资，帮助制造商将工业备件库存削减 60%",
@@ -550,6 +604,10 @@
           "source_id": "headline_us"
         },
         {
+          "description": "融资来源记录：Aikido Security · C轮 · 2026-12-03 · 本轮参投 · $370 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-84c0f1c5bed17988"
+        },
+        {
           "description": "融资来源记录：SPARETECH · B轮 · 2026-11-10 · 本轮参投 · $20 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-124895804c23694c"
         },
@@ -591,6 +649,14 @@
           "quote_hash": "59b674ed9ff992298c3212bfa4faf97a3df1308d20820e21e82ba9d97919fb26"
         },
         {
+          "source_id": "FISRC-84c0f1c5bed17988",
+          "source_url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+          "source_title": "Aikido 估值翻两番至 $4B，成为欧洲最有价值的网络安全初创公司",
+          "source_content_hash": "10209770cecf868c56900aaad89ea2f9767fbf8a173b711df6ccd51c7999f89e",
+          "quote": "including a subsidiary of the Abu Dhabi Investment Authority, Teachers’ Venture Growth, Headline, and Macquarie Capital Venture Capital",
+          "quote_hash": "18fb0a2b511089734d25b5ae310ba55cf99dba5e65e51d2dbd1fc4c3e0c62ca3"
+        },
+        {
           "source_id": "FISRC-124895804c23694c",
           "source_url": "https://www.prnewswire.com/fi/lehdistotiedotteet/sparetech-raises-20m-series-b-to-help-manufacturers-cut-industrial-spare-parts-inventory-by-60-302935084.html",
           "source_title": "SPARETECH 完成 2000 万美元 B 轮融资，帮助制造商将工业备件库存削减 60%",
@@ -605,14 +671,6 @@
           "source_content_hash": "1a39706f1ea77931ddd5a6cad068b17677ae91b8d962963c1089e89bc30f943e",
           "quote": "a $50 million Series B led by Headline",
           "quote_hash": "0b81ae739dfab8f4f3d2c841cd399686e6d528af49fecf113f458718cbf8340c"
-        },
-        {
-          "source_id": "FISRC-5f20202ab3b889f7",
-          "source_url": "https://techfundingnews.com/scarlet-raises-50m-series-b-headline-ai-medical-device-certification/",
-          "source_title": "Ex-Babylon engineers&#8217; Scarlet raises $50M from Headline to certify AI medical devices faster",
-          "source_content_hash": "e2e353c5cf497e02",
-          "quote": "with Headline acting as the lead investor",
-          "quote_hash": "f4bfb4bcde28c90a5f9b67dd431bce323a705902487d8451eb57833aa1c013cd"
         }
       ],
       "last_verified_at": "2026-09-25",

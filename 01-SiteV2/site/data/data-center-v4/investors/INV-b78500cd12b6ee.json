@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-03",
-    "currentDate": "2026-12-03",
-    "eventCount": 4607,
+    "latestDataDate": "2026-12-04",
+    "currentDate": "2026-12-04",
+    "eventCount": 4619,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,20 +61,20 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 13,
-    "historical_or_ambiguous_count": 3,
-    "portfolio_company_count": 13,
+    "current_round_count": 14,
+    "historical_or_ambiguous_count": 4,
+    "portfolio_company_count": 14,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-03-19",
-    "latest_disclosed_at": "2026-10-15",
+    "latest_disclosed_at": "2026-12-01",
     "role_counts": {
-      "historical_or_ambiguous": 3,
+      "historical_or_ambiguous": 4,
       "lead": 4,
-      "participant": 9
+      "participant": 10
     },
     "round_codes": [
       "multi_round",
@@ -91,6 +91,11 @@
         "entity_id": "EN-f8223ea5a9c41813",
         "canonical_entity_id": "",
         "name": "Armadin"
+      },
+      {
+        "entity_id": "EN-5d69825fe9a39338",
+        "canonical_entity_id": "",
+        "name": "Augment"
       },
       {
         "entity_id": "EN-9007bd372bab6334",
@@ -154,6 +159,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-74634d9af202ad7c",
+        "funding_insight_id": "FI-aa089468e53f5127",
+        "event_ids": [
+          "EV-739eaf9ff29c30e9"
+        ],
+        "company_entity_id": "EN-5d69825fe9a39338",
+        "company_canonical_entity_id": "",
+        "company_name": "Augment",
+        "round": "B轮",
+        "round_code": "series_b",
+        "round_original": "B轮",
+        "amount_original": "$100 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 100000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1 亿美元"
+        },
+        "announced_at": "2026-12-01",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-61a92528b97405b6",
+            "source_url": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution",
+            "source_title": "Augment 融资 1 亿美元，以在货运与分销领域扩展 AI 智能体",
+            "source_content_hash": "ebd5fd580c651be0011e2cc9d6eafb9aafaa7e7becde5d8c1dbf4ffe5469211b",
+            "quote": "Existing investors such as Redpoint Ventures, 8VC, Shopify Ventures, Autotech Ventures and Socium Ventures also participated.",
+            "quote_hash": "98b1c202d3448484f1ba2f4e59367ed2455f6da8ca6d439c394554d5bf41fc34"
+          }
+        ]
+      },
       {
         "activity_id": "IA-e2442be78c46bb43",
         "funding_insight_id": "FI-49e5e02e3f1e2d52",
@@ -711,6 +756,38 @@
         ]
       },
       {
+        "activity_id": "IA-99f086f60b104c03",
+        "funding_insight_id": "FI-aa089468e53f5127",
+        "event_ids": [
+          "EV-739eaf9ff29c30e9"
+        ],
+        "company_entity_id": "EN-5d69825fe9a39338",
+        "company_canonical_entity_id": "",
+        "company_name": "Augment",
+        "round": "历史轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "",
+        "amount_original": "",
+        "amount_normalized": null,
+        "announced_at": "",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "unknown",
+        "scope": "historical_or_ambiguous",
+        "role": "种子轮领投",
+        "role_code": "historical_or_ambiguous",
+        "evidence": [
+          {
+            "source_id": "FISRC-516dba5187ac9cb2",
+            "source_url": "https://8vc.com/resources/announcing-the-augment-8vc-partnership",
+            "source_title": "Announcing the Augment-8VC Partnership | Posts | 8VC",
+            "source_content_hash": "02312e02d8c07d4c",
+            "quote": "we led Augment’s $25 million seed round",
+            "quote_hash": "d99e4330b6ea001d3306dfa54e57dcd6b6935b4e7910eb4f3e4dc6f7ee074877"
+          }
+        ]
+      },
+      {
         "activity_id": "IA-1c3fa824b20c55e4",
         "funding_insight_id": "FI-4065d03db9160118",
         "event_ids": [
@@ -776,6 +853,14 @@
       }
     ],
     "evidence": [
+      {
+        "source_id": "FISRC-61a92528b97405b6",
+        "source_url": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution",
+        "source_title": "Augment 融资 1 亿美元，以在货运与分销领域扩展 AI 智能体",
+        "source_content_hash": "ebd5fd580c651be0011e2cc9d6eafb9aafaa7e7becde5d8c1dbf4ffe5469211b",
+        "quote": "Existing investors such as Redpoint Ventures, 8VC, Shopify Ventures, Autotech Ventures and Socium Ventures also participated.",
+        "quote_hash": "98b1c202d3448484f1ba2f4e59367ed2455f6da8ca6d439c394554d5bf41fc34"
+      },
       {
         "source_id": "FISRC-f581afce52cf5bef",
         "source_url": "https://techcrunch.com/2026/10/15/ramp-reaches-60b-valuation-as-it-pushes-deeper-into-ai/",
@@ -889,6 +974,14 @@
         "quote_hash": "25e1d20c25a59de7cf2dbd9b2ea825654b8c92cf2707a39ed8549cb514ebac01"
       },
       {
+        "source_id": "FISRC-516dba5187ac9cb2",
+        "source_url": "https://8vc.com/resources/announcing-the-augment-8vc-partnership",
+        "source_title": "Announcing the Augment-8VC Partnership | Posts | 8VC",
+        "source_content_hash": "02312e02d8c07d4c",
+        "quote": "we led Augment’s $25 million seed round",
+        "quote_hash": "d99e4330b6ea001d3306dfa54e57dcd6b6935b4e7910eb4f3e4dc6f7ee074877"
+      },
+      {
         "source_id": "FISRC-151268915a1d6942",
         "source_url": "https://www.caplight.com/company/lightfield",
         "source_title": "Lightfield Valuation & Funding History | Caplight",
@@ -935,16 +1028,16 @@
           "source_id": "8vc_home"
         },
         {
+          "description": "融资来源记录：Augment · B轮 · 2026-12-01 · 本轮参投 · $100 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-61a92528b97405b6"
+        },
+        {
           "description": "融资来源记录：Ramp · 轮次未披露 · 2026-10-15 · 本轮参投 · $1.85 billion。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-f581afce52cf5bef"
         },
         {
           "description": "融资来源记录：Gallatin AI, Inc. · A轮 · 2026-10-08 · 本轮领投 · $50 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-59f7c516e6b9a439"
-        },
-        {
-          "description": "融资来源记录：Armadin · B轮 · 2026-10-01 · 本轮参投 · $255.5 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-dc8fb918b056c843"
         }
       ],
       "contacts": [
@@ -973,6 +1066,14 @@
           "quote_hash": "a31ee06d5e18ff38f682f7a36645d1791229e2a75c161746a7b8a3919ba675af"
         },
         {
+          "source_id": "FISRC-61a92528b97405b6",
+          "source_url": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution",
+          "source_title": "Augment 融资 1 亿美元，以在货运与分销领域扩展 AI 智能体",
+          "source_content_hash": "ebd5fd580c651be0011e2cc9d6eafb9aafaa7e7becde5d8c1dbf4ffe5469211b",
+          "quote": "Existing investors such as Redpoint Ventures, 8VC, Shopify Ventures, Autotech Ventures and Socium Ventures also participated.",
+          "quote_hash": "98b1c202d3448484f1ba2f4e59367ed2455f6da8ca6d439c394554d5bf41fc34"
+        },
+        {
           "source_id": "FISRC-f581afce52cf5bef",
           "source_url": "https://techcrunch.com/2026/10/15/ramp-reaches-60b-valuation-as-it-pushes-deeper-into-ai/",
           "source_title": "Ramp估值达600亿美元，深入布局AI",
@@ -987,14 +1088,6 @@
           "source_content_hash": "651c00f195d5a571",
           "quote": "The funding round was led by 8VC and Silent Ventures.",
           "quote_hash": "ea400e5dc937a4153c5ee0161cadfe3fe606b4c1e37e988cb020749301d07c78"
-        },
-        {
-          "source_id": "FISRC-dc8fb918b056c843",
-          "source_url": "https://www.prnewswire.com/news-releases/armadin-raises-255-5-million-series-b-to-scale-effective-autonomous-security-302895278.html",
-          "source_title": "Armadin 筹集 2.555 亿美元 B 轮融资，以扩展有效的自主安全",
-          "source_content_hash": "0b4ca5291b20197e1a333b32e3a6fd462793e5829ad8645ade5f6e59221e163d",
-          "quote": "Existing investors 8VC, Ballistic Ventures, Google Ventures, In-Q-Tel, Kleiner Perkins, and Menlo Ventures also returned",
-          "quote_hash": "b77b521afebf710f7b03a893bd330cefefaa9141dc209784140ea5e5cb78b194"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -1005,7 +1098,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[13].role": {
+        "activities[14].role": {
           "text": "Series A跟投",
           "source_hash": "5a480a36be9fd468ee1c374e7271a64b47b5150288e0e4d416841f58966bed32",
           "provider": "deepseek",

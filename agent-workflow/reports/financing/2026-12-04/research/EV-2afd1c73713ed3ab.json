@@ -1,0 +1,168 @@
+{
+  "event_id": "EV-2afd1c73713ed3ab",
+  "company_name": "Italy’s Newtwen",
+  "status": "blocked",
+  "problems": [
+    "research_sources_insufficient"
+  ],
+  "source_resolution": {
+    "event_title": "意大利Newtwen融资750万欧元，推动其Twin Fabrica平台成为片上物理AI的首选解决方案",
+    "event_source_refs": [
+      "SA-c45bb9c338b0b702"
+    ],
+    "event_claim_refs": [
+      "CL-d10eaee639470124",
+      "CL-fe79fc394c1128e8",
+      "CL-731c992714cf9772"
+    ],
+    "event_entities": [
+      {
+        "entity_id": "EN-569ea658b687862d",
+        "canonical_name": "Italy’s Newtwen"
+      }
+    ],
+    "event_metrics": [
+      "€7.5 million",
+      "€7 million"
+    ],
+    "accepted_funding_claims": [
+      {
+        "claim_id": "CL-d10eaee639470124",
+        "raw_id": "RAW-f5eb34cd8e05690a",
+        "subject": "Italy’s Newtwen",
+        "object": "€7.5 million to make its Twin Fabrica platform the go-to solution for on-chip Physical AI",
+        "source_quote_length": 90
+      },
+      {
+        "claim_id": "CL-fe79fc394c1128e8",
+        "raw_id": "RAW-f5eb34cd8e05690a",
+        "subject": "Italy’s Newtwen",
+        "object": "€7.5 million to make its Twin Fabrica platform the go-to solution for on-chip Physical AI",
+        "source_quote_length": 196
+      },
+      {
+        "claim_id": "CL-731c992714cf9772",
+        "raw_id": "RAW-f5eb34cd8e05690a",
+        "subject": "Italy’s Newtwen",
+        "object": "€7.5 million to make its Twin Fabrica platform the go-to solution for on-chip Physical AI",
+        "source_quote_length": 54
+      }
+    ],
+    "intake_documents": [],
+    "source_quote_count": 2,
+    "resolved_company": "Italy’s Newtwen"
+  },
+  "queries": [
+    "\"Italy’s Newtwen\" 2026 funding round investors",
+    "\"Italy’s Newtwen\" €7.5 million funding announcement",
+    "\"Italy’s Newtwen\" official product customers",
+    "\"Italy’s Newtwen\" \"why we invested\"",
+    "\"Italy’s Newtwen\" 2026 raises led by",
+    "\"Italy’s Newtwen\" founders headquarters product"
+  ],
+  "attempts": [
+    {
+      "provider": "anysearch",
+      "query": "\"Italy’s Newtwen\" 2026 funding round investors",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Italy’s Newtwen\" 2026 funding round investors",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"Italy’s Newtwen\" 2026 funding round investors",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Italy’s Newtwen\" €7.5 million funding announcement",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"Italy’s Newtwen\" €7.5 million funding announcement",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Italy’s Newtwen\" official product customers",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"Italy’s Newtwen\" official product customers",
+      "status": "completed",
+      "count": 6
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Italy’s Newtwen\" official product customers",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "original",
+      "url": "https://www.newtwen.com/",
+      "status": "failed",
+      "reason": "original_capture_failed"
+    },
+    {
+      "provider": "original",
+      "url": "https://www.newtwen.com/platform",
+      "status": "excluded",
+      "reason": "company_not_in_original"
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Italy’s Newtwen\" \"why we invested\"",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"Italy’s Newtwen\" \"why we invested\"",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Italy’s Newtwen\" 2026 raises led by",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"Italy’s Newtwen\" 2026 raises led by",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Italy’s Newtwen\" founders headquarters product",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"Italy’s Newtwen\" founders headquarters product",
+      "status": "completed",
+      "count": 8
+    }
+  ]
+}
