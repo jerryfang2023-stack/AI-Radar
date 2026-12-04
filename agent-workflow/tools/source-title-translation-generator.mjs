@@ -138,7 +138,7 @@ function moneyCurrency(value = "") {
 
 export function extractMoneyAmounts(value = "") {
   const text = String(value || "");
-  const pattern = /(?:(?:AU\$|A\$|AUD|US\$|\$|€|£|¥|₹|USD|EUR|GBP|RMB|CNY|JPY|INR)\s*)?(\d[\d,]*(?:\.\d+)?)(?:\s*[-‑–—]?\s*(trillion|billion|million|crores?|bn|mn|cr|m|b|t|k|万亿|亿|万|千))?(?![A-Za-z])(?:\s*[-‑–—]?\s*(?:US\s*)?(?:Australian\s+dollars?|dollars?|euros?|pounds?|rupees?|yuan|yen|澳(?:大利亚)?元|美元|美金|欧元|英镑|(?:印度)?卢比|人民币|日元|元))?/giu;
+  const pattern = /(?:(?:(?<![A-Za-z])(?:AU\$|A\$|AUD)|US\$|\$|€|£|¥|₹|USD|EUR|GBP|RMB|CNY|JPY|INR)\s*)?(\d[\d,]*(?:\.\d+)?)(?:\s*[-‑–—]?\s*(trillion|billion|million|crores?|bn|mn|cr|m|b|t|k|万亿|亿|万|千))?(?![A-Za-z])(?:\s*[-‑–—]?\s*(?:US\s*)?(?:Australian\s+dollars?|dollars?|euros?|pounds?|rupees?|yuan|yen|澳(?:大利亚)?元|美元|美金|欧元|英镑|(?:印度)?卢比|人民币|日元|元))?/giu;
   const results = [];
   for (const match of text.matchAll(pattern)) {
     const raw = match[0];

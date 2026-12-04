@@ -387,3 +387,10 @@ test("Re-Leased's accepted AUD title translation retains amount and currency", (
   assert.equal(sourceTitleFactsPreserved("Acme raises $183 million", "Acme融资1.83亿美元"), true);
   assert.equal(sourceTitleFactsPreserved("Acme raises $183 million", "Acme融资1.83亿澳元"), false);
 });
+
+
+test("Australian-dollar prefixes do not match inside another currency token", () => {
+  for (const amount of ["CA$183m", "XAUD183m"]) {
+    assert.ok(extractMoneyAmounts(`Acme raises ${amount}`).every(item => item.currency !== "AUD"), amount);
+  }
+});
