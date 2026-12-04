@@ -41307,7 +41307,291 @@
       "provider": "deepseek",
       "model": "deepseek-flash",
       "generated_at": "2026-12-01T20:25:42.903Z"
+    },
+    "EV-bef124a12f02a29b": {
+      "id": "EV-bef124a12f02a29b",
+      "scope": "excluded",
+      "exclusion_reason": "not_ai_business",
+      "sector_id": "",
+      "subsector_id": "",
+      "product_form_id": "",
+      "customer_ids": [],
+      "evidence_indices": [
+        0,
+        2
+      ],
+      "rationale": "巴克莱是综合性银行，其AI交易与融资市场研究报告属于银行研究业务，并非以AI产品为主营。",
+      "input_hash": "5bf2198eecb2e5d9af8e598e96158667b72fabd37f8c69a69bbfe69f7627c6be",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-f87367706f6d2327",
+          "quote": "Barclays PLC 是一家总部位于英国伦敦的跨国综合性银行。"
+        },
+        {
+          "source_id": "FISRC-a472d116f61d0177",
+          "quote": "AI交易已进入急剧风险规避阶段，本轮调整由信用风险驱动，定价重心从需求端转向融资端"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-02T22:15:50.290Z"
+    },
+    "EV-5cf19a527439de1c": {
+      "id": "EV-5cf19a527439de1c",
+      "scope": "review",
+      "exclusion_reason": "",
+      "sector_id": "",
+      "subsector_id": "",
+      "product_form_id": "",
+      "customer_ids": [],
+      "evidence_indices": [
+        0,
+        2,
+        3
+      ],
+      "rationale": "公司主营蜂窝物联网调制解调器与芯片组，证据未体现AI训练或推理算力属性，主营边界不清需复核。",
+      "input_hash": "13e33b27b85602de62f8354dd83c45766e5c9a050a36bffb4a881cedf14bbd5a",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-0953b80dac963572",
+          "quote": "Israeli chipmaker Altair Semiconductor has raised $100 million in a Series A round led by Maverick Silicon"
+        },
+        {
+          "source_id": "FISRC-0953b80dac963572",
+          "quote": "Its ALT1550 modem combines 5G eRedCap, 4G Cat 1bis, LTE-M and non-terrestrial network (NTN) connectivity, allowing device makers to move from 4G to 5G without redesigning their products around a specific application processor."
+        },
+        {
+          "source_id": "FISRC-e5a4371e780f328c",
+          "quote": "The company’s ALT1250 and ALT1350 platforms rank among the most highly integrated LTE Cat-M and NB-IoT chipsets on the market, delivering ultra-low power consumption, hardware-based security, integrated SIM (iSIM) and low power MCU."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-02T22:15:50.290Z"
+    },
+    "EV-ea1b992d241dbdbc": {
+      "id": "EV-ea1b992d241dbdbc",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "models",
+      "subsector_id": "media-models",
+      "product_form_id": "model-api",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        2,
+        3,
+        5
+      ],
+      "rationale": "公司自研面向影视媒体的视觉配音与表情编辑专有模型，属媒体模型。",
+      "input_hash": "b2871720e3e90c4e0e46036acd1c8b3ae1a97c790a0146724d49499d7e11f4dc",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-bc3d0661dca5d038",
+          "quote": "NeuralGarage, building proprietary AI models for the global Media & Entertainment industry"
+        },
+        {
+          "source_id": "FISRC-bc3d0661dca5d038",
+          "quote": "Its flagship model, VisualDub, enables cinema-grade visual dubbing across languages"
+        },
+        {
+          "source_id": "FISRC-c3c2d87f3b8f307e",
+          "quote": "VisualDub synchronises actors' lip movements and facial musculature with dubbed dialogue in another language."
+        },
+        {
+          "source_id": "FISRC-c3c2d87f3b8f307e",
+          "quote": "DRAMA (director-ready articulation manipulation algorithm), a model that allows filmmakers to modify facial expressions and emotional delivery after a scene has been shot."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-02T22:15:51.484Z"
+    },
+    "EV-21a2262e03b4de2d": {
+      "id": "EV-21a2262e03b4de2d",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "industry",
+      "subsector_id": "manufacturing",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "rationale": "面向工厂交付视觉AI智能体与数字孪生平台，属工业制造软件。",
+      "input_hash": "498169b91afb4de5f000c55f170a5e0a517213531b5e4481388d0b5ae05a029b",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-2767bce721488b97",
+          "quote": "Industrial AI startup Ripik.ai has raised $14 million in its Series B funding round led by Gaja Capital"
+        },
+        {
+          "source_id": "FISRC-2767bce721488b97",
+          "quote": "The company claims to have more than 200 purpose-built Vision AI agents and over 250 deployments across 40 customers globally."
+        },
+        {
+          "source_id": "FISRC-c7271c0e9d657d7c",
+          "quote": "A key feature is the platform's ability to connect with existing plant control systems and send information back to legacy equipment."
+        },
+        {
+          "source_id": "FISRC-2767bce721488b97",
+          "quote": "Ripik.ai has also started expanding beyond visual intelligence with James, an agentic AI-based digital twin platform. It has secured its first commercial contracts for the product in steel and non-ferrous metals."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-02T22:15:51.484Z"
+    },
+    "EV-16b0a1b2bd8501c4": {
+      "id": "EV-16b0a1b2bd8501c4",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "consumer",
+      "subsector_id": "assistants",
+      "product_form_id": "consumer-software",
+      "customer_ids": [
+        "consumer"
+      ],
+      "evidence_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "rationale": "面向个人旅客的AI航班搜索议价预订应用，属消费个人助手。",
+      "input_hash": "3e45c37e707bda7ba3893f5dda336227c5776dee93ad784d0ed4dc8ea07f6b5a",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-7e0cd38072881017",
+          "quote": "Away AI is an intelligent flight booking platform for Indian travellers."
+        },
+        {
+          "source_id": "FISRC-ebac6025a2c1d97e",
+          "quote": "The platform allows users to share their travel requirements, after which its AI system reaches out to suppliers, negotiates prices and presents a shortlist of options."
+        },
+        {
+          "source_id": "FISRC-093c2b9a592182ff",
+          "quote": "The Away AI app is now live on the Play Store and App Store."
+        },
+        {
+          "source_id": "FISRC-7e0cd38072881017",
+          "quote": "Chat with Away's travel agent on WhatsApp — search, negotiate and book flights, check in, and handle cancellations and refunds."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-02T22:15:51.484Z"
+    },
+    "EV-1221f6cad26653e4": {
+      "id": "EV-1221f6cad26653e4",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "developer-data",
+      "subsector_id": "agent-platforms",
+      "product_form_id": "developer-platform",
+      "customer_ids": [
+        "developer"
+      ],
+      "evidence_indices": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "为网站提供智能体流量路由与任务测试的基础设施，属智能体开发平台。",
+      "input_hash": "7eeebd8ea06f292586477f49c891b3c4b32bd041e71872ad2b641984a0553777",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-a161ba2847e66989",
+          "quote": "Ora is building the infrastructure needed for the agentic web"
+        },
+        {
+          "source_id": "FISRC-a161ba2847e66989",
+          "quote": "a dynamic layer that sits on every website or platform, handling incoming agent traffic and routing it to the right tools, endpoints, and functions"
+        },
+        {
+          "source_id": "FISRC-a161ba2847e66989",
+          "quote": "testing whether an AI agent can complete real tasks or transactions on any given website – surfacing, node by node, where agent navigation of a site breaks down"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-02T22:15:51.484Z"
+    },
+    "EV-51feb833564e904f": {
+      "id": "EV-51feb833564e904f",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "enterprise",
+      "subsector_id": "productivity",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        1,
+        2,
+        3
+      ],
+      "rationale": "面向企业员工提供AI技能培训与工作流内助手的采用平台，属办公生产力。",
+      "input_hash": "fb394957cfea214e2bdb6bf3e43ccb2c33ed8aa2aee7a496871b8135e049af35",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-c7de26f902461aae",
+          "quote": "Raison, an AI adoption platform that helps companies develop AI skills and improve productivity"
+        },
+        {
+          "source_id": "FISRC-10dcc7f9e072c50a",
+          "quote": "Raison provides an AI adoption platform that combines expert-led communities, AI training agents, and productivity analytics"
+        },
+        {
+          "source_id": "FISRC-10dcc7f9e072c50a",
+          "quote": "Its AI training agent, Socrate, offers employees personalized, around-the-clock guidance directly within their workflows."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-02T22:15:51.484Z"
+    },
+    "EV-99630f7396d641d6": {
+      "id": "EV-99630f7396d641d6",
+      "scope": "review",
+      "exclusion_reason": "",
+      "sector_id": "",
+      "subsector_id": "",
+      "product_form_id": "",
+      "customer_ids": [],
+      "evidence_indices": [
+        1,
+        3,
+        4
+      ],
+      "rationale": "主营云数据保护备份，AI数据层与智能体测试为延伸，主营边界不清需复核。",
+      "input_hash": "bd48d0e9f2ab21156f54dd909532fbd3d18e3db7539c4a94ac58b8301a8dba65",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-da30010bb598f39e",
+          "quote": "Eon is a cloud infrastructure company that provides a platform for automated cloud data protection, backup, and recovery."
+        },
+        {
+          "source_id": "FISRC-dbed5f03ad7e65fa",
+          "quote": "We built Eon Yukon as a high-performance data layer for agents, analytics, and AI."
+        },
+        {
+          "source_id": "FISRC-dbed5f03ad7e65fa",
+          "quote": "Era gives teams a simulated company where they can test agents before deploying them at scale and keep testing as their systems and workflows change."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-02T22:15:51.484Z"
     }
   },
-  "generated_at": "2026-12-01T20:25:42.903Z"
+  "generated_at": "2026-12-02T22:15:51.484Z"
 }

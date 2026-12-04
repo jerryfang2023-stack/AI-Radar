@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-02",
-    "currentDate": "2026-12-02",
-    "eventCount": 4593,
+    "latestDataDate": "2026-12-03",
+    "currentDate": "2026-12-03",
+    "eventCount": 4607,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -156,8 +156,358 @@
   },
   "events": [
     {
+      "id": "EV-daa760b5a1146bc0",
+      "dataDate": "2026-12-03",
+      "date": "2026-12-03",
+      "updatedDate": "2026-12-03",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "completed",
+      "researchDeferral": "research_sources_insufficient",
+      "title": "大白话、3000元跑通长任务，AI 项目「共同体」寻融资-36氪",
+      "originalTitle": "",
+      "subject": "大白话、3000元跑通长任务，AI 项目「共同体」寻",
+      "action": "融资",
+      "object": "大白话、3000元跑通长任务，AI 项目「共同体」寻融资",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [
+        "object"
+      ],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-99a785201a34b4d4",
+        "EN-d76dda931e1cb872"
+      ],
+      "entityNames": [
+        "大白话、3000元跑通长任务，AI 项目「共同体」寻",
+        "大白话"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.36kr.com/p/4081137093334152",
+      "publisher": "www.36kr.com"
+    },
+    {
+      "id": "EV-1221f6cad26653e4",
+      "dataDate": "2026-12-03",
+      "date": "2026-12-02",
+      "updatedDate": "2026-12-02",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "构建智能体网络的基础设施：我们对 Ora 的投资",
+      "originalTitle": "Building the Infrastructure for the Agentic Web: Our Investment in Ora",
+      "subject": "Ora",
+      "action": "funding",
+      "object": "$75M in funding across a seed round led by Index Ventures and Sequoia and a Series A led by Bessemer Venture Partners",
+      "metrics": [
+        "$75M"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-1ec63275753fb19a",
+        "EN-3ccbd9105a45d8fc"
+      ],
+      "entityNames": [
+        "Ora",
+        "Salesforce"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.indexventures.com/perspectives/building-the-infrastructure-for-the-agentic-web-our-investment-in-ora/",
+      "publisher": "www.indexventures.com"
+    },
+    {
+      "id": "EV-21c4a3b4d8e5bb2a",
+      "dataDate": "2026-12-03",
+      "date": "2026-12-02",
+      "updatedDate": "2026-12-02",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "OmAI联汇完成新一轮融资，专注物理AI基础模型",
+      "originalTitle": "",
+      "subject": "OmAI联汇",
+      "action": "完成新一轮融资",
+      "object": "，专注物理AI基础模型",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [
+          {
+            "dimensionId": "industry",
+            "dimensionName": "行业",
+            "id": "financial_services",
+            "name": "金融服务",
+            "entityIds": [
+              "EN-385da8aafb5ee6e9"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "industry",
+          "dimensionName": "行业",
+          "id": "financial_services",
+          "name": "金融服务",
+          "entityIds": [
+            "EN-385da8aafb5ee6e9"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "industry",
+          "dimensionName": "行业",
+          "id": "financial_services",
+          "name": "金融服务",
+          "entityIds": [
+            "EN-385da8aafb5ee6e9"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-385da8aafb5ee6e9"
+      ],
+      "entityNames": [
+        "OmAI联汇"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://news.pedaily.cn/202612/572690.shtml",
+      "publisher": "news.pedaily.cn"
+    },
+    {
+      "id": "EV-51feb833564e904f",
+      "dataDate": "2026-12-03",
+      "date": "2026-12-02",
+      "updatedDate": "2026-12-02",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "Raison 融资 €2M，将 AI 应用转化为可衡量的商业价值",
+      "originalTitle": "Raison raises €2M to turn AI adoption into measurable business value",
+      "subject": "Raison",
+      "action": "raises",
+      "object": "€2M to turn AI adoption into measurable business value",
+      "metrics": [
+        "€2 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-c97f32d0e6ac4d16"
+      ],
+      "entityNames": [
+        "Raison"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://tech.eu/2026/12/02/raison-raises-eur2m-to-turn-ai-adoption-into-measurable-business-value/",
+      "publisher": "tech.eu"
+    },
+    {
+      "id": "EV-d8d76f8b67bfcdb9",
+      "dataDate": "2026-12-03",
+      "date": "2026-12-02",
+      "updatedDate": "2026-12-02",
+      "eventType": "acquisition",
+      "eventTypeLabel": "并购",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "红杉、Index和Bessemer支持Ora的7500万美元押注，让网络为AI智能体做好准备",
+      "originalTitle": "Sequoia, Index, and Bessemer back Ora&#8217;s $75M bet to make the web ready for AI agents",
+      "subject": "Nebius",
+      "action": "acquisition",
+      "object": "Tavily",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-59719e65a648bd46"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-59719e65a648bd46"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-59719e65a648bd46"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-59719e65a648bd46"
+      ],
+      "entityNames": [
+        "Nebius"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "publisher": "techcrunch.com"
+    },
+    {
+      "id": "EV-16b0a1b2bd8501c4",
+      "dataDate": "2026-12-03",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "Away AI 完成 110 万美元种子轮融资，由 IndiaQuotient 领投",
+      "originalTitle": "Away AI raises $1.1 Mn seed round led by IndiaQuotient",
+      "subject": "Away AI",
+      "action": "raises",
+      "object": "$1.1 Mn seed round led by IndiaQuotient",
+      "metrics": [
+        "$1.1 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-33438e5c8439031a"
+      ],
+      "entityNames": [
+        "Away AI"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://entrackr.com/snippets/away-ai-raises-11-mn-seed-round-led-by-indiaquotient-12855630",
+      "publisher": "entrackr.com"
+    },
+    {
       "id": "EV-20dc21c108c4c660",
-      "dataDate": "2026-12-02",
+      "dataDate": "2026-12-03",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
@@ -203,8 +553,56 @@
       "publisher": "tech.eu"
     },
     {
+      "id": "EV-3c87656e3a9f56b9",
+      "dataDate": "2026-12-03",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "友机技术完成近3亿B轮融资，中国移动链长基金领投",
+      "originalTitle": "首发| 友机技术完成近3亿B轮融资，中国移动链长基金领投",
+      "subject": "首发| 友机技术",
+      "action": "完成近3亿B轮融资",
+      "object": "，中国移动链长基金领投",
+      "metrics": [],
+      "locations": [
+        "中国"
+      ],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-15f9181bea8ba294",
+        "EN-407b28c7bc414060"
+      ],
+      "entityNames": [
+        "首发| 友机技术",
+        "友机技术"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://news.pedaily.cn/202612/572648.shtml",
+      "publisher": "news.pedaily.cn"
+    },
+    {
       "id": "EV-43717dea3c80f75e",
-      "dataDate": "2026-12-02",
+      "dataDate": "2026-12-03",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
@@ -284,7 +682,7 @@
     },
     {
       "id": "EV-4868603ba0199061",
-      "dataDate": "2026-12-02",
+      "dataDate": "2026-12-03",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "acquisition",
@@ -328,7 +726,7 @@
     },
     {
       "id": "EV-6e3c480c0576a90e",
-      "dataDate": "2026-12-02",
+      "dataDate": "2026-12-03",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
@@ -374,7 +772,7 @@
     },
     {
       "id": "EV-8a739805e61f17ee",
-      "dataDate": "2026-12-02",
+      "dataDate": "2026-12-03",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
@@ -421,8 +819,95 @@
       "publisher": "www.ithome.com"
     },
     {
+      "id": "EV-99630f7396d641d6",
+      "dataDate": "2026-12-03",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "Eon 融资 2.5 亿美元，估值 70 亿美元，推进 AI 智能体恢复业务",
+      "originalTitle": "Eon raises $250M at $7B valuation for AI agent recovery push",
+      "subject": "Eon",
+      "action": "raises",
+      "object": "$250M at $7B valuation for AI agent recovery push",
+      "metrics": [
+        "$250M",
+        "$7B",
+        "$250 million",
+        "$7 billion",
+        "$4 billion",
+        "$300 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-d76e458817fb86cc"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-d76e458817fb86cc"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-d76e458817fb86cc"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-d76e458817fb86cc"
+      ],
+      "entityNames": [
+        "Eon"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://dealroom.co/news/177530-eon-raises-250m-at-7b-valuation-for-ai-agent-recovery-push/",
+      "publisher": "dealroom.co"
+    },
+    {
       "id": "EV-9b814b870a214d12",
-      "dataDate": "2026-12-02",
+      "dataDate": "2026-12-03",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
@@ -438,10 +923,7 @@
       "object": "$20 billion funding round as investors balk at its valuation and $13.5 billion loss",
       "metrics": [
         "$20 billion",
-        "$13.5 billion",
-        "$30 billion",
-        "$1.4 trillion",
-        "$11 billion"
+        "$13.5 billion"
       ],
       "locations": [],
       "missingFields": [],
@@ -476,22 +958,23 @@
     },
     {
       "id": "EV-b52b7705dc07d839",
-      "dataDate": "2026-12-02",
+      "dataDate": "2026-12-03",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
       "eventTypeLabel": "融资",
       "eventGroup": "融资与并购",
-      "status": "announced",
-      "statusLabel": "已公布",
+      "status": "completed",
+      "statusLabel": "已完成",
       "publicationStatus": "verified",
-      "title": "印度领投Soket 2700万美元融资轮，此前风投对其AI模型雄心犹豫不决",
-      "originalTitle": "India leads Soket&#8217;s $27M round after VCs balked at its AI model ambitions",
+      "title": "Soket AI 完成 2700 万美元种子轮融资",
+      "originalTitle": "Soket AI raises $27 Mn seed round",
       "subject": "Soket AI",
-      "action": "funding",
-      "object": "$27 million seed financing round led by the Indian government",
+      "action": "raises",
+      "object": "$27 Mn seed round",
       "metrics": [
-        "$27 million"
+        "$27 million",
+        "Rs 249 crore"
       ],
       "locations": [],
       "missingFields": [],
@@ -517,12 +1000,177 @@
       ],
       "productName": "",
       "products": [],
-      "sourceUrl": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-      "publisher": "techcrunch.com"
+      "sourceUrl": "https://entrackr.com/news/soket-ai-raises-27-mn-seed-round-12856725",
+      "publisher": "entrackr.com"
+    },
+    {
+      "id": "EV-bef124a12f02a29b",
+      "dataDate": "2026-12-03",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "AI交易急转！巴克莱：2026年至今已融资4620亿美元",
+      "originalTitle": "",
+      "subject": "AI交易急转！巴克莱：2026年至今已",
+      "action": "融资",
+      "object": "4620亿美元",
+      "metrics": [
+        "4620亿",
+        "1730亿",
+        "1%",
+        "4%"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-4f3cd57a0a7b0a3e"
+      ],
+      "entityNames": [
+        "AI交易急转！巴克莱"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.sohu.com/a/1108867360_313170",
+      "publisher": "www.sohu.com"
+    },
+    {
+      "id": "EV-ea1b992d241dbdbc",
+      "dataDate": "2026-12-03",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "Navam Capital 领投 NeuralGarage 300 万美元 A 轮融资",
+      "originalTitle": "Navam Capital leads $3 Mn Series A round in NeuralGarage",
+      "subject": "Navam Capital leads $3 Mn",
+      "action": "Series A",
+      "object": "round in NeuralGarage",
+      "metrics": [
+        "$3 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [
+          {
+            "dimensionId": "product_form",
+            "dimensionName": "产品形态",
+            "id": "model",
+            "name": "模型",
+            "entityIds": [
+              "EN-23dc1de0b3554032"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "use_case": [],
+        "industry": [
+          {
+            "dimensionId": "industry",
+            "dimensionName": "行业",
+            "id": "media_entertainment",
+            "name": "媒体与娱乐",
+            "entityIds": [
+              "EN-23dc1de0b3554032"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "model",
+          "name": "模型",
+          "entityIds": [
+            "EN-23dc1de0b3554032"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "industry",
+          "dimensionName": "行业",
+          "id": "media_entertainment",
+          "name": "媒体与娱乐",
+          "entityIds": [
+            "EN-23dc1de0b3554032"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "model",
+          "name": "模型",
+          "entityIds": [
+            "EN-23dc1de0b3554032"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "industry",
+          "dimensionName": "行业",
+          "id": "media_entertainment",
+          "name": "媒体与娱乐",
+          "entityIds": [
+            "EN-23dc1de0b3554032"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-23dc1de0b3554032"
+      ],
+      "entityNames": [
+        "NeuralGarage"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://entrackr.com/snippets/navam-capital-leads-3-mn-series-a-round-in-neuralgarage-12855751",
+      "publisher": "entrackr.com"
     },
     {
       "id": "EV-f60602889b545cda",
-      "dataDate": "2026-12-02",
+      "dataDate": "2026-12-03",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
@@ -568,7 +1216,7 @@
     },
     {
       "id": "EV-f91e8e8947c64027",
-      "dataDate": "2026-12-02",
+      "dataDate": "2026-12-03",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
@@ -614,7 +1262,7 @@
     },
     {
       "id": "EV-ff4d1caedabc0bf8",
-      "dataDate": "2026-12-02",
+      "dataDate": "2026-12-03",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
@@ -659,8 +1307,103 @@
       "publisher": "news.pedaily.cn"
     },
     {
+      "id": "EV-21a2262e03b4de2d",
+      "dataDate": "2026-12-03",
+      "date": "2026-11-30",
+      "updatedDate": "2026-11-30",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
+      "originalTitle": "Ripik.ai raises $14 Mn in Series B round led by Gaja Capital",
+      "subject": "Ripik.ai",
+      "action": "raises",
+      "object": "$14 Mn in Series B round led by Gaja Capital",
+      "metrics": [
+        "$14 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-44705205d8621d45"
+      ],
+      "entityNames": [
+        "Ripik.ai"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+      "publisher": "entrackr.com"
+    },
+    {
+      "id": "EV-81b0b4ba7a31be41",
+      "dataDate": "2026-12-03",
+      "date": "2026-11-30",
+      "updatedDate": "2026-11-30",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "Every 以 1.1 亿美元估值融资 1750 万美元，用于扩展 AI 媒体与软件业务",
+      "originalTitle": "Every Raises $17.5 Million At $110 Million Valuation To Expand AI Media And Software",
+      "subject": "Every",
+      "action": "Raises",
+      "object": "$17.5 Million At $110 Million Valuation To Expand AI Media And Software",
+      "metrics": [
+        "$17.5 Million",
+        "$110 Million",
+        "$17.5 million",
+        "$110 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-66a424a9a958b152"
+      ],
+      "entityNames": [
+        "Every"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://pulse2.com/every-raises-17-5-million-at-110-million-valuation-to-expand-ai-media-and-software/",
+      "publisher": "pulse2.com"
+    },
+    {
       "id": "EV-baaefb4d68a9f83d",
-      "dataDate": "2026-12-02",
+      "dataDate": "2026-12-03",
       "date": "2026-11-30",
       "updatedDate": "2026-11-30",
       "eventType": "funding",
@@ -706,7 +1449,7 @@
     },
     {
       "id": "EV-c6376a098bb9e926",
-      "dataDate": "2026-12-02",
+      "dataDate": "2026-12-03",
       "date": "2026-11-30",
       "updatedDate": "2026-11-30",
       "eventType": "funding",
@@ -730,7 +1473,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-52ab7ee0da6ddd82"
+          "CL-803ef76ae11ab66c"
         ]
       },
       "missingFields": [],
@@ -831,7 +1574,7 @@
     },
     {
       "id": "EV-fce607ef37ff3cf8",
-      "dataDate": "2026-12-02",
+      "dataDate": "2026-12-03",
       "date": "2026-11-30",
       "updatedDate": "2026-11-30",
       "eventType": "funding",
@@ -874,6 +1617,58 @@
       "products": [],
       "sourceUrl": "https://tech.eu/2026/11/30/now-vision-secures-eur2m-in-pre-seed-funding-for-ai-powered-construction-site-monitoring/",
       "publisher": "tech.eu"
+    },
+    {
+      "id": "EV-5cf19a527439de1c",
+      "dataDate": "2026-12-03",
+      "date": "2026-11-29",
+      "updatedDate": "2026-11-29",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "Altair Semiconductor 融资 1 亿美元，为 AI 设备带来 5G 连接",
+      "originalTitle": "Altair Semiconductor Raises $100 Million to Bring 5G Connectivity to AI Devices",
+      "subject": "Altair Semiconductor",
+      "action": "Raises",
+      "object": "$100 Million to Bring 5G Connectivity to AI Devices",
+      "metrics": [
+        "$100 Million",
+        "$100 million",
+        "$50 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-bdc46b985abefee7",
+        "EN-f6dc7cb98f5a9f4c",
+        "EN-6bfbaac71e1cb887"
+      ],
+      "entityNames": [
+        "Altair Semiconductor",
+        "Israeli chipmaker Altair",
+        "Altair"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.isra-tech.net/altair-semiconductor-raises-100-million-to-bring-5g-connectivity-to-ai-devices/",
+      "publisher": "www.isra-tech.net"
     },
     {
       "id": "EV-f999053d4df423a6",
@@ -1084,6 +1879,103 @@
       "products": [],
       "sourceUrl": "https://www.sohu.com/a/1107334748_121157270",
       "publisher": "www.sohu.com"
+    },
+    {
+      "id": "EV-11328b5d1c9282f8",
+      "dataDate": "2026-12-03",
+      "date": "2026-11-27",
+      "updatedDate": "2026-11-27",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "AI制药大额融资刷新纪录，出海商业化与验证环节有望打开增量空间",
+      "originalTitle": "",
+      "subject": "IsomorphicLabs",
+      "action": "融资",
+      "object": "刷新纪录，出海商业化与验证环节有望打开增量空间",
+      "metrics": [
+        "50亿"
+      ],
+      "locations": [],
+      "marketScope": {
+        "market_region": "CN",
+        "china_market_match": true,
+        "china_market_basis": [
+          "event_market"
+        ],
+        "source_registry_ids": [],
+        "claim_refs": [
+          "CL-aab8c0ecb3c7b597"
+        ]
+      },
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [
+          {
+            "dimensionId": "industry",
+            "dimensionName": "行业",
+            "id": "healthcare_life_sciences",
+            "name": "医疗与生命科学",
+            "entityIds": [
+              "EN-79c0b01d7258dd9a"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "industry",
+          "dimensionName": "行业",
+          "id": "healthcare_life_sciences",
+          "name": "医疗与生命科学",
+          "entityIds": [
+            "EN-79c0b01d7258dd9a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "industry",
+          "dimensionName": "行业",
+          "id": "healthcare_life_sciences",
+          "name": "医疗与生命科学",
+          "entityIds": [
+            "EN-79c0b01d7258dd9a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-f9ed4ef0fa01703c",
+        "EN-2b6e51bec93e86c1",
+        "EN-79c0b01d7258dd9a"
+      ],
+      "entityNames": [
+        "AI制药大额",
+        "Google DeepMind",
+        "IsomorphicLabs"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://m.sohu.com/a/1107338826_122014422",
+      "publisher": "m.sohu.com"
     },
     {
       "id": "EV-2c89595cdcd407a4",
@@ -1490,8 +2382,54 @@
       "publisher": "www.eu-startups.com"
     },
     {
+      "id": "EV-60b796cd7dd071bb",
+      "dataDate": "2026-12-03",
+      "date": "2026-11-26",
+      "updatedDate": "2026-11-26",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "英国央行警告AI融资风险，大型科技公司债务及表外承诺超4万亿美元",
+      "originalTitle": "",
+      "subject": "英国央行警告AI",
+      "action": "融资",
+      "object": "风险，大型科技公司债务及表外承诺超4万亿美元",
+      "metrics": [
+        "4万"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-2317750c3dddc92d"
+      ],
+      "entityNames": [
+        "英国央行警告AI"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.tradingview.com/news/panews:692ef3c2ee3f9:0/",
+      "publisher": "www.tradingview.com"
+    },
+    {
       "id": "EV-73b16181361a7991",
-      "dataDate": "2026-12-02",
+      "dataDate": "2026-12-03",
       "date": "2026-11-26",
       "updatedDate": "2026-11-26",
       "eventType": "funding",
@@ -1580,53 +2518,6 @@
       "products": [],
       "sourceUrl": "https://news.pedaily.cn/202611/572398.shtml",
       "publisher": "news.pedaily.cn"
-    },
-    {
-      "id": "EV-81b0b4ba7a31be41",
-      "dataDate": "2026-12-02",
-      "date": "2026-11-25",
-      "updatedDate": "2026-11-25",
-      "eventType": "funding",
-      "eventTypeLabel": "融资",
-      "eventGroup": "融资与并购",
-      "status": "announced",
-      "statusLabel": "已公布",
-      "publicationStatus": "verified",
-      "title": "我们融资1750万美元，助您和团队成为AI原生",
-      "originalTitle": "We Raised $17.5 Million to Make You and Your Team AI-native",
-      "subject": "Every",
-      "action": "funding",
-      "object": "$17.5 million Series A",
-      "metrics": [
-        "$17.5 million",
-        "$110 million"
-      ],
-      "locations": [],
-      "missingFields": [],
-      "conflicts": [],
-      "tags": [],
-      "facets": {
-        "ai_market_category": [],
-        "ai_market_subcategory": [],
-        "ai_market_application": [],
-        "product_form": [],
-        "use_case": [],
-        "industry": [],
-        "deployment_model": [],
-        "target_user": []
-      },
-      "classifications": [],
-      "displayTags": [],
-      "entityIds": [
-        "EN-66a424a9a958b152"
-      ],
-      "entityNames": [
-        "Every"
-      ],
-      "productName": "",
-      "products": [],
-      "sourceUrl": "https://every.to/on-every/we-raised-17-5-million-to-make-you-and-your-team-ai-native",
-      "publisher": "every.to"
     },
     {
       "id": "EV-e16ea24e86235bcb",
@@ -318432,9 +319323,9 @@
     },
     {
       "id": "EV-c006d06db6838014",
-      "dataDate": "2026-11-26",
-      "date": "2026-11-26",
-      "updatedDate": "2026-11-26",
+      "dataDate": "2026-12-03",
+      "date": "2026-12-03",
+      "updatedDate": "2026-12-03",
       "eventType": "product_release",
       "eventTypeLabel": "产品发布",
       "eventGroup": "模型、产品与服务",
@@ -318456,7 +319347,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-c44203aa20c6ee5b"
+          "CL-bedd6701b1cb63a9"
         ]
       },
       "missingFields": [],
@@ -464587,7 +465478,7 @@
     },
     {
       "id": "EV-b93061e5890d8bd3",
-      "dataDate": "2026-12-02",
+      "dataDate": "2026-12-03",
       "date": "2026-11-29",
       "updatedDate": "2026-11-29",
       "eventType": "organization_restructuring",

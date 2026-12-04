@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-02",
-    "currentDate": "2026-12-02",
-    "eventCount": 4593,
+    "latestDataDate": "2026-12-03",
+    "currentDate": "2026-12-03",
+    "eventCount": 4607,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -54,30 +54,39 @@
   },
   "institution": {
     "id": "INV-a89b4de125cc49",
-    "name": "India Quotient",
-    "aliases": [],
+    "name": "IndiaQuotient",
+    "aliases": [
+      "India Quotient"
+    ],
     "canonical_entity_id": null,
     "investor_kind": "unverified_investor",
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-07-16",
-    "latest_disclosed_at": "2026-07-16",
+    "latest_disclosed_at": "2026-12-01",
     "role_counts": {
+      "lead": 1,
       "participant": 1
     },
     "round_codes": [
+      "seed",
       "series_a"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-33438e5c8439031a",
+        "canonical_entity_id": "",
+        "name": "Away AI（Go Waya Tech Private Limited）"
+      },
       {
         "entity_id": "EN-366289432b214eda",
         "canonical_entity_id": "",
@@ -85,6 +94,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-7728db95b42cbbe7",
+        "funding_insight_id": "FI-eab4c5a0f04b1108",
+        "event_ids": [
+          "EV-16b0a1b2bd8501c4"
+        ],
+        "company_entity_id": "EN-33438e5c8439031a",
+        "company_canonical_entity_id": "",
+        "company_name": "Away AI（Go Waya Tech Private Limited）",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$1.1 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 1100000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "110 万美元"
+        },
+        "announced_at": "2026-12-01",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-ebac6025a2c1d97e",
+            "source_url": "https://entrackr.com/snippets/away-ai-raises-11-mn-seed-round-led-by-indiaquotient-12855630",
+            "source_title": "Away AI 完成 110 万美元种子轮融资，由 IndiaQuotient 领投",
+            "source_content_hash": "85e5cb0a9a1e0aebdbf5a8c68a836d908a1eb4c78990b31ed19373c924031246",
+            "quote": "has raised $1.1 million in a seed funding round led by IndiaQuotient",
+            "quote_hash": "255fc01dbce07c950bd8cf400cae18deb9866199a9000ad4a8621d23c50cc521"
+          }
+        ]
+      },
       {
         "activity_id": "IA-e3cf5ff51346f779",
         "funding_insight_id": "FI-e034f1d14161b5f5",
@@ -128,6 +177,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-ebac6025a2c1d97e",
+        "source_url": "https://entrackr.com/snippets/away-ai-raises-11-mn-seed-round-led-by-indiaquotient-12855630",
+        "source_title": "Away AI 完成 110 万美元种子轮融资，由 IndiaQuotient 领投",
+        "source_content_hash": "85e5cb0a9a1e0aebdbf5a8c68a836d908a1eb4c78990b31ed19373c924031246",
+        "quote": "has raised $1.1 million in a seed funding round led by IndiaQuotient",
+        "quote_hash": "255fc01dbce07c950bd8cf400cae18deb9866199a9000ad4a8621d23c50cc521"
+      },
+      {
         "source_id": "FISRC-811e30c84ed4cc4b",
         "source_url": "https://completeaitraining.com/news/reodev-raises-113-million-in-funding-led-by-elevation/",
         "source_title": "Reo.Dev raises $11.3 million in funding led by Elevation Capital",
@@ -160,6 +217,10 @@
       ],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：Away AI（Go Waya Tech Private Limited） · 种子轮 · 2026-12-01 · 本轮领投 · $1.1 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-ebac6025a2c1d97e"
+        },
         {
           "description": "融资来源记录：Reo.Dev · A轮 · 2026-07-16 · 既有投资方（种子轮参投），本轮参投 · 1130 万美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-811e30c84ed4cc4b"
@@ -206,6 +267,14 @@
           "source_content_hash": "73adf2088d4b746a15b8f7b7f0f08e9282f60d03855462724a7828e2e4d8594d",
           "quote": "India and Global SaaS B2B Marketplaces Social / Media Fintech Brands Consumer",
           "quote_hash": "f817541d55fb7da6c5660e00004e7aabf86d63e47c448a50577de0b7776a2ea2"
+        },
+        {
+          "source_id": "FISRC-ebac6025a2c1d97e",
+          "source_url": "https://entrackr.com/snippets/away-ai-raises-11-mn-seed-round-led-by-indiaquotient-12855630",
+          "source_title": "Away AI 完成 110 万美元种子轮融资，由 IndiaQuotient 领投",
+          "source_content_hash": "85e5cb0a9a1e0aebdbf5a8c68a836d908a1eb4c78990b31ed19373c924031246",
+          "quote": "has raised $1.1 million in a seed funding round led by IndiaQuotient",
+          "quote_hash": "255fc01dbce07c950bd8cf400cae18deb9866199a9000ad4a8621d23c50cc521"
         },
         {
           "source_id": "FISRC-811e30c84ed4cc4b",

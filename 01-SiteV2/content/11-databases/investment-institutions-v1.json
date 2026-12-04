@@ -1,11 +1,11 @@
 {
   "meta": {
     "schema_version": "INVESTMENT-INSTITUTION-V1.0",
-    "generated_at": "2026-12-02T02:35:41.372Z",
+    "generated_at": "2026-12-03T02:49:14.423Z",
     "source_contract": "FUNDING-INSIGHT-V1.3",
-    "institution_count": 3752,
-    "evidence_backed_count": 3752,
-    "current_round_activity_count": 5050,
+    "institution_count": 3763,
+    "evidence_backed_count": 3763,
+    "current_round_activity_count": 5062,
     "individual_investor_count": 222,
     "boundary": "融资应用证据投影，不自动写入 Data Center V4 规范实体或 RELATION-V2.1"
   },
@@ -13824,21 +13824,21 @@
       "investor_kind_label": "投资机构",
       "classification_confidence": "evidence_bounded",
       "collection_status": "evidence_backed",
-      "current_round_count": 31,
+      "current_round_count": 32,
       "historical_or_ambiguous_count": 4,
-      "portfolio_company_count": 29,
+      "portfolio_company_count": 30,
       "market_regions": [
         "GLOBAL"
       ],
       "china_market_activity_count": 0,
       "china_market_company_count": 0,
       "first_disclosed_at": "2024-03-12",
-      "latest_disclosed_at": "2026-11-23",
+      "latest_disclosed_at": "2026-11-30",
       "role_counts": {
         "co_lead": 2,
         "historical_or_ambiguous": 4,
         "lead": 16,
-        "participant": 13
+        "participant": 14
       },
       "round_codes": [
         "multi_round",
@@ -13974,6 +13974,11 @@
           "name": "Pramaana Labs"
         },
         {
+          "entity_id": "EN-44705205d8621d45",
+          "canonical_entity_id": "",
+          "name": "Ripik.ai"
+        },
+        {
           "entity_id": "EN-18a96fb4e49cd0e1",
           "canonical_entity_id": "",
           "name": "Sabi"
@@ -14000,6 +14005,46 @@
         }
       ],
       "activities": [
+        {
+          "activity_id": "IA-ecb9b0de4453d894",
+          "funding_insight_id": "FI-cc9b0cf39eeb8ddb",
+          "event_ids": [
+            "EV-21a2262e03b4de2d"
+          ],
+          "company_entity_id": "EN-44705205d8621d45",
+          "company_canonical_entity_id": "",
+          "company_name": "Ripik.ai",
+          "round": "B轮",
+          "round_code": "series_b",
+          "round_original": "B轮",
+          "amount_original": "$14 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 14000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "1400 万美元"
+          },
+          "announced_at": "2026-11-30",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-2767bce721488b97",
+              "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+              "source_title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
+              "source_content_hash": "2bdb5c9b22528dbb09df32b3d8d3d7d7e002bd3c9dd8cdd44b62889d48150042",
+              "quote": "Industrial AI startup Ripik.ai has raised $14 million in its Series B funding round led by Gaja Capital, with participation from existing investors Accel and Force Ventures.",
+              "quote_hash": "322ced51f103dccf5741da242c0ee698acd42c4e4ff960ead5669d7fe8c21708"
+            }
+          ]
+        },
         {
           "activity_id": "IA-82b85943649b8df2",
           "funding_insight_id": "FI-998965868b46a9e3",
@@ -15384,6 +15429,14 @@
       ],
       "evidence": [
         {
+          "source_id": "FISRC-2767bce721488b97",
+          "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+          "source_title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
+          "source_content_hash": "2bdb5c9b22528dbb09df32b3d8d3d7d7e002bd3c9dd8cdd44b62889d48150042",
+          "quote": "Industrial AI startup Ripik.ai has raised $14 million in its Series B funding round led by Gaja Capital, with participation from existing investors Accel and Force Ventures.",
+          "quote_hash": "322ced51f103dccf5741da242c0ee698acd42c4e4ff960ead5669d7fe8c21708"
+        },
+        {
           "source_id": "FISRC-82180269ecea6321",
           "source_url": "https://www.accel.com/news/our-investment-in-marlowe-the-multi-silicon-ai-factory",
           "source_title": "我们对Marlowe的投资：多芯片AI工厂",
@@ -15706,16 +15759,16 @@
             "source_id": "accel_europe"
           },
           {
+            "description": "融资来源记录：Ripik.ai · B轮 · 2026-11-30 · 本轮参投 · $14 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-2767bce721488b97"
+          },
+          {
             "description": "融资来源记录：Marlowe · 种子轮 · 2026-11-23 · 本轮领投 · $277M。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-82180269ecea6321"
           },
           {
             "description": "融资来源记录：Humyn Labs · A轮 · 2026-11-18 · 本轮股权领投 · $47 million。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-7910f56b348bc37f"
-          },
-          {
-            "description": "融资来源记录：Dreamteam · 多轮融资 · 2026-11-16 · 本轮领投 · $53 million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-67067103992ebfe0"
           }
         ],
         "contacts": [
@@ -15788,6 +15841,14 @@
             "quote_hash": "596b1ee652763f3ce41bb638fabd7df2a7d7c189a53631ad6dd499bf0d48e2bc"
           },
           {
+            "source_id": "FISRC-2767bce721488b97",
+            "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+            "source_title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
+            "source_content_hash": "2bdb5c9b22528dbb09df32b3d8d3d7d7e002bd3c9dd8cdd44b62889d48150042",
+            "quote": "Industrial AI startup Ripik.ai has raised $14 million in its Series B funding round led by Gaja Capital, with participation from existing investors Accel and Force Ventures.",
+            "quote_hash": "322ced51f103dccf5741da242c0ee698acd42c4e4ff960ead5669d7fe8c21708"
+          },
+          {
             "source_id": "FISRC-82180269ecea6321",
             "source_url": "https://www.accel.com/news/our-investment-in-marlowe-the-multi-silicon-ai-factory",
             "source_title": "我们对Marlowe的投资：多芯片AI工厂",
@@ -15802,14 +15863,6 @@
             "source_content_hash": "a19d0a3921c300396d657136f9a9e5eafdf5c6cf83b5eea2bf3eb6f76515c1ef",
             "quote": "The funding comprises $26 million in equity led by Accel, with participation from Prosus Ventures, BeeGlobal, Bajaj Finance’s Finserv Intelligence and Bajaj Alts AI Opportunities Fund, Dallas Venture Capital, Lighthouse Canton, and Jump Trading.",
             "quote_hash": "31084b03eba3b4e14dc3675656b585f03b5a5a8c8dce3ecd6143bbc2a79bba94"
-          },
-          {
-            "source_id": "FISRC-67067103992ebfe0",
-            "source_url": "https://techcrunch.com/2026/11/16/freshworks-alums-raise-53m-to-take-on-salesforce-hubspot-with-ai-native-crm/",
-            "source_title": "Freshworks校友筹集5300万美元，以AI原生CRM挑战Salesforce和HubSpot",
-            "source_content_hash": "d28adbe2957be9222baa64bfec86d74c3d67baaf04baaeab71773c49ae877d89",
-            "quote": "The funding comprises seed and Series A rounds, led by Together Fund and Accel respectively, with participation from Premji Invest.",
-            "quote_hash": "c81fc8a90f6bf710a40892523ff7682e4c7a23001cc84c0395b5f31397c99946"
           }
         ],
         "last_verified_at": "2026-09-25",
@@ -134169,6 +134222,323 @@
       }
     },
     {
+      "id": "INV-797ad83cfdbedb",
+      "name": "360 Capital",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 3,
+      "historical_or_ambiguous_count": 1,
+      "portfolio_company_count": 3,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-10-21",
+      "latest_disclosed_at": "2026-12-02",
+      "role_counts": {
+        "co_lead": 2,
+        "historical_or_ambiguous": 1,
+        "lead": 1
+      },
+      "round_codes": [
+        "pre_seed",
+        "undisclosed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-f4f81a0f6378eced",
+          "canonical_entity_id": "",
+          "name": "Photon Bridge"
+        },
+        {
+          "entity_id": "EN-0e5db06740d51f41",
+          "canonical_entity_id": "",
+          "name": "Photon Bridge"
+        },
+        {
+          "entity_id": "EN-c97f32d0e6ac4d16",
+          "canonical_entity_id": "",
+          "name": "Raison"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-4898ac4a8cdeb648",
+          "funding_insight_id": "FI-650c6a9eeb3dbee0",
+          "event_ids": [
+            "EV-51feb833564e904f"
+          ],
+          "company_entity_id": "EN-c97f32d0e6ac4d16",
+          "company_canonical_entity_id": "",
+          "company_name": "Raison",
+          "round": "预种子轮",
+          "round_code": "pre_seed",
+          "round_original": "预种子轮",
+          "amount_original": "€2 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 2000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "200 万欧元"
+          },
+          "announced_at": "2026-12-02",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮领投",
+          "role_code": "lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-c7de26f902461aae",
+              "source_url": "https://tech.eu/2026/12/02/raison-raises-eur2m-to-turn-ai-adoption-into-measurable-business-value/",
+              "source_title": "Raison 融资 €2M，将 AI 应用转化为可衡量的商业价值",
+              "source_content_hash": "f87a6c2635517d92c226f4ba890c711234e221e66d7a87dd7800a1786f900315",
+              "quote": "has raised €2 million in a pre-seed funding round led by 360 Capital",
+              "quote_hash": "8745182abb3f3cb847a230e86779f9e45046684e80a0313fe34fb45c8a92a671"
+            },
+            {
+              "source_id": "FISRC-10dcc7f9e072c50a",
+              "source_url": "https://www.thesaasnews.com/news/raison-raises-2m-pre-seed",
+              "source_title": "Raison Raises €2M Pre-seed",
+              "source_content_hash": "22ab0bdda288cc86",
+              "quote": "This round was led by 360 Capital.",
+              "quote_hash": "6850e92b707cc69fba50aec552139bf6da26f6e686a1c43aa3afe8ae025037a5"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-ffec45cd1eee27c1",
+          "funding_insight_id": "FI-21dcafe56bea746f",
+          "event_ids": [
+            "EV-2b59da3844e5fc18"
+          ],
+          "company_entity_id": "EN-f4f81a0f6378eced",
+          "company_canonical_entity_id": "",
+          "company_name": "Photon Bridge",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "未披露轮次名称的1000万欧元融资",
+          "amount_original": "€10 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 10000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "1000 万欧元"
+          },
+          "announced_at": "2026-10-21",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮联合领投",
+          "role_code": "co_lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-993e94c7f3d2724a",
+              "source_url": "https://tech.eu/2026/10/21/dutch-photonics-startup-photon-bridge-raises-eur10m-to-tackle-ais-looming-laser-bottleneck/",
+              "source_title": "荷兰光子学初创公司Photon Bridge融资1000万欧元，以解决AI日益逼近的激光瓶颈",
+              "source_content_hash": "84793159f5b6ff28deb8da22395ab17211e3119b62d8a3320ee8057c75a2e113",
+              "quote": "The round was co-led by new investors, the Amadeus APEX Technology Fund and 360 Capital",
+              "quote_hash": "f305d54bf4ed8ad0e9075a69d5c267002e58e246ed8c03baa2b005f42f201c14"
+            },
+            {
+              "source_id": "FISRC-671b24b335194533",
+              "source_url": "https://compoundsemiconductor.net/article/125671/Photon_Bridge_raises_%E2%82%AC10M_to_tackle_AI%E2%80%99s_laser_bottleneck",
+              "source_title": "Photon Bridge raises €10M to tackle AI’s laser bottleneck - Compound Semiconductor News",
+              "source_content_hash": "9972b0634f9623e6",
+              "quote": "The round was co-led by new investors the Amadeus APEX Technology Fund and 360 Capital",
+              "quote_hash": "794a5b1022098d3414bfc5042f45c62d9203d6fe22e13af2b2a8486f967d0999"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-9e9d83da7b4c2618",
+          "funding_insight_id": "FI-3739ea3ae10f0817",
+          "event_ids": [
+            "EV-fd1294db2784991c"
+          ],
+          "company_entity_id": "EN-0e5db06740d51f41",
+          "company_canonical_entity_id": "",
+          "company_name": "Photon Bridge",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "未披露轮次（本轮）",
+          "amount_original": "€10 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 10000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "1000 万欧元"
+          },
+          "announced_at": "2026-10-21",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮联合领投",
+          "role_code": "co_lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-ebc2c958d4225de5",
+              "source_url": "https://www.eu-startups.com/2026/10/eindhoven-based-photon-bridge-raises-e10-million-to-build-optical-engines-for-ai-and-telecom/",
+              "source_title": "总部位于埃因霍温的Photon Bridge融资1000万欧元，用于为AI和电信构建光引擎",
+              "source_content_hash": "92bfdf8610588d07e19a47d652ecc0a36477d6e888f09713ed91499912af525b",
+              "quote": "New investors, the Amadeus APEX Technology Fund and 360 Capital, co-led the round",
+              "quote_hash": "c24de11e502ebb707203c8319112ab671b2ccb71b174b1be4adb908e9f6d5640"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-bb3e86495b4322b6",
+          "funding_insight_id": "FI-2fd5997518ee5b54",
+          "event_ids": [
+            "EV-20dc21c108c4c660"
+          ],
+          "company_entity_id": "EN-2dd6e927a7d67cee",
+          "company_canonical_entity_id": "",
+          "company_name": "Newtwen",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "2023年轮次投资方",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-b93aecdc4f7de841",
+              "source_url": "https://techfundingnews.com/newtwen-raises-e7-5m-led-by-future-energy-ventures-to-run-physical-ai-inside-microcontrollers",
+              "source_title": "Newtwen raises €7.5M led by Future Energy Ventures to run physical AI inside microcontrollers",
+              "source_content_hash": "36b16807d0f11182",
+              "quote": "Trade press reported it at the time as a Series A led by 360 Capital.",
+              "quote_hash": "f8116e7aab696f99d5b3c3fb3ad57d2472e4cb7699a15522e72beddc915c0abe"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-c7de26f902461aae",
+          "source_url": "https://tech.eu/2026/12/02/raison-raises-eur2m-to-turn-ai-adoption-into-measurable-business-value/",
+          "source_title": "Raison 融资 €2M，将 AI 应用转化为可衡量的商业价值",
+          "source_content_hash": "f87a6c2635517d92c226f4ba890c711234e221e66d7a87dd7800a1786f900315",
+          "quote": "has raised €2 million in a pre-seed funding round led by 360 Capital",
+          "quote_hash": "8745182abb3f3cb847a230e86779f9e45046684e80a0313fe34fb45c8a92a671"
+        },
+        {
+          "source_id": "FISRC-10dcc7f9e072c50a",
+          "source_url": "https://www.thesaasnews.com/news/raison-raises-2m-pre-seed",
+          "source_title": "Raison Raises €2M Pre-seed",
+          "source_content_hash": "22ab0bdda288cc86",
+          "quote": "This round was led by 360 Capital.",
+          "quote_hash": "6850e92b707cc69fba50aec552139bf6da26f6e686a1c43aa3afe8ae025037a5"
+        },
+        {
+          "source_id": "FISRC-993e94c7f3d2724a",
+          "source_url": "https://tech.eu/2026/10/21/dutch-photonics-startup-photon-bridge-raises-eur10m-to-tackle-ais-looming-laser-bottleneck/",
+          "source_title": "荷兰光子学初创公司Photon Bridge融资1000万欧元，以解决AI日益逼近的激光瓶颈",
+          "source_content_hash": "84793159f5b6ff28deb8da22395ab17211e3119b62d8a3320ee8057c75a2e113",
+          "quote": "The round was co-led by new investors, the Amadeus APEX Technology Fund and 360 Capital",
+          "quote_hash": "f305d54bf4ed8ad0e9075a69d5c267002e58e246ed8c03baa2b005f42f201c14"
+        },
+        {
+          "source_id": "FISRC-671b24b335194533",
+          "source_url": "https://compoundsemiconductor.net/article/125671/Photon_Bridge_raises_%E2%82%AC10M_to_tackle_AI%E2%80%99s_laser_bottleneck",
+          "source_title": "Photon Bridge raises €10M to tackle AI’s laser bottleneck - Compound Semiconductor News",
+          "source_content_hash": "9972b0634f9623e6",
+          "quote": "The round was co-led by new investors the Amadeus APEX Technology Fund and 360 Capital",
+          "quote_hash": "794a5b1022098d3414bfc5042f45c62d9203d6fe22e13af2b2a8486f967d0999"
+        },
+        {
+          "source_id": "FISRC-ebc2c958d4225de5",
+          "source_url": "https://www.eu-startups.com/2026/10/eindhoven-based-photon-bridge-raises-e10-million-to-build-optical-engines-for-ai-and-telecom/",
+          "source_title": "总部位于埃因霍温的Photon Bridge融资1000万欧元，用于为AI和电信构建光引擎",
+          "source_content_hash": "92bfdf8610588d07e19a47d652ecc0a36477d6e888f09713ed91499912af525b",
+          "quote": "New investors, the Amadeus APEX Technology Fund and 360 Capital, co-led the round",
+          "quote_hash": "c24de11e502ebb707203c8319112ab671b2ccb71b174b1be4adb908e9f6d5640"
+        },
+        {
+          "source_id": "FISRC-b93aecdc4f7de841",
+          "source_url": "https://techfundingnews.com/newtwen-raises-e7-5m-led-by-future-energy-ventures-to-run-physical-ai-inside-microcontrollers",
+          "source_title": "Newtwen raises €7.5M led by Future Energy Ventures to run physical AI inside microcontrollers",
+          "source_content_hash": "36b16807d0f11182",
+          "quote": "Trade press reported it at the time as a Series A led by 360 Capital.",
+          "quote_hash": "f8116e7aab696f99d5b3c3fb3ad57d2472e4cb7699a15522e72beddc915c0abe"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "360 Capital 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-02；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Raison · 预种子轮 · 2026-12-02 · 本轮领投 · €2 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-c7de26f902461aae"
+          },
+          {
+            "description": "融资来源记录：Raison · 预种子轮 · 2026-12-02 · 本轮领投 · €2 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-10dcc7f9e072c50a"
+          },
+          {
+            "description": "融资来源记录：Photon Bridge · 轮次未披露 · 2026-10-21 · 本轮联合领投 · €10 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-993e94c7f3d2724a"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-c7de26f902461aae",
+            "source_url": "https://tech.eu/2026/12/02/raison-raises-eur2m-to-turn-ai-adoption-into-measurable-business-value/",
+            "source_title": "Raison 融资 €2M，将 AI 应用转化为可衡量的商业价值",
+            "source_content_hash": "f87a6c2635517d92c226f4ba890c711234e221e66d7a87dd7800a1786f900315",
+            "quote": "has raised €2 million in a pre-seed funding round led by 360 Capital",
+            "quote_hash": "8745182abb3f3cb847a230e86779f9e45046684e80a0313fe34fb45c8a92a671"
+          },
+          {
+            "source_id": "FISRC-10dcc7f9e072c50a",
+            "source_url": "https://www.thesaasnews.com/news/raison-raises-2m-pre-seed",
+            "source_title": "Raison Raises €2M Pre-seed",
+            "source_content_hash": "22ab0bdda288cc86",
+            "quote": "This round was led by 360 Capital.",
+            "quote_hash": "6850e92b707cc69fba50aec552139bf6da26f6e686a1c43aa3afe8ae025037a5"
+          },
+          {
+            "source_id": "FISRC-993e94c7f3d2724a",
+            "source_url": "https://tech.eu/2026/10/21/dutch-photonics-startup-photon-bridge-raises-eur10m-to-tackle-ais-looming-laser-bottleneck/",
+            "source_title": "荷兰光子学初创公司Photon Bridge融资1000万欧元，以解决AI日益逼近的激光瓶颈",
+            "source_content_hash": "84793159f5b6ff28deb8da22395ab17211e3119b62d8a3320ee8057c75a2e113",
+            "quote": "The round was co-led by new investors, the Amadeus APEX Technology Fund and 360 Capital",
+            "quote_hash": "f305d54bf4ed8ad0e9075a69d5c267002e58e246ed8c03baa2b005f42f201c14"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
       "id": "INV-de65ecb2d3e813",
       "name": "Enterprise Ireland",
       "aliases": [],
@@ -183783,6 +184153,242 @@
       }
     },
     {
+      "id": "INV-a89b4de125cc49",
+      "name": "IndiaQuotient",
+      "aliases": [
+        "India Quotient"
+      ],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 2,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 2,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-07-16",
+      "latest_disclosed_at": "2026-12-01",
+      "role_counts": {
+        "lead": 1,
+        "participant": 1
+      },
+      "round_codes": [
+        "seed",
+        "series_a"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-33438e5c8439031a",
+          "canonical_entity_id": "",
+          "name": "Away AI（Go Waya Tech Private Limited）"
+        },
+        {
+          "entity_id": "EN-366289432b214eda",
+          "canonical_entity_id": "",
+          "name": "Reo.Dev"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-7728db95b42cbbe7",
+          "funding_insight_id": "FI-eab4c5a0f04b1108",
+          "event_ids": [
+            "EV-16b0a1b2bd8501c4"
+          ],
+          "company_entity_id": "EN-33438e5c8439031a",
+          "company_canonical_entity_id": "",
+          "company_name": "Away AI（Go Waya Tech Private Limited）",
+          "round": "种子轮",
+          "round_code": "seed",
+          "round_original": "种子轮",
+          "amount_original": "$1.1 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 1100000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "110 万美元"
+          },
+          "announced_at": "2026-12-01",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮领投",
+          "role_code": "lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-ebac6025a2c1d97e",
+              "source_url": "https://entrackr.com/snippets/away-ai-raises-11-mn-seed-round-led-by-indiaquotient-12855630",
+              "source_title": "Away AI 完成 110 万美元种子轮融资，由 IndiaQuotient 领投",
+              "source_content_hash": "85e5cb0a9a1e0aebdbf5a8c68a836d908a1eb4c78990b31ed19373c924031246",
+              "quote": "has raised $1.1 million in a seed funding round led by IndiaQuotient",
+              "quote_hash": "255fc01dbce07c950bd8cf400cae18deb9866199a9000ad4a8621d23c50cc521"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-e3cf5ff51346f779",
+          "funding_insight_id": "FI-e034f1d14161b5f5",
+          "event_ids": [
+            "EV-8b7cbb66a33a945d"
+          ],
+          "company_entity_id": "EN-366289432b214eda",
+          "company_canonical_entity_id": "",
+          "company_name": "Reo.Dev",
+          "round": "A轮",
+          "round_code": "series_a",
+          "round_original": "A 轮",
+          "amount_original": "1130 万美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 11300000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "1130 万美元"
+          },
+          "announced_at": "2026-07-16",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "既有投资方（种子轮参投），本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-811e30c84ed4cc4b",
+              "source_url": "https://completeaitraining.com/news/reodev-raises-113-million-in-funding-led-by-elevation/",
+              "source_title": "Reo.Dev raises $11.3 million in funding led by Elevation Capital",
+              "source_content_hash": "1c84c5d589a480c4",
+              "quote": "a $1.2 million pre-seed round led by India Quotient",
+              "quote_hash": "9b7ec9d14471f6734b03410506181b369c81f81d522b609e4e956325f99349e1"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-ebac6025a2c1d97e",
+          "source_url": "https://entrackr.com/snippets/away-ai-raises-11-mn-seed-round-led-by-indiaquotient-12855630",
+          "source_title": "Away AI 完成 110 万美元种子轮融资，由 IndiaQuotient 领投",
+          "source_content_hash": "85e5cb0a9a1e0aebdbf5a8c68a836d908a1eb4c78990b31ed19373c924031246",
+          "quote": "has raised $1.1 million in a seed funding round led by IndiaQuotient",
+          "quote_hash": "255fc01dbce07c950bd8cf400cae18deb9866199a9000ad4a8621d23c50cc521"
+        },
+        {
+          "source_id": "FISRC-811e30c84ed4cc4b",
+          "source_url": "https://completeaitraining.com/news/reodev-raises-113-million-in-funding-led-by-elevation/",
+          "source_title": "Reo.Dev raises $11.3 million in funding led by Elevation Capital",
+          "source_content_hash": "1c84c5d589a480c4",
+          "quote": "a $1.2 million pre-seed round led by India Quotient",
+          "quote_hash": "9b7ec9d14471f6734b03410506181b369c81f81d522b609e4e956325f99349e1"
+        }
+      ],
+      "public_profile": {
+        "summary": "India Quotient 是印度早期风险投资机构，官网称其自纸面阶段开始投资，并覆盖印度及全球 SaaS、B2B 市场、金融科技、消费等方向。",
+        "facts": [
+          {
+            "field": "investment_stage",
+            "label": "机构官网",
+            "value": "可在项目处于纸面构想阶段开始投资。",
+            "source_id": "PROFILE-INV-a89b4de125cc49-2"
+          },
+          {
+            "field": "investment_focus",
+            "label": "机构官网",
+            "value": "印度及全球 SaaS、B2B市场、社交媒体、金融科技、品牌与消费。",
+            "source_id": "PROFILE-INV-a89b4de125cc49-3"
+          },
+          {
+            "field": "portfolio_activity",
+            "label": "机构官网",
+            "value": "官网举例称曾投资 ShareChat、Sugar、Lendingkart、Vyapar、Dhiwise 与 Frnd。",
+            "source_id": "PROFILE-INV-a89b4de125cc49-1"
+          }
+        ],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Away AI（Go Waya Tech Private Limited） · 种子轮 · 2026-12-01 · 本轮领投 · $1.1 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-ebac6025a2c1d97e"
+          },
+          {
+            "description": "融资来源记录：Reo.Dev · A轮 · 2026-07-16 · 既有投资方（种子轮参投），本轮参投 · 1130 万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-811e30c84ed4cc4b"
+          }
+        ],
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "researched",
+        "coverage_note": "投资阶段、赛道和案例范围采用机构官网自述；未推断基金规模或单笔投资金额。",
+        "current_roles": [],
+        "career": [],
+        "education": [],
+        "experience_summary": "",
+        "contacts": [
+          {
+            "kind": "website",
+            "label": "机构官网",
+            "value": "India Quotient",
+            "url": "https://www.indiaquotient.in/?source_capture=2026-10-03&cycle=17",
+            "source_id": "PROFILE-INV-a89b4de125cc49-1"
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "PROFILE-INV-a89b4de125cc49-1",
+            "source_url": "https://www.indiaquotient.in/?source_capture=2026-10-03&cycle=17",
+            "source_title": "IndiaQuotient - Investment Firm | Funding Indian Startups",
+            "source_content_hash": "73adf2088d4b746a15b8f7b7f0f08e9282f60d03855462724a7828e2e4d8594d",
+            "quote": "We invested in Sharechat when it was just a thought on paper",
+            "quote_hash": "06266b16c6a20c2bf2194b1a75f1bb25619419a192f055f44b96bed11d83c5ee"
+          },
+          {
+            "source_id": "PROFILE-INV-a89b4de125cc49-2",
+            "source_url": "https://www.indiaquotient.in/?source_capture=2026-10-03&cycle=17",
+            "source_title": "IndiaQuotient - Investment Firm | Funding Indian Startups",
+            "source_content_hash": "73adf2088d4b746a15b8f7b7f0f08e9282f60d03855462724a7828e2e4d8594d",
+            "quote": "We invest at paper stage with as much conviction as we have when you have a handful of customers.",
+            "quote_hash": "9b3fee161574d0b3710e040877f15c4c29141436c8a77959bb5112564e91b1b5"
+          },
+          {
+            "source_id": "PROFILE-INV-a89b4de125cc49-3",
+            "source_url": "https://www.indiaquotient.in/?source_capture=2026-10-03&cycle=17",
+            "source_title": "IndiaQuotient - Investment Firm | Funding Indian Startups",
+            "source_content_hash": "73adf2088d4b746a15b8f7b7f0f08e9282f60d03855462724a7828e2e4d8594d",
+            "quote": "India and Global SaaS B2B Marketplaces Social / Media Fintech Brands Consumer",
+            "quote_hash": "f817541d55fb7da6c5660e00004e7aabf86d63e47c448a50577de0b7776a2ea2"
+          },
+          {
+            "source_id": "FISRC-ebac6025a2c1d97e",
+            "source_url": "https://entrackr.com/snippets/away-ai-raises-11-mn-seed-round-led-by-indiaquotient-12855630",
+            "source_title": "Away AI 完成 110 万美元种子轮融资，由 IndiaQuotient 领投",
+            "source_content_hash": "85e5cb0a9a1e0aebdbf5a8c68a836d908a1eb4c78990b31ed19373c924031246",
+            "quote": "has raised $1.1 million in a seed funding round led by IndiaQuotient",
+            "quote_hash": "255fc01dbce07c950bd8cf400cae18deb9866199a9000ad4a8621d23c50cc521"
+          },
+          {
+            "source_id": "FISRC-811e30c84ed4cc4b",
+            "source_url": "https://completeaitraining.com/news/reodev-raises-113-million-in-funding-led-by-elevation/",
+            "source_title": "Reo.Dev raises $11.3 million in funding led by Elevation Capital",
+            "source_content_hash": "1c84c5d589a480c4",
+            "quote": "a $1.2 million pre-seed round led by India Quotient",
+            "quote_hash": "9b7ec9d14471f6734b03410506181b369c81f81d522b609e4e956325f99349e1"
+          }
+        ],
+        "last_verified_at": "2026-10-03"
+      }
+    },
+    {
       "id": "INV-ac9268f0f92f39",
       "name": "SOSV",
       "aliases": [],
@@ -205829,252 +206435,6 @@
           }
         ],
         "last_verified_at": "2026-10-03"
-      }
-    },
-    {
-      "id": "INV-797ad83cfdbedb",
-      "name": "360 Capital",
-      "aliases": [],
-      "canonical_entity_id": null,
-      "investor_kind": "investment_institution",
-      "investor_kind_label": "投资机构",
-      "classification_confidence": "evidence_bounded",
-      "collection_status": "evidence_backed",
-      "current_round_count": 2,
-      "historical_or_ambiguous_count": 1,
-      "portfolio_company_count": 2,
-      "market_regions": [
-        "GLOBAL"
-      ],
-      "china_market_activity_count": 0,
-      "china_market_company_count": 0,
-      "first_disclosed_at": "2026-10-21",
-      "latest_disclosed_at": "2026-10-21",
-      "role_counts": {
-        "co_lead": 2,
-        "historical_or_ambiguous": 1
-      },
-      "round_codes": [
-        "undisclosed"
-      ],
-      "portfolio_companies": [
-        {
-          "entity_id": "EN-f4f81a0f6378eced",
-          "canonical_entity_id": "",
-          "name": "Photon Bridge"
-        },
-        {
-          "entity_id": "EN-0e5db06740d51f41",
-          "canonical_entity_id": "",
-          "name": "Photon Bridge"
-        }
-      ],
-      "activities": [
-        {
-          "activity_id": "IA-ffec45cd1eee27c1",
-          "funding_insight_id": "FI-21dcafe56bea746f",
-          "event_ids": [
-            "EV-2b59da3844e5fc18"
-          ],
-          "company_entity_id": "EN-f4f81a0f6378eced",
-          "company_canonical_entity_id": "",
-          "company_name": "Photon Bridge",
-          "round": "轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "未披露轮次名称的1000万欧元融资",
-          "amount_original": "€10 million",
-          "amount_normalized": {
-            "currency": "EUR",
-            "value": 10000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "1000 万欧元"
-          },
-          "announced_at": "2026-10-21",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "partially_disclosed",
-          "scope": "current_round",
-          "role": "本轮联合领投",
-          "role_code": "co_lead",
-          "evidence": [
-            {
-              "source_id": "FISRC-993e94c7f3d2724a",
-              "source_url": "https://tech.eu/2026/10/21/dutch-photonics-startup-photon-bridge-raises-eur10m-to-tackle-ais-looming-laser-bottleneck/",
-              "source_title": "荷兰光子学初创公司Photon Bridge融资1000万欧元，以解决AI日益逼近的激光瓶颈",
-              "source_content_hash": "84793159f5b6ff28deb8da22395ab17211e3119b62d8a3320ee8057c75a2e113",
-              "quote": "The round was co-led by new investors, the Amadeus APEX Technology Fund and 360 Capital",
-              "quote_hash": "f305d54bf4ed8ad0e9075a69d5c267002e58e246ed8c03baa2b005f42f201c14"
-            },
-            {
-              "source_id": "FISRC-671b24b335194533",
-              "source_url": "https://compoundsemiconductor.net/article/125671/Photon_Bridge_raises_%E2%82%AC10M_to_tackle_AI%E2%80%99s_laser_bottleneck",
-              "source_title": "Photon Bridge raises €10M to tackle AI’s laser bottleneck - Compound Semiconductor News",
-              "source_content_hash": "9972b0634f9623e6",
-              "quote": "The round was co-led by new investors the Amadeus APEX Technology Fund and 360 Capital",
-              "quote_hash": "794a5b1022098d3414bfc5042f45c62d9203d6fe22e13af2b2a8486f967d0999"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-9e9d83da7b4c2618",
-          "funding_insight_id": "FI-3739ea3ae10f0817",
-          "event_ids": [
-            "EV-fd1294db2784991c"
-          ],
-          "company_entity_id": "EN-0e5db06740d51f41",
-          "company_canonical_entity_id": "",
-          "company_name": "Photon Bridge",
-          "round": "轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "未披露轮次（本轮）",
-          "amount_original": "€10 million",
-          "amount_normalized": {
-            "currency": "EUR",
-            "value": 10000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "1000 万欧元"
-          },
-          "announced_at": "2026-10-21",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "partially_disclosed",
-          "scope": "current_round",
-          "role": "本轮联合领投",
-          "role_code": "co_lead",
-          "evidence": [
-            {
-              "source_id": "FISRC-ebc2c958d4225de5",
-              "source_url": "https://www.eu-startups.com/2026/10/eindhoven-based-photon-bridge-raises-e10-million-to-build-optical-engines-for-ai-and-telecom/",
-              "source_title": "总部位于埃因霍温的Photon Bridge融资1000万欧元，用于为AI和电信构建光引擎",
-              "source_content_hash": "92bfdf8610588d07e19a47d652ecc0a36477d6e888f09713ed91499912af525b",
-              "quote": "New investors, the Amadeus APEX Technology Fund and 360 Capital, co-led the round",
-              "quote_hash": "c24de11e502ebb707203c8319112ab671b2ccb71b174b1be4adb908e9f6d5640"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-bb3e86495b4322b6",
-          "funding_insight_id": "FI-2fd5997518ee5b54",
-          "event_ids": [
-            "EV-20dc21c108c4c660"
-          ],
-          "company_entity_id": "EN-2dd6e927a7d67cee",
-          "company_canonical_entity_id": "",
-          "company_name": "Newtwen",
-          "round": "历史轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "",
-          "amount_original": "",
-          "amount_normalized": null,
-          "announced_at": "",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "unknown",
-          "scope": "historical_or_ambiguous",
-          "role": "2023年轮次投资方",
-          "role_code": "historical_or_ambiguous",
-          "evidence": [
-            {
-              "source_id": "FISRC-b93aecdc4f7de841",
-              "source_url": "https://techfundingnews.com/newtwen-raises-e7-5m-led-by-future-energy-ventures-to-run-physical-ai-inside-microcontrollers",
-              "source_title": "Newtwen raises €7.5M led by Future Energy Ventures to run physical AI inside microcontrollers",
-              "source_content_hash": "36b16807d0f11182",
-              "quote": "Trade press reported it at the time as a Series A led by 360 Capital.",
-              "quote_hash": "f8116e7aab696f99d5b3c3fb3ad57d2472e4cb7699a15522e72beddc915c0abe"
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "source_id": "FISRC-993e94c7f3d2724a",
-          "source_url": "https://tech.eu/2026/10/21/dutch-photonics-startup-photon-bridge-raises-eur10m-to-tackle-ais-looming-laser-bottleneck/",
-          "source_title": "荷兰光子学初创公司Photon Bridge融资1000万欧元，以解决AI日益逼近的激光瓶颈",
-          "source_content_hash": "84793159f5b6ff28deb8da22395ab17211e3119b62d8a3320ee8057c75a2e113",
-          "quote": "The round was co-led by new investors, the Amadeus APEX Technology Fund and 360 Capital",
-          "quote_hash": "f305d54bf4ed8ad0e9075a69d5c267002e58e246ed8c03baa2b005f42f201c14"
-        },
-        {
-          "source_id": "FISRC-671b24b335194533",
-          "source_url": "https://compoundsemiconductor.net/article/125671/Photon_Bridge_raises_%E2%82%AC10M_to_tackle_AI%E2%80%99s_laser_bottleneck",
-          "source_title": "Photon Bridge raises €10M to tackle AI’s laser bottleneck - Compound Semiconductor News",
-          "source_content_hash": "9972b0634f9623e6",
-          "quote": "The round was co-led by new investors the Amadeus APEX Technology Fund and 360 Capital",
-          "quote_hash": "794a5b1022098d3414bfc5042f45c62d9203d6fe22e13af2b2a8486f967d0999"
-        },
-        {
-          "source_id": "FISRC-ebc2c958d4225de5",
-          "source_url": "https://www.eu-startups.com/2026/10/eindhoven-based-photon-bridge-raises-e10-million-to-build-optical-engines-for-ai-and-telecom/",
-          "source_title": "总部位于埃因霍温的Photon Bridge融资1000万欧元，用于为AI和电信构建光引擎",
-          "source_content_hash": "92bfdf8610588d07e19a47d652ecc0a36477d6e888f09713ed91499912af525b",
-          "quote": "New investors, the Amadeus APEX Technology Fund and 360 Capital, co-led the round",
-          "quote_hash": "c24de11e502ebb707203c8319112ab671b2ccb71b174b1be4adb908e9f6d5640"
-        },
-        {
-          "source_id": "FISRC-b93aecdc4f7de841",
-          "source_url": "https://techfundingnews.com/newtwen-raises-e7-5m-led-by-future-energy-ventures-to-run-physical-ai-inside-microcontrollers",
-          "source_title": "Newtwen raises €7.5M led by Future Energy Ventures to run physical AI inside microcontrollers",
-          "source_content_hash": "36b16807d0f11182",
-          "quote": "Trade press reported it at the time as a Series A led by 360 Capital.",
-          "quote_hash": "f8116e7aab696f99d5b3c3fb3ad57d2472e4cb7699a15522e72beddc915c0abe"
-        }
-      ],
-      "public_profile": {
-        "profile_type": "organization",
-        "identity_status": "verified",
-        "coverage_status": "activity_only",
-        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
-        "summary": "360 Capital 当前按“投资组织”收录。最新融资披露记录日期为 2026-10-21；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
-        "facts": [],
-        "milestones": [],
-        "track_record": [
-          {
-            "description": "融资来源记录：Photon Bridge · 轮次未披露 · 2026-10-21 · 本轮联合领投 · €10 million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-993e94c7f3d2724a"
-          },
-          {
-            "description": "融资来源记录：Photon Bridge · 轮次未披露 · 2026-10-21 · 本轮联合领投 · €10 million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-671b24b335194533"
-          },
-          {
-            "description": "融资来源记录：Photon Bridge · 轮次未披露 · 2026-10-21 · 本轮联合领投 · €10 million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-ebc2c958d4225de5"
-          }
-        ],
-        "contacts": [],
-        "sources": [
-          {
-            "source_id": "FISRC-993e94c7f3d2724a",
-            "source_url": "https://tech.eu/2026/10/21/dutch-photonics-startup-photon-bridge-raises-eur10m-to-tackle-ais-looming-laser-bottleneck/",
-            "source_title": "荷兰光子学初创公司Photon Bridge融资1000万欧元，以解决AI日益逼近的激光瓶颈",
-            "source_content_hash": "84793159f5b6ff28deb8da22395ab17211e3119b62d8a3320ee8057c75a2e113",
-            "quote": "The round was co-led by new investors, the Amadeus APEX Technology Fund and 360 Capital",
-            "quote_hash": "f305d54bf4ed8ad0e9075a69d5c267002e58e246ed8c03baa2b005f42f201c14"
-          },
-          {
-            "source_id": "FISRC-671b24b335194533",
-            "source_url": "https://compoundsemiconductor.net/article/125671/Photon_Bridge_raises_%E2%82%AC10M_to_tackle_AI%E2%80%99s_laser_bottleneck",
-            "source_title": "Photon Bridge raises €10M to tackle AI’s laser bottleneck - Compound Semiconductor News",
-            "source_content_hash": "9972b0634f9623e6",
-            "quote": "The round was co-led by new investors the Amadeus APEX Technology Fund and 360 Capital",
-            "quote_hash": "794a5b1022098d3414bfc5042f45c62d9203d6fe22e13af2b2a8486f967d0999"
-          },
-          {
-            "source_id": "FISRC-ebc2c958d4225de5",
-            "source_url": "https://www.eu-startups.com/2026/10/eindhoven-based-photon-bridge-raises-e10-million-to-build-optical-engines-for-ai-and-telecom/",
-            "source_title": "总部位于埃因霍温的Photon Bridge融资1000万欧元，用于为AI和电信构建光引擎",
-            "source_content_hash": "92bfdf8610588d07e19a47d652ecc0a36477d6e888f09713ed91499912af525b",
-            "quote": "New investors, the Amadeus APEX Technology Fund and 360 Capital, co-led the round",
-            "quote_hash": "c24de11e502ebb707203c8319112ab671b2ccb71b174b1be4adb908e9f6d5640"
-          }
-        ],
-        "last_verified_at": "2026-10-06"
       }
     },
     {
@@ -285004,6 +285364,706 @@
       }
     },
     {
+      "id": "INV-83732f9357f66c",
+      "name": "Alexandre Défossez",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-02",
+      "latest_disclosed_at": "2026-12-02",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "pre_seed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-c97f32d0e6ac4d16",
+          "canonical_entity_id": "",
+          "name": "Raison"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-c5d16466bf7f375d",
+          "funding_insight_id": "FI-650c6a9eeb3dbee0",
+          "event_ids": [
+            "EV-51feb833564e904f"
+          ],
+          "company_entity_id": "EN-c97f32d0e6ac4d16",
+          "company_canonical_entity_id": "",
+          "company_name": "Raison",
+          "round": "预种子轮",
+          "round_code": "pre_seed",
+          "round_original": "预种子轮",
+          "amount_original": "€2 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 2000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "200 万欧元"
+          },
+          "announced_at": "2026-12-02",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-c7de26f902461aae",
+              "source_url": "https://tech.eu/2026/12/02/raison-raises-eur2m-to-turn-ai-adoption-into-measurable-business-value/",
+              "source_title": "Raison 融资 €2M，将 AI 应用转化为可衡量的商业价值",
+              "source_content_hash": "f87a6c2635517d92c226f4ba890c711234e221e66d7a87dd7800a1786f900315",
+              "quote": "The round also attracted participation from business angels Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez and Driss Ibenmansour.",
+              "quote_hash": "08ab36cf39dc58596ff975823c9abba74cccc0c3dfcd5de0e8290f5f880d28a0"
+            },
+            {
+              "source_id": "FISRC-10dcc7f9e072c50a",
+              "source_url": "https://www.thesaasnews.com/news/raison-raises-2m-pre-seed",
+              "source_title": "Raison Raises €2M Pre-seed",
+              "source_content_hash": "22ab0bdda288cc86",
+              "quote": "Additional investors include Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez, and Driss Ibenmansour.",
+              "quote_hash": "757834b10915ab41e17b7f211546ea8e730cdde43dab8d9e4e792970d4677850"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-c7de26f902461aae",
+          "source_url": "https://tech.eu/2026/12/02/raison-raises-eur2m-to-turn-ai-adoption-into-measurable-business-value/",
+          "source_title": "Raison 融资 €2M，将 AI 应用转化为可衡量的商业价值",
+          "source_content_hash": "f87a6c2635517d92c226f4ba890c711234e221e66d7a87dd7800a1786f900315",
+          "quote": "The round also attracted participation from business angels Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez and Driss Ibenmansour.",
+          "quote_hash": "08ab36cf39dc58596ff975823c9abba74cccc0c3dfcd5de0e8290f5f880d28a0"
+        },
+        {
+          "source_id": "FISRC-10dcc7f9e072c50a",
+          "source_url": "https://www.thesaasnews.com/news/raison-raises-2m-pre-seed",
+          "source_title": "Raison Raises €2M Pre-seed",
+          "source_content_hash": "22ab0bdda288cc86",
+          "quote": "Additional investors include Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez, and Driss Ibenmansour.",
+          "quote_hash": "757834b10915ab41e17b7f211546ea8e730cdde43dab8d9e4e792970d4677850"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "Alexandre Défossez 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-12-02；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Raison · 预种子轮 · 2026-12-02 · 本轮参投 · €2 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-c7de26f902461aae"
+          },
+          {
+            "description": "融资来源记录：Raison · 预种子轮 · 2026-12-02 · 本轮参投 · €2 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-10dcc7f9e072c50a"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-c7de26f902461aae",
+            "source_url": "https://tech.eu/2026/12/02/raison-raises-eur2m-to-turn-ai-adoption-into-measurable-business-value/",
+            "source_title": "Raison 融资 €2M，将 AI 应用转化为可衡量的商业价值",
+            "source_content_hash": "f87a6c2635517d92c226f4ba890c711234e221e66d7a87dd7800a1786f900315",
+            "quote": "The round also attracted participation from business angels Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez and Driss Ibenmansour.",
+            "quote_hash": "08ab36cf39dc58596ff975823c9abba74cccc0c3dfcd5de0e8290f5f880d28a0"
+          },
+          {
+            "source_id": "FISRC-10dcc7f9e072c50a",
+            "source_url": "https://www.thesaasnews.com/news/raison-raises-2m-pre-seed",
+            "source_title": "Raison Raises €2M Pre-seed",
+            "source_content_hash": "22ab0bdda288cc86",
+            "quote": "Additional investors include Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez, and Driss Ibenmansour.",
+            "quote_hash": "757834b10915ab41e17b7f211546ea8e730cdde43dab8d9e4e792970d4677850"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-1d9dfaf94a9f9e",
+      "name": "Alexandre Fretti",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-02",
+      "latest_disclosed_at": "2026-12-02",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "pre_seed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-c97f32d0e6ac4d16",
+          "canonical_entity_id": "",
+          "name": "Raison"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-da2647db872fb13a",
+          "funding_insight_id": "FI-650c6a9eeb3dbee0",
+          "event_ids": [
+            "EV-51feb833564e904f"
+          ],
+          "company_entity_id": "EN-c97f32d0e6ac4d16",
+          "company_canonical_entity_id": "",
+          "company_name": "Raison",
+          "round": "预种子轮",
+          "round_code": "pre_seed",
+          "round_original": "预种子轮",
+          "amount_original": "€2 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 2000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "200 万欧元"
+          },
+          "announced_at": "2026-12-02",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-c7de26f902461aae",
+              "source_url": "https://tech.eu/2026/12/02/raison-raises-eur2m-to-turn-ai-adoption-into-measurable-business-value/",
+              "source_title": "Raison 融资 €2M，将 AI 应用转化为可衡量的商业价值",
+              "source_content_hash": "f87a6c2635517d92c226f4ba890c711234e221e66d7a87dd7800a1786f900315",
+              "quote": "The round also attracted participation from business angels Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez and Driss Ibenmansour.",
+              "quote_hash": "08ab36cf39dc58596ff975823c9abba74cccc0c3dfcd5de0e8290f5f880d28a0"
+            },
+            {
+              "source_id": "FISRC-10dcc7f9e072c50a",
+              "source_url": "https://www.thesaasnews.com/news/raison-raises-2m-pre-seed",
+              "source_title": "Raison Raises €2M Pre-seed",
+              "source_content_hash": "22ab0bdda288cc86",
+              "quote": "Additional investors include Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez, and Driss Ibenmansour.",
+              "quote_hash": "757834b10915ab41e17b7f211546ea8e730cdde43dab8d9e4e792970d4677850"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-c7de26f902461aae",
+          "source_url": "https://tech.eu/2026/12/02/raison-raises-eur2m-to-turn-ai-adoption-into-measurable-business-value/",
+          "source_title": "Raison 融资 €2M，将 AI 应用转化为可衡量的商业价值",
+          "source_content_hash": "f87a6c2635517d92c226f4ba890c711234e221e66d7a87dd7800a1786f900315",
+          "quote": "The round also attracted participation from business angels Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez and Driss Ibenmansour.",
+          "quote_hash": "08ab36cf39dc58596ff975823c9abba74cccc0c3dfcd5de0e8290f5f880d28a0"
+        },
+        {
+          "source_id": "FISRC-10dcc7f9e072c50a",
+          "source_url": "https://www.thesaasnews.com/news/raison-raises-2m-pre-seed",
+          "source_title": "Raison Raises €2M Pre-seed",
+          "source_content_hash": "22ab0bdda288cc86",
+          "quote": "Additional investors include Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez, and Driss Ibenmansour.",
+          "quote_hash": "757834b10915ab41e17b7f211546ea8e730cdde43dab8d9e4e792970d4677850"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "Alexandre Fretti 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-12-02；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Raison · 预种子轮 · 2026-12-02 · 本轮参投 · €2 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-c7de26f902461aae"
+          },
+          {
+            "description": "融资来源记录：Raison · 预种子轮 · 2026-12-02 · 本轮参投 · €2 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-10dcc7f9e072c50a"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-c7de26f902461aae",
+            "source_url": "https://tech.eu/2026/12/02/raison-raises-eur2m-to-turn-ai-adoption-into-measurable-business-value/",
+            "source_title": "Raison 融资 €2M，将 AI 应用转化为可衡量的商业价值",
+            "source_content_hash": "f87a6c2635517d92c226f4ba890c711234e221e66d7a87dd7800a1786f900315",
+            "quote": "The round also attracted participation from business angels Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez and Driss Ibenmansour.",
+            "quote_hash": "08ab36cf39dc58596ff975823c9abba74cccc0c3dfcd5de0e8290f5f880d28a0"
+          },
+          {
+            "source_id": "FISRC-10dcc7f9e072c50a",
+            "source_url": "https://www.thesaasnews.com/news/raison-raises-2m-pre-seed",
+            "source_title": "Raison Raises €2M Pre-seed",
+            "source_content_hash": "22ab0bdda288cc86",
+            "quote": "Additional investors include Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez, and Driss Ibenmansour.",
+            "quote_hash": "757834b10915ab41e17b7f211546ea8e730cdde43dab8d9e4e792970d4677850"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-21343fb977dfe0",
+      "name": "Driss Ibenmansour",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-02",
+      "latest_disclosed_at": "2026-12-02",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "pre_seed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-c97f32d0e6ac4d16",
+          "canonical_entity_id": "",
+          "name": "Raison"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-c2021f1ba0cb358a",
+          "funding_insight_id": "FI-650c6a9eeb3dbee0",
+          "event_ids": [
+            "EV-51feb833564e904f"
+          ],
+          "company_entity_id": "EN-c97f32d0e6ac4d16",
+          "company_canonical_entity_id": "",
+          "company_name": "Raison",
+          "round": "预种子轮",
+          "round_code": "pre_seed",
+          "round_original": "预种子轮",
+          "amount_original": "€2 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 2000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "200 万欧元"
+          },
+          "announced_at": "2026-12-02",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-c7de26f902461aae",
+              "source_url": "https://tech.eu/2026/12/02/raison-raises-eur2m-to-turn-ai-adoption-into-measurable-business-value/",
+              "source_title": "Raison 融资 €2M，将 AI 应用转化为可衡量的商业价值",
+              "source_content_hash": "f87a6c2635517d92c226f4ba890c711234e221e66d7a87dd7800a1786f900315",
+              "quote": "The round also attracted participation from business angels Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez and Driss Ibenmansour.",
+              "quote_hash": "08ab36cf39dc58596ff975823c9abba74cccc0c3dfcd5de0e8290f5f880d28a0"
+            },
+            {
+              "source_id": "FISRC-10dcc7f9e072c50a",
+              "source_url": "https://www.thesaasnews.com/news/raison-raises-2m-pre-seed",
+              "source_title": "Raison Raises €2M Pre-seed",
+              "source_content_hash": "22ab0bdda288cc86",
+              "quote": "Additional investors include Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez, and Driss Ibenmansour.",
+              "quote_hash": "757834b10915ab41e17b7f211546ea8e730cdde43dab8d9e4e792970d4677850"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-c7de26f902461aae",
+          "source_url": "https://tech.eu/2026/12/02/raison-raises-eur2m-to-turn-ai-adoption-into-measurable-business-value/",
+          "source_title": "Raison 融资 €2M，将 AI 应用转化为可衡量的商业价值",
+          "source_content_hash": "f87a6c2635517d92c226f4ba890c711234e221e66d7a87dd7800a1786f900315",
+          "quote": "The round also attracted participation from business angels Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez and Driss Ibenmansour.",
+          "quote_hash": "08ab36cf39dc58596ff975823c9abba74cccc0c3dfcd5de0e8290f5f880d28a0"
+        },
+        {
+          "source_id": "FISRC-10dcc7f9e072c50a",
+          "source_url": "https://www.thesaasnews.com/news/raison-raises-2m-pre-seed",
+          "source_title": "Raison Raises €2M Pre-seed",
+          "source_content_hash": "22ab0bdda288cc86",
+          "quote": "Additional investors include Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez, and Driss Ibenmansour.",
+          "quote_hash": "757834b10915ab41e17b7f211546ea8e730cdde43dab8d9e4e792970d4677850"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "Driss Ibenmansour 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-12-02；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Raison · 预种子轮 · 2026-12-02 · 本轮参投 · €2 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-c7de26f902461aae"
+          },
+          {
+            "description": "融资来源记录：Raison · 预种子轮 · 2026-12-02 · 本轮参投 · €2 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-10dcc7f9e072c50a"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-c7de26f902461aae",
+            "source_url": "https://tech.eu/2026/12/02/raison-raises-eur2m-to-turn-ai-adoption-into-measurable-business-value/",
+            "source_title": "Raison 融资 €2M，将 AI 应用转化为可衡量的商业价值",
+            "source_content_hash": "f87a6c2635517d92c226f4ba890c711234e221e66d7a87dd7800a1786f900315",
+            "quote": "The round also attracted participation from business angels Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez and Driss Ibenmansour.",
+            "quote_hash": "08ab36cf39dc58596ff975823c9abba74cccc0c3dfcd5de0e8290f5f880d28a0"
+          },
+          {
+            "source_id": "FISRC-10dcc7f9e072c50a",
+            "source_url": "https://www.thesaasnews.com/news/raison-raises-2m-pre-seed",
+            "source_title": "Raison Raises €2M Pre-seed",
+            "source_content_hash": "22ab0bdda288cc86",
+            "quote": "Additional investors include Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez, and Driss Ibenmansour.",
+            "quote_hash": "757834b10915ab41e17b7f211546ea8e730cdde43dab8d9e4e792970d4677850"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-f2cee7d3f834c9",
+      "name": "Francis Lelong",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-02",
+      "latest_disclosed_at": "2026-12-02",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "pre_seed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-c97f32d0e6ac4d16",
+          "canonical_entity_id": "",
+          "name": "Raison"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-0de6f7b50b9800c8",
+          "funding_insight_id": "FI-650c6a9eeb3dbee0",
+          "event_ids": [
+            "EV-51feb833564e904f"
+          ],
+          "company_entity_id": "EN-c97f32d0e6ac4d16",
+          "company_canonical_entity_id": "",
+          "company_name": "Raison",
+          "round": "预种子轮",
+          "round_code": "pre_seed",
+          "round_original": "预种子轮",
+          "amount_original": "€2 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 2000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "200 万欧元"
+          },
+          "announced_at": "2026-12-02",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-c7de26f902461aae",
+              "source_url": "https://tech.eu/2026/12/02/raison-raises-eur2m-to-turn-ai-adoption-into-measurable-business-value/",
+              "source_title": "Raison 融资 €2M，将 AI 应用转化为可衡量的商业价值",
+              "source_content_hash": "f87a6c2635517d92c226f4ba890c711234e221e66d7a87dd7800a1786f900315",
+              "quote": "The round also attracted participation from business angels Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez and Driss Ibenmansour.",
+              "quote_hash": "08ab36cf39dc58596ff975823c9abba74cccc0c3dfcd5de0e8290f5f880d28a0"
+            },
+            {
+              "source_id": "FISRC-10dcc7f9e072c50a",
+              "source_url": "https://www.thesaasnews.com/news/raison-raises-2m-pre-seed",
+              "source_title": "Raison Raises €2M Pre-seed",
+              "source_content_hash": "22ab0bdda288cc86",
+              "quote": "Additional investors include Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez, and Driss Ibenmansour.",
+              "quote_hash": "757834b10915ab41e17b7f211546ea8e730cdde43dab8d9e4e792970d4677850"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-c7de26f902461aae",
+          "source_url": "https://tech.eu/2026/12/02/raison-raises-eur2m-to-turn-ai-adoption-into-measurable-business-value/",
+          "source_title": "Raison 融资 €2M，将 AI 应用转化为可衡量的商业价值",
+          "source_content_hash": "f87a6c2635517d92c226f4ba890c711234e221e66d7a87dd7800a1786f900315",
+          "quote": "The round also attracted participation from business angels Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez and Driss Ibenmansour.",
+          "quote_hash": "08ab36cf39dc58596ff975823c9abba74cccc0c3dfcd5de0e8290f5f880d28a0"
+        },
+        {
+          "source_id": "FISRC-10dcc7f9e072c50a",
+          "source_url": "https://www.thesaasnews.com/news/raison-raises-2m-pre-seed",
+          "source_title": "Raison Raises €2M Pre-seed",
+          "source_content_hash": "22ab0bdda288cc86",
+          "quote": "Additional investors include Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez, and Driss Ibenmansour.",
+          "quote_hash": "757834b10915ab41e17b7f211546ea8e730cdde43dab8d9e4e792970d4677850"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "Francis Lelong 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-12-02；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Raison · 预种子轮 · 2026-12-02 · 本轮参投 · €2 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-c7de26f902461aae"
+          },
+          {
+            "description": "融资来源记录：Raison · 预种子轮 · 2026-12-02 · 本轮参投 · €2 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-10dcc7f9e072c50a"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-c7de26f902461aae",
+            "source_url": "https://tech.eu/2026/12/02/raison-raises-eur2m-to-turn-ai-adoption-into-measurable-business-value/",
+            "source_title": "Raison 融资 €2M，将 AI 应用转化为可衡量的商业价值",
+            "source_content_hash": "f87a6c2635517d92c226f4ba890c711234e221e66d7a87dd7800a1786f900315",
+            "quote": "The round also attracted participation from business angels Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez and Driss Ibenmansour.",
+            "quote_hash": "08ab36cf39dc58596ff975823c9abba74cccc0c3dfcd5de0e8290f5f880d28a0"
+          },
+          {
+            "source_id": "FISRC-10dcc7f9e072c50a",
+            "source_url": "https://www.thesaasnews.com/news/raison-raises-2m-pre-seed",
+            "source_title": "Raison Raises €2M Pre-seed",
+            "source_content_hash": "22ab0bdda288cc86",
+            "quote": "Additional investors include Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez, and Driss Ibenmansour.",
+            "quote_hash": "757834b10915ab41e17b7f211546ea8e730cdde43dab8d9e4e792970d4677850"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-aa083f2390e538",
+      "name": "Yann Lechelle",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-02",
+      "latest_disclosed_at": "2026-12-02",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "pre_seed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-c97f32d0e6ac4d16",
+          "canonical_entity_id": "",
+          "name": "Raison"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-211b856606262e3e",
+          "funding_insight_id": "FI-650c6a9eeb3dbee0",
+          "event_ids": [
+            "EV-51feb833564e904f"
+          ],
+          "company_entity_id": "EN-c97f32d0e6ac4d16",
+          "company_canonical_entity_id": "",
+          "company_name": "Raison",
+          "round": "预种子轮",
+          "round_code": "pre_seed",
+          "round_original": "预种子轮",
+          "amount_original": "€2 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 2000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "200 万欧元"
+          },
+          "announced_at": "2026-12-02",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-c7de26f902461aae",
+              "source_url": "https://tech.eu/2026/12/02/raison-raises-eur2m-to-turn-ai-adoption-into-measurable-business-value/",
+              "source_title": "Raison 融资 €2M，将 AI 应用转化为可衡量的商业价值",
+              "source_content_hash": "f87a6c2635517d92c226f4ba890c711234e221e66d7a87dd7800a1786f900315",
+              "quote": "The round also attracted participation from business angels Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez and Driss Ibenmansour.",
+              "quote_hash": "08ab36cf39dc58596ff975823c9abba74cccc0c3dfcd5de0e8290f5f880d28a0"
+            },
+            {
+              "source_id": "FISRC-10dcc7f9e072c50a",
+              "source_url": "https://www.thesaasnews.com/news/raison-raises-2m-pre-seed",
+              "source_title": "Raison Raises €2M Pre-seed",
+              "source_content_hash": "22ab0bdda288cc86",
+              "quote": "Additional investors include Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez, and Driss Ibenmansour.",
+              "quote_hash": "757834b10915ab41e17b7f211546ea8e730cdde43dab8d9e4e792970d4677850"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-c7de26f902461aae",
+          "source_url": "https://tech.eu/2026/12/02/raison-raises-eur2m-to-turn-ai-adoption-into-measurable-business-value/",
+          "source_title": "Raison 融资 €2M，将 AI 应用转化为可衡量的商业价值",
+          "source_content_hash": "f87a6c2635517d92c226f4ba890c711234e221e66d7a87dd7800a1786f900315",
+          "quote": "The round also attracted participation from business angels Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez and Driss Ibenmansour.",
+          "quote_hash": "08ab36cf39dc58596ff975823c9abba74cccc0c3dfcd5de0e8290f5f880d28a0"
+        },
+        {
+          "source_id": "FISRC-10dcc7f9e072c50a",
+          "source_url": "https://www.thesaasnews.com/news/raison-raises-2m-pre-seed",
+          "source_title": "Raison Raises €2M Pre-seed",
+          "source_content_hash": "22ab0bdda288cc86",
+          "quote": "Additional investors include Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez, and Driss Ibenmansour.",
+          "quote_hash": "757834b10915ab41e17b7f211546ea8e730cdde43dab8d9e4e792970d4677850"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "Yann Lechelle 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-12-02；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Raison · 预种子轮 · 2026-12-02 · 本轮参投 · €2 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-c7de26f902461aae"
+          },
+          {
+            "description": "融资来源记录：Raison · 预种子轮 · 2026-12-02 · 本轮参投 · €2 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-10dcc7f9e072c50a"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-c7de26f902461aae",
+            "source_url": "https://tech.eu/2026/12/02/raison-raises-eur2m-to-turn-ai-adoption-into-measurable-business-value/",
+            "source_title": "Raison 融资 €2M，将 AI 应用转化为可衡量的商业价值",
+            "source_content_hash": "f87a6c2635517d92c226f4ba890c711234e221e66d7a87dd7800a1786f900315",
+            "quote": "The round also attracted participation from business angels Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez and Driss Ibenmansour.",
+            "quote_hash": "08ab36cf39dc58596ff975823c9abba74cccc0c3dfcd5de0e8290f5f880d28a0"
+          },
+          {
+            "source_id": "FISRC-10dcc7f9e072c50a",
+            "source_url": "https://www.thesaasnews.com/news/raison-raises-2m-pre-seed",
+            "source_title": "Raison Raises €2M Pre-seed",
+            "source_content_hash": "22ab0bdda288cc86",
+            "quote": "Additional investors include Alexandre Fretti, Francis Lelong, Yann Lechelle, Alexandre Défossez, and Driss Ibenmansour.",
+            "quote_hash": "757834b10915ab41e17b7f211546ea8e730cdde43dab8d9e4e792970d4677850"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
       "id": "INV-27950eefa7bd38",
       "name": "Acton Capital",
       "aliases": [],
@@ -285446,6 +286506,118 @@
             "source_content_hash": "4a0e3f36d7dc657de631aa9b9143a14f0dffeaa3a06cbed4ec506e6fb99a3f08",
             "quote": "with participation from Orano Venture Fund, managed by Supernova, and existing investors Join Capital and CDP Venture Capital’s Fondo Acceleratori",
             "quote_hash": "6171097cee9d097bfcaacea06788f74288f078b533f5c45cfc823bfc0cd98173"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-b06e19b4c5425f",
+      "name": "Exfinity Ventures",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-01",
+      "latest_disclosed_at": "2026-12-01",
+      "role_counts": {
+        "co_lead": 1
+      },
+      "round_codes": [
+        "series_a"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-23dc1de0b3554032",
+          "canonical_entity_id": "",
+          "name": "NeuralGarage"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-2eded66f880c177d",
+          "funding_insight_id": "FI-ece931895528d1c4",
+          "event_ids": [
+            "EV-ea1b992d241dbdbc"
+          ],
+          "company_entity_id": "EN-23dc1de0b3554032",
+          "company_canonical_entity_id": "",
+          "company_name": "NeuralGarage",
+          "round": "A轮",
+          "round_code": "series_a",
+          "round_original": "A轮",
+          "amount_original": "$3 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 3000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "300 万美元"
+          },
+          "announced_at": "2026-12-01",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮联合领投",
+          "role_code": "co_lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-28c630c6fcffc41b",
+              "source_url": "https://www.thesaasnews.com/news/neuralgarage-raises-3m-series-a",
+              "source_title": "NeuralGarage Raises $3M Series A",
+              "source_content_hash": "09e1356733936b21",
+              "quote": "The round was led by Navam Capital and co-led by existing investor Exfinity Ventures.",
+              "quote_hash": "60b0da4bbba42383d79f47b6cc1f153fb16b287d5d3462e45e5000daf3088577"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-28c630c6fcffc41b",
+          "source_url": "https://www.thesaasnews.com/news/neuralgarage-raises-3m-series-a",
+          "source_title": "NeuralGarage Raises $3M Series A",
+          "source_content_hash": "09e1356733936b21",
+          "quote": "The round was led by Navam Capital and co-led by existing investor Exfinity Ventures.",
+          "quote_hash": "60b0da4bbba42383d79f47b6cc1f153fb16b287d5d3462e45e5000daf3088577"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "Exfinity Ventures 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-01；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：NeuralGarage · A轮 · 2026-12-01 · 本轮联合领投 · $3 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-28c630c6fcffc41b"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-28c630c6fcffc41b",
+            "source_url": "https://www.thesaasnews.com/news/neuralgarage-raises-3m-series-a",
+            "source_title": "NeuralGarage Raises $3M Series A",
+            "source_content_hash": "09e1356733936b21",
+            "quote": "The round was led by Navam Capital and co-led by existing investor Exfinity Ventures.",
+            "quote_hash": "60b0da4bbba42383d79f47b6cc1f153fb16b287d5d3462e45e5000daf3088577"
           }
         ],
         "last_verified_at": "2026-10-06"
@@ -286289,6 +287461,118 @@
       }
     },
     {
+      "id": "INV-fe71801d319ab6",
+      "name": "Navam Capital",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-01",
+      "latest_disclosed_at": "2026-12-01",
+      "role_counts": {
+        "lead": 1
+      },
+      "round_codes": [
+        "series_a"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-23dc1de0b3554032",
+          "canonical_entity_id": "",
+          "name": "NeuralGarage"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-dea8e8ce287362e8",
+          "funding_insight_id": "FI-ece931895528d1c4",
+          "event_ids": [
+            "EV-ea1b992d241dbdbc"
+          ],
+          "company_entity_id": "EN-23dc1de0b3554032",
+          "company_canonical_entity_id": "",
+          "company_name": "NeuralGarage",
+          "round": "A轮",
+          "round_code": "series_a",
+          "round_original": "A轮",
+          "amount_original": "$3 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 3000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "300 万美元"
+          },
+          "announced_at": "2026-12-01",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮领投",
+          "role_code": "lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-bc3d0661dca5d038",
+              "source_url": "https://entrackr.com/snippets/navam-capital-leads-3-mn-series-a-round-in-neuralgarage-12855751",
+              "source_title": "Navam Capital 领投 NeuralGarage 300 万美元 A 轮融资",
+              "source_content_hash": "393a201ba789887eddd0a412e2ab2e6c9205e5333f2daed41f9103b5f3670cee",
+              "quote": "has raised $3 million in Series A funding round led by Navam Capital",
+              "quote_hash": "eb502bd82afff6d70487ca56326bd6136c18bb344a88b0febb8e406eeb90a183"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-bc3d0661dca5d038",
+          "source_url": "https://entrackr.com/snippets/navam-capital-leads-3-mn-series-a-round-in-neuralgarage-12855751",
+          "source_title": "Navam Capital 领投 NeuralGarage 300 万美元 A 轮融资",
+          "source_content_hash": "393a201ba789887eddd0a412e2ab2e6c9205e5333f2daed41f9103b5f3670cee",
+          "quote": "has raised $3 million in Series A funding round led by Navam Capital",
+          "quote_hash": "eb502bd82afff6d70487ca56326bd6136c18bb344a88b0febb8e406eeb90a183"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "Navam Capital 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-01；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：NeuralGarage · A轮 · 2026-12-01 · 本轮领投 · $3 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-bc3d0661dca5d038"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-bc3d0661dca5d038",
+            "source_url": "https://entrackr.com/snippets/navam-capital-leads-3-mn-series-a-round-in-neuralgarage-12855751",
+            "source_title": "Navam Capital 领投 NeuralGarage 300 万美元 A 轮融资",
+            "source_content_hash": "393a201ba789887eddd0a412e2ab2e6c9205e5333f2daed41f9103b5f3670cee",
+            "quote": "has raised $3 million in Series A funding round led by Navam Capital",
+            "quote_hash": "eb502bd82afff6d70487ca56326bd6136c18bb344a88b0febb8e406eeb90a183"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
       "id": "INV-c65fb2b19c141b",
       "name": "Orano Venture Fund",
       "aliases": [],
@@ -286955,6 +288239,230 @@
             "source_content_hash": "e0048ab85af12bb7e5e5ea10d420eb39ca76572c52c15db897c79a64d1165701",
             "quote": "with participation from CDP Venture Capital through CrossConnect, its infratech accelerator programme",
             "quote_hash": "502d904a93ee11d6362ab991f58fa635edbe8a66389a31bb6f9d56bf600e5d34"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-de9ba8e533eedd",
+      "name": "Force Ventures",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-11-30",
+      "latest_disclosed_at": "2026-11-30",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "series_b"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-44705205d8621d45",
+          "canonical_entity_id": "",
+          "name": "Ripik.ai"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-cf991c20b4dd636f",
+          "funding_insight_id": "FI-cc9b0cf39eeb8ddb",
+          "event_ids": [
+            "EV-21a2262e03b4de2d"
+          ],
+          "company_entity_id": "EN-44705205d8621d45",
+          "company_canonical_entity_id": "",
+          "company_name": "Ripik.ai",
+          "round": "B轮",
+          "round_code": "series_b",
+          "round_original": "B轮",
+          "amount_original": "$14 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 14000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "1400 万美元"
+          },
+          "announced_at": "2026-11-30",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-2767bce721488b97",
+              "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+              "source_title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
+              "source_content_hash": "2bdb5c9b22528dbb09df32b3d8d3d7d7e002bd3c9dd8cdd44b62889d48150042",
+              "quote": "Industrial AI startup Ripik.ai has raised $14 million in its Series B funding round led by Gaja Capital, with participation from existing investors Accel and Force Ventures.",
+              "quote_hash": "322ced51f103dccf5741da242c0ee698acd42c4e4ff960ead5669d7fe8c21708"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-2767bce721488b97",
+          "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+          "source_title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
+          "source_content_hash": "2bdb5c9b22528dbb09df32b3d8d3d7d7e002bd3c9dd8cdd44b62889d48150042",
+          "quote": "Industrial AI startup Ripik.ai has raised $14 million in its Series B funding round led by Gaja Capital, with participation from existing investors Accel and Force Ventures.",
+          "quote_hash": "322ced51f103dccf5741da242c0ee698acd42c4e4ff960ead5669d7fe8c21708"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "Force Ventures 当前按“投资组织”收录。最新融资披露记录日期为 2026-11-30；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Ripik.ai · B轮 · 2026-11-30 · 本轮参投 · $14 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-2767bce721488b97"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-2767bce721488b97",
+            "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+            "source_title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
+            "source_content_hash": "2bdb5c9b22528dbb09df32b3d8d3d7d7e002bd3c9dd8cdd44b62889d48150042",
+            "quote": "Industrial AI startup Ripik.ai has raised $14 million in its Series B funding round led by Gaja Capital, with participation from existing investors Accel and Force Ventures.",
+            "quote_hash": "322ced51f103dccf5741da242c0ee698acd42c4e4ff960ead5669d7fe8c21708"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-8caba968560e89",
+      "name": "Gaja Capital",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-11-30",
+      "latest_disclosed_at": "2026-11-30",
+      "role_counts": {
+        "lead": 1
+      },
+      "round_codes": [
+        "series_b"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-44705205d8621d45",
+          "canonical_entity_id": "",
+          "name": "Ripik.ai"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-9b06028be68873e7",
+          "funding_insight_id": "FI-cc9b0cf39eeb8ddb",
+          "event_ids": [
+            "EV-21a2262e03b4de2d"
+          ],
+          "company_entity_id": "EN-44705205d8621d45",
+          "company_canonical_entity_id": "",
+          "company_name": "Ripik.ai",
+          "round": "B轮",
+          "round_code": "series_b",
+          "round_original": "B轮",
+          "amount_original": "$14 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 14000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "1400 万美元"
+          },
+          "announced_at": "2026-11-30",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮领投",
+          "role_code": "lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-2767bce721488b97",
+              "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+              "source_title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
+              "source_content_hash": "2bdb5c9b22528dbb09df32b3d8d3d7d7e002bd3c9dd8cdd44b62889d48150042",
+              "quote": "Industrial AI startup Ripik.ai has raised $14 million in its Series B funding round led by Gaja Capital, with participation from existing investors Accel and Force Ventures.",
+              "quote_hash": "322ced51f103dccf5741da242c0ee698acd42c4e4ff960ead5669d7fe8c21708"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-2767bce721488b97",
+          "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+          "source_title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
+          "source_content_hash": "2bdb5c9b22528dbb09df32b3d8d3d7d7e002bd3c9dd8cdd44b62889d48150042",
+          "quote": "Industrial AI startup Ripik.ai has raised $14 million in its Series B funding round led by Gaja Capital, with participation from existing investors Accel and Force Ventures.",
+          "quote_hash": "322ced51f103dccf5741da242c0ee698acd42c4e4ff960ead5669d7fe8c21708"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "Gaja Capital 当前按“投资组织”收录。最新融资披露记录日期为 2026-11-30；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Ripik.ai · B轮 · 2026-11-30 · 本轮领投 · $14 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-2767bce721488b97"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-2767bce721488b97",
+            "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+            "source_title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
+            "source_content_hash": "2bdb5c9b22528dbb09df32b3d8d3d7d7e002bd3c9dd8cdd44b62889d48150042",
+            "quote": "Industrial AI startup Ripik.ai has raised $14 million in its Series B funding round led by Gaja Capital, with participation from existing investors Accel and Force Ventures.",
+            "quote_hash": "322ced51f103dccf5741da242c0ee698acd42c4e4ff960ead5669d7fe8c21708"
           }
         ],
         "last_verified_at": "2026-10-06"
@@ -465827,173 +467335,6 @@
       }
     },
     {
-      "id": "INV-a89b4de125cc49",
-      "name": "India Quotient",
-      "aliases": [],
-      "canonical_entity_id": null,
-      "investor_kind": "unverified_investor",
-      "investor_kind_label": "投资方（类型待核验）",
-      "classification_confidence": "unverified",
-      "collection_status": "evidence_backed",
-      "current_round_count": 1,
-      "historical_or_ambiguous_count": 0,
-      "portfolio_company_count": 1,
-      "market_regions": [
-        "GLOBAL"
-      ],
-      "china_market_activity_count": 0,
-      "china_market_company_count": 0,
-      "first_disclosed_at": "2026-07-16",
-      "latest_disclosed_at": "2026-07-16",
-      "role_counts": {
-        "participant": 1
-      },
-      "round_codes": [
-        "series_a"
-      ],
-      "portfolio_companies": [
-        {
-          "entity_id": "EN-366289432b214eda",
-          "canonical_entity_id": "",
-          "name": "Reo.Dev"
-        }
-      ],
-      "activities": [
-        {
-          "activity_id": "IA-e3cf5ff51346f779",
-          "funding_insight_id": "FI-e034f1d14161b5f5",
-          "event_ids": [
-            "EV-8b7cbb66a33a945d"
-          ],
-          "company_entity_id": "EN-366289432b214eda",
-          "company_canonical_entity_id": "",
-          "company_name": "Reo.Dev",
-          "round": "A轮",
-          "round_code": "series_a",
-          "round_original": "A 轮",
-          "amount_original": "1130 万美元",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 11300000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "1130 万美元"
-          },
-          "announced_at": "2026-07-16",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "既有投资方（种子轮参投），本轮参投",
-          "role_code": "participant",
-          "evidence": [
-            {
-              "source_id": "FISRC-811e30c84ed4cc4b",
-              "source_url": "https://completeaitraining.com/news/reodev-raises-113-million-in-funding-led-by-elevation/",
-              "source_title": "Reo.Dev raises $11.3 million in funding led by Elevation Capital",
-              "source_content_hash": "1c84c5d589a480c4",
-              "quote": "a $1.2 million pre-seed round led by India Quotient",
-              "quote_hash": "9b7ec9d14471f6734b03410506181b369c81f81d522b609e4e956325f99349e1"
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "source_id": "FISRC-811e30c84ed4cc4b",
-          "source_url": "https://completeaitraining.com/news/reodev-raises-113-million-in-funding-led-by-elevation/",
-          "source_title": "Reo.Dev raises $11.3 million in funding led by Elevation Capital",
-          "source_content_hash": "1c84c5d589a480c4",
-          "quote": "a $1.2 million pre-seed round led by India Quotient",
-          "quote_hash": "9b7ec9d14471f6734b03410506181b369c81f81d522b609e4e956325f99349e1"
-        }
-      ],
-      "public_profile": {
-        "summary": "India Quotient 是印度早期风险投资机构，官网称其自纸面阶段开始投资，并覆盖印度及全球 SaaS、B2B 市场、金融科技、消费等方向。",
-        "facts": [
-          {
-            "field": "investment_stage",
-            "label": "机构官网",
-            "value": "可在项目处于纸面构想阶段开始投资。",
-            "source_id": "PROFILE-INV-a89b4de125cc49-2"
-          },
-          {
-            "field": "investment_focus",
-            "label": "机构官网",
-            "value": "印度及全球 SaaS、B2B市场、社交媒体、金融科技、品牌与消费。",
-            "source_id": "PROFILE-INV-a89b4de125cc49-3"
-          },
-          {
-            "field": "portfolio_activity",
-            "label": "机构官网",
-            "value": "官网举例称曾投资 ShareChat、Sugar、Lendingkart、Vyapar、Dhiwise 与 Frnd。",
-            "source_id": "PROFILE-INV-a89b4de125cc49-1"
-          }
-        ],
-        "milestones": [],
-        "track_record": [
-          {
-            "description": "融资来源记录：Reo.Dev · A轮 · 2026-07-16 · 既有投资方（种子轮参投），本轮参投 · 1130 万美元。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-811e30c84ed4cc4b"
-          }
-        ],
-        "profile_type": "organization",
-        "identity_status": "verified",
-        "coverage_status": "researched",
-        "coverage_note": "投资阶段、赛道和案例范围采用机构官网自述；未推断基金规模或单笔投资金额。",
-        "current_roles": [],
-        "career": [],
-        "education": [],
-        "experience_summary": "",
-        "contacts": [
-          {
-            "kind": "website",
-            "label": "机构官网",
-            "value": "India Quotient",
-            "url": "https://www.indiaquotient.in/?source_capture=2026-10-03&cycle=17",
-            "source_id": "PROFILE-INV-a89b4de125cc49-1"
-          }
-        ],
-        "sources": [
-          {
-            "source_id": "PROFILE-INV-a89b4de125cc49-1",
-            "source_url": "https://www.indiaquotient.in/?source_capture=2026-10-03&cycle=17",
-            "source_title": "IndiaQuotient - Investment Firm | Funding Indian Startups",
-            "source_content_hash": "73adf2088d4b746a15b8f7b7f0f08e9282f60d03855462724a7828e2e4d8594d",
-            "quote": "We invested in Sharechat when it was just a thought on paper",
-            "quote_hash": "06266b16c6a20c2bf2194b1a75f1bb25619419a192f055f44b96bed11d83c5ee"
-          },
-          {
-            "source_id": "PROFILE-INV-a89b4de125cc49-2",
-            "source_url": "https://www.indiaquotient.in/?source_capture=2026-10-03&cycle=17",
-            "source_title": "IndiaQuotient - Investment Firm | Funding Indian Startups",
-            "source_content_hash": "73adf2088d4b746a15b8f7b7f0f08e9282f60d03855462724a7828e2e4d8594d",
-            "quote": "We invest at paper stage with as much conviction as we have when you have a handful of customers.",
-            "quote_hash": "9b3fee161574d0b3710e040877f15c4c29141436c8a77959bb5112564e91b1b5"
-          },
-          {
-            "source_id": "PROFILE-INV-a89b4de125cc49-3",
-            "source_url": "https://www.indiaquotient.in/?source_capture=2026-10-03&cycle=17",
-            "source_title": "IndiaQuotient - Investment Firm | Funding Indian Startups",
-            "source_content_hash": "73adf2088d4b746a15b8f7b7f0f08e9282f60d03855462724a7828e2e4d8594d",
-            "quote": "India and Global SaaS B2B Marketplaces Social / Media Fintech Brands Consumer",
-            "quote_hash": "f817541d55fb7da6c5660e00004e7aabf86d63e47c448a50577de0b7776a2ea2"
-          },
-          {
-            "source_id": "FISRC-811e30c84ed4cc4b",
-            "source_url": "https://completeaitraining.com/news/reodev-raises-113-million-in-funding-led-by-elevation/",
-            "source_title": "Reo.Dev raises $11.3 million in funding led by Elevation Capital",
-            "source_content_hash": "1c84c5d589a480c4",
-            "quote": "a $1.2 million pre-seed round led by India Quotient",
-            "quote_hash": "9b7ec9d14471f6734b03410506181b369c81f81d522b609e4e956325f99349e1"
-          }
-        ],
-        "last_verified_at": "2026-10-03"
-      }
-    },
-    {
       "id": "INV-34217cd6c58362",
       "name": "Krungsri Finnovate",
       "aliases": [],
@@ -608266,7 +609607,7 @@
       "classification_confidence": "evidence_bounded",
       "collection_status": "evidence_backed",
       "current_round_count": 1,
-      "historical_or_ambiguous_count": 1,
+      "historical_or_ambiguous_count": 2,
       "portfolio_company_count": 1,
       "market_regions": [
         "GLOBAL"
@@ -608276,7 +609617,7 @@
       "first_disclosed_at": "2025-07-30",
       "latest_disclosed_at": "2025-07-30",
       "role_counts": {
-        "historical_or_ambiguous": 1,
+        "historical_or_ambiguous": 2,
         "lead": 1
       },
       "round_codes": [
@@ -608361,6 +609702,38 @@
               "quote_hash": "70c72bf7f784800b19bb4d3f76d69f788b2e74c725cb710f5fb2488b41585256"
             }
           ]
+        },
+        {
+          "activity_id": "IA-bd961612dc2947ac",
+          "funding_insight_id": "FI-cc9b0cf39eeb8ddb",
+          "event_ids": [
+            "EV-21a2262e03b4de2d"
+          ],
+          "company_entity_id": "EN-44705205d8621d45",
+          "company_canonical_entity_id": "",
+          "company_name": "Ripik.ai",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "pre-Series A 轮投资方",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-2767bce721488b97",
+              "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+              "source_title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
+              "source_content_hash": "2bdb5c9b22528dbb09df32b3d8d3d7d7e002bd3c9dd8cdd44b62889d48150042",
+              "quote": "The round also saw participation from Titan Capital, Force Ventures and several angel investors.",
+              "quote_hash": "fd8cd391d3b8fbaaefcedd675ce40e8176b6a52b019015555f254a5452fca303"
+            }
+          ]
         }
       ],
       "evidence": [
@@ -608379,6 +609752,14 @@
           "source_content_hash": "7821aafe08e9c8d7",
           "quote": "Before this round, the company had pulled in roughly $600,000 from Titan Capital and angel investors at the seed stage.",
           "quote_hash": "70c72bf7f784800b19bb4d3f76d69f788b2e74c725cb710f5fb2488b41585256"
+        },
+        {
+          "source_id": "FISRC-2767bce721488b97",
+          "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+          "source_title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
+          "source_content_hash": "2bdb5c9b22528dbb09df32b3d8d3d7d7e002bd3c9dd8cdd44b62889d48150042",
+          "quote": "The round also saw participation from Titan Capital, Force Ventures and several angel investors.",
+          "quote_hash": "fd8cd391d3b8fbaaefcedd675ce40e8176b6a52b019015555f254a5452fca303"
         }
       ],
       "public_profile": {
@@ -608451,6 +609832,10 @@
           {
             "description": "融资来源记录：ContraVault AI · 种子轮 · 种子轮领投。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-78278ca61a2d245e"
+          },
+          {
+            "description": "融资来源记录：Ripik.ai · 历史轮次未披露 · pre-Series A 轮投资方。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-2767bce721488b97"
           }
         ],
         "contacts": [
@@ -608617,6 +610002,14 @@
             "source_content_hash": "7821aafe08e9c8d7",
             "quote": "Before this round, the company had pulled in roughly $600,000 from Titan Capital and angel investors at the seed stage.",
             "quote_hash": "70c72bf7f784800b19bb4d3f76d69f788b2e74c725cb710f5fb2488b41585256"
+          },
+          {
+            "source_id": "FISRC-2767bce721488b97",
+            "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+            "source_title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
+            "source_content_hash": "2bdb5c9b22528dbb09df32b3d8d3d7d7e002bd3c9dd8cdd44b62889d48150042",
+            "quote": "The round also saw participation from Titan Capital, Force Ventures and several angel investors.",
+            "quote_hash": "fd8cd391d3b8fbaaefcedd675ce40e8176b6a52b019015555f254a5452fca303"
           }
         ],
         "last_verified_at": "2026-09-26"
@@ -711896,6 +713289,102 @@
       }
     },
     {
+      "id": "INV-af24a5c0bca89f",
+      "name": "Raay Family Office",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 0,
+      "historical_or_ambiguous_count": 1,
+      "portfolio_company_count": 0,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "",
+      "latest_disclosed_at": "",
+      "role_counts": {
+        "historical_or_ambiguous": 1
+      },
+      "round_codes": [],
+      "portfolio_companies": [],
+      "activities": [
+        {
+          "activity_id": "IA-cfde1349c47534ad",
+          "funding_insight_id": "FI-ece931895528d1c4",
+          "event_ids": [
+            "EV-ea1b992d241dbdbc"
+          ],
+          "company_entity_id": "EN-23dc1de0b3554032",
+          "company_canonical_entity_id": "",
+          "company_name": "NeuralGarage",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "pre-Series A轮投资方",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-bc3d0661dca5d038",
+              "source_url": "https://entrackr.com/snippets/navam-capital-leads-3-mn-series-a-round-in-neuralgarage-12855751",
+              "source_title": "Navam Capital 领投 NeuralGarage 300 万美元 A 轮融资",
+              "source_content_hash": "393a201ba789887eddd0a412e2ab2e6c9205e5333f2daed41f9103b5f3670cee",
+              "quote": "Prior to this, the startup had raised $1.4 million in pre-Series A round from Exfinity Ventures and Raay Family Office in Oct. 2024.",
+              "quote_hash": "5a9ed8f2aed8586b89f9269e62f55fd6e4a73fa5f0cf3ffeb88cec9975b02548"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-bc3d0661dca5d038",
+          "source_url": "https://entrackr.com/snippets/navam-capital-leads-3-mn-series-a-round-in-neuralgarage-12855751",
+          "source_title": "Navam Capital 领投 NeuralGarage 300 万美元 A 轮融资",
+          "source_content_hash": "393a201ba789887eddd0a412e2ab2e6c9205e5333f2daed41f9103b5f3670cee",
+          "quote": "Prior to this, the startup had raised $1.4 million in pre-Series A round from Exfinity Ventures and Raay Family Office in Oct. 2024.",
+          "quote_hash": "5a9ed8f2aed8586b89f9269e62f55fd6e4a73fa5f0cf3ffeb88cec9975b02548"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "Raay Family Office 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 来源未披露日期；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：NeuralGarage · 历史轮次未披露 · pre-Series A轮投资方。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-bc3d0661dca5d038"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-bc3d0661dca5d038",
+            "source_url": "https://entrackr.com/snippets/navam-capital-leads-3-mn-series-a-round-in-neuralgarage-12855751",
+            "source_title": "Navam Capital 领投 NeuralGarage 300 万美元 A 轮融资",
+            "source_content_hash": "393a201ba789887eddd0a412e2ab2e6c9205e5333f2daed41f9103b5f3670cee",
+            "quote": "Prior to this, the startup had raised $1.4 million in pre-Series A round from Exfinity Ventures and Raay Family Office in Oct. 2024.",
+            "quote_hash": "5a9ed8f2aed8586b89f9269e62f55fd6e4a73fa5f0cf3ffeb88cec9975b02548"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
       "id": "INV-9877075bc7fe69",
       "name": "Raj Gore",
       "aliases": [],
@@ -721277,6 +722766,102 @@
             "source_content_hash": "fa6f1ad6591a64784c906e2caa2da3708821007e7e3d641e5564320c7f182635",
             "quote": "The Dehradun-based startup had previously raised INR 15 crore in a pre-Series A funding round in August 2024. The funding round was led by Venture Catalysts, with participation from Finvolve through the IA Growth Opportunities Fund I and Brew Opportunities Fund, Universal Group, RP Singhvi Group, and others in August 2024.",
             "quote_hash": "88d28b5c29c799fabb2623bc6638b001f5c00a32dcaeaca1a2ea68c2e8992462"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-620a4b60a4bc3d",
+      "name": "Venture Highway",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 0,
+      "historical_or_ambiguous_count": 1,
+      "portfolio_company_count": 0,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "",
+      "latest_disclosed_at": "",
+      "role_counts": {
+        "historical_or_ambiguous": 1
+      },
+      "round_codes": [],
+      "portfolio_companies": [],
+      "activities": [
+        {
+          "activity_id": "IA-32ee96dbd6d36e3f",
+          "funding_insight_id": "FI-cc9b0cf39eeb8ddb",
+          "event_ids": [
+            "EV-21a2262e03b4de2d"
+          ],
+          "company_entity_id": "EN-44705205d8621d45",
+          "company_canonical_entity_id": "",
+          "company_name": "Ripik.ai",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "pre-Series A 轮投资方",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-2767bce721488b97",
+              "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+              "source_title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
+              "source_content_hash": "2bdb5c9b22528dbb09df32b3d8d3d7d7e002bd3c9dd8cdd44b62889d48150042",
+              "quote": "Ripik.ai had earlier raised a pre-Series A round in September 2022, backed by Accel and Venture Highway.",
+              "quote_hash": "bb307231a4953bc09e5a1e26a8ca565038c06410af88b286e9691bbf374eb509"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-2767bce721488b97",
+          "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+          "source_title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
+          "source_content_hash": "2bdb5c9b22528dbb09df32b3d8d3d7d7e002bd3c9dd8cdd44b62889d48150042",
+          "quote": "Ripik.ai had earlier raised a pre-Series A round in September 2022, backed by Accel and Venture Highway.",
+          "quote_hash": "bb307231a4953bc09e5a1e26a8ca565038c06410af88b286e9691bbf374eb509"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "Venture Highway 当前按“投资组织”收录。最新融资披露记录日期为 来源未披露日期；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Ripik.ai · 历史轮次未披露 · pre-Series A 轮投资方。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-2767bce721488b97"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-2767bce721488b97",
+            "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
+            "source_title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
+            "source_content_hash": "2bdb5c9b22528dbb09df32b3d8d3d7d7e002bd3c9dd8cdd44b62889d48150042",
+            "quote": "Ripik.ai had earlier raised a pre-Series A round in September 2022, backed by Accel and Venture Highway.",
+            "quote_hash": "bb307231a4953bc09e5a1e26a8ca565038c06410af88b286e9691bbf374eb509"
           }
         ],
         "last_verified_at": "2026-10-06"
