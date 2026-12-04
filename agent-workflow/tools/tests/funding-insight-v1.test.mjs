@@ -3881,3 +3881,25 @@ test("first-person funding requires a linked subject and explicit same-document 
  assert.equal(subjectCompanyForEvent(event,[we,every],{},[{...claim,subject:"We"}],[quote+"\n"+identity]),null);
  assert.equal(subjectCompanyForEvent(event,[we,every],{},[claim],[quote+"\nThat is what Rival is: a technology company."]),null);
 });
+
+
+test("funding normalization retains explicit Australian-dollar proceeds", () => {
+  for (const amount of ["A$183m", "AU$183 million", "AUD 183 million", "183 million Australian dollars", "1.83亿澳元", "1.83亿澳大利亚元"]) {
+    const parsed = normalizeFundingAmount(amount);
+    assert.equal(parsed.currency, "AUD", amount);
+    assert.equal(parsed.value, 183000000, amount);
+    assert.equal(parsed.status, "exact", amount);
+    assert.equal(parsed.display_zh, "1.83 亿澳元", amount);
+  }
+  assert.equal(normalizeFundingAmount("$183m").currency, "USD");
+  assert.equal(normalizeFundingAmount("18300万元").currency, "CNY");
+  assert.equal(normalizeFundingAmount("over A$183m").status, "lower_bound");
+});
+
+test("current AUD funding survives a lossy dollar metric and secondary USD equivalent", () => {
+  const event = {event_id:"EV-AUD",event_type:"funding",object:"A$183m",metrics:["$183m"],claim_refs:["CL-AUD"]};
+  const claims = [{claim_id:"CL-AUD",claim_type:"funding",verification_status:"accepted",subject:"Re-Leased",object:"A$183m",source_quote:"Re-Leased has raised A$183m (US$121 million) to grow its AI offering."}];
+  const parsed = normalizeFundingAmount(canonicalFundingEventAmount(event,claims));
+  assert.equal(parsed.currency,"AUD");
+  assert.equal(parsed.value,183000000);
+});
