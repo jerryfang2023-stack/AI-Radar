@@ -137,6 +137,7 @@ const FUNDING_CURRENCY_LABELS = {
   EUR: "欧元",
   GBP: "英镑",
   JPY: "日元",
+  AUD: "澳元",
   INR: "印度卢比",
 };
 
@@ -153,6 +154,7 @@ function amountMultiplier(unit = "") {
 }
 
 function currencyFrom(symbol = "", suffix = "") {
+  if (/^(?:A|AU)\$$/iu.test(symbol) || /\bAUD\b|Australian\s+dollars?|澳(?:大利亚)?元/iu.test(suffix)) return "AUD";
   if (symbol === "$" || /美元|美金|usd/iu.test(suffix)) return "USD";
   if (symbol === "€" || /欧元|eur/iu.test(suffix)) return "EUR";
   if (symbol === "£" || /英镑|gbp/iu.test(suffix)) return "GBP";
@@ -255,9 +257,9 @@ export function normalizeFundingAmount(value = "") {
     return { currency: "USD", value: fuzzyUsd[1] ? null : scale, min_value: fuzzyUsd[1] ? 2 * scale : scale,
       max_value: fuzzyUsd[1] ? 9 * scale : scale, unit: "base", status: fuzzyUsd[1] ? "range" : "exact", display_zh: original };
   }
-  const symbolMatch = compact.match(/([$€£¥￥])\s*(\d+(?:\.\d+)?)\s*(万亿|千万|亿|万|trillion|billion|million|thousand|[TBMK])?/iu);
-  const prefixMatch = compact.match(/\b(USD|CNY|RMB|EUR|GBP|JPY)\s*(\d+(?:\.\d+)?)\s*(万亿|千万|亿|万|trillion|billion|million|thousand|[TBMK])?/iu);
-  const suffixMatch = compact.match(/(\d+(?:\.\d+)?)\s*(万亿|千万|亿|万|trillion|billion|million|thousand|[TBMK])?\s*(美元|美金|人民币|元人民币|欧元|英镑|日元|元|USD|CNY|RMB|EUR|GBP|JPY)/iu);
+  const symbolMatch = compact.match(/((?<![A-Za-z])(?:AU\$|A\$)|[$€£¥￥])\s*(\d+(?:\.\d+)?)\s*(万亿|千万|亿|万|trillion|billion|million|thousand|[TBMK])?/iu);
+  const prefixMatch = compact.match(/\b(AUD|USD|CNY|RMB|EUR|GBP|JPY)\s*(\d+(?:\.\d+)?)\s*(万亿|千万|亿|万|trillion|billion|million|thousand|[TBMK])?/iu);
+  const suffixMatch = compact.match(/(\d+(?:\.\d+)?)\s*(万亿|千万|亿|万|trillion|billion|million|thousand|[TBMK])?\s*(Australian\s+dollars?|澳(?:大利亚)?元|美元|美金|人民币|元人民币|欧元|英镑|日元|元|AUD|USD|CNY|RMB|EUR|GBP|JPY)/iu);
   const match = symbolMatch || suffixMatch || prefixMatch;
   if (!match) return empty;
 
@@ -286,9 +288,9 @@ export function normalizeFundingAmount(value = "") {
 
 function fundingAmountMentions(value = "") {
   const text = clean(value).normalize("NFKC");
-  const pattern = /(?:(?<![\d.一二三四五六七八九十百千万数])(?:数)?(?:千万|亿)美元|(?<![\d.一二三四五六七八九十百千万数])(?:数)?(?:千万元|亿元|千万|亿)(?:级别|级)?(?:人民币)?|(?:超过|超|逾|至少|接近|将近|近|约)(?:千万元|亿元|千万|亿)(?:美元|美金|欧元|英镑|日元|人民币|元)?|[$€£¥￥]\s*\d[\d,]*(?:\.\d+)?\s*(?:万亿|千万|亿|万|trillion|billion|million|thousand|[TBMK])?|\d[\d,]*(?:\.\d+)?\s*(?:万亿|千万|亿|万|trillion|billion|million|thousand|[TBMK])?\s*(?:美元|美金|人民币|元人民币|欧元|英镑|日元|元|USD|CNY|RMB|EUR|GBP|JPY))/giu;
+  const pattern = /(?:(?<![\d.一二三四五六七八九十百千万数])(?:数)?(?:千万|亿)美元|(?<![\d.一二三四五六七八九十百千万数])(?:数)?(?:千万元|亿元|千万|亿)(?:级别|级)?(?:人民币)?|(?:超过|超|逾|至少|接近|将近|近|约)(?:千万元|亿元|千万|亿)(?:美元|美金|欧元|英镑|日元|人民币|元)?|(?:(?<![A-Za-z])(?:AU\$|A\$)|[$€£¥￥])\s*\d[\d,]*(?:\.\d+)?\s*(?:万亿|千万|亿|万|trillion|billion|million|thousand|[TBMK])?|\d[\d,]*(?:\.\d+)?\s*(?:万亿|千万|亿|万|trillion|billion|million|thousand|[TBMK])?\s*(?:Australian\s+dollars?|澳(?:大利亚)?元|美元|美金|人民币|元人民币|欧元|英镑|日元|元|AUD|USD|CNY|RMB|EUR|GBP|JPY))/giu;
   const rupees = /(?:₹|\bINR\s*|\bRs\.?\s+)\d[\d,]*(?:\.\d+)?\s*(?:crores?|cr\b|lakhs?|lacs?|million|billion|thousand|[MBK]\b)?/giu;
-  const explicitCurrency = /\b(?:USD|EUR|GBP|CNY|RMB|JPY)\s*\d[\d,]*(?:\.\d+)?\s*(?:billion|million|thousand|[BMK])?|数(?:十|百)万(?:美元|美金)/giu;
+  const explicitCurrency = /\b(?:AUD|USD|EUR|GBP|CNY|RMB|JPY)\s*\d[\d,]*(?:\.\d+)?\s*(?:billion|million|thousand|[BMK])?|数(?:十|百)万(?:美元|美金)/giu;
   const ranges = [...text.matchAll(/(?<![\d.])\d[\d,]*(?:\.\d+)?\s*(?:万亿|千万|亿|万)?\s*元?\s*(?:至|到|[-–—~～])\s*\d[\d,]*(?:\.\d+)?\s*(?:万亿|千万|亿|万)\s*元(?:人民币)?/gu)];
   const singles = [...text.matchAll(pattern), ...text.matchAll(rupees), ...text.matchAll(explicitCurrency)].filter(match=>!ranges.some(range=>match.index>=range.index && match.index<range.index+range[0].length));
   return [...ranges, ...singles].sort((a,b)=>a.index-b.index).map((match) => {
@@ -438,11 +440,11 @@ export function canonicalFundingEventAmount(event = {}, claims = []) {
   if (semantics.roundAmount) return semantics.roundAmount;
   if (!metrics.length) return "";
   const primary = metrics[0];
-  const truncated = primary.normalize("NFKC").match(/^([$€£¥￥])\s*(\d{1,3})$/u);
+  const truncated = primary.normalize("NFKC").match(/^((?<![A-Za-z])(?:AU\$|A\$)|[$€£¥￥])\s*(\d{1,3})$/u);
   if (!truncated) return primary;
   const expanded = metrics.slice(1).find((candidate) => {
     const normalized = candidate.normalize("NFKC");
-    const match = normalized.match(/^([$€£¥￥])\s*(\d{1,3})(?:,\d{3})+\s*$/u);
+    const match = normalized.match(/^((?<![A-Za-z])(?:AU\$|A\$)|[$€£¥￥])\s*(\d{1,3})(?:,\d{3})+\s*$/u);
     return match && match[1] === truncated[1] && match[2] === truncated[2];
   });
   return expanded || primary;
