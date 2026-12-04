@@ -1,6 +1,6 @@
 {
   "schema_version": "MODEL-ASSIST-V1.0",
-  "generated_at": "2026-12-04T08:09:00.529Z",
+  "generated_at": "2026-12-04T15:51:01.630Z",
   "data_date": "2026-12-04",
   "prompt_version": "model-assist-2026-07-18.2",
   "source_count": 92,
@@ -2632,6 +2632,67 @@
       "generated_at": "2026-12-04T00:50:11.348Z"
     },
     {
+      "candidate_id": "MAC-82e4b1568695eafc",
+      "task_type": "qa_repair",
+      "asset_id": "QA-responsible-current-round-GovAI",
+      "raw_id": "RAW-9e90877d08468aa7",
+      "source_ref": "SA-d84bdc4dd63044f5",
+      "source_hash": "af89f588c9515a84",
+      "provider": "manual_review",
+      "model": "Codex",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "action": "extract_claim",
+        "quote": "The raise includes a US$10 million Series A led by Inovia, with participation from Spider, FCVC, Garage and nearly all of the company's earlier investors.",
+        "reason": "Primary issuer explicitly separates current Series A proceeds from total funding. Retain cumulative total separately; do not assign it to the current round.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "GovAI",
+            "object": "US$10 million Series A led by Inovia",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 483,
+          "end": 637,
+          "quote": "The raise includes a US$10 million Series A led by Inovia, with participation from Spider, FCVC, Garage and nearly all of the company's earlier investors."
+        }
+      ],
+      "review": {
+        "decision": "accept",
+        "reviewer": "Codex responsible original-source review",
+        "reviewed_at": "2026-12-04T15:49:20.718Z",
+        "note": "Primary issuer explicitly separates current Series A proceeds from total funding. Retain cumulative total separately; do not assign it to the current round."
+      },
+      "generated_at": "2026-12-04T15:49:20.718Z",
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ]
+    },
+    {
       "candidate_id": "MAC-82e57a1e4366dfc9",
       "task_type": "entity_resolution",
       "asset_id": "EN-b9776d7ddf459c9a",
@@ -3670,6 +3731,54 @@
         }
       ],
       "generated_at": "2026-12-04T00:49:41.315Z"
+    },
+    {
+      "candidate_id": "MAC-b0bc97d6cc015a95",
+      "task_type": "entity_resolution",
+      "asset_id": "EN-61d8788bec8d013f",
+      "raw_id": "RAW-0672c4ba9b42c57e",
+      "source_ref": "SA-3cfa220f4f9afa61",
+      "source_hash": "9240d65dcc2cf28d",
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "requires_review",
+      "proposal": {
+        "decision": "unknown",
+        "canonical_name": "Assuric",
+        "rationale": "No VERIFIED_ALTERNATIVE was supplied, so identity cannot be confirmed against a verified list; the source does consistently name Assuric as the company in question.",
+        "candidate_name": "Assuric"
+      },
+      "evidence": [
+        {
+          "start": 301,
+          "end": 519,
+          "quote": "Assuric, a London-based agentic compliance platform for HealthTech and healthcare, today announced a €2.39 million (£2 million) Seed round to help healthcare adopt AI at speed, without compromising safety and security."
+        }
+      ],
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ],
+      "generated_at": "2026-12-04T15:51:01.619Z"
     },
     {
       "candidate_id": "MAC-b25275ca174c4d00",
@@ -4816,6 +4925,67 @@
         }
       ],
       "generated_at": "2026-12-04T00:50:03.880Z"
+    },
+    {
+      "candidate_id": "MAC-da58a3248b09eae3",
+      "task_type": "qa_repair",
+      "asset_id": "QA-responsible-current-round-Assuric",
+      "raw_id": "RAW-0672c4ba9b42c57e",
+      "source_ref": "SA-3cfa220f4f9afa61",
+      "source_hash": "9240d65dcc2cf28d",
+      "provider": "manual_review",
+      "model": "Codex",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "action": "extract_claim",
+        "quote": "Assuric, a London-based agentic compliance platform for HealthTech and healthcare, today announced a €2.39 million (£2 million) Seed round to help healthcare adopt AI at speed, without compromising safety and security.",
+        "reason": "Publisher headline and body disagree on the EUR equivalent. Use only explicitly quoted original GBP proceeds; no currency conversion or choice between conflicting EUR values.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "Assuric",
+            "object": "£2 million Seed round",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 301,
+          "end": 519,
+          "quote": "Assuric, a London-based agentic compliance platform for HealthTech and healthcare, today announced a €2.39 million (£2 million) Seed round to help healthcare adopt AI at speed, without compromising safety and security."
+        }
+      ],
+      "review": {
+        "decision": "accept",
+        "reviewer": "Codex responsible original-source review",
+        "reviewed_at": "2026-12-04T15:49:20.720Z",
+        "note": "Publisher headline and body disagree on the EUR equivalent. Use only explicitly quoted original GBP proceeds; no currency conversion or choice between conflicting EUR values."
+      },
+      "generated_at": "2026-12-04T15:49:20.720Z",
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ]
     },
     {
       "candidate_id": "MAC-debfa75f7fd42890",

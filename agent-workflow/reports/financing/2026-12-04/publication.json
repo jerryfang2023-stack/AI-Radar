@@ -3,14 +3,19 @@
     "version": "FINANCING-VERIFICATION-1",
     "status": "completed",
     "counts": {
-      "total": 1300,
+      "total": 1302,
       "verified": 1,
       "excluded": 45,
       "reviewed": 0,
-      "pending": 1254
+      "pending": 1256
     },
     "ledger": "verification.json",
     "deferred_research": [
+      {
+        "event_id": "EV-57150b77a5ea9b8c",
+        "reason": "deepseek_json_quality_failed:cited_research_sources_insufficient",
+        "input_hash": "f7e06d4e3b858dd5f2984581d3a8cd1d54a4cac82fd487dde26c72038172a6a5"
+      },
       {
         "event_id": "EV-f8ee04e6bafa7352",
         "reason": "research_sources_insufficient",
@@ -25,6 +30,11 @@
         "event_id": "EV-baaefb4d68a9f83d",
         "reason": "subject_company_unresolved",
         "input_hash": "cfff2d046b60aa3e7fa4be3bb5c594c81a0e6795e017a10b023f60e30d784e25"
+      },
+      {
+        "event_id": "EV-36aa7553721c8699",
+        "reason": "research_sources_insufficient",
+        "input_hash": "cda4e377c922c3afc5bdfdd1ce960009112cf31eb0d5f5e367db8821b984b259"
       }
     ]
   },
@@ -38,5 +48,5 @@
     "excluded": 152
   },
   "next": "merge_pages_portal_and_live_parity",
-  "generated_at": "2026-12-04T09:59:56.984Z"
+  "generated_at": "2026-12-04T15:58:43.710Z"
 }

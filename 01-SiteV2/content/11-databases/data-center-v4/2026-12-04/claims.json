@@ -216,28 +216,6 @@
     "verification_status": "disputed"
   },
   {
-    "claim_id": "CL-f03cda1a5d98280e",
-    "raw_id": "RAW-9e90877d08468aa7",
-    "claim_type": "funding",
-    "subject": "GovAI",
-    "predicate": "funding",
-    "object": "US$18 million in total funding",
-    "qualifiers": {
-      "event_status": "completed",
-      "sequence": 1,
-      "model_candidate_id": "MAC-d766b3a52f1295b4"
-    },
-    "source_span": {
-      "raw_id": "RAW-9e90877d08468aa7",
-      "start": 185,
-      "end": 281
-    },
-    "source_quote": "GovAI, the AI work platform for local government, today announced US$18 million in total funding",
-    "extraction_method": "model_source_span",
-    "extraction_confidence": 0.72,
-    "verification_status": "accepted"
-  },
-  {
     "claim_id": "CL-c27919a73dd18ac7",
     "raw_id": "RAW-9e90877d08468aa7",
     "claim_type": "funding",
@@ -245,9 +223,9 @@
     "predicate": "funding",
     "object": "US$10 million Series A led by Inovia",
     "qualifiers": {
-      "event_status": "completed",
-      "sequence": 2,
-      "model_candidate_id": "MAC-d766b3a52f1295b4"
+      "event_status": "announced",
+      "sequence": 1,
+      "model_candidate_id": "MAC-82e4b1568695eafc"
     },
     "source_span": {
       "raw_id": "RAW-9e90877d08468aa7",
@@ -640,24 +618,25 @@
     "verification_status": "accepted"
   },
   {
-    "claim_id": "CL-d188074b662b492e",
+    "claim_id": "CL-00bb40f1bc865955",
     "raw_id": "RAW-0672c4ba9b42c57e",
     "claim_type": "funding",
-    "subject": "NHS doctor and ex-Palantir engineer’s Assuric",
+    "subject": "Assuric",
     "predicate": "funding",
-    "object": "€2.29 million to accelerate safe AI adoption in healthcare",
+    "object": "£2 million Seed round",
     "qualifiers": {
-      "event_status": "completed",
-      "sequence": 1
+      "event_status": "announced",
+      "sequence": 1,
+      "model_candidate_id": "MAC-da58a3248b09eae3"
     },
     "source_span": {
       "raw_id": "RAW-0672c4ba9b42c57e",
-      "start": 123,
-      "end": 234
+      "start": 301,
+      "end": 519
     },
-    "source_quote": "NHS doctor and ex-Palantir engineer’s Assuric raises €2.29 million to accelerate safe AI adoption in healthcare",
-    "extraction_method": "deterministic_source_span",
-    "extraction_confidence": 0.9,
+    "source_quote": "Assuric, a London-based agentic compliance platform for HealthTech and healthcare, today announced a €2.39 million (£2 million) Seed round to help healthcare adopt AI at speed, without compromising safety and security.",
+    "extraction_method": "model_source_span",
+    "extraction_confidence": 0.72,
     "verification_status": "accepted"
   },
   {
