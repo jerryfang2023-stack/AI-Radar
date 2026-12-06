@@ -1,6 +1,6 @@
 {
   "version": "FINANCING-PUBLICATION-REVIEW-1",
-  "reviewed_at": "2026-12-03T02:49:01.871902+00:00",
+  "reviewed_at": "2026-12-06T02:48:06.879514+00:00",
   "market_corrections": [
     {
       "event_id": "EV-65154e5eb49c218b",
@@ -1065,6 +1065,35 @@
       "reviewed_by": "Codex responsible original-source reviewer",
       "reviewed_at": "2026-12-03T02:49:01.871902+00:00",
       "next_action": "resolve_round_level_amounts_dates_and_investor_attribution_from_accepted_original_before_admission"
+    },
+    {
+      "event_id": "EV-0df00397b08fb40a",
+      "company_name": "NUVACORE",
+      "status": "pending",
+      "source_url": "https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era",
+      "source_content_hash": "18a5258b946562b0617675dce208a693b7128baefb61099d46dc4de2d8fd9831",
+      "quote": "announced it is finalizing a Series A financing round of more than $200 million",
+      "quote_hash": "5c0f3f52eb7b84d4eece3545e1280c27540f0a40c5ce4f43249dcf3753b3b35d",
+      "source_bindings": [
+        {
+          "source_artifact_id": "SA-963012e2b59dc2be",
+          "source_url": "https://nuvacore.ai/news/nuvacore-to-raise-over-200-million-to-redefine-cpu-performance-for-the-ai-era",
+          "content_hash": "18a5258b946562b0617675dce208a693b7128baefb61099d46dc4de2d8fd9831",
+          "quote": "announced it is finalizing a Series A financing round of more than $200 million",
+          "quote_hash": "5c0f3f52eb7b84d4eece3545e1280c27540f0a40c5ce4f43249dcf3753b3b35d"
+        },
+        {
+          "source_artifact_id": "SA-017e493ccd2edbb2",
+          "source_url": "https://www.bloomberg.com/news/articles/2026-11-30/chip-startup-nuvacore-valued-at-2-2-billion-in-fundraising-push",
+          "content_hash": "407d50258b1d994b947900aaab15af42e6e2445fc5e14eb50271dc4dad7da7c0",
+          "quote": "Nuvacore said it raised more than $200 million",
+          "quote_hash": "fa8167fe7758a96da3f5f368e0dc8f8314cce7b6d0f39b67f8d61d48d6d618ed"
+        }
+      ],
+      "reason": "官方同日公告明确finalizing/proposed financing、planned strategic investment和upon closing；媒体短文则称已raised。完成状态与Arm入资状态相互矛盾，不能将超过2亿美元目标与22亿美元目标估值作为已完成本轮发布；保留两份原文及接受Claim，待确认实际交割、原始日期及投资方角色。不批准实体合并或历史回写。",
+      "reviewed_by": "Codex responsible original-source reviewer",
+      "reviewed_at": "2026-12-06T02:48:06.879514+00:00",
+      "next_action": "confirm_round_close_date_and_current_investor_roles_from_existing_originals_before_admission"
     }
   ],
   "resolutions": [
