@@ -1712,6 +1712,12 @@ function canonicalSourceRecipient(event, entities, entityIndex, claims, sourceQu
 }
 
 export function subjectCompanyForEvent(event, entities, entityIndex = {}, claims = [], sourceQuotes = []) {
+  // A bare English article is not a funding recipient. Apply this before
+  // quote anchoring as well as ranking; multiword proper names remain intact.
+  entities = entities.filter(entity => !(entity.entity_type === "organization_candidate"
+    && normalizedName(entity.canonical_name) === "the"));
+  entityIndex = { ...entityIndex, companies: (entityIndex.companies || [])
+    .filter(entity => normalizedName(entity.name) !== "the") };
   const byId = new Map(entities.map((entity) => [entity.entity_id, entity]));
   const claimById = new Map(claims.map((claim) => [claim.claim_id, claim]));
   const eventClaims = (event.claim_refs || []).map((id) => claimById.get(id)).filter(Boolean);
@@ -2194,7 +2200,7 @@ export function referencedSourceIds(payload = {}) {
 // validates newly generated payloads; historical cards are not rewritten.
 export function fundingInvestorLeadershipProblems(investors = []) {
   return (Array.isArray(investors) ? investors : []).some(investor => /领投|牵头|\b(?:co[- ]?)?lead\b/iu.test(clean(investor?.role))
-    && !(Array.isArray(investor.evidence_refs) ? investor.evidence_refs : []).some(ref => /\b(?:co[- ]?led|led|lead(?:ing)? investor)\b|领投|牵头/iu.test(clean(ref.quote))))
+    && !(Array.isArray(investor.evidence_refs) ? investor.evidence_refs : []).some(ref => /\b(?:co[- ]?led|led|lead(?:ing)? investor|lead investors)\b|领投|牵头/iu.test(clean(ref.quote))))
     ? ['funding_investor_lead_role_unsubstantiated'] : [];
 }
 

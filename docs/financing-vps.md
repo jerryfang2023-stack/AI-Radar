@@ -229,3 +229,6 @@ Financing amount selection binds the verified canonical action together with its
 旧日恢复时，队列到期续排和最终回写都必须先保护last_processed_date晚于监测日的记录；过期stop_after_date不能把后来审核的处理日期回退，也不能据旧接受/排除回执关闭它。原始请求和事实复核账本继续保留。
 
 恢复接受产物时，缓存中的融资 `verified` 仅代表旧门禁结果；准备阶段保留对应私有队列与请求回执，待 `finishVerification` 按当前事实、publication hold 和分类重新核验后关闭。生产中断不能提前丢掉这些记录。
+
+
+2026-12-06：研究领投校验识别明确的英文复数“lead investors”，继续拒绝仅backed by、participation、营销性的leading investors或相似词缀作为领投依据。受资主体解析在引文锚定及候选排序之前排除独立英文冠词“The”，不影响The Trade Desk等完整专名，也不批准任何实体合并。官方finalizing/proposed/upon closing与媒体完成表述冲突时，绑定两份原文、正文及引文哈希保留责任审核暂缓；不以重采或放宽门禁恢复其余发布。
