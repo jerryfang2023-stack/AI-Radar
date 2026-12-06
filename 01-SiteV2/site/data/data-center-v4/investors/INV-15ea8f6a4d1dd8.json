@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-04",
-    "currentDate": "2026-12-04",
-    "eventCount": 4619,
+    "latestDataDate": "2026-12-06",
+    "currentDate": "2026-12-06",
+    "eventCount": 4641,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,19 +61,19 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 6,
+    "current_round_count": 7,
     "historical_or_ambiguous_count": 2,
-    "portfolio_company_count": 6,
+    "portfolio_company_count": 7,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2023-06-27",
-    "latest_disclosed_at": "2026-09-17",
+    "latest_disclosed_at": "2026-12-02",
     "role_counts": {
       "historical_or_ambiguous": 2,
-      "lead": 3,
+      "lead": 4,
       "participant": 3
     },
     "round_codes": [
@@ -88,6 +88,11 @@
         "entity_id": "EN-d41ebd9f02722fc8",
         "canonical_entity_id": "EN-d41ebd9f02722fc8",
         "name": "Crusoe"
+      },
+      {
+        "entity_id": "FICO-4cee5ca45e608721",
+        "canonical_entity_id": "",
+        "name": "Discovery Loop"
       },
       {
         "entity_id": "FICO-etched",
@@ -116,6 +121,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-b0313c71f51a6261",
+        "funding_insight_id": "FI-2a29e250f5d426a7",
+        "event_ids": [
+          "EV-ea6b570541ec28f3"
+        ],
+        "company_entity_id": "FICO-4cee5ca45e608721",
+        "company_canonical_entity_id": "",
+        "company_name": "Discovery Loop",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$1.2 billion",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 1200000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "12 亿美元"
+        },
+        "announced_at": "2026-12-02",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-101567cac501078c",
+            "source_url": "https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
+            "source_title": "前谷歌首席科学家Jeff Dean的AI初创公司Discovery Loop完成12亿美元种子轮融资",
+            "source_content_hash": "c8bd55bd9d0e921788330c721d0471a98a130b486b43a99e3d5373c44275db0c",
+            "quote": "closed a $1.2 billion seed round led by Radical Ventures and Khosla Ventures",
+            "quote_hash": "96f10cd5042e4d745d53a376f8210acd740c53a25cb1d64797904485565b1b37"
+          }
+        ]
+      },
       {
         "activity_id": "IA-ae036e29d563cb7f",
         "funding_insight_id": "FI-72df07926e3369ef",
@@ -433,6 +478,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-101567cac501078c",
+        "source_url": "https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
+        "source_title": "前谷歌首席科学家Jeff Dean的AI初创公司Discovery Loop完成12亿美元种子轮融资",
+        "source_content_hash": "c8bd55bd9d0e921788330c721d0471a98a130b486b43a99e3d5373c44275db0c",
+        "quote": "closed a $1.2 billion seed round led by Radical Ventures and Khosla Ventures",
+        "quote_hash": "96f10cd5042e4d745d53a376f8210acd740c53a25cb1d64797904485565b1b37"
+      },
+      {
         "source_id": "FISRC-5fc65e3f4fb1b347",
         "source_url": "https://kingliber.com/the-ai-infrastructure-boom-crusoe-secures-3-9-billion-series-f-at-a-30-9-billion-valuation-to-power-the-next-generation-of-compute/",
         "source_title": "The AI Infrastructure Boom: Crusoe Secures $3.9 Billion Series F at a $30.9 Billion Valuation to Power the Next Generation of Compute – King Liber",
@@ -561,16 +614,16 @@
           "source_id": "radical_home"
         },
         {
+          "description": "融资来源记录：Discovery Loop · 种子轮 · 2026-12-02 · 本轮领投 · $1.2 billion。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-101567cac501078c"
+        },
+        {
           "description": "融资来源记录：Crusoe · F轮 · 2026-09-17 · 本轮参投 · $3.9B。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-5fc65e3f4fb1b347"
         },
         {
           "description": "融资来源记录：Inherent · 种子轮 · 2026-08-23 · 本轮领投 · 5000万美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-ed8df2c3d21fb938"
-        },
-        {
-          "description": "融资来源记录：Prime Intellect · A轮 · 2026-07-08 · 本轮领投 · $130 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-afe2544836558c64"
         }
       ],
       "contacts": [
@@ -631,6 +684,14 @@
           "quote_hash": "c328ec3ee463768524ab05e733cace397f8538d18abe2b1cbe1e9836263feebf"
         },
         {
+          "source_id": "FISRC-101567cac501078c",
+          "source_url": "https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
+          "source_title": "前谷歌首席科学家Jeff Dean的AI初创公司Discovery Loop完成12亿美元种子轮融资",
+          "source_content_hash": "c8bd55bd9d0e921788330c721d0471a98a130b486b43a99e3d5373c44275db0c",
+          "quote": "closed a $1.2 billion seed round led by Radical Ventures and Khosla Ventures",
+          "quote_hash": "96f10cd5042e4d745d53a376f8210acd740c53a25cb1d64797904485565b1b37"
+        },
+        {
           "source_id": "FISRC-5fc65e3f4fb1b347",
           "source_url": "https://kingliber.com/the-ai-infrastructure-boom-crusoe-secures-3-9-billion-series-f-at-a-30-9-billion-valuation-to-power-the-next-generation-of-compute/",
           "source_title": "The AI Infrastructure Boom: Crusoe Secures $3.9 Billion Series F at a $30.9 Billion Valuation to Power the Next Generation of Compute – King Liber",
@@ -645,14 +706,6 @@
           "source_content_hash": "d71416937629ad73",
           "quote": "announced a $50 million Seed round led by Index Ventures and Radical Ventures",
           "quote_hash": "658d4f98f00963a60c481d1ace42995194c20a0572e978a40528ae75ad00296f"
-        },
-        {
-          "source_id": "FISRC-afe2544836558c64",
-          "source_url": "https://techcrunch.com/2026/07/08/prime-intellect-raises-130m-series-a-to-help-enterprises-build-their-own-ai-agents/",
-          "source_title": "Prime Intellect raises $130M Series A to help enterprises build their own AI agents | TechCrunch",
-          "source_content_hash": "596e7c850e10c828",
-          "quote": "The massive round was led by Radical Ventures",
-          "quote_hash": "827fbb592dd2015a5bfabac93569964f0a7f214ec7344200be7427b7510351fd"
         }
       ],
       "last_verified_at": "2026-09-25",

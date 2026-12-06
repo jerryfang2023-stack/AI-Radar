@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-04",
-    "currentDate": "2026-12-04",
-    "eventCount": 4619,
+    "latestDataDate": "2026-12-06",
+    "currentDate": "2026-12-06",
+    "eventCount": 4641,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,9 +61,9 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 9,
+    "current_round_count": 11,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 9,
+    "portfolio_company_count": 11,
     "market_regions": [
       "CN",
       "GLOBAL"
@@ -71,18 +71,29 @@
     "china_market_activity_count": 1,
     "china_market_company_count": 1,
     "first_disclosed_at": "2026-05-12",
-    "latest_disclosed_at": "2026-11-27",
+    "latest_disclosed_at": "2026-12-04",
     "role_counts": {
       "historical_or_ambiguous": 1,
       "lead": 2,
-      "participant": 7
+      "participant": 9
     },
     "round_codes": [
       "series_b",
       "series_c",
+      "series_g",
       "undisclosed"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "FICO-add1d262225075c0",
+        "canonical_entity_id": "",
+        "name": "Baseten"
+      },
+      {
+        "entity_id": "EN-1fe1ddb5de3a411d",
+        "canonical_entity_id": "",
+        "name": "Baseten Inc."
+      },
       {
         "entity_id": "EN-8da5eafb322ee86e",
         "canonical_entity_id": "",
@@ -130,6 +141,86 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-7d2a4c7f4e34349d",
+        "funding_insight_id": "FI-026422a580fdf0a1",
+        "event_ids": [
+          "EV-9e3bb90d4032730e"
+        ],
+        "company_entity_id": "EN-1fe1ddb5de3a411d",
+        "company_canonical_entity_id": "",
+        "company_name": "Baseten Inc.",
+        "round": "G轮",
+        "round_code": "series_g",
+        "round_original": "G 轮",
+        "amount_original": "$3B",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 3000000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "30 亿美元"
+        },
+        "announced_at": "2026-12-04",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-f98e92d5339a39ca",
+            "source_url": "https://siliconangle.com/2026/12/03/ai-cloud-provider-baseten-raises-3b-more-in-funding/",
+            "source_title": "AI 云服务提供商 Baseten 再获 30 亿美元融资",
+            "source_content_hash": "984e48538d52007208c4e50add886db51f89a12792f50cf0968de8a83ee766bf",
+            "quote": "They were joined by more than 20 others including Nvidia Corp. and Alphabet Inc.’s CapitalG startup fund.",
+            "quote_hash": "bed0ad619b21d0d23f8b5c7a00389d6c9ed76d4bef09817e438753e21fba9084"
+          }
+        ]
+      },
+      {
+        "activity_id": "IA-f64ce6610940c1a4",
+        "funding_insight_id": "FI-98d2d19d61cd28fc",
+        "event_ids": [
+          "EV-2a33cba76b18aef6"
+        ],
+        "company_entity_id": "FICO-add1d262225075c0",
+        "company_canonical_entity_id": "",
+        "company_name": "Baseten",
+        "round": "G轮",
+        "round_code": "series_g",
+        "round_original": "Series G",
+        "amount_original": "$3B",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 3000000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "30 亿美元"
+        },
+        "announced_at": "2026-12-03",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-d6cdfddf3df8b6d6",
+            "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+            "source_title": "推理初创公司 Baseten 以 300 亿美元估值完成 30 亿美元融资",
+            "source_content_hash": "ac8a1ed5102f96f461d725e02e7a5a2200c34938f6311280f9e6bde59b5265a0",
+            "quote": "Additional investors in the latest round include Battery Ventures, BOND, CapitalG, Conviction, D. E. Shaw Ventures, General Atlantic, Greylock, IVP, Nvidia, Sapphire Ventures, Sound Ventures, South Park Commons, 01A, and more.",
+            "quote_hash": "d66d7352d41f4f6d95838aa4b42d51d965b33e94bf95d45e26e137695db5e693"
+          }
+        ]
+      },
       {
         "activity_id": "IA-fd6aee845a499599",
         "funding_insight_id": "FI-c469fc56ed0f868c",
@@ -533,6 +624,22 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-f98e92d5339a39ca",
+        "source_url": "https://siliconangle.com/2026/12/03/ai-cloud-provider-baseten-raises-3b-more-in-funding/",
+        "source_title": "AI 云服务提供商 Baseten 再获 30 亿美元融资",
+        "source_content_hash": "984e48538d52007208c4e50add886db51f89a12792f50cf0968de8a83ee766bf",
+        "quote": "They were joined by more than 20 others including Nvidia Corp. and Alphabet Inc.’s CapitalG startup fund.",
+        "quote_hash": "bed0ad619b21d0d23f8b5c7a00389d6c9ed76d4bef09817e438753e21fba9084"
+      },
+      {
+        "source_id": "FISRC-d6cdfddf3df8b6d6",
+        "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+        "source_title": "推理初创公司 Baseten 以 300 亿美元估值完成 30 亿美元融资",
+        "source_content_hash": "ac8a1ed5102f96f461d725e02e7a5a2200c34938f6311280f9e6bde59b5265a0",
+        "quote": "Additional investors in the latest round include Battery Ventures, BOND, CapitalG, Conviction, D. E. Shaw Ventures, General Atlantic, Greylock, IVP, Nvidia, Sapphire Ventures, Sound Ventures, South Park Commons, 01A, and more.",
+        "quote_hash": "d66d7352d41f4f6d95838aa4b42d51d965b33e94bf95d45e26e137695db5e693"
+      },
+      {
         "source_id": "FISRC-2cce17f778912ab3",
         "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
         "source_title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
@@ -636,16 +743,16 @@
       "milestones": [],
       "track_record": [
         {
+          "description": "融资来源记录：Baseten Inc. · G轮 · 2026-12-04 · 本轮参投 · $3B。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-f98e92d5339a39ca"
+        },
+        {
+          "description": "融资来源记录：Baseten · G轮 · 2026-12-03 · 本轮参投 · $3B。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-d6cdfddf3df8b6d6"
+        },
+        {
           "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-27 · 本轮参投 · 50亿美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-2cce17f778912ab3"
-        },
-        {
-          "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-23 · 本轮参投 · 50亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-69368d0d67198c92"
-        },
-        {
-          "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-17 · 本轮参投 · €4.5 billion。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-172c6eda5dfd3979"
         }
       ],
       "contacts": [],
@@ -667,26 +774,26 @@
           "quote_hash": "d1f01c08b7bf92e45da97c19404e3963c55dc4d82e1e95345cbe00aecb33ade6"
         },
         {
+          "source_id": "FISRC-f98e92d5339a39ca",
+          "source_url": "https://siliconangle.com/2026/12/03/ai-cloud-provider-baseten-raises-3b-more-in-funding/",
+          "source_title": "AI 云服务提供商 Baseten 再获 30 亿美元融资",
+          "source_content_hash": "984e48538d52007208c4e50add886db51f89a12792f50cf0968de8a83ee766bf",
+          "quote": "They were joined by more than 20 others including Nvidia Corp. and Alphabet Inc.’s CapitalG startup fund.",
+          "quote_hash": "bed0ad619b21d0d23f8b5c7a00389d6c9ed76d4bef09817e438753e21fba9084"
+        },
+        {
+          "source_id": "FISRC-d6cdfddf3df8b6d6",
+          "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+          "source_title": "推理初创公司 Baseten 以 300 亿美元估值完成 30 亿美元融资",
+          "source_content_hash": "ac8a1ed5102f96f461d725e02e7a5a2200c34938f6311280f9e6bde59b5265a0",
+          "quote": "Additional investors in the latest round include Battery Ventures, BOND, CapitalG, Conviction, D. E. Shaw Ventures, General Atlantic, Greylock, IVP, Nvidia, Sapphire Ventures, Sound Ventures, South Park Commons, 01A, and more.",
+          "quote_hash": "d66d7352d41f4f6d95838aa4b42d51d965b33e94bf95d45e26e137695db5e693"
+        },
+        {
           "source_id": "FISRC-2cce17f778912ab3",
           "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
           "source_title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
           "source_content_hash": "3e7f17016bb74b55",
-          "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
-          "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
-        },
-        {
-          "source_id": "FISRC-69368d0d67198c92",
-          "source_url": "https://m.sohu.com/a/1104649692_532789?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-          "source_title": "333亿！全球AI制药最大单笔融资诞生",
-          "source_content_hash": "f1f638563ba34067",
-          "quote": "本轮由Greenoaks与红杉资本联合领投，a16z作为新进投资方参与，Alphabet持续大额加注，Thrive Capital、MGX、GV、CapitalG、淡马锡、英国主权AI基金等老股东全部跟投。",
-          "quote_hash": "38473016ecb0d0d75159d1e2d1ce697b2a83701b83a8e3db9d9ca5db585503c4"
-        },
-        {
-          "source_id": "FISRC-172c6eda5dfd3979",
-          "source_url": "https://www.eu-startups.com/2026/11/ai-drug-discovery-giant-isomorphic-labs-raises-e4-5-billion-in-blockbuster-funding-round/",
-          "source_title": "AI 药物发现巨头 Isomorphic Labs 完成 45 亿欧元重磅融资",
-          "source_content_hash": "affc7898baa312c39d8222f02042df59a4a4522d6d56eae3ebac64b71609aa3d",
           "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
           "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
         }

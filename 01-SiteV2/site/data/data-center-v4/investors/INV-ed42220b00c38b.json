@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-04",
-    "currentDate": "2026-12-04",
-    "eventCount": 4619,
+    "latestDataDate": "2026-12-06",
+    "currentDate": "2026-12-06",
+    "eventCount": 4641,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,7 +63,7 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 28,
+    "current_round_count": 29,
     "historical_or_ambiguous_count": 3,
     "portfolio_company_count": 25,
     "market_regions": [
@@ -72,11 +72,11 @@
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2025-03-03",
-    "latest_disclosed_at": "2026-11-23",
+    "latest_disclosed_at": "2026-11-30",
     "role_counts": {
       "co_lead": 5,
       "historical_or_ambiguous": 3,
-      "lead": 9,
+      "lead": 10,
       "participant": 14
     },
     "round_codes": [
@@ -220,6 +220,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-72ad98be0379e56f",
+        "funding_insight_id": "FI-5e262f4194bcc313",
+        "event_ids": [
+          "EV-1694d1e07625153b"
+        ],
+        "company_entity_id": "EN-caace168219ba2e2",
+        "company_canonical_entity_id": "",
+        "company_name": "Boltz",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "Series A",
+        "amount_original": "$110 Million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 110000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1.1 亿美元"
+        },
+        "announced_at": "2026-11-30",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-40dfd1636ee57673",
+            "source_url": "https://pulse2.com/boltz-raises-110-million-to-expand-its-ai-platform-for-drug-discovery/",
+            "source_title": "Boltz 融资 1.1 亿美元，以扩展其用于药物发现的 AI 平台",
+            "source_content_hash": "35b1ba6584d27813906d641275f550836224be3e044e079e07af638458260ffa",
+            "quote": "Boltz has raised $110 million in Series A funding led by Bessemer Venture Partners.",
+            "quote_hash": "9ca96093798e10ac2a3afc5c8a69cc39a2e69589d219d3a8f6ed2439700b6993"
+          }
+        ]
+      },
       {
         "activity_id": "IA-42caa3c15cdf9a1e",
         "funding_insight_id": "FI-998965868b46a9e3",
@@ -1449,6 +1489,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-40dfd1636ee57673",
+        "source_url": "https://pulse2.com/boltz-raises-110-million-to-expand-its-ai-platform-for-drug-discovery/",
+        "source_title": "Boltz 融资 1.1 亿美元，以扩展其用于药物发现的 AI 平台",
+        "source_content_hash": "35b1ba6584d27813906d641275f550836224be3e044e079e07af638458260ffa",
+        "quote": "Boltz has raised $110 million in Series A funding led by Bessemer Venture Partners.",
+        "quote_hash": "9ca96093798e10ac2a3afc5c8a69cc39a2e69589d219d3a8f6ed2439700b6993"
+      },
+      {
         "source_id": "FISRC-2ce9b79cd8fc09bc",
         "source_url": "https://marlowe.ai/introducing-marlowe.html",
         "source_title": "Introducing Marlowe: The Multi-Silicon AI Factory",
@@ -1748,16 +1796,16 @@
           "source_id": "bvp_about"
         },
         {
+          "description": "融资来源记录：Boltz · A轮 · 2026-11-30 · 本轮领投 · $110 Million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-40dfd1636ee57673"
+        },
+        {
           "description": "融资来源记录：Marlowe · 种子轮 · 2026-11-23 · 本轮参投 · $277M。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-2ce9b79cd8fc09bc"
         },
         {
           "description": "融资来源记录：Boltz · A轮 · 2026-11-19 · 本轮领投 · $110m。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-01cd349698d99374"
-        },
-        {
-          "description": "融资来源记录：LanceDB · B轮 · 2026-11-17 · 本轮领投 · $57.5m。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-0552c4db6b7fbb24"
         }
       ],
       "contacts": [
@@ -1892,6 +1940,14 @@
           "quote_hash": "ddf8fda04aac1704b9a947e177ed87e25c98846999bbc4fd079ff577261d7391"
         },
         {
+          "source_id": "FISRC-40dfd1636ee57673",
+          "source_url": "https://pulse2.com/boltz-raises-110-million-to-expand-its-ai-platform-for-drug-discovery/",
+          "source_title": "Boltz 融资 1.1 亿美元，以扩展其用于药物发现的 AI 平台",
+          "source_content_hash": "35b1ba6584d27813906d641275f550836224be3e044e079e07af638458260ffa",
+          "quote": "Boltz has raised $110 million in Series A funding led by Bessemer Venture Partners.",
+          "quote_hash": "9ca96093798e10ac2a3afc5c8a69cc39a2e69589d219d3a8f6ed2439700b6993"
+        },
+        {
           "source_id": "FISRC-2ce9b79cd8fc09bc",
           "source_url": "https://marlowe.ai/introducing-marlowe.html",
           "source_title": "Introducing Marlowe: The Multi-Silicon AI Factory",
@@ -1906,14 +1962,6 @@
           "source_content_hash": "391f9944eb680fae25ea4413e6eed9356b75535138fc29990195aa85332e8110",
           "quote": "Bessemer Venture Partners led the round",
           "quote_hash": "e90f275559adfb1dc37d3ec98a0982f4887752d2233a73178380b4c277fc32e7"
-        },
-        {
-          "source_id": "FISRC-0552c4db6b7fbb24",
-          "source_url": "https://www.lancedb.com/blog/lancedb-series-b-funding",
-          "source_title": "LanceDB Raises $57.5M as AI Research Outgrows the Modern Data Stack",
-          "source_content_hash": "14eff5c4826ab01e",
-          "quote": "Our Series B is led by Bessemer Venture Partners and Innovation Endeavors with participation from Theory Ventures, Dimension, Swift Ventures, CRV, and Y Combinator",
-          "quote_hash": "ab8945000890056892e6b331541cfbf4d7c28ff7fb4bfa59739b9f984a856888"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -1924,7 +1972,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[30].role": {
+        "activities[31].role": {
           "text": "Series A 领投",
           "source_hash": "9dc315c2d030c9a91d0875c615446b332950b1124b561ac00b2f3978572ccf24",
           "provider": "deepseek",

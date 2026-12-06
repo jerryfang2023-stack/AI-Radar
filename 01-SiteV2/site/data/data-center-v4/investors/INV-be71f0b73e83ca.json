@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-04",
-    "currentDate": "2026-12-04",
-    "eventCount": 4619,
+    "latestDataDate": "2026-12-06",
+    "currentDate": "2026-12-06",
+    "eventCount": 4641,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,7 +61,7 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 3,
+    "current_round_count": 4,
     "historical_or_ambiguous_count": 0,
     "portfolio_company_count": 3,
     "market_regions": [
@@ -70,10 +70,10 @@
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-07-08",
-    "latest_disclosed_at": "2026-11-19",
+    "latest_disclosed_at": "2026-11-30",
     "role_counts": {
       "lead": 2,
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
       "multi_round",
@@ -97,6 +97,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-01742e111aced6f4",
+        "funding_insight_id": "FI-5e262f4194bcc313",
+        "event_ids": [
+          "EV-1694d1e07625153b"
+        ],
+        "company_entity_id": "EN-caace168219ba2e2",
+        "company_canonical_entity_id": "",
+        "company_name": "Boltz",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "Series A",
+        "amount_original": "$110 Million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 110000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1.1 亿美元"
+        },
+        "announced_at": "2026-11-30",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-40dfd1636ee57673",
+            "source_url": "https://pulse2.com/boltz-raises-110-million-to-expand-its-ai-platform-for-drug-discovery/",
+            "source_title": "Boltz 融资 1.1 亿美元，以扩展其用于药物发现的 AI 平台",
+            "source_content_hash": "35b1ba6584d27813906d641275f550836224be3e044e079e07af638458260ffa",
+            "quote": "Returning investors Andreessen Horowitz, Amplify Partners, Zetta Venture Partners and Obvious Ventures participated in the round.",
+            "quote_hash": "0d22bd6c468b441dd023fc16ddc1916f173899dd6aa6d78d8a8e6015ce018071"
+          }
+        ]
+      },
       {
         "activity_id": "IA-772b359f1a6bb2c7",
         "funding_insight_id": "FI-ea107fa7dfd1f452",
@@ -220,6 +260,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-40dfd1636ee57673",
+        "source_url": "https://pulse2.com/boltz-raises-110-million-to-expand-its-ai-platform-for-drug-discovery/",
+        "source_title": "Boltz 融资 1.1 亿美元，以扩展其用于药物发现的 AI 平台",
+        "source_content_hash": "35b1ba6584d27813906d641275f550836224be3e044e079e07af638458260ffa",
+        "quote": "Returning investors Andreessen Horowitz, Amplify Partners, Zetta Venture Partners and Obvious Ventures participated in the round.",
+        "quote_hash": "0d22bd6c468b441dd023fc16ddc1916f173899dd6aa6d78d8a8e6015ce018071"
+      },
+      {
         "source_id": "FISRC-ece11f408f6f43fa",
         "source_url": "https://dealroom.co/news/174542-london-s-boltz-raises-110m-series-a-led-by-bessemer-to-scale-its-ai-mode/",
         "source_title": "London's Boltz raises $110M Series A led by Bessemer to scale its AI models for drug discovery",
@@ -289,16 +337,16 @@
           "source_id": "obvious_portfolio"
         },
         {
+          "description": "融资来源记录：Boltz · A轮 · 2026-11-30 · 本轮参投 · $110 Million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-40dfd1636ee57673"
+        },
+        {
           "description": "融资来源记录：Boltz · A轮 · 2026-11-19 · 本轮参投 · $110m。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-ece11f408f6f43fa"
         },
         {
           "description": "融资来源记录：Gritt · 多轮融资 · 2026-07-21 · 本轮领投 · $32.4M。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-e5ce259c107507e9"
-        },
-        {
-          "description": "融资来源记录：Hostie · A轮 · 2026-07-08 · 本轮领投 · $12 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-d81171d6c6910b85"
         }
       ],
       "contacts": [
@@ -351,6 +399,14 @@
           "quote_hash": "097ee875da41c14abfcb74ec5d4e21bd8261fb2aa0246ad1eaef2b97e7df41bf"
         },
         {
+          "source_id": "FISRC-40dfd1636ee57673",
+          "source_url": "https://pulse2.com/boltz-raises-110-million-to-expand-its-ai-platform-for-drug-discovery/",
+          "source_title": "Boltz 融资 1.1 亿美元，以扩展其用于药物发现的 AI 平台",
+          "source_content_hash": "35b1ba6584d27813906d641275f550836224be3e044e079e07af638458260ffa",
+          "quote": "Returning investors Andreessen Horowitz, Amplify Partners, Zetta Venture Partners and Obvious Ventures participated in the round.",
+          "quote_hash": "0d22bd6c468b441dd023fc16ddc1916f173899dd6aa6d78d8a8e6015ce018071"
+        },
+        {
           "source_id": "FISRC-ece11f408f6f43fa",
           "source_url": "https://dealroom.co/news/174542-london-s-boltz-raises-110m-series-a-led-by-bessemer-to-scale-its-ai-mode/",
           "source_title": "London's Boltz raises $110M Series A led by Bessemer to scale its AI models for drug discovery",
@@ -365,14 +421,6 @@
           "source_content_hash": "6af714d5b7bb5158",
           "quote": "The $26M Series A was led by Obvious Ventures",
           "quote_hash": "81086e63d2babaf8c0f0a35a849c4486d7ac5cf61163a0a63cb359b8b6a12a05"
-        },
-        {
-          "source_id": "FISRC-d81171d6c6910b85",
-          "source_url": "https://www.prnewswire.com/news-releases/hostie-raises-12m-series-a-to-power-the-future-of-restaurant-hospitality-302820521.html",
-          "source_title": "Hostie 完成1200万美元A轮融资，助力餐饮服务业未来",
-          "source_content_hash": "d7c2bb0b4010c680",
-          "quote": "a $12 million Series A funding round led by Obvious Ventures",
-          "quote_hash": "4636d7c23a6d69264a46ff39f704b7c8896df4fa1a4d36fe839d301fa14eeb37"
         }
       ],
       "last_verified_at": "2026-09-26",

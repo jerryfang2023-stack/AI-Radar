@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-04",
-    "currentDate": "2026-12-04",
-    "eventCount": 4619,
+    "latestDataDate": "2026-12-06",
+    "currentDate": "2026-12-06",
+    "eventCount": 4641,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,9 +61,9 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 6,
+    "current_round_count": 7,
     "historical_or_ambiguous_count": 2,
-    "portfolio_company_count": 5,
+    "portfolio_company_count": 6,
     "market_regions": [
       "CN",
       "GLOBAL"
@@ -71,16 +71,22 @@
     "china_market_activity_count": 1,
     "china_market_company_count": 1,
     "first_disclosed_at": "2025-03",
-    "latest_disclosed_at": "2026-11-27",
+    "latest_disclosed_at": "2026-12-02",
     "role_counts": {
       "historical_or_ambiguous": 2,
-      "participant": 6
+      "participant": 7
     },
     "round_codes": [
+      "seed",
       "series_b",
       "series_c"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "FICO-4cee5ca45e608721",
+        "canonical_entity_id": "",
+        "name": "Discovery Loop"
+      },
       {
         "entity_id": "EN-79c0b01d7258dd9a",
         "canonical_entity_id": "",
@@ -108,6 +114,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-71457aca90b31281",
+        "funding_insight_id": "FI-2a29e250f5d426a7",
+        "event_ids": [
+          "EV-ea6b570541ec28f3"
+        ],
+        "company_entity_id": "FICO-4cee5ca45e608721",
+        "company_canonical_entity_id": "",
+        "company_name": "Discovery Loop",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$1.2 billion",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 1200000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "12 亿美元"
+        },
+        "announced_at": "2026-12-02",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-101567cac501078c",
+            "source_url": "https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
+            "source_title": "前谷歌首席科学家Jeff Dean的AI初创公司Discovery Loop完成12亿美元种子轮融资",
+            "source_content_hash": "c8bd55bd9d0e921788330c721d0471a98a130b486b43a99e3d5373c44275db0c",
+            "quote": "Lightspeed, Kleiner ​Perkins, Doerr Capital and Alphabet (GOOGL.O), opens new tab ​also participated",
+            "quote_hash": "8361918482a4f95e7009d37fce1e86283eb3af6a1e851dba0efb39363465abc1"
+          }
+        ]
+      },
       {
         "activity_id": "IA-e9c595f1fc05dc29",
         "funding_insight_id": "FI-c469fc56ed0f868c",
@@ -423,6 +469,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-101567cac501078c",
+        "source_url": "https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
+        "source_title": "前谷歌首席科学家Jeff Dean的AI初创公司Discovery Loop完成12亿美元种子轮融资",
+        "source_content_hash": "c8bd55bd9d0e921788330c721d0471a98a130b486b43a99e3d5373c44275db0c",
+        "quote": "Lightspeed, Kleiner ​Perkins, Doerr Capital and Alphabet (GOOGL.O), opens new tab ​also participated",
+        "quote_hash": "8361918482a4f95e7009d37fce1e86283eb3af6a1e851dba0efb39363465abc1"
+      },
+      {
         "source_id": "FISRC-2cce17f778912ab3",
         "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
         "source_title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
@@ -504,16 +558,16 @@
           "source_id": "PROFILE-B4-INV-7cba4d104aba24-1"
         },
         {
+          "description": "融资来源记录：Discovery Loop · 种子轮 · 2026-12-02 · 本轮参投 · $1.2 billion。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-101567cac501078c"
+        },
+        {
           "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-27 · 本轮参投 · 50亿美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-2cce17f778912ab3"
         },
         {
           "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-23 · 本轮参投 · 50亿美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-69368d0d67198c92"
-        },
-        {
-          "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-17 · 本轮参投 · €4.5 billion。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-172c6eda5dfd3979"
         }
       ],
       "profile_type": "organization",
@@ -543,6 +597,14 @@
           "quote_hash": "429f139a82e542ba1d06d6996563fd77881a09be573974405de9191973b59da6"
         },
         {
+          "source_id": "FISRC-101567cac501078c",
+          "source_url": "https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
+          "source_title": "前谷歌首席科学家Jeff Dean的AI初创公司Discovery Loop完成12亿美元种子轮融资",
+          "source_content_hash": "c8bd55bd9d0e921788330c721d0471a98a130b486b43a99e3d5373c44275db0c",
+          "quote": "Lightspeed, Kleiner ​Perkins, Doerr Capital and Alphabet (GOOGL.O), opens new tab ​also participated",
+          "quote_hash": "8361918482a4f95e7009d37fce1e86283eb3af6a1e851dba0efb39363465abc1"
+        },
+        {
           "source_id": "FISRC-2cce17f778912ab3",
           "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
           "source_title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
@@ -557,21 +619,13 @@
           "source_content_hash": "f1f638563ba34067",
           "quote": "本轮由Greenoaks与红杉资本联合领投，a16z作为新进投资方参与，Alphabet持续大额加注，Thrive Capital、MGX、GV、CapitalG、淡马锡、英国主权AI基金等老股东全部跟投。",
           "quote_hash": "38473016ecb0d0d75159d1e2d1ce697b2a83701b83a8e3db9d9ca5db585503c4"
-        },
-        {
-          "source_id": "FISRC-172c6eda5dfd3979",
-          "source_url": "https://www.eu-startups.com/2026/11/ai-drug-discovery-giant-isomorphic-labs-raises-e4-5-billion-in-blockbuster-funding-round/",
-          "source_title": "AI 药物发现巨头 Isomorphic Labs 完成 45 亿欧元重磅融资",
-          "source_content_hash": "affc7898baa312c39d8222f02042df59a4a4522d6d56eae3ebac64b71609aa3d",
-          "quote": "alongside Andreessen Horowitz, with continued significant investment from Alphabet",
-          "quote_hash": "75e4df5da97582a6d0dcb53c2b4f195d27d2994ecbb4a033be6deb07b17428c2"
         }
       ],
       "last_verified_at": "2026-10-04"
     },
     "translations": {
       "zh-CN": {
-        "activities[6].role": {
+        "activities[7].role": {
           "text": "Series B 参投（2025年4月）",
           "source_hash": "4170bf75c97ec9f7cd65f42d8ca30a3c3546dd4ade04c117870543b20203c333",
           "provider": "deepseek",

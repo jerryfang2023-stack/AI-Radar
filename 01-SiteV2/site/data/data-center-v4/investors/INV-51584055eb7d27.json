@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-04",
-    "currentDate": "2026-12-04",
-    "eventCount": 4619,
+    "latestDataDate": "2026-12-06",
+    "currentDate": "2026-12-06",
+    "eventCount": 4641,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -62,7 +62,7 @@
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
     "current_round_count": 1,
-    "historical_or_ambiguous_count": 0,
+    "historical_or_ambiguous_count": 1,
     "portfolio_company_count": 1,
     "market_regions": [
       "GLOBAL"
@@ -72,6 +72,7 @@
     "first_disclosed_at": "2026-09-23",
     "latest_disclosed_at": "2026-09-23",
     "role_counts": {
+      "historical_or_ambiguous": 1,
       "participant": 1
     },
     "round_codes": [
@@ -124,6 +125,38 @@
             "quote_hash": "3cbfe761b6de0bfc87604c270fdc50a1ccdfe84427307a732532acbdb8ace223"
           }
         ]
+      },
+      {
+        "activity_id": "IA-f4fa154dd818622b",
+        "funding_insight_id": "FI-98d2d19d61cd28fc",
+        "event_ids": [
+          "EV-2a33cba76b18aef6"
+        ],
+        "company_entity_id": "FICO-add1d262225075c0",
+        "company_canonical_entity_id": "",
+        "company_name": "Baseten",
+        "round": "历史轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "",
+        "amount_original": "",
+        "amount_normalized": null,
+        "announced_at": "",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "unknown",
+        "scope": "historical_or_ambiguous",
+        "role": "Series G 参投（官方博客披露）",
+        "role_code": "historical_or_ambiguous",
+        "evidence": [
+          {
+            "source_id": "FISRC-18835ddb21edf088",
+            "source_url": "https://www.baseten.co/blog/announcing-our-series-g/",
+            "source_title": "Announcing our Series G",
+            "source_content_hash": "69bcc7bf3f6da42a",
+            "quote": "Additional investors in the round include Battery Ventures, Blackbird, BOND, CapitalG, Conviction, D. E. Shaw Ventures, Diffusion, Durable Capital Partners, General Atlantic, Greylock, IVP, NVIDIA, Sapphire Ventures, Sound Ventures, South Park Commons, Spark Capital, WCM, Wellington Management, 01A, and many others.",
+            "quote_hash": "8b551bf233b91e0bbfa7e43609e4fb768ff2aff2c8b3821e4f65024bac498fb9"
+          }
+        ]
       }
     ],
     "evidence": [
@@ -134,6 +167,14 @@
         "source_content_hash": "e6486e5f995e038e",
         "quote": "The funding was led by Catalio Capital Management, with participation from new investors including Durable Capital Partners, ICONIQ, Lightspeed, Surveyor Capital (a Citadel company), accounts advised by T. Rowe Price Investment Management, Digitalis Ventures, a notable Sovereign Wealth Fund, and Alderline Group.",
         "quote_hash": "3cbfe761b6de0bfc87604c270fdc50a1ccdfe84427307a732532acbdb8ace223"
+      },
+      {
+        "source_id": "FISRC-18835ddb21edf088",
+        "source_url": "https://www.baseten.co/blog/announcing-our-series-g/",
+        "source_title": "Announcing our Series G",
+        "source_content_hash": "69bcc7bf3f6da42a",
+        "quote": "Additional investors in the round include Battery Ventures, Blackbird, BOND, CapitalG, Conviction, D. E. Shaw Ventures, Diffusion, Durable Capital Partners, General Atlantic, Greylock, IVP, NVIDIA, Sapphire Ventures, Sound Ventures, South Park Commons, Spark Capital, WCM, Wellington Management, 01A, and many others.",
+        "quote_hash": "8b551bf233b91e0bbfa7e43609e4fb768ff2aff2c8b3821e4f65024bac498fb9"
       }
     ],
     "public_profile": {
@@ -182,6 +223,10 @@
         {
           "description": "融资数据库记录亦将其关联至 Enveda 2026 年 9 月 23 日 E 轮（new investor）。原报道未披露其单笔出资金额。",
           "source_id": "FISRC-852df50f4128c47b"
+        },
+        {
+          "description": "融资来源记录：Baseten · 历史轮次未披露 · Series G 参投（官方博客披露）。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-18835ddb21edf088"
         }
       ],
       "contacts": [
@@ -233,6 +278,14 @@
           "source_content_hash": "e6486e5f995e038e",
           "quote": "The funding was led by Catalio Capital Management, with participation from new investors including Durable Capital Partners, ICONIQ, Lightspeed, Surveyor Capital (a Citadel company), accounts advised by T. Rowe Price Investment Management, Digitalis Ventures, a notable Sovereign Wealth Fund, and Alderline Group.",
           "quote_hash": "3cbfe761b6de0bfc87604c270fdc50a1ccdfe84427307a732532acbdb8ace223"
+        },
+        {
+          "source_id": "FISRC-18835ddb21edf088",
+          "source_url": "https://www.baseten.co/blog/announcing-our-series-g/",
+          "source_title": "Announcing our Series G",
+          "source_content_hash": "69bcc7bf3f6da42a",
+          "quote": "Additional investors in the round include Battery Ventures, Blackbird, BOND, CapitalG, Conviction, D. E. Shaw Ventures, Diffusion, Durable Capital Partners, General Atlantic, Greylock, IVP, NVIDIA, Sapphire Ventures, Sound Ventures, South Park Commons, Spark Capital, WCM, Wellington Management, 01A, and many others.",
+          "quote_hash": "8b551bf233b91e0bbfa7e43609e4fb768ff2aff2c8b3821e4f65024bac498fb9"
         }
       ],
       "last_verified_at": "2026-09-27",

@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-04",
-    "currentDate": "2026-12-04",
-    "eventCount": 4619,
+    "latestDataDate": "2026-12-06",
+    "currentDate": "2026-12-06",
+    "eventCount": 4641,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,21 +63,21 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 36,
+    "current_round_count": 38,
     "historical_or_ambiguous_count": 9,
-    "portfolio_company_count": 31,
+    "portfolio_company_count": 32,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2025-03-03",
-    "latest_disclosed_at": "2026-11-23",
+    "latest_disclosed_at": "2026-12-03",
     "role_counts": {
       "co_lead": 3,
       "historical_or_ambiguous": 9,
       "lead": 14,
-      "participant": 19
+      "participant": 21
     },
     "round_codes": [
       "multi_round",
@@ -122,6 +122,11 @@
         "entity_id": "EN-4b6cef91ffb05303",
         "canonical_entity_id": "",
         "name": "Cognition AI"
+      },
+      {
+        "entity_id": "FICO-4cee5ca45e608721",
+        "canonical_entity_id": "",
+        "name": "Discovery Loop"
       },
       {
         "entity_id": "EN-e853b4e183ed0870",
@@ -250,6 +255,86 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-fee73986333d8892",
+        "funding_insight_id": "FI-27bf6098a0b67129",
+        "event_ids": [
+          "EV-63b0f66cebec60e4"
+        ],
+        "company_entity_id": "EN-c70eca6b0f88f44d",
+        "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
+        "company_name": "Anthropic",
+        "round": "H轮",
+        "round_code": "series_h",
+        "round_original": "Series H",
+        "amount_original": "1220亿美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 122000000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1220 亿美元"
+        },
+        "announced_at": "2026-12-03",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-b5e22ae086a6b353",
+            "source_url": "https://www.anthropic.com/news/series-h",
+            "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
+            "source_content_hash": "4fc3b58ff2bd91b8",
+            "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
+            "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
+          }
+        ]
+      },
+      {
+        "activity_id": "IA-edb406b0620649ea",
+        "funding_insight_id": "FI-2a29e250f5d426a7",
+        "event_ids": [
+          "EV-ea6b570541ec28f3"
+        ],
+        "company_entity_id": "FICO-4cee5ca45e608721",
+        "company_canonical_entity_id": "",
+        "company_name": "Discovery Loop",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$1.2 billion",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 1200000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "12 亿美元"
+        },
+        "announced_at": "2026-12-02",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-101567cac501078c",
+            "source_url": "https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
+            "source_title": "前谷歌首席科学家Jeff Dean的AI初创公司Discovery Loop完成12亿美元种子轮融资",
+            "source_content_hash": "c8bd55bd9d0e921788330c721d0471a98a130b486b43a99e3d5373c44275db0c",
+            "quote": "Lightspeed, Kleiner ​Perkins, Doerr Capital and Alphabet (GOOGL.O), opens new tab ​also participated",
+            "quote_hash": "8361918482a4f95e7009d37fce1e86283eb3af6a1e851dba0efb39363465abc1"
+          }
+        ]
+      },
       {
         "activity_id": "IA-6d3f789be6cb3f26",
         "funding_insight_id": "FI-a4c54e0a0719d2bf",
@@ -2013,6 +2098,22 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-b5e22ae086a6b353",
+        "source_url": "https://www.anthropic.com/news/series-h",
+        "source_title": "Anthropic 在 H 轮融资中筹集 $65B，投后估值 $965B",
+        "source_content_hash": "34fdef480dcd03d80fa88f8f2ccaf4fdb9ec78c9e96df4e65cdd08da9b903b24",
+        "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
+        "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
+      },
+      {
+        "source_id": "FISRC-101567cac501078c",
+        "source_url": "https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
+        "source_title": "前谷歌首席科学家Jeff Dean的AI初创公司Discovery Loop完成12亿美元种子轮融资",
+        "source_content_hash": "c8bd55bd9d0e921788330c721d0471a98a130b486b43a99e3d5373c44275db0c",
+        "quote": "Lightspeed, Kleiner ​Perkins, Doerr Capital and Alphabet (GOOGL.O), opens new tab ​also participated",
+        "quote_hash": "8361918482a4f95e7009d37fce1e86283eb3af6a1e851dba0efb39363465abc1"
+      },
+      {
         "source_id": "FISRC-10ed8c9647ecbbfb",
         "source_url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
         "source_title": "Sierra估值六个月内翻倍至300亿美元，CX领域AI需求激增",
@@ -2221,14 +2322,6 @@
         "quote_hash": "7393616818b22237933a8270448577e9af66e2e0c318f8a25e3c8a8c145ce7bf"
       },
       {
-        "source_id": "FISRC-b5e22ae086a6b353",
-        "source_url": "https://www.anthropic.com/news/series-h",
-        "source_title": "Anthropic 在 H 轮融资中筹集 $65B，投后估值 $965B",
-        "source_content_hash": "34fdef480dcd03d80fa88f8f2ccaf4fdb9ec78c9e96df4e65cdd08da9b903b24",
-        "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
-        "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
-      },
-      {
         "source_id": "FISRC-d1657a784e92d59a",
         "source_url": "https://lsvp.com/stories/the-developer-platform-for-world-models-our-series-a-in-reactor/",
         "source_title": "世界模型的开发者平台：我们在Reactor的A轮融资",
@@ -2431,12 +2524,16 @@
           "source_id": "lightspeed_us"
         },
         {
-          "description": "融资来源记录：Sierra · F轮 · 2026-11-23 · 本轮领投 · $1.75 billion。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-10ed8c9647ecbbfb"
+          "description": "融资来源记录：Anthropic · H轮 · 2026-12-03 · 本轮参投 · 1220亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-b5e22ae086a6b353"
         },
         {
-          "description": "融资来源记录：Everful · A轮 · 2026-11-19 · 本轮参投 · $48.5 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-8bc2fdc1aef603b8"
+          "description": "融资来源记录：Discovery Loop · 种子轮 · 2026-12-02 · 本轮参投 · $1.2 billion。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-101567cac501078c"
+        },
+        {
+          "description": "融资来源记录：Sierra · F轮 · 2026-11-23 · 本轮领投 · $1.75 billion。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-10ed8c9647ecbbfb"
         }
       ],
       "contacts": [
@@ -2487,28 +2584,28 @@
           "quote_hash": "d2bbae37840bb25a103173bf141ecae89a192e7fedcd89323366cf9032983442"
         },
         {
+          "source_id": "FISRC-b5e22ae086a6b353",
+          "source_url": "https://www.anthropic.com/news/series-h",
+          "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
+          "source_content_hash": "4fc3b58ff2bd91b8",
+          "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
+          "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
+        },
+        {
+          "source_id": "FISRC-101567cac501078c",
+          "source_url": "https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
+          "source_title": "前谷歌首席科学家Jeff Dean的AI初创公司Discovery Loop完成12亿美元种子轮融资",
+          "source_content_hash": "c8bd55bd9d0e921788330c721d0471a98a130b486b43a99e3d5373c44275db0c",
+          "quote": "Lightspeed, Kleiner ​Perkins, Doerr Capital and Alphabet (GOOGL.O), opens new tab ​also participated",
+          "quote_hash": "8361918482a4f95e7009d37fce1e86283eb3af6a1e851dba0efb39363465abc1"
+        },
+        {
           "source_id": "FISRC-10ed8c9647ecbbfb",
           "source_url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
           "source_title": "Sierra估值六个月内翻倍至300亿美元，CX领域AI需求激增",
           "source_content_hash": "a9b6da66e5a7960a722fb3401c5946f7fec1a80a95a68511b0104c5dd75656b7",
           "quote": "The new round was led by Greenoaks and Lightspeed Venture Partners",
           "quote_hash": "3893a4935a6efc2afce54b4314e610944807ad0877ac8080f89344c349b46c15"
-        },
-        {
-          "source_id": "FISRC-95ff370bf7bf1e30",
-          "source_url": "https://sierra.ai/blog/series-f-30b",
-          "source_title": "Building the digital front door",
-          "source_content_hash": "203b319d8f4eb3d0",
-          "quote": "led by Greenoaks and Lightspeed Venture Partners",
-          "quote_hash": "62a5a9693e10308fb23fac8baeffc38b181df54e00df80a3acd7c4ccb75df926"
-        },
-        {
-          "source_id": "FISRC-8bc2fdc1aef603b8",
-          "source_url": "https://techcrunch.com/2026/11/19/former-alibaba-execs-everful-raises-48-5m-to-connect-retailers-with-chinese-factories/",
-          "source_title": "前阿里巴巴高管创立的Everful融资4850万美元，连接零售商与中国工厂",
-          "source_content_hash": "87e37b935e841730c8fa78ae270d0b3146ecb86669a1fe919fa1bfcf1fb0fe48",
-          "quote": "The round was led by Vertex Ventures Southeast Asia & India and January Capital, with participation from existing investors Square Peg and Lightspeed.",
-          "quote_hash": "4ec8808f91d5e26b0a7fa4dbadc8f479fdc7d58d1cc2c45f497037a9c005169c"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -2519,7 +2616,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[35].role": {
+        "activities[37].role": {
           "text": "Series B 参投（2025年4月）",
           "source_hash": "4170bf75c97ec9f7cd65f42d8ca30a3c3546dd4ade04c117870543b20203c333",
           "provider": "deepseek",
@@ -2527,7 +2624,7 @@
           "translated_at": "2026-10-06T00:56:36.371Z",
           "status": "translated"
         },
-        "activities[39].role": {
+        "activities[41].role": {
           "text": "Series D 参投",
           "source_hash": "b636fc29b68473bb47cbe6b906d501c0f7179b98e1550da39b2b1200a5ed7904",
           "provider": "deepseek",

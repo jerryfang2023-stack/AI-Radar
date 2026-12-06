@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-04",
-    "currentDate": "2026-12-04",
-    "eventCount": 4619,
+    "latestDataDate": "2026-12-06",
+    "currentDate": "2026-12-06",
+    "eventCount": 4641,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -59,6 +59,7 @@
     "typeLabel": "产品形态",
     "valueId": "compute_cloud_service",
     "eventIds": [
+      "EV-9e3bb90d4032730e",
       "EV-f9c4e7e58dbb152f",
       "EV-95ba9cc4f4d52ea4",
       "EV-f53bfa2bb0275904",
@@ -93,6 +94,7 @@
       "EV-a67071a8550cb1be"
     ],
     "entityIds": [
+      "EN-1fe1ddb5de3a411d",
       "EN-2ef32a75a8969e02",
       "EN-fc261198a189a8eb",
       "EN-eb6cf0bb179ca6ed",
@@ -131,9 +133,92 @@
       "HW-9a39a7f449362f96"
     ],
     "firstSeen": "2026-04-30",
-    "lastSeen": "2026-11-20"
+    "lastSeen": "2026-12-06"
   },
   "events": [
+    {
+      "id": "EV-9e3bb90d4032730e",
+      "dataDate": "2026-12-06",
+      "date": "2026-12-04",
+      "updatedDate": "2026-12-04",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "AI 云服务提供商 Baseten 再获 30 亿美元融资",
+      "originalTitle": "AI cloud provider Baseten raises $3B more in funding",
+      "subject": "AI cloud provider Baseten",
+      "action": "raises",
+      "object": "$3B more in funding",
+      "metrics": [
+        "$3B",
+        "$3 billion"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [
+          {
+            "dimensionId": "product_form",
+            "dimensionName": "产品形态",
+            "id": "compute_cloud_service",
+            "name": "算力云服务",
+            "entityIds": [
+              "EN-1fe1ddb5de3a411d"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "compute_cloud_service",
+          "name": "算力云服务",
+          "entityIds": [
+            "EN-1fe1ddb5de3a411d"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "compute_cloud_service",
+          "name": "算力云服务",
+          "entityIds": [
+            "EN-1fe1ddb5de3a411d"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-1fe1ddb5de3a411d"
+      ],
+      "entityNames": [
+        "AI cloud provider Baseten"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://siliconangle.com/2026/12/03/ai-cloud-provider-baseten-raises-3b-more-in-funding/",
+      "publisher": "siliconangle.com"
+    },
     {
       "id": "EV-f9c4e7e58dbb152f",
       "dataDate": "2026-11-10",
@@ -7163,6 +7248,27 @@
   ],
   "entities": [
     {
+      "id": "EN-1fe1ddb5de3a411d",
+      "name": "AI cloud provider Baseten",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-9e3bb90d4032730e"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-product_form-compute_cloud_service"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-06"
+    },
+    {
       "id": "EN-2ef32a75a8969e02",
       "name": "AI cloud startup Applied Compute",
       "entityType": "organization_candidate",
@@ -7247,9 +7353,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-product_form-compute_cloud_service",
         "TX-industry-manufacturing",
         "TX-technology-open_weights",
-        "TX-product_form-compute_cloud_service",
         "TX-ai_market_category-infrastructure_compute",
         "TX-ai_market_subcategory-hardware_computing",
         "TX-target_user-developer",
@@ -7305,13 +7411,13 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-product_form-compute_cloud_service",
         "TX-industry-healthcare_life_sciences",
         "TX-industry-financial_services",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
         "TX-industry-food_hospitality",
         "TX-industry-legal_services",
-        "TX-product_form-compute_cloud_service",
         "TX-ai_market_category-infrastructure_compute",
         "TX-ai_market_subcategory-hardware_computing",
         "TX-industry-automotive_transportation",
@@ -7524,12 +7630,12 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-product_form-compute_cloud_service",
+        "TX-product_form-model",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
-        "TX-product_form-model",
         "TX-industry-manufacturing",
         "TX-use_case-content_creation",
-        "TX-product_form-compute_cloud_service",
         "TX-ai_market_category-infrastructure_compute",
         "TX-industry-automotive_transportation",
         "TX-target_user-business_user",
@@ -7600,8 +7706,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-product_form-compute_cloud_service",
+        "TX-product_form-model",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
         "TX-target_user-developer",
@@ -7625,6 +7731,8 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-60b3c1dfc82b4869",
+        "EV-63b0f66cebec60e4",
         "EV-471935cae3200f2c",
         "EV-638209012a462005",
         "EV-dc10752743c440d9",
@@ -8148,18 +8256,18 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
+        "TX-product_form-compute_cloud_service",
         "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
+        "TX-product_form-model",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
-        "TX-technology-embodied_ai",
         "TX-product_form-enterprise_software_platform",
-        "TX-product_form-model",
         "TX-industry-media_entertainment",
         "TX-use_case-research_discovery",
         "TX-technology-open_weights",
         "TX-industry-legal_services",
-        "TX-product_form-compute_cloud_service",
         "TX-product_form-chip_accelerator",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
@@ -8215,7 +8323,7 @@
         "EN-da20c5952dba19d8"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-11-29"
+      "lastSeen": "2026-12-06"
     },
     {
       "id": "EN-8f5ef31ed5125786",
@@ -8277,11 +8385,11 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-product_form-compute_cloud_service",
         "TX-technology-agentic_execution",
         "TX-product_form-model",
         "TX-industry-manufacturing",
         "TX-technology-open_weights",
-        "TX-product_form-compute_cloud_service",
         "TX-product_form-chip_accelerator",
         "TX-target_user-business_user",
         "TX-target_user-developer",
@@ -8348,9 +8456,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-product_form-compute_cloud_service",
         "TX-technology-agentic_execution",
         "TX-industry-manufacturing",
-        "TX-product_form-compute_cloud_service",
         "TX-target_user-business_user",
         "TX-technology-guardrails_safety"
       ],
@@ -8376,8 +8484,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
-        "TX-product_form-compute_cloud_service"
+        "TX-product_form-compute_cloud_service",
+        "TX-product_form-model"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-07-13",
@@ -8400,8 +8508,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-product_form-compute_cloud_service",
+        "TX-technology-agentic_execution",
         "TX-product_form-end_user_application",
         "TX-product_form-chip_accelerator"
       ],
@@ -8780,22 +8888,22 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
+        "TX-product_form-compute_cloud_service",
         "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
+        "TX-product_form-model",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
-        "TX-technology-embodied_ai",
         "TX-product_form-enterprise_software_platform",
-        "TX-product_form-model",
         "TX-industry-media_entertainment",
-        "TX-use_case-physical_automation",
         "TX-use_case-research_discovery",
+        "TX-use_case-physical_automation",
         "TX-industry-manufacturing",
         "TX-industry-food_hospitality",
         "TX-technology-speech_audio",
         "TX-technology-open_weights",
         "TX-industry-legal_services",
-        "TX-product_form-compute_cloud_service",
         "TX-product_form-chip_accelerator",
         "TX-ai_market_application-chips",
         "TX-ai_market_category-infrastructure_compute",
@@ -8934,10 +9042,10 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-product_form-compute_cloud_service",
         "TX-technology-agentic_execution",
         "TX-product_form-model",
         "TX-use_case-physical_automation",
-        "TX-product_form-compute_cloud_service",
         "TX-industry-telecommunications",
         "TX-target_user-business_user",
         "TX-use_case-software_development",
@@ -8971,8 +9079,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-industry-financial_services",
-        "TX-product_form-compute_cloud_service"
+        "TX-product_form-compute_cloud_service",
+        "TX-industry-financial_services"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-07-17",

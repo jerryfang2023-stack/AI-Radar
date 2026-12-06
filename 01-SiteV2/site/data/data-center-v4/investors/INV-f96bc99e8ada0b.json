@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-04",
-    "currentDate": "2026-12-04",
-    "eventCount": 4619,
+    "latestDataDate": "2026-12-06",
+    "currentDate": "2026-12-06",
+    "eventCount": 4641,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,7 +61,7 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
     "portfolio_company_count": 1,
     "market_regions": [
@@ -70,9 +70,9 @@
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-11-19",
-    "latest_disclosed_at": "2026-11-19",
+    "latest_disclosed_at": "2026-11-30",
     "role_counts": {
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
       "series_a"
@@ -85,6 +85,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-f2c78a7873c8fab7",
+        "funding_insight_id": "FI-5e262f4194bcc313",
+        "event_ids": [
+          "EV-1694d1e07625153b"
+        ],
+        "company_entity_id": "EN-caace168219ba2e2",
+        "company_canonical_entity_id": "",
+        "company_name": "Boltz",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "Series A",
+        "amount_original": "$110 Million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 110000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1.1 亿美元"
+        },
+        "announced_at": "2026-11-30",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-d00bd423b4d13a6f",
+            "source_url": "https://www.lw.com/en/news/2026/11/latham-watkins-advises-boltz-on-series-a",
+            "source_title": "Latham & Watkins Advises Boltz on US$110 Million Series A",
+            "source_content_hash": "d2cb6f2a27ce12b6",
+            "quote": "new investors including Greycroft, F-Prime Capital, Hummingbird, and Benchling.",
+            "quote_hash": "da6f124619f7b347cec7ddc72f6638dfcd64fb4a7f04a0ecf23c75fb5c91dfa3"
+          }
+        ]
+      },
       {
         "activity_id": "IA-b15f9b447b3de329",
         "funding_insight_id": "FI-ea107fa7dfd1f452",
@@ -128,6 +168,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-d00bd423b4d13a6f",
+        "source_url": "https://www.lw.com/en/news/2026/11/latham-watkins-advises-boltz-on-series-a",
+        "source_title": "Latham & Watkins Advises Boltz on US$110 Million Series A",
+        "source_content_hash": "d2cb6f2a27ce12b6",
+        "quote": "new investors including Greycroft, F-Prime Capital, Hummingbird, and Benchling.",
+        "quote_hash": "da6f124619f7b347cec7ddc72f6638dfcd64fb4a7f04a0ecf23c75fb5c91dfa3"
+      },
+      {
         "source_id": "FISRC-ece11f408f6f43fa",
         "source_url": "https://dealroom.co/news/174542-london-s-boltz-raises-110m-series-a-led-by-bessemer-to-scale-its-ai-mode/",
         "source_title": "London's Boltz raises $110M Series A led by Bessemer to scale its AI models for drug discovery",
@@ -141,10 +189,14 @@
       "identity_status": "pending_verification",
       "coverage_status": "identity_unverified",
       "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
-      "summary": "Hummingbird 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-11-19；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+      "summary": "Hummingbird 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-11-30；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
       "facts": [],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：Boltz · A轮 · 2026-11-30 · 本轮参投 · $110 Million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-d00bd423b4d13a6f"
+        },
         {
           "description": "融资来源记录：Boltz · A轮 · 2026-11-19 · 本轮参投 · $110m。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-ece11f408f6f43fa"
@@ -152,6 +204,14 @@
       ],
       "contacts": [],
       "sources": [
+        {
+          "source_id": "FISRC-d00bd423b4d13a6f",
+          "source_url": "https://www.lw.com/en/news/2026/11/latham-watkins-advises-boltz-on-series-a",
+          "source_title": "Latham & Watkins Advises Boltz on US$110 Million Series A",
+          "source_content_hash": "d2cb6f2a27ce12b6",
+          "quote": "new investors including Greycroft, F-Prime Capital, Hummingbird, and Benchling.",
+          "quote_hash": "da6f124619f7b347cec7ddc72f6638dfcd64fb4a7f04a0ecf23c75fb5c91dfa3"
+        },
         {
           "source_id": "FISRC-ece11f408f6f43fa",
           "source_url": "https://dealroom.co/news/174542-london-s-boltz-raises-110m-series-a-led-by-bessemer-to-scale-its-ai-mode/",

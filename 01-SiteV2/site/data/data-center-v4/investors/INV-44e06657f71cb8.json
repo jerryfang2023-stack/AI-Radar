@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-04",
-    "currentDate": "2026-12-04",
-    "eventCount": 4619,
+    "latestDataDate": "2026-12-06",
+    "currentDate": "2026-12-06",
+    "eventCount": 4641,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,7 +61,7 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 3,
+    "current_round_count": 4,
     "historical_or_ambiguous_count": 0,
     "portfolio_company_count": 3,
     "market_regions": [
@@ -70,9 +70,9 @@
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-05-28",
-    "latest_disclosed_at": "2026-10-21",
+    "latest_disclosed_at": "2026-12-03",
     "role_counts": {
-      "co_lead": 1,
+      "co_lead": 2,
       "participant": 2
     },
     "round_codes": [
@@ -98,6 +98,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-7ddf72ce3503246f",
+        "funding_insight_id": "FI-27bf6098a0b67129",
+        "event_ids": [
+          "EV-63b0f66cebec60e4"
+        ],
+        "company_entity_id": "EN-c70eca6b0f88f44d",
+        "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
+        "company_name": "Anthropic",
+        "round": "H轮",
+        "round_code": "series_h",
+        "round_original": "Series H",
+        "amount_original": "1220亿美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 122000000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1220 亿美元"
+        },
+        "announced_at": "2026-12-03",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮联合领投",
+        "role_code": "co_lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-b5e22ae086a6b353",
+            "source_url": "https://www.anthropic.com/news/series-h",
+            "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
+            "source_content_hash": "4fc3b58ff2bd91b8",
+            "quote": "The round was co-led by Capital Group, Coatue, D1 Capital Partners, GIC, ICONIQ, and XN.",
+            "quote_hash": "1b22b552c9476b33e7d3fec3fb8ee93a12aa097bc9379c4f61a9e2e05f08b075"
+          }
+        ]
+      },
       {
         "activity_id": "IA-f964740089bf25b8",
         "funding_insight_id": "FI-b875723282f11479",
@@ -221,6 +261,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-b5e22ae086a6b353",
+        "source_url": "https://www.anthropic.com/news/series-h",
+        "source_title": "Anthropic 在 H 轮融资中筹集 $65B，投后估值 $965B",
+        "source_content_hash": "34fdef480dcd03d80fa88f8f2ccaf4fdb9ec78c9e96df4e65cdd08da9b903b24",
+        "quote": "The round was co-led by Capital Group, Coatue, D1 Capital Partners, GIC, ICONIQ, and XN.",
+        "quote_hash": "1b22b552c9476b33e7d3fec3fb8ee93a12aa097bc9379c4f61a9e2e05f08b075"
+      },
+      {
         "source_id": "FISRC-c4c53e6f607010be",
         "source_url": "https://legora.com/blog/series-e",
         "source_title": "Legora raises $550 million Series E at $8.8 billion valuation to accelerate growth",
@@ -235,14 +283,6 @@
         "source_content_hash": "e79999ca03a0833e",
         "quote": "Other investors participating in the round include Seligman Ventures, T. Rowe Price Associates, and Capital Group",
         "quote_hash": "acff2ed86b8e1167ab4139e8981998276858b362a170040a1c2ba5660107bd1d"
-      },
-      {
-        "source_id": "FISRC-b5e22ae086a6b353",
-        "source_url": "https://www.anthropic.com/news/series-h",
-        "source_title": "Anthropic 在 H 轮融资中筹集 $65B，投后估值 $965B",
-        "source_content_hash": "34fdef480dcd03d80fa88f8f2ccaf4fdb9ec78c9e96df4e65cdd08da9b903b24",
-        "quote": "The round was co-led by Capital Group, Coatue, D1 Capital Partners, GIC, ICONIQ, and XN.",
-        "quote_hash": "1b22b552c9476b33e7d3fec3fb8ee93a12aa097bc9379c4f61a9e2e05f08b075"
       }
     ],
     "public_profile": {
@@ -284,12 +324,12 @@
           "source_id": "FISRC-dbf8259066547c8e"
         },
         {
-          "description": "融资来源记录：Legora · E轮 · 2026-10-21 · 本轮参投 · €489 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-c4c53e6f607010be"
+          "description": "融资来源记录：Anthropic · H轮 · 2026-12-03 · 本轮联合领投 · 1220亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-b5e22ae086a6b353"
         },
         {
-          "description": "融资来源记录：Anthropic · H轮 · 2026-05-28 · 本轮联合领投 · $65 billion。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-b5e22ae086a6b353"
+          "description": "融资来源记录：Legora · E轮 · 2026-10-21 · 本轮参投 · €489 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-c4c53e6f607010be"
         }
       ],
       "contacts": [
@@ -335,20 +375,20 @@
           "quote_hash": "acff2ed86b8e1167ab4139e8981998276858b362a170040a1c2ba5660107bd1d"
         },
         {
+          "source_id": "FISRC-b5e22ae086a6b353",
+          "source_url": "https://www.anthropic.com/news/series-h",
+          "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
+          "source_content_hash": "4fc3b58ff2bd91b8",
+          "quote": "The round was co-led by Capital Group, Coatue, D1 Capital Partners, GIC, ICONIQ, and XN.",
+          "quote_hash": "1b22b552c9476b33e7d3fec3fb8ee93a12aa097bc9379c4f61a9e2e05f08b075"
+        },
+        {
           "source_id": "FISRC-c4c53e6f607010be",
           "source_url": "https://legora.com/blog/series-e",
           "source_title": "Legora raises $550 million Series E at $8.8 billion valuation to accelerate growth",
           "source_content_hash": "f3c7efce8da1beb6",
           "quote": "with participation from new investors, including Baron Capital, Capital Group, Fidelity Management & Research Company, Glade Brook Capital Partners, and J.P Morgan",
           "quote_hash": "53b256cbc00c787add4fc6ed2fb5c55f3cdbafe428a00c9bd1e18b2ba37b0f5c"
-        },
-        {
-          "source_id": "FISRC-b5e22ae086a6b353",
-          "source_url": "https://www.anthropic.com/news/series-h",
-          "source_title": "Anthropic 在 H 轮融资中筹集 $65B，投后估值 $965B",
-          "source_content_hash": "34fdef480dcd03d80fa88f8f2ccaf4fdb9ec78c9e96df4e65cdd08da9b903b24",
-          "quote": "The round was co-led by Capital Group, Coatue, D1 Capital Partners, GIC, ICONIQ, and XN.",
-          "quote_hash": "1b22b552c9476b33e7d3fec3fb8ee93a12aa097bc9379c4f61a9e2e05f08b075"
         }
       ],
       "last_verified_at": "2026-09-28"

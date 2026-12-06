@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-04",
-    "currentDate": "2026-12-04",
-    "eventCount": 4619,
+    "latestDataDate": "2026-12-06",
+    "currentDate": "2026-12-06",
+    "eventCount": 4641,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,24 +61,25 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 4,
+    "current_round_count": 5,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 4,
+    "portfolio_company_count": 5,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2023-06-28",
-    "latest_disclosed_at": "2026-10-01",
+    "latest_disclosed_at": "2026-12-03",
     "role_counts": {
-      "lead": 1,
+      "lead": 2,
       "participant": 3
     },
     "round_codes": [
       "seed",
       "series_a",
-      "series_b"
+      "series_b",
+      "undisclosed"
     ],
     "portfolio_companies": [
       {
@@ -97,12 +98,57 @@
         "name": "Sycamore"
       },
       {
+        "entity_id": "EN-98d511fb41dd7566",
+        "canonical_entity_id": "",
+        "name": "Talus Bioscience"
+      },
+      {
         "entity_id": "EN-0d0dd4bc07420a2c",
         "canonical_entity_id": "",
         "name": "Volantis"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-1e679d09a68745ed",
+        "funding_insight_id": "FI-5a2f9b672f8c0b03",
+        "event_ids": [
+          "EV-3551fe143064d404"
+        ],
+        "company_entity_id": "EN-98d511fb41dd7566",
+        "company_canonical_entity_id": "",
+        "company_name": "Talus Bioscience",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "$14 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 14000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1400 万美元"
+        },
+        "announced_at": "2026-12-03",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-2b948769efeea6a0",
+            "source_url": "https://www.genengnews.com/topics/artificial-intelligence/talus-bio-raises-14m-to-scale-structure-free-ai-drug-discovery/",
+            "source_title": "Talus Bio 融资 1400 万美元，以扩展无结构 AI 药物发现",
+            "source_content_hash": "afb5ea8a69b6fe9d32a69ed4cc417ed70740a98204a9f2802bf639537a6df84c",
+            "quote": "closed a $14 million financing round led by Two Bear Capital and Abstract Ventures",
+            "quote_hash": "8212f5048566c90cb27514b6923991acc6f658677c351e47d898641058c73ddc"
+          }
+        ]
+      },
       {
         "activity_id": "IA-7f9455a9418194f0",
         "funding_insight_id": "FI-3a45fb24c3af4f80",
@@ -269,6 +315,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-2b948769efeea6a0",
+        "source_url": "https://www.genengnews.com/topics/artificial-intelligence/talus-bio-raises-14m-to-scale-structure-free-ai-drug-discovery/",
+        "source_title": "Talus Bio 融资 1400 万美元，以扩展无结构 AI 药物发现",
+        "source_content_hash": "afb5ea8a69b6fe9d32a69ed4cc417ed70740a98204a9f2802bf639537a6df84c",
+        "quote": "closed a $14 million financing round led by Two Bear Capital and Abstract Ventures",
+        "quote_hash": "8212f5048566c90cb27514b6923991acc6f658677c351e47d898641058c73ddc"
+      },
+      {
         "source_id": "FISRC-23ff312a843cd717",
         "source_url": "https://manufacturing.economictimes.indiatimes.com/amp/news/hi-tech/volantis-raises-88-million-for-tech-to-connect-ai-memory-chips/134637121",
         "source_title": "Volantis 融资 8800 万美元，用于连接 AI 与内存芯片的技术",
@@ -337,16 +391,16 @@
       "experience_summary": "公开机构介绍聚焦种子和早期投资，官网称其提供创始人支持；未补充未披露的组合公司或绩效数据。",
       "track_record": [
         {
+          "description": "融资来源记录：Talus Bioscience · 轮次未披露 · 2026-12-03 · 本轮领投 · $14 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-2b948769efeea6a0"
+        },
+        {
           "description": "融资来源记录：Volantis · A轮 · 2026-10-01 · 本轮领投 · $88 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-23ff312a843cd717"
         },
         {
           "description": "融资来源记录：Foundational Industries · 种子轮 · 2026-08-01 · 本轮参投 · $25 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-e6ee0cd472bfb792"
-        },
-        {
-          "description": "融资来源记录：Sycamore · 种子轮 · 2026-03-30 · 本轮参投 · $65 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-d354011359557f2f"
         }
       ],
       "contacts": [
@@ -368,6 +422,14 @@
           "quote_hash": "ee09641fb42a8711c08529c77f2d6aae1a1431fdf263ec78808ba995d58d4625"
         },
         {
+          "source_id": "FISRC-2b948769efeea6a0",
+          "source_url": "https://www.genengnews.com/topics/artificial-intelligence/talus-bio-raises-14m-to-scale-structure-free-ai-drug-discovery/",
+          "source_title": "Talus Bio 融资 1400 万美元，以扩展无结构 AI 药物发现",
+          "source_content_hash": "afb5ea8a69b6fe9d32a69ed4cc417ed70740a98204a9f2802bf639537a6df84c",
+          "quote": "closed a $14 million financing round led by Two Bear Capital and Abstract Ventures",
+          "quote_hash": "8212f5048566c90cb27514b6923991acc6f658677c351e47d898641058c73ddc"
+        },
+        {
           "source_id": "FISRC-23ff312a843cd717",
           "source_url": "https://manufacturing.economictimes.indiatimes.com/amp/news/hi-tech/volantis-raises-88-million-for-tech-to-connect-ai-memory-chips/134637121",
           "source_title": "Volantis 融资 8800 万美元，用于连接 AI 与内存芯片的技术",
@@ -382,14 +444,6 @@
           "source_content_hash": "ad03bbee3088b0fc",
           "quote": "with Abstract Ventures, Adverb Ventures, Buckley Ventures, and Offline Ventures participating.",
           "quote_hash": "2ce0e9be3cf5e9aed5bc990ee0d49022addc2585f7073b8da73d3d987b45a249"
-        },
-        {
-          "source_id": "FISRC-d354011359557f2f",
-          "source_url": "https://sycamore.so/press-releases/sycamore-raises-65m-seed/",
-          "source_title": "Sycamore融资6500万美元，为企业打造可信代理操作系统",
-          "source_content_hash": "7c851906b2d8f45f",
-          "quote": "with additional participation from Abstract Ventures, Dell Technologies Capital, 8VC, Fellows Fund, and E14 Fund",
-          "quote_hash": "e443cbfb7f795d800b13ba7a1cba8c2f429b60d8881136f8543d2e9968332aca"
         }
       ],
       "last_verified_at": "2026-09-26",

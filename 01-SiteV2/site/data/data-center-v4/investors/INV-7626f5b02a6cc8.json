@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-04",
-    "currentDate": "2026-12-04",
-    "eventCount": 4619,
+    "latestDataDate": "2026-12-06",
+    "currentDate": "2026-12-06",
+    "eventCount": 4641,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,7 +63,7 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 19,
+    "current_round_count": 21,
     "historical_or_ambiguous_count": 4,
     "portfolio_company_count": 17,
     "market_regions": [
@@ -72,12 +72,12 @@
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2025-05-06",
-    "latest_disclosed_at": "2026-11-16",
+    "latest_disclosed_at": "2026-12-03",
     "role_counts": {
       "co_lead": 2,
       "historical_or_ambiguous": 4,
       "lead": 8,
-      "participant": 9
+      "participant": 11
     },
     "round_codes": [
       "other",
@@ -88,7 +88,8 @@
       "series_d",
       "series_e",
       "series_f",
-      "series_h"
+      "series_h",
+      "undisclosed"
     ],
     "portfolio_companies": [
       {
@@ -178,6 +179,86 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-a2f157cf8c6f521f",
+        "funding_insight_id": "FI-27bf6098a0b67129",
+        "event_ids": [
+          "EV-63b0f66cebec60e4"
+        ],
+        "company_entity_id": "EN-c70eca6b0f88f44d",
+        "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
+        "company_name": "Anthropic",
+        "round": "H轮",
+        "round_code": "series_h",
+        "round_original": "Series H",
+        "amount_original": "1220亿美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 122000000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1220 亿美元"
+        },
+        "announced_at": "2026-12-03",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-b5e22ae086a6b353",
+            "source_url": "https://www.anthropic.com/news/series-h",
+            "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
+            "source_content_hash": "4fc3b58ff2bd91b8",
+            "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
+            "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
+          }
+        ]
+      },
+      {
+        "activity_id": "IA-2789095a91177a92",
+        "funding_insight_id": "FI-2f93a1ed88570f5e",
+        "event_ids": [
+          "EV-49e6e8d023de18cf"
+        ],
+        "company_entity_id": "EN-7d3194f79e645c42",
+        "company_canonical_entity_id": "EN-7d3194f79e645c42",
+        "company_name": "OpenAI",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "$50B",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 50000000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "500 亿美元"
+        },
+        "announced_at": "2026-12-03",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-baca61f09ad04247",
+            "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+            "source_title": "Accelerating the next phase of AI",
+            "source_content_hash": "063bac370a005e54",
+            "quote": "There was also significant participation from a diverse set of global institutions including Altimeter, Appaloosa LP, ARK Invest, affiliated funds of BlackRock, Blackstone, Coatue, D1 Capital Partners, Dragoneer, Fidelity Management & Research Company, Goanna Capital, Insight Partners, The Paragon Group, Sands Capital, Sequoia Capital, Sound Ventures, Temasek, Thrive Capital, UC Investments (University of California CIO Office), and Winslow Capital.",
+            "quote_hash": "4bbd26adbb153cde0df0b705a46b81dae9c9215458fc6415173501b58043ffb3"
+          }
+        ]
+      },
       {
         "activity_id": "IA-1f41844ba92def14",
         "funding_insight_id": "FI-ad6591d548b068cb",
@@ -1080,6 +1161,22 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-b5e22ae086a6b353",
+        "source_url": "https://www.anthropic.com/news/series-h",
+        "source_title": "Anthropic 在 H 轮融资中筹集 $65B，投后估值 $965B",
+        "source_content_hash": "34fdef480dcd03d80fa88f8f2ccaf4fdb9ec78c9e96df4e65cdd08da9b903b24",
+        "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
+        "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
+      },
+      {
+        "source_id": "FISRC-baca61f09ad04247",
+        "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+        "source_title": "Accelerating the next phase of AI",
+        "source_content_hash": "063bac370a005e54",
+        "quote": "There was also significant participation from a diverse set of global institutions including Altimeter, Appaloosa LP, ARK Invest, affiliated funds of BlackRock, Blackstone, Coatue, D1 Capital Partners, Dragoneer, Fidelity Management & Research Company, Goanna Capital, Insight Partners, The Paragon Group, Sands Capital, Sequoia Capital, Sound Ventures, Temasek, Thrive Capital, UC Investments (University of California CIO Office), and Winslow Capital.",
+        "quote_hash": "4bbd26adbb153cde0df0b705a46b81dae9c9215458fc6415173501b58043ffb3"
+      },
+      {
         "source_id": "FISRC-4e9ab0fad1358cd1",
         "source_url": "https://www.eu-startups.com/2026/11/alecto-lands-e18-million-to-scale-its-ai-powered-law-firm-beyond-property-transactions/",
         "source_title": "Alecto 获 €18 million，以将其 AI 驱动的律师事务所业务扩展至房地产交易之外",
@@ -1182,14 +1279,6 @@
         "source_content_hash": "3a191e9f00bd3318",
         "quote": "with participation from Insight Partners who has increased its investment",
         "quote_hash": "7588b36ed010544e044b5bf53636c54ebb118d38c2c61022260e89a7e91d816c"
-      },
-      {
-        "source_id": "FISRC-b5e22ae086a6b353",
-        "source_url": "https://www.anthropic.com/news/series-h",
-        "source_title": "Anthropic 在 H 轮融资中筹集 $65B，投后估值 $965B",
-        "source_content_hash": "34fdef480dcd03d80fa88f8f2ccaf4fdb9ec78c9e96df4e65cdd08da9b903b24",
-        "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
-        "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
       },
       {
         "source_id": "FISRC-f4c8c4cc3e97ab74",
@@ -1313,16 +1402,16 @@
           "source_id": "insight_media"
         },
         {
+          "description": "融资来源记录：Anthropic · H轮 · 2026-12-03 · 本轮参投 · 1220亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-b5e22ae086a6b353"
+        },
+        {
+          "description": "融资来源记录：OpenAI · 轮次未披露 · 2026-12-03 · 本轮参投 · $50B。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-baca61f09ad04247"
+        },
+        {
           "description": "融资来源记录：Alecto · 种子轮 · 2026-11-16 · 本轮领投 · €18 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-4e9ab0fad1358cd1"
-        },
-        {
-          "description": "融资来源记录：Charta Health · B轮 · 2026-11-10 · 本轮领投 · $55 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-e5678cb427ad6e69"
-        },
-        {
-          "description": "融资来源记录：SPARETECH · B轮 · 2026-11-10 · 本轮联合领投 · $20 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-124895804c23694c"
         }
       ],
       "contacts": [
@@ -1380,28 +1469,28 @@
           "quote_hash": "5384858027688c8f977287dfc08a527d40044033e1bf6d0114bdb609ec48472a"
         },
         {
+          "source_id": "FISRC-b5e22ae086a6b353",
+          "source_url": "https://www.anthropic.com/news/series-h",
+          "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
+          "source_content_hash": "4fc3b58ff2bd91b8",
+          "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
+          "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
+        },
+        {
+          "source_id": "FISRC-baca61f09ad04247",
+          "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+          "source_title": "Accelerating the next phase of AI",
+          "source_content_hash": "063bac370a005e54",
+          "quote": "There was also significant participation from a diverse set of global institutions including Altimeter, Appaloosa LP, ARK Invest, affiliated funds of BlackRock, Blackstone, Coatue, D1 Capital Partners, Dragoneer, Fidelity Management & Research Company, Goanna Capital, Insight Partners, The Paragon Group, Sands Capital, Sequoia Capital, Sound Ventures, Temasek, Thrive Capital, UC Investments (University of California CIO Office), and Winslow Capital.",
+          "quote_hash": "4bbd26adbb153cde0df0b705a46b81dae9c9215458fc6415173501b58043ffb3"
+        },
+        {
           "source_id": "FISRC-4e9ab0fad1358cd1",
           "source_url": "https://www.eu-startups.com/2026/11/alecto-lands-e18-million-to-scale-its-ai-powered-law-firm-beyond-property-transactions/",
           "source_title": "Alecto 获 €18 million，以将其 AI 驱动的律师事务所业务扩展至房地产交易之外",
           "source_content_hash": "5aaad66ff952122cd2e6f6fbfae0ea01a710845bb8203d41058532f2b039e796",
           "quote": "The round was led by Insight Partners",
           "quote_hash": "a0ee69b6f7e5d0d2608893d3ab3943f2770e3b6cd099e21bb7c816650c5aaa01"
-        },
-        {
-          "source_id": "FISRC-e5678cb427ad6e69",
-          "source_url": "https://www.prnewswire.com/news-releases/charta-health-raises-55-million-series-b-to-establish-a-shared-standard-of-accuracy-in-healthcare-billing-302934401.html",
-          "source_title": "Charta Health 完成 5500 万美元 B 轮融资，旨在建立医疗账单准确性的共享标准",
-          "source_content_hash": "745052fe5fb1b81cc50c9c8709f4d34889d365592744683070a0e85a65cf7f3d",
-          "quote": "today announced a $55 million Series B round led by Insight Partners",
-          "quote_hash": "a7bc4a4870bed15b7fbba0528a69f83be96e839f2e018422a2dc8b5d220266d4"
-        },
-        {
-          "source_id": "FISRC-124895804c23694c",
-          "source_url": "https://www.prnewswire.com/fi/lehdistotiedotteet/sparetech-raises-20m-series-b-to-help-manufacturers-cut-industrial-spare-parts-inventory-by-60-302935084.html",
-          "source_title": "SPARETECH 完成 2000 万美元 B 轮融资，帮助制造商将工业备件库存削减 60%",
-          "source_content_hash": "f0a2a16668cb5e63863e666e10fecc43c9e7ec2cded5ba06cd1d846ca372bf09",
-          "quote": "Blume Equity and Insight Partners co-led the round, with participation from Headline.",
-          "quote_hash": "b60a47706a76628419a7ecd5c7cd0562db4db6fc054eacec48549400d5f81d43"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -1412,7 +1501,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[19].role": {
+        "activities[21].role": {
           "text": "Series C 参投",
           "source_hash": "40d04e04356cbd3cf6d4e583f8da1f4327d1e6750db0b1f0d3397000376f8f4d",
           "provider": "deepseek",

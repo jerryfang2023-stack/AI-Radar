@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-04",
-    "currentDate": "2026-12-04",
-    "eventCount": 4619,
+    "latestDataDate": "2026-12-06",
+    "currentDate": "2026-12-06",
+    "eventCount": 4641,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,7 +61,7 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 6,
+    "current_round_count": 7,
     "historical_or_ambiguous_count": 2,
     "portfolio_company_count": 5,
     "market_regions": [
@@ -70,10 +70,10 @@
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-02-17",
-    "latest_disclosed_at": "2026-11-19",
+    "latest_disclosed_at": "2026-11-30",
     "role_counts": {
       "historical_or_ambiguous": 2,
-      "participant": 6
+      "participant": 7
     },
     "round_codes": [
       "seed",
@@ -109,6 +109,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-55cfd016782ef15a",
+        "funding_insight_id": "FI-5e262f4194bcc313",
+        "event_ids": [
+          "EV-1694d1e07625153b"
+        ],
+        "company_entity_id": "EN-caace168219ba2e2",
+        "company_canonical_entity_id": "",
+        "company_name": "Boltz",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "Series A",
+        "amount_original": "$110 Million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 110000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1.1 亿美元"
+        },
+        "announced_at": "2026-11-30",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-40dfd1636ee57673",
+            "source_url": "https://pulse2.com/boltz-raises-110-million-to-expand-its-ai-platform-for-drug-discovery/",
+            "source_title": "Boltz 融资 1.1 亿美元，以扩展其用于药物发现的 AI 平台",
+            "source_content_hash": "35b1ba6584d27813906d641275f550836224be3e044e079e07af638458260ffa",
+            "quote": "Returning investors Andreessen Horowitz, Amplify Partners, Zetta Venture Partners and Obvious Ventures participated in the round.",
+            "quote_hash": "0d22bd6c468b441dd023fc16ddc1916f173899dd6aa6d78d8a8e6015ce018071"
+          }
+        ]
+      },
       {
         "activity_id": "IA-2325a7721186650d",
         "funding_insight_id": "FI-ea107fa7dfd1f452",
@@ -416,6 +456,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-40dfd1636ee57673",
+        "source_url": "https://pulse2.com/boltz-raises-110-million-to-expand-its-ai-platform-for-drug-discovery/",
+        "source_title": "Boltz 融资 1.1 亿美元，以扩展其用于药物发现的 AI 平台",
+        "source_content_hash": "35b1ba6584d27813906d641275f550836224be3e044e079e07af638458260ffa",
+        "quote": "Returning investors Andreessen Horowitz, Amplify Partners, Zetta Venture Partners and Obvious Ventures participated in the round.",
+        "quote_hash": "0d22bd6c468b441dd023fc16ddc1916f173899dd6aa6d78d8a8e6015ce018071"
+      },
+      {
         "source_id": "FISRC-ece11f408f6f43fa",
         "source_url": "https://dealroom.co/news/174542-london-s-boltz-raises-110m-series-a-led-by-bessemer-to-scale-its-ai-mode/",
         "source_title": "London's Boltz raises $110M Series A led by Bessemer to scale its AI models for drug discovery",
@@ -543,16 +591,16 @@
           "source_id": "amplify_official_portfolio"
         },
         {
+          "description": "融资来源记录：Boltz · A轮 · 2026-11-30 · 本轮参投 · $110 Million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-40dfd1636ee57673"
+        },
+        {
           "description": "融资来源记录：Boltz · A轮 · 2026-11-19 · 本轮参投 · $110m。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-ece11f408f6f43fa"
         },
         {
           "description": "融资来源记录：Modal · D轮 · 2026-10-14 · 本轮参投 · $750 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-b54b83abf2f3608c"
-        },
-        {
-          "description": "融资来源记录：Engram · 轮次未披露 · 2026-06-23 · 本轮参投 · $98 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-8f5a35fa6bbc977d"
         }
       ],
       "contacts": [
@@ -590,6 +638,14 @@
           "quote_hash": "20f0fa198f9c751f7ee613e09acba365fc863b690c585e23cbea389adce9d1f8"
         },
         {
+          "source_id": "FISRC-40dfd1636ee57673",
+          "source_url": "https://pulse2.com/boltz-raises-110-million-to-expand-its-ai-platform-for-drug-discovery/",
+          "source_title": "Boltz 融资 1.1 亿美元，以扩展其用于药物发现的 AI 平台",
+          "source_content_hash": "35b1ba6584d27813906d641275f550836224be3e044e079e07af638458260ffa",
+          "quote": "Returning investors Andreessen Horowitz, Amplify Partners, Zetta Venture Partners and Obvious Ventures participated in the round.",
+          "quote_hash": "0d22bd6c468b441dd023fc16ddc1916f173899dd6aa6d78d8a8e6015ce018071"
+        },
+        {
           "source_id": "FISRC-ece11f408f6f43fa",
           "source_url": "https://dealroom.co/news/174542-london-s-boltz-raises-110m-series-a-led-by-bessemer-to-scale-its-ai-mode/",
           "source_title": "London's Boltz raises $110M Series A led by Bessemer to scale its AI models for drug discovery",
@@ -604,14 +660,6 @@
           "source_content_hash": "ef996bef620416ce",
           "quote": "including Menlo Ventures, General Catalyst, Redpoint, Lux Capital, Amplify Partners, and Bain Capital Ventures.",
           "quote_hash": "70643ce7995b337732d2320fe1a0146d9b001afb6cf48b6fd70308dddf300333"
-        },
-        {
-          "source_id": "FISRC-8f5a35fa6bbc977d",
-          "source_url": "https://www.prnewswire.com/news-releases/engram-launches-with-98m-to-build-ai-that-actually-knows-your-organization-302807126.html",
-          "source_title": "Engram 获 9800 万美元启动资金，打造真正了解你组织的 AI",
-          "source_content_hash": "84233e0bd6125a00d400175b3458cfa4e54e40e4f3628b44afb41cf22a026195",
-          "quote": "emerged from stealth with $98M in funding from General Catalyst, Kleiner Perkins, Sequoia Capital, Factory, Modern, Amplify Partners, Neo and notable angels and advisors including Assaf Rappaport, co-founder and CEO of Wiz, Andrej Karpathy, co-founder of OpenAI, and Pieter Abbeel, AI and robotics pioneer and co-director of the Berkeley AI Research Lab.",
-          "quote_hash": "42b1511883b23468e7b7d7735d0907aa3cd55bf26be07ab642ceca70cd1a4958"
         }
       ],
       "last_verified_at": "2026-09-25",

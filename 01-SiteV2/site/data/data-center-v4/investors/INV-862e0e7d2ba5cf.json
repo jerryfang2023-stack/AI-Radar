@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-04",
-    "currentDate": "2026-12-04",
-    "eventCount": 4619,
+    "latestDataDate": "2026-12-06",
+    "currentDate": "2026-12-06",
+    "eventCount": 4641,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,7 +63,7 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 40,
+    "current_round_count": 42,
     "historical_or_ambiguous_count": 15,
     "portfolio_company_count": 34,
     "market_regions": [
@@ -72,13 +72,13 @@
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2024-09",
-    "latest_disclosed_at": "2026-11-27",
+    "latest_disclosed_at": "2026-12-03",
     "role_counts": {
       "co_lead": 6,
       "historical_or_ambiguous": 15,
-      "lead": 14,
+      "lead": 15,
       "other_current_round": 1,
-      "participant": 19
+      "participant": 20
     },
     "round_codes": [
       "multi_round",
@@ -266,6 +266,86 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-8e1263635c4d8e8b",
+        "funding_insight_id": "FI-27bf6098a0b67129",
+        "event_ids": [
+          "EV-63b0f66cebec60e4"
+        ],
+        "company_entity_id": "EN-c70eca6b0f88f44d",
+        "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
+        "company_name": "Anthropic",
+        "round": "H轮",
+        "round_code": "series_h",
+        "round_original": "Series H",
+        "amount_original": "1220亿美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 122000000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1220 亿美元"
+        },
+        "announced_at": "2026-12-03",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-b5e22ae086a6b353",
+            "source_url": "https://www.anthropic.com/news/series-h",
+            "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
+            "source_content_hash": "4fc3b58ff2bd91b8",
+            "quote": "led by Altimeter Capital, Dragoneer, Greenoaks, and Sequoia Capital",
+            "quote_hash": "2681edad0e7e808bb4092cd2127a213eb25d454ace1465b2fcb422ac67cd3f5b"
+          }
+        ]
+      },
+      {
+        "activity_id": "IA-3149694f2c35218d",
+        "funding_insight_id": "FI-2f93a1ed88570f5e",
+        "event_ids": [
+          "EV-49e6e8d023de18cf"
+        ],
+        "company_entity_id": "EN-7d3194f79e645c42",
+        "company_canonical_entity_id": "EN-7d3194f79e645c42",
+        "company_name": "OpenAI",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "$50B",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 50000000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "500 亿美元"
+        },
+        "announced_at": "2026-12-03",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-baca61f09ad04247",
+            "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+            "source_title": "Accelerating the next phase of AI",
+            "source_content_hash": "063bac370a005e54",
+            "quote": "There was also significant participation from a diverse set of global institutions including Altimeter, Appaloosa LP, ARK Invest, affiliated funds of BlackRock, Blackstone, Coatue, D1 Capital Partners, Dragoneer, Fidelity Management & Research Company, Goanna Capital, Insight Partners, The Paragon Group, Sands Capital, Sequoia Capital, Sound Ventures, Temasek, Thrive Capital, UC Investments (University of California CIO Office), and Winslow Capital.",
+            "quote_hash": "4bbd26adbb153cde0df0b705a46b81dae9c9215458fc6415173501b58043ffb3"
+          }
+        ]
+      },
       {
         "activity_id": "IA-0f0419e7a9096680",
         "funding_insight_id": "FI-c469fc56ed0f868c",
@@ -2393,6 +2473,22 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-b5e22ae086a6b353",
+        "source_url": "https://www.anthropic.com/news/series-h",
+        "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
+        "source_content_hash": "4fc3b58ff2bd91b8",
+        "quote": "led by Altimeter Capital, Dragoneer, Greenoaks, and Sequoia Capital",
+        "quote_hash": "2681edad0e7e808bb4092cd2127a213eb25d454ace1465b2fcb422ac67cd3f5b"
+      },
+      {
+        "source_id": "FISRC-baca61f09ad04247",
+        "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+        "source_title": "Accelerating the next phase of AI",
+        "source_content_hash": "063bac370a005e54",
+        "quote": "There was also significant participation from a diverse set of global institutions including Altimeter, Appaloosa LP, ARK Invest, affiliated funds of BlackRock, Blackstone, Coatue, D1 Capital Partners, Dragoneer, Fidelity Management & Research Company, Goanna Capital, Insight Partners, The Paragon Group, Sands Capital, Sequoia Capital, Sound Ventures, Temasek, Thrive Capital, UC Investments (University of California CIO Office), and Winslow Capital.",
+        "quote_hash": "4bbd26adbb153cde0df0b705a46b81dae9c9215458fc6415173501b58043ffb3"
+      },
+      {
         "source_id": "FISRC-2cce17f778912ab3",
         "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
         "source_title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
@@ -2908,12 +3004,16 @@
           "source_id": "sequoia_history"
         },
         {
-          "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-27 · 本轮联合领投 · 50亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-2cce17f778912ab3"
+          "description": "融资来源记录：Anthropic · H轮 · 2026-12-03 · 本轮领投 · 1220亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-b5e22ae086a6b353"
         },
         {
-          "description": "融资来源记录：Sierra · F轮 · 2026-11-23 · 本轮参投 · $1.75 billion。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-10ed8c9647ecbbfb"
+          "description": "融资来源记录：OpenAI · 轮次未披露 · 2026-12-03 · 本轮参投 · $50B。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-baca61f09ad04247"
+        },
+        {
+          "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-27 · 本轮联合领投 · 50亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-2cce17f778912ab3"
         }
       ],
       "contacts": [
@@ -2943,28 +3043,28 @@
           "quote_hash": "4a2f68c042b10690a950656cdd8c8d78ddbacadab8cdf2e8a4566b83347cc5ac"
         },
         {
+          "source_id": "FISRC-b5e22ae086a6b353",
+          "source_url": "https://www.anthropic.com/news/series-h",
+          "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
+          "source_content_hash": "4fc3b58ff2bd91b8",
+          "quote": "led by Altimeter Capital, Dragoneer, Greenoaks, and Sequoia Capital",
+          "quote_hash": "2681edad0e7e808bb4092cd2127a213eb25d454ace1465b2fcb422ac67cd3f5b"
+        },
+        {
+          "source_id": "FISRC-baca61f09ad04247",
+          "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
+          "source_title": "Accelerating the next phase of AI",
+          "source_content_hash": "063bac370a005e54",
+          "quote": "There was also significant participation from a diverse set of global institutions including Altimeter, Appaloosa LP, ARK Invest, affiliated funds of BlackRock, Blackstone, Coatue, D1 Capital Partners, Dragoneer, Fidelity Management & Research Company, Goanna Capital, Insight Partners, The Paragon Group, Sands Capital, Sequoia Capital, Sound Ventures, Temasek, Thrive Capital, UC Investments (University of California CIO Office), and Winslow Capital.",
+          "quote_hash": "4bbd26adbb153cde0df0b705a46b81dae9c9215458fc6415173501b58043ffb3"
+        },
+        {
           "source_id": "FISRC-2cce17f778912ab3",
           "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
           "source_title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
           "source_content_hash": "3e7f17016bb74b55",
           "quote": "The round was co-led by Greenoaks and Sequoia Capital",
           "quote_hash": "d6154167c0a299c06b42e1f595574692b8c169e0ff817e7698c090af66bbce67"
-        },
-        {
-          "source_id": "FISRC-10ed8c9647ecbbfb",
-          "source_url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
-          "source_title": "Sierra估值六个月内翻倍至300亿美元，CX领域AI需求激增",
-          "source_content_hash": "a9b6da66e5a7960a722fb3401c5946f7fec1a80a95a68511b0104c5dd75656b7",
-          "quote": "with participation from existing investors who have led previous rounds, including Benchmark, Sequoia, Greenoaks, GV, and Tiger Global",
-          "quote_hash": "0fbc2c10112dcac602d49cb090d7b608cc16470eeb6bd393f6eec7b76ed28f98"
-        },
-        {
-          "source_id": "FISRC-95ff370bf7bf1e30",
-          "source_url": "https://sierra.ai/blog/series-f-30b",
-          "source_title": "Building the digital front door",
-          "source_content_hash": "203b319d8f4eb3d0",
-          "quote": "all our previous lead investors — Benchmark, Sequoia, Greenoaks, GV, and Tiger Global — are doubling down on Sierra",
-          "quote_hash": "8ca5e383cb7eb85ba54eb7eb04e3ea5dd99c46f9fdd7043260d8a8704b16ce32"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -2975,7 +3075,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[40].role": {
+        "activities[42].role": {
           "text": "Seed / Series A 参投（2024年9月）",
           "source_hash": "c3411402f1e86d2923c68d0e84abce44f0b95f63b0018ba2043bab5a9d621936",
           "provider": "deepseek",
@@ -2983,7 +3083,7 @@
           "translated_at": "2026-10-06T00:56:36.371Z",
           "status": "translated"
         },
-        "activities[42].role": {
+        "activities[44].role": {
           "text": "Series D 领投",
           "source_hash": "b1ad54c261addee1c044320cc302024b488ee22b0810e11ab5f9b281dda6d2b7",
           "provider": "deepseek",
@@ -2991,7 +3091,7 @@
           "translated_at": "2026-10-03T00:37:44.351Z",
           "status": "translated"
         },
-        "activities[44].role": {
+        "activities[46].role": {
           "text": "Series C 参投",
           "source_hash": "40d04e04356cbd3cf6d4e583f8da1f4327d1e6750db0b1f0d3397000376f8f4d",
           "provider": "deepseek",
@@ -2999,7 +3099,7 @@
           "translated_at": "2026-10-01T19:38:36.584Z",
           "status": "translated"
         },
-        "activities[45].role": {
+        "activities[47].role": {
           "text": "Series E 领投",
           "source_hash": "690f798efb7982fbdc4a1f48772d7084ecdb7c19aa13a5ca0c6a2b5ade634927",
           "provider": "deepseek",
@@ -3007,7 +3107,7 @@
           "translated_at": "2026-11-04T00:53:48.846Z",
           "status": "translated"
         },
-        "activities[48].role": {
+        "activities[50].role": {
           "text": "Series A 领投",
           "source_hash": "9dc315c2d030c9a91d0875c615446b332950b1124b561ac00b2f3978572ccf24",
           "provider": "deepseek",
