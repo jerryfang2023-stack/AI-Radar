@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-04",
-    "currentDate": "2026-12-04",
-    "eventCount": 4619,
+    "latestDataDate": "2026-12-06",
+    "currentDate": "2026-12-06",
+    "eventCount": 4641,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,27 +61,33 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 4,
+    "current_round_count": 5,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 4,
+    "portfolio_company_count": 5,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-06-10",
-    "latest_disclosed_at": "2026-09-22",
+    "latest_disclosed_at": "2026-12-03",
     "role_counts": {
       "historical_or_ambiguous": 1,
       "lead": 1,
-      "participant": 3
+      "participant": 4
     },
     "round_codes": [
       "seed",
       "series_a",
-      "series_e"
+      "series_e",
+      "series_g"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "FICO-add1d262225075c0",
+        "canonical_entity_id": "",
+        "name": "Baseten"
+      },
       {
         "entity_id": "EN-4b6cef91ffb05303",
         "canonical_entity_id": "",
@@ -104,6 +110,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-cf35e075fb326da4",
+        "funding_insight_id": "FI-98d2d19d61cd28fc",
+        "event_ids": [
+          "EV-2a33cba76b18aef6"
+        ],
+        "company_entity_id": "FICO-add1d262225075c0",
+        "company_canonical_entity_id": "",
+        "company_name": "Baseten",
+        "round": "G轮",
+        "round_code": "series_g",
+        "round_original": "Series G",
+        "amount_original": "$3B",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 3000000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "30 亿美元"
+        },
+        "announced_at": "2026-12-03",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-d6cdfddf3df8b6d6",
+            "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+            "source_title": "推理初创公司 Baseten 以 300 亿美元估值完成 30 亿美元融资",
+            "source_content_hash": "ac8a1ed5102f96f461d725e02e7a5a2200c34938f6311280f9e6bde59b5265a0",
+            "quote": "Additional investors in the latest round include Battery Ventures, BOND, CapitalG, Conviction, D. E. Shaw Ventures, General Atlantic, Greylock, IVP, Nvidia, Sapphire Ventures, Sound Ventures, South Park Commons, 01A, and more.",
+            "quote_hash": "d66d7352d41f4f6d95838aa4b42d51d965b33e94bf95d45e26e137695db5e693"
+          }
+        ]
+      },
       {
         "activity_id": "IA-f5b49d44825096f2",
         "funding_insight_id": "FI-a83cd8c83852046e",
@@ -299,6 +345,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-d6cdfddf3df8b6d6",
+        "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+        "source_title": "推理初创公司 Baseten 以 300 亿美元估值完成 30 亿美元融资",
+        "source_content_hash": "ac8a1ed5102f96f461d725e02e7a5a2200c34938f6311280f9e6bde59b5265a0",
+        "quote": "Additional investors in the latest round include Battery Ventures, BOND, CapitalG, Conviction, D. E. Shaw Ventures, General Atlantic, Greylock, IVP, Nvidia, Sapphire Ventures, Sound Ventures, South Park Commons, 01A, and more.",
+        "quote_hash": "d66d7352d41f4f6d95838aa4b42d51d965b33e94bf95d45e26e137695db5e693"
+      },
+      {
         "source_id": "FISRC-16afc5791c45315a",
         "source_url": "https://techcrunch.com/2026/09/22/snorkel-ai-triples-valuation-to-3-5b-as-demand-for-ai-training-data-booms",
         "source_title": "Snorkel AI 完成 3.5 亿美元 E 轮融资，估值升至 35 亿美元",
@@ -384,16 +438,16 @@
           "source_id": "greylock_firm"
         },
         {
+          "description": "融资来源记录：Baseten · G轮 · 2026-12-03 · 本轮参投 · $3B。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-d6cdfddf3df8b6d6"
+        },
+        {
           "description": "融资来源记录：Snorkel AI · E轮 · 2026-09-22 · 本轮参投 · $350 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-16afc5791c45315a"
         },
         {
           "description": "融资来源记录：Lightfield · A轮 · 2026-09-09 · 本轮参投 · $47 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-c224adac23aa7c1e"
-        },
-        {
-          "description": "融资来源记录：Cognition AI · E轮 · 2026-09-08 · 本轮参投 · $2 Billion。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-61aa8db010b34dfa"
         }
       ],
       "contacts": [
@@ -440,6 +494,14 @@
           "quote_hash": "194f05aeb8a2c405ec300b3421939216eb9fa55244523a7af1789c36f143f839"
         },
         {
+          "source_id": "FISRC-d6cdfddf3df8b6d6",
+          "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+          "source_title": "推理初创公司 Baseten 以 300 亿美元估值完成 30 亿美元融资",
+          "source_content_hash": "ac8a1ed5102f96f461d725e02e7a5a2200c34938f6311280f9e6bde59b5265a0",
+          "quote": "Additional investors in the latest round include Battery Ventures, BOND, CapitalG, Conviction, D. E. Shaw Ventures, General Atlantic, Greylock, IVP, Nvidia, Sapphire Ventures, Sound Ventures, South Park Commons, 01A, and more.",
+          "quote_hash": "d66d7352d41f4f6d95838aa4b42d51d965b33e94bf95d45e26e137695db5e693"
+        },
+        {
           "source_id": "FISRC-16afc5791c45315a",
           "source_url": "https://techcrunch.com/2026/09/22/snorkel-ai-triples-valuation-to-3-5b-as-demand-for-ai-training-data-booms",
           "source_title": "Snorkel AI 完成 3.5 亿美元 E 轮融资，估值升至 35 亿美元",
@@ -454,14 +516,6 @@
           "source_content_hash": "81d75b049cb405908d9b44b898723f084f4c0b349acb89fc8dfa966063eea4f7",
           "quote": "Lightfield today announced a $47 million Series A led by Andreessen Horowitz, including participation from Maverick Capital, Coatue, Audacious, Alumni Ventures, Greylock, and Lightspeed Venture Partners.",
           "quote_hash": "4984ad8ca3ed395614164d9fa67a7c87a60e728f5ea974ca383ac3d00efab0e8"
-        },
-        {
-          "source_id": "FISRC-61aa8db010b34dfa",
-          "source_url": "https://nexnews.org/tech/cognition-ai-raises-2-billion-at-48-billion-valuation-in-andreessen-horowitz-and-accel-backed",
-          "source_title": "Cognition AI 在 Andreessen Horowitz 和 Accel 支持的融资轮中筹集 20 亿美元，估值达 480 亿美元",
-          "source_content_hash": "274ba4a54870c633",
-          "quote": "Participants disclosed by Cognition include firms such as: Benchmark, Bessemer Venture Partners, Kleiner Perkins, Greylock, Lightspeed, Altimeter, Bond Capital, Meritech, T. Rowe Price, Lux Capital, 8VC, D1, DST, Bain Capital Ventures, Alpha Wave, Alkeon, and NVIDIA.",
-          "quote_hash": "f2a0d197e0396b9963280cb96ad06c1d65b66c1c6800d03882dcd58ec19c454a"
         }
       ],
       "last_verified_at": "2026-09-25",

@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-04",
-    "currentDate": "2026-12-04",
-    "eventCount": 4619,
+    "latestDataDate": "2026-12-06",
+    "currentDate": "2026-12-06",
+    "eventCount": 4641,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,7 +61,7 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 7,
+    "current_round_count": 8,
     "historical_or_ambiguous_count": 1,
     "portfolio_company_count": 7,
     "market_regions": [
@@ -70,12 +70,12 @@
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-03-12",
-    "latest_disclosed_at": "2026-11-19",
+    "latest_disclosed_at": "2026-11-30",
     "role_counts": {
       "co_lead": 1,
       "historical_or_ambiguous": 1,
       "lead": 2,
-      "participant": 4
+      "participant": 5
     },
     "round_codes": [
       "seed",
@@ -120,6 +120,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-e1aab54ac679c2c2",
+        "funding_insight_id": "FI-5e262f4194bcc313",
+        "event_ids": [
+          "EV-1694d1e07625153b"
+        ],
+        "company_entity_id": "EN-caace168219ba2e2",
+        "company_canonical_entity_id": "",
+        "company_name": "Boltz",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "Series A",
+        "amount_original": "$110 Million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 110000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1.1 亿美元"
+        },
+        "announced_at": "2026-11-30",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-40dfd1636ee57673",
+            "source_url": "https://pulse2.com/boltz-raises-110-million-to-expand-its-ai-platform-for-drug-discovery/",
+            "source_title": "Boltz 融资 1.1 亿美元，以扩展其用于药物发现的 AI 平台",
+            "source_content_hash": "35b1ba6584d27813906d641275f550836224be3e044e079e07af638458260ffa",
+            "quote": "Corso also named Greycroft, F-Prime and Benchling among the new investors.",
+            "quote_hash": "a78179e039ad98b0d2b9ae99c441fe8eb1fd76f5ec72f398acf23d4569f93bff"
+          }
+        ]
+      },
       {
         "activity_id": "IA-509f3590c4dd9dfc",
         "funding_insight_id": "FI-ea107fa7dfd1f452",
@@ -444,6 +484,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-40dfd1636ee57673",
+        "source_url": "https://pulse2.com/boltz-raises-110-million-to-expand-its-ai-platform-for-drug-discovery/",
+        "source_title": "Boltz 融资 1.1 亿美元，以扩展其用于药物发现的 AI 平台",
+        "source_content_hash": "35b1ba6584d27813906d641275f550836224be3e044e079e07af638458260ffa",
+        "quote": "Corso also named Greycroft, F-Prime and Benchling among the new investors.",
+        "quote_hash": "a78179e039ad98b0d2b9ae99c441fe8eb1fd76f5ec72f398acf23d4569f93bff"
+      },
+      {
         "source_id": "FISRC-ece11f408f6f43fa",
         "source_url": "https://dealroom.co/news/174542-london-s-boltz-raises-110m-series-a-led-by-bessemer-to-scale-its-ai-mode/",
         "source_title": "London's Boltz raises $110M Series A led by Bessemer to scale its AI models for drug discovery",
@@ -561,6 +609,10 @@
           "source_id": "greycroft_investments"
         },
         {
+          "description": "融资来源记录：Boltz · A轮 · 2026-11-30 · 本轮参投 · $110 Million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-40dfd1636ee57673"
+        },
+        {
           "description": "融资来源记录：Boltz · A轮 · 2026-11-19 · 本轮参投 · $110m。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-ece11f408f6f43fa"
         },
@@ -632,6 +684,14 @@
           "quote_hash": "c60ac9f3d066b42d62971147c4f89974f4412cded8d0edeeef8024a3caf034e6"
         },
         {
+          "source_id": "FISRC-40dfd1636ee57673",
+          "source_url": "https://pulse2.com/boltz-raises-110-million-to-expand-its-ai-platform-for-drug-discovery/",
+          "source_title": "Boltz 融资 1.1 亿美元，以扩展其用于药物发现的 AI 平台",
+          "source_content_hash": "35b1ba6584d27813906d641275f550836224be3e044e079e07af638458260ffa",
+          "quote": "Corso also named Greycroft, F-Prime and Benchling among the new investors.",
+          "quote_hash": "a78179e039ad98b0d2b9ae99c441fe8eb1fd76f5ec72f398acf23d4569f93bff"
+        },
+        {
           "source_id": "FISRC-ece11f408f6f43fa",
           "source_url": "https://dealroom.co/news/174542-london-s-boltz-raises-110m-series-a-led-by-bessemer-to-scale-its-ai-mode/",
           "source_title": "London's Boltz raises $110M Series A led by Bessemer to scale its AI models for drug discovery",
@@ -646,14 +706,6 @@
           "source_content_hash": "cc8bef3d921d543f005662af473c08bdb28d09414a2a1db6a1a8e20b22e5a281",
           "quote": "has just announced a $17 million fundraise led by Greycroft",
           "quote_hash": "739240f829edc0a628ecd3bd9f134af86bf01adaefea7c94a97ff3d8c9ad7a11"
-        },
-        {
-          "source_id": "FISRC-dcf45e1aac1af636",
-          "source_url": "https://siliconangle.com/2026/10/01/ai-driven-law-firm-arceus-legal-raises-17m-to-move-beyond-contract-work/",
-          "source_title": "AI 驱动的律师事务所 Arceus Legal 融资 1700 万美元，以拓展合同业务之外的服务",
-          "source_content_hash": "f430492d981a90c520ea713271818099a7fc71620f0a2bccc8a967aed486c7c1",
-          "quote": "Greycroft LP led the round, with participation from Craft Ventures Management, South Park Commons Management and other investors.",
-          "quote_hash": "16e82e23b4fe6222edf4f1fa3be8ff168135fa6e47540af34ed00b3390db238e"
         }
       ],
       "last_verified_at": "2026-09-25",

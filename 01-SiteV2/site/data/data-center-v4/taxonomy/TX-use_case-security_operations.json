@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-04",
-    "currentDate": "2026-12-04",
-    "eventCount": 4619,
+    "latestDataDate": "2026-12-06",
+    "currentDate": "2026-12-06",
+    "eventCount": 4641,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -126,6 +126,7 @@
       "EV-53f4f2a34b3ce1b4",
       "EV-b240fb11e65b018e",
       "EV-bd508dbe4205774f",
+      "EV-9737ecd03fcffc17",
       "EV-4e0c83455341ca42",
       "EV-e86817a838abfc82",
       "EV-5644bf8426cb730d",
@@ -286,12 +287,12 @@
     ],
     "hardwareIds": [],
     "firstSeen": "2026-01-29",
-    "lastSeen": "2026-12-04"
+    "lastSeen": "2026-12-06"
   },
   "events": [
     {
       "id": "EV-af93d6771dbf473c",
-      "dataDate": "2026-12-04",
+      "dataDate": "2026-12-06",
       "date": "2026-12-03",
       "updatedDate": "2026-12-03",
       "eventType": "funding",
@@ -18250,6 +18251,86 @@
       "publisher": "markets.ft.com"
     },
     {
+      "id": "EV-9737ecd03fcffc17",
+      "dataDate": "2026-12-06",
+      "date": "2026-12-05",
+      "updatedDate": "2026-12-05",
+      "eventType": "product_release",
+      "eventTypeLabel": "产品发布",
+      "eventGroup": "模型、产品与服务",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "OpenAI 布罗克曼内部发话：公司上市前要“向钱看”",
+      "originalTitle": "",
+      "subject": "OpenAI",
+      "action": "product_release",
+      "object": "OpenAI 布罗克曼内部发话：公司上市前要“向钱看”",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [
+          {
+            "dimensionId": "use_case",
+            "dimensionName": "应用场景",
+            "id": "security_operations",
+            "name": "安全运营",
+            "entityIds": [
+              "EN-7d3194f79e645c42"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "security_operations",
+          "name": "安全运营",
+          "entityIds": [
+            "EN-7d3194f79e645c42"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "security_operations",
+          "name": "安全运营",
+          "entityIds": [
+            "EN-7d3194f79e645c42"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-7d3194f79e645c42"
+      ],
+      "entityNames": [
+        "OpenAI"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.ithome.com/1/037/328.htm",
+      "publisher": "www.ithome.com"
+    },
+    {
       "id": "EV-4e0c83455341ca42",
       "dataDate": "2026-10-01",
       "date": "2026-10-01",
@@ -18655,7 +18736,7 @@
           "name": "Claude Opus 5.5",
           "type": "产品/服务",
           "ownerNames": [
-            "Google"
+            "Anthropic"
           ]
         }
       ],
@@ -18748,7 +18829,7 @@
           "name": "GPT-6 Astra",
           "type": "产品/服务",
           "ownerNames": [
-            "Meta"
+            "Anthropic"
           ]
         }
       ],
@@ -22556,7 +22637,9 @@
         {
           "name": "Claude Science",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "sourceUrl": "https://marktechpost.com/2026/07/04/anthropic-launches-claude-science-beta",
@@ -22770,7 +22853,9 @@
         {
           "name": "Claude Sonnet 5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "sourceUrl": "https://the-decoder.com/anthropics-new-claude-sonnet-5-closes-the-gap-to-the-pricier-opus-model-series",
@@ -22903,14 +22988,14 @@
           "name": "Mythos-like",
           "type": "产品/服务",
           "ownerNames": [
-            "Sakana AI"
+            "Anthropic"
           ]
         },
         {
           "name": "Asian AI",
           "type": "产品/服务",
           "ownerNames": [
-            "Sakana AI"
+            "Anthropic"
           ]
         }
       ],
@@ -23006,7 +23091,9 @@
         {
           "name": "Mythos",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "sourceUrl": "https://techcrunch.com/2026/06/26/trump-admin-releases-anthropic-mythos-to-be-used-by-more-than-100-us-companies-agencies",
@@ -23733,7 +23820,7 @@
           "name": "Fable 5",
           "type": "产品/服务",
           "ownerNames": [
-            "Amazon"
+            "Anthropic"
           ]
         }
       ],
@@ -23823,14 +23910,14 @@
           "name": "Mythos AI",
           "type": "产品/服务",
           "ownerNames": [
-            "Intel"
+            "Anthropic"
           ]
         },
         {
           "name": "Mythos",
           "type": "产品/服务",
           "ownerNames": [
-            "Intel"
+            "Anthropic"
           ]
         }
       ],
@@ -24039,17 +24126,23 @@
         {
           "name": "Claude Fable 5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Mythos 5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Fable 5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "sourceUrl": "https://ithome.com/0/962/152.htm",
@@ -24139,7 +24232,9 @@
         {
           "name": "Claude Fable 5",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "sourceUrl": "https://techcrunch.com/2026/06/09/anthropics-claude-fable-5-is-a-version-of-mythos-the-public-can-access-today",
@@ -24229,7 +24324,9 @@
         {
           "name": "Fable 5",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "sourceUrl": "https://ithome.com/0/961/945.htm",
@@ -25863,7 +25960,7 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-03",
-      "lastSeen": "2026-12-04"
+      "lastSeen": "2026-12-06"
     },
     {
       "id": "EN-63482586c768cea7",
@@ -25923,8 +26020,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-use_case-security_operations",
-        "TX-product_form-model"
+        "TX-product_form-model",
+        "TX-use_case-security_operations"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-11-03",
@@ -26097,8 +26194,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-use_case-security_operations",
         "TX-product_form-model",
+        "TX-use_case-security_operations",
         "TX-target_user-public_sector_user"
       ],
       "relatedEntityIds": [],
@@ -27032,8 +27129,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-product_form-model",
+        "TX-use_case-security_operations",
         "TX-product_form-end_user_application",
         "TX-product_form-security_software",
         "TX-deployment_model-on_premise"
@@ -27089,8 +27186,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-product_form-model",
+        "TX-use_case-security_operations",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
         "TX-target_user-developer",
@@ -27222,6 +27319,8 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-49e6e8d023de18cf",
+        "EV-63b0f66cebec60e4",
         "EV-9b814b870a214d12",
         "EV-03676f6d56167104",
         "EV-937b99126cc4df09",
@@ -27374,6 +27473,7 @@
         "EV-1c6adfef6f405319",
         "EV-66df35d14361a6cb",
         "EV-3c4d6d70ac763885",
+        "EV-9737ecd03fcffc17",
         "EV-c006d06db6838014",
         "EV-3e41f698057bab5e",
         "EV-49e7226293c03487",
@@ -27663,6 +27763,7 @@
         "EV-02b19ffbe883ee2e",
         "EV-cf496e0f8a56ca97",
         "EV-00834dd71037c7cc",
+        "EV-5085da61040c388b",
         "EV-57717e60d7a07800",
         "EV-215a5f752b8afea5",
         "EV-908b7ddf0f123e99",
@@ -27804,10 +27905,10 @@
       "classificationRefs": [
         "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
+        "TX-product_form-model",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
-        "TX-product_form-model",
         "TX-industry-media_entertainment",
         "TX-use_case-research_discovery",
         "TX-technology-speech_audio",
@@ -27870,7 +27971,7 @@
         "EN-b9db1ff13ae8496e"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-04"
+      "lastSeen": "2026-12-06"
     },
     {
       "id": "EN-449777124b1466a8",
@@ -27905,6 +28006,8 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-60b3c1dfc82b4869",
+        "EV-63b0f66cebec60e4",
         "EV-471935cae3200f2c",
         "EV-638209012a462005",
         "EV-dc10752743c440d9",
@@ -28428,18 +28531,18 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
+        "TX-product_form-compute_cloud_service",
         "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
+        "TX-product_form-model",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
-        "TX-technology-embodied_ai",
         "TX-product_form-enterprise_software_platform",
-        "TX-product_form-model",
         "TX-industry-media_entertainment",
         "TX-use_case-research_discovery",
         "TX-technology-open_weights",
         "TX-industry-legal_services",
-        "TX-product_form-compute_cloud_service",
         "TX-product_form-chip_accelerator",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
@@ -28495,7 +28598,7 @@
         "EN-da20c5952dba19d8"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-11-29"
+      "lastSeen": "2026-12-06"
     },
     {
       "id": "EN-8d4321d936320802",
@@ -28844,22 +28947,22 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
+        "TX-product_form-compute_cloud_service",
         "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
+        "TX-product_form-model",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
-        "TX-technology-embodied_ai",
         "TX-product_form-enterprise_software_platform",
-        "TX-product_form-model",
         "TX-industry-media_entertainment",
-        "TX-use_case-physical_automation",
         "TX-use_case-research_discovery",
+        "TX-use_case-physical_automation",
         "TX-industry-manufacturing",
         "TX-industry-food_hospitality",
         "TX-technology-speech_audio",
         "TX-technology-open_weights",
         "TX-industry-legal_services",
-        "TX-product_form-compute_cloud_service",
         "TX-product_form-chip_accelerator",
         "TX-ai_market_application-chips",
         "TX-ai_market_category-infrastructure_compute",
@@ -28945,8 +29048,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
-        "TX-product_form-model"
+        "TX-product_form-model",
+        "TX-use_case-security_operations"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-08-15",
@@ -28989,10 +29092,10 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
+        "TX-product_form-model",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
-        "TX-product_form-model",
         "TX-technology-speech_audio",
         "TX-industry-telecommunications",
         "TX-use_case-software_development",
@@ -29119,14 +29222,14 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
-        "TX-use_case-security_operations",
         "TX-technology-embodied_ai",
-        "TX-product_form-enterprise_software_platform",
+        "TX-technology-agentic_execution",
         "TX-product_form-model",
+        "TX-use_case-security_operations",
+        "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
-        "TX-use_case-physical_automation",
         "TX-use_case-research_discovery",
+        "TX-use_case-physical_automation",
         "TX-technology-speech_audio",
         "TX-product_form-chip_accelerator",
         "TX-use_case-software_development",
@@ -29184,6 +29287,8 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-910159c43f49c814",
+        "EV-ea6b570541ec28f3",
         "EV-6b76983df1c13857",
         "EV-f8599fbcd337c245",
         "EV-3774a546c9f135e0",
@@ -29512,13 +29617,13 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
+        "TX-product_form-model",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
-        "TX-technology-embodied_ai",
         "TX-product_form-enterprise_software_platform",
-        "TX-product_form-model",
         "TX-industry-media_entertainment",
         "TX-use_case-research_discovery",
         "TX-industry-manufacturing",
@@ -29572,7 +29677,7 @@
         "EN-bdfecbcd7dbf76d2"
       ],
       "firstSeen": "2025-10-09",
-      "lastSeen": "2026-11-28"
+      "lastSeen": "2026-12-06"
     },
     {
       "id": "EN-cbdc46f896784f98",
@@ -29589,8 +29694,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-product_form-model",
+        "TX-use_case-security_operations",
         "TX-technology-computer_use"
       ],
       "relatedEntityIds": [],
@@ -29660,9 +29765,9 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
+        "TX-product_form-model",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
-        "TX-product_form-model",
         "TX-industry-media_entertainment",
         "TX-use_case-research_discovery",
         "TX-industry-manufacturing",
@@ -29954,8 +30059,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-use_case-security_operations",
         "TX-product_form-model",
+        "TX-use_case-security_operations",
         "TX-industry-manufacturing",
         "TX-target_user-business_user",
         "TX-target_user-consumer",
@@ -30078,8 +30183,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
-        "TX-product_form-model"
+        "TX-product_form-model",
+        "TX-use_case-security_operations"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-06-29",

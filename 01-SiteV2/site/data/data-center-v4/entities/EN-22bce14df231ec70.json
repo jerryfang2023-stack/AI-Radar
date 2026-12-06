@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-04",
-    "currentDate": "2026-12-04",
-    "eventCount": 4619,
+    "latestDataDate": "2026-12-06",
+    "currentDate": "2026-12-06",
+    "eventCount": 4641,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,6 +63,7 @@
       "canonical"
     ],
     "eventIds": [
+      "EV-2dd0dd32b27d6728",
       "EV-43717dea3c80f75e"
     ],
     "viewpointIds": [],
@@ -71,10 +72,11 @@
     ],
     "relatedEntityIds": [],
     "firstSeen": "2026-12-01",
-    "lastSeen": "2026-12-04",
+    "lastSeen": "2026-12-06",
     "relationIds": [],
     "groupedEventIds": {
       "fundingAcquisition": [
+        "EV-2dd0dd32b27d6728",
         "EV-43717dea3c80f75e"
       ],
       "deployments": [],
@@ -86,8 +88,35 @@
     },
     "timeline": [
       {
+        "id": "EV-2dd0dd32b27d6728",
+        "dataDate": "2026-12-06",
+        "date": "2026-12-01",
+        "eventType": "funding",
+        "eventTypeLabel": "融资",
+        "eventGroup": "融资与并购",
+        "status": "completed",
+        "statusLabel": "已完成",
+        "title": "HALI BUTTONS 为物理 AI 设备完成 1000 万美元天使轮融资",
+        "displayTags": [
+          {
+            "dimensionId": "technology",
+            "dimensionName": "技术",
+            "id": "embodied_ai",
+            "name": "具身智能",
+            "entityIds": [
+              "EN-22bce14df231ec70"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "entityIds": [
+          "EN-22bce14df231ec70"
+        ]
+      },
+      {
         "id": "EV-43717dea3c80f75e",
-        "dataDate": "2026-12-04",
+        "dataDate": "2026-12-06",
         "date": "2026-12-01",
         "eventType": "funding",
         "eventTypeLabel": "融资",
@@ -125,7 +154,10 @@
       "typeLabel": "技术",
       "valueId": "embodied_ai",
       "eventIds": [
+        "EV-44adce54a016b8bc",
+        "EV-22c9456f8de77c07",
         "EV-2afd1c73713ed3ab",
+        "EV-2dd0dd32b27d6728",
         "EV-43717dea3c80f75e",
         "EV-e0d0a57df0d64210",
         "EV-d03ad90e15e62533",
@@ -267,6 +299,8 @@
         "EV-08f736f61f2b46f3"
       ],
       "entityIds": [
+        "EN-b1a392a5c748031b",
+        "EN-da817ac6c30d7f3c",
         "EN-569ea658b687862d",
         "EN-22bce14df231ec70",
         "EN-5e285f2b2f73ebb8",
@@ -402,7 +436,7 @@
         "HW-1450585d9cd5879f"
       ],
       "firstSeen": "2026-01-12",
-      "lastSeen": "2026-12-04"
+      "lastSeen": "2026-12-06"
     }
   ],
   "fde": [],

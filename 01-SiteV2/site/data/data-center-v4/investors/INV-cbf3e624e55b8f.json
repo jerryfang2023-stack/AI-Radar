@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-04",
-    "currentDate": "2026-12-04",
-    "eventCount": 4619,
+    "latestDataDate": "2026-12-06",
+    "currentDate": "2026-12-06",
+    "eventCount": 4641,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,7 +61,7 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 7,
+    "current_round_count": 8,
     "historical_or_ambiguous_count": 0,
     "portfolio_company_count": 3,
     "market_regions": [
@@ -70,10 +70,10 @@
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2025-03-03",
-    "latest_disclosed_at": "2026-08-19",
+    "latest_disclosed_at": "2026-12-03",
     "role_counts": {
       "lead": 3,
-      "participant": 4
+      "participant": 5
     },
     "round_codes": [
       "multi_round",
@@ -102,6 +102,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-b08d95e877a9f236",
+        "funding_insight_id": "FI-27bf6098a0b67129",
+        "event_ids": [
+          "EV-63b0f66cebec60e4"
+        ],
+        "company_entity_id": "EN-c70eca6b0f88f44d",
+        "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
+        "company_name": "Anthropic",
+        "round": "H轮",
+        "round_code": "series_h",
+        "round_original": "Series H",
+        "amount_original": "1220亿美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 122000000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1220 亿美元"
+        },
+        "announced_at": "2026-12-03",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-b5e22ae086a6b353",
+            "source_url": "https://www.anthropic.com/news/series-h",
+            "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
+            "source_content_hash": "4fc3b58ff2bd91b8",
+            "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
+            "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
+          }
+        ]
+      },
       {
         "activity_id": "IA-aae0bffa49acbd5f",
         "funding_insight_id": "FI-eb9e0a4f4b8c43d9",
@@ -395,6 +435,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-b5e22ae086a6b353",
+        "source_url": "https://www.anthropic.com/news/series-h",
+        "source_title": "Anthropic 在 H 轮融资中筹集 $65B，投后估值 $965B",
+        "source_content_hash": "34fdef480dcd03d80fa88f8f2ccaf4fdb9ec78c9e96df4e65cdd08da9b903b24",
+        "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
+        "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
+      },
+      {
         "source_id": "FISRC-134a8e8124653c90",
         "source_url": "https://www.verdict.co.uk/etched-bags-700m/",
         "source_title": "Etched 以210亿美元估值融资7亿美元，向Jane Street交付首台机架",
@@ -425,14 +473,6 @@
         "source_content_hash": "ae0a2fdbd54bc340",
         "quote": "including VentureTech Alliance, Jane Street, Hudson River Trading, Two Sigma, Ribbit Capital, and Stripes, who led the $500 million round",
         "quote_hash": "8f474813b74ad4ea341140749639ad9699d960b98cee4b622d9b22fdc17e405e"
-      },
-      {
-        "source_id": "FISRC-b5e22ae086a6b353",
-        "source_url": "https://www.anthropic.com/news/series-h",
-        "source_title": "Anthropic 在 H 轮融资中筹集 $65B，投后估值 $965B",
-        "source_content_hash": "34fdef480dcd03d80fa88f8f2ccaf4fdb9ec78c9e96df4e65cdd08da9b903b24",
-        "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
-        "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
       },
       {
         "source_id": "FISRC-c6e81d3e611e6fe3",
@@ -501,16 +541,16 @@
           "source_id": "jane_overview"
         },
         {
+          "description": "融资来源记录：Anthropic · H轮 · 2026-12-03 · 本轮参投 · 1220亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-b5e22ae086a6b353"
+        },
+        {
           "description": "融资来源记录：Etched · D轮 · 2026-08-19 · 本轮领投 · $700m。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-134a8e8124653c90"
         },
         {
           "description": "融资来源记录：Etched · C轮 · 2026-07-23 · 本轮参投 · $300 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-f34324e392a333c0"
-        },
-        {
-          "description": "融资来源记录：Etched · 多轮融资 · 2026-06-30 · 既有投资方（曾领投此前未披露轮次）及本轮参投 · $800 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-5b1fe7cfe0f0cbb5"
         }
       ],
       "contacts": [
@@ -569,6 +609,14 @@
           "quote_hash": "f89bb1300ea1aa5a9e9067ea15a63d705a05a5a27ab2742189e7a87a624cb473"
         },
         {
+          "source_id": "FISRC-b5e22ae086a6b353",
+          "source_url": "https://www.anthropic.com/news/series-h",
+          "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
+          "source_content_hash": "4fc3b58ff2bd91b8",
+          "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
+          "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
+        },
+        {
           "source_id": "FISRC-134a8e8124653c90",
           "source_url": "https://www.verdict.co.uk/etched-bags-700m/",
           "source_title": "Etched 以210亿美元估值融资7亿美元，向Jane Street交付首台机架",
@@ -583,14 +631,6 @@
           "source_content_hash": "fbd60dfb1abe4670",
           "quote": "with participation from SK Hynix, Andreessen Horowitz, Jane Street, and Diffusion",
           "quote_hash": "69bb8526577d001a4d8e2a7b84177296d93bd657b3c2e011f6b6738e80b3b0dc"
-        },
-        {
-          "source_id": "FISRC-5b1fe7cfe0f0cbb5",
-          "source_url": "https://www.techtimes.com/articles/319393/20260630/transformer-chip-startup-etched-exits-stealth-800m-raised-1b-contracts.htm",
-          "source_title": "变压器芯片初创公司Etched结束隐身模式：融资8亿美元，合同金额10亿美元",
-          "source_content_hash": "62358e027589c8c5",
-          "quote": "Jane Street led a previously unannounced round and has invested more than $100 million in Etched in total, according to Bloomberg.",
-          "quote_hash": "1afc9069c43b418b9ff147e885e84ee0da9b10ff0164622e4958be9977c53b06"
         }
       ],
       "last_verified_at": "2026-09-25",

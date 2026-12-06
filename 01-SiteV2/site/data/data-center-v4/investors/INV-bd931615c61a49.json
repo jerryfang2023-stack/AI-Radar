@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-04",
-    "currentDate": "2026-12-04",
-    "eventCount": 4619,
+    "latestDataDate": "2026-12-06",
+    "currentDate": "2026-12-06",
+    "eventCount": 4641,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,22 +61,72 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 0,
+    "current_round_count": 1,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 0,
+    "portfolio_company_count": 1,
     "market_regions": [
-      "CN"
+      "CN",
+      "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
-    "first_disclosed_at": "",
-    "latest_disclosed_at": "",
+    "first_disclosed_at": "2026-12-01",
+    "latest_disclosed_at": "2026-12-01",
     "role_counts": {
-      "historical_or_ambiguous": 1
+      "historical_or_ambiguous": 1,
+      "lead": 1
     },
-    "round_codes": [],
-    "portfolio_companies": [],
+    "round_codes": [
+      "angel"
+    ],
+    "portfolio_companies": [
+      {
+        "entity_id": "EN-22bce14df231ec70",
+        "canonical_entity_id": "",
+        "name": "HALI BUTTONS"
+      }
+    ],
     "activities": [
+      {
+        "activity_id": "IA-8811d6e9a632defb",
+        "funding_insight_id": "FI-b4fb9a913af60f8c",
+        "event_ids": [
+          "EV-2dd0dd32b27d6728"
+        ],
+        "company_entity_id": "EN-22bce14df231ec70",
+        "company_canonical_entity_id": "",
+        "company_name": "HALI BUTTONS",
+        "round": "天使轮",
+        "round_code": "angel",
+        "round_original": "天使轮",
+        "amount_original": "$10M",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 10000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1000 万美元"
+        },
+        "announced_at": "2026-12-01",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-74b309a16514ba02",
+            "source_url": "https://www.zhitongcaijing.com/content/detail/1531641.html",
+            "source_title": "HALI BUTTONS完成近千万美元天使轮融资",
+            "source_content_hash": "2b2ce6b2a7f1362b",
+            "quote": "由源一资本、真知创投、MULAN VENTURES领投",
+            "quote_hash": "8fa9f3315f4aefb041d8ebab5c4b4f9a38803e4eab82bf6860ee86030f6a21b7"
+          }
+        ]
+      },
       {
         "activity_id": "IA-b91a3a89b8d0684b",
         "funding_insight_id": "FI-3734798e9a7f3c5c",
@@ -111,6 +161,14 @@
       }
     ],
     "evidence": [
+      {
+        "source_id": "FISRC-74b309a16514ba02",
+        "source_url": "https://www.zhitongcaijing.com/content/detail/1531641.html",
+        "source_title": "HALI BUTTONS完成近千万美元天使轮融资",
+        "source_content_hash": "2b2ce6b2a7f1362b",
+        "quote": "由源一资本、真知创投、MULAN VENTURES领投",
+        "quote_hash": "8fa9f3315f4aefb041d8ebab5c4b4f9a38803e4eab82bf6860ee86030f6a21b7"
+      },
       {
         "source_id": "FISRC-53ef187e17deac50",
         "source_url": "https://unifuncs.com/s/lVd0EmYJ",
@@ -155,6 +213,10 @@
         {
           "description": "官网列出的联创企业包括多屏未来（INAIR）、萌友智能（ROPET）、趋境科技和光联芯科；另列有孵化投资案例 Viture、百图生科、深度原理。此为官网选例，不代表完整投资组合或退出业绩。",
           "source_id": "verity_portfolio"
+        },
+        {
+          "description": "融资来源记录：HALI BUTTONS · 天使轮 · 2026-12-01 · 本轮领投 · $10M。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-74b309a16514ba02"
         },
         {
           "description": "融资来源记录：趋境科技 · 历史轮次未披露 · 天使轮追投。这是本库收录的披露案例，不代表完整投资组合。",
@@ -308,6 +370,14 @@
           "source_content_hash": "4040ffcfc97f5dc0fa9f42fdc13d4cfab182ebdb81f568c8ae2eb9d28a04920d",
           "quote": "郑云生 斯坦福商学院管理硕士，拥有注册会计师及金融分析师资格。作为CFO曾带领蓝色之星（2007年）和聚美优品（2014年）分别于伦敦和纽约上市，早期在德豪利安达从事审计与尽调，专长于海外上市、内控及审计业务。",
           "quote_hash": "04476687cecf16f5f91e54be8542b78b13bca6def3c353e7959778f8586494a1"
+        },
+        {
+          "source_id": "FISRC-74b309a16514ba02",
+          "source_url": "https://www.zhitongcaijing.com/content/detail/1531641.html",
+          "source_title": "HALI BUTTONS完成近千万美元天使轮融资",
+          "source_content_hash": "2b2ce6b2a7f1362b",
+          "quote": "由源一资本、真知创投、MULAN VENTURES领投",
+          "quote_hash": "8fa9f3315f4aefb041d8ebab5c4b4f9a38803e4eab82bf6860ee86030f6a21b7"
         },
         {
           "source_id": "FISRC-53ef187e17deac50",

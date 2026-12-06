@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-04",
-    "currentDate": "2026-12-04",
-    "eventCount": 4619,
+    "latestDataDate": "2026-12-06",
+    "currentDate": "2026-12-06",
+    "eventCount": 4641,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,23 +61,29 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-11-12",
-    "latest_disclosed_at": "2026-11-12",
+    "latest_disclosed_at": "2026-12-02",
     "role_counts": {
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
+      "seed",
       "series_a"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "FICO-4cee5ca45e608721",
+        "canonical_entity_id": "",
+        "name": "Discovery Loop"
+      },
       {
         "entity_id": "EN-b81b59c4259c46d6",
         "canonical_entity_id": "",
@@ -85,6 +91,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-d5af7fba9f335054",
+        "funding_insight_id": "FI-2a29e250f5d426a7",
+        "event_ids": [
+          "EV-ea6b570541ec28f3"
+        ],
+        "company_entity_id": "FICO-4cee5ca45e608721",
+        "company_canonical_entity_id": "",
+        "company_name": "Discovery Loop",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$1.2 billion",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 1200000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "12 亿美元"
+        },
+        "announced_at": "2026-12-02",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-101567cac501078c",
+            "source_url": "https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
+            "source_title": "前谷歌首席科学家Jeff Dean的AI初创公司Discovery Loop完成12亿美元种子轮融资",
+            "source_content_hash": "c8bd55bd9d0e921788330c721d0471a98a130b486b43a99e3d5373c44275db0c",
+            "quote": "Lightspeed, Kleiner ​Perkins, Doerr Capital and Alphabet (GOOGL.O), opens new tab ​also participated",
+            "quote_hash": "8361918482a4f95e7009d37fce1e86283eb3af6a1e851dba0efb39363465abc1"
+          }
+        ]
+      },
       {
         "activity_id": "IA-7fc991563f45372a",
         "funding_insight_id": "FI-03bb0617eea57ed6",
@@ -128,6 +174,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-101567cac501078c",
+        "source_url": "https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
+        "source_title": "前谷歌首席科学家Jeff Dean的AI初创公司Discovery Loop完成12亿美元种子轮融资",
+        "source_content_hash": "c8bd55bd9d0e921788330c721d0471a98a130b486b43a99e3d5373c44275db0c",
+        "quote": "Lightspeed, Kleiner ​Perkins, Doerr Capital and Alphabet (GOOGL.O), opens new tab ​also participated",
+        "quote_hash": "8361918482a4f95e7009d37fce1e86283eb3af6a1e851dba0efb39363465abc1"
+      },
+      {
         "source_id": "FISRC-91b5c399f66248bf",
         "source_url": "https://www.prnewswire.com/news-releases/mirendil-raises-1b-to-democratize-frontier-ai-rd-302937248.html",
         "source_title": "Mirendil 融资 10 亿美元，推动前沿 AI 研发民主化",
@@ -141,10 +195,14 @@
       "identity_status": "verified",
       "coverage_status": "activity_only",
       "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
-      "summary": "Doerr Capital 当前按“投资组织”收录。最新融资披露记录日期为 2026-11-12；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+      "summary": "Doerr Capital 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-02；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
       "facts": [],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：Discovery Loop · 种子轮 · 2026-12-02 · 本轮参投 · $1.2 billion。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-101567cac501078c"
+        },
         {
           "description": "融资来源记录：Mirendil · A轮 · 2026-11-12 · 本轮参投 · $1B。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-91b5c399f66248bf"
@@ -152,6 +210,14 @@
       ],
       "contacts": [],
       "sources": [
+        {
+          "source_id": "FISRC-101567cac501078c",
+          "source_url": "https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
+          "source_title": "前谷歌首席科学家Jeff Dean的AI初创公司Discovery Loop完成12亿美元种子轮融资",
+          "source_content_hash": "c8bd55bd9d0e921788330c721d0471a98a130b486b43a99e3d5373c44275db0c",
+          "quote": "Lightspeed, Kleiner ​Perkins, Doerr Capital and Alphabet (GOOGL.O), opens new tab ​also participated",
+          "quote_hash": "8361918482a4f95e7009d37fce1e86283eb3af6a1e851dba0efb39363465abc1"
+        },
         {
           "source_id": "FISRC-91b5c399f66248bf",
           "source_url": "https://www.prnewswire.com/news-releases/mirendil-raises-1b-to-democratize-frontier-ai-rd-302937248.html",

@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-04",
-    "currentDate": "2026-12-04",
-    "eventCount": 4619,
+    "latestDataDate": "2026-12-06",
+    "currentDate": "2026-12-06",
+    "eventCount": 4641,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -54,27 +54,27 @@
   },
   "institution": {
     "id": "INV-aa8d5296592c57",
-    "name": "Nvidia Corp",
+    "name": "Nvidia Corp.",
     "aliases": [
-      "Nvidia Corp."
+      "Nvidia Corp"
     ],
     "canonical_entity_id": null,
     "investor_kind": "corporate_investor",
     "investor_kind_label": "企业投资方",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 3,
+    "current_round_count": 4,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 3,
+    "portfolio_company_count": 4,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-07-16",
-    "latest_disclosed_at": "2026-08-10",
+    "latest_disclosed_at": "2026-12-04",
     "role_counts": {
-      "participant": 3
+      "participant": 4
     },
     "round_codes": [
       "series_a",
@@ -88,6 +88,11 @@
         "name": "Anthropic"
       },
       {
+        "entity_id": "EN-1fe1ddb5de3a411d",
+        "canonical_entity_id": "",
+        "name": "Baseten Inc."
+      },
+      {
         "entity_id": "EN-0caee180da9d0f3f",
         "canonical_entity_id": "",
         "name": "Fireworks AI Inc."
@@ -99,6 +104,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-f558bd6ec473526a",
+        "funding_insight_id": "FI-026422a580fdf0a1",
+        "event_ids": [
+          "EV-9e3bb90d4032730e"
+        ],
+        "company_entity_id": "EN-1fe1ddb5de3a411d",
+        "company_canonical_entity_id": "",
+        "company_name": "Baseten Inc.",
+        "round": "G轮",
+        "round_code": "series_g",
+        "round_original": "G 轮",
+        "amount_original": "$3B",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 3000000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "30 亿美元"
+        },
+        "announced_at": "2026-12-04",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-f98e92d5339a39ca",
+            "source_url": "https://siliconangle.com/2026/12/03/ai-cloud-provider-baseten-raises-3b-more-in-funding/",
+            "source_title": "AI 云服务提供商 Baseten 再获 30 亿美元融资",
+            "source_content_hash": "984e48538d52007208c4e50add886db51f89a12792f50cf0968de8a83ee766bf",
+            "quote": "They were joined by more than 20 others including Nvidia Corp. and Alphabet Inc.’s CapitalG startup fund.",
+            "quote_hash": "bed0ad619b21d0d23f8b5c7a00389d6c9ed76d4bef09817e438753e21fba9084"
+          }
+        ]
+      },
       {
         "activity_id": "IA-ed0594c243232295",
         "funding_insight_id": "FI-f55b62cf10cb7c98",
@@ -230,6 +275,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-f98e92d5339a39ca",
+        "source_url": "https://siliconangle.com/2026/12/03/ai-cloud-provider-baseten-raises-3b-more-in-funding/",
+        "source_title": "AI 云服务提供商 Baseten 再获 30 亿美元融资",
+        "source_content_hash": "984e48538d52007208c4e50add886db51f89a12792f50cf0968de8a83ee766bf",
+        "quote": "They were joined by more than 20 others including Nvidia Corp. and Alphabet Inc.’s CapitalG startup fund.",
+        "quote_hash": "bed0ad619b21d0d23f8b5c7a00389d6c9ed76d4bef09817e438753e21fba9084"
+      },
+      {
         "source_id": "FISRC-077b1124fc8e9581",
         "source_url": "https://sg.finance.yahoo.com/news/gic-backed-openai-rival-anthropic-202159553.html",
         "source_title": "GIC-backed OpenAI rival Anthropic finalises US$30 bil funding at US$380 bil value",
@@ -293,16 +346,16 @@
       "milestones": [],
       "track_record": [
         {
+          "description": "融资来源记录：Baseten Inc. · G轮 · 2026-12-04 · 本轮参投 · $3B。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-f98e92d5339a39ca"
+        },
+        {
           "description": "融资来源记录：Anthropic · G轮 · 2026-08-10 · 本轮参投 · $30 billion。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-077b1124fc8e9581"
         },
         {
           "description": "融资来源记录：Volta Infra Holdings Ltd. · A轮 · 2026-08-04 · 本轮参投 · $300 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-21a1d5a2dbf2a3b1"
-        },
-        {
-          "description": "融资来源记录：Fireworks AI Inc. · D轮 · 2026-07-16 · 本轮参投，既有投资方 · $1.505 billion。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-0d89e0712245c55b"
         }
       ],
       "contacts": [
@@ -331,6 +384,14 @@
           "quote_hash": "e00cb59fd098a9c40ac0c70a1e49f3bc34a2507d00e1a763d41b4410f3a21d08"
         },
         {
+          "source_id": "FISRC-f98e92d5339a39ca",
+          "source_url": "https://siliconangle.com/2026/12/03/ai-cloud-provider-baseten-raises-3b-more-in-funding/",
+          "source_title": "AI 云服务提供商 Baseten 再获 30 亿美元融资",
+          "source_content_hash": "984e48538d52007208c4e50add886db51f89a12792f50cf0968de8a83ee766bf",
+          "quote": "They were joined by more than 20 others including Nvidia Corp. and Alphabet Inc.’s CapitalG startup fund.",
+          "quote_hash": "bed0ad619b21d0d23f8b5c7a00389d6c9ed76d4bef09817e438753e21fba9084"
+        },
+        {
           "source_id": "FISRC-077b1124fc8e9581",
           "source_url": "https://sg.finance.yahoo.com/news/gic-backed-openai-rival-anthropic-202159553.html",
           "source_title": "GIC-backed OpenAI rival Anthropic finalises US$30 bil funding at US$380 bil value",
@@ -345,14 +406,6 @@
           "source_content_hash": "2773ebb523149905",
           "quote": "Nvidia Corp. and Michael Dell also participated.",
           "quote_hash": "55a6bf4acbf7e7f73e4201cda2e593db364427212733be824da7eda3a86e3039"
-        },
-        {
-          "source_id": "FISRC-0d89e0712245c55b",
-          "source_url": "https://siliconangle.com/2026/07/16/ai-infrastructure-startup-fireworks-closes-1-5b-round-17-5b-valuation/",
-          "source_title": "AI 基础设施初创公司 Fireworks 完成 15 亿美元融资，估值达 175 亿美元",
-          "source_content_hash": "82ccac3b5ede24d2",
-          "quote": "they were joined by more than a half-dozen other backers, including Nvidia Corp.",
-          "quote_hash": "349e1d2de32bfca75897fb71f2ae9e309579714cee9cf6e5d66274d1f7cc4c43"
         }
       ],
       "last_verified_at": "2026-09-26",

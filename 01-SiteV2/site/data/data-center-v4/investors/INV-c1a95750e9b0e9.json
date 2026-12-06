@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-04",
-    "currentDate": "2026-12-04",
-    "eventCount": 4619,
+    "latestDataDate": "2026-12-06",
+    "currentDate": "2026-12-06",
+    "eventCount": 4641,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,29 +61,35 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 6,
+    "current_round_count": 7,
     "historical_or_ambiguous_count": 2,
-    "portfolio_company_count": 5,
+    "portfolio_company_count": 6,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-03-12",
-    "latest_disclosed_at": "2026-11-13",
+    "latest_disclosed_at": "2026-12-03",
     "role_counts": {
       "historical_or_ambiguous": 2,
       "lead": 1,
-      "participant": 5
+      "participant": 6
     },
     "round_codes": [
       "series_b",
       "series_c",
       "series_d",
       "series_e",
+      "series_g",
       "undisclosed"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "FICO-add1d262225075c0",
+        "canonical_entity_id": "",
+        "name": "Baseten"
+      },
       {
         "entity_id": "EN-f3f2184b56f946c6",
         "canonical_entity_id": "",
@@ -111,6 +117,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-025c948bb164c74b",
+        "funding_insight_id": "FI-98d2d19d61cd28fc",
+        "event_ids": [
+          "EV-2a33cba76b18aef6"
+        ],
+        "company_entity_id": "FICO-add1d262225075c0",
+        "company_canonical_entity_id": "",
+        "company_name": "Baseten",
+        "round": "G轮",
+        "round_code": "series_g",
+        "round_original": "Series G",
+        "amount_original": "$3B",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 3000000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "30 亿美元"
+        },
+        "announced_at": "2026-12-03",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-d6cdfddf3df8b6d6",
+            "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+            "source_title": "推理初创公司 Baseten 以 300 亿美元估值完成 30 亿美元融资",
+            "source_content_hash": "ac8a1ed5102f96f461d725e02e7a5a2200c34938f6311280f9e6bde59b5265a0",
+            "quote": "Additional investors in the latest round include Battery Ventures, BOND, CapitalG, Conviction, D. E. Shaw Ventures, General Atlantic, Greylock, IVP, Nvidia, Sapphire Ventures, Sound Ventures, South Park Commons, 01A, and more.",
+            "quote_hash": "d66d7352d41f4f6d95838aa4b42d51d965b33e94bf95d45e26e137695db5e693"
+          }
+        ]
+      },
       {
         "activity_id": "IA-b4b51f5be2c3353e",
         "funding_insight_id": "FI-f2518c11e9cf385e",
@@ -421,6 +467,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-d6cdfddf3df8b6d6",
+        "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+        "source_title": "推理初创公司 Baseten 以 300 亿美元估值完成 30 亿美元融资",
+        "source_content_hash": "ac8a1ed5102f96f461d725e02e7a5a2200c34938f6311280f9e6bde59b5265a0",
+        "quote": "Additional investors in the latest round include Battery Ventures, BOND, CapitalG, Conviction, D. E. Shaw Ventures, General Atlantic, Greylock, IVP, Nvidia, Sapphire Ventures, Sound Ventures, South Park Commons, 01A, and more.",
+        "quote_hash": "d66d7352d41f4f6d95838aa4b42d51d965b33e94bf95d45e26e137695db5e693"
+      },
+      {
         "source_id": "FISRC-b96c8f1ce3eaba55",
         "source_url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
         "source_title": "AI 智能体初创公司 LangChain 估值达 $3B",
@@ -522,16 +576,16 @@
           "source_id": "ivp_portfolio"
         },
         {
+          "description": "融资来源记录：Baseten · G轮 · 2026-12-03 · 本轮参投 · $3B。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-d6cdfddf3df8b6d6"
+        },
+        {
           "description": "融资来源记录：LangChain · C轮 · 2026-11-13 · 本轮参投 · $300 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-b96c8f1ce3eaba55"
         },
         {
           "description": "融资来源记录：Wabi · 轮次未披露 · 2026-10-29 · 本轮领投 · $55 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-bc01622ffa1cd4de"
-        },
-        {
-          "description": "融资来源记录：Pigment · E轮 · 2026-10-21 · 本轮参投 · $250 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-6737e55341eb5266"
         }
       ],
       "contacts": [
@@ -605,6 +659,14 @@
           "quote_hash": "45c6d385cafc2c7c1cd89245ec618c98351dfe56932b158584276b61a1209828"
         },
         {
+          "source_id": "FISRC-d6cdfddf3df8b6d6",
+          "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+          "source_title": "推理初创公司 Baseten 以 300 亿美元估值完成 30 亿美元融资",
+          "source_content_hash": "ac8a1ed5102f96f461d725e02e7a5a2200c34938f6311280f9e6bde59b5265a0",
+          "quote": "Additional investors in the latest round include Battery Ventures, BOND, CapitalG, Conviction, D. E. Shaw Ventures, General Atlantic, Greylock, IVP, Nvidia, Sapphire Ventures, Sound Ventures, South Park Commons, 01A, and more.",
+          "quote_hash": "d66d7352d41f4f6d95838aa4b42d51d965b33e94bf95d45e26e137695db5e693"
+        },
+        {
           "source_id": "FISRC-b96c8f1ce3eaba55",
           "source_url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
           "source_title": "AI 智能体初创公司 LangChain 估值达 $3B",
@@ -619,14 +681,6 @@
           "source_content_hash": "23c10dda6f07e5b9c44625c71399ea47dafc1e57e4bc4b8f87d6c3992821f0f6",
           "quote": "said Alex Lim, general partner at IVP, which led the new round",
           "quote_hash": "beb8e363fb8d65b677a46a2140bb8b1b86c1cc9d592b24c8fe7aeba0bb46de73"
-        },
-        {
-          "source_id": "FISRC-6737e55341eb5266",
-          "source_url": "https://www.prnewswire.com/news-releases/pigment-raises-250m-at-2-3b-valuation-302914892.html",
-          "source_title": "Pigment 以 23 亿美元估值完成 2.5 亿美元融资",
-          "source_content_hash": "c89d948f6967209dd9f412812caed7f01db5cb24023fb6724f700674d6b1bffd",
-          "quote": "The round was led by Scaleup Europe Fund, managed by EQT, with participation from WIL (World Innovation Lab), existing investors including Greenoaks, ICONIQ, IVP, and Meritech, and a planned investment from NVIDIA.",
-          "quote_hash": "484e57fd99114a3f22f54cb6728e31aa83b727cf034795ed781df97d2494ef75"
         }
       ],
       "identity_status": "verified",
@@ -636,7 +690,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[6].role": {
+        "activities[7].role": {
           "text": "Series C 参投",
           "source_hash": "40d04e04356cbd3cf6d4e583f8da1f4327d1e6750db0b1f0d3397000376f8f4d",
           "provider": "deepseek",
