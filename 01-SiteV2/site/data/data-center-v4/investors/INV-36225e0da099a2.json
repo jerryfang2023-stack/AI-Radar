@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,23 +61,29 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2025-11-05",
-    "latest_disclosed_at": "2025-11-05",
+    "latest_disclosed_at": "2026-11-30",
     "role_counts": {
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
+      "seed",
       "series_b"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-160ddbde1a7c7328",
+        "canonical_entity_id": "",
+        "name": "Hardshell"
+      },
       {
         "entity_id": "EN-7035f6607ad2d162",
         "canonical_entity_id": "",
@@ -85,6 +91,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-96525c463d9a0b73",
+        "funding_insight_id": "FI-608c964d02048414",
+        "event_ids": [
+          "EV-54c6b93583802db9"
+        ],
+        "company_entity_id": "EN-160ddbde1a7c7328",
+        "company_canonical_entity_id": "",
+        "company_name": "Hardshell",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$5M",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 5000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "500 万美元"
+        },
+        "announced_at": "2026-11-30",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-5aaefd800b1fbb71",
+            "source_url": "https://hardshell.ai/posts/hardshell-raises-5m-seed-round",
+            "source_title": "Hardshell 完成 500 万美元种子轮融资，保障企业 AI 数据层安全",
+            "source_content_hash": "72c71ca74047dde83ef6e9bd8157ce5377bd70a7ab68dfa6df9d7d15617d52c7",
+            "quote": "The round included participation from VTC Ventures, CAV Angels, Front Porch Venture Partners, and Blu Ventures",
+            "quote_hash": "318b6c89237d7d89c30ed9cd5f521516aff2acbc1fe9471f8bb73b32a2be1974"
+          }
+        ]
+      },
       {
         "activity_id": "IA-04fd02d8931323b1",
         "funding_insight_id": "FI-a1e0649c0b730f39",
@@ -127,6 +173,14 @@
       }
     ],
     "evidence": [
+      {
+        "source_id": "FISRC-5aaefd800b1fbb71",
+        "source_url": "https://hardshell.ai/posts/hardshell-raises-5m-seed-round",
+        "source_title": "Hardshell 完成 500 万美元种子轮融资，保障企业 AI 数据层安全",
+        "source_content_hash": "72c71ca74047dde83ef6e9bd8157ce5377bd70a7ab68dfa6df9d7d15617d52c7",
+        "quote": "The round included participation from VTC Ventures, CAV Angels, Front Porch Venture Partners, and Blu Ventures",
+        "quote_hash": "318b6c89237d7d89c30ed9cd5f521516aff2acbc1fe9471f8bb73b32a2be1974"
+      },
       {
         "source_id": "FISRC-fa41049d7cbdf303",
         "source_url": "https://finance.yahoo.com/news/procurement-sciences-closes-30-million-130000493.html",
@@ -204,6 +258,10 @@
           "source_id": "blu_home"
         },
         {
+          "description": "融资来源记录：Hardshell · 种子轮 · 2026-11-30 · 本轮参投 · $5M。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-5aaefd800b1fbb71"
+        },
+        {
           "description": "融资来源记录：Procurement Sciences · B轮 · 2025-11-05 · 既有投资方，本轮参投 · $30 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-fa41049d7cbdf303"
         }
@@ -272,6 +330,14 @@
           "source_content_hash": "de65b3379825f97375cade4e33821ff0574abb71aa7f004317dd877d758b638e",
           "quote": "Mike is a partner at Blu Venture Investors, a co-founder and partner of WISE Gateway LLC",
           "quote_hash": "462b68dff48a7ef1f1812dca20757df5d029afcc724d5ce115403b061680c5d1"
+        },
+        {
+          "source_id": "FISRC-5aaefd800b1fbb71",
+          "source_url": "https://hardshell.ai/posts/hardshell-raises-5m-seed-round",
+          "source_title": "Hardshell 完成 500 万美元种子轮融资，保障企业 AI 数据层安全",
+          "source_content_hash": "72c71ca74047dde83ef6e9bd8157ce5377bd70a7ab68dfa6df9d7d15617d52c7",
+          "quote": "The round included participation from VTC Ventures, CAV Angels, Front Porch Venture Partners, and Blu Ventures",
+          "quote_hash": "318b6c89237d7d89c30ed9cd5f521516aff2acbc1fe9471f8bb73b32a2be1974"
         },
         {
           "source_id": "FISRC-fa41049d7cbdf303",

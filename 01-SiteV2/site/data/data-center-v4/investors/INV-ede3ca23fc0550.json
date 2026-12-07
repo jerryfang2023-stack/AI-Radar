@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,30 +61,76 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "CN"
     ],
-    "china_market_activity_count": 1,
-    "china_market_company_count": 1,
+    "china_market_activity_count": 2,
+    "china_market_company_count": 2,
     "first_disclosed_at": "2026-06-24",
-    "latest_disclosed_at": "2026-06-24",
+    "latest_disclosed_at": "2026-11-30",
     "role_counts": {
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
-      "angel"
+      "angel",
+      "seed"
     ],
     "portfolio_companies": [
       {
         "entity_id": "EN-6cd75e3a78395793",
         "canonical_entity_id": "EN-6cd75e3a78395793",
         "name": "知跃空间智能"
+      },
+      {
+        "entity_id": "EN-8105165d207c4f3c",
+        "canonical_entity_id": "",
+        "name": "WorldX（无限认知）"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-18cba38a68a5e650",
+        "funding_insight_id": "FI-27fed67dc5615a79",
+        "event_ids": [
+          "EV-6321a44f66d77066"
+        ],
+        "company_entity_id": "EN-8105165d207c4f3c",
+        "company_canonical_entity_id": "",
+        "company_name": "WorldX（无限认知）",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "近亿元",
+        "amount_normalized": {
+          "currency": "CNY",
+          "value": 100000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "approximate",
+          "display_zh": "约 1 亿元"
+        },
+        "announced_at": "2026-11-30",
+        "market_region": "CN",
+        "china_market_match": true,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-4662012ba56f5c9e",
+            "source_url": "https://cn.ai123.com/news/19470",
+            "source_title": "WorldX（无限认知）完成近亿元种子轮融资 推进物理原生世界模型",
+            "source_content_hash": "f1d892f1cfe69ff1ad4db23f8ada082f82ceca92737c8e126ab2db13a422013e",
+            "quote": "本轮由英诺科创基金领投，梅花创投、驰星创投跟投",
+            "quote_hash": "e08517578d8e689804f77b34712ae18ae0c6b9aec10fe856ff11b2e2ece655ff"
+          }
+        ]
+      },
       {
         "activity_id": "IA-8e6ba8142c034746",
         "funding_insight_id": "FI-a23f361cdc15f347",
@@ -127,6 +173,14 @@
       }
     ],
     "evidence": [
+      {
+        "source_id": "FISRC-4662012ba56f5c9e",
+        "source_url": "https://cn.ai123.com/news/19470",
+        "source_title": "WorldX（无限认知）完成近亿元种子轮融资 推进物理原生世界模型",
+        "source_content_hash": "f1d892f1cfe69ff1ad4db23f8ada082f82ceca92737c8e126ab2db13a422013e",
+        "quote": "本轮由英诺科创基金领投，梅花创投、驰星创投跟投",
+        "quote_hash": "e08517578d8e689804f77b34712ae18ae0c6b9aec10fe856ff11b2e2ece655ff"
+      },
       {
         "source_id": "FISRC-93d4a052ba2f7977",
         "source_url": "https://news.pedaily.cn/20260623/132658.shtml",
@@ -204,6 +258,10 @@
           "source_id": "chixing_prospectus"
         },
         {
+          "description": "融资来源记录：WorldX（无限认知） · 种子轮 · 2026-11-30 · 本轮参投 · 近亿元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-4662012ba56f5c9e"
+        },
+        {
           "description": "融资来源记录：知跃空间智能 · 天使轮 · 2026-06-24 · 本轮参投 · 数亿元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-93d4a052ba2f7977"
         }
@@ -217,6 +275,14 @@
           "source_content_hash": "5daf68a33ca905ae64cfff9eb1372437b7775ae98b38b963de6ee4a932f029e6",
           "quote": "驰星创投为一家投资于早期科技项目的产业基金，思必驰作为发起人之一参与了该基金的设立。该基金主要设立了苏州睿思通、驰星睿远以及驰星睿启三个投资主体。驰星泽和为驰星睿远及驰星睿启的执行事务合伙人。",
           "quote_hash": "9f5d5565ce46abb241cad51cef9c81570521565c61f5b53daf1f45e6619c4708"
+        },
+        {
+          "source_id": "FISRC-4662012ba56f5c9e",
+          "source_url": "https://cn.ai123.com/news/19470",
+          "source_title": "WorldX（无限认知）完成近亿元种子轮融资 推进物理原生世界模型",
+          "source_content_hash": "f1d892f1cfe69ff1ad4db23f8ada082f82ceca92737c8e126ab2db13a422013e",
+          "quote": "本轮由英诺科创基金领投，梅花创投、驰星创投跟投",
+          "quote_hash": "e08517578d8e689804f77b34712ae18ae0c6b9aec10fe856ff11b2e2ece655ff"
         },
         {
           "source_id": "FISRC-93d4a052ba2f7977",

@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,25 +61,23 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 3,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 3,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-04-16",
-    "latest_disclosed_at": "2026-12-03",
+    "latest_disclosed_at": "2026-09-17",
     "role_counts": {
-      "co_lead": 1,
       "lead": 1,
       "participant": 1
     },
     "round_codes": [
       "other",
-      "series_f",
-      "undisclosed"
+      "series_f"
     ],
     "portfolio_companies": [
       {
@@ -88,57 +86,12 @@
         "name": "Crusoe"
       },
       {
-        "entity_id": "EN-7d3194f79e645c42",
-        "canonical_entity_id": "EN-7d3194f79e645c42",
-        "name": "OpenAI"
-      },
-      {
         "entity_id": "EN-7dfadeb219464a45",
         "canonical_entity_id": "",
         "name": "Zūm"
       }
     ],
     "activities": [
-      {
-        "activity_id": "IA-4f6ca425cd8af550",
-        "funding_insight_id": "FI-2f93a1ed88570f5e",
-        "event_ids": [
-          "EV-49e6e8d023de18cf"
-        ],
-        "company_entity_id": "EN-7d3194f79e645c42",
-        "company_canonical_entity_id": "EN-7d3194f79e645c42",
-        "company_name": "OpenAI",
-        "round": "轮次未披露",
-        "round_code": "undisclosed",
-        "round_original": "轮次未披露",
-        "amount_original": "$50B",
-        "amount_normalized": {
-          "currency": "USD",
-          "value": 50000000000,
-          "min_value": null,
-          "max_value": null,
-          "unit": "base",
-          "status": "exact",
-          "display_zh": "500 亿美元"
-        },
-        "announced_at": "2026-12-03",
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "disclosure_status": "partially_disclosed",
-        "scope": "current_round",
-        "role": "本轮联合领投",
-        "role_code": "co_lead",
-        "evidence": [
-          {
-            "source_id": "FISRC-baca61f09ad04247",
-            "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-            "source_title": "Accelerating the next phase of AI",
-            "source_content_hash": "063bac370a005e54",
-            "quote": "SoftBank co-led the round alongside a16z, D. E. Shaw Ventures, MGX, TPG, and accounts advised by T. Rowe Price Associates, Inc.",
-            "quote_hash": "ff20c2f1776309de37196c5f3b599115f39557c805c30f96094dd461468a0294"
-          }
-        ]
-      },
       {
         "activity_id": "IA-628db661e6a26920",
         "funding_insight_id": "FI-72df07926e3369ef",
@@ -231,14 +184,6 @@
     ],
     "evidence": [
       {
-        "source_id": "FISRC-baca61f09ad04247",
-        "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-        "source_title": "Accelerating the next phase of AI",
-        "source_content_hash": "063bac370a005e54",
-        "quote": "SoftBank co-led the round alongside a16z, D. E. Shaw Ventures, MGX, TPG, and accounts advised by T. Rowe Price Associates, Inc.",
-        "quote_hash": "ff20c2f1776309de37196c5f3b599115f39557c805c30f96094dd461468a0294"
-      },
-      {
         "source_id": "FISRC-5fc65e3f4fb1b347",
         "source_url": "https://kingliber.com/the-ai-infrastructure-boom-crusoe-secures-3-9-billion-series-f-at-a-30-9-billion-valuation-to-power-the-next-generation-of-compute/",
         "source_title": "The AI Infrastructure Boom: Crusoe Secures $3.9 Billion Series F at a $30.9 Billion Valuation to Power the Next Generation of Compute – King Liber",
@@ -288,10 +233,6 @@
         {
           "description": "TPG 官方公告说明其通过 The Rise Funds 向 Zūm 投资。",
           "source_id": "PROFILE-9142e951eb1c6443d9b1"
-        },
-        {
-          "description": "融资来源记录：OpenAI · 轮次未披露 · 2026-12-03 · 本轮联合领投 · $50B。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-baca61f09ad04247"
         },
         {
           "description": "融资来源记录：Crusoe · F轮 · 2026-09-17 · 本轮参投 · $3.9B。这是本库收录的披露案例，不代表完整投资组合。",
@@ -349,14 +290,6 @@
           "quote_hash": "2b8b9010fb9815fcb17621df541d2807482a1e28992cdc184620b4797ad2ea97"
         },
         {
-          "source_id": "FISRC-baca61f09ad04247",
-          "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-          "source_title": "Accelerating the next phase of AI",
-          "source_content_hash": "063bac370a005e54",
-          "quote": "SoftBank co-led the round alongside a16z, D. E. Shaw Ventures, MGX, TPG, and accounts advised by T. Rowe Price Associates, Inc.",
-          "quote_hash": "ff20c2f1776309de37196c5f3b599115f39557c805c30f96094dd461468a0294"
-        },
-        {
           "source_id": "FISRC-5fc65e3f4fb1b347",
           "source_url": "https://kingliber.com/the-ai-infrastructure-boom-crusoe-secures-3-9-billion-series-f-at-a-30-9-billion-valuation-to-power-the-next-generation-of-compute/",
           "source_title": "The AI Infrastructure Boom: Crusoe Secures $3.9 Billion Series F at a $30.9 Billion Valuation to Power the Next Generation of Compute – King Liber",
@@ -371,6 +304,14 @@
           "source_content_hash": "33d8cac4ac6987034e3cf1cdf7126fae5b277936a09efac633d6463e53a7d130",
           "quote": "Zūm, the leader in Connected Mobility Experience (CMX™), today announced a $100 million strategic investment from TPG",
           "quote_hash": "a502a704a59be461013aff314bdd6023605b176c26fd0e0b0e5690737162aaeb"
+        },
+        {
+          "source_id": "FISRC-dd82a86f0e9c67ca",
+          "source_url": "https://www.ridezum.com/press-release/zum-raises-100-million-from-tpg-to-accelerate-zums-connected-mobility-experience-cmx-and-for-continued-growth-and-expansion",
+          "source_title": "Zum Raises $100 Million From TPG to Accelerate Zum’s Connected Mobility Experience (CMX) and for Continued Growth and Expansion",
+          "source_content_hash": "1bb92a26638b3c5b",
+          "quote": "today announced a $100 million investment from TPG",
+          "quote_hash": "aa30f748afae27d629622aa726cb18835a63070fcd2838d0d6ec7a358d740abc"
         }
       ],
       "last_verified_at": "2026-10-04"

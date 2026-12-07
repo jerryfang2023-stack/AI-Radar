@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,22 +61,71 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 0,
+    "current_round_count": 1,
     "historical_or_ambiguous_count": 2,
-    "portfolio_company_count": 0,
+    "portfolio_company_count": 1,
     "market_regions": [
       "CN"
     ],
-    "china_market_activity_count": 0,
-    "china_market_company_count": 0,
+    "china_market_activity_count": 1,
+    "china_market_company_count": 1,
     "first_disclosed_at": "2025-01",
-    "latest_disclosed_at": "2025-01",
+    "latest_disclosed_at": "2026-12-02",
     "role_counts": {
-      "historical_or_ambiguous": 2
+      "historical_or_ambiguous": 2,
+      "participant": 1
     },
-    "round_codes": [],
-    "portfolio_companies": [],
+    "round_codes": [
+      "undisclosed"
+    ],
+    "portfolio_companies": [
+      {
+        "entity_id": "EN-da6fab9f6018515f",
+        "canonical_entity_id": "",
+        "name": "翼华科技"
+      }
+    ],
     "activities": [
+      {
+        "activity_id": "IA-878728f977caa233",
+        "funding_insight_id": "FI-d9a622b3c3474d20",
+        "event_ids": [
+          "EV-a537849e1762c9b5"
+        ],
+        "company_entity_id": "EN-da6fab9f6018515f",
+        "company_canonical_entity_id": "",
+        "company_name": "翼华科技",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "超10亿元",
+        "amount_normalized": {
+          "currency": "CNY",
+          "value": 1000000000,
+          "min_value": 1000000000,
+          "max_value": null,
+          "unit": "base",
+          "status": "lower_bound",
+          "display_zh": "超过 10 亿元"
+        },
+        "announced_at": "2026-12-02",
+        "market_region": "CN",
+        "china_market_match": true,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-5a2aa260e79670e2",
+            "source_url": "https://news.qq.com/rain/a/20261202A06VQO00",
+            "source_title": "超10亿元融资背后：AI算力竞争为何更看重网络互联与芯片加速",
+            "source_content_hash": "6f202d915009d3bc269043b57dabe3ffb7929d83e12ae545feae3a9964cc702a",
+            "quote": "相关融资由小米产投、北京京能、万界数据、建投投资、招银国际、临港数科、中金汇融、鲁信创投、川商基金、京国瑞、金浦投资等产业资本与财务投资机构参与，泰合资本担任长期财务顾问。",
+            "quote_hash": "2933835287ef64032d060df3900a64eae5d769c21c43e194aba66076ce85be5a"
+          }
+        ]
+      },
       {
         "activity_id": "IA-686ac932e32a89b8",
         "funding_insight_id": "FI-dc68253303dac9b5",
@@ -144,6 +193,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-5a2aa260e79670e2",
+        "source_url": "https://news.qq.com/rain/a/20261202A06VQO00",
+        "source_title": "超10亿元融资背后：AI算力竞争为何更看重网络互联与芯片加速",
+        "source_content_hash": "6f202d915009d3bc269043b57dabe3ffb7929d83e12ae545feae3a9964cc702a",
+        "quote": "相关融资由小米产投、北京京能、万界数据、建投投资、招银国际、临港数科、中金汇融、鲁信创投、川商基金、京国瑞、金浦投资等产业资本与财务投资机构参与，泰合资本担任长期财务顾问。",
+        "quote_hash": "2933835287ef64032d060df3900a64eae5d769c21c43e194aba66076ce85be5a"
+      },
+      {
         "source_id": "FISRC-ca5c9f62e4d3f2f3",
         "source_url": "https://news.pedaily.cn/202607/566303.shtml",
         "source_title": "首发| 面壁智能融资超50亿，估值超200亿",
@@ -195,6 +252,10 @@
       "milestones": [],
       "track_record": [
         {
+          "description": "融资来源记录：翼华科技 · 轮次未披露 · 2026-12-02 · 本轮参投 · 超10亿元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-5a2aa260e79670e2"
+        },
+        {
           "description": "融资来源记录：北京面壁智能科技股份有限公司 · 历史轮次未披露 · 2025-01 · 2025年12月融资参投。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-ca5c9f62e4d3f2f3"
         },
@@ -220,6 +281,14 @@
           "source_content_hash": "6ce0d965d87b3e2e5d5303a22c6bbbe76f4e66ea0105b24283b1ae67d2d14416",
           "quote": "該基金由京國瑞擔任管理人，京國瑞是北京國管旗下的PE投資平臺，具有豐富的投資管理經驗。其管理的基金主要投資于市委、市政府重大項目及符合首都功能定位、滿足投資要求的市場化項目。",
           "quote_hash": "3b7bd5f535f2b0b58bfb2aab738ed6d29fcba820ccdd1f54044db693e9688037"
+        },
+        {
+          "source_id": "FISRC-5a2aa260e79670e2",
+          "source_url": "https://news.qq.com/rain/a/20261202A06VQO00",
+          "source_title": "超10亿元融资背后：AI算力竞争为何更看重网络互联与芯片加速",
+          "source_content_hash": "6f202d915009d3bc269043b57dabe3ffb7929d83e12ae545feae3a9964cc702a",
+          "quote": "相关融资由小米产投、北京京能、万界数据、建投投资、招银国际、临港数科、中金汇融、鲁信创投、川商基金、京国瑞、金浦投资等产业资本与财务投资机构参与，泰合资本担任长期财务顾问。",
+          "quote_hash": "2933835287ef64032d060df3900a64eae5d769c21c43e194aba66076ce85be5a"
         },
         {
           "source_id": "FISRC-ca5c9f62e4d3f2f3",

@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,9 +61,9 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 13,
-    "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 9,
+    "current_round_count": 11,
+    "historical_or_ambiguous_count": 0,
+    "portfolio_company_count": 8,
     "market_regions": [
       "CN",
       "GLOBAL"
@@ -71,11 +71,10 @@
     "china_market_activity_count": 1,
     "china_market_company_count": 1,
     "first_disclosed_at": "2026-01-06",
-    "latest_disclosed_at": "2026-12-03",
+    "latest_disclosed_at": "2026-11-27",
     "role_counts": {
-      "co_lead": 4,
-      "historical_or_ambiguous": 1,
-      "participant": 9
+      "co_lead": 3,
+      "participant": 8
     },
     "round_codes": [
       "series_b",
@@ -83,8 +82,7 @@
       "series_e",
       "series_g",
       "series_h",
-      "strategic",
-      "undisclosed"
+      "strategic"
     ],
     "portfolio_companies": [
       {
@@ -123,97 +121,12 @@
         "name": "Isomorphic Labs"
       },
       {
-        "entity_id": "EN-7d3194f79e645c42",
-        "canonical_entity_id": "EN-7d3194f79e645c42",
-        "name": "OpenAI"
-      },
-      {
         "entity_id": "EN-6fcba5d96a4fadfd",
         "canonical_entity_id": "EN-6fcba5d96a4fadfd",
         "name": "xAI"
       }
     ],
     "activities": [
-      {
-        "activity_id": "IA-4a644dea5dd524f9",
-        "funding_insight_id": "FI-27bf6098a0b67129",
-        "event_ids": [
-          "EV-63b0f66cebec60e4"
-        ],
-        "company_entity_id": "EN-c70eca6b0f88f44d",
-        "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
-        "company_name": "Anthropic",
-        "round": "H轮",
-        "round_code": "series_h",
-        "round_original": "Series H",
-        "amount_original": "1220亿美元",
-        "amount_normalized": {
-          "currency": "USD",
-          "value": 122000000000,
-          "min_value": null,
-          "max_value": null,
-          "unit": "base",
-          "status": "exact",
-          "display_zh": "1220 亿美元"
-        },
-        "announced_at": "2026-12-03",
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "disclosure_status": "disclosed",
-        "scope": "current_round",
-        "role": "本轮参投",
-        "role_code": "participant",
-        "evidence": [
-          {
-            "source_id": "FISRC-b5e22ae086a6b353",
-            "source_url": "https://www.anthropic.com/news/series-h",
-            "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
-            "source_content_hash": "4fc3b58ff2bd91b8",
-            "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
-            "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
-          }
-        ]
-      },
-      {
-        "activity_id": "IA-8002f848b257a090",
-        "funding_insight_id": "FI-2f93a1ed88570f5e",
-        "event_ids": [
-          "EV-49e6e8d023de18cf"
-        ],
-        "company_entity_id": "EN-7d3194f79e645c42",
-        "company_canonical_entity_id": "EN-7d3194f79e645c42",
-        "company_name": "OpenAI",
-        "round": "轮次未披露",
-        "round_code": "undisclosed",
-        "round_original": "轮次未披露",
-        "amount_original": "$50B",
-        "amount_normalized": {
-          "currency": "USD",
-          "value": 50000000000,
-          "min_value": null,
-          "max_value": null,
-          "unit": "base",
-          "status": "exact",
-          "display_zh": "500 亿美元"
-        },
-        "announced_at": "2026-12-03",
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "disclosure_status": "partially_disclosed",
-        "scope": "current_round",
-        "role": "本轮联合领投",
-        "role_code": "co_lead",
-        "evidence": [
-          {
-            "source_id": "FISRC-baca61f09ad04247",
-            "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-            "source_title": "Accelerating the next phase of AI",
-            "source_content_hash": "063bac370a005e54",
-            "quote": "SoftBank co-led the round alongside a16z, D. E. Shaw Ventures, MGX, TPG, and accounts advised by T. Rowe Price Associates, Inc.",
-            "quote_hash": "ff20c2f1776309de37196c5f3b599115f39557c805c30f96094dd461468a0294"
-          }
-        ]
-      },
       {
         "activity_id": "IA-cf663319f6a3a566",
         "funding_insight_id": "FI-c469fc56ed0f868c",
@@ -662,57 +575,9 @@
             "quote_hash": "72661c3067fbbab2518de0a298d8674fd30e60a44150246eb69aee0dd557f011"
           }
         ]
-      },
-      {
-        "activity_id": "IA-d0a3d085b5ed2039",
-        "funding_insight_id": "FI-27bf6098a0b67129",
-        "event_ids": [
-          "EV-63b0f66cebec60e4"
-        ],
-        "company_entity_id": "EN-c70eca6b0f88f44d",
-        "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
-        "company_name": "Anthropic",
-        "round": "历史轮次未披露",
-        "round_code": "undisclosed",
-        "round_original": "",
-        "amount_original": "",
-        "amount_normalized": null,
-        "announced_at": "",
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "disclosure_status": "unknown",
-        "scope": "historical_or_ambiguous",
-        "role": "Series G 联合领投",
-        "role_code": "historical_or_ambiguous",
-        "evidence": [
-          {
-            "source_id": "FISRC-b58bb99dfec2e318",
-            "source_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
-            "source_title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation",
-            "source_content_hash": "2cafb4244b43dbcb",
-            "quote": "The round was co-led by D. E. Shaw Ventures, Dragoneer, Founders Fund, ICONIQ, and MGX.",
-            "quote_hash": "cf6fe480d77b318b36bf58e1783e3178fd872598f719abd7c871a5ef1fd87be4"
-          }
-        ]
       }
     ],
     "evidence": [
-      {
-        "source_id": "FISRC-b5e22ae086a6b353",
-        "source_url": "https://www.anthropic.com/news/series-h",
-        "source_title": "Anthropic 在 H 轮融资中筹集 $65B，投后估值 $965B",
-        "source_content_hash": "34fdef480dcd03d80fa88f8f2ccaf4fdb9ec78c9e96df4e65cdd08da9b903b24",
-        "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
-        "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
-      },
-      {
-        "source_id": "FISRC-baca61f09ad04247",
-        "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-        "source_title": "Accelerating the next phase of AI",
-        "source_content_hash": "063bac370a005e54",
-        "quote": "SoftBank co-led the round alongside a16z, D. E. Shaw Ventures, MGX, TPG, and accounts advised by T. Rowe Price Associates, Inc.",
-        "quote_hash": "ff20c2f1776309de37196c5f3b599115f39557c805c30f96094dd461468a0294"
-      },
       {
         "source_id": "FISRC-2cce17f778912ab3",
         "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
@@ -770,6 +635,14 @@
         "quote_hash": "b233db421b569c9a4a4d161be9d7f8250496f79ea7110abbd433d88c071ba51d"
       },
       {
+        "source_id": "FISRC-b5e22ae086a6b353",
+        "source_url": "https://www.anthropic.com/news/series-h",
+        "source_title": "Anthropic 在 H 轮融资中筹集 $65B，投后估值 $965B",
+        "source_content_hash": "34fdef480dcd03d80fa88f8f2ccaf4fdb9ec78c9e96df4e65cdd08da9b903b24",
+        "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
+        "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
+      },
+      {
         "source_id": "FISRC-618d95b339c7b308",
         "source_url": "https://the-decoder.com/alphabets-isomorphic-labs-raises-2-1-billion-to-scale-ai-drug-discovery-toward-clinical-trials",
         "source_title": "Alphabet 旗下 Isomorphic Labs 融资 21 亿美元，推动 AI 药物发现规模化迈向临床试验",
@@ -792,14 +665,6 @@
         "source_content_hash": "92e50c4e309211558f61eb5d4281180bde2c60bbdf06709bd630e3cdf9297bbf",
         "quote": "Investors included Nvidia and Cisco Investments as well as long-time Musk company backers Valor Equity Partners, Stepstone Group, Fidelity, Qatar Investment Authority, Abu Dhabi's MGX and Baron Capital Group.",
         "quote_hash": "72661c3067fbbab2518de0a298d8674fd30e60a44150246eb69aee0dd557f011"
-      },
-      {
-        "source_id": "FISRC-b58bb99dfec2e318",
-        "source_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
-        "source_title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation",
-        "source_content_hash": "2cafb4244b43dbcb",
-        "quote": "The round was co-led by D. E. Shaw Ventures, Dragoneer, Founders Fund, ICONIQ, and MGX.",
-        "quote_hash": "cf6fe480d77b318b36bf58e1783e3178fd872598f719abd7c871a5ef1fd87be4"
       }
     ],
     "public_profile": {
@@ -819,16 +684,16 @@
       "milestones": [],
       "track_record": [
         {
-          "description": "融资来源记录：Anthropic · H轮 · 2026-12-03 · 本轮参投 · 1220亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-b5e22ae086a6b353"
-        },
-        {
-          "description": "融资来源记录：OpenAI · 轮次未披露 · 2026-12-03 · 本轮联合领投 · $50B。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-baca61f09ad04247"
-        },
-        {
           "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-27 · 本轮参投 · 50亿美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-2cce17f778912ab3"
+        },
+        {
+          "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-23 · 本轮参投 · 50亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-69368d0d67198c92"
+        },
+        {
+          "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-17 · 本轮参投 · €4.5 billion。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-172c6eda5dfd3979"
         }
       ],
       "contacts": [],
@@ -850,26 +715,26 @@
           "quote_hash": "cf6fe480d77b318b36bf58e1783e3178fd872598f719abd7c871a5ef1fd87be4"
         },
         {
-          "source_id": "FISRC-b5e22ae086a6b353",
-          "source_url": "https://www.anthropic.com/news/series-h",
-          "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
-          "source_content_hash": "4fc3b58ff2bd91b8",
-          "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
-          "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
-        },
-        {
-          "source_id": "FISRC-baca61f09ad04247",
-          "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-          "source_title": "Accelerating the next phase of AI",
-          "source_content_hash": "063bac370a005e54",
-          "quote": "SoftBank co-led the round alongside a16z, D. E. Shaw Ventures, MGX, TPG, and accounts advised by T. Rowe Price Associates, Inc.",
-          "quote_hash": "ff20c2f1776309de37196c5f3b599115f39557c805c30f96094dd461468a0294"
-        },
-        {
           "source_id": "FISRC-2cce17f778912ab3",
           "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
           "source_title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
           "source_content_hash": "3e7f17016bb74b55",
+          "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
+          "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
+        },
+        {
+          "source_id": "FISRC-69368d0d67198c92",
+          "source_url": "https://m.sohu.com/a/1104649692_532789?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+          "source_title": "333亿！全球AI制药最大单笔融资诞生",
+          "source_content_hash": "f1f638563ba34067",
+          "quote": "本轮由Greenoaks与红杉资本联合领投，a16z作为新进投资方参与，Alphabet持续大额加注，Thrive Capital、MGX、GV、CapitalG、淡马锡、英国主权AI基金等老股东全部跟投。",
+          "quote_hash": "38473016ecb0d0d75159d1e2d1ce697b2a83701b83a8e3db9d9ca5db585503c4"
+        },
+        {
+          "source_id": "FISRC-172c6eda5dfd3979",
+          "source_url": "https://www.eu-startups.com/2026/11/ai-drug-discovery-giant-isomorphic-labs-raises-e4-5-billion-in-blockbuster-funding-round/",
+          "source_title": "AI 药物发现巨头 Isomorphic Labs 完成 45 亿欧元重磅融资",
+          "source_content_hash": "affc7898baa312c39d8222f02042df59a4a4522d6d56eae3ebac64b71609aa3d",
           "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
           "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
         }
@@ -879,18 +744,6 @@
       "career": [],
       "education": [],
       "experience_summary": ""
-    },
-    "translations": {
-      "zh-CN": {
-        "activities[13].role": {
-          "text": "Series G 联合领投",
-          "source_hash": "d03da19d02714cf77e37284de95dbf8c86ae5350948e27e5dea2ad3728bfd765",
-          "provider": "deepseek",
-          "model": "deepseek-flash",
-          "translated_at": "2026-12-06T03:07:33.932Z",
-          "status": "translated"
-        }
-      }
     }
   }
 }

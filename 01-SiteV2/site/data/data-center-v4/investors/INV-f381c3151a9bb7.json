@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,7 +61,7 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 31,
+    "current_round_count": 30,
     "historical_or_ambiguous_count": 6,
     "portfolio_company_count": 25,
     "market_regions": [
@@ -75,7 +75,7 @@
       "co_lead": 3,
       "historical_or_ambiguous": 6,
       "lead": 11,
-      "participant": 17
+      "participant": 16
     },
     "round_codes": [
       "multi_round",
@@ -216,46 +216,6 @@
       }
     ],
     "activities": [
-      {
-        "activity_id": "IA-a287af5d0b90c85b",
-        "funding_insight_id": "FI-27bf6098a0b67129",
-        "event_ids": [
-          "EV-63b0f66cebec60e4"
-        ],
-        "company_entity_id": "EN-c70eca6b0f88f44d",
-        "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
-        "company_name": "Anthropic",
-        "round": "H轮",
-        "round_code": "series_h",
-        "round_original": "Series H",
-        "amount_original": "1220亿美元",
-        "amount_normalized": {
-          "currency": "USD",
-          "value": 122000000000,
-          "min_value": null,
-          "max_value": null,
-          "unit": "base",
-          "status": "exact",
-          "display_zh": "1220 亿美元"
-        },
-        "announced_at": "2026-12-03",
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "disclosure_status": "disclosed",
-        "scope": "current_round",
-        "role": "本轮参投",
-        "role_code": "participant",
-        "evidence": [
-          {
-            "source_id": "FISRC-b5e22ae086a6b353",
-            "source_url": "https://www.anthropic.com/news/series-h",
-            "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
-            "source_content_hash": "4fc3b58ff2bd91b8",
-            "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
-            "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
-          }
-        ]
-      },
       {
         "activity_id": "IA-2b3fd3fb204733ca",
         "funding_insight_id": "FI-50126be9764a3b14",
@@ -1671,14 +1631,6 @@
     ],
     "evidence": [
       {
-        "source_id": "FISRC-b5e22ae086a6b353",
-        "source_url": "https://www.anthropic.com/news/series-h",
-        "source_title": "Anthropic 在 H 轮融资中筹集 $65B，投后估值 $965B",
-        "source_content_hash": "34fdef480dcd03d80fa88f8f2ccaf4fdb9ec78c9e96df4e65cdd08da9b903b24",
-        "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
-        "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
-      },
-      {
         "source_id": "FISRC-a6bb055665e8d9c0",
         "source_url": "https://www.36kr.com/p/4097479373980929",
         "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
@@ -1829,6 +1781,14 @@
         "source_content_hash": "11af7531d19b66f0",
         "quote": "The round is led by General Catalyst, which is making its first equity investment in Factorial",
         "quote_hash": "b60ff6d091951b5033820c3e6c24ff6c66fe6ef1004947c9d8afb5cadc97dbbc"
+      },
+      {
+        "source_id": "FISRC-b5e22ae086a6b353",
+        "source_url": "https://www.anthropic.com/news/series-h",
+        "source_title": "Anthropic 在 H 轮融资中筹集 $65B，投后估值 $965B",
+        "source_content_hash": "34fdef480dcd03d80fa88f8f2ccaf4fdb9ec78c9e96df4e65cdd08da9b903b24",
+        "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
+        "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
       },
       {
         "source_id": "FISRC-c7d89f6e73a6fe5b",
@@ -2002,16 +1962,16 @@
           "source_id": "gc_seed"
         },
         {
-          "description": "融资来源记录：Anthropic · H轮 · 2026-12-03 · 本轮参投 · 1220亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-b5e22ae086a6b353"
-        },
-        {
           "description": "融资来源记录：Cognition · 轮次未披露 · 2026-12-03 · 本轮联合领投 · 超30亿美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-a6bb055665e8d9c0"
         },
         {
           "description": "融资来源记录：Nominal · C轮 · 2026-11-09 · 本轮参投 · $240 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-3491226e16a1391a"
+        },
+        {
+          "description": "融资来源记录：Legora · E轮 · 2026-10-21 · 本轮参投 · €489 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-c4c53e6f607010be"
         }
       ],
       "contacts": [
@@ -2141,14 +2101,6 @@
           "quote_hash": "bf5226b329d256cd8d31955d906e3205e22e5f58dc7c507a43b4ea96c6e7a183"
         },
         {
-          "source_id": "FISRC-b5e22ae086a6b353",
-          "source_url": "https://www.anthropic.com/news/series-h",
-          "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
-          "source_content_hash": "4fc3b58ff2bd91b8",
-          "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
-          "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
-        },
-        {
           "source_id": "FISRC-a6bb055665e8d9c0",
           "source_url": "https://www.36kr.com/p/4097479373980929",
           "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
@@ -2163,6 +2115,14 @@
           "source_content_hash": "661a69b2d4192044",
           "quote": "Other major investors include Lux Capital, Sequoia, General Catalyst, Founders Fund, Avenir, Salesforce Ventures, M13, Lockheed Martin Ventures, Red Glass Ventures, PSP Growth, and Deployment Capital.",
           "quote_hash": "1842d3b44f66bd838961f42a21921aa1e8703bf5bbe896228e91787e10d8a96a"
+        },
+        {
+          "source_id": "FISRC-c4c53e6f607010be",
+          "source_url": "https://legora.com/blog/series-e",
+          "source_title": "Legora raises $550 million Series E at $8.8 billion valuation to accelerate growth",
+          "source_content_hash": "f3c7efce8da1beb6",
+          "quote": "Every major existing investor, including Accel, Benchmark, Bessemer Venture Partners, General Catalyst, ICONIQ, Insight Venture Partners, Menlo Ventures, Redpoint Ventures, Salesforce Ventures, and Sands Capital, is also participating",
+          "quote_hash": "2f6d772d35f2702816ad0190c53952960cc76aa1765f93cd55d48d250b6d8080"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -2173,7 +2133,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[32].role": {
+        "activities[31].role": {
           "text": "Pre-Seed 轮领投",
           "source_hash": "b679d7fa92689a42e5e3729978cbf6f81b503b4ff4fa9193c6a9694195d14b03",
           "provider": "deepseek",

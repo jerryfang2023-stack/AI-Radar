@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,29 +61,23 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 2,
+    "current_round_count": 1,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 2,
+    "portfolio_company_count": 1,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-10-27",
-    "latest_disclosed_at": "2026-12-03",
+    "latest_disclosed_at": "2026-10-27",
     "role_counts": {
-      "participant": 2
+      "participant": 1
     },
     "round_codes": [
-      "series_b",
-      "series_c"
+      "series_b"
     ],
     "portfolio_companies": [
-      {
-        "entity_id": "EN-9657d84a702390e2",
-        "canonical_entity_id": "",
-        "name": "Simplismart"
-      },
       {
         "entity_id": "EN-d6e9c47f8a1c273b",
         "canonical_entity_id": "",
@@ -91,54 +85,6 @@
       }
     ],
     "activities": [
-      {
-        "activity_id": "IA-9eb3d4328f639051",
-        "funding_insight_id": "FI-b3acd40428cdec9a",
-        "event_ids": [
-          "EV-29ebd15d7862ef58"
-        ],
-        "company_entity_id": "EN-9657d84a702390e2",
-        "company_canonical_entity_id": "",
-        "company_name": "Simplismart",
-        "round": "C轮",
-        "round_code": "series_c",
-        "round_original": "Series C",
-        "amount_original": "$42 million",
-        "amount_normalized": {
-          "currency": "USD",
-          "value": 42000000,
-          "min_value": null,
-          "max_value": null,
-          "unit": "base",
-          "status": "exact",
-          "display_zh": "4200 万美元"
-        },
-        "announced_at": "2026-12-03",
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "disclosure_status": "disclosed",
-        "scope": "current_round",
-        "role": "本轮参投",
-        "role_code": "participant",
-        "evidence": [
-          {
-            "source_id": "FISRC-cd49e69a9af3e70b",
-            "source_url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
-            "source_title": "独家：Simplismart 将在 Peak XV 领投下融资 4200 万美元，估值 2.43 亿美元",
-            "source_content_hash": "1a34af075e87756a5a1535d23d758e607272cf9d0f6d6cb988fa6dd13aeef848",
-            "quote": "with participation from existing investors Accel, Dallas Ventures, Shastra VC and Mehta Alternative Fund",
-            "quote_hash": "ee1d3b6128c10b90f4070cffc45b94fc2b815cbf798b11b0abbbc88e0d54ea77"
-          },
-          {
-            "source_id": "FISRC-cd49e69a9af3e70b",
-            "source_url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
-            "source_title": "独家：Simplismart 将在 Peak XV 领投下融资 4200 万美元，估值 2.43 亿美元",
-            "source_content_hash": "1a34af075e87756a5a1535d23d758e607272cf9d0f6d6cb988fa6dd13aeef848",
-            "quote": "The remaining amount will be invested by Dallas Ventures, Mehta Fund and Shastra Venture Capital.",
-            "quote_hash": "ec1329e58b6bee2773015e9a2ed9d08a68cf078c994ab272d583e5896ee46a73"
-          }
-        ]
-      },
       {
         "activity_id": "IA-6848ef162668c611",
         "funding_insight_id": "FI-5436c1c660cc945d",
@@ -183,22 +129,6 @@
     ],
     "evidence": [
       {
-        "source_id": "FISRC-cd49e69a9af3e70b",
-        "source_url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
-        "source_title": "独家：Simplismart 将在 Peak XV 领投下融资 4200 万美元，估值 2.43 亿美元",
-        "source_content_hash": "1a34af075e87756a5a1535d23d758e607272cf9d0f6d6cb988fa6dd13aeef848",
-        "quote": "with participation from existing investors Accel, Dallas Ventures, Shastra VC and Mehta Alternative Fund",
-        "quote_hash": "ee1d3b6128c10b90f4070cffc45b94fc2b815cbf798b11b0abbbc88e0d54ea77"
-      },
-      {
-        "source_id": "FISRC-cd49e69a9af3e70b",
-        "source_url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
-        "source_title": "独家：Simplismart 将在 Peak XV 领投下融资 4200 万美元，估值 2.43 亿美元",
-        "source_content_hash": "1a34af075e87756a5a1535d23d758e607272cf9d0f6d6cb988fa6dd13aeef848",
-        "quote": "The remaining amount will be invested by Dallas Ventures, Mehta Fund and Shastra Venture Capital.",
-        "quote_hash": "ec1329e58b6bee2773015e9a2ed9d08a68cf078c994ab272d583e5896ee46a73"
-      },
-      {
         "source_id": "FISRC-1a26335ff9013735",
         "source_url": "https://www.ithome.com/1/018/726.htm",
         "source_title": "英伟达投资印度初创公司 Simplismart，助力企业用更少 GPU 运行 AI 模型",
@@ -212,14 +142,10 @@
       "identity_status": "verified",
       "coverage_status": "activity_only",
       "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
-      "summary": "Shastra VC 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-03；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+      "summary": "Shastra VC 当前按“投资组织”收录。最新融资披露记录日期为 2026-10-27；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
       "facts": [],
       "milestones": [],
       "track_record": [
-        {
-          "description": "融资来源记录：Simplismart · C轮 · 2026-12-03 · 本轮参投 · $42 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-cd49e69a9af3e70b"
-        },
         {
           "description": "融资来源记录：Simplismart · B轮 · 2026-10-27 · 本轮参投 · $14 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-1a26335ff9013735"
@@ -227,14 +153,6 @@
       ],
       "contacts": [],
       "sources": [
-        {
-          "source_id": "FISRC-cd49e69a9af3e70b",
-          "source_url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
-          "source_title": "独家：Simplismart 将在 Peak XV 领投下融资 4200 万美元，估值 2.43 亿美元",
-          "source_content_hash": "1a34af075e87756a5a1535d23d758e607272cf9d0f6d6cb988fa6dd13aeef848",
-          "quote": "with participation from existing investors Accel, Dallas Ventures, Shastra VC and Mehta Alternative Fund",
-          "quote_hash": "ee1d3b6128c10b90f4070cffc45b94fc2b815cbf798b11b0abbbc88e0d54ea77"
-        },
         {
           "source_id": "FISRC-1a26335ff9013735",
           "source_url": "https://www.ithome.com/1/018/726.htm",

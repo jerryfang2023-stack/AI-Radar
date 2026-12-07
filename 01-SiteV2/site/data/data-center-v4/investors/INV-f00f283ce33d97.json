@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,22 +61,71 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 0,
+    "current_round_count": 1,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 0,
+    "portfolio_company_count": 1,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
-    "first_disclosed_at": "",
-    "latest_disclosed_at": "",
+    "first_disclosed_at": "2026-11-30",
+    "latest_disclosed_at": "2026-11-30",
     "role_counts": {
+      "co_lead": 1,
       "historical_or_ambiguous": 1
     },
-    "round_codes": [],
-    "portfolio_companies": [],
+    "round_codes": [
+      "seed"
+    ],
+    "portfolio_companies": [
+      {
+        "entity_id": "EN-160ddbde1a7c7328",
+        "canonical_entity_id": "",
+        "name": "Hardshell"
+      }
+    ],
     "activities": [
+      {
+        "activity_id": "IA-92c67f33f61dc876",
+        "funding_insight_id": "FI-608c964d02048414",
+        "event_ids": [
+          "EV-54c6b93583802db9"
+        ],
+        "company_entity_id": "EN-160ddbde1a7c7328",
+        "company_canonical_entity_id": "",
+        "company_name": "Hardshell",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$5M",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 5000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "500 万美元"
+        },
+        "announced_at": "2026-11-30",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮联合领投",
+        "role_code": "co_lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-5aaefd800b1fbb71",
+            "source_url": "https://hardshell.ai/posts/hardshell-raises-5m-seed-round",
+            "source_title": "Hardshell 完成 500 万美元种子轮融资，保障企业 AI 数据层安全",
+            "source_content_hash": "72c71ca74047dde83ef6e9bd8157ce5377bd70a7ab68dfa6df9d7d15617d52c7",
+            "quote": "Hardshell has raised $5M in seed funding co-led by Moonshots Capital and Good Growth Capital",
+            "quote_hash": "99c5bd748e1b46b7845330ab1a8b4d9bd2e4fc39de7430af1a761955911c7243"
+          }
+        ]
+      },
       {
         "activity_id": "IA-94a662480a12729c",
         "funding_insight_id": "FI-4708fa6699ce89f2",
@@ -112,6 +161,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-5aaefd800b1fbb71",
+        "source_url": "https://hardshell.ai/posts/hardshell-raises-5m-seed-round",
+        "source_title": "Hardshell 完成 500 万美元种子轮融资，保障企业 AI 数据层安全",
+        "source_content_hash": "72c71ca74047dde83ef6e9bd8157ce5377bd70a7ab68dfa6df9d7d15617d52c7",
+        "quote": "Hardshell has raised $5M in seed funding co-led by Moonshots Capital and Good Growth Capital",
+        "quote_hash": "99c5bd748e1b46b7845330ab1a8b4d9bd2e4fc39de7430af1a761955911c7243"
+      },
+      {
         "source_id": "FISRC-d6e86c32e074d5b4",
         "source_url": "https://www.linkedin.com/posts/kellyperdew_defense-military-venturecapital-activity-7375891675463741440-s8KY",
         "source_title": "Great news: Gallatin AI has been awarded a SBIR Phase I contract to explore how its Navigator platform can support humanitarian and disaster relief missions.",
@@ -125,10 +182,14 @@
       "identity_status": "verified",
       "coverage_status": "activity_only",
       "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
-      "summary": "Moonshots Capital 当前按“投资组织”收录。最新融资披露记录日期为 来源未披露日期；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+      "summary": "Moonshots Capital 当前按“投资组织”收录。最新融资披露记录日期为 2026-11-30；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
       "facts": [],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：Hardshell · 种子轮 · 2026-11-30 · 本轮联合领投 · $5M。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-5aaefd800b1fbb71"
+        },
         {
           "description": "融资来源记录：Gallatin AI, Inc. · 历史轮次未披露 · 种子轮投资方。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-d6e86c32e074d5b4"
@@ -136,6 +197,14 @@
       ],
       "contacts": [],
       "sources": [
+        {
+          "source_id": "FISRC-5aaefd800b1fbb71",
+          "source_url": "https://hardshell.ai/posts/hardshell-raises-5m-seed-round",
+          "source_title": "Hardshell 完成 500 万美元种子轮融资，保障企业 AI 数据层安全",
+          "source_content_hash": "72c71ca74047dde83ef6e9bd8157ce5377bd70a7ab68dfa6df9d7d15617d52c7",
+          "quote": "Hardshell has raised $5M in seed funding co-led by Moonshots Capital and Good Growth Capital",
+          "quote_hash": "99c5bd748e1b46b7845330ab1a8b4d9bd2e4fc39de7430af1a761955911c7243"
+        },
         {
           "source_id": "FISRC-d6e86c32e074d5b4",
           "source_url": "https://www.linkedin.com/posts/kellyperdew_defense-military-venturecapital-activity-7375891675463741440-s8KY",

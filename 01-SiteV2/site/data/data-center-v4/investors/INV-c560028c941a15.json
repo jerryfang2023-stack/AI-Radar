@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,23 +61,30 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
+      "CN",
       "GLOBAL"
     ],
-    "china_market_activity_count": 0,
-    "china_market_company_count": 0,
+    "china_market_activity_count": 1,
+    "china_market_company_count": 1,
     "first_disclosed_at": "2026-03-24",
-    "latest_disclosed_at": "2026-03-24",
+    "latest_disclosed_at": "2026-12-02",
     "role_counts": {
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
+      "series_c_plus",
       "undisclosed"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-96ad224e2dca5b16",
+        "canonical_entity_id": "",
+        "name": "北京亮亮视野科技有限公司"
+      },
       {
         "entity_id": "EN-d31a91d3dc6aa62d",
         "canonical_entity_id": "",
@@ -85,6 +92,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-620a5c541915a4fd",
+        "funding_insight_id": "FI-988bb137b33be7f9",
+        "event_ids": [
+          "EV-d87ead39cb5aa773"
+        ],
+        "company_entity_id": "EN-96ad224e2dca5b16",
+        "company_canonical_entity_id": "",
+        "company_name": "北京亮亮视野科技有限公司",
+        "round": "C+轮",
+        "round_code": "series_c_plus",
+        "round_original": "C+轮",
+        "amount_original": "超3亿元",
+        "amount_normalized": {
+          "currency": "CNY",
+          "value": 300000000,
+          "min_value": 300000000,
+          "max_value": null,
+          "unit": "base",
+          "status": "lower_bound",
+          "display_zh": "超过 3 亿元"
+        },
+        "announced_at": "2026-12-02",
+        "market_region": "CN",
+        "china_market_match": true,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-d9b6e57250080bfc",
+            "source_url": "https://m.cls.cn/detail/2478692",
+            "source_title": "亮亮视野完成超3亿元C+轮融资 近一年累计融资约5亿元",
+            "source_content_hash": "21fd607e3bf3e64e",
+            "quote": "投资方包括北京信息产业发展投资基金、北京市新材料产业投资基金及北京祥龙资产经营有限责任公司。",
+            "quote_hash": "b048781b0792d73ac7f9eb1c338085a298a9ee19e4323793a4ff049131e038fa"
+          }
+        ]
+      },
       {
         "activity_id": "IA-43679d8b73ad05cf",
         "funding_insight_id": "FI-8b0c6c6ad186b53b",
@@ -128,6 +175,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-d9b6e57250080bfc",
+        "source_url": "https://m.cls.cn/detail/2478692",
+        "source_title": "亮亮视野完成超3亿元C+轮融资 近一年累计融资约5亿元",
+        "source_content_hash": "21fd607e3bf3e64e",
+        "quote": "投资方包括北京信息产业发展投资基金、北京市新材料产业投资基金及北京祥龙资产经营有限责任公司。",
+        "quote_hash": "b048781b0792d73ac7f9eb1c338085a298a9ee19e4323793a4ff049131e038fa"
+      },
+      {
         "source_id": "FISRC-c5ff4d32946d43f2",
         "source_url": "https://finance.sina.com.cn/wm/2026-03-24/doc-inhsavws1704662.shtml?froms=ggmp",
         "source_title": "AI眼镜光学公司至格科技完成新一轮亿元级融资",
@@ -169,6 +224,10 @@
           "source_id": "beijing_fund_zhige_round"
         },
         {
+          "description": "融资来源记录：北京亮亮视野科技有限公司 · C+轮 · 2026-12-02 · 本轮参投 · 超3亿元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-d9b6e57250080bfc"
+        },
+        {
           "description": "融资来源记录：至格科技 · 轮次未披露 · 2026-03-24 · 本轮参投 · 亿元级。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-c5ff4d32946d43f2"
         }
@@ -194,6 +253,14 @@
           "source_content_hash": "4e5440f146cbcc57daf54ec38c0e280bdef3e3658d64836033b5d942e41517fe",
           "quote": "本轮融资由 长江证券 创新投资领投，北京市新材料产业投资基金、东科创资本跟投。",
           "quote_hash": "c73023096357204d76eb4157b35f988aabee9ae318b085ba0d9dfa35ab5a12a6"
+        },
+        {
+          "source_id": "FISRC-d9b6e57250080bfc",
+          "source_url": "https://m.cls.cn/detail/2478692",
+          "source_title": "亮亮视野完成超3亿元C+轮融资 近一年累计融资约5亿元",
+          "source_content_hash": "21fd607e3bf3e64e",
+          "quote": "投资方包括北京信息产业发展投资基金、北京市新材料产业投资基金及北京祥龙资产经营有限责任公司。",
+          "quote_hash": "b048781b0792d73ac7f9eb1c338085a298a9ee19e4323793a4ff049131e038fa"
         },
         {
           "source_id": "FISRC-c5ff4d32946d43f2",

@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,22 +61,71 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 0,
+    "current_round_count": 1,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 0,
+    "portfolio_company_count": 1,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
-    "first_disclosed_at": "",
-    "latest_disclosed_at": "",
+    "first_disclosed_at": "2026-12-01",
+    "latest_disclosed_at": "2026-12-01",
     "role_counts": {
-      "historical_or_ambiguous": 1
+      "historical_or_ambiguous": 1,
+      "participant": 1
     },
-    "round_codes": [],
-    "portfolio_companies": [],
+    "round_codes": [
+      "pre_seed"
+    ],
+    "portfolio_companies": [
+      {
+        "entity_id": "EN-1151944f378a74c8",
+        "canonical_entity_id": "",
+        "name": "AutoInference"
+      }
+    ],
     "activities": [
+      {
+        "activity_id": "IA-962b6c182898e84b",
+        "funding_insight_id": "FI-9e37a094c2e0e2b9",
+        "event_ids": [
+          "EV-4ba09ce63b597a24"
+        ],
+        "company_entity_id": "EN-1151944f378a74c8",
+        "company_canonical_entity_id": "",
+        "company_name": "AutoInference",
+        "round": "预种子轮",
+        "round_code": "pre_seed",
+        "round_original": "预种子轮",
+        "amount_original": "C$8 million",
+        "amount_normalized": {
+          "currency": "CAD",
+          "value": 8000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "800 万加元"
+        },
+        "announced_at": "2026-12-01",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-fe175a53e36e86b2",
+            "source_url": "https://www.prnewswire.com/news-releases/autoinference-emerges-from-stealth-to-make-ai-inference-autonomous-delivering-up-to-10x-performance-on-same-compute-302953810.html",
+            "source_title": "AutoInference 结束隐身模式，实现 AI 推理自主化，在同等算力下性能提升最高达 10 倍",
+            "source_content_hash": "356428e2fd3b829658c5a5f9e6d33c27c6f987d93f50a1cef47d6d657bfb10c1",
+            "quote": "The round was led by Staircase Ventures, with backing from Congruent Ventures, Radical Ventures, Encoded Ventures, Octave Fund, Propagator Ventures and Gandhi AI Fund.",
+            "quote_hash": "41d4aee708574e22cca87570ef26ac1e966f2f278bed9adffe136bae2806dada"
+          }
+        ]
+      },
       {
         "activity_id": "IA-d9d368311bd5a793",
         "funding_insight_id": "FI-c813b159747ac208",
@@ -111,6 +160,14 @@
       }
     ],
     "evidence": [
+      {
+        "source_id": "FISRC-fe175a53e36e86b2",
+        "source_url": "https://www.prnewswire.com/news-releases/autoinference-emerges-from-stealth-to-make-ai-inference-autonomous-delivering-up-to-10x-performance-on-same-compute-302953810.html",
+        "source_title": "AutoInference 结束隐身模式，实现 AI 推理自主化，在同等算力下性能提升最高达 10 倍",
+        "source_content_hash": "356428e2fd3b829658c5a5f9e6d33c27c6f987d93f50a1cef47d6d657bfb10c1",
+        "quote": "The round was led by Staircase Ventures, with backing from Congruent Ventures, Radical Ventures, Encoded Ventures, Octave Fund, Propagator Ventures and Gandhi AI Fund.",
+        "quote_hash": "41d4aee708574e22cca87570ef26ac1e966f2f278bed9adffe136bae2806dada"
+      },
       {
         "source_id": "FISRC-e5ce259c107507e9",
         "source_url": "https://www.gritt.ai/news/gritt-launches-physical-ai",
@@ -187,6 +244,10 @@
         {
           "description": "Gritt · 2026-07-21 · 公司公告称获得 3,240 万美元融资，Congruent Ventures 属于既有投资方；该金额为公司融资总额，不代表 Congruent 的单笔出资。",
           "source_id": "FISRC-e5ce259c107507e9"
+        },
+        {
+          "description": "融资来源记录：AutoInference · 预种子轮 · 2026-12-01 · 本轮参投 · C$8 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-fe175a53e36e86b2"
         }
       ],
       "experience_summary": "官网披露的合伙人履历涵盖早期投资、私募信贷、投资银行、半导体运营与创业；基金相关业绩未由本资料推算。",
@@ -292,6 +353,14 @@
           "source_content_hash": "6af714d5b7bb5158",
           "quote": "support from previous investors First Round Capital, Climactic, Congruent Ventures",
           "quote_hash": "2532b0e42996315c1b003f687a7cd737ce25ee1e60b434e9436de1d99dc5103d"
+        },
+        {
+          "source_id": "FISRC-fe175a53e36e86b2",
+          "source_url": "https://www.prnewswire.com/news-releases/autoinference-emerges-from-stealth-to-make-ai-inference-autonomous-delivering-up-to-10x-performance-on-same-compute-302953810.html",
+          "source_title": "AutoInference 结束隐身模式，实现 AI 推理自主化，在同等算力下性能提升最高达 10 倍",
+          "source_content_hash": "356428e2fd3b829658c5a5f9e6d33c27c6f987d93f50a1cef47d6d657bfb10c1",
+          "quote": "The round was led by Staircase Ventures, with backing from Congruent Ventures, Radical Ventures, Encoded Ventures, Octave Fund, Propagator Ventures and Gandhi AI Fund.",
+          "quote_hash": "41d4aee708574e22cca87570ef26ac1e966f2f278bed9adffe136bae2806dada"
         }
       ],
       "last_verified_at": "2026-09-27",

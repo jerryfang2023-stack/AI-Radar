@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "productVersion": "SITE-V4.2.0-entity-history",
+    "dataVersion": "SITE-V4.0-data-center",
+    "entityVersion": "ENTITY-V1.0",
+    "relationshipVersion": "RELATION-V2.1",
+    "taxonomyVersion": "TAG-V4.1",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
+    "latestDataDate": "2026-12-07",
+    "currentDate": "2026-12-07",
+    "eventCount": 4680,
+    "quarantinedEventCount": 39,
+    "quarantinedEventIds": [
+      "EV-38588f56157b5c3e",
+      "EV-45f54bd33d01611b",
+      "EV-f389faf9d7a68a79",
+      "EV-9fd8d784459150e5",
+      "EV-4d66ddb791eca9a8",
+      "EV-bf8698a2e28fea12",
+      "EV-39b075c62ba4e927",
+      "EV-1fc7578ab4f32166",
+      "EV-53acea531ac371d6",
+      "EV-bd5fd963c3c71c29",
+      "EV-7b7f0cdf219434f6",
+      "EV-f9fe9f781c6ce583",
+      "EV-46eb66e72cc39e0e",
+      "EV-9f5a884337bf9275",
+      "EV-d96bce218c87d1b1",
+      "EV-09e321bf0eea87c2",
+      "EV-ca0c54e3f9776fa5",
+      "EV-e78ef81d4971565e",
+      "EV-31abbd556dd87fc9",
+      "EV-88a9fd0b8f602e16",
+      "EV-cab18aa68c8ae551",
+      "EV-844b61a6f671856b",
+      "EV-90a174964b9d1daf",
+      "EV-4b4943ce006aeb80",
+      "EV-ec55003461ff34b0",
+      "EV-0139c3fbe3e5a173",
+      "EV-ea0938a6f851008a",
+      "EV-a9c57b461ee10f8d",
+      "EV-eaec68a02bfa3db0",
+      "EV-6f27351f130e94bb",
+      "EV-29a7c7e2c55ac1ae",
+      "EV-9ae1c0b3be82f3a1",
+      "EV-f53d633bc72a1f88",
+      "EV-364af46ff86340dc",
+      "EV-4c39968436362c64",
+      "EV-c2f846268d747938",
+      "EV-9356dd1be92ef5c6",
+      "EV-4276fefac124f09c",
+      "EV-366c3fce7982b83b"
+    ]
+  },
+  "entity": {
+    "id": "EN-497fd753ad54a793",
+    "name": "Tacit",
+    "entityType": "organization_candidate",
+    "typeLabel": "公司与机构",
+    "aliases": [],
+    "verificationStatus": "candidate",
+    "datasetScopes": [
+      "canonical"
+    ],
+    "eventIds": [
+      "EV-a0ff604aaef6ac99",
+      "EV-fa78dbc0f90d25c4"
+    ],
+    "viewpointIds": [],
+    "classificationRefs": [],
+    "relatedEntityIds": [],
+    "firstSeen": "2026-12-01",
+    "lastSeen": "2026-12-05",
+    "relationIds": [],
+    "groupedEventIds": {
+      "fundingAcquisition": [
+        "EV-a0ff604aaef6ac99"
+      ],
+      "deployments": [],
+      "partnerships": [],
+      "productsServices": [
+        "EV-fa78dbc0f90d25c4"
+      ],
+      "hardware": [],
+      "organizationPeople": [],
+      "other": []
+    },
+    "timeline": [
+      {
+        "id": "EV-a0ff604aaef6ac99",
+        "dataDate": "2026-12-05",
+        "date": "2026-12-02",
+        "eventType": "funding",
+        "eventTypeLabel": "融资",
+        "eventGroup": "融资与并购",
+        "status": "pending_verification",
+        "statusLabel": "待核验",
+        "title": "Tacit 发布静默语音耳机：无线电传感器读口型转文字与 AI 提示，宣布已融资 9350 万美元",
+        "displayTags": [],
+        "entityIds": [
+          "EN-c63d8362109b9665",
+          "EN-497fd753ad54a793",
+          "EN-22d5851c610cfff5",
+          "EN-ad21ef56780afaa9",
+          "EN-968e2d5b08687bf4",
+          "EN-cbc62794911ff31b"
+        ]
+      },
+      {
+        "id": "EV-fa78dbc0f90d25c4",
+        "dataDate": "2026-12-05",
+        "date": "2026-12-01",
+        "eventType": "product_release",
+        "eventTypeLabel": "产品发布",
+        "eventGroup": "模型、产品与服务",
+        "status": "announced",
+        "statusLabel": "已公布",
+        "title": "Tacit 推出全球首个无声语音平台",
+        "displayTags": [],
+        "entityIds": [
+          "EN-497fd753ad54a793",
+          "EN-5030a7c64504ab95"
+        ]
+      }
+    ],
+    "viewpoints": []
+  },
+  "relatedEntities": [],
+  "relationships": [],
+  "taxonomyNodes": [],
+  "fde": [],
+  "hardware": [],
+  "hardwareCatalog": [
+    {
+      "id": "HWC-782ab2ce1688fca9",
+      "snapshotKey": "782ab2ce1688fca9",
+      "snapshotId": "HWS-c750689332d661f0",
+      "eventId": "EV-fa78dbc0f90d25c4",
+      "eventIds": [
+        "EV-fa78dbc0f90d25c4"
+      ],
+      "dataDate": "2026-12-05",
+      "date": "2026-12-05",
+      "title": "First Platform for Silent",
+      "subject": "Tacit",
+      "productNames": [
+        "First Platform for Silent"
+      ],
+      "hardwareType": "ai_device",
+      "factTypes": [
+        "product"
+      ],
+      "latestValues": {
+        "product": {
+          "metric_value": "93.5",
+          "unit": "$million",
+          "fact_ref": "HWF-a668c34d744522e2"
+        }
+      },
+      "factCount": 1,
+      "snapshotCount": 1,
+      "changes": [],
+      "capacityFacts": [],
+      "supplyFacts": [],
+      "specificationFacts": [
+        {
+          "data_date": "2026-12-05",
+          "hardware_fact_id": "HWF-a668c34d744522e2",
+          "fact_type": "product",
+          "observed_at": "2026-12-01",
+          "subject_entity_id": "EN-497fd753ad54a793",
+          "subject_name": "Tacit",
+          "product_entity_ids": [
+            "EN-5030a7c64504ab95"
+          ],
+          "product_names": [
+            "First Platform for Silent"
+          ],
+          "component_type": "ai_device",
+          "metric_value": "93.5",
+          "unit": "$million",
+          "source_quote": "SAN FRANCISCO, Dec. 1, 2026 /PRNewswire/ -- Tacit, the world's first platform for silent speech, today emerged from stealth with $93.5 million in funding and unveiled its first product: Tacit Founder Edition headphones, which turn any words a person silently lip syncs into text on a phone or computer.",
+          "event_refs": [
+            "EV-fa78dbc0f90d25c4"
+          ],
+          "claim_ref": "CL-7146d01e761ddf13",
+          "source_refs": [
+            "SA-ee495e4be8c63578"
+          ],
+          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-05/hardware-facts.json"
+        }
+      ],
+      "capexFacts": [],
+      "tags": [],
+      "sourceUrl": "https://www.prnewswire.com/news-releases/tacit-launches-the-worlds-first-platform-for-silent-speech-302953394.html",
+      "entityIds": [
+        "EN-497fd753ad54a793",
+        "EN-5030a7c64504ab95"
+      ]
+    }
+  ]
+}

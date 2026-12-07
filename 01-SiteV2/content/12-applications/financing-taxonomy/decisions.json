@@ -41561,23 +41561,26 @@
     },
     "EV-99630f7396d641d6": {
       "id": "EV-99630f7396d641d6",
-      "scope": "review",
+      "scope": "included",
       "exclusion_reason": "",
-      "sector_id": "",
-      "subsector_id": "",
-      "product_form_id": "",
-      "customer_ids": [],
+      "sector_id": "developer-data",
+      "subsector_id": "data-platforms",
+      "product_form_id": "developer-platform",
+      "customer_ids": [
+        "developer",
+        "business"
+      ],
       "evidence_indices": [
-        1,
+        2,
         3,
         4
       ],
-      "rationale": "主营云数据保护备份，AI数据层与智能体测试为延伸，主营边界不清需复核。",
-      "input_hash": "bd48d0e9f2ab21156f54dd909532fbd3d18e3db7539c4a94ac58b8301a8dba65",
+      "rationale": "Eon 提供面向智能体与分析的高性能数据层及智能体测试环境，属于 AI 开发数据平台。",
+      "input_hash": "2e8a00d507fa29aa2a5ab2db7e96cd612135199fefc585d781c6f285d83d55b6",
       "evidence_refs": [
         {
-          "source_id": "FISRC-da30010bb598f39e",
-          "quote": "Eon is a cloud infrastructure company that provides a platform for automated cloud data protection, backup, and recovery."
+          "source_id": "FISRC-e6e672c70f748898",
+          "quote": "The company’s first product, Eon Data Protection, provides recovery of specific records from immutable, logically air-gapped backups."
         },
         {
           "source_id": "FISRC-dbed5f03ad7e65fa",
@@ -41590,7 +41593,7 @@
       ],
       "provider": "deepseek",
       "model": "deepseek-flash",
-      "generated_at": "2026-12-02T22:15:51.484Z"
+      "generated_at": "2026-12-07T03:35:54.516Z"
     },
     "EV-b5d8c1b0b162cc72": {
       "id": "EV-b5d8c1b0b162cc72",
@@ -42442,7 +42445,824 @@
       "provider": "deepseek",
       "model": "deepseek-flash",
       "generated_at": "2026-12-07T00:55:19.004Z"
+    },
+    "EV-54c6b93583802db9": {
+      "id": "EV-54c6b93583802db9",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "developer-data",
+      "subsector_id": "ai-security",
+      "product_form_id": "developer-platform",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rationale": "Hardshell 提供面向企业 AI 系统的数据层安全与敏感信息脱敏平台，属模型与智能体安全。",
+      "input_hash": "fe8315c6aa2f705fdf29af405bea37b0e9c17004c519c5491da130f2252cb688",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-5aaefd800b1fbb71",
+          "quote": "Hardshell, an AI security company that protects the data layer of enterprise AI systems"
+        },
+        {
+          "source_id": "FISRC-8ad8b0aec9f86268",
+          "quote": "Charlottesville startup Hardshell, which offers tech to redact sensitive information from AI tools"
+        },
+        {
+          "source_id": "FISRC-5aaefd800b1fbb71",
+          "quote": "Hardshell's model-agnostic platform is a lifecycle-aware defense system that integrates security throughout the AI development process"
+        },
+        {
+          "source_id": "FISRC-8ad8b0aec9f86268",
+          "quote": "It integrates into AI platforms like ChatGPT and blocks LLM models from accessing details like names, while still keeping those details visible to human users."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T03:07:21.571Z"
+    },
+    "EV-242624469c763385": {
+      "id": "EV-242624469c763385",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "compute",
+      "subsector_id": "ai-chips",
+      "product_form_id": "chip-system",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        1,
+        2
+      ],
+      "rationale": "英伟达式端侧 AI 芯片与推理平台公司，主营 AI 芯片，机器人仅为扩展方向。",
+      "input_hash": "07e2a4711dfdc00e04299888afc7a6addb98d65553f9d48afa3fc872249eefc3",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-03b27a560c50b4a9",
+          "quote": "Edge AI chip company Wuxi Yingwei Innovation Technology Development has raised more than 1 billion CNY (≈$150 million) in a Series C round."
+        },
+        {
+          "source_id": "FISRC-03b27a560c50b4a9",
+          "quote": "Yingwei designs chips for on-device AI, supplying smartphones, smart cameras, and AI glasses, with plans to expand into edge computing cards and robots."
+        },
+        {
+          "source_id": "FISRC-03b27a560c50b4a9",
+          "quote": "Yingwei's answer is its TensorBrain inference platform, built for Transformer models, using near-memory streaming computation and hardware-level model compression to cut unnecessary data movement."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T03:07:21.571Z"
+    },
+    "EV-4ba09ce63b597a24": {
+      "id": "EV-4ba09ce63b597a24",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "compute",
+      "subsector_id": "compute-cloud",
+      "product_form_id": "developer-platform",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rationale": "AutoInference 提供自主推理优化软件，帮助企业降低 AI 推理成本，属算力服务。",
+      "input_hash": "184fa5006546b50f7d875c8aad5fbca3f52de9287e91c9bd70290aa798f8dffa",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-fe175a53e36e86b2",
+          "quote": "AutoInference is a Toronto-based AI infrastructure company building autonomous inference systems."
+        },
+        {
+          "source_id": "FISRC-5e3765b8082e7085",
+          "quote": "Toronto-based AutoInference has emerged from stealth with $8 million in funding and software designed to help other businesses get a handle on their soaring AI spending."
+        },
+        {
+          "source_id": "FISRC-fe175a53e36e86b2",
+          "quote": "The AutoInference platform builds and continuously tunes the inference system for each workload, models, engines and hardware, delivering more tokens per watt and more tokens per dollar."
+        },
+        {
+          "source_id": "FISRC-bf375375461ad158",
+          "quote": "The software observes real traffic and uses a simulator calibrated to the customer’s hardware to predict how different configurations will perform. AI agents then test candidate configurations against performance and accuracy requirements."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T03:07:21.571Z"
+    },
+    "EV-cd91e09451dc9ceb": {
+      "id": "EV-cd91e09451dc9ceb",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "enterprise",
+      "subsector_id": "finance-hr",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        2,
+        3
+      ],
+      "rationale": "Petual 用 AI 智能体自动化控制测试并生成工作底稿，属财务与内控企业应用。",
+      "input_hash": "1d779dafd80e75ab8bff5a648a371d6076e4183d31cf369e0209133824cee97c",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-50596abe2bb7c8f1",
+          "quote": "Petual, the AI platform that automates control testing"
+        },
+        {
+          "source_id": "FISRC-50596abe2bb7c8f1",
+          "quote": "Its AI agents prepare each test, cite the evidence behind every conclusion, and write the workpaper in each customer's own template."
+        },
+        {
+          "source_id": "FISRC-ee4a211bf743acf5",
+          "quote": "Petual integrates with the systems customers already use"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T03:07:21.571Z"
+    },
+    "EV-2d55d882e4206937": {
+      "id": "EV-2d55d882e4206937",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "enterprise",
+      "subsector_id": "operations",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "business",
+        "developer"
+      ],
+      "evidence_indices": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rationale": "Blunom 提供企业级主权 AI 操作系统，统一构建、路由与治理企业 AI 与智能体。",
+      "input_hash": "06009401be09ba6167143c7fbe896e50b3ac7b54b77c2dade70f464173debff1",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-16f6bfc3960dd31d",
+          "quote": "Blunom Inc. is a Bellevue, Washington, enterprise software company building the Sovereign AI Operating System."
+        },
+        {
+          "source_id": "FISRC-4cb4ba0369241470",
+          "quote": "Blunom OS gives enterprises back control by replacing fragmented point tools with a single Sovereign AI Operating System deployed inside the customer's own cloud account, private VPC, on-premises infrastructure, or air-gapped environment"
+        },
+        {
+          "source_id": "FISRC-f02c7b3bf1c71b58",
+          "quote": "Blunom OS is the Sovereign AI Operating System: one place to build, connect, route, secure, and control the cost of AI across the enterprise."
+        },
+        {
+          "source_id": "FISRC-4cb4ba0369241470",
+          "quote": "Engineering teams point existing OpenAI, Anthropic, and AWS SDKs to the Agentic Router for drop-in, governed access to more than 350 models using their own provider keys with zero token markup."
+        },
+        {
+          "source_id": "FISRC-4cb4ba0369241470",
+          "quote": "Business teams use Sovereign Cowork and the Tool Catalog to ship production agents across more than 130 enterprise integrations with server-side credentials"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T03:07:21.571Z"
+    },
+    "EV-b299a219b4fcfe2e": {
+      "id": "EV-b299a219b4fcfe2e",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "developer-data",
+      "subsector_id": "data-platforms",
+      "product_form_id": "developer-platform",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "rationale": "Eon 提供数据保护与面向智能体和分析的高性能数据层，属数据平台与检索。",
+      "input_hash": "acb18999e857f8da468a980589c811241494da1629912f9b223fcd21670d575a",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-f38ec498a2fc492e",
+          "quote": "Israeli-founded data infrastructure company Eon has raised $250 million at a $7 billion valuation"
+        },
+        {
+          "source_id": "FISRC-e6e672c70f748898",
+          "quote": "The company’s first product, Eon Data Protection, provides recovery of specific records from immutable, logically air-gapped backups."
+        },
+        {
+          "source_id": "FISRC-dbed5f03ad7e65fa",
+          "quote": "We built Eon Yukon as a high-performance data layer for agents, analytics, and AI."
+        },
+        {
+          "source_id": "FISRC-dbed5f03ad7e65fa",
+          "quote": "Era gives teams a simulated company where they can test agents before deploying them at scale and keep testing as their systems and workflows change."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T03:07:21.571Z"
+    },
+    "EV-117a04caf25eb704": {
+      "id": "EV-117a04caf25eb704",
+      "scope": "excluded",
+      "exclusion_reason": "embodied_robotics",
+      "sector_id": "",
+      "subsector_id": "",
+      "product_form_id": "",
+      "customer_ids": [],
+      "evidence_indices": [
+        0,
+        2,
+        3
+      ],
+      "rationale": "公司主营工业级具身智能机器人本体及物理智能平台，属于具身智能/机器人本体，按规则排除。",
+      "input_hash": "b6994122b9591601888e733889663e49d5615c448f94c670ba5830688e5fde07",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-46a7fc8c0baf1e72",
+          "quote": "光象科技是清华大学车辆与运载学院和人工智能学院联合孵化的具身智能公司，以物理原生智能为核心技术路线"
+        },
+        {
+          "source_id": "FISRC-0a083d0026a80537",
+          "quote": "2026年6月10日，光象科技正式发布行业首个工业级自进化具身智能机器人Phi-Bot X1。"
+        },
+        {
+          "source_id": "FISRC-2bd3ec032e16468f",
+          "quote": "Phi-Bot X1在汽车产线实现随机料件抓取成功率超过99%、动态操作位置精度小于1毫米、姿态角度控制在0.3度以内"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T03:07:21.612Z"
+    },
+    "EV-ea12be3f327657a3": {
+      "id": "EV-ea12be3f327657a3",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "consumer",
+      "subsector_id": "personal-learning",
+      "product_form_id": "consumer-software",
+      "customer_ids": [
+        "consumer"
+      ],
+      "evidence_indices": [
+        0,
+        1
+      ],
+      "rationale": "公司为消费级AI创业，核心产品为语言学习应用Airlearn，属个人学习类消费AI软件。",
+      "input_hash": "d4c34e5f66ede2dee2c04257d24f3b445a95d0c89d07b6956623a0f5cafb02db",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-90b0ce849b0ede20",
+          "quote": "Unacademy cofounder Gaurav Munjal has secured $11 Mn (about ₹102 Cr) for his new consumer AI venture Magic Inc at a post-money valuation of $55 Mn"
+        },
+        {
+          "source_id": "FISRC-90b0ce849b0ede20",
+          "quote": "Magic is expected to acquire language-learning app Airlearn from upGrad."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T03:07:21.612Z"
+    },
+    "EV-0bb283bb4a541115": {
+      "id": "EV-0bb283bb4a541115",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "consumer",
+      "subsector_id": "entertainment",
+      "product_form_id": "consumer-software",
+      "customer_ids": [
+        "consumer"
+      ],
+      "evidence_indices": [
+        0,
+        2,
+        3
+      ],
+      "rationale": "公司面向消费者提供生成式AI游戏创作与游玩平台，属游戏娱乐类消费AI应用。",
+      "input_hash": "4eca44d9649b56b6a8c48766183683dd60e9272267dc70cc0d722b4b2666fefe",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-1811bc88b6a13090",
+          "quote": "Astrocade is built so there's always something worth playing in everyone's pocket, because anyone in the world can create it."
+        },
+        {
+          "source_id": "FISRC-1811bc88b6a13090",
+          "quote": "a platform where anyone with an idea can use generative AI to make it playable in minutes"
+        },
+        {
+          "source_id": "FISRC-8f167da3b0c2efb0",
+          "quote": "a website called Astrocade, where there are thousands of games created by AI-fueled text prompts"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T03:07:21.612Z"
+    },
+    "EV-aff75abf38f65779": {
+      "id": "EV-aff75abf38f65779",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "industry",
+      "subsector_id": "energy",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        2
+      ],
+      "rationale": "公司主营AI能源管理与需求灵活性软件产品，属能源行业AI软件。",
+      "input_hash": "17c4c2dbad6ebb948cf794658c1baaa2b95141d6783c6df418798579f3667d64",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-fd67756467d2f30e",
+          "quote": "Edgecom Energy, a Toronto-based AI energy management and demand flexibility company"
+        },
+        {
+          "source_id": "FISRC-fd67756467d2f30e",
+          "quote": "Products include pTrack® (peak prediction), dataTrack (real-time energy monitoring) and NeuraCharge™ (automated dispatch)"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T03:07:21.612Z"
+    },
+    "EV-5754b42c1c0aa2d6": {
+      "id": "EV-5754b42c1c0aa2d6",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "industry",
+      "subsector_id": "energy",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        2,
+        3,
+        4
+      ],
+      "rationale": "公司以物理模型结合AI的能源平台服务电厂调度运营，属能源行业AI软件，非机器人本体。",
+      "input_hash": "5b534a557c911bd4faf03ffbb4a3fdded1594559674f3bd791d917cb7bf168cf",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-ecd9fd1e52a8378c",
+          "quote": "Injet Power builds an Energy Physical AI Platform that pairs physical models with AI to predict output and load changes and drive the autonomous operation of complex energy systems."
+        },
+        {
+          "source_id": "FISRC-47191d83e3108e74",
+          "quote": "The \"Energy Brain\" of Injet Power takes self-developed physical modeling platform and simulation solving engine as the core, integrates equipment characteristics, system topology and operation constraints into a unified model"
+        },
+        {
+          "source_id": "FISRC-47191d83e3108e74",
+          "quote": "Guoneng Beilun Power Plant, the world's largest thermal power plant with a total installed capacity of 7.34 million kW, adopted the smart power plant operation scheduling decision-making platform of Injet Power"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T03:07:21.612Z"
+    },
+    "EV-2fcfb4e7071f2ab5": {
+      "id": "EV-2fcfb4e7071f2ab5",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "developer-data",
+      "subsector_id": "ai-security",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        1,
+        2,
+        3
+      ],
+      "rationale": "公司提供面向企业AI系统与智能体的数据安全与治理产品，属模型与智能体安全。",
+      "input_hash": "55cdbe5dff4eaeac7c10e1c7165a4365ecf3b7597eed5ec61ac02ce33a3cf3f6",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-d9a4371ae7ddcfba",
+          "quote": "Matters.AI is building the AI Security Engineer for Data, a trust layer for enterprises to protect sensitive data across AI systems, AI agents and human identities."
+        },
+        {
+          "source_id": "FISRC-d9a4371ae7ddcfba",
+          "quote": "It identifies insider risk and compliance risk by correlating four signals (data sensitivity, misconfiguration, access and intent)."
+        },
+        {
+          "source_id": "FISRC-c39e75ecde98c45b",
+          "quote": "It has also introduced AI Data Guardrails to extend protection to enterprise AI workflows."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T03:07:21.612Z"
+    },
+    "EV-6321a44f66d77066": {
+      "id": "EV-6321a44f66d77066",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "models",
+      "subsector_id": "general-models",
+      "product_form_id": "model-api",
+      "customer_ids": [],
+      "evidence_indices": [
+        0,
+        3,
+        4
+      ],
+      "rationale": "公司定位物理原生基础模型，首款产品面向专业影视创作者，属基础模型赛道。",
+      "input_hash": "723c31c98dec36c73b482638ac607acd7a1c126655e14cc299a87b619f44e7d9",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-4662012ba56f5c9e",
+          "quote": "聚焦物理原生基础模型的AI公司WorldX（无限认知）完成近亿元种子轮融资"
+        },
+        {
+          "source_id": "FISRC-bdc31022c155dcac",
+          "quote": "WorldX定位物理原生基础模型，面向通用物理场景探索世界模型的落地路径。"
+        },
+        {
+          "source_id": "FISRC-f1bfd037115e5632",
+          "quote": "公司的首款产品将主要面向专业影视创作者，而非大众短视频用户，计划于2027年第一季度推出，探索按月订阅等付费模式。"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T03:07:23.396Z"
+    },
+    "EV-2362b10b8904f58e": {
+      "id": "EV-2362b10b8904f58e",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "developer-data",
+      "subsector_id": "ai-coding",
+      "product_form_id": "developer-platform",
+      "customer_ids": [
+        "developer",
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "rationale": "Devin为自主编程智能体，面向软件工程开发，属AI编程与软件研发。",
+      "input_hash": "be85621b93608273167cafbd9b25fd5e481bfb558b853245b5c73a60912546e3",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-964b246760cfe81b",
+          "quote": "AI软件工程公司Cognition宣布完成超过30亿美元融资"
+        },
+        {
+          "source_id": "FISRC-a6bb055665e8d9c0",
+          "quote": "Devin拥有独立的计算环境，可以自主规划任务、编写代码、运行测试等"
+        },
+        {
+          "source_id": "FISRC-a6bb055665e8d9c0",
+          "quote": "Devin Bot是一个能够持续运行的智能体，可以围绕用户指定的长期目标制定计划、调度多个Devin执行具体任务，并检查工作成果"
+        },
+        {
+          "source_id": "FISRC-a6bb055665e8d9c0",
+          "quote": "该产品能够根据企业自身的软件架构和业务环境，对发现的漏洞进行风险评估和优先级排序，并在独立计算环境中完成代码修复及测试验证"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T03:07:23.396Z"
+    },
+    "EV-8be5c130ed9ec396": {
+      "id": "EV-8be5c130ed9ec396",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "compute",
+      "subsector_id": "ai-chips",
+      "product_form_id": "chip-system",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        2,
+        3,
+        4
+      ],
+      "rationale": "公司提供A/AG/M系列AI视觉与推理芯片，属AI芯片与加速器。",
+      "input_hash": "aeafbb840a675b3895659edfef34dbffaf0cefe5272004833698d9a583c925f6",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-b5f22b69135dbec7",
+          "quote": "A系列主攻AI视觉，面向智能手机、相机等设备，重点提升图像和视频处理能力"
+        },
+        {
+          "source_id": "FISRC-b5f22b69135dbec7",
+          "quote": "AG系列面向AI眼镜等穿戴设备，强调低功耗"
+        },
+        {
+          "source_id": "FISRC-b5f22b69135dbec7",
+          "quote": "M系列则面向机器人和边缘计算设备，提供大模型推理所需的算力"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T03:07:23.396Z"
+    },
+    "EV-d87ead39cb5aa773": {
+      "id": "EV-d87ead39cb5aa773",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "consumer-devices",
+      "subsector_id": "glasses",
+      "product_form_id": "consumer-device",
+      "customer_ids": [
+        "consumer",
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "rationale": "公司主营AR+AI智能眼镜，Hey2面向翻译消费场景，同时提供企业AR平台方案。",
+      "input_hash": "0dfc5608698df4913dca09a1985f24d625bf9c1adaecafbe3a7ddf9a1c2c4872",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-d9b6e57250080bfc",
+          "quote": "亮亮视野成立于2014年，总部位于北京市大兴区，是一家智能AR眼镜研发商，专注AR+AI技术融合，为企业客户提供行业解决方案。"
+        },
+        {
+          "source_id": "FISRC-10750c47fd379616",
+          "quote": "2025年，他们推出的Leion Hey2，针对的是翻译场景，瞄准商务会谈、留学和旅行。Hey 2重49克，主打实时字幕和翻译。它留下单色显示和四颗麦克风，舍掉摄像头和扬声器。"
+        },
+        {
+          "source_id": "FISRC-10750c47fd379616",
+          "quote": "2022年，他们正式发布了针对听障用户的字幕眼镜，这一款眼镜全球累计出货超过3万副。"
+        },
+        {
+          "source_id": "FISRC-2166411baa95a2b7",
+          "quote": "亮亮视野ARISE企业服务平台，是融合AR交互、AI识别、RTC、5G等先进技术，为泛工业用户提供一套基于AR智能眼镜的端到端解决方案。"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T03:07:25.869Z"
+    },
+    "EV-381263d516b3d001": {
+      "id": "EV-381263d516b3d001",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "models",
+      "subsector_id": "specialist-models",
+      "product_form_id": "model-api",
+      "customer_ids": [
+        "business",
+        "developer"
+      ],
+      "evidence_indices": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "rationale": "公司构建面向生物分子建模与蛋白设计的专用基础模型，并通过界面与API交付。",
+      "input_hash": "518870e917660b701613ebde442743fb0305f63c46c1ebf9b6196cb6ce74ffc8",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-d00bd423b4d13a6f",
+          "quote": "Boltz, an AI research lab building foundation models for biomolecular modeling, small-molecule, and protein design"
+        },
+        {
+          "source_id": "FISRC-03d1448c413fd7cf",
+          "quote": "Boltz Lab 于今年 1 月上线，为生物学家和化学家提供可视化操作界面，同时通过 API 接入企业现有计算流程和 AI Agent。"
+        },
+        {
+          "source_id": "FISRC-a08c7c4d09e5bfd9",
+          "quote": "Work in an intuitive interface with your team, integrate through the API, or connect your AI agents."
+        },
+        {
+          "source_id": "FISRC-03d1448c413fd7cf",
+          "quote": "BoltzMol-1 面向小分子 Hit Discovery"
+        },
+        {
+          "source_id": "FISRC-a08c7c4d09e5bfd9",
+          "quote": "BoltzMol-1Proprietary model on Boltz Lab"
+        },
+        {
+          "source_id": "FISRC-a08c7c4d09e5bfd9",
+          "quote": "Our most advanced protein design model, with built-in filtering for improved hit rates, stronger affinities and better developability."
+        },
+        {
+          "source_id": "FISRC-03d1448c413fd7cf",
+          "quote": "BoltzProt-1 则将蛋白质设计能力进一步提升"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T03:07:25.869Z"
+    },
+    "EV-e96167a52d83d7ec": {
+      "id": "EV-e96167a52d83d7ec",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "models",
+      "subsector_id": "specialist-models",
+      "product_form_id": "model-api",
+      "customer_ids": [
+        "research",
+        "developer"
+      ],
+      "evidence_indices": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "rationale": "核心资产为蛋白-小分子结合预测专用模型Ptarmigan-1，通过门户与API开放。",
+      "input_hash": "6c6070282b7b03900837e7cbd23d2c5241b1d07778a1352284d3eb8e23112e1d",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-9dacad3a7826cb1d",
+          "quote": "Talus的核心资产是2026年10月发布的Ptarmigan-1模型。输入蛋白的氨基酸序列与化合物的二维结构，直接输出小分子与蛋白残基的结合倾向，中间不建三维复合物，不做分子对接。"
+        },
+        {
+          "source_id": "FISRC-7b47df2269d9ea48",
+          "quote": "Ptarmigan-1通过公共门户、API与MCP接口对外开放，接入主流智能体平台，研究者可在自有环境调用，免费额度有限，另有付费层"
+        },
+        {
+          "source_id": "FISRC-9dacad3a7826cb1d",
+          "quote": "MARMOT是公司自建的蛋白组学平台，以质谱在活细胞内测定小分子结合到哪些蛋白、结合在哪个位点"
+        },
+        {
+          "source_id": "FISRC-7b47df2269d9ea48",
+          "quote": "支撑该方法的是MARMOT，一个以质谱在活细胞内大规模测定小分子结合蛋白与结合位点的平台"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T03:07:25.869Z"
+    },
+    "EV-54ab11463d9844dc": {
+      "id": "EV-54ab11463d9844dc",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "compute",
+      "subsector_id": "ai-chips",
+      "product_form_id": "chip-system",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        2,
+        3,
+        4
+      ],
+      "rationale": "公司研发AI视觉、穿戴与边缘推理芯片，属AI芯片与加速器。",
+      "input_hash": "e2790c1a05087743f280aa0e65763d22bd9730735755289bf01475fa9f52201b",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-b5f22b69135dbec7",
+          "quote": "A系列主攻AI视觉，面向智能手机、相机等设备，重点提升图像和视频处理能力"
+        },
+        {
+          "source_id": "FISRC-b5f22b69135dbec7",
+          "quote": "AG系列面向AI眼镜等穿戴设备，强调低功耗"
+        },
+        {
+          "source_id": "FISRC-b5f22b69135dbec7",
+          "quote": "M系列则面向机器人和边缘计算设备，提供大模型推理所需的算力"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T03:07:25.869Z"
+    },
+    "EV-a537849e1762c9b5": {
+      "id": "EV-a537849e1762c9b5",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "compute",
+      "subsector_id": "ai-chips",
+      "product_form_id": "chip-system",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        2
+      ],
+      "rationale": "主营AI网络互联与算力加速芯片，属AI芯片与加速器。",
+      "input_hash": "51b145fa51af720667965c1ba97119f46e4a0dc8782fde01d07b2b14f78ecfae",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-5a2aa260e79670e2",
+          "quote": "AI网络互联与算力加速芯片处于半导体、服务器、数据中心网络和算力软件的交汇位置"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T03:07:25.869Z"
+    },
+    "EV-b0418b8980c49e5a": {
+      "id": "EV-b0418b8980c49e5a",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "developer-data",
+      "subsector_id": "model-platforms",
+      "product_form_id": "developer-platform",
+      "customer_ids": [
+        "business",
+        "developer"
+      ],
+      "evidence_indices": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rationale": "提供端侧模型部署、跨芯片适配与推理引擎平台，属训练微调与部署开发平台。",
+      "input_hash": "03a709114154a70ac8cca968a664df0babe3ac43143292ed771129b80a02d131",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-7cdf43b8dfa3bde0",
+          "quote": "专注于端侧AI软硬件基础设施与端侧智能技术，为企业提供模型部署、多芯片适配、智能体及端云协同解决方案。"
+        },
+        {
+          "source_id": "FISRC-254cf0e2600027da",
+          "quote": "OmniInfer作为底层推理引擎，负责模型压缩、推理加速及跨芯片适配"
+        },
+        {
+          "source_id": "FISRC-254cf0e2600027da",
+          "quote": "OmniInfer通过模型压缩和动态卸载技术，已将35B MoE模型的运行内存占用降至3GB以下"
+        },
+        {
+          "source_id": "FISRC-254cf0e2600027da",
+          "quote": "万象智维OmniMind进一步将底层适配能力整合至一键式模型部署平台OmniStudio"
+        },
+        {
+          "source_id": "FISRC-254cf0e2600027da",
+          "quote": "OmniClaw则面向智能体任务，协调本地与云端计算资源，实现跨设备的智能任务执行"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T03:07:25.869Z"
+    },
+    "EV-06d2c76e98ee2332": {
+      "id": "EV-06d2c76e98ee2332",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "industry",
+      "subsector_id": "energy",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        2
+      ],
+      "rationale": "Edgecom Energy 主营 AI 能源管理与需求灵活性软件产品，属于能源行业 AI。",
+      "input_hash": "e8d0b94dbdbdd344a7d71ba79c39019147aa063e02e0158be5a486c89ab2bc47",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-fd67756467d2f30e",
+          "quote": "Edgecom Energy, a Toronto-based AI energy management and demand flexibility company"
+        },
+        {
+          "source_id": "FISRC-fd67756467d2f30e",
+          "quote": "Products include pTrack® (peak prediction), dataTrack (real-time energy monitoring) and NeuraCharge™ (automated dispatch)"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T03:35:54.516Z"
     }
   },
-  "generated_at": "2026-12-07T00:55:19.004Z"
+  "generated_at": "2026-12-07T03:35:54.517Z"
 }

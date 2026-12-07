@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,6 +63,7 @@
       "canonical"
     ],
     "eventIds": [
+      "EV-0bb283bb4a541115",
       "EV-4e4ae1578720e907"
     ],
     "viewpointIds": [],
@@ -71,10 +72,11 @@
     ],
     "relatedEntityIds": [],
     "firstSeen": "2026-05-05",
-    "lastSeen": "2026-10-02",
+    "lastSeen": "2026-12-05",
     "relationIds": [],
     "groupedEventIds": {
       "fundingAcquisition": [
+        "EV-0bb283bb4a541115",
         "EV-4e4ae1578720e907"
       ],
       "deployments": [],
@@ -85,6 +87,33 @@
       "other": []
     },
     "timeline": [
+      {
+        "id": "EV-0bb283bb4a541115",
+        "dataDate": "2026-12-05",
+        "date": "2026-11-28",
+        "eventType": "funding",
+        "eventTypeLabel": "融资",
+        "eventGroup": "融资与并购",
+        "status": "completed",
+        "statusLabel": "已完成",
+        "title": "Astrocade 为基于 AI 的社交游戏平台融资 1200 万美元",
+        "displayTags": [
+          {
+            "dimensionId": "industry",
+            "dimensionName": "行业",
+            "id": "media_entertainment",
+            "name": "媒体与娱乐",
+            "entityIds": [
+              "EN-ae3d8efc01c7627d"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "entityIds": [
+          "EN-ae3d8efc01c7627d"
+        ]
+      },
       {
         "id": "EV-4e4ae1578720e907",
         "dataDate": "2026-10-02",
@@ -128,6 +157,7 @@
       "valueId": "media_entertainment",
       "eventIds": [
         "EV-ea1b992d241dbdbc",
+        "EV-0bb283bb4a541115",
         "EV-79f50d2659ea434a",
         "EV-aa370f3847596d19",
         "EV-657176fd0dff6209",
@@ -207,6 +237,7 @@
       ],
       "entityIds": [
         "EN-23dc1de0b3554032",
+        "EN-ae3d8efc01c7627d",
         "EN-2a4ded09446abe0c",
         "EN-389a91e1a5614390",
         "EN-336ab1deb42d6284",
@@ -248,7 +279,6 @@
         "EN-eafe895eb8119e6e",
         "EN-f388a6cbaebeec5f",
         "EN-cecdd8369134f75e",
-        "EN-ae3d8efc01c7627d",
         "EN-8936494cd8a7fddb",
         "EN-9b21c9bf3305c0d6",
         "EN-4f48a235dd30c397",

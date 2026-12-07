@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,21 +61,23 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 2,
+    "current_round_count": 3,
     "historical_or_ambiguous_count": 2,
-    "portfolio_company_count": 2,
+    "portfolio_company_count": 3,
     "market_regions": [
-      "CN"
+      "CN",
+      "GLOBAL"
     ],
     "china_market_activity_count": 2,
     "china_market_company_count": 2,
     "first_disclosed_at": "2026-03-02",
-    "latest_disclosed_at": "2026-07-02",
+    "latest_disclosed_at": "2026-11-30",
     "role_counts": {
       "historical_or_ambiguous": 2,
-      "participant": 2
+      "participant": 3
     },
     "round_codes": [
+      "series_c",
       "strategic",
       "undisclosed"
     ],
@@ -89,9 +91,55 @@
         "entity_id": "EN-c5456c9421743002",
         "canonical_entity_id": "EN-c5456c9421743002",
         "name": "银河通用"
+      },
+      {
+        "entity_id": "EN-4c0c1abf2967ee08",
+        "canonical_entity_id": "",
+        "name": "影微创新"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-74f04c8f835c497d",
+        "funding_insight_id": "FI-9fbf62eb1e1f9027",
+        "event_ids": [
+          "EV-8be5c130ed9ec396",
+          "EV-54ab11463d9844dc"
+        ],
+        "company_entity_id": "EN-4c0c1abf2967ee08",
+        "company_canonical_entity_id": "",
+        "company_name": "影微创新",
+        "round": "C轮",
+        "round_code": "series_c",
+        "round_original": "C轮",
+        "amount_original": "超过10亿元",
+        "amount_normalized": {
+          "currency": "CNY",
+          "value": 1000000000,
+          "min_value": 1000000000,
+          "max_value": null,
+          "unit": "base",
+          "status": "lower_bound",
+          "display_zh": "超过 10 亿元"
+        },
+        "announced_at": "2026-11-30",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-61334952e777d1e7",
+            "source_url": "https://www.sohu.com/a/1108247907_121423427",
+            "source_title": "端侧AI芯片公司影微创新完成C轮融资 半年累计超20亿",
+            "source_content_hash": "424ced828be08887338166a036945c2544659ac23c300b2f6a58bd9250419d10",
+            "quote": "本轮融资由诚通深改领投，苏创投、亦庄国投、建投投资、梁创投等机构跟投",
+            "quote_hash": "dd66dcf57c251795f939185704c00fd7df7e58a6316464f64e189be7839d7e17"
+          }
+        ]
+      },
       {
         "activity_id": "IA-8d39a27428a2fe01",
         "funding_insight_id": "FI-b1494fe383b9e92d",
@@ -240,6 +288,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-61334952e777d1e7",
+        "source_url": "https://www.sohu.com/a/1108247907_121423427",
+        "source_title": "端侧AI芯片公司影微创新完成C轮融资 半年累计超20亿",
+        "source_content_hash": "424ced828be08887338166a036945c2544659ac23c300b2f6a58bd9250419d10",
+        "quote": "本轮融资由诚通深改领投，苏创投、亦庄国投、建投投资、梁创投等机构跟投",
+        "quote_hash": "dd66dcf57c251795f939185704c00fd7df7e58a6316464f64e189be7839d7e17"
+      },
+      {
         "source_id": "FISRC-a4dbd49c64cb5834",
         "source_url": "https://news.pedaily.cn/202607/565779.shtml",
         "source_title": "VAST完成超10亿元A3轮融资， 聚焦3D大模型及世界模型的算法及应用研究",
@@ -303,16 +359,16 @@
       "milestones": [],
       "track_record": [
         {
+          "description": "融资来源记录：影微创新 · C轮 · 2026-11-30 · 本轮参投 · 超过10亿元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-61334952e777d1e7"
+        },
+        {
           "description": "融资来源记录：三启万物 · 战略融资 · 2026-07-02 · 本轮参投 · 10亿人民币。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-a4dbd49c64cb5834"
         },
         {
           "description": "融资来源记录：银河通用 · 轮次未披露 · 2026-03-02 · 本轮参投 · 25亿元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-adaac360139469bd"
-        },
-        {
-          "description": "融资来源记录：星海图 · 历史轮次未披露 · 历史轮次投资方。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-7a614400d44a7041"
         }
       ],
       "profile_type": "organization",
@@ -350,6 +406,14 @@
           "quote_hash": "fdd9f28baf0d0f30e009bf262187285d841e884a4cdfe1e3e4470a291087a5b2"
         },
         {
+          "source_id": "FISRC-61334952e777d1e7",
+          "source_url": "https://www.sohu.com/a/1108247907_121423427",
+          "source_title": "端侧AI芯片公司影微创新完成C轮融资 半年累计超20亿",
+          "source_content_hash": "424ced828be08887338166a036945c2544659ac23c300b2f6a58bd9250419d10",
+          "quote": "本轮融资由诚通深改领投，苏创投、亦庄国投、建投投资、梁创投等机构跟投",
+          "quote_hash": "dd66dcf57c251795f939185704c00fd7df7e58a6316464f64e189be7839d7e17"
+        },
+        {
           "source_id": "FISRC-a4dbd49c64cb5834",
           "source_url": "https://news.pedaily.cn/202607/565779.shtml",
           "source_title": "VAST完成超10亿元A3轮融资， 聚焦3D大模型及世界模型的算法及应用研究",
@@ -364,14 +428,6 @@
           "source_content_hash": "b2eacae148179fb9ea2302fcd22d73b4b29b0f56ffb1c8400c5764c9a8cdbdcd",
           "quote": "由国家人工智能产业基金（大基金三期全资基金）、中国石化、中信集团投资控股、中国银行、上汽集团金控、中芯聚源、亦庄国投、未来产业投资、鲲鹏基金、无锡创投、福建产投联合投资",
           "quote_hash": "96a3aef27d592b0706f6bf7a6b0f44a71d2e784c11c23523af9bf03b4f18a45d"
-        },
-        {
-          "source_id": "FISRC-7a614400d44a7041",
-          "source_url": "https://news.pedaily.cn/202604/562366.shtml",
-          "source_title": "星海图又融资20亿，估值200亿",
-          "source_content_hash": "05d5afb79601a323",
-          "quote": "新进凯辉基金、联想创投、海尔资本、今日资本、美团龙珠、中金保时捷基金、襄禾资本、北京机器人产业发展投资基金、亦庄国投等知名机构。",
-          "quote_hash": "ce0234246a9291f7b30971897c1b63d65888b8b395d41b136fd13f1d3a9ec9bf"
         }
       ],
       "last_verified_at": "2026-10-03"

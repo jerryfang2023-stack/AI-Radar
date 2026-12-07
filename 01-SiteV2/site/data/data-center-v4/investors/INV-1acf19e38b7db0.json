@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,9 +61,9 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 5,
+    "current_round_count": 4,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 5,
+    "portfolio_company_count": 4,
     "market_regions": [
       "GLOBAL"
     ],
@@ -74,14 +74,13 @@
     "role_counts": {
       "historical_or_ambiguous": 1,
       "lead": 1,
-      "participant": 4
+      "participant": 3
     },
     "round_codes": [
       "other",
       "series_f",
       "series_g",
-      "strategic",
-      "undisclosed"
+      "strategic"
     ],
     "portfolio_companies": [
       {
@@ -98,11 +97,6 @@
         "entity_id": "EN-2834e64f3da4f1eb",
         "canonical_entity_id": "",
         "name": "Fal"
-      },
-      {
-        "entity_id": "EN-7d3194f79e645c42",
-        "canonical_entity_id": "EN-7d3194f79e645c42",
-        "name": "OpenAI"
       },
       {
         "entity_id": "EN-8e8cc11d1475231b",
@@ -148,46 +142,6 @@
             "source_content_hash": "ac8a1ed5102f96f461d725e02e7a5a2200c34938f6311280f9e6bde59b5265a0",
             "quote": "Additional investors in the latest round include Battery Ventures, BOND, CapitalG, Conviction, D. E. Shaw Ventures, General Atlantic, Greylock, IVP, Nvidia, Sapphire Ventures, Sound Ventures, South Park Commons, 01A, and more.",
             "quote_hash": "d66d7352d41f4f6d95838aa4b42d51d965b33e94bf95d45e26e137695db5e693"
-          }
-        ]
-      },
-      {
-        "activity_id": "IA-74af62de3c93bae1",
-        "funding_insight_id": "FI-2f93a1ed88570f5e",
-        "event_ids": [
-          "EV-49e6e8d023de18cf"
-        ],
-        "company_entity_id": "EN-7d3194f79e645c42",
-        "company_canonical_entity_id": "EN-7d3194f79e645c42",
-        "company_name": "OpenAI",
-        "round": "轮次未披露",
-        "round_code": "undisclosed",
-        "round_original": "轮次未披露",
-        "amount_original": "$50B",
-        "amount_normalized": {
-          "currency": "USD",
-          "value": 50000000000,
-          "min_value": null,
-          "max_value": null,
-          "unit": "base",
-          "status": "exact",
-          "display_zh": "500 亿美元"
-        },
-        "announced_at": "2026-12-03",
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "disclosure_status": "partially_disclosed",
-        "scope": "current_round",
-        "role": "本轮参投",
-        "role_code": "participant",
-        "evidence": [
-          {
-            "source_id": "FISRC-baca61f09ad04247",
-            "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-            "source_title": "Accelerating the next phase of AI",
-            "source_content_hash": "063bac370a005e54",
-            "quote": "There was also significant participation from a diverse set of global institutions including Altimeter, Appaloosa LP, ARK Invest, affiliated funds of BlackRock, Blackstone, Coatue, D1 Capital Partners, Dragoneer, Fidelity Management & Research Company, Goanna Capital, Insight Partners, The Paragon Group, Sands Capital, Sequoia Capital, Sound Ventures, Temasek, Thrive Capital, UC Investments (University of California CIO Office), and Winslow Capital.",
-            "quote_hash": "4bbd26adbb153cde0df0b705a46b81dae9c9215458fc6415173501b58043ffb3"
           }
         ]
       },
@@ -354,14 +308,6 @@
         "quote_hash": "d66d7352d41f4f6d95838aa4b42d51d965b33e94bf95d45e26e137695db5e693"
       },
       {
-        "source_id": "FISRC-baca61f09ad04247",
-        "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-        "source_title": "Accelerating the next phase of AI",
-        "source_content_hash": "063bac370a005e54",
-        "quote": "There was also significant participation from a diverse set of global institutions including Altimeter, Appaloosa LP, ARK Invest, affiliated funds of BlackRock, Blackstone, Coatue, D1 Capital Partners, Dragoneer, Fidelity Management & Research Company, Goanna Capital, Insight Partners, The Paragon Group, Sands Capital, Sequoia Capital, Sound Ventures, Temasek, Thrive Capital, UC Investments (University of California CIO Office), and Winslow Capital.",
-        "quote_hash": "4bbd26adbb153cde0df0b705a46b81dae9c9215458fc6415173501b58043ffb3"
-      },
-      {
         "source_id": "FISRC-05d1a3678a8eb502",
         "source_url": "https://techcrunch.com/2026/11/03/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges/",
         "source_title": "AI推理初创公司Fal估值翻倍至$16B，需求激增",
@@ -421,12 +367,12 @@
           "source_id": "FISRC-d6cdfddf3df8b6d6"
         },
         {
-          "description": "融资来源记录：OpenAI · 轮次未披露 · 2026-12-03 · 本轮参投 · $50B。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-baca61f09ad04247"
-        },
-        {
           "description": "融资来源记录：Fal · F轮 · 2026-11-03 · 本轮参投 · $1.3 billion。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-05d1a3678a8eb502"
+        },
+        {
+          "description": "融资来源记录：Factory · 其他融资 · 2026-09-15 · 本轮参投 · $200M。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-1c7459d2ce055880"
         }
       ],
       "contacts": [
@@ -464,20 +410,20 @@
           "quote_hash": "d66d7352d41f4f6d95838aa4b42d51d965b33e94bf95d45e26e137695db5e693"
         },
         {
-          "source_id": "FISRC-baca61f09ad04247",
-          "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-          "source_title": "Accelerating the next phase of AI",
-          "source_content_hash": "063bac370a005e54",
-          "quote": "There was also significant participation from a diverse set of global institutions including Altimeter, Appaloosa LP, ARK Invest, affiliated funds of BlackRock, Blackstone, Coatue, D1 Capital Partners, Dragoneer, Fidelity Management & Research Company, Goanna Capital, Insight Partners, The Paragon Group, Sands Capital, Sequoia Capital, Sound Ventures, Temasek, Thrive Capital, UC Investments (University of California CIO Office), and Winslow Capital.",
-          "quote_hash": "4bbd26adbb153cde0df0b705a46b81dae9c9215458fc6415173501b58043ffb3"
-        },
-        {
           "source_id": "FISRC-05d1a3678a8eb502",
           "source_url": "https://techcrunch.com/2026/11/03/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges/",
           "source_title": "AI推理初创公司Fal估值翻倍至$16B，需求激增",
           "source_content_hash": "619f662b2bc706a305ff822133dffd3beef6778aff3e85d67eaad24f1d73986a",
           "quote": "has raised $1.3 billion in its latest funding round led by Bessemer Venture Partners, with participation from Nvidia, Sound Ventures, and T. Rowe Price.",
           "quote_hash": "af3f70ce5a2969a9c1751d6c974edf782b58afed8bb97c3f5a9c07d9c1b71580"
+        },
+        {
+          "source_id": "FISRC-1c7459d2ce055880",
+          "source_url": "https://factory.ai/news/5-billion-valuation",
+          "source_title": "Factory 以 50 亿美元估值融资 2 亿美元",
+          "source_content_hash": "89b6f0ad0ac348f8d7d6f68388a64256f7b603116c2ffaf1fe5d049631fea7a1",
+          "quote": "This financing from Blackstone, Khosla Ventures, Sequoia Capital, Insight Partners, Evantic Capital, Sound Ventures, NEA, Mantis VC, and Clearlake brings our total funding to over $400 million.",
+          "quote_hash": "d3a83d6053f03b18bab56b3f5df54e61a6fb4f30a541ae4b370e8f049f5820f3"
         }
       ],
       "last_verified_at": "2026-09-26",

@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,22 +61,71 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 0,
+    "current_round_count": 1,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 0,
+    "portfolio_company_count": 1,
     "market_regions": [
       "CN"
     ],
-    "china_market_activity_count": 0,
-    "china_market_company_count": 0,
-    "first_disclosed_at": "",
-    "latest_disclosed_at": "",
+    "china_market_activity_count": 1,
+    "china_market_company_count": 1,
+    "first_disclosed_at": "2026-12-02",
+    "latest_disclosed_at": "2026-12-02",
     "role_counts": {
-      "historical_or_ambiguous": 1
+      "historical_or_ambiguous": 1,
+      "participant": 1
     },
-    "round_codes": [],
-    "portfolio_companies": [],
+    "round_codes": [
+      "series_c_plus"
+    ],
+    "portfolio_companies": [
+      {
+        "entity_id": "EN-96ad224e2dca5b16",
+        "canonical_entity_id": "",
+        "name": "北京亮亮视野科技有限公司"
+      }
+    ],
     "activities": [
+      {
+        "activity_id": "IA-df9f77815ab041ab",
+        "funding_insight_id": "FI-988bb137b33be7f9",
+        "event_ids": [
+          "EV-d87ead39cb5aa773"
+        ],
+        "company_entity_id": "EN-96ad224e2dca5b16",
+        "company_canonical_entity_id": "",
+        "company_name": "北京亮亮视野科技有限公司",
+        "round": "C+轮",
+        "round_code": "series_c_plus",
+        "round_original": "C+轮",
+        "amount_original": "超3亿元",
+        "amount_normalized": {
+          "currency": "CNY",
+          "value": 300000000,
+          "min_value": 300000000,
+          "max_value": null,
+          "unit": "base",
+          "status": "lower_bound",
+          "display_zh": "超过 3 亿元"
+        },
+        "announced_at": "2026-12-02",
+        "market_region": "CN",
+        "china_market_match": true,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-d9b6e57250080bfc",
+            "source_url": "https://m.cls.cn/detail/2478692",
+            "source_title": "亮亮视野完成超3亿元C+轮融资 近一年累计融资约5亿元",
+            "source_content_hash": "21fd607e3bf3e64e",
+            "quote": "投资方包括北京信息产业发展投资基金、北京市新材料产业投资基金及北京祥龙资产经营有限责任公司。",
+            "quote_hash": "b048781b0792d73ac7f9eb1c338085a298a9ee19e4323793a4ff049131e038fa"
+          }
+        ]
+      },
       {
         "activity_id": "IA-ac3420c5ad6c34c5",
         "funding_insight_id": "FI-77950002d539c290",
@@ -111,6 +160,14 @@
       }
     ],
     "evidence": [
+      {
+        "source_id": "FISRC-d9b6e57250080bfc",
+        "source_url": "https://m.cls.cn/detail/2478692",
+        "source_title": "亮亮视野完成超3亿元C+轮融资 近一年累计融资约5亿元",
+        "source_content_hash": "21fd607e3bf3e64e",
+        "quote": "投资方包括北京信息产业发展投资基金、北京市新材料产业投资基金及北京祥龙资产经营有限责任公司。",
+        "quote_hash": "b048781b0792d73ac7f9eb1c338085a298a9ee19e4323793a4ff049131e038fa"
+      },
       {
         "source_id": "FISRC-57fa132710ceea85",
         "source_url": "https://finance.sina.com.cn/tech/roll/2026-05-08/doc-inhxcyyr4353533.shtml",
@@ -166,6 +223,10 @@
           "source_id": "infofund_gzw_2026"
         },
         {
+          "description": "融资来源记录：北京亮亮视野科技有限公司 · C+轮 · 2026-12-02 · 本轮参投 · 超3亿元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-d9b6e57250080bfc"
+        },
+        {
           "description": "融资来源记录：奕行智能 · 历史轮次未披露 · B轮联合领投。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-57fa132710ceea85"
         }
@@ -191,6 +252,14 @@
           "source_content_hash": "986415d427d6608952d8e7c84d48106f312d8cc7d19dac3489e9707a581a6815",
           "quote": "北京信息产业发展投资基金（北京国管管理基金之一）领投千寻位置新一轮战略融资。",
           "quote_hash": "8109f1030a3f29c9057e1325c6e1c988d6eba8827dec07c2b0065fa1c0d5bbf1"
+        },
+        {
+          "source_id": "FISRC-d9b6e57250080bfc",
+          "source_url": "https://m.cls.cn/detail/2478692",
+          "source_title": "亮亮视野完成超3亿元C+轮融资 近一年累计融资约5亿元",
+          "source_content_hash": "21fd607e3bf3e64e",
+          "quote": "投资方包括北京信息产业发展投资基金、北京市新材料产业投资基金及北京祥龙资产经营有限责任公司。",
+          "quote_hash": "b048781b0792d73ac7f9eb1c338085a298a9ee19e4323793a4ff049131e038fa"
         },
         {
           "source_id": "FISRC-57fa132710ceea85",

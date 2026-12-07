@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -60,6 +60,7 @@
     "valueId": "media_entertainment",
     "eventIds": [
       "EV-ea1b992d241dbdbc",
+      "EV-0bb283bb4a541115",
       "EV-79f50d2659ea434a",
       "EV-aa370f3847596d19",
       "EV-657176fd0dff6209",
@@ -139,6 +140,7 @@
     ],
     "entityIds": [
       "EN-23dc1de0b3554032",
+      "EN-ae3d8efc01c7627d",
       "EN-2a4ded09446abe0c",
       "EN-389a91e1a5614390",
       "EN-336ab1deb42d6284",
@@ -180,7 +182,6 @@
       "EN-eafe895eb8119e6e",
       "EN-f388a6cbaebeec5f",
       "EN-cecdd8369134f75e",
-      "EN-ae3d8efc01c7627d",
       "EN-8936494cd8a7fddb",
       "EN-9b21c9bf3305c0d6",
       "EN-4f48a235dd30c397",
@@ -331,6 +332,89 @@
       "products": [],
       "sourceUrl": "https://entrackr.com/snippets/navam-capital-leads-3-mn-series-a-round-in-neuralgarage-12855751",
       "publisher": "entrackr.com"
+    },
+    {
+      "id": "EV-0bb283bb4a541115",
+      "dataDate": "2026-12-05",
+      "date": "2026-11-28",
+      "updatedDate": "2026-11-28",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "Astrocade 为基于 AI 的社交游戏平台融资 1200 万美元",
+      "originalTitle": "Astrocade Raises $12M for AI-Based Social Gaming [Platform Analysis]",
+      "subject": "Astrocade",
+      "action": "Raises",
+      "object": "$12M for AI-Based Social Gaming [Platform Analysis]",
+      "metrics": [
+        "$12 million",
+        "$12M"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [
+          {
+            "dimensionId": "industry",
+            "dimensionName": "行业",
+            "id": "media_entertainment",
+            "name": "媒体与娱乐",
+            "entityIds": [
+              "EN-ae3d8efc01c7627d"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "industry",
+          "dimensionName": "行业",
+          "id": "media_entertainment",
+          "name": "媒体与娱乐",
+          "entityIds": [
+            "EN-ae3d8efc01c7627d"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "industry",
+          "dimensionName": "行业",
+          "id": "media_entertainment",
+          "name": "媒体与娱乐",
+          "entityIds": [
+            "EN-ae3d8efc01c7627d"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-ae3d8efc01c7627d"
+      ],
+      "entityNames": [
+        "Astrocade"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://gearmatrix.blog/astrocade-raises-12m-ai-social-gaming",
+      "publisher": "gearmatrix.blog"
     },
     {
       "id": "EV-79f50d2659ea434a",
@@ -27748,6 +27832,28 @@
       "lastSeen": "2026-12-06"
     },
     {
+      "id": "EN-ae3d8efc01c7627d",
+      "name": "Astrocade",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-0bb283bb4a541115",
+        "EV-4e4ae1578720e907"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-industry-media_entertainment"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-05-05",
+      "lastSeen": "2026-12-05"
+    },
+    {
       "id": "EN-2a4ded09446abe0c",
       "name": "EloElo Group",
       "entityType": "organization_candidate",
@@ -28165,12 +28271,12 @@
         "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
-        "TX-product_form-model",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
+        "TX-product_form-model",
         "TX-industry-media_entertainment",
         "TX-use_case-research_discovery",
         "TX-technology-on_device",
@@ -28299,10 +28405,10 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
-        "TX-product_form-model",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
+        "TX-product_form-model",
         "TX-industry-media_entertainment",
         "TX-use_case-research_discovery",
         "TX-industry-manufacturing",
@@ -28422,8 +28528,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-product_form-model",
         "TX-product_form-enterprise_software_platform",
+        "TX-product_form-model",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing"
       ],
@@ -28478,8 +28584,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-product_form-model",
         "TX-product_form-enterprise_software_platform",
+        "TX-product_form-model",
         "TX-industry-media_entertainment",
         "TX-use_case-content_creation",
         "TX-ai_market_category-infrastructure_compute",
@@ -28842,16 +28948,17 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-embodied_ai",
-        "TX-product_form-compute_cloud_service",
         "TX-technology-agentic_execution",
+        "TX-product_form-compute_cloud_service",
         "TX-industry-healthcare_life_sciences",
-        "TX-product_form-model",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
+        "TX-product_form-model",
         "TX-industry-media_entertainment",
+        "TX-product_form-chip_accelerator",
         "TX-use_case-research_discovery",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
@@ -28861,7 +28968,6 @@
         "TX-technology-speech_audio",
         "TX-technology-open_weights",
         "TX-industry-legal_services",
-        "TX-product_form-chip_accelerator",
         "TX-ai_market_application-chips",
         "TX-ai_market_category-infrastructure_compute",
         "TX-ai_market_subcategory-hardware_computing",
@@ -29322,7 +29428,8 @@
         "canonical"
       ],
       "eventIds": [
-        "EV-b5dd10300e34f2d3"
+        "EV-b5dd10300e34f2d3",
+        "EV-9791b66f06da17f1"
       ],
       "viewpointIds": [],
       "classificationRefs": [
@@ -29337,7 +29444,7 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-07-13",
-      "lastSeen": "2026-08-03"
+      "lastSeen": "2026-12-05"
     },
     {
       "id": "EN-375eca5944bc3c25",
@@ -29357,8 +29464,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-industry-financial_services",
+        "TX-product_form-model",
         "TX-industry-media_entertainment"
       ],
       "relatedEntityIds": [],
@@ -29382,8 +29489,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-industry-financial_services",
+        "TX-product_form-model",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
         "TX-use_case-content_creation",
@@ -29542,8 +29649,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
-        "TX-product_form-model",
         "TX-industry-financial_services",
+        "TX-product_form-model",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
         "TX-industry-food_hospitality",
@@ -29906,27 +30013,6 @@
       "lastSeen": "2026-09-12"
     },
     {
-      "id": "EN-ae3d8efc01c7627d",
-      "name": "Astrocade",
-      "entityType": "organization_candidate",
-      "typeLabel": "公司与机构",
-      "aliases": [],
-      "verificationStatus": "candidate",
-      "datasetScopes": [
-        "canonical"
-      ],
-      "eventIds": [
-        "EV-4e4ae1578720e907"
-      ],
-      "viewpointIds": [],
-      "classificationRefs": [
-        "TX-industry-media_entertainment"
-      ],
-      "relatedEntityIds": [],
-      "firstSeen": "2026-05-05",
-      "lastSeen": "2026-10-02"
-    },
-    {
       "id": "EN-8936494cd8a7fddb",
       "name": "星迹互动",
       "entityType": "organization_candidate",
@@ -29973,8 +30059,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-use_case-software_development",
+        "TX-product_form-model",
         "TX-industry-media_entertainment",
         "TX-use_case-content_creation",
         "TX-ai_market_category-infrastructure_compute",
@@ -30252,7 +30338,6 @@
       ],
       "eventIds": [
         "EV-60b3c1dfc82b4869",
-        "EV-63b0f66cebec60e4",
         "EV-471935cae3200f2c",
         "EV-638209012a462005",
         "EV-dc10752743c440d9",
@@ -30777,19 +30862,19 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-embodied_ai",
-        "TX-product_form-compute_cloud_service",
         "TX-technology-agentic_execution",
+        "TX-product_form-compute_cloud_service",
         "TX-industry-healthcare_life_sciences",
-        "TX-product_form-model",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
+        "TX-product_form-model",
         "TX-industry-media_entertainment",
+        "TX-product_form-chip_accelerator",
         "TX-use_case-research_discovery",
         "TX-technology-open_weights",
         "TX-industry-legal_services",
-        "TX-product_form-chip_accelerator",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
         "TX-target_user-developer",
@@ -30900,8 +30985,8 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-7091b4e26b714bcd",
         "EV-49e6e8d023de18cf",
-        "EV-63b0f66cebec60e4",
         "EV-9b814b870a214d12",
         "EV-03676f6d56167104",
         "EV-937b99126cc4df09",
@@ -31486,20 +31571,20 @@
       "classificationRefs": [
         "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
-        "TX-product_form-model",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
+        "TX-product_form-model",
         "TX-industry-media_entertainment",
+        "TX-product_form-chip_accelerator",
         "TX-use_case-research_discovery",
         "TX-technology-speech_audio",
         "TX-use_case-content_creation",
         "TX-technology-open_weights",
         "TX-industry-legal_services",
         "TX-product_form-end_user_application",
-        "TX-product_form-chip_accelerator",
         "TX-target_user-business_user",
         "TX-target_user-developer",
         "TX-target_user-researcher",
@@ -31760,16 +31845,16 @@
       "classificationRefs": [
         "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
-        "TX-product_form-model",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
         "TX-product_form-enterprise_software_platform",
+        "TX-product_form-model",
         "TX-industry-media_entertainment",
+        "TX-product_form-chip_accelerator",
         "TX-industry-manufacturing",
         "TX-use_case-content_creation",
         "TX-technology-open_weights",
         "TX-product_form-end_user_application",
-        "TX-product_form-chip_accelerator",
         "TX-target_user-business_user",
         "TX-target_user-consumer",
         "TX-use_case-sales",
@@ -31956,18 +32041,18 @@
       "classificationRefs": [
         "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
-        "TX-product_form-model",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
         "TX-product_form-enterprise_software_platform",
+        "TX-product_form-model",
         "TX-industry-media_entertainment",
+        "TX-product_form-chip_accelerator",
         "TX-use_case-research_discovery",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
         "TX-use_case-physical_automation",
         "TX-technology-speech_audio",
-        "TX-product_form-chip_accelerator",
         "TX-industry-aerospace_defense",
         "TX-technology-multimodal",
         "TX-technology-vision_language",

@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,7 +61,7 @@
     "investor_kind_label": "企业投资方",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 4,
+    "current_round_count": 3,
     "historical_or_ambiguous_count": 3,
     "portfolio_company_count": 3,
     "market_regions": [
@@ -70,16 +70,15 @@
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-02-12",
-    "latest_disclosed_at": "2026-12-03",
+    "latest_disclosed_at": "2026-08-13",
     "role_counts": {
       "historical_or_ambiguous": 3,
-      "participant": 4
+      "participant": 3
     },
     "round_codes": [
       "other",
       "series_f",
-      "series_g",
-      "undisclosed"
+      "series_g"
     ],
     "portfolio_companies": [
       {
@@ -99,46 +98,6 @@
       }
     ],
     "activities": [
-      {
-        "activity_id": "IA-79aa745ec5dfe2a2",
-        "funding_insight_id": "FI-2f93a1ed88570f5e",
-        "event_ids": [
-          "EV-49e6e8d023de18cf"
-        ],
-        "company_entity_id": "EN-7d3194f79e645c42",
-        "company_canonical_entity_id": "EN-7d3194f79e645c42",
-        "company_name": "OpenAI",
-        "round": "轮次未披露",
-        "round_code": "undisclosed",
-        "round_original": "轮次未披露",
-        "amount_original": "$50B",
-        "amount_normalized": {
-          "currency": "USD",
-          "value": 50000000000,
-          "min_value": null,
-          "max_value": null,
-          "unit": "base",
-          "status": "exact",
-          "display_zh": "500 亿美元"
-        },
-        "announced_at": "2026-12-03",
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "disclosure_status": "partially_disclosed",
-        "scope": "current_round",
-        "role": "本轮参投",
-        "role_code": "participant",
-        "evidence": [
-          {
-            "source_id": "FISRC-baca61f09ad04247",
-            "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-            "source_title": "Accelerating the next phase of AI",
-            "source_content_hash": "063bac370a005e54",
-            "quote": "The round was anchored by our strategic partners Amazon, NVIDIA, and SoftBank, with continued participation from our long-term partner, Microsoft.",
-            "quote_hash": "09c17d65147b4cf83c144f60b08726c2c92c7cfdc61f707512e17d2eaaec2343"
-          }
-        ]
-      },
       {
         "activity_id": "IA-8a5940620f31f945",
         "funding_insight_id": "FI-d856b9470e389a68",
@@ -366,14 +325,6 @@
     ],
     "evidence": [
       {
-        "source_id": "FISRC-baca61f09ad04247",
-        "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-        "source_title": "Accelerating the next phase of AI",
-        "source_content_hash": "063bac370a005e54",
-        "quote": "The round was anchored by our strategic partners Amazon, NVIDIA, and SoftBank, with continued participation from our long-term partner, Microsoft.",
-        "quote_hash": "09c17d65147b4cf83c144f60b08726c2c92c7cfdc61f707512e17d2eaaec2343"
-      },
-      {
         "source_id": "FISRC-08365977cd80206b",
         "source_url": "https://github.blog/open-source/maintainers/what-50-open-source-projects-taught-us-about-security-in-the-ai-era/",
         "source_title": "50个开源项目教会我们的AI时代安全之道",
@@ -480,16 +431,16 @@
           "source_id": "m12_home"
         },
         {
-          "description": "融资来源记录：OpenAI · 轮次未披露 · 2026-12-03 · 本轮参投 · $50B。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-baca61f09ad04247"
-        },
-        {
           "description": "融资来源记录：GitHub · 其他融资 · 2026-08-13 · 本轮参投 · $500,000。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-08365977cd80206b"
         },
         {
           "description": "融资来源记录：OpenAI · F轮 · 2026-03-31 · 本轮参投 · $1220亿。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-1e2b3bad243bd066"
+        },
+        {
+          "description": "融资来源记录：Anthropic · G轮 · 2026-02-12 · 本轮参投 · $30 billion。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-b58bb99dfec2e318"
         }
       ],
       "contacts": [
@@ -534,14 +485,6 @@
           "quote_hash": "582581d096b97828882fce99b8f6de16dfb26e68c94289ee727af79d74b5eeec"
         },
         {
-          "source_id": "FISRC-baca61f09ad04247",
-          "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-          "source_title": "Accelerating the next phase of AI",
-          "source_content_hash": "063bac370a005e54",
-          "quote": "The round was anchored by our strategic partners Amazon, NVIDIA, and SoftBank, with continued participation from our long-term partner, Microsoft.",
-          "quote_hash": "09c17d65147b4cf83c144f60b08726c2c92c7cfdc61f707512e17d2eaaec2343"
-        },
-        {
           "source_id": "FISRC-08365977cd80206b",
           "source_url": "https://github.blog/open-source/maintainers/what-50-open-source-projects-taught-us-about-security-in-the-ai-era/",
           "source_title": "50个开源项目教会我们的AI时代安全之道",
@@ -556,6 +499,14 @@
           "source_content_hash": "494969b64dc816f3",
           "quote": "with continued participation from longtime backer Microsoft.",
           "quote_hash": "16f52e5c38a620a58015f9f93fa4100020dd6bca3b5dbeb8386c03a059deedeb"
+        },
+        {
+          "source_id": "FISRC-b58bb99dfec2e318",
+          "source_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+          "source_title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation \\ Anthropic",
+          "source_content_hash": "c231466686007dd5",
+          "quote": "This round also includes a portion of the previously announced investments from Microsoft and NVIDIA.",
+          "quote_hash": "635e438e7bd38921cfa2ae7869a8f79b29944b74f036ad7ced7b851de3e986af"
         }
       ],
       "last_verified_at": "2026-09-26",

@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,24 +61,25 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 3,
+    "current_round_count": 4,
     "historical_or_ambiguous_count": 2,
-    "portfolio_company_count": 3,
+    "portfolio_company_count": 4,
     "market_regions": [
       "CN"
     ],
-    "china_market_activity_count": 3,
-    "china_market_company_count": 3,
+    "china_market_activity_count": 4,
+    "china_market_company_count": 4,
     "first_disclosed_at": "2026-06-23",
-    "latest_disclosed_at": "2026-10-13",
+    "latest_disclosed_at": "2026-11-30",
     "role_counts": {
       "historical_or_ambiguous": 2,
-      "lead": 1,
+      "lead": 2,
       "participant": 2
     },
     "round_codes": [
       "angel_plus",
-      "pre_series_a"
+      "pre_series_a",
+      "seed"
     ],
     "portfolio_companies": [
       {
@@ -95,9 +96,54 @@
         "entity_id": "EN-fcc9af8dc8c25167",
         "canonical_entity_id": "EN-fcc9af8dc8c25167",
         "name": "智子芯元"
+      },
+      {
+        "entity_id": "EN-8105165d207c4f3c",
+        "canonical_entity_id": "",
+        "name": "WorldX（无限认知）"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-03b33352ce7a5025",
+        "funding_insight_id": "FI-27fed67dc5615a79",
+        "event_ids": [
+          "EV-6321a44f66d77066"
+        ],
+        "company_entity_id": "EN-8105165d207c4f3c",
+        "company_canonical_entity_id": "",
+        "company_name": "WorldX（无限认知）",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "近亿元",
+        "amount_normalized": {
+          "currency": "CNY",
+          "value": 100000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "approximate",
+          "display_zh": "约 1 亿元"
+        },
+        "announced_at": "2026-11-30",
+        "market_region": "CN",
+        "china_market_match": true,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-4662012ba56f5c9e",
+            "source_url": "https://cn.ai123.com/news/19470",
+            "source_title": "WorldX（无限认知）完成近亿元种子轮融资 推进物理原生世界模型",
+            "source_content_hash": "f1d892f1cfe69ff1ad4db23f8ada082f82ceca92737c8e126ab2db13a422013e",
+            "quote": "本轮由英诺科创基金领投，梅花创投、驰星创投跟投",
+            "quote_hash": "e08517578d8e689804f77b34712ae18ae0c6b9aec10fe856ff11b2e2ece655ff"
+          }
+        ]
+      },
       {
         "activity_id": "IA-41d57e82901d6224",
         "funding_insight_id": "FI-8df649aa1ec82165",
@@ -287,6 +333,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-4662012ba56f5c9e",
+        "source_url": "https://cn.ai123.com/news/19470",
+        "source_title": "WorldX（无限认知）完成近亿元种子轮融资 推进物理原生世界模型",
+        "source_content_hash": "f1d892f1cfe69ff1ad4db23f8ada082f82ceca92737c8e126ab2db13a422013e",
+        "quote": "本轮由英诺科创基金领投，梅花创投、驰星创投跟投",
+        "quote_hash": "e08517578d8e689804f77b34712ae18ae0c6b9aec10fe856ff11b2e2ece655ff"
+      },
+      {
         "source_id": "FISRC-3ff24c6b7a38b108",
         "source_url": "https://news.pedaily.cn/202610/570182.shtml",
         "source_title": "荆华密算获近亿元Pre-A轮融资，半年连融三轮",
@@ -375,16 +429,16 @@
       "experience_summary": "英诺基金强调早期科技投资、数字化基金管理和投后服务。官网列示奖项与组合案例属于机构自述。",
       "track_record": [
         {
+          "description": "融资来源记录：WorldX（无限认知） · 种子轮 · 2026-11-30 · 本轮领投 · 近亿元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-4662012ba56f5c9e"
+        },
+        {
           "description": "融资来源记录：荆华密算 · Pre-A轮 · 2026-10-13 · 本轮参投 · 近亿元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-3ff24c6b7a38b108"
         },
         {
           "description": "融资来源记录：智子芯元 · 天使+轮 · 2026-06-23 · 本轮领投 · 数千万元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-3f6ac401bc9ed3ed"
-        },
-        {
-          "description": "融资来源记录：荆华密算（北京）科技有限公司 · 历史轮次未披露 · 种子轮领投、天使轮跟投。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-791de517dc5ddf49"
         }
       ],
       "contacts": [
@@ -428,6 +482,14 @@
           "quote_hash": "fb1f256d9b4d25281eef9e9848c8ce4c3cbb8734f09ac059988c9ce74d12648c"
         },
         {
+          "source_id": "FISRC-4662012ba56f5c9e",
+          "source_url": "https://cn.ai123.com/news/19470",
+          "source_title": "WorldX（无限认知）完成近亿元种子轮融资 推进物理原生世界模型",
+          "source_content_hash": "f1d892f1cfe69ff1ad4db23f8ada082f82ceca92737c8e126ab2db13a422013e",
+          "quote": "本轮由英诺科创基金领投，梅花创投、驰星创投跟投",
+          "quote_hash": "e08517578d8e689804f77b34712ae18ae0c6b9aec10fe856ff11b2e2ece655ff"
+        },
+        {
           "source_id": "FISRC-3ff24c6b7a38b108",
           "source_url": "https://news.pedaily.cn/202610/570182.shtml",
           "source_title": "荆华密算获近亿元Pre-A轮融资，半年连融三轮",
@@ -442,14 +504,6 @@
           "source_content_hash": "779e2de6f300c4a2",
           "quote": "本轮融资由 鼎峰科创（武岳峰创投）、英诺科创基金、首程资本领投",
           "quote_hash": "9f6a65c41587a8b84baba8e3267a4d98eb0b2548e50d5ad9335a37bf49fec49b"
-        },
-        {
-          "source_id": "FISRC-791de517dc5ddf49",
-          "source_url": "https://www.163.com/dy/article/KBTM9BC905118RLD.html",
-          "source_title": "清华团队出手！荆华密算获千万融资，用密码级安全守护AI训练，精度损耗仅0.5%！| 每日速递",
-          "source_content_hash": "11979c63a992bb87",
-          "quote": "本轮融资由英诺科创基金领投，光源资本担任孵化方及独家财务顾问",
-          "quote_hash": "f32804c678a809e236605d1c5b094e44f0186a561ec8b909e987b82510db55b6"
         }
       ],
       "last_verified_at": "2026-09-26",

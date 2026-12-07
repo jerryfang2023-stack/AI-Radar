@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,24 +61,23 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 6,
+    "current_round_count": 5,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 6,
+    "portfolio_company_count": 5,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2025-05-06",
-    "latest_disclosed_at": "2026-12-03",
+    "latest_disclosed_at": "2026-10-22",
     "role_counts": {
-      "lead": 3,
+      "lead": 2,
       "participant": 3
     },
     "round_codes": [
       "seed",
       "series_b",
-      "series_c",
       "series_f"
     ],
     "portfolio_companies": [
@@ -91,11 +90,6 @@
         "entity_id": "EN-52f1bab72d488823",
         "canonical_entity_id": "",
         "name": "Relevance AI"
-      },
-      {
-        "entity_id": "EN-9657d84a702390e2",
-        "canonical_entity_id": "",
-        "name": "Simplismart"
       },
       {
         "entity_id": "EN-4d7594e57f7d03f3",
@@ -114,54 +108,6 @@
       }
     ],
     "activities": [
-      {
-        "activity_id": "IA-9bd07de916386255",
-        "funding_insight_id": "FI-b3acd40428cdec9a",
-        "event_ids": [
-          "EV-29ebd15d7862ef58"
-        ],
-        "company_entity_id": "EN-9657d84a702390e2",
-        "company_canonical_entity_id": "",
-        "company_name": "Simplismart",
-        "round": "C轮",
-        "round_code": "series_c",
-        "round_original": "Series C",
-        "amount_original": "$42 million",
-        "amount_normalized": {
-          "currency": "USD",
-          "value": 42000000,
-          "min_value": null,
-          "max_value": null,
-          "unit": "base",
-          "status": "exact",
-          "display_zh": "4200 万美元"
-        },
-        "announced_at": "2026-12-03",
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "disclosure_status": "disclosed",
-        "scope": "current_round",
-        "role": "本轮领投",
-        "role_code": "lead",
-        "evidence": [
-          {
-            "source_id": "FISRC-cd49e69a9af3e70b",
-            "source_url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
-            "source_title": "独家：Simplismart 将在 Peak XV 领投下融资 4200 万美元，估值 2.43 亿美元",
-            "source_content_hash": "1a34af075e87756a5a1535d23d758e607272cf9d0f6d6cb988fa6dd13aeef848",
-            "quote": "Simplismart is set to raise Rs 396 crore or $42 million in a Series C round led by Peak XV, with participation from existing investors Accel, Dallas Ventures, Shastra VC and Mehta Alternative Fund.",
-            "quote_hash": "822fa827734175b3957fad394ec2ea7860a100316f6f9a8dd224e41926579430"
-          },
-          {
-            "source_id": "FISRC-cd49e69a9af3e70b",
-            "source_url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
-            "source_title": "独家：Simplismart 将在 Peak XV 领投下融资 4200 万美元，估值 2.43 亿美元",
-            "source_content_hash": "1a34af075e87756a5a1535d23d758e607272cf9d0f6d6cb988fa6dd13aeef848",
-            "quote": "Peak XV will lead the round with an investment of Rs 287 crore",
-            "quote_hash": "0101134a8a038f94e08c8b4a92d0a61badc50b6a6b9448d5bdcbbf7077423ea2"
-          }
-        ]
-      },
       {
         "activity_id": "IA-83d2eeb3dbf245e6",
         "funding_insight_id": "FI-4868c6248979c34c",
@@ -373,22 +319,6 @@
     ],
     "evidence": [
       {
-        "source_id": "FISRC-cd49e69a9af3e70b",
-        "source_url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
-        "source_title": "独家：Simplismart 将在 Peak XV 领投下融资 4200 万美元，估值 2.43 亿美元",
-        "source_content_hash": "1a34af075e87756a5a1535d23d758e607272cf9d0f6d6cb988fa6dd13aeef848",
-        "quote": "Simplismart is set to raise Rs 396 crore or $42 million in a Series C round led by Peak XV, with participation from existing investors Accel, Dallas Ventures, Shastra VC and Mehta Alternative Fund.",
-        "quote_hash": "822fa827734175b3957fad394ec2ea7860a100316f6f9a8dd224e41926579430"
-      },
-      {
-        "source_id": "FISRC-cd49e69a9af3e70b",
-        "source_url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
-        "source_title": "独家：Simplismart 将在 Peak XV 领投下融资 4200 万美元，估值 2.43 亿美元",
-        "source_content_hash": "1a34af075e87756a5a1535d23d758e607272cf9d0f6d6cb988fa6dd13aeef848",
-        "quote": "Peak XV will lead the round with an investment of Rs 287 crore",
-        "quote_hash": "0101134a8a038f94e08c8b4a92d0a61badc50b6a6b9448d5bdcbbf7077423ea2"
-      },
-      {
         "source_id": "FISRC-e3b2631226765a7a",
         "source_url": "https://pulse2.com/maxinsights-raises-30-million-in-seed-funding-led-by-peak-xv-to-build-physical-ai-data-platform-for-robotics/",
         "source_title": "Maxinsights 完成由 Peak XV 领投的 3000 万美元种子轮融资，用于构建面向机器人技术的物理 AI 数据平台",
@@ -460,12 +390,12 @@
       "milestones": [],
       "track_record": [
         {
-          "description": "融资来源记录：Simplismart · C轮 · 2026-12-03 · 本轮领投 · $42 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-cd49e69a9af3e70b"
-        },
-        {
           "description": "融资来源记录：Maxinsights · 种子轮 · 2026-10-22 · 本轮领投 · $30 Million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-e3b2631226765a7a"
+        },
+        {
+          "description": "融资来源记录：Wispr · B轮 · 2026-08-17 · 本轮参投 · $280M。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-2e7a3713da8f3e54"
         }
       ],
       "contacts": [],
@@ -487,14 +417,6 @@
           "quote_hash": "9ae24a3923b97a2478af3f333925e6780c8e038c7689ea1ec3f1a25e589a93d6"
         },
         {
-          "source_id": "FISRC-cd49e69a9af3e70b",
-          "source_url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
-          "source_title": "独家：Simplismart 将在 Peak XV 领投下融资 4200 万美元，估值 2.43 亿美元",
-          "source_content_hash": "1a34af075e87756a5a1535d23d758e607272cf9d0f6d6cb988fa6dd13aeef848",
-          "quote": "Simplismart is set to raise Rs 396 crore or $42 million in a Series C round led by Peak XV, with participation from existing investors Accel, Dallas Ventures, Shastra VC and Mehta Alternative Fund.",
-          "quote_hash": "822fa827734175b3957fad394ec2ea7860a100316f6f9a8dd224e41926579430"
-        },
-        {
           "source_id": "FISRC-e3b2631226765a7a",
           "source_url": "https://pulse2.com/maxinsights-raises-30-million-in-seed-funding-led-by-peak-xv-to-build-physical-ai-data-platform-for-robotics/",
           "source_title": "Maxinsights 完成由 Peak XV 领投的 3000 万美元种子轮融资，用于构建面向机器人技术的物理 AI 数据平台",
@@ -509,6 +431,14 @@
           "source_content_hash": "4d8d0d8c7ebbc04c",
           "quote": "The funding round was led by Peak XV.",
           "quote_hash": "5e7b5681eea25dba5886f01e3c72840df309f1de355e036cac9e3716954bafb0"
+        },
+        {
+          "source_id": "FISRC-2e7a3713da8f3e54",
+          "source_url": "https://www.gate.com/news/detail/wispr-raises-280m-in-series-b-funding-led-by-menlo-ventures-valuation-hits-23514139",
+          "source_title": "Wispr Raises $280M in Series B Funding Led by Menlo Ventures, Valuation Hits $2B | Gate News",
+          "source_content_hash": "affdfd9a0ccfb188",
+          "quote": "alongside new backers such as Acrew, Forerunner, Goodwater, Peak XV, Together Fund, and PLUS Capital",
+          "quote_hash": "f1995f23145981836125a9b8df4e53f839291e05ffb8820c3b8d82b423ccdfc3"
         }
       ],
       "last_verified_at": "2026-10-03",

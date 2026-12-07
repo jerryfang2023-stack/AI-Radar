@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,9 +63,9 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 5,
-    "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 3,
+    "current_round_count": 3,
+    "historical_or_ambiguous_count": 0,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
@@ -74,14 +74,12 @@
     "first_disclosed_at": "2026-02-12",
     "latest_disclosed_at": "2026-12-03",
     "role_counts": {
-      "co_lead": 2,
-      "historical_or_ambiguous": 1,
-      "participant": 3
+      "co_lead": 1,
+      "participant": 2
     },
     "round_codes": [
       "series_g",
-      "series_h",
-      "undisclosed"
+      "series_h"
     ],
     "portfolio_companies": [
       {
@@ -93,54 +91,9 @@
         "entity_id": "FICO-add1d262225075c0",
         "canonical_entity_id": "",
         "name": "Baseten"
-      },
-      {
-        "entity_id": "EN-7d3194f79e645c42",
-        "canonical_entity_id": "EN-7d3194f79e645c42",
-        "name": "OpenAI"
       }
     ],
     "activities": [
-      {
-        "activity_id": "IA-4449fdde83da41a7",
-        "funding_insight_id": "FI-27bf6098a0b67129",
-        "event_ids": [
-          "EV-63b0f66cebec60e4"
-        ],
-        "company_entity_id": "EN-c70eca6b0f88f44d",
-        "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
-        "company_name": "Anthropic",
-        "round": "H轮",
-        "round_code": "series_h",
-        "round_original": "Series H",
-        "amount_original": "1220亿美元",
-        "amount_normalized": {
-          "currency": "USD",
-          "value": 122000000000,
-          "min_value": null,
-          "max_value": null,
-          "unit": "base",
-          "status": "exact",
-          "display_zh": "1220 亿美元"
-        },
-        "announced_at": "2026-12-03",
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "disclosure_status": "disclosed",
-        "scope": "current_round",
-        "role": "本轮参投",
-        "role_code": "participant",
-        "evidence": [
-          {
-            "source_id": "FISRC-b5e22ae086a6b353",
-            "source_url": "https://www.anthropic.com/news/series-h",
-            "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
-            "source_content_hash": "4fc3b58ff2bd91b8",
-            "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
-            "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
-          }
-        ]
-      },
       {
         "activity_id": "IA-12078ee5738a8901",
         "funding_insight_id": "FI-98d2d19d61cd28fc",
@@ -178,46 +131,6 @@
             "source_content_hash": "ac8a1ed5102f96f461d725e02e7a5a2200c34938f6311280f9e6bde59b5265a0",
             "quote": "Additional investors in the latest round include Battery Ventures, BOND, CapitalG, Conviction, D. E. Shaw Ventures, General Atlantic, Greylock, IVP, Nvidia, Sapphire Ventures, Sound Ventures, South Park Commons, 01A, and more.",
             "quote_hash": "d66d7352d41f4f6d95838aa4b42d51d965b33e94bf95d45e26e137695db5e693"
-          }
-        ]
-      },
-      {
-        "activity_id": "IA-3864b01ea3e79d99",
-        "funding_insight_id": "FI-2f93a1ed88570f5e",
-        "event_ids": [
-          "EV-49e6e8d023de18cf"
-        ],
-        "company_entity_id": "EN-7d3194f79e645c42",
-        "company_canonical_entity_id": "EN-7d3194f79e645c42",
-        "company_name": "OpenAI",
-        "round": "轮次未披露",
-        "round_code": "undisclosed",
-        "round_original": "轮次未披露",
-        "amount_original": "$50B",
-        "amount_normalized": {
-          "currency": "USD",
-          "value": 50000000000,
-          "min_value": null,
-          "max_value": null,
-          "unit": "base",
-          "status": "exact",
-          "display_zh": "500 亿美元"
-        },
-        "announced_at": "2026-12-03",
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "disclosure_status": "partially_disclosed",
-        "scope": "current_round",
-        "role": "本轮联合领投",
-        "role_code": "co_lead",
-        "evidence": [
-          {
-            "source_id": "FISRC-baca61f09ad04247",
-            "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-            "source_title": "Accelerating the next phase of AI",
-            "source_content_hash": "063bac370a005e54",
-            "quote": "SoftBank co-led the round alongside a16z, D. E. Shaw Ventures, MGX, TPG, and accounts advised by T. Rowe Price Associates, Inc.",
-            "quote_hash": "ff20c2f1776309de37196c5f3b599115f39557c805c30f96094dd461468a0294"
           }
         ]
       },
@@ -300,49 +213,9 @@
             "quote_hash": "6019b747ab0685aaf7a1a94e528c3bf9e16d73fee9f4b55ee910413ab94d63a7"
           }
         ]
-      },
-      {
-        "activity_id": "IA-9a328e7affa0fb8b",
-        "funding_insight_id": "FI-27bf6098a0b67129",
-        "event_ids": [
-          "EV-63b0f66cebec60e4"
-        ],
-        "company_entity_id": "EN-c70eca6b0f88f44d",
-        "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
-        "company_name": "Anthropic",
-        "round": "历史轮次未披露",
-        "round_code": "undisclosed",
-        "round_original": "",
-        "amount_original": "",
-        "amount_normalized": null,
-        "announced_at": "",
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "disclosure_status": "unknown",
-        "scope": "historical_or_ambiguous",
-        "role": "Series G 联合领投",
-        "role_code": "historical_or_ambiguous",
-        "evidence": [
-          {
-            "source_id": "FISRC-b58bb99dfec2e318",
-            "source_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
-            "source_title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation",
-            "source_content_hash": "2cafb4244b43dbcb",
-            "quote": "The round was co-led by D. E. Shaw Ventures, Dragoneer, Founders Fund, ICONIQ, and MGX.",
-            "quote_hash": "cf6fe480d77b318b36bf58e1783e3178fd872598f719abd7c871a5ef1fd87be4"
-          }
-        ]
       }
     ],
     "evidence": [
-      {
-        "source_id": "FISRC-b5e22ae086a6b353",
-        "source_url": "https://www.anthropic.com/news/series-h",
-        "source_title": "Anthropic 在 H 轮融资中筹集 $65B，投后估值 $965B",
-        "source_content_hash": "34fdef480dcd03d80fa88f8f2ccaf4fdb9ec78c9e96df4e65cdd08da9b903b24",
-        "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
-        "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
-      },
       {
         "source_id": "FISRC-d6cdfddf3df8b6d6",
         "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
@@ -352,12 +225,12 @@
         "quote_hash": "d66d7352d41f4f6d95838aa4b42d51d965b33e94bf95d45e26e137695db5e693"
       },
       {
-        "source_id": "FISRC-baca61f09ad04247",
-        "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-        "source_title": "Accelerating the next phase of AI",
-        "source_content_hash": "063bac370a005e54",
-        "quote": "SoftBank co-led the round alongside a16z, D. E. Shaw Ventures, MGX, TPG, and accounts advised by T. Rowe Price Associates, Inc.",
-        "quote_hash": "ff20c2f1776309de37196c5f3b599115f39557c805c30f96094dd461468a0294"
+        "source_id": "FISRC-b5e22ae086a6b353",
+        "source_url": "https://www.anthropic.com/news/series-h",
+        "source_title": "Anthropic 在 H 轮融资中筹集 $65B，投后估值 $965B",
+        "source_content_hash": "34fdef480dcd03d80fa88f8f2ccaf4fdb9ec78c9e96df4e65cdd08da9b903b24",
+        "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
+        "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
       },
       {
         "source_id": "FISRC-b58bb99dfec2e318",
@@ -366,14 +239,6 @@
         "source_content_hash": "c231466686007dd5",
         "quote": "co-led by D. E. Shaw Ventures, Dragoneer, Founders Fund, ICONIQ, and MGX",
         "quote_hash": "6019b747ab0685aaf7a1a94e528c3bf9e16d73fee9f4b55ee910413ab94d63a7"
-      },
-      {
-        "source_id": "FISRC-b58bb99dfec2e318",
-        "source_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
-        "source_title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation",
-        "source_content_hash": "2cafb4244b43dbcb",
-        "quote": "The round was co-led by D. E. Shaw Ventures, Dragoneer, Founders Fund, ICONIQ, and MGX.",
-        "quote_hash": "cf6fe480d77b318b36bf58e1783e3178fd872598f719abd7c871a5ef1fd87be4"
       }
     ],
     "public_profile": {
@@ -401,16 +266,12 @@
           "source_id": "FISRC-b58bb99dfec2e318"
         },
         {
-          "description": "融资来源记录：Anthropic · H轮 · 2026-12-03 · 本轮参投 · 1220亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-b5e22ae086a6b353"
-        },
-        {
           "description": "融资来源记录：Baseten · G轮 · 2026-12-03 · 本轮参投 · $3B。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-d6cdfddf3df8b6d6"
         },
         {
-          "description": "融资来源记录：OpenAI · 轮次未披露 · 2026-12-03 · 本轮联合领投 · $50B。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-baca61f09ad04247"
+          "description": "融资来源记录：Anthropic · H轮 · 2026-05-28 · 本轮参投 · $65 billion。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-b5e22ae086a6b353"
         }
       ],
       "contacts": [
@@ -447,14 +308,6 @@
           "quote_hash": "6019b747ab0685aaf7a1a94e528c3bf9e16d73fee9f4b55ee910413ab94d63a7"
         },
         {
-          "source_id": "FISRC-b5e22ae086a6b353",
-          "source_url": "https://www.anthropic.com/news/series-h",
-          "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
-          "source_content_hash": "4fc3b58ff2bd91b8",
-          "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
-          "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
-        },
-        {
           "source_id": "FISRC-d6cdfddf3df8b6d6",
           "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
           "source_title": "推理初创公司 Baseten 以 300 亿美元估值完成 30 亿美元融资",
@@ -463,12 +316,12 @@
           "quote_hash": "d66d7352d41f4f6d95838aa4b42d51d965b33e94bf95d45e26e137695db5e693"
         },
         {
-          "source_id": "FISRC-baca61f09ad04247",
-          "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-          "source_title": "Accelerating the next phase of AI",
-          "source_content_hash": "063bac370a005e54",
-          "quote": "SoftBank co-led the round alongside a16z, D. E. Shaw Ventures, MGX, TPG, and accounts advised by T. Rowe Price Associates, Inc.",
-          "quote_hash": "ff20c2f1776309de37196c5f3b599115f39557c805c30f96094dd461468a0294"
+          "source_id": "FISRC-b5e22ae086a6b353",
+          "source_url": "https://www.anthropic.com/news/series-h",
+          "source_title": "Anthropic 在 H 轮融资中筹集 $65B，投后估值 $965B",
+          "source_content_hash": "34fdef480dcd03d80fa88f8f2ccaf4fdb9ec78c9e96df4e65cdd08da9b903b24",
+          "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
+          "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
         }
       ],
       "coverage_note": "公开投资组合以官网实际披露为准，不据此推断机构成立日期或完整投资业绩。",
@@ -477,14 +330,6 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[5].role": {
-          "text": "Series G 联合领投",
-          "source_hash": "d03da19d02714cf77e37284de95dbf8c86ae5350948e27e5dea2ad3728bfd765",
-          "provider": "deepseek",
-          "model": "deepseek-flash",
-          "translated_at": "2026-12-06T03:07:33.932Z",
-          "status": "translated"
-        },
         "public_profile.contacts[0].label": {
           "text": "D. E. Shaw Ventures 官方网站",
           "source_hash": "508cefc79894ad1c236d3146e7d0010292db02ddf408211cf222dbd77cf10fad",

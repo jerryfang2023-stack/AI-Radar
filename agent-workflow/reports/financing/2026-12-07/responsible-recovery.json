@@ -1,0 +1,176 @@
+{
+  "version": "FINANCING-RESPONSIBLE-RECOVERY-1",
+  "date": "2026-12-07",
+  "status": "responsible_review_complete_awaiting_release_approval",
+  "reviewed_at": "2026-12-07T03:54:09.495482+00:00",
+  "source_base_commit": "b8a0ac7c5c658bb4ee0333137f7ee34f248f6817",
+  "code_pr": 1414,
+  "code_head": "963eb1d248d4fee85eafb9ce746719a09b3f0452",
+  "accepted_date5_run": 47452447072,
+  "accepted_date5_manifest_sha256": "2fe2231963769146381d07540f7265847099fd075969bc32500a22d2f6b62ac1",
+  "original_model_candidates_preserved": 165,
+  "total_candidates_after_source_bound_manual_qa": 169,
+  "no_discovery_recollection": true,
+  "before": {
+    "subjects": 782,
+    "events": 838,
+    "china_subjects": 167
+  },
+  "after": {
+    "subjects": 789,
+    "events": 842,
+    "china_subjects": 169
+  },
+  "withdrawn_incorrect_event_cards": [
+    "FI-2f93a1ed88570f5e",
+    "FI-27bf6098a0b67129",
+    "FI-b3acd40428cdec9a"
+  ],
+  "merged_same_round_cards": {
+    "FI-026422a580fdf0a1": "FI-98d2d19d61cd28fc",
+    "FI-5e262f4194bcc313": "FI-ea107fa7dfd1f452"
+  },
+  "retained_financial_event_core_count": 833,
+  "previous_subject_links_preserved": 782,
+  "new_financing": [
+    {
+      "id": "FI-4535d3465f612b8f",
+      "event_id": "EV-99630f7396d641d6",
+      "company": "Eon",
+      "date": "2026-12-01",
+      "amount_original": "$250 million",
+      "currency": "USD",
+      "amount_value": 250000000,
+      "round": "轮次未披露",
+      "market_region": "GLOBAL"
+    },
+    {
+      "id": "FI-4c7df36f8d49f0b3",
+      "event_id": "EV-cd91e09451dc9ceb",
+      "company": "Petual",
+      "date": "2026-12-01",
+      "amount_original": "$25M",
+      "currency": "USD",
+      "amount_value": 25000000,
+      "round": "A轮",
+      "market_region": "GLOBAL"
+    },
+    {
+      "id": "FI-5c9d63d705cdf7fc",
+      "event_id": "EV-2d55d882e4206937",
+      "company": "Blunom Inc.",
+      "date": "2026-12-02",
+      "amount_original": "$2 million",
+      "currency": "USD",
+      "amount_value": 2000000,
+      "round": "预种子轮",
+      "market_region": "GLOBAL"
+    },
+    {
+      "id": "FI-608c964d02048414",
+      "event_id": "EV-54c6b93583802db9",
+      "company": "Hardshell",
+      "date": "2026-11-30",
+      "amount_original": "$5M",
+      "currency": "USD",
+      "amount_value": 5000000,
+      "round": "种子轮",
+      "market_region": "GLOBAL"
+    },
+    {
+      "id": "FI-6b4aa33d80ba00e6",
+      "event_id": "EV-2fcfb4e7071f2ab5",
+      "company": "Matters.AI",
+      "date": "2026-12-02",
+      "amount_original": "$12 million",
+      "currency": "USD",
+      "amount_value": 12000000,
+      "round": "Pre-A轮",
+      "market_region": "GLOBAL"
+    },
+    {
+      "id": "FI-89bc1c67aea7f5ee",
+      "event_id": "EV-8be5c130ed9ec396",
+      "company": "影微创新",
+      "date": "2026-11-29",
+      "amount_original": "超10亿元",
+      "currency": "CNY",
+      "amount_value": 1000000000,
+      "round": "C轮",
+      "market_region": "CN"
+    },
+    {
+      "id": "FI-8a04f42d30d56af1",
+      "event_id": "EV-06d2c76e98ee2332",
+      "company": "Edgecom Energy",
+      "date": "2026-11-30",
+      "amount_original": "C$8 million",
+      "currency": "CAD",
+      "amount_value": 8000000,
+      "round": "A轮",
+      "market_region": "GLOBAL"
+    },
+    {
+      "id": "FI-976268997d127c5e",
+      "event_id": "EV-5754b42c1c0aa2d6",
+      "company": "Injet Power",
+      "date": "2026-12-01",
+      "amount_original": "~$15M",
+      "currency": "USD",
+      "amount_value": 15000000,
+      "round": "C轮",
+      "market_region": "CN"
+    },
+    {
+      "id": "FI-9e37a094c2e0e2b9",
+      "event_id": "EV-4ba09ce63b597a24",
+      "company": "AutoInference",
+      "date": "2026-12-01",
+      "amount_original": "C$8 million",
+      "currency": "CAD",
+      "amount_value": 8000000,
+      "round": "预种子轮",
+      "market_region": "GLOBAL"
+    }
+  ],
+  "pending_worldx": "Same company and investor group: near-CNY100M seed versus CNY50M angel, original disclosure dates differ. Do not infer a new separate round.",
+  "constraints": [
+    "No canonical entity merge",
+    "No old projections overwrite later main",
+    "No private request or review budgets reset",
+    "No Mini client upload",
+    "Full originals and prior research retained privately"
+  ],
+  "founder_preservation_review": {
+    "event_id": "EV-2a33cba76b18aef6",
+    "retained_founders": [
+      "Amir Haghighat",
+      "Phil Howes",
+      "Pankaj Gupta"
+    ],
+    "added_founder": "Tuhin Srivastava",
+    "source_url": "https://www.blackbird.vc/blog/investment-notes-baseten-series-e",
+    "source_content_hash": "df86cc987f4d12e0",
+    "body_sha256": "df86cc987f4d12e07410a2ae867c1acaa5787635936d58cd0280b3acf5287195",
+    "quote_sha256": "a9d6d26cca0f1688c30c0c209b5340ff2f38fa9306d849c5492cdd995b78795b",
+    "reason": "Full source context confirms the existing Baseten founder evidence; preserve accepted fields, add current co-founder/CEO evidence only. No canonical merge."
+  },
+  "code_prs": [
+    1414,
+    1416
+  ],
+  "source_title_translation_recovery": {
+    "source_date": "2026-12-05",
+    "accepted_translations_restored": 19,
+    "current_entries_preserved": true,
+    "original_bodies_unchanged": true,
+    "currency_review": {
+      "source_url": "https://edgecom.ai/blog/edgecom-energy-closes-8m-series-a-led-by-bdc",
+      "original_title": "Edgecom Energy Closes $8M Investment to Scale Demand Flexibility, Led by BDC with Participation from ABB and No Bull Capital",
+      "corrected_zh": "Edgecom Energy 完成800万加元投资，以扩大需求灵活性，由BDC领投，ABB和No Bull Capital参投",
+      "body_sha256": "7aaf780da68d475e5147b5f13f69697188df9168981c0db3bb301ba0a27d24a8",
+      "quote_sha256": "6ba855eb38957921d402b3a9a40156b4005866200ddaf64050ddcdde3f38fa15",
+      "reason": "Normal source headline uses an unqualified dollar sign; the original issuer paragraph explicitly states CAD. Human translation disambiguates that currency using the same original, without changing title_original, source URL, body or numeric proceeds."
+    }
+  }
+}

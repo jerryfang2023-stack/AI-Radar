@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,7 +63,7 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 7,
+    "current_round_count": 6,
     "historical_or_ambiguous_count": 1,
     "portfolio_company_count": 6,
     "market_regions": [
@@ -72,17 +72,16 @@
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-03-03",
-    "latest_disclosed_at": "2026-12-03",
+    "latest_disclosed_at": "2026-11-05",
     "role_counts": {
       "historical_or_ambiguous": 1,
-      "participant": 7
+      "participant": 6
     },
     "round_codes": [
       "series_a",
       "series_d",
       "series_e",
-      "series_f",
-      "undisclosed"
+      "series_f"
     ],
     "portfolio_companies": [
       {
@@ -117,46 +116,6 @@
       }
     ],
     "activities": [
-      {
-        "activity_id": "IA-9631ab4a75cf8f91",
-        "funding_insight_id": "FI-2f93a1ed88570f5e",
-        "event_ids": [
-          "EV-49e6e8d023de18cf"
-        ],
-        "company_entity_id": "EN-7d3194f79e645c42",
-        "company_canonical_entity_id": "EN-7d3194f79e645c42",
-        "company_name": "OpenAI",
-        "round": "轮次未披露",
-        "round_code": "undisclosed",
-        "round_original": "轮次未披露",
-        "amount_original": "$50B",
-        "amount_normalized": {
-          "currency": "USD",
-          "value": 50000000000,
-          "min_value": null,
-          "max_value": null,
-          "unit": "base",
-          "status": "exact",
-          "display_zh": "500 亿美元"
-        },
-        "announced_at": "2026-12-03",
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "disclosure_status": "partially_disclosed",
-        "scope": "current_round",
-        "role": "本轮参投",
-        "role_code": "participant",
-        "evidence": [
-          {
-            "source_id": "FISRC-baca61f09ad04247",
-            "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-            "source_title": "Accelerating the next phase of AI",
-            "source_content_hash": "063bac370a005e54",
-            "quote": "There was also significant participation from a diverse set of global institutions including Altimeter, Appaloosa LP, ARK Invest, affiliated funds of BlackRock, Blackstone, Coatue, D1 Capital Partners, Dragoneer, Fidelity Management & Research Company, Goanna Capital, Insight Partners, The Paragon Group, Sands Capital, Sequoia Capital, Sound Ventures, Temasek, Thrive Capital, UC Investments (University of California CIO Office), and Winslow Capital.",
-            "quote_hash": "4bbd26adbb153cde0df0b705a46b81dae9c9215458fc6415173501b58043ffb3"
-          }
-        ]
-      },
       {
         "activity_id": "IA-d2c9e234c4e4dada",
         "funding_insight_id": "FI-41196b6e56075832",
@@ -434,14 +393,6 @@
     ],
     "evidence": [
       {
-        "source_id": "FISRC-baca61f09ad04247",
-        "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-        "source_title": "Accelerating the next phase of AI",
-        "source_content_hash": "063bac370a005e54",
-        "quote": "There was also significant participation from a diverse set of global institutions including Altimeter, Appaloosa LP, ARK Invest, affiliated funds of BlackRock, Blackstone, Coatue, D1 Capital Partners, Dragoneer, Fidelity Management & Research Company, Goanna Capital, Insight Partners, The Paragon Group, Sands Capital, Sequoia Capital, Sound Ventures, Temasek, Thrive Capital, UC Investments (University of California CIO Office), and Winslow Capital.",
-        "quote_hash": "4bbd26adbb153cde0df0b705a46b81dae9c9215458fc6415173501b58043ffb3"
-      },
-      {
         "source_id": "FISRC-dff507a56e5020e9",
         "source_url": "https://www.geekwire.com/2026/jpmorgan-and-mastercard-back-seattle-startup-firmlys-bet-on-ai-shopping-agents/",
         "source_title": "摩根大通和万事达卡支持西雅图初创公司Firmly对AI购物智能体的押注",
@@ -556,16 +507,16 @@
       ],
       "track_record": [
         {
-          "description": "融资来源记录：OpenAI · 轮次未披露 · 2026-12-03 · 本轮参投 · $50B。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-baca61f09ad04247"
-        },
-        {
           "description": "融资来源记录：Firmly · A轮 · 2026-11-05 · 本轮参投 · $15 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-dff507a56e5020e9"
         },
         {
           "description": "融资来源记录：Tenstorrent · E轮 · 2026-10-19 · 本轮参投 · 15亿美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-c79323219068494a"
+        },
+        {
+          "description": "融资来源记录：Gatik · D轮 · 2026-08-26 · 本轮参投 · $200M。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-36551c55b72c6244"
         }
       ],
       "contacts": [
@@ -595,14 +546,6 @@
           "quote_hash": "b554e50358ba4e8ec30352320bc11b530eb87bf4b2445b2d85b589b2e0dfb80e"
         },
         {
-          "source_id": "FISRC-baca61f09ad04247",
-          "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-          "source_title": "Accelerating the next phase of AI",
-          "source_content_hash": "063bac370a005e54",
-          "quote": "There was also significant participation from a diverse set of global institutions including Altimeter, Appaloosa LP, ARK Invest, affiliated funds of BlackRock, Blackstone, Coatue, D1 Capital Partners, Dragoneer, Fidelity Management & Research Company, Goanna Capital, Insight Partners, The Paragon Group, Sands Capital, Sequoia Capital, Sound Ventures, Temasek, Thrive Capital, UC Investments (University of California CIO Office), and Winslow Capital.",
-          "quote_hash": "4bbd26adbb153cde0df0b705a46b81dae9c9215458fc6415173501b58043ffb3"
-        },
-        {
           "source_id": "FISRC-dff507a56e5020e9",
           "source_url": "https://www.geekwire.com/2026/jpmorgan-and-mastercard-back-seattle-startup-firmlys-bet-on-ai-shopping-agents/",
           "source_title": "摩根大通和万事达卡支持西雅图初创公司Firmly对AI购物智能体的押注",
@@ -617,6 +560,14 @@
           "source_content_hash": "0f9b3358bba4cf36",
           "quote": "with participation from new and existing investors including Agostinelli Group, ARK Invest, Brett Barna, Cadence Ventures, Eclipse, Fidelity Management & Research Company, Maverick Silicon, Morgan Stanley, Protagonist, Sandisk, T. Rowe Price*, Tether Investments, Troluce Capital, Virtu Financial, and XTX Markets.",
           "quote_hash": "4026adea3fbb1fb46bb8ef63b7dfde23b8fb80d2ea0244ca103bbe6a6a7b54b6"
+        },
+        {
+          "source_id": "FISRC-36551c55b72c6244",
+          "source_url": "https://www.artificialintelligence-news.com/news/gatik-200m-ai-autonomous-freight",
+          "source_title": "Gatik 获 2 亿美元 D 轮融资，扩大 AI 自动驾驶货运业务",
+          "source_content_hash": "c68350682f12d445",
+          "quote": "The round was led by Qatar Investment Authority and Koch Disruptive Technologies, with participation from Millennium Management, ARK Invest, Intact Private Capital, and other investors.",
+          "quote_hash": "d1baf78c8324a6eb3439ef5cbf4ad3954c1317b80423810099bd4e4858af4722"
         }
       ],
       "last_verified_at": "2026-09-26",

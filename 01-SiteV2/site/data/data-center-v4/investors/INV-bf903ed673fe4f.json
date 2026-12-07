@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,23 +61,30 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "CN"
     ],
-    "china_market_activity_count": 1,
-    "china_market_company_count": 1,
+    "china_market_activity_count": 2,
+    "china_market_company_count": 2,
     "first_disclosed_at": "2026-09-03",
-    "latest_disclosed_at": "2026-09-03",
+    "latest_disclosed_at": "2026-12-01",
     "role_counts": {
-      "lead": 1
+      "lead": 1,
+      "participant": 1
     },
     "round_codes": [
+      "multi_round",
       "strategic"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-b82999d11050cff1",
+        "canonical_entity_id": "",
+        "name": "北京万象智维科技有限公司"
+      },
       {
         "entity_id": "EN-062efa2ab5561309",
         "canonical_entity_id": "EN-062efa2ab5561309",
@@ -85,6 +92,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-9483ceabc777ee93",
+        "funding_insight_id": "FI-edcc5f917eabe2d6",
+        "event_ids": [
+          "EV-b0418b8980c49e5a"
+        ],
+        "company_entity_id": "EN-b82999d11050cff1",
+        "company_canonical_entity_id": "",
+        "company_name": "北京万象智维科技有限公司",
+        "round": "多轮融资",
+        "round_code": "multi_round",
+        "round_original": "多轮融资",
+        "amount_original": "近亿元",
+        "amount_normalized": {
+          "currency": "CNY",
+          "value": 100000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "approximate",
+          "display_zh": "约 1 亿元"
+        },
+        "announced_at": "2026-12-01",
+        "market_region": "CN",
+        "china_market_match": true,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-254cf0e2600027da",
+            "source_url": "https://feng.ifeng.com/c/8yVAkLjKpyd",
+            "source_title": "万象智维OmniMind完成近亿元天使轮融资，专注端侧AI基础设施_大风号",
+            "source_content_hash": "4b90cafc9693b1a2a335ef5d4e77690ddaf24de9794a3ec6ae8c0f0c6cc9056b",
+            "quote": "最新一轮引入华宝新能作为产业投资方",
+            "quote_hash": "0b182f39245cd77f010bd95b7b3cb5c05b70fc53251fbd2e3fe5c1fd9e90f1a4"
+          }
+        ]
+      },
       {
         "activity_id": "IA-2a952b4bb6f3551c",
         "funding_insight_id": "FI-d35963e9e0598dc5",
@@ -128,6 +175,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-254cf0e2600027da",
+        "source_url": "https://feng.ifeng.com/c/8yVAkLjKpyd",
+        "source_title": "万象智维OmniMind完成近亿元天使轮融资，专注端侧AI基础设施_大风号",
+        "source_content_hash": "4b90cafc9693b1a2a335ef5d4e77690ddaf24de9794a3ec6ae8c0f0c6cc9056b",
+        "quote": "最新一轮引入华宝新能作为产业投资方",
+        "quote_hash": "0b182f39245cd77f010bd95b7b3cb5c05b70fc53251fbd2e3fe5c1fd9e90f1a4"
+      },
+      {
         "source_id": "FISRC-4c6320de89936c7b",
         "source_url": "https://news.pedaily.cn/202609/568487.shtml",
         "source_title": "「首发」物自体科技完成新一轮战略融资，以 BOOT 推动企业级 AI 营销从工具走向增长系统",
@@ -161,6 +216,10 @@
         {
           "description": "投资界报道华宝新能领投物自体科技（Noumena）数千万元战略融资；报道未说明其单独出资额。",
           "source_id": "huabao_deal"
+        },
+        {
+          "description": "融资来源记录：北京万象智维科技有限公司 · 多轮融资 · 2026-12-01 · 本轮参投 · 近亿元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-254cf0e2600027da"
         },
         {
           "description": "融资来源记录：物自体科技 · 战略融资 · 2026-09-03 · 本轮领投 · 数千万元。这是本库收录的披露案例，不代表完整投资组合。",
@@ -200,6 +259,14 @@
           "source_content_hash": "1752b15474463a264f7a8eaf2f60062301830ec8a66efac302bf7f090753dd84",
           "quote": "由全球便携储能与消费级光储龙头企业 华宝新能领投",
           "quote_hash": "47b8f52cba0c2abf87a190259fd331f8ca88692e3bedcf29219f70c5696142bb"
+        },
+        {
+          "source_id": "FISRC-254cf0e2600027da",
+          "source_url": "https://feng.ifeng.com/c/8yVAkLjKpyd",
+          "source_title": "万象智维OmniMind完成近亿元天使轮融资，专注端侧AI基础设施_大风号",
+          "source_content_hash": "4b90cafc9693b1a2a335ef5d4e77690ddaf24de9794a3ec6ae8c0f0c6cc9056b",
+          "quote": "最新一轮引入华宝新能作为产业投资方",
+          "quote_hash": "0b182f39245cd77f010bd95b7b3cb5c05b70fc53251fbd2e3fe5c1fd9e90f1a4"
         },
         {
           "source_id": "FISRC-4c6320de89936c7b",

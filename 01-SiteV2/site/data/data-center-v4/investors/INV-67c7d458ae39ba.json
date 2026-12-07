@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -64,19 +64,19 @@
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
     "current_round_count": 13,
-    "historical_or_ambiguous_count": 3,
-    "portfolio_company_count": 9,
+    "historical_or_ambiguous_count": 2,
+    "portfolio_company_count": 10,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2025-09-02",
-    "latest_disclosed_at": "2026-12-03",
+    "latest_disclosed_at": "2026-12-01",
     "role_counts": {
-      "co_lead": 4,
-      "historical_or_ambiguous": 3,
-      "lead": 2,
+      "co_lead": 3,
+      "historical_or_ambiguous": 2,
+      "lead": 3,
       "participant": 7
     },
     "round_codes": [
@@ -121,6 +121,11 @@
         "name": "Paper"
       },
       {
+        "entity_id": "EN-52a64a147067857e",
+        "canonical_entity_id": "",
+        "name": "Petual"
+      },
+      {
         "entity_id": "EN-7c6eefba80293ea4",
         "canonical_entity_id": "",
         "name": "Pigment"
@@ -138,42 +143,42 @@
     ],
     "activities": [
       {
-        "activity_id": "IA-31b012802f67a817",
-        "funding_insight_id": "FI-27bf6098a0b67129",
+        "activity_id": "IA-d1f1f05b7308486a",
+        "funding_insight_id": "FI-4c7df36f8d49f0b3",
         "event_ids": [
-          "EV-63b0f66cebec60e4"
+          "EV-cd91e09451dc9ceb"
         ],
-        "company_entity_id": "EN-c70eca6b0f88f44d",
-        "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
-        "company_name": "Anthropic",
-        "round": "H轮",
-        "round_code": "series_h",
-        "round_original": "Series H",
-        "amount_original": "1220亿美元",
+        "company_entity_id": "EN-52a64a147067857e",
+        "company_canonical_entity_id": "",
+        "company_name": "Petual",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount_original": "$25M",
         "amount_normalized": {
           "currency": "USD",
-          "value": 122000000000,
+          "value": 25000000,
           "min_value": null,
           "max_value": null,
           "unit": "base",
           "status": "exact",
-          "display_zh": "1220 亿美元"
+          "display_zh": "2500 万美元"
         },
-        "announced_at": "2026-12-03",
+        "announced_at": "2026-12-01",
         "market_region": "GLOBAL",
         "china_market_match": false,
         "disclosure_status": "disclosed",
         "scope": "current_round",
-        "role": "本轮联合领投",
-        "role_code": "co_lead",
+        "role": "本轮领投",
+        "role_code": "lead",
         "evidence": [
           {
-            "source_id": "FISRC-b5e22ae086a6b353",
-            "source_url": "https://www.anthropic.com/news/series-h",
-            "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
-            "source_content_hash": "4fc3b58ff2bd91b8",
-            "quote": "The round was co-led by Capital Group, Coatue, D1 Capital Partners, GIC, ICONIQ, and XN.",
-            "quote_hash": "1b22b552c9476b33e7d3fec3fb8ee93a12aa097bc9379c4f61a9e2e05f08b075"
+            "source_id": "FISRC-50596abe2bb7c8f1",
+            "source_url": "https://www.prnewswire.com/news-releases/petual-raises-25m-series-a-led-by-iconiq-to-scale-automated-control-testing-for-internal-audit-302953591.html",
+            "source_title": "Petual 完成由 ICONIQ 领投的 2500 万美元 A 轮融资，以扩展内部审计的自动化控制测试",
+            "source_content_hash": "150a2bc7dfe907ccb2a2aa1c107700a2046b039cd15bd7647e1563a6f1011fab",
+            "quote": "today announced a $25M Series A led by ICONIQ, with participation from existing investors Andreessen Horowitz, First Round Capital, and Cowboy Ventures",
+            "quote_hash": "70bdd5c491394c4344d0f724e789dd446ccc8336d39645463189ef0a7546c3b9"
           }
         ]
       },
@@ -667,38 +672,6 @@
         ]
       },
       {
-        "activity_id": "IA-42344772bff2f401",
-        "funding_insight_id": "FI-27bf6098a0b67129",
-        "event_ids": [
-          "EV-63b0f66cebec60e4"
-        ],
-        "company_entity_id": "EN-c70eca6b0f88f44d",
-        "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
-        "company_name": "Anthropic",
-        "round": "历史轮次未披露",
-        "round_code": "undisclosed",
-        "round_original": "",
-        "amount_original": "",
-        "amount_normalized": null,
-        "announced_at": "",
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "disclosure_status": "unknown",
-        "scope": "historical_or_ambiguous",
-        "role": "Series G 联合领投",
-        "role_code": "historical_or_ambiguous",
-        "evidence": [
-          {
-            "source_id": "FISRC-b58bb99dfec2e318",
-            "source_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
-            "source_title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation",
-            "source_content_hash": "2cafb4244b43dbcb",
-            "quote": "The round was co-led by D. E. Shaw Ventures, Dragoneer, Founders Fund, ICONIQ, and MGX.",
-            "quote_hash": "cf6fe480d77b318b36bf58e1783e3178fd872598f719abd7c871a5ef1fd87be4"
-          }
-        ]
-      },
-      {
         "activity_id": "IA-97d8d0f28e21fc9b",
         "funding_insight_id": "FI-890ae16f28de5d25",
         "event_ids": [
@@ -765,12 +738,12 @@
     ],
     "evidence": [
       {
-        "source_id": "FISRC-b5e22ae086a6b353",
-        "source_url": "https://www.anthropic.com/news/series-h",
-        "source_title": "Anthropic 在 H 轮融资中筹集 $65B，投后估值 $965B",
-        "source_content_hash": "34fdef480dcd03d80fa88f8f2ccaf4fdb9ec78c9e96df4e65cdd08da9b903b24",
-        "quote": "The round was co-led by Capital Group, Coatue, D1 Capital Partners, GIC, ICONIQ, and XN.",
-        "quote_hash": "1b22b552c9476b33e7d3fec3fb8ee93a12aa097bc9379c4f61a9e2e05f08b075"
+        "source_id": "FISRC-50596abe2bb7c8f1",
+        "source_url": "https://www.prnewswire.com/news-releases/petual-raises-25m-series-a-led-by-iconiq-to-scale-automated-control-testing-for-internal-audit-302953591.html",
+        "source_title": "Petual 完成由 ICONIQ 领投的 2500 万美元 A 轮融资，以扩展内部审计的自动化控制测试",
+        "source_content_hash": "150a2bc7dfe907ccb2a2aa1c107700a2046b039cd15bd7647e1563a6f1011fab",
+        "quote": "today announced a $25M Series A led by ICONIQ, with participation from existing investors Andreessen Horowitz, First Round Capital, and Cowboy Ventures",
+        "quote_hash": "70bdd5c491394c4344d0f724e789dd446ccc8336d39645463189ef0a7546c3b9"
       },
       {
         "source_id": "FISRC-4ef85aec7ebdf94c",
@@ -845,6 +818,14 @@
         "quote_hash": "afbb1e05a4c50f5ca5fccb52cdf2d9a9c74ffd74b2445d88e54af6e9a3587138"
       },
       {
+        "source_id": "FISRC-b5e22ae086a6b353",
+        "source_url": "https://www.anthropic.com/news/series-h",
+        "source_title": "Anthropic 在 H 轮融资中筹集 $65B，投后估值 $965B",
+        "source_content_hash": "34fdef480dcd03d80fa88f8f2ccaf4fdb9ec78c9e96df4e65cdd08da9b903b24",
+        "quote": "The round was co-led by Capital Group, Coatue, D1 Capital Partners, GIC, ICONIQ, and XN.",
+        "quote_hash": "1b22b552c9476b33e7d3fec3fb8ee93a12aa097bc9379c4f61a9e2e05f08b075"
+      },
+      {
         "source_id": "FISRC-b58bb99dfec2e318",
         "source_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
         "source_title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation \\ Anthropic",
@@ -867,14 +848,6 @@
         "source_content_hash": "e918313869a22b8d",
         "quote": "Anthropic announced a $13 billion Series F round on September 2 that valued the company at $183 billion. The round was led by Iconiq, Fidelity, and Lightspeed.",
         "quote_hash": "dce639bc69cadea033e718af0a0afa1978ea9dbfacc2ce9e42b084fc7970c741"
-      },
-      {
-        "source_id": "FISRC-b58bb99dfec2e318",
-        "source_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
-        "source_title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation",
-        "source_content_hash": "2cafb4244b43dbcb",
-        "quote": "The round was co-led by D. E. Shaw Ventures, Dragoneer, Founders Fund, ICONIQ, and MGX.",
-        "quote_hash": "cf6fe480d77b318b36bf58e1783e3178fd872598f719abd7c871a5ef1fd87be4"
       },
       {
         "source_id": "FISRC-439c5c28066fa1c0",
@@ -916,8 +889,8 @@
       "milestones": [],
       "track_record": [
         {
-          "description": "融资来源记录：Anthropic · H轮 · 2026-12-03 · 本轮联合领投 · 1220亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-b5e22ae086a6b353"
+          "description": "融资来源记录：Petual · A轮 · 2026-12-01 · 本轮领投 · $25M。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-50596abe2bb7c8f1"
         },
         {
           "description": "融资来源记录：Nevis · B轮 · 2026-10-26 · 本轮参投 · €62 million。这是本库收录的披露案例，不代表完整投资组合。",
@@ -977,12 +950,12 @@
           "quote_hash": "a40d2805746de3f25346e3dc8f0f99673e8c9b4115105340dc59b962f384217a"
         },
         {
-          "source_id": "FISRC-b5e22ae086a6b353",
-          "source_url": "https://www.anthropic.com/news/series-h",
-          "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
-          "source_content_hash": "4fc3b58ff2bd91b8",
-          "quote": "The round was co-led by Capital Group, Coatue, D1 Capital Partners, GIC, ICONIQ, and XN.",
-          "quote_hash": "1b22b552c9476b33e7d3fec3fb8ee93a12aa097bc9379c4f61a9e2e05f08b075"
+          "source_id": "FISRC-50596abe2bb7c8f1",
+          "source_url": "https://www.prnewswire.com/news-releases/petual-raises-25m-series-a-led-by-iconiq-to-scale-automated-control-testing-for-internal-audit-302953591.html",
+          "source_title": "Petual 完成由 ICONIQ 领投的 2500 万美元 A 轮融资，以扩展内部审计的自动化控制测试",
+          "source_content_hash": "150a2bc7dfe907ccb2a2aa1c107700a2046b039cd15bd7647e1563a6f1011fab",
+          "quote": "today announced a $25M Series A led by ICONIQ, with participation from existing investors Andreessen Horowitz, First Round Capital, and Cowboy Ventures",
+          "quote_hash": "70bdd5c491394c4344d0f724e789dd446ccc8336d39645463189ef0a7546c3b9"
         },
         {
           "source_id": "FISRC-4ef85aec7ebdf94c",
@@ -1010,14 +983,6 @@
     "translations": {
       "zh-CN": {
         "activities[13].role": {
-          "text": "Series G 联合领投",
-          "source_hash": "d03da19d02714cf77e37284de95dbf8c86ae5350948e27e5dea2ad3728bfd765",
-          "provider": "deepseek",
-          "model": "deepseek-flash",
-          "translated_at": "2026-12-06T03:07:33.932Z",
-          "status": "translated"
-        },
-        "activities[14].role": {
           "text": "Series D 参投",
           "source_hash": "b636fc29b68473bb47cbe6b906d501c0f7179b98e1550da39b2b1200a5ed7904",
           "provider": "deepseek",

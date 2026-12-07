@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,21 +61,21 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 33,
+    "current_round_count": 32,
     "historical_or_ambiguous_count": 5,
-    "portfolio_company_count": 31,
+    "portfolio_company_count": 30,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2024-03-12",
-    "latest_disclosed_at": "2026-12-03",
+    "latest_disclosed_at": "2026-11-30",
     "role_counts": {
       "co_lead": 2,
       "historical_or_ambiguous": 5,
       "lead": 16,
-      "participant": 15
+      "participant": 14
     },
     "round_codes": [
       "multi_round",
@@ -226,11 +226,6 @@
         "name": "Sapiom"
       },
       {
-        "entity_id": "EN-9657d84a702390e2",
-        "canonical_entity_id": "",
-        "name": "Simplismart"
-      },
-      {
         "entity_id": "EN-d6e9c47f8a1c273b",
         "canonical_entity_id": "",
         "name": "Simplismart"
@@ -247,54 +242,6 @@
       }
     ],
     "activities": [
-      {
-        "activity_id": "IA-57e70c6a61aad5c6",
-        "funding_insight_id": "FI-b3acd40428cdec9a",
-        "event_ids": [
-          "EV-29ebd15d7862ef58"
-        ],
-        "company_entity_id": "EN-9657d84a702390e2",
-        "company_canonical_entity_id": "",
-        "company_name": "Simplismart",
-        "round": "C轮",
-        "round_code": "series_c",
-        "round_original": "Series C",
-        "amount_original": "$42 million",
-        "amount_normalized": {
-          "currency": "USD",
-          "value": 42000000,
-          "min_value": null,
-          "max_value": null,
-          "unit": "base",
-          "status": "exact",
-          "display_zh": "4200 万美元"
-        },
-        "announced_at": "2026-12-03",
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "disclosure_status": "disclosed",
-        "scope": "current_round",
-        "role": "本轮参投",
-        "role_code": "participant",
-        "evidence": [
-          {
-            "source_id": "FISRC-cd49e69a9af3e70b",
-            "source_url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
-            "source_title": "独家：Simplismart 将在 Peak XV 领投下融资 4200 万美元，估值 2.43 亿美元",
-            "source_content_hash": "1a34af075e87756a5a1535d23d758e607272cf9d0f6d6cb988fa6dd13aeef848",
-            "quote": "with participation from existing investors Accel, Dallas Ventures, Shastra VC and Mehta Alternative Fund",
-            "quote_hash": "ee1d3b6128c10b90f4070cffc45b94fc2b815cbf798b11b0abbbc88e0d54ea77"
-          },
-          {
-            "source_id": "FISRC-cd49e69a9af3e70b",
-            "source_url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
-            "source_title": "独家：Simplismart 将在 Peak XV 领投下融资 4200 万美元，估值 2.43 亿美元",
-            "source_content_hash": "1a34af075e87756a5a1535d23d758e607272cf9d0f6d6cb988fa6dd13aeef848",
-            "quote": "Accel will invest Rs 47.5 crore",
-            "quote_hash": "e18ddff65df3f7de8192a3ad1b34bc2ced3118024bba8118409450253f695fff"
-          }
-        ]
-      },
       {
         "activity_id": "IA-ecb9b0de4453d894",
         "funding_insight_id": "FI-cc9b0cf39eeb8ddb",
@@ -1752,22 +1699,6 @@
     ],
     "evidence": [
       {
-        "source_id": "FISRC-cd49e69a9af3e70b",
-        "source_url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
-        "source_title": "独家：Simplismart 将在 Peak XV 领投下融资 4200 万美元，估值 2.43 亿美元",
-        "source_content_hash": "1a34af075e87756a5a1535d23d758e607272cf9d0f6d6cb988fa6dd13aeef848",
-        "quote": "with participation from existing investors Accel, Dallas Ventures, Shastra VC and Mehta Alternative Fund",
-        "quote_hash": "ee1d3b6128c10b90f4070cffc45b94fc2b815cbf798b11b0abbbc88e0d54ea77"
-      },
-      {
-        "source_id": "FISRC-cd49e69a9af3e70b",
-        "source_url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
-        "source_title": "独家：Simplismart 将在 Peak XV 领投下融资 4200 万美元，估值 2.43 亿美元",
-        "source_content_hash": "1a34af075e87756a5a1535d23d758e607272cf9d0f6d6cb988fa6dd13aeef848",
-        "quote": "Accel will invest Rs 47.5 crore",
-        "quote_hash": "e18ddff65df3f7de8192a3ad1b34bc2ced3118024bba8118409450253f695fff"
-      },
-      {
         "source_id": "FISRC-2767bce721488b97",
         "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
         "source_title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
@@ -2106,16 +2037,16 @@
           "source_id": "accel_europe"
         },
         {
-          "description": "融资来源记录：Simplismart · C轮 · 2026-12-03 · 本轮参投 · $42 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-cd49e69a9af3e70b"
-        },
-        {
           "description": "融资来源记录：Ripik.ai · B轮 · 2026-11-30 · 本轮参投 · $14 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-2767bce721488b97"
         },
         {
           "description": "融资来源记录：Marlowe · 种子轮 · 2026-11-23 · 本轮领投 · $277M。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-82180269ecea6321"
+        },
+        {
+          "description": "融资来源记录：Humyn Labs · A轮 · 2026-11-18 · 本轮股权领投 · $47 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-7910f56b348bc37f"
         }
       ],
       "contacts": [
@@ -2188,14 +2119,6 @@
           "quote_hash": "596b1ee652763f3ce41bb638fabd7df2a7d7c189a53631ad6dd499bf0d48e2bc"
         },
         {
-          "source_id": "FISRC-cd49e69a9af3e70b",
-          "source_url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
-          "source_title": "独家：Simplismart 将在 Peak XV 领投下融资 4200 万美元，估值 2.43 亿美元",
-          "source_content_hash": "1a34af075e87756a5a1535d23d758e607272cf9d0f6d6cb988fa6dd13aeef848",
-          "quote": "with participation from existing investors Accel, Dallas Ventures, Shastra VC and Mehta Alternative Fund",
-          "quote_hash": "ee1d3b6128c10b90f4070cffc45b94fc2b815cbf798b11b0abbbc88e0d54ea77"
-        },
-        {
           "source_id": "FISRC-2767bce721488b97",
           "source_url": "https://entrackr.com/news/ripikai-raises-14-mn-in-series-b-round-led-by-gaja-capital-12852578",
           "source_title": "Ripik.ai 完成由 Gaja Capital 领投的 1400 万美元 B 轮融资",
@@ -2210,6 +2133,14 @@
           "source_content_hash": "5a48b7c6d1f52d738cbe6e8a717270321e9047d18cfcb6741962797cc0d46ada",
           "quote": "Today, Marlowe is announcing its $277M seed round, led by Accel.",
           "quote_hash": "df9d0e0fd3b23f1b22b8ccfeb40e08d8f142fb60c312f44e1af52951311b9885"
+        },
+        {
+          "source_id": "FISRC-7910f56b348bc37f",
+          "source_url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
+          "source_title": "印度 Humyn Labs 融资 4700 万美元，为美国机器人公司提供所需数据",
+          "source_content_hash": "a19d0a3921c300396d657136f9a9e5eafdf5c6cf83b5eea2bf3eb6f76515c1ef",
+          "quote": "The funding comprises $26 million in equity led by Accel, with participation from Prosus Ventures, BeeGlobal, Bajaj Finance’s Finserv Intelligence and Bajaj Alts AI Opportunities Fund, Dallas Venture Capital, Lighthouse Canton, and Jump Trading.",
+          "quote_hash": "31084b03eba3b4e14dc3675656b585f03b5a5a8c8dce3ecd6143bbc2a79bba94"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -2220,7 +2151,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[35].role": {
+        "activities[34].role": {
           "text": "Series C 参投",
           "source_hash": "40d04e04356cbd3cf6d4e583f8da1f4327d1e6750db0b1f0d3397000376f8f4d",
           "provider": "deepseek",

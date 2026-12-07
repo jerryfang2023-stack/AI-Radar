@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,24 +61,26 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 3,
+    "current_round_count": 4,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 3,
+    "portfolio_company_count": 4,
     "market_regions": [
-      "CN"
+      "CN",
+      "GLOBAL"
     ],
     "china_market_activity_count": 3,
     "china_market_company_count": 3,
     "first_disclosed_at": "2026-03-05",
-    "latest_disclosed_at": "2026-09-15",
+    "latest_disclosed_at": "2026-11-30",
     "role_counts": {
       "historical_or_ambiguous": 1,
-      "participant": 3
+      "participant": 4
     },
     "round_codes": [
       "pre_series_b",
       "series_a",
-      "series_b"
+      "series_b",
+      "series_c"
     ],
     "portfolio_companies": [
       {
@@ -95,9 +97,55 @@
         "entity_id": "EN-24dd6fa3e1cbba97",
         "canonical_entity_id": "",
         "name": "因克斯"
+      },
+      {
+        "entity_id": "EN-4c0c1abf2967ee08",
+        "canonical_entity_id": "",
+        "name": "影微创新"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-04a6f6b708e7dc2d",
+        "funding_insight_id": "FI-9fbf62eb1e1f9027",
+        "event_ids": [
+          "EV-8be5c130ed9ec396",
+          "EV-54ab11463d9844dc"
+        ],
+        "company_entity_id": "EN-4c0c1abf2967ee08",
+        "company_canonical_entity_id": "",
+        "company_name": "影微创新",
+        "round": "C轮",
+        "round_code": "series_c",
+        "round_original": "C轮",
+        "amount_original": "超过10亿元",
+        "amount_normalized": {
+          "currency": "CNY",
+          "value": 1000000000,
+          "min_value": 1000000000,
+          "max_value": null,
+          "unit": "base",
+          "status": "lower_bound",
+          "display_zh": "超过 10 亿元"
+        },
+        "announced_at": "2026-11-30",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-61334952e777d1e7",
+            "source_url": "https://www.sohu.com/a/1108247907_121423427",
+            "source_title": "端侧AI芯片公司影微创新完成C轮融资 半年累计超20亿",
+            "source_content_hash": "424ced828be08887338166a036945c2544659ac23c300b2f6a58bd9250419d10",
+            "quote": "本轮融资由诚通深改领投，苏创投、亦庄国投、建投投资、梁创投等机构跟投",
+            "quote_hash": "dd66dcf57c251795f939185704c00fd7df7e58a6316464f64e189be7839d7e17"
+          }
+        ]
+      },
       {
         "activity_id": "IA-b6a37ce19ee500bf",
         "funding_insight_id": "FI-8acd5314a46c6068",
@@ -255,6 +303,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-61334952e777d1e7",
+        "source_url": "https://www.sohu.com/a/1108247907_121423427",
+        "source_title": "端侧AI芯片公司影微创新完成C轮融资 半年累计超20亿",
+        "source_content_hash": "424ced828be08887338166a036945c2544659ac23c300b2f6a58bd9250419d10",
+        "quote": "本轮融资由诚通深改领投，苏创投、亦庄国投、建投投资、梁创投等机构跟投",
+        "quote_hash": "dd66dcf57c251795f939185704c00fd7df7e58a6316464f64e189be7839d7e17"
+      },
+      {
         "source_id": "FISRC-d0c3dca85d845330",
         "source_url": "https://news.pedaily.cn/202609/569015.shtml",
         "source_title": "「因克斯ENCOS」完成3亿元B轮融资，深耕具身智能关节模组",
@@ -347,16 +403,16 @@
           "source_id": "suzhou_about"
         },
         {
+          "description": "融资来源记录：影微创新 · C轮 · 2026-11-30 · 本轮参投 · 超过10亿元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-61334952e777d1e7"
+        },
+        {
           "description": "融资来源记录：因克斯 · B轮 · 2026-09-15 · 本轮参投 · 超3亿元人民币。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-d0c3dca85d845330"
         },
         {
           "description": "融资来源记录：清雁科技 · A轮 · 2026-08-19 · 本轮参投 · 数亿元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-b7725acf292395aa"
-        },
-        {
-          "description": "融资来源记录：极佳视界 · Pre-B轮 · 2026-03-05 · 本轮参投 · 10亿元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-fdfe58e2e68c7e9e"
         }
       ],
       "contacts": [
@@ -385,6 +441,14 @@
           "quote_hash": "31fed378a521f3bb5930d3562990252366298d9a51527bfe540a0e2c7841adec"
         },
         {
+          "source_id": "FISRC-61334952e777d1e7",
+          "source_url": "https://www.sohu.com/a/1108247907_121423427",
+          "source_title": "端侧AI芯片公司影微创新完成C轮融资 半年累计超20亿",
+          "source_content_hash": "424ced828be08887338166a036945c2544659ac23c300b2f6a58bd9250419d10",
+          "quote": "本轮融资由诚通深改领投，苏创投、亦庄国投、建投投资、梁创投等机构跟投",
+          "quote_hash": "dd66dcf57c251795f939185704c00fd7df7e58a6316464f64e189be7839d7e17"
+        },
+        {
           "source_id": "FISRC-d0c3dca85d845330",
           "source_url": "https://news.pedaily.cn/202609/569015.shtml",
           "source_title": "「因克斯ENCOS」完成3亿元B轮融资，深耕具身智能关节模组",
@@ -399,14 +463,6 @@
           "source_content_hash": "2707e235463cb763",
           "quote": "本轮融资由君联资本领投，苏创投、宁波亿时跟投。",
           "quote_hash": "9e9ebbcedcfb0c95664330687e92995d8ab583cce32cf4a91958a80665cf5925"
-        },
-        {
-          "source_id": "FISRC-fdfe58e2e68c7e9e",
-          "source_url": "https://news.pedaily.cn/202603/561389.shtml",
-          "source_title": "首发|华为押注的机器人，极佳视界刚刚又融10亿",
-          "source_content_hash": "7d9409a9ba1e94fc",
-          "quote": "投资方阵容颇为豪华：包括中芯聚源、浦科投资、临芯资本、星源资本、万林国际等顶尖芯片和汽车产业资本，中金资本、苏创投、华强资本、长江资本、光谷产投、锡山国投、金雨茂物、新鼎资本、领阳投资、财鑫资本、张科垚坤、诚筑投资等重磅国资平台和知名财务机构。",
-          "quote_hash": "196c406b831d5518f67d8356458e255cad46250d147bf207e51f26e2eb2037f6"
         }
       ],
       "last_verified_at": "2026-09-26",

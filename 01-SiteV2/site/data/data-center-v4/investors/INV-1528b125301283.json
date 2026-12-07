@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -65,7 +65,7 @@
     "collection_status": "evidence_backed",
     "current_round_count": 39,
     "historical_or_ambiguous_count": 9,
-    "portfolio_company_count": 33,
+    "portfolio_company_count": 34,
     "market_regions": [
       "GLOBAL"
     ],
@@ -142,6 +142,11 @@
         "entity_id": "EN-5ee1e4de588a016a",
         "canonical_entity_id": "",
         "name": "Enveda"
+      },
+      {
+        "entity_id": "EN-d76e458817fb86cc",
+        "canonical_entity_id": "",
+        "name": "Eon"
       },
       {
         "entity_id": "EN-68227a66e51a4668",
@@ -261,46 +266,6 @@
     ],
     "activities": [
       {
-        "activity_id": "IA-fee73986333d8892",
-        "funding_insight_id": "FI-27bf6098a0b67129",
-        "event_ids": [
-          "EV-63b0f66cebec60e4"
-        ],
-        "company_entity_id": "EN-c70eca6b0f88f44d",
-        "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
-        "company_name": "Anthropic",
-        "round": "H轮",
-        "round_code": "series_h",
-        "round_original": "Series H",
-        "amount_original": "1220亿美元",
-        "amount_normalized": {
-          "currency": "USD",
-          "value": 122000000000,
-          "min_value": null,
-          "max_value": null,
-          "unit": "base",
-          "status": "exact",
-          "display_zh": "1220 亿美元"
-        },
-        "announced_at": "2026-12-03",
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "disclosure_status": "disclosed",
-        "scope": "current_round",
-        "role": "本轮参投",
-        "role_code": "participant",
-        "evidence": [
-          {
-            "source_id": "FISRC-b5e22ae086a6b353",
-            "source_url": "https://www.anthropic.com/news/series-h",
-            "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
-            "source_content_hash": "4fc3b58ff2bd91b8",
-            "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
-            "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
-          }
-        ]
-      },
-      {
         "activity_id": "IA-b34b8604a0f2a5c5",
         "funding_insight_id": "FI-50126be9764a3b14",
         "event_ids": [
@@ -378,6 +343,46 @@
             "source_content_hash": "c8bd55bd9d0e921788330c721d0471a98a130b486b43a99e3d5373c44275db0c",
             "quote": "Lightspeed, Kleiner ​Perkins, Doerr Capital and Alphabet (GOOGL.O), opens new tab ​also participated",
             "quote_hash": "8361918482a4f95e7009d37fce1e86283eb3af6a1e851dba0efb39363465abc1"
+          }
+        ]
+      },
+      {
+        "activity_id": "IA-da398a5e2f64f9c0",
+        "funding_insight_id": "FI-4535d3465f612b8f",
+        "event_ids": [
+          "EV-99630f7396d641d6"
+        ],
+        "company_entity_id": "EN-d76e458817fb86cc",
+        "company_canonical_entity_id": "",
+        "company_name": "Eon",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "$250 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 250000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "2.5 亿美元"
+        },
+        "announced_at": "2026-12-01",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-e6d1531b4070463b",
+            "source_url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+            "source_title": "AI 数据初创公司 Eon 以 70 亿美元估值完成 2.5 亿美元融资",
+            "source_content_hash": "41c339fe4934a5ee8a53044f215534602f764da11182cd3a586f2eeb1a9defcb",
+            "quote": "Sequoia Capital, Lightspeed Venture Partners, Greenoaks, Elad Gil, among other existing investors also participated.",
+            "quote_hash": "21979e038316d6d06bd9ffab144dbf39004df07edf378e96ec0cbd4ce0881398"
           }
         ]
       },
@@ -2144,14 +2149,6 @@
     ],
     "evidence": [
       {
-        "source_id": "FISRC-b5e22ae086a6b353",
-        "source_url": "https://www.anthropic.com/news/series-h",
-        "source_title": "Anthropic 在 H 轮融资中筹集 $65B，投后估值 $965B",
-        "source_content_hash": "34fdef480dcd03d80fa88f8f2ccaf4fdb9ec78c9e96df4e65cdd08da9b903b24",
-        "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
-        "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
-      },
-      {
         "source_id": "FISRC-a6bb055665e8d9c0",
         "source_url": "https://www.36kr.com/p/4097479373980929",
         "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
@@ -2166,6 +2163,14 @@
         "source_content_hash": "c8bd55bd9d0e921788330c721d0471a98a130b486b43a99e3d5373c44275db0c",
         "quote": "Lightspeed, Kleiner ​Perkins, Doerr Capital and Alphabet (GOOGL.O), opens new tab ​also participated",
         "quote_hash": "8361918482a4f95e7009d37fce1e86283eb3af6a1e851dba0efb39363465abc1"
+      },
+      {
+        "source_id": "FISRC-e6d1531b4070463b",
+        "source_url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+        "source_title": "AI 数据初创公司 Eon 以 70 亿美元估值完成 2.5 亿美元融资",
+        "source_content_hash": "41c339fe4934a5ee8a53044f215534602f764da11182cd3a586f2eeb1a9defcb",
+        "quote": "Sequoia Capital, Lightspeed Venture Partners, Greenoaks, Elad Gil, among other existing investors also participated.",
+        "quote_hash": "21979e038316d6d06bd9ffab144dbf39004df07edf378e96ec0cbd4ce0881398"
       },
       {
         "source_id": "FISRC-10ed8c9647ecbbfb",
@@ -2376,6 +2381,14 @@
         "quote_hash": "7393616818b22237933a8270448577e9af66e2e0c318f8a25e3c8a8c145ce7bf"
       },
       {
+        "source_id": "FISRC-b5e22ae086a6b353",
+        "source_url": "https://www.anthropic.com/news/series-h",
+        "source_title": "Anthropic 在 H 轮融资中筹集 $65B，投后估值 $965B",
+        "source_content_hash": "34fdef480dcd03d80fa88f8f2ccaf4fdb9ec78c9e96df4e65cdd08da9b903b24",
+        "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
+        "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
+      },
+      {
         "source_id": "FISRC-d1657a784e92d59a",
         "source_url": "https://lsvp.com/stories/the-developer-platform-for-world-models-our-series-a-in-reactor/",
         "source_title": "世界模型的开发者平台：我们在Reactor的A轮融资",
@@ -2578,16 +2591,16 @@
           "source_id": "lightspeed_us"
         },
         {
-          "description": "融资来源记录：Anthropic · H轮 · 2026-12-03 · 本轮参投 · 1220亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-b5e22ae086a6b353"
-        },
-        {
           "description": "融资来源记录：Cognition · 轮次未披露 · 2026-12-03 · 本轮联合领投 · 超30亿美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-a6bb055665e8d9c0"
         },
         {
           "description": "融资来源记录：Discovery Loop · 种子轮 · 2026-12-02 · 本轮参投 · $1.2 billion。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-101567cac501078c"
+        },
+        {
+          "description": "融资来源记录：Eon · 轮次未披露 · 2026-12-01 · 本轮参投 · $250 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-e6d1531b4070463b"
         }
       ],
       "contacts": [
@@ -2638,14 +2651,6 @@
           "quote_hash": "d2bbae37840bb25a103173bf141ecae89a192e7fedcd89323366cf9032983442"
         },
         {
-          "source_id": "FISRC-b5e22ae086a6b353",
-          "source_url": "https://www.anthropic.com/news/series-h",
-          "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
-          "source_content_hash": "4fc3b58ff2bd91b8",
-          "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
-          "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
-        },
-        {
           "source_id": "FISRC-a6bb055665e8d9c0",
           "source_url": "https://www.36kr.com/p/4097479373980929",
           "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
@@ -2660,6 +2665,14 @@
           "source_content_hash": "c8bd55bd9d0e921788330c721d0471a98a130b486b43a99e3d5373c44275db0c",
           "quote": "Lightspeed, Kleiner ​Perkins, Doerr Capital and Alphabet (GOOGL.O), opens new tab ​also participated",
           "quote_hash": "8361918482a4f95e7009d37fce1e86283eb3af6a1e851dba0efb39363465abc1"
+        },
+        {
+          "source_id": "FISRC-e6d1531b4070463b",
+          "source_url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+          "source_title": "AI 数据初创公司 Eon 以 70 亿美元估值完成 2.5 亿美元融资",
+          "source_content_hash": "41c339fe4934a5ee8a53044f215534602f764da11182cd3a586f2eeb1a9defcb",
+          "quote": "Sequoia Capital, Lightspeed Venture Partners, Greenoaks, Elad Gil, among other existing investors also participated.",
+          "quote_hash": "21979e038316d6d06bd9ffab144dbf39004df07edf378e96ec0cbd4ce0881398"
         }
       ],
       "last_verified_at": "2026-09-25",

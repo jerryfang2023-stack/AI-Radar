@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:38:53.472Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,22 +61,23 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 2,
+    "current_round_count": 3,
     "historical_or_ambiguous_count": 2,
-    "portfolio_company_count": 2,
+    "portfolio_company_count": 3,
     "market_regions": [
       "CN"
     ],
-    "china_market_activity_count": 2,
-    "china_market_company_count": 2,
+    "china_market_activity_count": 3,
+    "china_market_company_count": 3,
     "first_disclosed_at": "2026-05-08",
-    "latest_disclosed_at": "2026-11-26",
+    "latest_disclosed_at": "2026-11-30",
     "role_counts": {
       "historical_or_ambiguous": 2,
-      "participant": 2
+      "participant": 3
     },
     "round_codes": [
-      "angel"
+      "angel",
+      "seed"
     ],
     "portfolio_companies": [
       {
@@ -88,9 +89,54 @@
         "entity_id": "EN-cecdd8369134f75e",
         "canonical_entity_id": "EN-cecdd8369134f75e",
         "name": "容芯致远"
+      },
+      {
+        "entity_id": "EN-8105165d207c4f3c",
+        "canonical_entity_id": "",
+        "name": "WorldX（无限认知）"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-8aeecfa309ea2844",
+        "funding_insight_id": "FI-27fed67dc5615a79",
+        "event_ids": [
+          "EV-6321a44f66d77066"
+        ],
+        "company_entity_id": "EN-8105165d207c4f3c",
+        "company_canonical_entity_id": "",
+        "company_name": "WorldX（无限认知）",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "近亿元",
+        "amount_normalized": {
+          "currency": "CNY",
+          "value": 100000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "approximate",
+          "display_zh": "约 1 亿元"
+        },
+        "announced_at": "2026-11-30",
+        "market_region": "CN",
+        "china_market_match": true,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-4662012ba56f5c9e",
+            "source_url": "https://cn.ai123.com/news/19470",
+            "source_title": "WorldX（无限认知）完成近亿元种子轮融资 推进物理原生世界模型",
+            "source_content_hash": "f1d892f1cfe69ff1ad4db23f8ada082f82ceca92737c8e126ab2db13a422013e",
+            "quote": "本轮由英诺科创基金领投，梅花创投、驰星创投跟投",
+            "quote_hash": "e08517578d8e689804f77b34712ae18ae0c6b9aec10fe856ff11b2e2ece655ff"
+          }
+        ]
+      },
       {
         "activity_id": "IA-e9e96263e769b194",
         "funding_insight_id": "FI-daa4c6164af2bae5",
@@ -238,6 +284,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-4662012ba56f5c9e",
+        "source_url": "https://cn.ai123.com/news/19470",
+        "source_title": "WorldX（无限认知）完成近亿元种子轮融资 推进物理原生世界模型",
+        "source_content_hash": "f1d892f1cfe69ff1ad4db23f8ada082f82ceca92737c8e126ab2db13a422013e",
+        "quote": "本轮由英诺科创基金领投，梅花创投、驰星创投跟投",
+        "quote_hash": "e08517578d8e689804f77b34712ae18ae0c6b9aec10fe856ff11b2e2ece655ff"
+      },
+      {
         "source_id": "FISRC-e66ee18a4916bc74",
         "source_url": "https://news.pedaily.cn/202611/572441.shtml",
         "source_title": "华源智因获超亿元天使轮融资，AIVC在临床管线首个商业化订单落地",
@@ -316,16 +370,16 @@
           "source_id": "plum_home"
         },
         {
+          "description": "融资来源记录：WorldX（无限认知） · 种子轮 · 2026-11-30 · 本轮参投 · 近亿元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-4662012ba56f5c9e"
+        },
+        {
           "description": "融资来源记录：华源智因 · 天使轮 · 2026-11-26 · 本轮参投 · 超亿元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-e66ee18a4916bc74"
         },
         {
           "description": "融资来源记录：容芯致远 · 天使轮 · 2026-05-08 · 本轮参投 · 数亿元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-ceee1629da3e3cce"
-        },
-        {
-          "description": "融资来源记录：华清未央 · 历史轮次未披露 · 天使轮投资方。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-cab683d0c710d8ea"
         }
       ],
       "contacts": [
@@ -361,6 +415,14 @@
           "quote_hash": "611acf630fa0db7011434720a395b8ccb6ae095f1349dbe9bd2f3be47938a894"
         },
         {
+          "source_id": "FISRC-4662012ba56f5c9e",
+          "source_url": "https://cn.ai123.com/news/19470",
+          "source_title": "WorldX（无限认知）完成近亿元种子轮融资 推进物理原生世界模型",
+          "source_content_hash": "f1d892f1cfe69ff1ad4db23f8ada082f82ceca92737c8e126ab2db13a422013e",
+          "quote": "本轮由英诺科创基金领投，梅花创投、驰星创投跟投",
+          "quote_hash": "e08517578d8e689804f77b34712ae18ae0c6b9aec10fe856ff11b2e2ece655ff"
+        },
+        {
           "source_id": "FISRC-e66ee18a4916bc74",
           "source_url": "https://news.pedaily.cn/202611/572441.shtml",
           "source_title": "华源智因获超亿元天使轮融资，AIVC在临床管线首个商业化订单落地",
@@ -375,14 +437,6 @@
           "source_content_hash": "ca2b772ff852bb28bd763b58c146b51cb79ce7f39e56ba7a416b2dfa01b2573a",
           "quote": "顺禧基金、富华资本、万利达集团、长江创新投、水木清华校友基金、梅花创投等跟投",
           "quote_hash": "1268be5eb46af49b91553a5e559123a667d5373f1faaf25d9a7c3cfbcb145388"
-        },
-        {
-          "source_id": "FISRC-cab683d0c710d8ea",
-          "source_url": "https://www.163.com/dy/article/JBOG2NHD051984TV.html",
-          "source_title": "华清未央公布天使轮融资，投资方为梅花创投_网易订阅",
-          "source_content_hash": "4b1173ba5b387864",
-          "quote": "华清未央（北京）科技有限公司公布天使轮融资，融资额未披露，参与投资的机构包括梅花创投。",
-          "quote_hash": "5d024da99262ac25c17992bda2aaf82ac1f7c053bba1bf2ec958116d9e9dc696"
         }
       ],
       "last_verified_at": "2026-09-26",
@@ -392,7 +446,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[3].role": {
+        "activities[4].role": {
           "text": "Pre-A轮跟投",
           "source_hash": "9306282e5fd3ce623e009065f8fbf0fd8c2acd50b228ea756806f4b558632a17",
           "provider": "deepseek",
