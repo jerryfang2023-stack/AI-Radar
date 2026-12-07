@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-06",
-    "currentDate": "2026-12-06",
-    "eventCount": 4641,
+    "latestDataDate": "2026-12-07",
+    "currentDate": "2026-12-07",
+    "eventCount": 4647,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,7 +61,7 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 3,
+    "current_round_count": 4,
     "historical_or_ambiguous_count": 0,
     "portfolio_company_count": 3,
     "market_regions": [
@@ -70,14 +70,16 @@
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-05-27",
-    "latest_disclosed_at": "2026-11-09",
+    "latest_disclosed_at": "2026-12-03",
     "role_counts": {
+      "co_lead": 1,
       "participant": 3
     },
     "round_codes": [
       "series_c",
       "series_d",
-      "series_e"
+      "series_e",
+      "undisclosed"
     ],
     "portfolio_companies": [
       {
@@ -97,6 +99,47 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-6e8b51eb53c7c612",
+        "funding_insight_id": "FI-50126be9764a3b14",
+        "event_ids": [
+          "EV-555629df4aa90ae0",
+          "EV-a8ff3d00ea828e87"
+        ],
+        "company_entity_id": "EN-ac32f27ba7a1346f",
+        "company_canonical_entity_id": "",
+        "company_name": "Cognition",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "超30亿美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 3000000000,
+          "min_value": 3000000000,
+          "max_value": null,
+          "unit": "base",
+          "status": "lower_bound",
+          "display_zh": "超过 30 亿美元"
+        },
+        "announced_at": "2026-12-03",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮联合领投",
+        "role_code": "co_lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-a6bb055665e8d9c0",
+            "source_url": "https://www.36kr.com/p/4097479373980929",
+            "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
+            "source_content_hash": "0513f9062784fd97a634b8a5feaccc401d31af264f436262843060b7d1cd5ebd",
+            "quote": "本轮融资由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir共同领投。",
+            "quote_hash": "fc83c2b988804b9a25e2f13098fcddecbe5c34dcb3ecb2a559c7cce42d458d15"
+          }
+        ]
+      },
       {
         "activity_id": "IA-7f3bb94829846b48",
         "funding_insight_id": "FI-94eaf09d128c6f03",
@@ -220,6 +263,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-a6bb055665e8d9c0",
+        "source_url": "https://www.36kr.com/p/4097479373980929",
+        "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
+        "source_content_hash": "0513f9062784fd97a634b8a5feaccc401d31af264f436262843060b7d1cd5ebd",
+        "quote": "本轮融资由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir共同领投。",
+        "quote_hash": "fc83c2b988804b9a25e2f13098fcddecbe5c34dcb3ecb2a559c7cce42d458d15"
+      },
+      {
         "source_id": "FISRC-3491226e16a1391a",
         "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398456/0/en/nominal-raises-240m-at-a-3b-valuation-to-build-the-intelligence-platform-for-hardware-engineering.html",
         "source_title": "Nominal Raises $240M at a $3B Valuation to Build the Intelligence Platform for Hardware Engineering",
@@ -271,16 +322,16 @@
           "source_id": "PROFILE-e52b297616faddd1bbfc"
         },
         {
+          "description": "融资来源记录：Cognition · 轮次未披露 · 2026-12-03 · 本轮联合领投 · 超30亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-a6bb055665e8d9c0"
+        },
+        {
           "description": "融资来源记录：Nominal · C轮 · 2026-11-09 · 本轮参投 · $240 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-3491226e16a1391a"
         },
         {
           "description": "融资来源记录：Cognition AI · E轮 · 2026-09-08 · 本轮参投 · $2 Billion。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-61aa8db010b34dfa"
-        },
-        {
-          "description": "融资来源记录：Cognition · D轮 · 2026-05-27 · 既有投资方，本轮参投 · 超过 10 亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-a7bbb48af7503bf0"
         }
       ],
       "contacts": [],
@@ -302,6 +353,14 @@
           "quote_hash": "64bb7c90c06a87da8e8040ddceee1a397f6fa43352cccd1adc6974936ac12afc"
         },
         {
+          "source_id": "FISRC-a6bb055665e8d9c0",
+          "source_url": "https://www.36kr.com/p/4097479373980929",
+          "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
+          "source_content_hash": "0513f9062784fd97a634b8a5feaccc401d31af264f436262843060b7d1cd5ebd",
+          "quote": "本轮融资由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir共同领投。",
+          "quote_hash": "fc83c2b988804b9a25e2f13098fcddecbe5c34dcb3ecb2a559c7cce42d458d15"
+        },
+        {
           "source_id": "FISRC-3491226e16a1391a",
           "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398456/0/en/nominal-raises-240m-at-a-3b-valuation-to-build-the-intelligence-platform-for-hardware-engineering.html",
           "source_title": "Nominal Raises $240M at a $3B Valuation to Build the Intelligence Platform for Hardware Engineering",
@@ -316,14 +375,6 @@
           "source_content_hash": "274ba4a54870c633",
           "quote": "existing backers Founders Fund, General Catalyst and Avenir also participating",
           "quote_hash": "7fc61011bd59e8b0029c06294ec01fd0df50815dcca3cb937f5a79169d58ea18"
-        },
-        {
-          "source_id": "FISRC-a7bbb48af7503bf0",
-          "source_url": "https://cognition.com/blog/series-d",
-          "source_title": "More Devins in More Places | Cognition",
-          "source_content_hash": "f64d20b5549e1b58",
-          "quote": "with support from existing investors including Founders Fund, Elad Gil, Alpha Wave, Definition Capital, Positive Sum, Avenir, Vitruvian, Bain Capital Ventures, Conversion Capital, 137 Ventures, Soma Capital, and Omri Casspi.",
-          "quote_hash": "e9c743427fb33e7babf1a1a5320728a23990e3e296f42978145c06f2b151a224"
         }
       ],
       "last_verified_at": "2026-10-03",

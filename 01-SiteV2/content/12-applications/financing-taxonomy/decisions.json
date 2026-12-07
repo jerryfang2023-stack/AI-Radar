@@ -42355,7 +42355,94 @@
       "provider": "deepseek",
       "model": "deepseek-flash",
       "generated_at": "2026-12-06T03:08:39.487Z"
+    },
+    "EV-555629df4aa90ae0": {
+      "id": "EV-555629df4aa90ae0",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "developer-data",
+      "subsector_id": "ai-coding",
+      "product_form_id": "developer-platform",
+      "customer_ids": [
+        "developer",
+        "business"
+      ],
+      "evidence_indices": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "rationale": "Cognition 主营 Devin 自主编程智能体，可自主规划、编写代码并修复漏洞，属于面向开发者的 AI 编程平台。",
+      "input_hash": "02549a000da5ff1643fb628e4096023277a2e73cdf1f8e8ec0f4a9cf60ee390e",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-8b60adcd597a756c",
+          "quote": "Cognition operates Devin, the first autonomous software engineer."
+        },
+        {
+          "source_id": "FISRC-a6bb055665e8d9c0",
+          "quote": "Devin拥有独立的计算环境，可以自主规划任务、编写代码、运行测试等。"
+        },
+        {
+          "source_id": "FISRC-8b60adcd597a756c",
+          "quote": "Devin plans, writes, tests, and ships production code on its own, working inside your codebase and the tools your team already uses."
+        },
+        {
+          "source_id": "FISRC-a6bb055665e8d9c0",
+          "quote": "Cognition正式推出新一代桌面编程工具Devin Desktop，将Agent管理界面作为默认入口，用户可以统一管理本地和云端Agent，也可以随时进入代码编辑环境。"
+        },
+        {
+          "source_id": "FISRC-a6bb055665e8d9c0",
+          "quote": "该产品能够根据企业自身的软件架构和业务环境，对发现的漏洞进行风险评估和优先级排序，并在独立计算环境中完成代码修复及测试验证。"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T00:55:19.004Z"
+    },
+    "EV-a8ff3d00ea828e87": {
+      "id": "EV-a8ff3d00ea828e87",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "developer-data",
+      "subsector_id": "ai-coding",
+      "product_form_id": "developer-platform",
+      "customer_ids": [
+        "developer",
+        "business"
+      ],
+      "evidence_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "rationale": "Cognition 以 Devin 自主软件工程师为核心产品，并发布代码基准 FrontierCode，属于 AI 编程与软件研发赛道。",
+      "input_hash": "895ba2d055c1706aff00ea80f92803453e0b16ab6aa9bbd9016e603b4211503d",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-8b60adcd597a756c",
+          "quote": "Cognition operates Devin, the first autonomous software engineer."
+        },
+        {
+          "source_id": "FISRC-8b60adcd597a756c",
+          "quote": "Devin plans, writes, tests, and ships production code on its own, working inside your codebase and the tools your team already uses."
+        },
+        {
+          "source_id": "FISRC-8b60adcd597a756c",
+          "quote": "Devin is deployed at some of the largest and most complex institutions in the world."
+        },
+        {
+          "source_id": "FISRC-d1d3dcb02036789a",
+          "quote": "FrontierCode is our benchmark to measure whether a model writes code that a maintainer would actually merge."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-07T00:55:19.004Z"
     }
   },
-  "generated_at": "2026-12-06T03:08:39.487Z"
+  "generated_at": "2026-12-07T00:55:19.004Z"
 }

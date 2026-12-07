@@ -1,0 +1,47 @@
+{
+  "verification": {
+    "version": "FINANCING-VERIFICATION-1",
+    "status": "completed",
+    "counts": {
+      "total": 1448,
+      "verified": 0,
+      "excluded": 58,
+      "reviewed": 0,
+      "pending": 1390
+    },
+    "ledger": "verification.json",
+    "deferred_research": [
+      {
+        "event_id": "EV-2f6569e5855d5cab",
+        "reason": "research_sources_insufficient",
+        "input_hash": "7219dc87ac6fc90c973f784bd01a7d493a512ea5021bdc9839e63441836c596b"
+      },
+      {
+        "event_id": "EV-8703a0f842f67e77",
+        "reason": "subject_company_unresolved",
+        "input_hash": "95c3f58dc811581f4c0c02807f205ec6155916d8bb8834e02601c142571c89c5"
+      },
+      {
+        "event_id": "EV-baaefb4d68a9f83d",
+        "reason": "subject_company_unresolved",
+        "input_hash": "c6d38aae7dca05ea2eece31c56a855eb3966bdcfebab1cd8006fb01e66bba6a3"
+      },
+      {
+        "event_id": "EV-7bad886be59e53ab",
+        "reason": "research_sources_insufficient",
+        "input_hash": "2f43907dda7020b9b379c7cb3b8ea9c45d6344517fa8fafc0dfa3243ba87beb8"
+      }
+    ]
+  },
+  "version": "FINANCING-MONITOR-1",
+  "date": "2026-12-07",
+  "status": "ready_for_review",
+  "counts": {
+    "leads": 605,
+    "accepted_originals": 91,
+    "pending": 355,
+    "excluded": 159
+  },
+  "next": "merge_pages_portal_and_live_parity",
+  "generated_at": "2026-12-07T00:56:55.444Z"
+}

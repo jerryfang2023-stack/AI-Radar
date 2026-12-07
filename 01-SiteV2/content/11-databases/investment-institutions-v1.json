@@ -1,11 +1,11 @@
 {
   "meta": {
     "schema_version": "INVESTMENT-INSTITUTION-V1.0",
-    "generated_at": "2026-12-06T03:06:27.555Z",
+    "generated_at": "2026-12-07T00:53:12.738Z",
     "source_contract": "FUNDING-INSIGHT-V1.3",
     "institution_count": 3790,
     "evidence_backed_count": 3790,
-    "current_round_activity_count": 5182,
+    "current_round_activity_count": 5187,
     "individual_investor_count": 222,
     "boundary": "融资应用证据投影，不自动写入 Data Center V4 规范实体或 RELATION-V2.1"
   },
@@ -23,7 +23,7 @@
       "classification_confidence": "evidence_bounded",
       "collection_status": "evidence_backed",
       "current_round_count": 48,
-      "historical_or_ambiguous_count": 10,
+      "historical_or_ambiguous_count": 11,
       "portfolio_company_count": 41,
       "market_regions": [
         "CN",
@@ -35,7 +35,7 @@
       "latest_disclosed_at": "2026-12-03",
       "role_counts": {
         "co_lead": 7,
-        "historical_or_ambiguous": 10,
+        "historical_or_ambiguous": 11,
         "lead": 21,
         "participant": 20
       },
@@ -1350,6 +1350,39 @@
               "source_content_hash": "714c413ab36c1848",
               "quote": "Existing investors a16z, ASML, Belfius, BNP Paribas CIB, Bpifrance, Carmignac, DST Global, Eurazeo, General Catalyst, Headline, Hillspire, Index Ventures, Korelya Capital, Lightspeed, NVIDIA, Phoenix Court's Solar fund (home to LocalGlobe, Latitude and Solar) and Salesforce Ventures participated in the round.",
               "quote_hash": "1aea8271fecd0d55fa862c63b4b216ab8bda36b37c1200c16dd0db73697dfc25"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-8c3ec9b67b5c3081",
+          "funding_insight_id": "FI-50126be9764a3b14",
+          "event_ids": [
+            "EV-555629df4aa90ae0",
+            "EV-a8ff3d00ea828e87"
+          ],
+          "company_entity_id": "EN-ac32f27ba7a1346f",
+          "company_canonical_entity_id": "",
+          "company_name": "Cognition",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "2026-09",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "2026年9月轮次领投",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-2108053113fff688",
+              "source_url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+              "source_title": "Cognition 估值达 780 亿美元，距达到 480 亿美元仅 3 个月",
+              "source_content_hash": "3f2f540e8d01226a3c15d58f4c4ce57a3d64ed11c188a6765e9485a1e7720f15",
+              "quote": "That previous round was led by new investors Andreessen Horowitz and Accel, alongside Founders Fund, General Catalyst, and Avenir.",
+              "quote_hash": "6c36db3704eb3ff22e78408d0b20b5a9066d607dfef961a2e20252e11e2d79d2"
             }
           ]
         },
@@ -2797,6 +2830,14 @@
           "source_content_hash": "714c413ab36c1848",
           "quote": "Existing investors a16z, ASML, Belfius, BNP Paribas CIB, Bpifrance, Carmignac, DST Global, Eurazeo, General Catalyst, Headline, Hillspire, Index Ventures, Korelya Capital, Lightspeed, NVIDIA, Phoenix Court's Solar fund (home to LocalGlobe, Latitude and Solar) and Salesforce Ventures participated in the round.",
           "quote_hash": "1aea8271fecd0d55fa862c63b4b216ab8bda36b37c1200c16dd0db73697dfc25"
+        },
+        {
+          "source_id": "FISRC-2108053113fff688",
+          "source_url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+          "source_title": "Cognition 估值达 780 亿美元，距达到 480 亿美元仅 3 个月",
+          "source_content_hash": "3f2f540e8d01226a3c15d58f4c4ce57a3d64ed11c188a6765e9485a1e7720f15",
+          "quote": "That previous round was led by new investors Andreessen Horowitz and Accel, alongside Founders Fund, General Catalyst, and Avenir.",
+          "quote_hash": "6c36db3704eb3ff22e78408d0b20b5a9066d607dfef961a2e20252e11e2d79d2"
         },
         {
           "source_id": "FISRC-134a8e8124653c90",
@@ -9180,9 +9221,9 @@
       "investor_kind_label": "投资机构",
       "classification_confidence": "evidence_bounded",
       "collection_status": "evidence_backed",
-      "current_round_count": 38,
+      "current_round_count": 39,
       "historical_or_ambiguous_count": 9,
-      "portfolio_company_count": 32,
+      "portfolio_company_count": 33,
       "market_regions": [
         "GLOBAL"
       ],
@@ -9191,7 +9232,7 @@
       "first_disclosed_at": "2025-03-03",
       "latest_disclosed_at": "2026-12-03",
       "role_counts": {
-        "co_lead": 3,
+        "co_lead": 4,
         "historical_or_ambiguous": 9,
         "lead": 14,
         "participant": 21
@@ -9234,6 +9275,11 @@
           "entity_id": "EN-13911430434bc00c",
           "canonical_entity_id": "",
           "name": "Avarra"
+        },
+        {
+          "entity_id": "EN-ac32f27ba7a1346f",
+          "canonical_entity_id": "",
+          "name": "Cognition"
         },
         {
           "entity_id": "EN-4b6cef91ffb05303",
@@ -9409,6 +9455,47 @@
               "source_content_hash": "4fc3b58ff2bd91b8",
               "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
               "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-b34b8604a0f2a5c5",
+          "funding_insight_id": "FI-50126be9764a3b14",
+          "event_ids": [
+            "EV-555629df4aa90ae0",
+            "EV-a8ff3d00ea828e87"
+          ],
+          "company_entity_id": "EN-ac32f27ba7a1346f",
+          "company_canonical_entity_id": "",
+          "company_name": "Cognition",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "超30亿美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 3000000000,
+            "min_value": 3000000000,
+            "max_value": null,
+            "unit": "base",
+            "status": "lower_bound",
+            "display_zh": "超过 30 亿美元"
+          },
+          "announced_at": "2026-12-03",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮联合领投",
+          "role_code": "co_lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-a6bb055665e8d9c0",
+              "source_url": "https://www.36kr.com/p/4097479373980929",
+              "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
+              "source_content_hash": "0513f9062784fd97a634b8a5feaccc401d31af264f436262843060b7d1cd5ebd",
+              "quote": "本轮融资由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir共同领投。",
+              "quote_hash": "fc83c2b988804b9a25e2f13098fcddecbe5c34dcb3ecb2a559c7cce42d458d15"
             }
           ]
         },
@@ -11223,6 +11310,14 @@
           "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
         },
         {
+          "source_id": "FISRC-a6bb055665e8d9c0",
+          "source_url": "https://www.36kr.com/p/4097479373980929",
+          "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
+          "source_content_hash": "0513f9062784fd97a634b8a5feaccc401d31af264f436262843060b7d1cd5ebd",
+          "quote": "本轮融资由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir共同领投。",
+          "quote_hash": "fc83c2b988804b9a25e2f13098fcddecbe5c34dcb3ecb2a559c7cce42d458d15"
+        },
+        {
           "source_id": "FISRC-101567cac501078c",
           "source_url": "https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
           "source_title": "前谷歌首席科学家Jeff Dean的AI初创公司Discovery Loop完成12亿美元种子轮融资",
@@ -11645,12 +11740,12 @@
             "source_id": "FISRC-b5e22ae086a6b353"
           },
           {
-            "description": "融资来源记录：Discovery Loop · 种子轮 · 2026-12-02 · 本轮参投 · $1.2 billion。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-101567cac501078c"
+            "description": "融资来源记录：Cognition · 轮次未披露 · 2026-12-03 · 本轮联合领投 · 超30亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-a6bb055665e8d9c0"
           },
           {
-            "description": "融资来源记录：Sierra · F轮 · 2026-11-23 · 本轮领投 · $1.75 billion。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-10ed8c9647ecbbfb"
+            "description": "融资来源记录：Discovery Loop · 种子轮 · 2026-12-02 · 本轮参投 · $1.2 billion。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-101567cac501078c"
           }
         ],
         "contacts": [
@@ -11709,20 +11804,20 @@
             "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
           },
           {
+            "source_id": "FISRC-a6bb055665e8d9c0",
+            "source_url": "https://www.36kr.com/p/4097479373980929",
+            "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
+            "source_content_hash": "0513f9062784fd97a634b8a5feaccc401d31af264f436262843060b7d1cd5ebd",
+            "quote": "本轮融资由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir共同领投。",
+            "quote_hash": "fc83c2b988804b9a25e2f13098fcddecbe5c34dcb3ecb2a559c7cce42d458d15"
+          },
+          {
             "source_id": "FISRC-101567cac501078c",
             "source_url": "https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
             "source_title": "前谷歌首席科学家Jeff Dean的AI初创公司Discovery Loop完成12亿美元种子轮融资",
             "source_content_hash": "c8bd55bd9d0e921788330c721d0471a98a130b486b43a99e3d5373c44275db0c",
             "quote": "Lightspeed, Kleiner ​Perkins, Doerr Capital and Alphabet (GOOGL.O), opens new tab ​also participated",
             "quote_hash": "8361918482a4f95e7009d37fce1e86283eb3af6a1e851dba0efb39363465abc1"
-          },
-          {
-            "source_id": "FISRC-10ed8c9647ecbbfb",
-            "source_url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
-            "source_title": "Sierra估值六个月内翻倍至300亿美元，CX领域AI需求激增",
-            "source_content_hash": "a9b6da66e5a7960a722fb3401c5946f7fec1a80a95a68511b0104c5dd75656b7",
-            "quote": "The new round was led by Greenoaks and Lightspeed Venture Partners",
-            "quote_hash": "3893a4935a6efc2afce54b4314e610944807ad0877ac8080f89344c349b46c15"
           }
         ],
         "last_verified_at": "2026-09-25",
@@ -14219,7 +14314,7 @@
       "classification_confidence": "evidence_bounded",
       "collection_status": "evidence_backed",
       "current_round_count": 33,
-      "historical_or_ambiguous_count": 4,
+      "historical_or_ambiguous_count": 5,
       "portfolio_company_count": 31,
       "market_regions": [
         "GLOBAL"
@@ -14230,7 +14325,7 @@
       "latest_disclosed_at": "2026-12-03",
       "role_counts": {
         "co_lead": 2,
-        "historical_or_ambiguous": 4,
+        "historical_or_ambiguous": 5,
         "lead": 16,
         "participant": 15
       },
@@ -15052,6 +15147,39 @@
               "source_content_hash": "2c19612efff8843e",
               "quote": "The company said it has closed a $15 million seed round led by Accel, along with a previously undisclosed $2.5 million pre-seed.",
               "quote_hash": "410bd9aef56bd89ee43e2fa5add2902b0d190a30bea7e3fde6024c0dbe19ddfc"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-9d636898ca5af5c7",
+          "funding_insight_id": "FI-50126be9764a3b14",
+          "event_ids": [
+            "EV-555629df4aa90ae0",
+            "EV-a8ff3d00ea828e87"
+          ],
+          "company_entity_id": "EN-ac32f27ba7a1346f",
+          "company_canonical_entity_id": "",
+          "company_name": "Cognition",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "2026-09",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "2026年9月轮次领投",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-2108053113fff688",
+              "source_url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+              "source_title": "Cognition 估值达 780 亿美元，距达到 480 亿美元仅 3 个月",
+              "source_content_hash": "3f2f540e8d01226a3c15d58f4c4ce57a3d64ed11c188a6765e9485a1e7720f15",
+              "quote": "That previous round was led by new investors Andreessen Horowitz and Accel, alongside Founders Fund, General Catalyst, and Avenir.",
+              "quote_hash": "6c36db3704eb3ff22e78408d0b20b5a9066d607dfef961a2e20252e11e2d79d2"
             }
           ]
         },
@@ -16012,6 +16140,14 @@
           "quote_hash": "410bd9aef56bd89ee43e2fa5add2902b0d190a30bea7e3fde6024c0dbe19ddfc"
         },
         {
+          "source_id": "FISRC-2108053113fff688",
+          "source_url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+          "source_title": "Cognition 估值达 780 亿美元，距达到 480 亿美元仅 3 个月",
+          "source_content_hash": "3f2f540e8d01226a3c15d58f4c4ce57a3d64ed11c188a6765e9485a1e7720f15",
+          "quote": "That previous round was led by new investors Andreessen Horowitz and Accel, alongside Founders Fund, General Catalyst, and Avenir.",
+          "quote_hash": "6c36db3704eb3ff22e78408d0b20b5a9066d607dfef961a2e20252e11e2d79d2"
+        },
+        {
           "source_id": "FISRC-706dcdf4cbb7e612",
           "source_url": "https://techcrunch.com/2026/08/25/accel-backed-keenable-is-indexing-the-web-for-ai-agents",
           "source_title": "Accel 投资的 Keenable 正在为 AI 智能体索引网络",
@@ -16344,7 +16480,7 @@
       "investor_kind_label": "投资方（类型待核验）",
       "classification_confidence": "unverified",
       "collection_status": "evidence_backed",
-      "current_round_count": 30,
+      "current_round_count": 31,
       "historical_or_ambiguous_count": 6,
       "portfolio_company_count": 25,
       "market_regions": [
@@ -16355,7 +16491,7 @@
       "first_disclosed_at": "2025-03-03",
       "latest_disclosed_at": "2026-12-03",
       "role_counts": {
-        "co_lead": 2,
+        "co_lead": 3,
         "historical_or_ambiguous": 6,
         "lead": 11,
         "participant": 17
@@ -16536,6 +16672,47 @@
               "source_content_hash": "4fc3b58ff2bd91b8",
               "quote": "Significant investors in this round include AMP PBC, Baillie Gifford, Blackstone, Brookfield, D.E. Shaw Ventures, DST Global, Fidelity Management & Research Company, General Catalyst, Insight Partners, Jane Street, Lightspeed Venture Partners, MGX, NTTVC, NX1 Capital, Situational Awareness LP, T. Rowe Price Associates, Inc., T. Rowe Price Investment Management, Inc., and Temasek.",
               "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-2b3fd3fb204733ca",
+          "funding_insight_id": "FI-50126be9764a3b14",
+          "event_ids": [
+            "EV-555629df4aa90ae0",
+            "EV-a8ff3d00ea828e87"
+          ],
+          "company_entity_id": "EN-ac32f27ba7a1346f",
+          "company_canonical_entity_id": "",
+          "company_name": "Cognition",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "超30亿美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 3000000000,
+            "min_value": 3000000000,
+            "max_value": null,
+            "unit": "base",
+            "status": "lower_bound",
+            "display_zh": "超过 30 亿美元"
+          },
+          "announced_at": "2026-12-03",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮联合领投",
+          "role_code": "co_lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-a6bb055665e8d9c0",
+              "source_url": "https://www.36kr.com/p/4097479373980929",
+              "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
+              "source_content_hash": "0513f9062784fd97a634b8a5feaccc401d31af264f436262843060b7d1cd5ebd",
+              "quote": "本轮融资由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir共同领投。",
+              "quote_hash": "fc83c2b988804b9a25e2f13098fcddecbe5c34dcb3ecb2a559c7cce42d458d15"
             }
           ]
         },
@@ -17921,6 +18098,14 @@
           "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
         },
         {
+          "source_id": "FISRC-a6bb055665e8d9c0",
+          "source_url": "https://www.36kr.com/p/4097479373980929",
+          "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
+          "source_content_hash": "0513f9062784fd97a634b8a5feaccc401d31af264f436262843060b7d1cd5ebd",
+          "quote": "本轮融资由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir共同领投。",
+          "quote_hash": "fc83c2b988804b9a25e2f13098fcddecbe5c34dcb3ecb2a559c7cce42d458d15"
+        },
+        {
           "source_id": "FISRC-3491226e16a1391a",
           "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398456/0/en/nominal-raises-240m-at-a-3b-valuation-to-build-the-intelligence-platform-for-hardware-engineering.html",
           "source_title": "Nominal Raises $240M at a $3B Valuation to Build the Intelligence Platform for Hardware Engineering",
@@ -18240,12 +18425,12 @@
             "source_id": "FISRC-b5e22ae086a6b353"
           },
           {
-            "description": "融资来源记录：Nominal · C轮 · 2026-11-09 · 本轮参投 · $240 million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-3491226e16a1391a"
+            "description": "融资来源记录：Cognition · 轮次未披露 · 2026-12-03 · 本轮联合领投 · 超30亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-a6bb055665e8d9c0"
           },
           {
-            "description": "融资来源记录：Legora · E轮 · 2026-10-21 · 本轮参投 · €489 million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-c4c53e6f607010be"
+            "description": "融资来源记录：Nominal · C轮 · 2026-11-09 · 本轮参投 · $240 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-3491226e16a1391a"
           }
         ],
         "contacts": [
@@ -18383,20 +18568,20 @@
             "quote_hash": "6b52fb94ec2ef641345000b7f4b2405867f1ba9fb4ff908945e4e21942db8318"
           },
           {
+            "source_id": "FISRC-a6bb055665e8d9c0",
+            "source_url": "https://www.36kr.com/p/4097479373980929",
+            "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
+            "source_content_hash": "0513f9062784fd97a634b8a5feaccc401d31af264f436262843060b7d1cd5ebd",
+            "quote": "本轮融资由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir共同领投。",
+            "quote_hash": "fc83c2b988804b9a25e2f13098fcddecbe5c34dcb3ecb2a559c7cce42d458d15"
+          },
+          {
             "source_id": "FISRC-3491226e16a1391a",
             "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398456/0/en/nominal-raises-240m-at-a-3b-valuation-to-build-the-intelligence-platform-for-hardware-engineering.html",
             "source_title": "Nominal Raises $240M at a $3B Valuation to Build the Intelligence Platform for Hardware Engineering",
             "source_content_hash": "661a69b2d4192044",
             "quote": "Other major investors include Lux Capital, Sequoia, General Catalyst, Founders Fund, Avenir, Salesforce Ventures, M13, Lockheed Martin Ventures, Red Glass Ventures, PSP Growth, and Deployment Capital.",
             "quote_hash": "1842d3b44f66bd838961f42a21921aa1e8703bf5bbe896228e91787e10d8a96a"
-          },
-          {
-            "source_id": "FISRC-c4c53e6f607010be",
-            "source_url": "https://legora.com/blog/series-e",
-            "source_title": "Legora raises $550 million Series E at $8.8 billion valuation to accelerate growth",
-            "source_content_hash": "f3c7efce8da1beb6",
-            "quote": "Every major existing investor, including Accel, Benchmark, Bessemer Venture Partners, General Catalyst, ICONIQ, Insight Venture Partners, Menlo Ventures, Redpoint Ventures, Salesforce Ventures, and Sands Capital, is also participating",
-            "quote_hash": "2f6d772d35f2702816ad0190c53952960cc76aa1765f93cd55d48d250b6d8080"
           }
         ],
         "last_verified_at": "2026-09-25",
@@ -20334,18 +20519,18 @@
       "investor_kind_label": "投资机构",
       "classification_confidence": "evidence_bounded",
       "collection_status": "evidence_backed",
-      "current_round_count": 26,
+      "current_round_count": 27,
       "historical_or_ambiguous_count": 4,
-      "portfolio_company_count": 25,
+      "portfolio_company_count": 26,
       "market_regions": [
         "GLOBAL"
       ],
       "china_market_activity_count": 0,
       "china_market_company_count": 0,
       "first_disclosed_at": "2023-04-27",
-      "latest_disclosed_at": "2026-12-02",
+      "latest_disclosed_at": "2026-12-03",
       "role_counts": {
-        "co_lead": 2,
+        "co_lead": 3,
         "historical_or_ambiguous": 4,
         "lead": 14,
         "participant": 10
@@ -20375,6 +20560,11 @@
           "entity_id": "EN-522656609ff15589",
           "canonical_entity_id": "",
           "name": "Bunkerhill Health"
+        },
+        {
+          "entity_id": "EN-ac32f27ba7a1346f",
+          "canonical_entity_id": "",
+          "name": "Cognition"
         },
         {
           "entity_id": "EN-4728b0c37dc84206",
@@ -20488,6 +20678,47 @@
         }
       ],
       "activities": [
+        {
+          "activity_id": "IA-52a8cebac0c6b74c",
+          "funding_insight_id": "FI-50126be9764a3b14",
+          "event_ids": [
+            "EV-555629df4aa90ae0",
+            "EV-a8ff3d00ea828e87"
+          ],
+          "company_entity_id": "EN-ac32f27ba7a1346f",
+          "company_canonical_entity_id": "",
+          "company_name": "Cognition",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "超30亿美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 3000000000,
+            "min_value": 3000000000,
+            "max_value": null,
+            "unit": "base",
+            "status": "lower_bound",
+            "display_zh": "超过 30 亿美元"
+          },
+          "announced_at": "2026-12-03",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮联合领投",
+          "role_code": "co_lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-a6bb055665e8d9c0",
+              "source_url": "https://www.36kr.com/p/4097479373980929",
+              "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
+              "source_content_hash": "0513f9062784fd97a634b8a5feaccc401d31af264f436262843060b7d1cd5ebd",
+              "quote": "本轮融资由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir共同领投。",
+              "quote_hash": "fc83c2b988804b9a25e2f13098fcddecbe5c34dcb3ecb2a559c7cce42d458d15"
+            }
+          ]
+        },
         {
           "activity_id": "IA-f4c805ebee3fb9c7",
           "funding_insight_id": "FI-2a29e250f5d426a7",
@@ -21683,6 +21914,14 @@
       ],
       "evidence": [
         {
+          "source_id": "FISRC-a6bb055665e8d9c0",
+          "source_url": "https://www.36kr.com/p/4097479373980929",
+          "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
+          "source_content_hash": "0513f9062784fd97a634b8a5feaccc401d31af264f436262843060b7d1cd5ebd",
+          "quote": "本轮融资由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir共同领投。",
+          "quote_hash": "fc83c2b988804b9a25e2f13098fcddecbe5c34dcb3ecb2a559c7cce42d458d15"
+        },
+        {
           "source_id": "FISRC-101567cac501078c",
           "source_url": "https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
           "source_title": "前谷歌首席科学家Jeff Dean的AI初创公司Discovery Loop完成12亿美元种子轮融资",
@@ -21994,16 +22233,16 @@
             "source_id": "vinod_profile"
           },
           {
+            "description": "融资来源记录：Cognition · 轮次未披露 · 2026-12-03 · 本轮联合领投 · 超30亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-a6bb055665e8d9c0"
+          },
+          {
             "description": "融资来源记录：Discovery Loop · 种子轮 · 2026-12-02 · 本轮领投 · $1.2 billion。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-101567cac501078c"
           },
           {
             "description": "融资来源记录：Corma · A轮 · 2026-11-16 · 本轮参投 · $125 million。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-22718666b95dac32"
-          },
-          {
-            "description": "融资来源记录：Arda · 轮次未披露 · 2026-10-21 · 本轮领投 · 2.3亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-78b2fb4f563409a9"
           }
         ],
         "contacts": [
@@ -22069,6 +22308,14 @@
             "quote_hash": "381c5ad48bf7857bc3353c25d0ec1d2afd15ba56982fe80b56fae43affb697f6"
           },
           {
+            "source_id": "FISRC-a6bb055665e8d9c0",
+            "source_url": "https://www.36kr.com/p/4097479373980929",
+            "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
+            "source_content_hash": "0513f9062784fd97a634b8a5feaccc401d31af264f436262843060b7d1cd5ebd",
+            "quote": "本轮融资由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir共同领投。",
+            "quote_hash": "fc83c2b988804b9a25e2f13098fcddecbe5c34dcb3ecb2a559c7cce42d458d15"
+          },
+          {
             "source_id": "FISRC-101567cac501078c",
             "source_url": "https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
             "source_title": "前谷歌首席科学家Jeff Dean的AI初创公司Discovery Loop完成12亿美元种子轮融资",
@@ -22083,14 +22330,6 @@
             "source_content_hash": "73f907a0c9e5cd24",
             "quote": "NEA led the financing, with existing investors Sequoia Capital, Khosla Ventures, and Coatue participating.",
             "quote_hash": "142ae296f2844290e1d4f9d595ca6d9d3405abeff6fa91ba27b6c60ad9b27272"
-          },
-          {
-            "source_id": "FISRC-78b2fb4f563409a9",
-            "source_url": "https://es.tradingview.com/news/panews:dcdaf9329acdf:0/",
-            "source_title": "前OpenAI研究主管Bob McGrew创办的AI制造软件公司Arda完成2.3亿美元融资，估值15亿美元",
-            "source_content_hash": "80d6052be0efbbc20b4e703d264e0a9420c65f5cbac35663185e475d8f9e0b0c",
-            "quote": "本轮由Altimeter Capital、Accel和Khosla Ventures领投",
-            "quote_hash": "0d5e7d69122998b870fac5ec7fde8c424eaccc4cc8fe9b5678925917f3e6df36"
           }
         ],
         "last_verified_at": "2026-09-25",
@@ -31136,7 +31375,7 @@
       "classification_confidence": "unverified",
       "collection_status": "evidence_backed",
       "current_round_count": 14,
-      "historical_or_ambiguous_count": 4,
+      "historical_or_ambiguous_count": 5,
       "portfolio_company_count": 14,
       "market_regions": [
         "GLOBAL"
@@ -31146,7 +31385,7 @@
       "first_disclosed_at": "2026-03-19",
       "latest_disclosed_at": "2026-12-01",
       "role_counts": {
-        "historical_or_ambiguous": 4,
+        "historical_or_ambiguous": 5,
         "lead": 4,
         "participant": 10
       },
@@ -31862,6 +32101,39 @@
           ]
         },
         {
+          "activity_id": "IA-b50e99420efd0f1a",
+          "funding_insight_id": "FI-50126be9764a3b14",
+          "event_ids": [
+            "EV-555629df4aa90ae0",
+            "EV-a8ff3d00ea828e87"
+          ],
+          "company_entity_id": "EN-ac32f27ba7a1346f",
+          "company_canonical_entity_id": "",
+          "company_name": "Cognition",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "历史投资方",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-8b60adcd597a756c",
+              "source_url": "https://cognition.com/about",
+              "source_title": "About | Cognition",
+              "source_content_hash": "612a22eb05475a24",
+              "quote": "We have raised over $3.5B from Founders Fund, Lux Capital, 8VC, Bain Capital Ventures, and other leading investors.",
+              "quote_hash": "486d7f80107da99ee59ad80ad83f3de1a62721b328cfce8922137b63fa83fab4"
+            }
+          ]
+        },
+        {
           "activity_id": "IA-1c3fa824b20c55e4",
           "funding_insight_id": "FI-4065d03db9160118",
           "event_ids": [
@@ -32054,6 +32326,14 @@
           "source_content_hash": "02312e02d8c07d4c",
           "quote": "we led Augment’s $25 million seed round",
           "quote_hash": "d99e4330b6ea001d3306dfa54e57dcd6b6935b4e7910eb4f3e4dc6f7ee074877"
+        },
+        {
+          "source_id": "FISRC-8b60adcd597a756c",
+          "source_url": "https://cognition.com/about",
+          "source_title": "About | Cognition",
+          "source_content_hash": "612a22eb05475a24",
+          "quote": "We have raised over $3.5B from Founders Fund, Lux Capital, 8VC, Bain Capital Ventures, and other leading investors.",
+          "quote_hash": "486d7f80107da99ee59ad80ad83f3de1a62721b328cfce8922137b63fa83fab4"
         },
         {
           "source_id": "FISRC-151268915a1d6942",
@@ -38434,6 +38714,973 @@
           }
         ],
         "identity_status": "verified"
+      }
+    },
+    {
+      "id": "INV-fab7efd306c6f9",
+      "name": "Founders Fund",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 12,
+      "historical_or_ambiguous_count": 4,
+      "portfolio_company_count": 9,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-02-12",
+      "latest_disclosed_at": "2026-12-03",
+      "role_counts": {
+        "co_lead": 6,
+        "historical_or_ambiguous": 4,
+        "participant": 6
+      },
+      "round_codes": [
+        "series_a",
+        "series_b",
+        "series_c",
+        "series_d",
+        "series_e",
+        "series_f",
+        "series_g",
+        "undisclosed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-c70eca6b0f88f44d",
+          "canonical_entity_id": "EN-c70eca6b0f88f44d",
+          "name": "Anthropic"
+        },
+        {
+          "entity_id": "EN-ac32f27ba7a1346f",
+          "canonical_entity_id": "",
+          "name": "Cognition"
+        },
+        {
+          "entity_id": "EN-4b6cef91ffb05303",
+          "canonical_entity_id": "",
+          "name": "Cognition AI"
+        },
+        {
+          "entity_id": "EN-d41ebd9f02722fc8",
+          "canonical_entity_id": "EN-d41ebd9f02722fc8",
+          "name": "Crusoe"
+        },
+        {
+          "entity_id": "EN-8da5eafb322ee86e",
+          "canonical_entity_id": "",
+          "name": "Fractile"
+        },
+        {
+          "entity_id": "EN-d58999507a10460c",
+          "canonical_entity_id": "",
+          "name": "Nominal"
+        },
+        {
+          "entity_id": "EN-7d3194f79e645c42",
+          "canonical_entity_id": "EN-7d3194f79e645c42",
+          "name": "OpenAI"
+        },
+        {
+          "entity_id": "EN-b314f58f5f506fd2",
+          "canonical_entity_id": "",
+          "name": "Poetic"
+        },
+        {
+          "entity_id": "EN-f7d9f5a90479d632",
+          "canonical_entity_id": "",
+          "name": "Ramp"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-adaf65be5ceedb2e",
+          "funding_insight_id": "FI-50126be9764a3b14",
+          "event_ids": [
+            "EV-555629df4aa90ae0",
+            "EV-a8ff3d00ea828e87"
+          ],
+          "company_entity_id": "EN-ac32f27ba7a1346f",
+          "company_canonical_entity_id": "",
+          "company_name": "Cognition",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "超30亿美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 3000000000,
+            "min_value": 3000000000,
+            "max_value": null,
+            "unit": "base",
+            "status": "lower_bound",
+            "display_zh": "超过 30 亿美元"
+          },
+          "announced_at": "2026-12-03",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮联合领投",
+          "role_code": "co_lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-a6bb055665e8d9c0",
+              "source_url": "https://www.36kr.com/p/4097479373980929",
+              "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
+              "source_content_hash": "0513f9062784fd97a634b8a5feaccc401d31af264f436262843060b7d1cd5ebd",
+              "quote": "本轮融资由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir共同领投。",
+              "quote_hash": "fc83c2b988804b9a25e2f13098fcddecbe5c34dcb3ecb2a559c7cce42d458d15"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-9f3f3423e68bc3b9",
+          "funding_insight_id": "FI-70d164861fee0af8",
+          "event_ids": [
+            "EV-c3fdd52a255c0770"
+          ],
+          "company_entity_id": "EN-8da5eafb322ee86e",
+          "company_canonical_entity_id": "",
+          "company_name": "Fractile",
+          "round": "C轮",
+          "round_code": "series_c",
+          "round_original": "C轮",
+          "amount_original": "$720 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 720000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "7.2 亿美元"
+          },
+          "announced_at": "2026-11-11",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮联合领投",
+          "role_code": "co_lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-038f46a4355e8569",
+              "source_url": "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips",
+              "source_title": "英国 Fractile 完成 7.2 亿美元融资，在 AI 芯片竞赛中占据优势",
+              "source_content_hash": "32d649c86ac99f21c27a99164d168c5e9a811c44a16748775b1042a7ee5df4e5",
+              "quote": "its latest round led by Thrive Capital, Founders Fund, Lightspeed Venture Partners, and Redpoint",
+              "quote_hash": "69677c9cff11085d84c536d1d997465dcc1993802f7000b442656da6b4011cf8"
+            },
+            {
+              "source_id": "FISRC-59233bfbeb9628bf",
+              "source_url": "https://dealroom.co/news/171711-fractile-raises-720m-series-c-at-6-5b-to-challenge-nvidia-on-ai-chips/",
+              "source_title": "Fractile raises $720M at a $7B valuation as Britain backs its bid to take on Nvidia in AI inference chips",
+              "source_content_hash": "97c1f5cc5dda1d68",
+              "quote": "Thrive Capital, Founders Fund, Lightspeed and Redpoint co-led the round.",
+              "quote_hash": "ea6bb384a47cf21cbbbf5c4cf629c2d466cddb2aeb73964f923340e31bba8081"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-14a1312d0c14387f",
+          "funding_insight_id": "FI-94eaf09d128c6f03",
+          "event_ids": [
+            "EV-cb688236861394f2"
+          ],
+          "company_entity_id": "EN-d58999507a10460c",
+          "company_canonical_entity_id": "",
+          "company_name": "Nominal",
+          "round": "C轮",
+          "round_code": "series_c",
+          "round_original": "C轮",
+          "amount_original": "$240 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 240000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "2.4 亿美元"
+          },
+          "announced_at": "2026-11-09",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-3491226e16a1391a",
+              "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398456/0/en/nominal-raises-240m-at-a-3b-valuation-to-build-the-intelligence-platform-for-hardware-engineering.html",
+              "source_title": "Nominal Raises $240M at a $3B Valuation to Build the Intelligence Platform for Hardware Engineering",
+              "source_content_hash": "661a69b2d4192044",
+              "quote": "Other major investors include Lux Capital, Sequoia, General Catalyst, Founders Fund, Avenir, Salesforce Ventures, M13, Lockheed Martin Ventures, Red Glass Ventures, PSP Growth, and Deployment Capital.",
+              "quote_hash": "1842d3b44f66bd838961f42a21921aa1e8703bf5bbe896228e91787e10d8a96a"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-497422bbedc49e62",
+          "funding_insight_id": "FI-7183666b813db13e",
+          "event_ids": [
+            "EV-aaf041c83cebba9a"
+          ],
+          "company_entity_id": "EN-7d3194f79e645c42",
+          "company_canonical_entity_id": "EN-7d3194f79e645c42",
+          "company_name": "OpenAI",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "$11 billion",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 11000000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "110 亿美元"
+          },
+          "announced_at": "2026-11-07",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-3952ae60d488ad95",
+              "source_url": "https://the-decoder.com/openai-lands-an-11-billion-funding-round-but-has-to-court-dentists-for-more-capital/",
+              "source_title": "OpenAI 获得 110 亿美元融资，但不得不争取牙医提供更多资金",
+              "source_content_hash": "a751ffa70bcd34506eb341c7bc3b1a0b1208e3e958d1d04a99d4d778c6b0ac57",
+              "quote": "Investors include Coatue Management, T. Rowe Price, SoftBank, Sequoia Capital, Founders Fund, Andreessen Horowitz, and a consortium from the United Arab Emirates.",
+              "quote_hash": "01b47bbf806f698f9bca58a0ccb6958118d16b4bb951a0a2fe9d7b785c1e9b5e"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-e288bd67755a422d",
+          "funding_insight_id": "FI-49e5e02e3f1e2d52",
+          "event_ids": [
+            "EV-cc272c08ca12639d"
+          ],
+          "company_entity_id": "EN-f7d9f5a90479d632",
+          "company_canonical_entity_id": "",
+          "company_name": "Ramp",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "新一轮融资",
+          "amount_original": "$1.85 billion",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 1850000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "18.5 亿美元"
+          },
+          "announced_at": "2026-10-15",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮联合领投",
+          "role_code": "co_lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-f581afce52cf5bef",
+              "source_url": "https://techcrunch.com/2026/10/15/ramp-reaches-60b-valuation-as-it-pushes-deeper-into-ai/",
+              "source_title": "Ramp估值达600亿美元，深入布局AI",
+              "source_content_hash": "61976b793d3a1971357eaeee08901098f4e7dfaa71e53b3e434bfe9d31aeb80e",
+              "quote": "The financing was co-led by Dragoneer Investment Group, Thrive Capital, Founders Fund, Sands Capital, and Avenir Growth.",
+              "quote_hash": "f51f43c20ed94c008d5eb4b1abbcb23d26adeb696bc7b69f874cef8d31d80d73"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-cdee850cb4a3afaa",
+          "funding_insight_id": "FI-72df07926e3369ef",
+          "event_ids": [
+            "EV-26a5749d8604455a",
+            "EV-40d4ce6d936d4d49"
+          ],
+          "company_entity_id": "EN-d41ebd9f02722fc8",
+          "company_canonical_entity_id": "EN-d41ebd9f02722fc8",
+          "company_name": "Crusoe",
+          "round": "F轮",
+          "round_code": "series_f",
+          "round_original": "Series F",
+          "amount_original": "$3.9B",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 3900000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "39 亿美元"
+          },
+          "announced_at": "2026-09-17",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-5fc65e3f4fb1b347",
+              "source_url": "https://kingliber.com/the-ai-infrastructure-boom-crusoe-secures-3-9-billion-series-f-at-a-30-9-billion-valuation-to-power-the-next-generation-of-compute/",
+              "source_title": "The AI Infrastructure Boom: Crusoe Secures $3.9 Billion Series F at a $30.9 Billion Valuation to Power the Next Generation of Compute – King Liber",
+              "source_content_hash": "a5d809d221408d5b",
+              "quote": "They were joined by a roster of elite institutional and corporate investors, including Founders Fund , GIC , Nvidia , the Qatar Investment Authority (QIA) , Radical Ventures , and TPG .",
+              "quote_hash": "f095cfa01d7214cc37d55b841ff30c29ca4c63f1172dcbde315aadbad247b8e2"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-f5bd518fc1873ae6",
+          "funding_insight_id": "FI-d9fc0a409d33d577",
+          "event_ids": [
+            "EV-6d6715223e80e7a6"
+          ],
+          "company_entity_id": "EN-4b6cef91ffb05303",
+          "company_canonical_entity_id": "",
+          "company_name": "Cognition AI",
+          "round": "E轮",
+          "round_code": "series_e",
+          "round_original": "E轮",
+          "amount_original": "$2 Billion",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 2000000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "20 亿美元"
+          },
+          "announced_at": "2026-09-08",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-61aa8db010b34dfa",
+              "source_url": "https://nexnews.org/tech/cognition-ai-raises-2-billion-at-48-billion-valuation-in-andreessen-horowitz-and-accel-backed",
+              "source_title": "Cognition AI 在 Andreessen Horowitz 和 Accel 支持的融资轮中筹集 20 亿美元，估值达 480 亿美元",
+              "source_content_hash": "274ba4a54870c633",
+              "quote": "existing backers Founders Fund, General Catalyst and Avenir also participating",
+              "quote_hash": "7fc61011bd59e8b0029c06294ec01fd0df50815dcca3cb937f5a79169d58ea18"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-4f26e61d3fc289bb",
+          "funding_insight_id": "FI-f55b62cf10cb7c98",
+          "event_ids": [
+            "EV-f5dd6dec49ad83aa"
+          ],
+          "company_entity_id": "EN-c70eca6b0f88f44d",
+          "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
+          "company_name": "Anthropic",
+          "round": "G轮",
+          "round_code": "series_g",
+          "round_original": "G轮",
+          "amount_original": "$30 billion",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 30000000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "300 亿美元"
+          },
+          "announced_at": "2026-08-10",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮联合领投",
+          "role_code": "co_lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-077b1124fc8e9581",
+              "source_url": "https://sg.finance.yahoo.com/news/gic-backed-openai-rival-anthropic-202159553.html",
+              "source_title": "GIC-backed OpenAI rival Anthropic finalises US$30 bil funding at US$380 bil value",
+              "source_content_hash": "7ff9bbd6aca29214",
+              "quote": "DE Shaw & Co, Dragoneer Investment Group, Peter Thiel’s Founders Fund, Iconiq and MGX co-led the round",
+              "quote_hash": "bdfd56c7328c8886cb48b941b4f330aff7ca9c83b05f0664f43e60381537841f"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-db4e8d387767f598",
+          "funding_insight_id": "FI-da21481e9629e578",
+          "event_ids": [
+            "EV-b1138bccf5ccd86c",
+            "EV-a42e51959c627554"
+          ],
+          "company_entity_id": "EN-b314f58f5f506fd2",
+          "company_canonical_entity_id": "",
+          "company_name": "Poetic",
+          "round": "A轮",
+          "round_code": "series_a",
+          "round_original": "A轮",
+          "amount_original": "$50 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 50000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "5000 万美元"
+          },
+          "announced_at": "2026-06-10",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-1da4b36f3c2caa81",
+              "source_url": "https://www.bloomberg.com/news/articles/2026-06-10/openai-backs-ai-startup-fielding-compliance-underwriting-tasks",
+              "source_title": "OpenAI 投资 AI 初创公司 Poetic，布局合规与承保任务",
+              "source_content_hash": "43f94d17c593e7f7",
+              "quote": "with participation from OpenAI and Peter Thiel ’s Founders Fund",
+              "quote_hash": "4642a4cccc4e453f294929216377918a655227c89c89a3d454d915261fb06bc1"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-6d8a09fddd27e40f",
+          "funding_insight_id": "FI-5faa0336090509de",
+          "event_ids": [
+            "EV-5762fe51987bc5ff"
+          ],
+          "company_entity_id": "EN-ac32f27ba7a1346f",
+          "company_canonical_entity_id": "",
+          "company_name": "Cognition",
+          "round": "D轮",
+          "round_code": "series_d",
+          "round_original": "Series D",
+          "amount_original": "超过 10 亿美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 1000000000,
+            "min_value": 1000000000,
+            "max_value": null,
+            "unit": "base",
+            "status": "lower_bound",
+            "display_zh": "超过 10 亿美元"
+          },
+          "announced_at": "2026-05-27",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "既有投资方，本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-c7d89f6e73a6fe5b",
+              "source_url": "https://techcrunch.com/2026/05/27/ai-coding-startup-cognition-raises-1b-at-25b-pre-money-valuation/",
+              "source_title": "AI 编程初创公司 Cognition 以 250 亿美元投前估值融资 10 亿美元",
+              "source_content_hash": "445b41ae8041de388e8eeed8aa095258418bead9b091cd79f777917d08b87656",
+              "quote": "a host of existing investors pouring in, including Elad Gil, Soma Capital, Omri Casspi, Founders Fund, and a long list of others",
+              "quote_hash": "32a689c79ede37eda5c607e1327b2f71b761bb7b8abe6ff5a893009360891e98"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-59bced8ce3f79771",
+          "funding_insight_id": "FI-27c50f0e1e7dd316",
+          "event_ids": [
+            "EV-70a994b9339f92e7"
+          ],
+          "company_entity_id": "EN-8da5eafb322ee86e",
+          "company_canonical_entity_id": "",
+          "company_name": "Fractile",
+          "round": "B轮",
+          "round_code": "series_b",
+          "round_original": "B轮",
+          "amount_original": "2.2亿美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 220000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "2.2 亿美元"
+          },
+          "announced_at": "2026-05-13",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮联合领投",
+          "role_code": "co_lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-62071134d28f47b9",
+              "source_url": "https://www.fractile.ai/news/fractile-raises-220m-to-build-the-next-generation-of-inference-hardware",
+              "source_title": "Fractile 融资2.2亿美元，打造下一代推理硬件",
+              "source_content_hash": "49c881bff41c0376",
+              "quote": "a financing round led by Accel, Factorial Funds, and Founders Fund",
+              "quote_hash": "70d43a0dda6879daeefef7373eac8d92a1c46975d8c8284870ef7e5cc2e3112e"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-66ba899d21f4fd43",
+          "funding_insight_id": "FI-352a7cfb23508f3e",
+          "event_ids": [
+            "EV-31df816db86db282"
+          ],
+          "company_entity_id": "EN-c70eca6b0f88f44d",
+          "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
+          "company_name": "Anthropic",
+          "round": "G轮",
+          "round_code": "series_g",
+          "round_original": "Series G",
+          "amount_original": "$30 billion",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 30000000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "300 亿美元"
+          },
+          "announced_at": "2026-02-12",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮联合领投",
+          "role_code": "co_lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-b58bb99dfec2e318",
+              "source_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+              "source_title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation \\ Anthropic",
+              "source_content_hash": "c231466686007dd5",
+              "quote": "co-led by D. E. Shaw Ventures, Dragoneer, Founders Fund, ICONIQ, and MGX",
+              "quote_hash": "6019b747ab0685aaf7a1a94e528c3bf9e16d73fee9f4b55ee910413ab94d63a7"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-4ffd51061d9fbe72",
+          "funding_insight_id": "FI-27bf6098a0b67129",
+          "event_ids": [
+            "EV-63b0f66cebec60e4"
+          ],
+          "company_entity_id": "EN-c70eca6b0f88f44d",
+          "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
+          "company_name": "Anthropic",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "Series G 联合领投",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-b58bb99dfec2e318",
+              "source_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+              "source_title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation",
+              "source_content_hash": "2cafb4244b43dbcb",
+              "quote": "The round was co-led by D. E. Shaw Ventures, Dragoneer, Founders Fund, ICONIQ, and MGX.",
+              "quote_hash": "cf6fe480d77b318b36bf58e1783e3178fd872598f719abd7c871a5ef1fd87be4"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-c20e45dbba3ba549",
+          "funding_insight_id": "FI-032ffe6e999827b8",
+          "event_ids": [
+            "EV-9486e14e99499e3b"
+          ],
+          "company_entity_id": "EN-05f6ecf01ac4ebec",
+          "company_canonical_entity_id": "",
+          "company_name": "Impulse Space",
+          "round": "C轮",
+          "round_code": "series_c",
+          "round_original": "C轮参投",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "C轮参投",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-f6b16eaba393b2b3",
+              "source_url": "http://impulsespace.com/updates/impulse-space-secures-300-million-dollar-series-c-to-accelerate-the-future-of-in-space-mobility",
+              "source_title": "Impulse Space Secures $300 Million Series C to Accelerate the Future of In-Space Mobility",
+              "source_content_hash": "6f44e8a8123b489d",
+              "quote": "returning investors Valor Equity Partners, Founders Fund, Lux Capital, RTX Ventures, DCVC, Airbus Ventures, Spring Tide, First Principles Group, Balerion Space Ventures, Tamarack Global, and Trousdale Ventures",
+              "quote_hash": "151a5fa62366f0965a0ae020a32b34f84e3906b4c749da0ece2030a8dd8aa2db"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-b1a8076702a5cffc",
+          "funding_insight_id": "FI-94eaf09d128c6f03",
+          "event_ids": [
+            "EV-cb688236861394f2"
+          ],
+          "company_entity_id": "EN-d58999507a10460c",
+          "company_canonical_entity_id": "",
+          "company_name": "Nominal",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "B轮扩展领投（历史轮次）",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-320dc636ecb880b5",
+              "source_url": "https://techcrunch.com/2026/11/09/ai-hardware-startup-nominal-triples-valuation-to-3b-in-8-months",
+              "source_title": "AI硬件初创公司Nominal在8个月内估值翻三倍至$3B",
+              "source_content_hash": "395f515bfc146588ed95dda61bb9b08e352097ec46d713248bcd91ff20c4a3c2",
+              "quote": "This follows the company’s announcement in March of a $155 million Series B extension at a $1 billion valuation, led by Trae Stephens at Founders Fund.",
+              "quote_hash": "913ab7e53449b30ef48ca8077946b748c7757221751096b9d95db12eb2d2d33b"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-d70ccec8a5a78f24",
+          "funding_insight_id": "FI-082c684e1b4a88c2",
+          "event_ids": [
+            "EV-ef7346378fcf9746"
+          ],
+          "company_entity_id": "EN-e78bdebae031095b",
+          "company_canonical_entity_id": "EN-e78bdebae031095b",
+          "company_name": "SpaceX",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "既有投资方",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "既有投资方",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-0349532f469a6b45",
+              "source_url": "https://www.cnbc.com/2026/06/11/spacex-investors-reap-rewards-1-8-trillion-valuation.html",
+              "source_title": "Early SpaceX investors will now reap the rewards",
+              "source_content_hash": "e4b5710f29e81069",
+              "quote": "Also poised to win are venture firms including Founders Fund, Sequoia Capital and Andreessen Horowitz",
+              "quote_hash": "a13d368b080d768be47d6b15c3e178c28c6a312be3a864f12244b99a6e930b69"
+            },
+            {
+              "source_id": "FISRC-0349532f469a6b45",
+              "source_url": "https://www.cnbc.com/2026/06/11/spacex-investors-reap-rewards-1-8-trillion-valuation.html",
+              "source_title": "Early SpaceX investors will now reap the rewards",
+              "source_content_hash": "e4b5710f29e81069",
+              "quote": "Venture firm Founders Fund began backing SpaceX in 2008",
+              "quote_hash": "8a108d0302fbc1903a6aa3ef37bc09cc1c07461952569afa5964dee59e35881d"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-a6bb055665e8d9c0",
+          "source_url": "https://www.36kr.com/p/4097479373980929",
+          "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
+          "source_content_hash": "0513f9062784fd97a634b8a5feaccc401d31af264f436262843060b7d1cd5ebd",
+          "quote": "本轮融资由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir共同领投。",
+          "quote_hash": "fc83c2b988804b9a25e2f13098fcddecbe5c34dcb3ecb2a559c7cce42d458d15"
+        },
+        {
+          "source_id": "FISRC-038f46a4355e8569",
+          "source_url": "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips",
+          "source_title": "英国 Fractile 完成 7.2 亿美元融资，在 AI 芯片竞赛中占据优势",
+          "source_content_hash": "32d649c86ac99f21c27a99164d168c5e9a811c44a16748775b1042a7ee5df4e5",
+          "quote": "its latest round led by Thrive Capital, Founders Fund, Lightspeed Venture Partners, and Redpoint",
+          "quote_hash": "69677c9cff11085d84c536d1d997465dcc1993802f7000b442656da6b4011cf8"
+        },
+        {
+          "source_id": "FISRC-59233bfbeb9628bf",
+          "source_url": "https://dealroom.co/news/171711-fractile-raises-720m-series-c-at-6-5b-to-challenge-nvidia-on-ai-chips/",
+          "source_title": "Fractile raises $720M at a $7B valuation as Britain backs its bid to take on Nvidia in AI inference chips",
+          "source_content_hash": "97c1f5cc5dda1d68",
+          "quote": "Thrive Capital, Founders Fund, Lightspeed and Redpoint co-led the round.",
+          "quote_hash": "ea6bb384a47cf21cbbbf5c4cf629c2d466cddb2aeb73964f923340e31bba8081"
+        },
+        {
+          "source_id": "FISRC-3491226e16a1391a",
+          "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398456/0/en/nominal-raises-240m-at-a-3b-valuation-to-build-the-intelligence-platform-for-hardware-engineering.html",
+          "source_title": "Nominal Raises $240M at a $3B Valuation to Build the Intelligence Platform for Hardware Engineering",
+          "source_content_hash": "661a69b2d4192044",
+          "quote": "Other major investors include Lux Capital, Sequoia, General Catalyst, Founders Fund, Avenir, Salesforce Ventures, M13, Lockheed Martin Ventures, Red Glass Ventures, PSP Growth, and Deployment Capital.",
+          "quote_hash": "1842d3b44f66bd838961f42a21921aa1e8703bf5bbe896228e91787e10d8a96a"
+        },
+        {
+          "source_id": "FISRC-3952ae60d488ad95",
+          "source_url": "https://the-decoder.com/openai-lands-an-11-billion-funding-round-but-has-to-court-dentists-for-more-capital/",
+          "source_title": "OpenAI 获得 110 亿美元融资，但不得不争取牙医提供更多资金",
+          "source_content_hash": "a751ffa70bcd34506eb341c7bc3b1a0b1208e3e958d1d04a99d4d778c6b0ac57",
+          "quote": "Investors include Coatue Management, T. Rowe Price, SoftBank, Sequoia Capital, Founders Fund, Andreessen Horowitz, and a consortium from the United Arab Emirates.",
+          "quote_hash": "01b47bbf806f698f9bca58a0ccb6958118d16b4bb951a0a2fe9d7b785c1e9b5e"
+        },
+        {
+          "source_id": "FISRC-f581afce52cf5bef",
+          "source_url": "https://techcrunch.com/2026/10/15/ramp-reaches-60b-valuation-as-it-pushes-deeper-into-ai/",
+          "source_title": "Ramp估值达600亿美元，深入布局AI",
+          "source_content_hash": "61976b793d3a1971357eaeee08901098f4e7dfaa71e53b3e434bfe9d31aeb80e",
+          "quote": "The financing was co-led by Dragoneer Investment Group, Thrive Capital, Founders Fund, Sands Capital, and Avenir Growth.",
+          "quote_hash": "f51f43c20ed94c008d5eb4b1abbcb23d26adeb696bc7b69f874cef8d31d80d73"
+        },
+        {
+          "source_id": "FISRC-5fc65e3f4fb1b347",
+          "source_url": "https://kingliber.com/the-ai-infrastructure-boom-crusoe-secures-3-9-billion-series-f-at-a-30-9-billion-valuation-to-power-the-next-generation-of-compute/",
+          "source_title": "The AI Infrastructure Boom: Crusoe Secures $3.9 Billion Series F at a $30.9 Billion Valuation to Power the Next Generation of Compute – King Liber",
+          "source_content_hash": "a5d809d221408d5b",
+          "quote": "They were joined by a roster of elite institutional and corporate investors, including Founders Fund , GIC , Nvidia , the Qatar Investment Authority (QIA) , Radical Ventures , and TPG .",
+          "quote_hash": "f095cfa01d7214cc37d55b841ff30c29ca4c63f1172dcbde315aadbad247b8e2"
+        },
+        {
+          "source_id": "FISRC-61aa8db010b34dfa",
+          "source_url": "https://nexnews.org/tech/cognition-ai-raises-2-billion-at-48-billion-valuation-in-andreessen-horowitz-and-accel-backed",
+          "source_title": "Cognition AI 在 Andreessen Horowitz 和 Accel 支持的融资轮中筹集 20 亿美元，估值达 480 亿美元",
+          "source_content_hash": "274ba4a54870c633",
+          "quote": "existing backers Founders Fund, General Catalyst and Avenir also participating",
+          "quote_hash": "7fc61011bd59e8b0029c06294ec01fd0df50815dcca3cb937f5a79169d58ea18"
+        },
+        {
+          "source_id": "FISRC-077b1124fc8e9581",
+          "source_url": "https://sg.finance.yahoo.com/news/gic-backed-openai-rival-anthropic-202159553.html",
+          "source_title": "GIC-backed OpenAI rival Anthropic finalises US$30 bil funding at US$380 bil value",
+          "source_content_hash": "7ff9bbd6aca29214",
+          "quote": "DE Shaw & Co, Dragoneer Investment Group, Peter Thiel’s Founders Fund, Iconiq and MGX co-led the round",
+          "quote_hash": "bdfd56c7328c8886cb48b941b4f330aff7ca9c83b05f0664f43e60381537841f"
+        },
+        {
+          "source_id": "FISRC-1da4b36f3c2caa81",
+          "source_url": "https://www.bloomberg.com/news/articles/2026-06-10/openai-backs-ai-startup-fielding-compliance-underwriting-tasks",
+          "source_title": "OpenAI 投资 AI 初创公司 Poetic，布局合规与承保任务",
+          "source_content_hash": "43f94d17c593e7f7",
+          "quote": "with participation from OpenAI and Peter Thiel ’s Founders Fund",
+          "quote_hash": "4642a4cccc4e453f294929216377918a655227c89c89a3d454d915261fb06bc1"
+        },
+        {
+          "source_id": "FISRC-c7d89f6e73a6fe5b",
+          "source_url": "https://techcrunch.com/2026/05/27/ai-coding-startup-cognition-raises-1b-at-25b-pre-money-valuation/",
+          "source_title": "AI 编程初创公司 Cognition 以 250 亿美元投前估值融资 10 亿美元",
+          "source_content_hash": "445b41ae8041de388e8eeed8aa095258418bead9b091cd79f777917d08b87656",
+          "quote": "a host of existing investors pouring in, including Elad Gil, Soma Capital, Omri Casspi, Founders Fund, and a long list of others",
+          "quote_hash": "32a689c79ede37eda5c607e1327b2f71b761bb7b8abe6ff5a893009360891e98"
+        },
+        {
+          "source_id": "FISRC-62071134d28f47b9",
+          "source_url": "https://www.fractile.ai/news/fractile-raises-220m-to-build-the-next-generation-of-inference-hardware",
+          "source_title": "Fractile 融资2.2亿美元，打造下一代推理硬件",
+          "source_content_hash": "49c881bff41c0376",
+          "quote": "a financing round led by Accel, Factorial Funds, and Founders Fund",
+          "quote_hash": "70d43a0dda6879daeefef7373eac8d92a1c46975d8c8284870ef7e5cc2e3112e"
+        },
+        {
+          "source_id": "FISRC-b58bb99dfec2e318",
+          "source_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+          "source_title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation \\ Anthropic",
+          "source_content_hash": "c231466686007dd5",
+          "quote": "co-led by D. E. Shaw Ventures, Dragoneer, Founders Fund, ICONIQ, and MGX",
+          "quote_hash": "6019b747ab0685aaf7a1a94e528c3bf9e16d73fee9f4b55ee910413ab94d63a7"
+        },
+        {
+          "source_id": "FISRC-b58bb99dfec2e318",
+          "source_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
+          "source_title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation",
+          "source_content_hash": "2cafb4244b43dbcb",
+          "quote": "The round was co-led by D. E. Shaw Ventures, Dragoneer, Founders Fund, ICONIQ, and MGX.",
+          "quote_hash": "cf6fe480d77b318b36bf58e1783e3178fd872598f719abd7c871a5ef1fd87be4"
+        },
+        {
+          "source_id": "FISRC-f6b16eaba393b2b3",
+          "source_url": "http://impulsespace.com/updates/impulse-space-secures-300-million-dollar-series-c-to-accelerate-the-future-of-in-space-mobility",
+          "source_title": "Impulse Space Secures $300 Million Series C to Accelerate the Future of In-Space Mobility",
+          "source_content_hash": "6f44e8a8123b489d",
+          "quote": "returning investors Valor Equity Partners, Founders Fund, Lux Capital, RTX Ventures, DCVC, Airbus Ventures, Spring Tide, First Principles Group, Balerion Space Ventures, Tamarack Global, and Trousdale Ventures",
+          "quote_hash": "151a5fa62366f0965a0ae020a32b34f84e3906b4c749da0ece2030a8dd8aa2db"
+        },
+        {
+          "source_id": "FISRC-320dc636ecb880b5",
+          "source_url": "https://techcrunch.com/2026/11/09/ai-hardware-startup-nominal-triples-valuation-to-3b-in-8-months",
+          "source_title": "AI硬件初创公司Nominal在8个月内估值翻三倍至$3B",
+          "source_content_hash": "395f515bfc146588ed95dda61bb9b08e352097ec46d713248bcd91ff20c4a3c2",
+          "quote": "This follows the company’s announcement in March of a $155 million Series B extension at a $1 billion valuation, led by Trae Stephens at Founders Fund.",
+          "quote_hash": "913ab7e53449b30ef48ca8077946b748c7757221751096b9d95db12eb2d2d33b"
+        },
+        {
+          "source_id": "FISRC-0349532f469a6b45",
+          "source_url": "https://www.cnbc.com/2026/06/11/spacex-investors-reap-rewards-1-8-trillion-valuation.html",
+          "source_title": "Early SpaceX investors will now reap the rewards",
+          "source_content_hash": "e4b5710f29e81069",
+          "quote": "Also poised to win are venture firms including Founders Fund, Sequoia Capital and Andreessen Horowitz",
+          "quote_hash": "a13d368b080d768be47d6b15c3e178c28c6a312be3a864f12244b99a6e930b69"
+        },
+        {
+          "source_id": "FISRC-0349532f469a6b45",
+          "source_url": "https://www.cnbc.com/2026/06/11/spacex-investors-reap-rewards-1-8-trillion-valuation.html",
+          "source_title": "Early SpaceX investors will now reap the rewards",
+          "source_content_hash": "e4b5710f29e81069",
+          "quote": "Venture firm Founders Fund began backing SpaceX in 2008",
+          "quote_hash": "8a108d0302fbc1903a6aa3ef37bc09cc1c07461952569afa5964dee59e35881d"
+        }
+      ],
+      "public_profile": {
+        "summary": "Founders Fund 是一家专注支持雄心勃勃、试图解决重大技术或科学问题的初创公司的风险投资机构。官网团队页列有 Peter Thiel、Trae Stephens、Lauren Gross、Joey Krug 等合伙人及投资团队成员；官网公开材料未在本次核验中给出可靠的成立年份、AUM 或通用项目投递邮箱，因此不补猜。",
+        "facts": [
+          {
+            "field": "investment_thesis",
+            "label": "投资理念",
+            "value": "投资解决困难问题、尤其是科学或工程难题的团队；强调技术进步与变革性愿景。",
+            "source_id": "founders_manifesto"
+          },
+          {
+            "field": "team",
+            "label": "官网团队",
+            "value": [
+              "Peter Thiel",
+              "Trae Stephens",
+              "Lauren Gross",
+              "Scott Nolan",
+              "Delian Asparouhov",
+              "Joey Krug"
+            ],
+            "source_id": "founders_team"
+          }
+        ],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "官网首页将 Anduril 作为其投资相关故事展示。此处不据首页展示推导完整投资组合或基金回报。",
+            "source_id": "founders_home"
+          },
+          {
+            "description": "融资来源记录：Cognition · 轮次未披露 · 2026-12-03 · 本轮联合领投 · 超30亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-a6bb055665e8d9c0"
+          },
+          {
+            "description": "融资来源记录：Fractile · C轮 · 2026-11-11 · 本轮联合领投 · $720 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-038f46a4355e8569"
+          }
+        ],
+        "contacts": [
+          {
+            "kind": "website",
+            "label": "官方网站",
+            "value": "Founders Fund",
+            "url": "https://foundersfund.com/",
+            "source_id": "founders_home"
+          },
+          {
+            "kind": "contact_form",
+            "label": "官网团队",
+            "value": "投资团队名单",
+            "url": "https://foundersfund.com/our_team/",
+            "source_id": "founders_team"
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "founders_home",
+            "source_url": "https://foundersfund.com/",
+            "source_title": "Founders Fund",
+            "source_content_hash": "2b476dbf64582707f9c813c91095137f8addfdea83692dbdd929b056bd8c9ad7",
+            "quote": "New defense for a new terrain: adapt, design, deploy. Anduril",
+            "quote_hash": "a9093c8ee1f3947fa964b2b5cbf0f45904cf7d5e978e81cb48e1cc931e29587d"
+          },
+          {
+            "source_id": "founders_team",
+            "source_url": "https://foundersfund.com/our_team/",
+            "source_title": "Team | Founders Fund",
+            "source_content_hash": "afc26c9f011fde3f73a870a295c69736f5eeac6e6d8a3c501243ef91c9ec2326",
+            "quote": "Peter Thiel — Partner; Trae Stephens — Partner; Lauren Gross — Partner & COO.",
+            "quote_hash": "98eedb7d56ddce1ea04cdd9896ea9f5b62008991c07c6010ccf11a60356dae13"
+          },
+          {
+            "source_id": "founders_manifesto",
+            "source_url": "https://foundersfund.com/the-future/",
+            "source_title": "What happened to the future? | Founders Fund",
+            "source_content_hash": "cb3eef25470121bfeb45bd387d53d7d774d09c6bad3a7614a1854c925ddad62a",
+            "quote": "We invest in smart people solving difficult problems, often difficult scientific or engineering problems.",
+            "quote_hash": "e7928b1d51fe1210b92e5c255535528ac724363f322f6c31135b6bb89547dd05"
+          },
+          {
+            "source_id": "FISRC-a6bb055665e8d9c0",
+            "source_url": "https://www.36kr.com/p/4097479373980929",
+            "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
+            "source_content_hash": "0513f9062784fd97a634b8a5feaccc401d31af264f436262843060b7d1cd5ebd",
+            "quote": "本轮融资由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir共同领投。",
+            "quote_hash": "fc83c2b988804b9a25e2f13098fcddecbe5c34dcb3ecb2a559c7cce42d458d15"
+          },
+          {
+            "source_id": "FISRC-038f46a4355e8569",
+            "source_url": "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips",
+            "source_title": "英国 Fractile 完成 7.2 亿美元融资，在 AI 芯片竞赛中占据优势",
+            "source_content_hash": "32d649c86ac99f21c27a99164d168c5e9a811c44a16748775b1042a7ee5df4e5",
+            "quote": "its latest round led by Thrive Capital, Founders Fund, Lightspeed Venture Partners, and Redpoint",
+            "quote_hash": "69677c9cff11085d84c536d1d997465dcc1993802f7000b442656da6b4011cf8"
+          },
+          {
+            "source_id": "FISRC-59233bfbeb9628bf",
+            "source_url": "https://dealroom.co/news/171711-fractile-raises-720m-series-c-at-6-5b-to-challenge-nvidia-on-ai-chips/",
+            "source_title": "Fractile raises $720M at a $7B valuation as Britain backs its bid to take on Nvidia in AI inference chips",
+            "source_content_hash": "97c1f5cc5dda1d68",
+            "quote": "Thrive Capital, Founders Fund, Lightspeed and Redpoint co-led the round.",
+            "quote_hash": "ea6bb384a47cf21cbbbf5c4cf629c2d466cddb2aeb73964f923340e31bba8081"
+          }
+        ],
+        "last_verified_at": "2026-09-25",
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "researched",
+        "coverage_note": "本档案包含官网、本人公开资料或一手披露核验内容；详细来源和原文摘录见下方。"
       }
     },
     {
@@ -44982,924 +46229,6 @@
       }
     },
     {
-      "id": "INV-fab7efd306c6f9",
-      "name": "Founders Fund",
-      "aliases": [],
-      "canonical_entity_id": null,
-      "investor_kind": "investment_institution",
-      "investor_kind_label": "投资机构",
-      "classification_confidence": "evidence_bounded",
-      "collection_status": "evidence_backed",
-      "current_round_count": 11,
-      "historical_or_ambiguous_count": 4,
-      "portfolio_company_count": 9,
-      "market_regions": [
-        "GLOBAL"
-      ],
-      "china_market_activity_count": 0,
-      "china_market_company_count": 0,
-      "first_disclosed_at": "2026-02-12",
-      "latest_disclosed_at": "2026-11-11",
-      "role_counts": {
-        "co_lead": 5,
-        "historical_or_ambiguous": 4,
-        "participant": 6
-      },
-      "round_codes": [
-        "series_a",
-        "series_b",
-        "series_c",
-        "series_d",
-        "series_e",
-        "series_f",
-        "series_g",
-        "undisclosed"
-      ],
-      "portfolio_companies": [
-        {
-          "entity_id": "EN-c70eca6b0f88f44d",
-          "canonical_entity_id": "EN-c70eca6b0f88f44d",
-          "name": "Anthropic"
-        },
-        {
-          "entity_id": "EN-ac32f27ba7a1346f",
-          "canonical_entity_id": "",
-          "name": "Cognition"
-        },
-        {
-          "entity_id": "EN-4b6cef91ffb05303",
-          "canonical_entity_id": "",
-          "name": "Cognition AI"
-        },
-        {
-          "entity_id": "EN-d41ebd9f02722fc8",
-          "canonical_entity_id": "EN-d41ebd9f02722fc8",
-          "name": "Crusoe"
-        },
-        {
-          "entity_id": "EN-8da5eafb322ee86e",
-          "canonical_entity_id": "",
-          "name": "Fractile"
-        },
-        {
-          "entity_id": "EN-d58999507a10460c",
-          "canonical_entity_id": "",
-          "name": "Nominal"
-        },
-        {
-          "entity_id": "EN-7d3194f79e645c42",
-          "canonical_entity_id": "EN-7d3194f79e645c42",
-          "name": "OpenAI"
-        },
-        {
-          "entity_id": "EN-b314f58f5f506fd2",
-          "canonical_entity_id": "",
-          "name": "Poetic"
-        },
-        {
-          "entity_id": "EN-f7d9f5a90479d632",
-          "canonical_entity_id": "",
-          "name": "Ramp"
-        }
-      ],
-      "activities": [
-        {
-          "activity_id": "IA-9f3f3423e68bc3b9",
-          "funding_insight_id": "FI-70d164861fee0af8",
-          "event_ids": [
-            "EV-c3fdd52a255c0770"
-          ],
-          "company_entity_id": "EN-8da5eafb322ee86e",
-          "company_canonical_entity_id": "",
-          "company_name": "Fractile",
-          "round": "C轮",
-          "round_code": "series_c",
-          "round_original": "C轮",
-          "amount_original": "$720 million",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 720000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "7.2 亿美元"
-          },
-          "announced_at": "2026-11-11",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮联合领投",
-          "role_code": "co_lead",
-          "evidence": [
-            {
-              "source_id": "FISRC-038f46a4355e8569",
-              "source_url": "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips",
-              "source_title": "英国 Fractile 完成 7.2 亿美元融资，在 AI 芯片竞赛中占据优势",
-              "source_content_hash": "32d649c86ac99f21c27a99164d168c5e9a811c44a16748775b1042a7ee5df4e5",
-              "quote": "its latest round led by Thrive Capital, Founders Fund, Lightspeed Venture Partners, and Redpoint",
-              "quote_hash": "69677c9cff11085d84c536d1d997465dcc1993802f7000b442656da6b4011cf8"
-            },
-            {
-              "source_id": "FISRC-59233bfbeb9628bf",
-              "source_url": "https://dealroom.co/news/171711-fractile-raises-720m-series-c-at-6-5b-to-challenge-nvidia-on-ai-chips/",
-              "source_title": "Fractile raises $720M at a $7B valuation as Britain backs its bid to take on Nvidia in AI inference chips",
-              "source_content_hash": "97c1f5cc5dda1d68",
-              "quote": "Thrive Capital, Founders Fund, Lightspeed and Redpoint co-led the round.",
-              "quote_hash": "ea6bb384a47cf21cbbbf5c4cf629c2d466cddb2aeb73964f923340e31bba8081"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-14a1312d0c14387f",
-          "funding_insight_id": "FI-94eaf09d128c6f03",
-          "event_ids": [
-            "EV-cb688236861394f2"
-          ],
-          "company_entity_id": "EN-d58999507a10460c",
-          "company_canonical_entity_id": "",
-          "company_name": "Nominal",
-          "round": "C轮",
-          "round_code": "series_c",
-          "round_original": "C轮",
-          "amount_original": "$240 million",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 240000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "2.4 亿美元"
-          },
-          "announced_at": "2026-11-09",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant",
-          "evidence": [
-            {
-              "source_id": "FISRC-3491226e16a1391a",
-              "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398456/0/en/nominal-raises-240m-at-a-3b-valuation-to-build-the-intelligence-platform-for-hardware-engineering.html",
-              "source_title": "Nominal Raises $240M at a $3B Valuation to Build the Intelligence Platform for Hardware Engineering",
-              "source_content_hash": "661a69b2d4192044",
-              "quote": "Other major investors include Lux Capital, Sequoia, General Catalyst, Founders Fund, Avenir, Salesforce Ventures, M13, Lockheed Martin Ventures, Red Glass Ventures, PSP Growth, and Deployment Capital.",
-              "quote_hash": "1842d3b44f66bd838961f42a21921aa1e8703bf5bbe896228e91787e10d8a96a"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-497422bbedc49e62",
-          "funding_insight_id": "FI-7183666b813db13e",
-          "event_ids": [
-            "EV-aaf041c83cebba9a"
-          ],
-          "company_entity_id": "EN-7d3194f79e645c42",
-          "company_canonical_entity_id": "EN-7d3194f79e645c42",
-          "company_name": "OpenAI",
-          "round": "轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "轮次未披露",
-          "amount_original": "$11 billion",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 11000000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "110 亿美元"
-          },
-          "announced_at": "2026-11-07",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "partially_disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant",
-          "evidence": [
-            {
-              "source_id": "FISRC-3952ae60d488ad95",
-              "source_url": "https://the-decoder.com/openai-lands-an-11-billion-funding-round-but-has-to-court-dentists-for-more-capital/",
-              "source_title": "OpenAI 获得 110 亿美元融资，但不得不争取牙医提供更多资金",
-              "source_content_hash": "a751ffa70bcd34506eb341c7bc3b1a0b1208e3e958d1d04a99d4d778c6b0ac57",
-              "quote": "Investors include Coatue Management, T. Rowe Price, SoftBank, Sequoia Capital, Founders Fund, Andreessen Horowitz, and a consortium from the United Arab Emirates.",
-              "quote_hash": "01b47bbf806f698f9bca58a0ccb6958118d16b4bb951a0a2fe9d7b785c1e9b5e"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-e288bd67755a422d",
-          "funding_insight_id": "FI-49e5e02e3f1e2d52",
-          "event_ids": [
-            "EV-cc272c08ca12639d"
-          ],
-          "company_entity_id": "EN-f7d9f5a90479d632",
-          "company_canonical_entity_id": "",
-          "company_name": "Ramp",
-          "round": "轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "新一轮融资",
-          "amount_original": "$1.85 billion",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 1850000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "18.5 亿美元"
-          },
-          "announced_at": "2026-10-15",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "partially_disclosed",
-          "scope": "current_round",
-          "role": "本轮联合领投",
-          "role_code": "co_lead",
-          "evidence": [
-            {
-              "source_id": "FISRC-f581afce52cf5bef",
-              "source_url": "https://techcrunch.com/2026/10/15/ramp-reaches-60b-valuation-as-it-pushes-deeper-into-ai/",
-              "source_title": "Ramp估值达600亿美元，深入布局AI",
-              "source_content_hash": "61976b793d3a1971357eaeee08901098f4e7dfaa71e53b3e434bfe9d31aeb80e",
-              "quote": "The financing was co-led by Dragoneer Investment Group, Thrive Capital, Founders Fund, Sands Capital, and Avenir Growth.",
-              "quote_hash": "f51f43c20ed94c008d5eb4b1abbcb23d26adeb696bc7b69f874cef8d31d80d73"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-cdee850cb4a3afaa",
-          "funding_insight_id": "FI-72df07926e3369ef",
-          "event_ids": [
-            "EV-26a5749d8604455a",
-            "EV-40d4ce6d936d4d49"
-          ],
-          "company_entity_id": "EN-d41ebd9f02722fc8",
-          "company_canonical_entity_id": "EN-d41ebd9f02722fc8",
-          "company_name": "Crusoe",
-          "round": "F轮",
-          "round_code": "series_f",
-          "round_original": "Series F",
-          "amount_original": "$3.9B",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 3900000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "39 亿美元"
-          },
-          "announced_at": "2026-09-17",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant",
-          "evidence": [
-            {
-              "source_id": "FISRC-5fc65e3f4fb1b347",
-              "source_url": "https://kingliber.com/the-ai-infrastructure-boom-crusoe-secures-3-9-billion-series-f-at-a-30-9-billion-valuation-to-power-the-next-generation-of-compute/",
-              "source_title": "The AI Infrastructure Boom: Crusoe Secures $3.9 Billion Series F at a $30.9 Billion Valuation to Power the Next Generation of Compute – King Liber",
-              "source_content_hash": "a5d809d221408d5b",
-              "quote": "They were joined by a roster of elite institutional and corporate investors, including Founders Fund , GIC , Nvidia , the Qatar Investment Authority (QIA) , Radical Ventures , and TPG .",
-              "quote_hash": "f095cfa01d7214cc37d55b841ff30c29ca4c63f1172dcbde315aadbad247b8e2"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-f5bd518fc1873ae6",
-          "funding_insight_id": "FI-d9fc0a409d33d577",
-          "event_ids": [
-            "EV-6d6715223e80e7a6"
-          ],
-          "company_entity_id": "EN-4b6cef91ffb05303",
-          "company_canonical_entity_id": "",
-          "company_name": "Cognition AI",
-          "round": "E轮",
-          "round_code": "series_e",
-          "round_original": "E轮",
-          "amount_original": "$2 Billion",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 2000000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "20 亿美元"
-          },
-          "announced_at": "2026-09-08",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant",
-          "evidence": [
-            {
-              "source_id": "FISRC-61aa8db010b34dfa",
-              "source_url": "https://nexnews.org/tech/cognition-ai-raises-2-billion-at-48-billion-valuation-in-andreessen-horowitz-and-accel-backed",
-              "source_title": "Cognition AI 在 Andreessen Horowitz 和 Accel 支持的融资轮中筹集 20 亿美元，估值达 480 亿美元",
-              "source_content_hash": "274ba4a54870c633",
-              "quote": "existing backers Founders Fund, General Catalyst and Avenir also participating",
-              "quote_hash": "7fc61011bd59e8b0029c06294ec01fd0df50815dcca3cb937f5a79169d58ea18"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-4f26e61d3fc289bb",
-          "funding_insight_id": "FI-f55b62cf10cb7c98",
-          "event_ids": [
-            "EV-f5dd6dec49ad83aa"
-          ],
-          "company_entity_id": "EN-c70eca6b0f88f44d",
-          "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
-          "company_name": "Anthropic",
-          "round": "G轮",
-          "round_code": "series_g",
-          "round_original": "G轮",
-          "amount_original": "$30 billion",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 30000000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "300 亿美元"
-          },
-          "announced_at": "2026-08-10",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮联合领投",
-          "role_code": "co_lead",
-          "evidence": [
-            {
-              "source_id": "FISRC-077b1124fc8e9581",
-              "source_url": "https://sg.finance.yahoo.com/news/gic-backed-openai-rival-anthropic-202159553.html",
-              "source_title": "GIC-backed OpenAI rival Anthropic finalises US$30 bil funding at US$380 bil value",
-              "source_content_hash": "7ff9bbd6aca29214",
-              "quote": "DE Shaw & Co, Dragoneer Investment Group, Peter Thiel’s Founders Fund, Iconiq and MGX co-led the round",
-              "quote_hash": "bdfd56c7328c8886cb48b941b4f330aff7ca9c83b05f0664f43e60381537841f"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-db4e8d387767f598",
-          "funding_insight_id": "FI-da21481e9629e578",
-          "event_ids": [
-            "EV-b1138bccf5ccd86c",
-            "EV-a42e51959c627554"
-          ],
-          "company_entity_id": "EN-b314f58f5f506fd2",
-          "company_canonical_entity_id": "",
-          "company_name": "Poetic",
-          "round": "A轮",
-          "round_code": "series_a",
-          "round_original": "A轮",
-          "amount_original": "$50 million",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 50000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "5000 万美元"
-          },
-          "announced_at": "2026-06-10",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant",
-          "evidence": [
-            {
-              "source_id": "FISRC-1da4b36f3c2caa81",
-              "source_url": "https://www.bloomberg.com/news/articles/2026-06-10/openai-backs-ai-startup-fielding-compliance-underwriting-tasks",
-              "source_title": "OpenAI 投资 AI 初创公司 Poetic，布局合规与承保任务",
-              "source_content_hash": "43f94d17c593e7f7",
-              "quote": "with participation from OpenAI and Peter Thiel ’s Founders Fund",
-              "quote_hash": "4642a4cccc4e453f294929216377918a655227c89c89a3d454d915261fb06bc1"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-6d8a09fddd27e40f",
-          "funding_insight_id": "FI-5faa0336090509de",
-          "event_ids": [
-            "EV-5762fe51987bc5ff"
-          ],
-          "company_entity_id": "EN-ac32f27ba7a1346f",
-          "company_canonical_entity_id": "",
-          "company_name": "Cognition",
-          "round": "D轮",
-          "round_code": "series_d",
-          "round_original": "Series D",
-          "amount_original": "超过 10 亿美元",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 1000000000,
-            "min_value": 1000000000,
-            "max_value": null,
-            "unit": "base",
-            "status": "lower_bound",
-            "display_zh": "超过 10 亿美元"
-          },
-          "announced_at": "2026-05-27",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "既有投资方，本轮参投",
-          "role_code": "participant",
-          "evidence": [
-            {
-              "source_id": "FISRC-c7d89f6e73a6fe5b",
-              "source_url": "https://techcrunch.com/2026/05/27/ai-coding-startup-cognition-raises-1b-at-25b-pre-money-valuation/",
-              "source_title": "AI 编程初创公司 Cognition 以 250 亿美元投前估值融资 10 亿美元",
-              "source_content_hash": "445b41ae8041de388e8eeed8aa095258418bead9b091cd79f777917d08b87656",
-              "quote": "a host of existing investors pouring in, including Elad Gil, Soma Capital, Omri Casspi, Founders Fund, and a long list of others",
-              "quote_hash": "32a689c79ede37eda5c607e1327b2f71b761bb7b8abe6ff5a893009360891e98"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-59bced8ce3f79771",
-          "funding_insight_id": "FI-27c50f0e1e7dd316",
-          "event_ids": [
-            "EV-70a994b9339f92e7"
-          ],
-          "company_entity_id": "EN-8da5eafb322ee86e",
-          "company_canonical_entity_id": "",
-          "company_name": "Fractile",
-          "round": "B轮",
-          "round_code": "series_b",
-          "round_original": "B轮",
-          "amount_original": "2.2亿美元",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 220000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "2.2 亿美元"
-          },
-          "announced_at": "2026-05-13",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮联合领投",
-          "role_code": "co_lead",
-          "evidence": [
-            {
-              "source_id": "FISRC-62071134d28f47b9",
-              "source_url": "https://www.fractile.ai/news/fractile-raises-220m-to-build-the-next-generation-of-inference-hardware",
-              "source_title": "Fractile 融资2.2亿美元，打造下一代推理硬件",
-              "source_content_hash": "49c881bff41c0376",
-              "quote": "a financing round led by Accel, Factorial Funds, and Founders Fund",
-              "quote_hash": "70d43a0dda6879daeefef7373eac8d92a1c46975d8c8284870ef7e5cc2e3112e"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-66ba899d21f4fd43",
-          "funding_insight_id": "FI-352a7cfb23508f3e",
-          "event_ids": [
-            "EV-31df816db86db282"
-          ],
-          "company_entity_id": "EN-c70eca6b0f88f44d",
-          "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
-          "company_name": "Anthropic",
-          "round": "G轮",
-          "round_code": "series_g",
-          "round_original": "Series G",
-          "amount_original": "$30 billion",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 30000000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "300 亿美元"
-          },
-          "announced_at": "2026-02-12",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮联合领投",
-          "role_code": "co_lead",
-          "evidence": [
-            {
-              "source_id": "FISRC-b58bb99dfec2e318",
-              "source_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
-              "source_title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation \\ Anthropic",
-              "source_content_hash": "c231466686007dd5",
-              "quote": "co-led by D. E. Shaw Ventures, Dragoneer, Founders Fund, ICONIQ, and MGX",
-              "quote_hash": "6019b747ab0685aaf7a1a94e528c3bf9e16d73fee9f4b55ee910413ab94d63a7"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-4ffd51061d9fbe72",
-          "funding_insight_id": "FI-27bf6098a0b67129",
-          "event_ids": [
-            "EV-63b0f66cebec60e4"
-          ],
-          "company_entity_id": "EN-c70eca6b0f88f44d",
-          "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
-          "company_name": "Anthropic",
-          "round": "历史轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "",
-          "amount_original": "",
-          "amount_normalized": null,
-          "announced_at": "",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "unknown",
-          "scope": "historical_or_ambiguous",
-          "role": "Series G 联合领投",
-          "role_code": "historical_or_ambiguous",
-          "evidence": [
-            {
-              "source_id": "FISRC-b58bb99dfec2e318",
-              "source_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
-              "source_title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation",
-              "source_content_hash": "2cafb4244b43dbcb",
-              "quote": "The round was co-led by D. E. Shaw Ventures, Dragoneer, Founders Fund, ICONIQ, and MGX.",
-              "quote_hash": "cf6fe480d77b318b36bf58e1783e3178fd872598f719abd7c871a5ef1fd87be4"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-c20e45dbba3ba549",
-          "funding_insight_id": "FI-032ffe6e999827b8",
-          "event_ids": [
-            "EV-9486e14e99499e3b"
-          ],
-          "company_entity_id": "EN-05f6ecf01ac4ebec",
-          "company_canonical_entity_id": "",
-          "company_name": "Impulse Space",
-          "round": "C轮",
-          "round_code": "series_c",
-          "round_original": "C轮参投",
-          "amount_original": "",
-          "amount_normalized": null,
-          "announced_at": "",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "unknown",
-          "scope": "historical_or_ambiguous",
-          "role": "C轮参投",
-          "role_code": "historical_or_ambiguous",
-          "evidence": [
-            {
-              "source_id": "FISRC-f6b16eaba393b2b3",
-              "source_url": "http://impulsespace.com/updates/impulse-space-secures-300-million-dollar-series-c-to-accelerate-the-future-of-in-space-mobility",
-              "source_title": "Impulse Space Secures $300 Million Series C to Accelerate the Future of In-Space Mobility",
-              "source_content_hash": "6f44e8a8123b489d",
-              "quote": "returning investors Valor Equity Partners, Founders Fund, Lux Capital, RTX Ventures, DCVC, Airbus Ventures, Spring Tide, First Principles Group, Balerion Space Ventures, Tamarack Global, and Trousdale Ventures",
-              "quote_hash": "151a5fa62366f0965a0ae020a32b34f84e3906b4c749da0ece2030a8dd8aa2db"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-b1a8076702a5cffc",
-          "funding_insight_id": "FI-94eaf09d128c6f03",
-          "event_ids": [
-            "EV-cb688236861394f2"
-          ],
-          "company_entity_id": "EN-d58999507a10460c",
-          "company_canonical_entity_id": "",
-          "company_name": "Nominal",
-          "round": "历史轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "",
-          "amount_original": "",
-          "amount_normalized": null,
-          "announced_at": "",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "unknown",
-          "scope": "historical_or_ambiguous",
-          "role": "B轮扩展领投（历史轮次）",
-          "role_code": "historical_or_ambiguous",
-          "evidence": [
-            {
-              "source_id": "FISRC-320dc636ecb880b5",
-              "source_url": "https://techcrunch.com/2026/11/09/ai-hardware-startup-nominal-triples-valuation-to-3b-in-8-months",
-              "source_title": "AI硬件初创公司Nominal在8个月内估值翻三倍至$3B",
-              "source_content_hash": "395f515bfc146588ed95dda61bb9b08e352097ec46d713248bcd91ff20c4a3c2",
-              "quote": "This follows the company’s announcement in March of a $155 million Series B extension at a $1 billion valuation, led by Trae Stephens at Founders Fund.",
-              "quote_hash": "913ab7e53449b30ef48ca8077946b748c7757221751096b9d95db12eb2d2d33b"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-d70ccec8a5a78f24",
-          "funding_insight_id": "FI-082c684e1b4a88c2",
-          "event_ids": [
-            "EV-ef7346378fcf9746"
-          ],
-          "company_entity_id": "EN-e78bdebae031095b",
-          "company_canonical_entity_id": "EN-e78bdebae031095b",
-          "company_name": "SpaceX",
-          "round": "轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "既有投资方",
-          "amount_original": "",
-          "amount_normalized": null,
-          "announced_at": "",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "unknown",
-          "scope": "historical_or_ambiguous",
-          "role": "既有投资方",
-          "role_code": "historical_or_ambiguous",
-          "evidence": [
-            {
-              "source_id": "FISRC-0349532f469a6b45",
-              "source_url": "https://www.cnbc.com/2026/06/11/spacex-investors-reap-rewards-1-8-trillion-valuation.html",
-              "source_title": "Early SpaceX investors will now reap the rewards",
-              "source_content_hash": "e4b5710f29e81069",
-              "quote": "Also poised to win are venture firms including Founders Fund, Sequoia Capital and Andreessen Horowitz",
-              "quote_hash": "a13d368b080d768be47d6b15c3e178c28c6a312be3a864f12244b99a6e930b69"
-            },
-            {
-              "source_id": "FISRC-0349532f469a6b45",
-              "source_url": "https://www.cnbc.com/2026/06/11/spacex-investors-reap-rewards-1-8-trillion-valuation.html",
-              "source_title": "Early SpaceX investors will now reap the rewards",
-              "source_content_hash": "e4b5710f29e81069",
-              "quote": "Venture firm Founders Fund began backing SpaceX in 2008",
-              "quote_hash": "8a108d0302fbc1903a6aa3ef37bc09cc1c07461952569afa5964dee59e35881d"
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "source_id": "FISRC-038f46a4355e8569",
-          "source_url": "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips",
-          "source_title": "英国 Fractile 完成 7.2 亿美元融资，在 AI 芯片竞赛中占据优势",
-          "source_content_hash": "32d649c86ac99f21c27a99164d168c5e9a811c44a16748775b1042a7ee5df4e5",
-          "quote": "its latest round led by Thrive Capital, Founders Fund, Lightspeed Venture Partners, and Redpoint",
-          "quote_hash": "69677c9cff11085d84c536d1d997465dcc1993802f7000b442656da6b4011cf8"
-        },
-        {
-          "source_id": "FISRC-59233bfbeb9628bf",
-          "source_url": "https://dealroom.co/news/171711-fractile-raises-720m-series-c-at-6-5b-to-challenge-nvidia-on-ai-chips/",
-          "source_title": "Fractile raises $720M at a $7B valuation as Britain backs its bid to take on Nvidia in AI inference chips",
-          "source_content_hash": "97c1f5cc5dda1d68",
-          "quote": "Thrive Capital, Founders Fund, Lightspeed and Redpoint co-led the round.",
-          "quote_hash": "ea6bb384a47cf21cbbbf5c4cf629c2d466cddb2aeb73964f923340e31bba8081"
-        },
-        {
-          "source_id": "FISRC-3491226e16a1391a",
-          "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398456/0/en/nominal-raises-240m-at-a-3b-valuation-to-build-the-intelligence-platform-for-hardware-engineering.html",
-          "source_title": "Nominal Raises $240M at a $3B Valuation to Build the Intelligence Platform for Hardware Engineering",
-          "source_content_hash": "661a69b2d4192044",
-          "quote": "Other major investors include Lux Capital, Sequoia, General Catalyst, Founders Fund, Avenir, Salesforce Ventures, M13, Lockheed Martin Ventures, Red Glass Ventures, PSP Growth, and Deployment Capital.",
-          "quote_hash": "1842d3b44f66bd838961f42a21921aa1e8703bf5bbe896228e91787e10d8a96a"
-        },
-        {
-          "source_id": "FISRC-3952ae60d488ad95",
-          "source_url": "https://the-decoder.com/openai-lands-an-11-billion-funding-round-but-has-to-court-dentists-for-more-capital/",
-          "source_title": "OpenAI 获得 110 亿美元融资，但不得不争取牙医提供更多资金",
-          "source_content_hash": "a751ffa70bcd34506eb341c7bc3b1a0b1208e3e958d1d04a99d4d778c6b0ac57",
-          "quote": "Investors include Coatue Management, T. Rowe Price, SoftBank, Sequoia Capital, Founders Fund, Andreessen Horowitz, and a consortium from the United Arab Emirates.",
-          "quote_hash": "01b47bbf806f698f9bca58a0ccb6958118d16b4bb951a0a2fe9d7b785c1e9b5e"
-        },
-        {
-          "source_id": "FISRC-f581afce52cf5bef",
-          "source_url": "https://techcrunch.com/2026/10/15/ramp-reaches-60b-valuation-as-it-pushes-deeper-into-ai/",
-          "source_title": "Ramp估值达600亿美元，深入布局AI",
-          "source_content_hash": "61976b793d3a1971357eaeee08901098f4e7dfaa71e53b3e434bfe9d31aeb80e",
-          "quote": "The financing was co-led by Dragoneer Investment Group, Thrive Capital, Founders Fund, Sands Capital, and Avenir Growth.",
-          "quote_hash": "f51f43c20ed94c008d5eb4b1abbcb23d26adeb696bc7b69f874cef8d31d80d73"
-        },
-        {
-          "source_id": "FISRC-5fc65e3f4fb1b347",
-          "source_url": "https://kingliber.com/the-ai-infrastructure-boom-crusoe-secures-3-9-billion-series-f-at-a-30-9-billion-valuation-to-power-the-next-generation-of-compute/",
-          "source_title": "The AI Infrastructure Boom: Crusoe Secures $3.9 Billion Series F at a $30.9 Billion Valuation to Power the Next Generation of Compute – King Liber",
-          "source_content_hash": "a5d809d221408d5b",
-          "quote": "They were joined by a roster of elite institutional and corporate investors, including Founders Fund , GIC , Nvidia , the Qatar Investment Authority (QIA) , Radical Ventures , and TPG .",
-          "quote_hash": "f095cfa01d7214cc37d55b841ff30c29ca4c63f1172dcbde315aadbad247b8e2"
-        },
-        {
-          "source_id": "FISRC-61aa8db010b34dfa",
-          "source_url": "https://nexnews.org/tech/cognition-ai-raises-2-billion-at-48-billion-valuation-in-andreessen-horowitz-and-accel-backed",
-          "source_title": "Cognition AI 在 Andreessen Horowitz 和 Accel 支持的融资轮中筹集 20 亿美元，估值达 480 亿美元",
-          "source_content_hash": "274ba4a54870c633",
-          "quote": "existing backers Founders Fund, General Catalyst and Avenir also participating",
-          "quote_hash": "7fc61011bd59e8b0029c06294ec01fd0df50815dcca3cb937f5a79169d58ea18"
-        },
-        {
-          "source_id": "FISRC-077b1124fc8e9581",
-          "source_url": "https://sg.finance.yahoo.com/news/gic-backed-openai-rival-anthropic-202159553.html",
-          "source_title": "GIC-backed OpenAI rival Anthropic finalises US$30 bil funding at US$380 bil value",
-          "source_content_hash": "7ff9bbd6aca29214",
-          "quote": "DE Shaw & Co, Dragoneer Investment Group, Peter Thiel’s Founders Fund, Iconiq and MGX co-led the round",
-          "quote_hash": "bdfd56c7328c8886cb48b941b4f330aff7ca9c83b05f0664f43e60381537841f"
-        },
-        {
-          "source_id": "FISRC-1da4b36f3c2caa81",
-          "source_url": "https://www.bloomberg.com/news/articles/2026-06-10/openai-backs-ai-startup-fielding-compliance-underwriting-tasks",
-          "source_title": "OpenAI 投资 AI 初创公司 Poetic，布局合规与承保任务",
-          "source_content_hash": "43f94d17c593e7f7",
-          "quote": "with participation from OpenAI and Peter Thiel ’s Founders Fund",
-          "quote_hash": "4642a4cccc4e453f294929216377918a655227c89c89a3d454d915261fb06bc1"
-        },
-        {
-          "source_id": "FISRC-c7d89f6e73a6fe5b",
-          "source_url": "https://techcrunch.com/2026/05/27/ai-coding-startup-cognition-raises-1b-at-25b-pre-money-valuation/",
-          "source_title": "AI 编程初创公司 Cognition 以 250 亿美元投前估值融资 10 亿美元",
-          "source_content_hash": "445b41ae8041de388e8eeed8aa095258418bead9b091cd79f777917d08b87656",
-          "quote": "a host of existing investors pouring in, including Elad Gil, Soma Capital, Omri Casspi, Founders Fund, and a long list of others",
-          "quote_hash": "32a689c79ede37eda5c607e1327b2f71b761bb7b8abe6ff5a893009360891e98"
-        },
-        {
-          "source_id": "FISRC-62071134d28f47b9",
-          "source_url": "https://www.fractile.ai/news/fractile-raises-220m-to-build-the-next-generation-of-inference-hardware",
-          "source_title": "Fractile 融资2.2亿美元，打造下一代推理硬件",
-          "source_content_hash": "49c881bff41c0376",
-          "quote": "a financing round led by Accel, Factorial Funds, and Founders Fund",
-          "quote_hash": "70d43a0dda6879daeefef7373eac8d92a1c46975d8c8284870ef7e5cc2e3112e"
-        },
-        {
-          "source_id": "FISRC-b58bb99dfec2e318",
-          "source_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
-          "source_title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation \\ Anthropic",
-          "source_content_hash": "c231466686007dd5",
-          "quote": "co-led by D. E. Shaw Ventures, Dragoneer, Founders Fund, ICONIQ, and MGX",
-          "quote_hash": "6019b747ab0685aaf7a1a94e528c3bf9e16d73fee9f4b55ee910413ab94d63a7"
-        },
-        {
-          "source_id": "FISRC-b58bb99dfec2e318",
-          "source_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
-          "source_title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation",
-          "source_content_hash": "2cafb4244b43dbcb",
-          "quote": "The round was co-led by D. E. Shaw Ventures, Dragoneer, Founders Fund, ICONIQ, and MGX.",
-          "quote_hash": "cf6fe480d77b318b36bf58e1783e3178fd872598f719abd7c871a5ef1fd87be4"
-        },
-        {
-          "source_id": "FISRC-f6b16eaba393b2b3",
-          "source_url": "http://impulsespace.com/updates/impulse-space-secures-300-million-dollar-series-c-to-accelerate-the-future-of-in-space-mobility",
-          "source_title": "Impulse Space Secures $300 Million Series C to Accelerate the Future of In-Space Mobility",
-          "source_content_hash": "6f44e8a8123b489d",
-          "quote": "returning investors Valor Equity Partners, Founders Fund, Lux Capital, RTX Ventures, DCVC, Airbus Ventures, Spring Tide, First Principles Group, Balerion Space Ventures, Tamarack Global, and Trousdale Ventures",
-          "quote_hash": "151a5fa62366f0965a0ae020a32b34f84e3906b4c749da0ece2030a8dd8aa2db"
-        },
-        {
-          "source_id": "FISRC-320dc636ecb880b5",
-          "source_url": "https://techcrunch.com/2026/11/09/ai-hardware-startup-nominal-triples-valuation-to-3b-in-8-months",
-          "source_title": "AI硬件初创公司Nominal在8个月内估值翻三倍至$3B",
-          "source_content_hash": "395f515bfc146588ed95dda61bb9b08e352097ec46d713248bcd91ff20c4a3c2",
-          "quote": "This follows the company’s announcement in March of a $155 million Series B extension at a $1 billion valuation, led by Trae Stephens at Founders Fund.",
-          "quote_hash": "913ab7e53449b30ef48ca8077946b748c7757221751096b9d95db12eb2d2d33b"
-        },
-        {
-          "source_id": "FISRC-0349532f469a6b45",
-          "source_url": "https://www.cnbc.com/2026/06/11/spacex-investors-reap-rewards-1-8-trillion-valuation.html",
-          "source_title": "Early SpaceX investors will now reap the rewards",
-          "source_content_hash": "e4b5710f29e81069",
-          "quote": "Also poised to win are venture firms including Founders Fund, Sequoia Capital and Andreessen Horowitz",
-          "quote_hash": "a13d368b080d768be47d6b15c3e178c28c6a312be3a864f12244b99a6e930b69"
-        },
-        {
-          "source_id": "FISRC-0349532f469a6b45",
-          "source_url": "https://www.cnbc.com/2026/06/11/spacex-investors-reap-rewards-1-8-trillion-valuation.html",
-          "source_title": "Early SpaceX investors will now reap the rewards",
-          "source_content_hash": "e4b5710f29e81069",
-          "quote": "Venture firm Founders Fund began backing SpaceX in 2008",
-          "quote_hash": "8a108d0302fbc1903a6aa3ef37bc09cc1c07461952569afa5964dee59e35881d"
-        }
-      ],
-      "public_profile": {
-        "summary": "Founders Fund 是一家专注支持雄心勃勃、试图解决重大技术或科学问题的初创公司的风险投资机构。官网团队页列有 Peter Thiel、Trae Stephens、Lauren Gross、Joey Krug 等合伙人及投资团队成员；官网公开材料未在本次核验中给出可靠的成立年份、AUM 或通用项目投递邮箱，因此不补猜。",
-        "facts": [
-          {
-            "field": "investment_thesis",
-            "label": "投资理念",
-            "value": "投资解决困难问题、尤其是科学或工程难题的团队；强调技术进步与变革性愿景。",
-            "source_id": "founders_manifesto"
-          },
-          {
-            "field": "team",
-            "label": "官网团队",
-            "value": [
-              "Peter Thiel",
-              "Trae Stephens",
-              "Lauren Gross",
-              "Scott Nolan",
-              "Delian Asparouhov",
-              "Joey Krug"
-            ],
-            "source_id": "founders_team"
-          }
-        ],
-        "milestones": [],
-        "track_record": [
-          {
-            "description": "官网首页将 Anduril 作为其投资相关故事展示。此处不据首页展示推导完整投资组合或基金回报。",
-            "source_id": "founders_home"
-          },
-          {
-            "description": "融资来源记录：Fractile · C轮 · 2026-11-11 · 本轮联合领投 · $720 million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-038f46a4355e8569"
-          },
-          {
-            "description": "融资来源记录：Nominal · C轮 · 2026-11-09 · 本轮参投 · $240 million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-3491226e16a1391a"
-          }
-        ],
-        "contacts": [
-          {
-            "kind": "website",
-            "label": "官方网站",
-            "value": "Founders Fund",
-            "url": "https://foundersfund.com/",
-            "source_id": "founders_home"
-          },
-          {
-            "kind": "contact_form",
-            "label": "官网团队",
-            "value": "投资团队名单",
-            "url": "https://foundersfund.com/our_team/",
-            "source_id": "founders_team"
-          }
-        ],
-        "sources": [
-          {
-            "source_id": "founders_home",
-            "source_url": "https://foundersfund.com/",
-            "source_title": "Founders Fund",
-            "source_content_hash": "2b476dbf64582707f9c813c91095137f8addfdea83692dbdd929b056bd8c9ad7",
-            "quote": "New defense for a new terrain: adapt, design, deploy. Anduril",
-            "quote_hash": "a9093c8ee1f3947fa964b2b5cbf0f45904cf7d5e978e81cb48e1cc931e29587d"
-          },
-          {
-            "source_id": "founders_team",
-            "source_url": "https://foundersfund.com/our_team/",
-            "source_title": "Team | Founders Fund",
-            "source_content_hash": "afc26c9f011fde3f73a870a295c69736f5eeac6e6d8a3c501243ef91c9ec2326",
-            "quote": "Peter Thiel — Partner; Trae Stephens — Partner; Lauren Gross — Partner & COO.",
-            "quote_hash": "98eedb7d56ddce1ea04cdd9896ea9f5b62008991c07c6010ccf11a60356dae13"
-          },
-          {
-            "source_id": "founders_manifesto",
-            "source_url": "https://foundersfund.com/the-future/",
-            "source_title": "What happened to the future? | Founders Fund",
-            "source_content_hash": "cb3eef25470121bfeb45bd387d53d7d774d09c6bad3a7614a1854c925ddad62a",
-            "quote": "We invest in smart people solving difficult problems, often difficult scientific or engineering problems.",
-            "quote_hash": "e7928b1d51fe1210b92e5c255535528ac724363f322f6c31135b6bb89547dd05"
-          },
-          {
-            "source_id": "FISRC-038f46a4355e8569",
-            "source_url": "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips",
-            "source_title": "英国 Fractile 完成 7.2 亿美元融资，在 AI 芯片竞赛中占据优势",
-            "source_content_hash": "32d649c86ac99f21c27a99164d168c5e9a811c44a16748775b1042a7ee5df4e5",
-            "quote": "its latest round led by Thrive Capital, Founders Fund, Lightspeed Venture Partners, and Redpoint",
-            "quote_hash": "69677c9cff11085d84c536d1d997465dcc1993802f7000b442656da6b4011cf8"
-          },
-          {
-            "source_id": "FISRC-59233bfbeb9628bf",
-            "source_url": "https://dealroom.co/news/171711-fractile-raises-720m-series-c-at-6-5b-to-challenge-nvidia-on-ai-chips/",
-            "source_title": "Fractile raises $720M at a $7B valuation as Britain backs its bid to take on Nvidia in AI inference chips",
-            "source_content_hash": "97c1f5cc5dda1d68",
-            "quote": "Thrive Capital, Founders Fund, Lightspeed and Redpoint co-led the round.",
-            "quote_hash": "ea6bb384a47cf21cbbbf5c4cf629c2d466cddb2aeb73964f923340e31bba8081"
-          },
-          {
-            "source_id": "FISRC-3491226e16a1391a",
-            "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398456/0/en/nominal-raises-240m-at-a-3b-valuation-to-build-the-intelligence-platform-for-hardware-engineering.html",
-            "source_title": "Nominal Raises $240M at a $3B Valuation to Build the Intelligence Platform for Hardware Engineering",
-            "source_content_hash": "661a69b2d4192044",
-            "quote": "Other major investors include Lux Capital, Sequoia, General Catalyst, Founders Fund, Avenir, Salesforce Ventures, M13, Lockheed Martin Ventures, Red Glass Ventures, PSP Growth, and Deployment Capital.",
-            "quote_hash": "1842d3b44f66bd838961f42a21921aa1e8703bf5bbe896228e91787e10d8a96a"
-          }
-        ],
-        "last_verified_at": "2026-09-25",
-        "profile_type": "organization",
-        "identity_status": "verified",
-        "coverage_status": "researched",
-        "coverage_note": "本档案包含官网、本人公开资料或一手披露核验内容；详细来源和原文摘录见下方。"
-      }
-    },
-    {
       "id": "INV-815af0ae79b7cf",
       "name": "Intel Capital",
       "aliases": [],
@@ -49210,7 +49539,7 @@
       "classification_confidence": "evidence_bounded",
       "collection_status": "evidence_backed",
       "current_round_count": 10,
-      "historical_or_ambiguous_count": 2,
+      "historical_or_ambiguous_count": 3,
       "portfolio_company_count": 9,
       "market_regions": [
         "GLOBAL"
@@ -49221,7 +49550,7 @@
       "latest_disclosed_at": "2026-11-11",
       "role_counts": {
         "co_lead": 1,
-        "historical_or_ambiguous": 2,
+        "historical_or_ambiguous": 3,
         "participant": 9
       },
       "round_codes": [
@@ -49743,6 +50072,39 @@
               "quote_hash": "16855b57ab148ff1432086c7cbe68b7d07c9d8b292e27ee258f584095992c255"
             }
           ]
+        },
+        {
+          "activity_id": "IA-0e5b6b3575eb611e",
+          "funding_insight_id": "FI-50126be9764a3b14",
+          "event_ids": [
+            "EV-555629df4aa90ae0",
+            "EV-a8ff3d00ea828e87"
+          ],
+          "company_entity_id": "EN-ac32f27ba7a1346f",
+          "company_canonical_entity_id": "",
+          "company_name": "Cognition",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "历史投资方",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-8b60adcd597a756c",
+              "source_url": "https://cognition.com/about",
+              "source_title": "About | Cognition",
+              "source_content_hash": "612a22eb05475a24",
+              "quote": "We have raised over $3.5B from Founders Fund, Lux Capital, 8VC, Bain Capital Ventures, and other leading investors.",
+              "quote_hash": "486d7f80107da99ee59ad80ad83f3de1a62721b328cfce8922137b63fa83fab4"
+            }
+          ]
         }
       ],
       "evidence": [
@@ -49841,6 +50203,14 @@
           "source_content_hash": "2b3a7f4d71857a57",
           "quote": "Charta Health has raised a $22M Series A led by Bain Capital Ventures",
           "quote_hash": "16855b57ab148ff1432086c7cbe68b7d07c9d8b292e27ee258f584095992c255"
+        },
+        {
+          "source_id": "FISRC-8b60adcd597a756c",
+          "source_url": "https://cognition.com/about",
+          "source_title": "About | Cognition",
+          "source_content_hash": "612a22eb05475a24",
+          "quote": "We have raised over $3.5B from Founders Fund, Lux Capital, 8VC, Bain Capital Ventures, and other leading investors.",
+          "quote_hash": "486d7f80107da99ee59ad80ad83f3de1a62721b328cfce8922137b63fa83fab4"
         }
       ],
       "public_profile": {
@@ -50018,7 +50388,7 @@
       "classification_confidence": "evidence_bounded",
       "collection_status": "evidence_backed",
       "current_round_count": 10,
-      "historical_or_ambiguous_count": 0,
+      "historical_or_ambiguous_count": 1,
       "portfolio_company_count": 10,
       "market_regions": [
         "GLOBAL"
@@ -50029,6 +50399,7 @@
       "latest_disclosed_at": "2026-11-09",
       "role_counts": {
         "co_lead": 1,
+        "historical_or_ambiguous": 1,
         "lead": 2,
         "participant": 7
       },
@@ -50493,6 +50864,39 @@
               "quote_hash": "e9c26401b28b95ba14901b7cd9d160600834299249f53acc81e8697d54b6f697"
             }
           ]
+        },
+        {
+          "activity_id": "IA-989c6101f6ac8eb5",
+          "funding_insight_id": "FI-50126be9764a3b14",
+          "event_ids": [
+            "EV-555629df4aa90ae0",
+            "EV-a8ff3d00ea828e87"
+          ],
+          "company_entity_id": "EN-ac32f27ba7a1346f",
+          "company_canonical_entity_id": "",
+          "company_name": "Cognition",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "历史投资方",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-8b60adcd597a756c",
+              "source_url": "https://cognition.com/about",
+              "source_title": "About | Cognition",
+              "source_content_hash": "612a22eb05475a24",
+              "quote": "We have raised over $3.5B from Founders Fund, Lux Capital, 8VC, Bain Capital Ventures, and other leading investors.",
+              "quote_hash": "486d7f80107da99ee59ad80ad83f3de1a62721b328cfce8922137b63fa83fab4"
+            }
+          ]
         }
       ],
       "evidence": [
@@ -50575,6 +50979,14 @@
           "source_content_hash": "445b41ae8041de388e8eeed8aa095258418bead9b091cd79f777917d08b87656",
           "quote": "The round was led by Lux Capital, General Catalyst and 8VC",
           "quote_hash": "e9c26401b28b95ba14901b7cd9d160600834299249f53acc81e8697d54b6f697"
+        },
+        {
+          "source_id": "FISRC-8b60adcd597a756c",
+          "source_url": "https://cognition.com/about",
+          "source_title": "About | Cognition",
+          "source_content_hash": "612a22eb05475a24",
+          "quote": "We have raised over $3.5B from Founders Fund, Lux Capital, 8VC, Bain Capital Ventures, and other leading investors.",
+          "quote_hash": "486d7f80107da99ee59ad80ad83f3de1a62721b328cfce8922137b63fa83fab4"
         }
       ],
       "public_profile": {
@@ -112947,6 +113359,338 @@
       }
     },
     {
+      "id": "INV-b422defa816809",
+      "name": "Avenir",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 4,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 3,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-05-27",
+      "latest_disclosed_at": "2026-12-03",
+      "role_counts": {
+        "co_lead": 1,
+        "participant": 3
+      },
+      "round_codes": [
+        "series_c",
+        "series_d",
+        "series_e",
+        "undisclosed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-ac32f27ba7a1346f",
+          "canonical_entity_id": "",
+          "name": "Cognition"
+        },
+        {
+          "entity_id": "EN-4b6cef91ffb05303",
+          "canonical_entity_id": "",
+          "name": "Cognition AI"
+        },
+        {
+          "entity_id": "EN-d58999507a10460c",
+          "canonical_entity_id": "",
+          "name": "Nominal"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-6e8b51eb53c7c612",
+          "funding_insight_id": "FI-50126be9764a3b14",
+          "event_ids": [
+            "EV-555629df4aa90ae0",
+            "EV-a8ff3d00ea828e87"
+          ],
+          "company_entity_id": "EN-ac32f27ba7a1346f",
+          "company_canonical_entity_id": "",
+          "company_name": "Cognition",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "超30亿美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 3000000000,
+            "min_value": 3000000000,
+            "max_value": null,
+            "unit": "base",
+            "status": "lower_bound",
+            "display_zh": "超过 30 亿美元"
+          },
+          "announced_at": "2026-12-03",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮联合领投",
+          "role_code": "co_lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-a6bb055665e8d9c0",
+              "source_url": "https://www.36kr.com/p/4097479373980929",
+              "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
+              "source_content_hash": "0513f9062784fd97a634b8a5feaccc401d31af264f436262843060b7d1cd5ebd",
+              "quote": "本轮融资由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir共同领投。",
+              "quote_hash": "fc83c2b988804b9a25e2f13098fcddecbe5c34dcb3ecb2a559c7cce42d458d15"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-7f3bb94829846b48",
+          "funding_insight_id": "FI-94eaf09d128c6f03",
+          "event_ids": [
+            "EV-cb688236861394f2"
+          ],
+          "company_entity_id": "EN-d58999507a10460c",
+          "company_canonical_entity_id": "",
+          "company_name": "Nominal",
+          "round": "C轮",
+          "round_code": "series_c",
+          "round_original": "C轮",
+          "amount_original": "$240 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 240000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "2.4 亿美元"
+          },
+          "announced_at": "2026-11-09",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-3491226e16a1391a",
+              "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398456/0/en/nominal-raises-240m-at-a-3b-valuation-to-build-the-intelligence-platform-for-hardware-engineering.html",
+              "source_title": "Nominal Raises $240M at a $3B Valuation to Build the Intelligence Platform for Hardware Engineering",
+              "source_content_hash": "661a69b2d4192044",
+              "quote": "Other major investors include Lux Capital, Sequoia, General Catalyst, Founders Fund, Avenir, Salesforce Ventures, M13, Lockheed Martin Ventures, Red Glass Ventures, PSP Growth, and Deployment Capital.",
+              "quote_hash": "1842d3b44f66bd838961f42a21921aa1e8703bf5bbe896228e91787e10d8a96a"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-d284ec6ce8379b37",
+          "funding_insight_id": "FI-d9fc0a409d33d577",
+          "event_ids": [
+            "EV-6d6715223e80e7a6"
+          ],
+          "company_entity_id": "EN-4b6cef91ffb05303",
+          "company_canonical_entity_id": "",
+          "company_name": "Cognition AI",
+          "round": "E轮",
+          "round_code": "series_e",
+          "round_original": "E轮",
+          "amount_original": "$2 Billion",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 2000000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "20 亿美元"
+          },
+          "announced_at": "2026-09-08",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-61aa8db010b34dfa",
+              "source_url": "https://nexnews.org/tech/cognition-ai-raises-2-billion-at-48-billion-valuation-in-andreessen-horowitz-and-accel-backed",
+              "source_title": "Cognition AI 在 Andreessen Horowitz 和 Accel 支持的融资轮中筹集 20 亿美元，估值达 480 亿美元",
+              "source_content_hash": "274ba4a54870c633",
+              "quote": "existing backers Founders Fund, General Catalyst and Avenir also participating",
+              "quote_hash": "7fc61011bd59e8b0029c06294ec01fd0df50815dcca3cb937f5a79169d58ea18"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-8d3f4d6c5fefca9f",
+          "funding_insight_id": "FI-5faa0336090509de",
+          "event_ids": [
+            "EV-5762fe51987bc5ff"
+          ],
+          "company_entity_id": "EN-ac32f27ba7a1346f",
+          "company_canonical_entity_id": "",
+          "company_name": "Cognition",
+          "round": "D轮",
+          "round_code": "series_d",
+          "round_original": "Series D",
+          "amount_original": "超过 10 亿美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 1000000000,
+            "min_value": 1000000000,
+            "max_value": null,
+            "unit": "base",
+            "status": "lower_bound",
+            "display_zh": "超过 10 亿美元"
+          },
+          "announced_at": "2026-05-27",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "既有投资方，本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-a7bbb48af7503bf0",
+              "source_url": "https://cognition.com/blog/series-d",
+              "source_title": "More Devins in More Places | Cognition",
+              "source_content_hash": "f64d20b5549e1b58",
+              "quote": "with support from existing investors including Founders Fund, Elad Gil, Alpha Wave, Definition Capital, Positive Sum, Avenir, Vitruvian, Bain Capital Ventures, Conversion Capital, 137 Ventures, Soma Capital, and Omri Casspi.",
+              "quote_hash": "e9c743427fb33e7babf1a1a5320728a23990e3e296f42978145c06f2b151a224"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-a6bb055665e8d9c0",
+          "source_url": "https://www.36kr.com/p/4097479373980929",
+          "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
+          "source_content_hash": "0513f9062784fd97a634b8a5feaccc401d31af264f436262843060b7d1cd5ebd",
+          "quote": "本轮融资由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir共同领投。",
+          "quote_hash": "fc83c2b988804b9a25e2f13098fcddecbe5c34dcb3ecb2a559c7cce42d458d15"
+        },
+        {
+          "source_id": "FISRC-3491226e16a1391a",
+          "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398456/0/en/nominal-raises-240m-at-a-3b-valuation-to-build-the-intelligence-platform-for-hardware-engineering.html",
+          "source_title": "Nominal Raises $240M at a $3B Valuation to Build the Intelligence Platform for Hardware Engineering",
+          "source_content_hash": "661a69b2d4192044",
+          "quote": "Other major investors include Lux Capital, Sequoia, General Catalyst, Founders Fund, Avenir, Salesforce Ventures, M13, Lockheed Martin Ventures, Red Glass Ventures, PSP Growth, and Deployment Capital.",
+          "quote_hash": "1842d3b44f66bd838961f42a21921aa1e8703bf5bbe896228e91787e10d8a96a"
+        },
+        {
+          "source_id": "FISRC-61aa8db010b34dfa",
+          "source_url": "https://nexnews.org/tech/cognition-ai-raises-2-billion-at-48-billion-valuation-in-andreessen-horowitz-and-accel-backed",
+          "source_title": "Cognition AI 在 Andreessen Horowitz 和 Accel 支持的融资轮中筹集 20 亿美元，估值达 480 亿美元",
+          "source_content_hash": "274ba4a54870c633",
+          "quote": "existing backers Founders Fund, General Catalyst and Avenir also participating",
+          "quote_hash": "7fc61011bd59e8b0029c06294ec01fd0df50815dcca3cb937f5a79169d58ea18"
+        },
+        {
+          "source_id": "FISRC-a7bbb48af7503bf0",
+          "source_url": "https://cognition.com/blog/series-d",
+          "source_title": "More Devins in More Places | Cognition",
+          "source_content_hash": "f64d20b5549e1b58",
+          "quote": "with support from existing investors including Founders Fund, Elad Gil, Alpha Wave, Definition Capital, Positive Sum, Avenir, Vitruvian, Bain Capital Ventures, Conversion Capital, 137 Ventures, Soma Capital, and Omri Casspi.",
+          "quote_hash": "e9c743427fb33e7babf1a1a5320728a23990e3e296f42978145c06f2b151a224"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "researched",
+        "coverage_note": "投资方法与当前公开组合示例来自 Avenir 官网；Cognition 融资参与来自 Cognition 项目方公告。只列公开案例，不视为完整组合或收益表现。",
+        "summary": "Avenir 官网自述以第一性原理筛选大市场中的长期变化，并与创始人合作建设类别定义型公司；官网列出 Cognition 等组合企业，Cognition 的 Series E 公告将 Avenir 列为既有投资人。",
+        "facts": [
+          {
+            "field": "investment_approach",
+            "label": "官网披露的投资方法",
+            "value": "Avenir 官网称其以第一性原理识别大市场中的长期变化，并建设由优秀经营者领导的集中组合。",
+            "source_id": "PROFILE-COLLECT-INV-b422defa816809-J-2"
+          },
+          {
+            "field": "portfolio_examples",
+            "label": "官网公开展示的组合案例",
+            "value": "Avenir 官网组合页列出 Cognition 作为其 AI 编程产品组合企业之一。",
+            "source_id": "PROFILE-COLLECT-INV-b422defa816809-J-2"
+          }
+        ],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "参与 Cognition Series E。",
+            "source_id": "PROFILE-e52b297616faddd1bbfc"
+          },
+          {
+            "description": "融资来源记录：Cognition · 轮次未披露 · 2026-12-03 · 本轮联合领投 · 超30亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-a6bb055665e8d9c0"
+          },
+          {
+            "description": "融资来源记录：Nominal · C轮 · 2026-11-09 · 本轮参投 · $240 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-3491226e16a1391a"
+          },
+          {
+            "description": "融资来源记录：Cognition AI · E轮 · 2026-09-08 · 本轮参投 · $2 Billion。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-61aa8db010b34dfa"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "PROFILE-e52b297616faddd1bbfc",
+            "source_url": "https://cognition.com/blog/series-e",
+            "source_title": "Do it all with Devin: Announcing our Series E | Cognition",
+            "source_content_hash": "f2d5c7d50230b8017e9320f0a8344cbb1155c1483ca6977b8925a820177ab95e",
+            "quote": "ew investors Andreessen Horowitz and Accel, alongside existing investors Founders Fund, General Catalyst, and Avenir. Other investors in the round include Benchmark, Bessemer, Kleiner Perkins, Greylock, Lightspeed, Altimeter, Bond Capital, Meritech, Atreides, Valor, T. Rowe Price, Lux, 8VC, D1, 137 Ventures, DST, Positive Sum, HOF, Soma, BoxGroup, Battery, R",
+            "quote_hash": "89cde15a907adfa07eea11692b4dca6b058052091feb960b7e7475f70e70a7ab"
+          },
+          {
+            "source_id": "PROFILE-COLLECT-INV-b422defa816809-J-2",
+            "source_url": "https://www.avenirgrowth.com/",
+            "source_title": "www.avenirgrowth.com",
+            "source_content_hash": "afbf3abc2927069738cafe0860727528656dcb21ca29b3f6b3f4677bdc7d1857",
+            "quote": "We take a first-principles based approach to identify inevitable changes in large markets",
+            "quote_hash": "64bb7c90c06a87da8e8040ddceee1a397f6fa43352cccd1adc6974936ac12afc"
+          },
+          {
+            "source_id": "FISRC-a6bb055665e8d9c0",
+            "source_url": "https://www.36kr.com/p/4097479373980929",
+            "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
+            "source_content_hash": "0513f9062784fd97a634b8a5feaccc401d31af264f436262843060b7d1cd5ebd",
+            "quote": "本轮融资由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir共同领投。",
+            "quote_hash": "fc83c2b988804b9a25e2f13098fcddecbe5c34dcb3ecb2a559c7cce42d458d15"
+          },
+          {
+            "source_id": "FISRC-3491226e16a1391a",
+            "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398456/0/en/nominal-raises-240m-at-a-3b-valuation-to-build-the-intelligence-platform-for-hardware-engineering.html",
+            "source_title": "Nominal Raises $240M at a $3B Valuation to Build the Intelligence Platform for Hardware Engineering",
+            "source_content_hash": "661a69b2d4192044",
+            "quote": "Other major investors include Lux Capital, Sequoia, General Catalyst, Founders Fund, Avenir, Salesforce Ventures, M13, Lockheed Martin Ventures, Red Glass Ventures, PSP Growth, and Deployment Capital.",
+            "quote_hash": "1842d3b44f66bd838961f42a21921aa1e8703bf5bbe896228e91787e10d8a96a"
+          },
+          {
+            "source_id": "FISRC-61aa8db010b34dfa",
+            "source_url": "https://nexnews.org/tech/cognition-ai-raises-2-billion-at-48-billion-valuation-in-andreessen-horowitz-and-accel-backed",
+            "source_title": "Cognition AI 在 Andreessen Horowitz 和 Accel 支持的融资轮中筹集 20 亿美元，估值达 480 亿美元",
+            "source_content_hash": "274ba4a54870c633",
+            "quote": "existing backers Founders Fund, General Catalyst and Avenir also participating",
+            "quote_hash": "7fc61011bd59e8b0029c06294ec01fd0df50815dcca3cb937f5a79169d58ea18"
+          }
+        ],
+        "last_verified_at": "2026-10-03",
+        "current_roles": [],
+        "career": [],
+        "education": [],
+        "experience_summary": ""
+      }
+    },
+    {
       "id": "INV-86402224b56edd",
       "name": "Brookfield",
       "aliases": [],
@@ -156538,287 +157282,6 @@
           }
         ],
         "last_verified_at": "2026-10-04"
-      }
-    },
-    {
-      "id": "INV-b422defa816809",
-      "name": "Avenir",
-      "aliases": [],
-      "canonical_entity_id": null,
-      "investor_kind": "unverified_investor",
-      "investor_kind_label": "投资方（类型待核验）",
-      "classification_confidence": "unverified",
-      "collection_status": "evidence_backed",
-      "current_round_count": 3,
-      "historical_or_ambiguous_count": 0,
-      "portfolio_company_count": 3,
-      "market_regions": [
-        "GLOBAL"
-      ],
-      "china_market_activity_count": 0,
-      "china_market_company_count": 0,
-      "first_disclosed_at": "2026-05-27",
-      "latest_disclosed_at": "2026-11-09",
-      "role_counts": {
-        "participant": 3
-      },
-      "round_codes": [
-        "series_c",
-        "series_d",
-        "series_e"
-      ],
-      "portfolio_companies": [
-        {
-          "entity_id": "EN-ac32f27ba7a1346f",
-          "canonical_entity_id": "",
-          "name": "Cognition"
-        },
-        {
-          "entity_id": "EN-4b6cef91ffb05303",
-          "canonical_entity_id": "",
-          "name": "Cognition AI"
-        },
-        {
-          "entity_id": "EN-d58999507a10460c",
-          "canonical_entity_id": "",
-          "name": "Nominal"
-        }
-      ],
-      "activities": [
-        {
-          "activity_id": "IA-7f3bb94829846b48",
-          "funding_insight_id": "FI-94eaf09d128c6f03",
-          "event_ids": [
-            "EV-cb688236861394f2"
-          ],
-          "company_entity_id": "EN-d58999507a10460c",
-          "company_canonical_entity_id": "",
-          "company_name": "Nominal",
-          "round": "C轮",
-          "round_code": "series_c",
-          "round_original": "C轮",
-          "amount_original": "$240 million",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 240000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "2.4 亿美元"
-          },
-          "announced_at": "2026-11-09",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant",
-          "evidence": [
-            {
-              "source_id": "FISRC-3491226e16a1391a",
-              "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398456/0/en/nominal-raises-240m-at-a-3b-valuation-to-build-the-intelligence-platform-for-hardware-engineering.html",
-              "source_title": "Nominal Raises $240M at a $3B Valuation to Build the Intelligence Platform for Hardware Engineering",
-              "source_content_hash": "661a69b2d4192044",
-              "quote": "Other major investors include Lux Capital, Sequoia, General Catalyst, Founders Fund, Avenir, Salesforce Ventures, M13, Lockheed Martin Ventures, Red Glass Ventures, PSP Growth, and Deployment Capital.",
-              "quote_hash": "1842d3b44f66bd838961f42a21921aa1e8703bf5bbe896228e91787e10d8a96a"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-d284ec6ce8379b37",
-          "funding_insight_id": "FI-d9fc0a409d33d577",
-          "event_ids": [
-            "EV-6d6715223e80e7a6"
-          ],
-          "company_entity_id": "EN-4b6cef91ffb05303",
-          "company_canonical_entity_id": "",
-          "company_name": "Cognition AI",
-          "round": "E轮",
-          "round_code": "series_e",
-          "round_original": "E轮",
-          "amount_original": "$2 Billion",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 2000000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "20 亿美元"
-          },
-          "announced_at": "2026-09-08",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant",
-          "evidence": [
-            {
-              "source_id": "FISRC-61aa8db010b34dfa",
-              "source_url": "https://nexnews.org/tech/cognition-ai-raises-2-billion-at-48-billion-valuation-in-andreessen-horowitz-and-accel-backed",
-              "source_title": "Cognition AI 在 Andreessen Horowitz 和 Accel 支持的融资轮中筹集 20 亿美元，估值达 480 亿美元",
-              "source_content_hash": "274ba4a54870c633",
-              "quote": "existing backers Founders Fund, General Catalyst and Avenir also participating",
-              "quote_hash": "7fc61011bd59e8b0029c06294ec01fd0df50815dcca3cb937f5a79169d58ea18"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-8d3f4d6c5fefca9f",
-          "funding_insight_id": "FI-5faa0336090509de",
-          "event_ids": [
-            "EV-5762fe51987bc5ff"
-          ],
-          "company_entity_id": "EN-ac32f27ba7a1346f",
-          "company_canonical_entity_id": "",
-          "company_name": "Cognition",
-          "round": "D轮",
-          "round_code": "series_d",
-          "round_original": "Series D",
-          "amount_original": "超过 10 亿美元",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 1000000000,
-            "min_value": 1000000000,
-            "max_value": null,
-            "unit": "base",
-            "status": "lower_bound",
-            "display_zh": "超过 10 亿美元"
-          },
-          "announced_at": "2026-05-27",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "既有投资方，本轮参投",
-          "role_code": "participant",
-          "evidence": [
-            {
-              "source_id": "FISRC-a7bbb48af7503bf0",
-              "source_url": "https://cognition.com/blog/series-d",
-              "source_title": "More Devins in More Places | Cognition",
-              "source_content_hash": "f64d20b5549e1b58",
-              "quote": "with support from existing investors including Founders Fund, Elad Gil, Alpha Wave, Definition Capital, Positive Sum, Avenir, Vitruvian, Bain Capital Ventures, Conversion Capital, 137 Ventures, Soma Capital, and Omri Casspi.",
-              "quote_hash": "e9c743427fb33e7babf1a1a5320728a23990e3e296f42978145c06f2b151a224"
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "source_id": "FISRC-3491226e16a1391a",
-          "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398456/0/en/nominal-raises-240m-at-a-3b-valuation-to-build-the-intelligence-platform-for-hardware-engineering.html",
-          "source_title": "Nominal Raises $240M at a $3B Valuation to Build the Intelligence Platform for Hardware Engineering",
-          "source_content_hash": "661a69b2d4192044",
-          "quote": "Other major investors include Lux Capital, Sequoia, General Catalyst, Founders Fund, Avenir, Salesforce Ventures, M13, Lockheed Martin Ventures, Red Glass Ventures, PSP Growth, and Deployment Capital.",
-          "quote_hash": "1842d3b44f66bd838961f42a21921aa1e8703bf5bbe896228e91787e10d8a96a"
-        },
-        {
-          "source_id": "FISRC-61aa8db010b34dfa",
-          "source_url": "https://nexnews.org/tech/cognition-ai-raises-2-billion-at-48-billion-valuation-in-andreessen-horowitz-and-accel-backed",
-          "source_title": "Cognition AI 在 Andreessen Horowitz 和 Accel 支持的融资轮中筹集 20 亿美元，估值达 480 亿美元",
-          "source_content_hash": "274ba4a54870c633",
-          "quote": "existing backers Founders Fund, General Catalyst and Avenir also participating",
-          "quote_hash": "7fc61011bd59e8b0029c06294ec01fd0df50815dcca3cb937f5a79169d58ea18"
-        },
-        {
-          "source_id": "FISRC-a7bbb48af7503bf0",
-          "source_url": "https://cognition.com/blog/series-d",
-          "source_title": "More Devins in More Places | Cognition",
-          "source_content_hash": "f64d20b5549e1b58",
-          "quote": "with support from existing investors including Founders Fund, Elad Gil, Alpha Wave, Definition Capital, Positive Sum, Avenir, Vitruvian, Bain Capital Ventures, Conversion Capital, 137 Ventures, Soma Capital, and Omri Casspi.",
-          "quote_hash": "e9c743427fb33e7babf1a1a5320728a23990e3e296f42978145c06f2b151a224"
-        }
-      ],
-      "public_profile": {
-        "profile_type": "organization",
-        "identity_status": "verified",
-        "coverage_status": "researched",
-        "coverage_note": "投资方法与当前公开组合示例来自 Avenir 官网；Cognition 融资参与来自 Cognition 项目方公告。只列公开案例，不视为完整组合或收益表现。",
-        "summary": "Avenir 官网自述以第一性原理筛选大市场中的长期变化，并与创始人合作建设类别定义型公司；官网列出 Cognition 等组合企业，Cognition 的 Series E 公告将 Avenir 列为既有投资人。",
-        "facts": [
-          {
-            "field": "investment_approach",
-            "label": "官网披露的投资方法",
-            "value": "Avenir 官网称其以第一性原理识别大市场中的长期变化，并建设由优秀经营者领导的集中组合。",
-            "source_id": "PROFILE-COLLECT-INV-b422defa816809-J-2"
-          },
-          {
-            "field": "portfolio_examples",
-            "label": "官网公开展示的组合案例",
-            "value": "Avenir 官网组合页列出 Cognition 作为其 AI 编程产品组合企业之一。",
-            "source_id": "PROFILE-COLLECT-INV-b422defa816809-J-2"
-          }
-        ],
-        "milestones": [],
-        "track_record": [
-          {
-            "description": "参与 Cognition Series E。",
-            "source_id": "PROFILE-e52b297616faddd1bbfc"
-          },
-          {
-            "description": "融资来源记录：Nominal · C轮 · 2026-11-09 · 本轮参投 · $240 million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-3491226e16a1391a"
-          },
-          {
-            "description": "融资来源记录：Cognition AI · E轮 · 2026-09-08 · 本轮参投 · $2 Billion。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-61aa8db010b34dfa"
-          },
-          {
-            "description": "融资来源记录：Cognition · D轮 · 2026-05-27 · 既有投资方，本轮参投 · 超过 10 亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-a7bbb48af7503bf0"
-          }
-        ],
-        "contacts": [],
-        "sources": [
-          {
-            "source_id": "PROFILE-e52b297616faddd1bbfc",
-            "source_url": "https://cognition.com/blog/series-e",
-            "source_title": "Do it all with Devin: Announcing our Series E | Cognition",
-            "source_content_hash": "f2d5c7d50230b8017e9320f0a8344cbb1155c1483ca6977b8925a820177ab95e",
-            "quote": "ew investors Andreessen Horowitz and Accel, alongside existing investors Founders Fund, General Catalyst, and Avenir. Other investors in the round include Benchmark, Bessemer, Kleiner Perkins, Greylock, Lightspeed, Altimeter, Bond Capital, Meritech, Atreides, Valor, T. Rowe Price, Lux, 8VC, D1, 137 Ventures, DST, Positive Sum, HOF, Soma, BoxGroup, Battery, R",
-            "quote_hash": "89cde15a907adfa07eea11692b4dca6b058052091feb960b7e7475f70e70a7ab"
-          },
-          {
-            "source_id": "PROFILE-COLLECT-INV-b422defa816809-J-2",
-            "source_url": "https://www.avenirgrowth.com/",
-            "source_title": "www.avenirgrowth.com",
-            "source_content_hash": "afbf3abc2927069738cafe0860727528656dcb21ca29b3f6b3f4677bdc7d1857",
-            "quote": "We take a first-principles based approach to identify inevitable changes in large markets",
-            "quote_hash": "64bb7c90c06a87da8e8040ddceee1a397f6fa43352cccd1adc6974936ac12afc"
-          },
-          {
-            "source_id": "FISRC-3491226e16a1391a",
-            "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398456/0/en/nominal-raises-240m-at-a-3b-valuation-to-build-the-intelligence-platform-for-hardware-engineering.html",
-            "source_title": "Nominal Raises $240M at a $3B Valuation to Build the Intelligence Platform for Hardware Engineering",
-            "source_content_hash": "661a69b2d4192044",
-            "quote": "Other major investors include Lux Capital, Sequoia, General Catalyst, Founders Fund, Avenir, Salesforce Ventures, M13, Lockheed Martin Ventures, Red Glass Ventures, PSP Growth, and Deployment Capital.",
-            "quote_hash": "1842d3b44f66bd838961f42a21921aa1e8703bf5bbe896228e91787e10d8a96a"
-          },
-          {
-            "source_id": "FISRC-61aa8db010b34dfa",
-            "source_url": "https://nexnews.org/tech/cognition-ai-raises-2-billion-at-48-billion-valuation-in-andreessen-horowitz-and-accel-backed",
-            "source_title": "Cognition AI 在 Andreessen Horowitz 和 Accel 支持的融资轮中筹集 20 亿美元，估值达 480 亿美元",
-            "source_content_hash": "274ba4a54870c633",
-            "quote": "existing backers Founders Fund, General Catalyst and Avenir also participating",
-            "quote_hash": "7fc61011bd59e8b0029c06294ec01fd0df50815dcca3cb937f5a79169d58ea18"
-          },
-          {
-            "source_id": "FISRC-a7bbb48af7503bf0",
-            "source_url": "https://cognition.com/blog/series-d",
-            "source_title": "More Devins in More Places | Cognition",
-            "source_content_hash": "f64d20b5549e1b58",
-            "quote": "with support from existing investors including Founders Fund, Elad Gil, Alpha Wave, Definition Capital, Positive Sum, Avenir, Vitruvian, Bain Capital Ventures, Conversion Capital, 137 Ventures, Soma Capital, and Omri Casspi.",
-            "quote_hash": "e9c743427fb33e7babf1a1a5320728a23990e3e296f42978145c06f2b151a224"
-          }
-        ],
-        "last_verified_at": "2026-10-03",
-        "current_roles": [],
-        "career": [],
-        "education": [],
-        "experience_summary": ""
       }
     },
     {
