@@ -394,3 +394,20 @@ test("Australian-dollar prefixes do not match inside another currency token", ()
     assert.ok(extractMoneyAmounts(`Acme raises ${amount}`).every(item => item.currency !== "AUD"), amount);
   }
 });
+
+
+test('qualified Canadian-dollar financing titles retain currency and reject USD substitutions', () => {
+  for (const source of [
+    'Acme raises C$8 million in Series A funding',
+    'Acme raises CA$8 million in Series A funding',
+    'Acme raises CAD 8 million in Series A funding',
+    'Acme raises 8 million Canadian dollars in Series A funding',
+    'Acme raises 8 million CAD in Series A funding',
+  ]) {
+    assert.equal(generatedTitleTranslationLooksUsable(source, 'Acme完成800万加元A轮融资', {requirePublicTitle:true}), true, source);
+    assert.equal(generatedTitleTranslationLooksUsable(source, 'Acme完成800万美元A轮融资', {requirePublicTitle:true}), false, source);
+  }
+  assert.equal(generatedTitleTranslationLooksUsable('Acme raises US$8 million in Series A funding', 'Acme完成800万加元A轮融资', {requirePublicTitle:true}), false);
+  assert.equal(generatedTitleTranslationLooksUsable('Acme raises A$8 million in Series A funding', 'Acme完成800万加元A轮融资', {requirePublicTitle:true}), false);
+  assert.equal(generatedTitleTranslationLooksUsable('Acme raises $8 million in Series A funding', 'Acme完成800万加元A轮融资', {requirePublicTitle:true}), false);
+});

@@ -125,7 +125,8 @@ const moneyUnitFactors = new Map([
 
 function moneyCurrency(value = "") {
   const text = String(value || "").toLowerCase();
-  // Qualified Australian dollars must be resolved before generic $ / dollars / 元.
+  // Qualified dollar currencies must be resolved before generic $ / dollars / 元.
+  if (/(?:c|ca)\s*\$|\bcad\b|canadian\s+dollars?|加拿大元|加元/u.test(text)) return "CAD";
   if (/(?:a|au)\s*\$|\baud\b|australian\s+dollars?|澳(?:大利亚)?元/u.test(text)) return "AUD";
   if (/us\$|\$|usd|dollars?|美元|美金/u.test(text)) return "USD";
   if (/€|eur|euros?|欧元/u.test(text)) return "EUR";
@@ -138,7 +139,7 @@ function moneyCurrency(value = "") {
 
 export function extractMoneyAmounts(value = "") {
   const text = String(value || "");
-  const pattern = /(?:(?:(?<![A-Za-z])(?:AU\$|A\$|AUD)|US\$|\$|€|£|¥|₹|USD|EUR|GBP|RMB|CNY|JPY|INR)\s*)?(\d[\d,]*(?:\.\d+)?)(?:\s*[-‑–—]?\s*(trillion|billion|million|crores?|bn|mn|cr|m|b|t|k|万亿|亿|万|千))?(?![A-Za-z])(?:\s*[-‑–—]?\s*(?:US\s*)?(?:Australian\s+dollars?|dollars?|euros?|pounds?|rupees?|yuan|yen|澳(?:大利亚)?元|美元|美金|欧元|英镑|(?:印度)?卢比|人民币|日元|元))?/giu;
+  const pattern = /(?:(?:(?<![A-Za-z])(?:AU\$|A\$|AUD|CA\$|C\$|CAD)|US\$|\$|€|£|¥|₹|USD|EUR|GBP|RMB|CNY|JPY|INR)\s*)?(\d[\d,]*(?:\.\d+)?)(?:\s*[-‑–—]?\s*(trillion|billion|million|crores?|bn|mn|cr|m|b|t|k|万亿|亿|万|千))?(?![A-Za-z])(?:\s*[-‑–—]?\s*(?:US\s*)?(?:Australian\s+dollars?|Canadian\s+dollars?|CAD\b|dollars?|euros?|pounds?|rupees?|yuan|yen|加拿大元|加元|澳(?:大利亚)?元|美元|美金|欧元|英镑|(?:印度)?卢比|人民币|日元|元))?/giu;
   const results = [];
   for (const match of text.matchAll(pattern)) {
     const raw = match[0];
