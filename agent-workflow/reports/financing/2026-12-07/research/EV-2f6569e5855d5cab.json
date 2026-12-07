@@ -1,0 +1,157 @@
+{
+  "event_id": "EV-2f6569e5855d5cab",
+  "company_name": "端侧AI公司影微创新",
+  "status": "blocked",
+  "problems": [
+    "research_sources_insufficient"
+  ],
+  "source_resolution": {
+    "event_title": "端侧AI公司影微创新完成超10亿元C轮融资，半年累计超20亿元",
+    "event_source_refs": [
+      "SA-cd33cdeac2a2bf5c"
+    ],
+    "event_claim_refs": [
+      "CL-1c87d62b0802b893",
+      "CL-bdd3a31789775bde"
+    ],
+    "event_entities": [
+      {
+        "entity_id": "EN-4ceaa1aa363f0c74",
+        "canonical_name": "端侧大模型AI芯片公司影微创新近期"
+      },
+      {
+        "entity_id": "EN-5b7c592cfe4fd6c6",
+        "canonical_name": "端侧AI公司影微创新"
+      },
+      {
+        "entity_id": "EN-2c941e17c27e4ee9",
+        "canonical_name": "硬氪"
+      }
+    ],
+    "event_metrics": [
+      "10亿",
+      "20亿"
+    ],
+    "accepted_funding_claims": [
+      {
+        "claim_id": "CL-1c87d62b0802b893",
+        "raw_id": "RAW-7c48204acd27e3b8",
+        "subject": "端侧AI公司影微创新",
+        "object": "，半年累计超20亿元",
+        "source_quote_length": 28
+      },
+      {
+        "claim_id": "CL-bdd3a31789775bde",
+        "raw_id": "RAW-7c48204acd27e3b8",
+        "subject": "端侧AI公司影微创新",
+        "object": "，半年累计超20亿元",
+        "source_quote_length": 101
+      }
+    ],
+    "intake_documents": [],
+    "source_quote_count": 2,
+    "resolved_company": "端侧AI公司影微创新"
+  },
+  "queries": [
+    "\"端侧AI公司影微创新\" 2026 融资 投资方",
+    "\"端侧AI公司影微创新\" 超10亿元 融资 领投 跟投",
+    "\"端侧AI公司影微创新\" 官网 产品 服务",
+    "\"端侧AI公司影微创新\" 投资机构 融资用途",
+    "\"端侧AI公司影微创新\" 2026 本轮融资 公告",
+    "\"端侧AI公司影微创新\" 客户 创始人 总部"
+  ],
+  "attempts": [
+    {
+      "provider": "anysearch",
+      "query": "\"端侧AI公司影微创新\" 2026 融资 投资方",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "tavily",
+      "query": "\"端侧AI公司影微创新\" 2026 融资 投资方",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"端侧AI公司影微创新\" 2026 融资 投资方",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"端侧AI公司影微创新\" 2026 融资 投资方",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"端侧AI公司影微创新\" 超10亿元 融资 领投 跟投",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"端侧AI公司影微创新\" 超10亿元 融资 领投 跟投",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"端侧AI公司影微创新\" 官网 产品 服务",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"端侧AI公司影微创新\" 官网 产品 服务",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"端侧AI公司影微创新\" 投资机构 融资用途",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"端侧AI公司影微创新\" 投资机构 融资用途",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"端侧AI公司影微创新\" 2026 本轮融资 公告",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"端侧AI公司影微创新\" 2026 本轮融资 公告",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"端侧AI公司影微创新\" 客户 创始人 总部",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"端侧AI公司影微创新\" 客户 创始人 总部",
+      "status": "completed",
+      "count": 8
+    }
+  ]
+}

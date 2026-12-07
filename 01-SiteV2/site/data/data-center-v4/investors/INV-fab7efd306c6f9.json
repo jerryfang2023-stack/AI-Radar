@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-06",
-    "currentDate": "2026-12-06",
-    "eventCount": 4641,
+    "latestDataDate": "2026-12-07",
+    "currentDate": "2026-12-07",
+    "eventCount": 4647,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,7 +61,7 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 11,
+    "current_round_count": 12,
     "historical_or_ambiguous_count": 4,
     "portfolio_company_count": 9,
     "market_regions": [
@@ -70,9 +70,9 @@
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-02-12",
-    "latest_disclosed_at": "2026-11-11",
+    "latest_disclosed_at": "2026-12-03",
     "role_counts": {
-      "co_lead": 5,
+      "co_lead": 6,
       "historical_or_ambiguous": 4,
       "participant": 6
     },
@@ -134,6 +134,47 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-adaf65be5ceedb2e",
+        "funding_insight_id": "FI-50126be9764a3b14",
+        "event_ids": [
+          "EV-555629df4aa90ae0",
+          "EV-a8ff3d00ea828e87"
+        ],
+        "company_entity_id": "EN-ac32f27ba7a1346f",
+        "company_canonical_entity_id": "",
+        "company_name": "Cognition",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "超30亿美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 3000000000,
+          "min_value": 3000000000,
+          "max_value": null,
+          "unit": "base",
+          "status": "lower_bound",
+          "display_zh": "超过 30 亿美元"
+        },
+        "announced_at": "2026-12-03",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮联合领投",
+        "role_code": "co_lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-a6bb055665e8d9c0",
+            "source_url": "https://www.36kr.com/p/4097479373980929",
+            "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
+            "source_content_hash": "0513f9062784fd97a634b8a5feaccc401d31af264f436262843060b7d1cd5ebd",
+            "quote": "本轮融资由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir共同领投。",
+            "quote_hash": "fc83c2b988804b9a25e2f13098fcddecbe5c34dcb3ecb2a559c7cce42d458d15"
+          }
+        ]
+      },
       {
         "activity_id": "IA-9f3f3423e68bc3b9",
         "funding_insight_id": "FI-70d164861fee0af8",
@@ -723,6 +764,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-a6bb055665e8d9c0",
+        "source_url": "https://www.36kr.com/p/4097479373980929",
+        "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
+        "source_content_hash": "0513f9062784fd97a634b8a5feaccc401d31af264f436262843060b7d1cd5ebd",
+        "quote": "本轮融资由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir共同领投。",
+        "quote_hash": "fc83c2b988804b9a25e2f13098fcddecbe5c34dcb3ecb2a559c7cce42d458d15"
+      },
+      {
         "source_id": "FISRC-038f46a4355e8569",
         "source_url": "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips",
         "source_title": "英国 Fractile 完成 7.2 亿美元融资，在 AI 芯片竞赛中占据优势",
@@ -889,12 +938,12 @@
           "source_id": "founders_home"
         },
         {
-          "description": "融资来源记录：Fractile · C轮 · 2026-11-11 · 本轮联合领投 · $720 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-038f46a4355e8569"
+          "description": "融资来源记录：Cognition · 轮次未披露 · 2026-12-03 · 本轮联合领投 · 超30亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-a6bb055665e8d9c0"
         },
         {
-          "description": "融资来源记录：Nominal · C轮 · 2026-11-09 · 本轮参投 · $240 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-3491226e16a1391a"
+          "description": "融资来源记录：Fractile · C轮 · 2026-11-11 · 本轮联合领投 · $720 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-038f46a4355e8569"
         }
       ],
       "contacts": [
@@ -939,6 +988,14 @@
           "quote_hash": "e7928b1d51fe1210b92e5c255535528ac724363f322f6c31135b6bb89547dd05"
         },
         {
+          "source_id": "FISRC-a6bb055665e8d9c0",
+          "source_url": "https://www.36kr.com/p/4097479373980929",
+          "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
+          "source_content_hash": "0513f9062784fd97a634b8a5feaccc401d31af264f436262843060b7d1cd5ebd",
+          "quote": "本轮融资由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir共同领投。",
+          "quote_hash": "fc83c2b988804b9a25e2f13098fcddecbe5c34dcb3ecb2a559c7cce42d458d15"
+        },
+        {
           "source_id": "FISRC-038f46a4355e8569",
           "source_url": "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips",
           "source_title": "英国 Fractile 完成 7.2 亿美元融资，在 AI 芯片竞赛中占据优势",
@@ -953,14 +1010,6 @@
           "source_content_hash": "97c1f5cc5dda1d68",
           "quote": "Thrive Capital, Founders Fund, Lightspeed and Redpoint co-led the round.",
           "quote_hash": "ea6bb384a47cf21cbbbf5c4cf629c2d466cddb2aeb73964f923340e31bba8081"
-        },
-        {
-          "source_id": "FISRC-3491226e16a1391a",
-          "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398456/0/en/nominal-raises-240m-at-a-3b-valuation-to-build-the-intelligence-platform-for-hardware-engineering.html",
-          "source_title": "Nominal Raises $240M at a $3B Valuation to Build the Intelligence Platform for Hardware Engineering",
-          "source_content_hash": "661a69b2d4192044",
-          "quote": "Other major investors include Lux Capital, Sequoia, General Catalyst, Founders Fund, Avenir, Salesforce Ventures, M13, Lockheed Martin Ventures, Red Glass Ventures, PSP Growth, and Deployment Capital.",
-          "quote_hash": "1842d3b44f66bd838961f42a21921aa1e8703bf5bbe896228e91787e10d8a96a"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -971,7 +1020,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[11].role": {
+        "activities[12].role": {
           "text": "Series G 联合领投",
           "source_hash": "d03da19d02714cf77e37284de95dbf8c86ae5350948e27e5dea2ad3728bfd765",
           "provider": "deepseek",

@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-11-23T05:32:48.334Z",
-    "latestDataDate": "2026-12-06",
-    "currentDate": "2026-12-06",
-    "eventCount": 4641,
+    "latestDataDate": "2026-12-07",
+    "currentDate": "2026-12-07",
+    "eventCount": 4647,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,16 +63,18 @@
       "canonical"
     ],
     "eventIds": [
+      "EV-2f6569e5855d5cab",
       "EV-d4b0dd4de320089a"
     ],
     "viewpointIds": [],
     "classificationRefs": [],
     "relatedEntityIds": [],
     "firstSeen": "2026-09-09",
-    "lastSeen": "2026-09-26",
+    "lastSeen": "2026-12-07",
     "relationIds": [],
     "groupedEventIds": {
       "fundingAcquisition": [
+        "EV-2f6569e5855d5cab",
         "EV-d4b0dd4de320089a"
       ],
       "deployments": [],
@@ -83,6 +85,57 @@
       "other": []
     },
     "timeline": [
+      {
+        "id": "EV-2f6569e5855d5cab",
+        "dataDate": "2026-12-07",
+        "date": "2026-11-30",
+        "eventType": "funding",
+        "eventTypeLabel": "融资",
+        "eventGroup": "融资与并购",
+        "status": "pending_verification",
+        "statusLabel": "待核验",
+        "title": "端侧AI公司影微创新完成超10亿元C轮融资，半年累计超20亿元",
+        "displayTags": [
+          {
+            "dimensionId": "product_form",
+            "dimensionName": "产品形态",
+            "id": "model",
+            "name": "模型",
+            "entityIds": [
+              "EN-5b7c592cfe4fd6c6"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          },
+          {
+            "dimensionId": "technology",
+            "dimensionName": "技术",
+            "id": "on_device",
+            "name": "端侧",
+            "entityIds": [
+              "EN-5b7c592cfe4fd6c6"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          },
+          {
+            "dimensionId": "deployment_model",
+            "dimensionName": "部署形态",
+            "id": "edge_device",
+            "name": "边缘与端侧",
+            "entityIds": [
+              "EN-5b7c592cfe4fd6c6"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "entityIds": [
+          "EN-4ceaa1aa363f0c74",
+          "EN-5b7c592cfe4fd6c6",
+          "EN-2c941e17c27e4ee9"
+        ]
+      },
       {
         "id": "EV-d4b0dd4de320089a",
         "dataDate": "2026-09-26",
