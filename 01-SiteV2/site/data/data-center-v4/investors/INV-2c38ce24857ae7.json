@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:03:35.632Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,9 +61,9 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 7,
+    "current_round_count": 8,
     "historical_or_ambiguous_count": 2,
-    "portfolio_company_count": 5,
+    "portfolio_company_count": 6,
     "market_regions": [
       "GLOBAL"
     ],
@@ -73,7 +73,7 @@
     "latest_disclosed_at": "2026-11-30",
     "role_counts": {
       "historical_or_ambiguous": 2,
-      "participant": 7
+      "participant": 8
     },
     "round_codes": [
       "seed",
@@ -84,6 +84,11 @@
     "portfolio_companies": [
       {
         "entity_id": "EN-caace168219ba2e2",
+        "canonical_entity_id": "",
+        "name": "Boltz"
+      },
+      {
+        "entity_id": "EN-83402a834f94894c",
         "canonical_entity_id": "",
         "name": "Boltz"
       },
@@ -146,6 +151,46 @@
             "source_content_hash": "35b1ba6584d27813906d641275f550836224be3e044e079e07af638458260ffa",
             "quote": "Returning investors Andreessen Horowitz, Amplify Partners, Zetta Venture Partners and Obvious Ventures participated in the round.",
             "quote_hash": "0d22bd6c468b441dd023fc16ddc1916f173899dd6aa6d78d8a8e6015ce018071"
+          }
+        ]
+      },
+      {
+        "activity_id": "IA-821229c69798ef0e",
+        "funding_insight_id": "FI-0be8c76ebbce8320",
+        "event_ids": [
+          "EV-381263d516b3d001"
+        ],
+        "company_entity_id": "EN-83402a834f94894c",
+        "company_canonical_entity_id": "",
+        "company_name": "Boltz",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "Series A",
+        "amount_original": "1.1 亿美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 110000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1.1 亿美元"
+        },
+        "announced_at": "2026-11-28",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-d00bd423b4d13a6f",
+            "source_url": "https://www.lw.com/en/news/2026/11/latham-watkins-advises-boltz-on-series-a",
+            "source_title": "Latham & Watkins Advises Boltz on US$110 Million Series A",
+            "source_content_hash": "d2cb6f2a27ce12b6",
+            "quote": "with participation from existing investors including Andreessen Horowitz, Amplify Partners, Zetta Venture Partners, and Obvious Ventures, and new investors including Greycroft, F-Prime Capital, Hummingbird, and Benchling",
+            "quote_hash": "c467180a3a853930732ed7992753e2a87ca1ef9e7f65e6801ecfdbc01e1712be"
           }
         ]
       },
@@ -464,6 +509,14 @@
         "quote_hash": "0d22bd6c468b441dd023fc16ddc1916f173899dd6aa6d78d8a8e6015ce018071"
       },
       {
+        "source_id": "FISRC-d00bd423b4d13a6f",
+        "source_url": "https://www.lw.com/en/news/2026/11/latham-watkins-advises-boltz-on-series-a",
+        "source_title": "Latham & Watkins Advises Boltz on US$110 Million Series A",
+        "source_content_hash": "d2cb6f2a27ce12b6",
+        "quote": "with participation from existing investors including Andreessen Horowitz, Amplify Partners, Zetta Venture Partners, and Obvious Ventures, and new investors including Greycroft, F-Prime Capital, Hummingbird, and Benchling",
+        "quote_hash": "c467180a3a853930732ed7992753e2a87ca1ef9e7f65e6801ecfdbc01e1712be"
+      },
+      {
         "source_id": "FISRC-ece11f408f6f43fa",
         "source_url": "https://dealroom.co/news/174542-london-s-boltz-raises-110m-series-a-led-by-bessemer-to-scale-its-ai-mode/",
         "source_title": "London's Boltz raises $110M Series A led by Bessemer to scale its AI models for drug discovery",
@@ -595,12 +648,12 @@
           "source_id": "FISRC-40dfd1636ee57673"
         },
         {
-          "description": "融资来源记录：Boltz · A轮 · 2026-11-19 · 本轮参投 · $110m。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-ece11f408f6f43fa"
+          "description": "融资来源记录：Boltz · A轮 · 2026-11-28 · 本轮参投 · 1.1 亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-d00bd423b4d13a6f"
         },
         {
-          "description": "融资来源记录：Modal · D轮 · 2026-10-14 · 本轮参投 · $750 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-b54b83abf2f3608c"
+          "description": "融资来源记录：Boltz · A轮 · 2026-11-19 · 本轮参投 · $110m。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-ece11f408f6f43fa"
         }
       ],
       "contacts": [
@@ -646,20 +699,20 @@
           "quote_hash": "0d22bd6c468b441dd023fc16ddc1916f173899dd6aa6d78d8a8e6015ce018071"
         },
         {
+          "source_id": "FISRC-d00bd423b4d13a6f",
+          "source_url": "https://www.lw.com/en/news/2026/11/latham-watkins-advises-boltz-on-series-a",
+          "source_title": "Latham & Watkins Advises Boltz on US$110 Million Series A",
+          "source_content_hash": "d2cb6f2a27ce12b6",
+          "quote": "with participation from existing investors including Andreessen Horowitz, Amplify Partners, Zetta Venture Partners, and Obvious Ventures, and new investors including Greycroft, F-Prime Capital, Hummingbird, and Benchling",
+          "quote_hash": "c467180a3a853930732ed7992753e2a87ca1ef9e7f65e6801ecfdbc01e1712be"
+        },
+        {
           "source_id": "FISRC-ece11f408f6f43fa",
           "source_url": "https://dealroom.co/news/174542-london-s-boltz-raises-110m-series-a-led-by-bessemer-to-scale-its-ai-mode/",
           "source_title": "London's Boltz raises $110M Series A led by Bessemer to scale its AI models for drug discovery",
           "source_content_hash": "4d4ce7485589656c",
           "quote": "Existing backers Andreessen Horowitz, Amplify Partners, Zetta Venture Partners and Obvious Ventures all invested again, joined by new investors Greycroft, F-Prime Capital, Hummingbird and Benchling.",
           "quote_hash": "4b28dd02a98f9f115f803e30da9d2ec984ae0c711524bb8f91646d38a888440f"
-        },
-        {
-          "source_id": "FISRC-b54b83abf2f3608c",
-          "source_url": "https://modal.com/blog/1-billion-annualized-run-rate-series-d",
-          "source_title": "Modal crosses $1B in Annualized Run Rate and raises $750M Series D",
-          "source_content_hash": "ef996bef620416ce",
-          "quote": "including Menlo Ventures, General Catalyst, Redpoint, Lux Capital, Amplify Partners, and Bain Capital Ventures.",
-          "quote_hash": "70643ce7995b337732d2320fe1a0146d9b001afb6cf48b6fd70308dddf300333"
         }
       ],
       "last_verified_at": "2026-09-25",

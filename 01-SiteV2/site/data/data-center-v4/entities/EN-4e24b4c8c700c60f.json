@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:03:35.632Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -54,7 +54,7 @@
   },
   "entity": {
     "id": "EN-4e24b4c8c700c60f",
-    "name": "Santa Clara",
+    "name": "SANTA CLARA",
     "entityType": "organization_candidate",
     "typeLabel": "公司与机构",
     "aliases": [],
@@ -63,6 +63,7 @@
       "canonical"
     ],
     "eventIds": [
+      "EV-0df00397b08fb40a",
       "EV-73dd24ff36008b7d",
       "EV-a81c5dc2e9abff3a",
       "EV-74aab2334332882a",
@@ -74,10 +75,11 @@
     "classificationRefs": [],
     "relatedEntityIds": [],
     "firstSeen": "2026-01-21",
-    "lastSeen": "2026-10-02",
+    "lastSeen": "2026-12-05",
     "relationIds": [],
     "groupedEventIds": {
       "fundingAcquisition": [
+        "EV-0df00397b08fb40a",
         "EV-73dd24ff36008b7d",
         "EV-74aab2334332882a",
         "EV-0319b53ac4d33276",
@@ -93,6 +95,35 @@
       "other": []
     },
     "timeline": [
+      {
+        "id": "EV-0df00397b08fb40a",
+        "dataDate": "2026-12-05",
+        "date": "2026-11-30",
+        "eventType": "funding",
+        "eventTypeLabel": "融资",
+        "eventGroup": "融资与并购",
+        "status": "completed",
+        "statusLabel": "已完成",
+        "title": "NUVACORE 将融资逾 2 亿美元，重新定义 AI 时代的 CPU 性能",
+        "displayTags": [
+          {
+            "dimensionId": "product_form",
+            "dimensionName": "产品形态",
+            "id": "chip_accelerator",
+            "name": "芯片与加速器",
+            "entityIds": [
+              "EN-a552fa567209f7e9"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "entityIds": [
+          "EN-f8ee447a7dfc634b",
+          "EN-a552fa567209f7e9",
+          "EN-4e24b4c8c700c60f"
+        ]
+      },
       {
         "id": "EV-73dd24ff36008b7d",
         "dataDate": "2026-10-02",

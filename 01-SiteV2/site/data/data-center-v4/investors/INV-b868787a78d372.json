@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:03:35.632Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,23 +61,29 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-07-22",
-    "latest_disclosed_at": "2026-07-22",
+    "latest_disclosed_at": "2026-12-01",
     "role_counts": {
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
-      "series_a"
+      "series_a",
+      "undisclosed"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-d76e458817fb86cc",
+        "canonical_entity_id": "",
+        "name": "Eon"
+      },
       {
         "entity_id": "EN-d27608cca9b65f91",
         "canonical_entity_id": "",
@@ -85,6 +91,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-3bdae3dd2d8b8645",
+        "funding_insight_id": "FI-4535d3465f612b8f",
+        "event_ids": [
+          "EV-99630f7396d641d6"
+        ],
+        "company_entity_id": "EN-d76e458817fb86cc",
+        "company_canonical_entity_id": "",
+        "company_name": "Eon",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "$250 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 250000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "2.5 亿美元"
+        },
+        "announced_at": "2026-12-01",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-f38ec498a2fc492e",
+            "source_url": "https://www.calcalistech.com/ctechnews/article/rygrlr2jql",
+            "source_title": "Eon 以 70 亿美元估值融资 2.5 亿美元，AI 雄心推动扩张",
+            "source_content_hash": "7457a1d998b7180fa9603ecd8867e281212d0cffb70ba9f48ecc71d0dc0960da",
+            "quote": "led by Georgian with significant participation from existing investor Swish Ventures",
+            "quote_hash": "9e0a44063ba800d2f752816e2c753d4fe810d205d73279b30b6853c99b4911dc"
+          }
+        ]
+      },
       {
         "activity_id": "IA-0480ca33bc89b42f",
         "funding_insight_id": "FI-25422dbadb01919a",
@@ -128,6 +174,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-f38ec498a2fc492e",
+        "source_url": "https://www.calcalistech.com/ctechnews/article/rygrlr2jql",
+        "source_title": "Eon 以 70 亿美元估值融资 2.5 亿美元，AI 雄心推动扩张",
+        "source_content_hash": "7457a1d998b7180fa9603ecd8867e281212d0cffb70ba9f48ecc71d0dc0960da",
+        "quote": "led by Georgian with significant participation from existing investor Swish Ventures",
+        "quote_hash": "9e0a44063ba800d2f752816e2c753d4fe810d205d73279b30b6853c99b4911dc"
+      },
+      {
         "source_id": "FISRC-e192dd3fe1a72590",
         "source_url": "https://www.glow.io/news/glow-emerges-from-stealth-with-180-million",
         "source_title": "Glow 结束隐身模式，融资 1.8 亿美元，旨在 AI 时代重塑终端安全",
@@ -157,6 +211,10 @@
         {
           "description": "Glow 官方公告将 Swish Ventures 列为该公司 $180M 融资的参与方；融资总额为 Glow 公司融资额，不代表该参与方的出资额。",
           "source_id": "swish-glow-financing"
+        },
+        {
+          "description": "融资来源记录：Eon · 轮次未披露 · 2026-12-01 · 本轮参投 · $250 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-f38ec498a2fc492e"
         },
         {
           "description": "融资来源记录：Glow · A轮 · 2026-07-22 · 本轮参投 · $180 million。这是本库收录的披露案例，不代表完整投资组合。",
@@ -192,6 +250,14 @@
           "source_content_hash": "a62566555f1bb40b15822a80d3eaca9b6f94cf4688825609eba8b511131c5101",
           "quote": "Swish GP L.P. n/a Street Address 1 Street Address 2 3 Magen Kalman Aluf St. City State/Province/Country ZIP/PostalCode Tel Aviv-Jaffa ISRAEL 00000 Relationship: Executive Officer Director X Promoter Clarification of Response (if Necessary): General Partner",
           "quote_hash": "5d42e5818a9caf63562903ed0f32d5529f35f3c492a9d3becde3adf4f6159a95"
+        },
+        {
+          "source_id": "FISRC-f38ec498a2fc492e",
+          "source_url": "https://www.calcalistech.com/ctechnews/article/rygrlr2jql",
+          "source_title": "Eon 以 70 亿美元估值融资 2.5 亿美元，AI 雄心推动扩张",
+          "source_content_hash": "7457a1d998b7180fa9603ecd8867e281212d0cffb70ba9f48ecc71d0dc0960da",
+          "quote": "led by Georgian with significant participation from existing investor Swish Ventures",
+          "quote_hash": "9e0a44063ba800d2f752816e2c753d4fe810d205d73279b30b6853c99b4911dc"
         },
         {
           "source_id": "FISRC-e192dd3fe1a72590",

@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:03:35.632Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,7 +61,7 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 3,
+    "current_round_count": 4,
     "historical_or_ambiguous_count": 0,
     "portfolio_company_count": 3,
     "market_regions": [
@@ -70,9 +70,9 @@
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-05-05",
-    "latest_disclosed_at": "2026-09-24",
+    "latest_disclosed_at": "2026-11-28",
     "role_counts": {
-      "participant": 3
+      "participant": 4
     },
     "round_codes": [
       "multi_round",
@@ -96,6 +96,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-956d31a0a5bcf2d1",
+        "funding_insight_id": "FI-1e7f77f47bf2548e",
+        "event_ids": [
+          "EV-0bb283bb4a541115"
+        ],
+        "company_entity_id": "EN-ae3d8efc01c7627d",
+        "company_canonical_entity_id": "",
+        "company_name": "Astrocade",
+        "round": "多轮融资",
+        "round_code": "multi_round",
+        "round_original": "A 轮与 B 轮合计",
+        "amount_original": "$12 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 12000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1200 万美元"
+        },
+        "announced_at": "2026-11-28",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-1811bc88b6a13090",
+            "source_url": "https://www.astrocade.com/blog/astrocade-raises-56m-funding",
+            "source_title": "Astrocade Raises $56M in New Funding to Build a New Era of Interactive Entertainment",
+            "source_content_hash": "693c6512091f05ff",
+            "quote": "The funding includes a Series B led by Sequoia Capital and a Series A led by Sea, with participation from Google's AI Futures Fund, NVIDIA, LG Technology Ventures, Dentsu Ventures, Conviction Embed, Chaac Ventures, Rogue VC, and many more",
+            "quote_hash": "15cdeb52626e3d0522d7cb1d21a7ed845e2cac856054fcdf352272c0d7fb4a8f"
+          }
+        ]
+      },
       {
         "activity_id": "IA-b2e0fb1906f7dd99",
         "funding_insight_id": "FI-ba9adf4a4c9d49c3",
@@ -219,6 +259,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-1811bc88b6a13090",
+        "source_url": "https://www.astrocade.com/blog/astrocade-raises-56m-funding",
+        "source_title": "Astrocade 融资 5600 万美元，用于打造互动娱乐新时代",
+        "source_content_hash": "693c6512091f05ffa16b907ec04a3e307326051b109c094cbc783d00543e7a71",
+        "quote": "The funding includes a Series B led by Sequoia Capital and a Series A led by Sea, with participation from Google's AI Futures Fund, NVIDIA, LG Technology Ventures, Dentsu Ventures, Conviction Embed, Chaac Ventures, Rogue VC, and many more",
+        "quote_hash": "15cdeb52626e3d0522d7cb1d21a7ed845e2cac856054fcdf352272c0d7fb4a8f"
+      },
+      {
         "source_id": "FISRC-3372eff279ee29db",
         "source_url": "https://www.bighatbio.com/news/bighat-biosciences-announces-75-million-series-c-financing",
         "source_title": "BigHat Biosciences 宣布完成 7500 万美元 C 轮融资，以推进 AI 设计的治疗药物和领先的智能体数据平台，用于快速蛋白质设计",
@@ -233,14 +281,6 @@
         "source_content_hash": "1335412447baff3bb277c848e9b44b65104b5c73a088edea02c4483b70164744",
         "quote": "New investors Qumra Capital, SoftBank Vision Fund 2, Hitachi Ventures and LG Technology Ventures joined the round",
         "quote_hash": "d5be7f5cb4019d51ad8e98d3a313040c2d36f4907ad52a8b93520922e8711733"
-      },
-      {
-        "source_id": "FISRC-1811bc88b6a13090",
-        "source_url": "https://www.astrocade.com/blog/astrocade-raises-56m-funding",
-        "source_title": "Astrocade 融资 5600 万美元，用于打造互动娱乐新时代",
-        "source_content_hash": "693c6512091f05ffa16b907ec04a3e307326051b109c094cbc783d00543e7a71",
-        "quote": "The funding includes a Series B led by Sequoia Capital and a Series A led by Sea, with participation from Google's AI Futures Fund, NVIDIA, LG Technology Ventures, Dentsu Ventures, Conviction Embed, Chaac Ventures, Rogue VC, and many more",
-        "quote_hash": "15cdeb52626e3d0522d7cb1d21a7ed845e2cac856054fcdf352272c0d7fb4a8f"
       }
     ],
     "public_profile": {
@@ -287,16 +327,16 @@
           "source_id": "about"
         },
         {
+          "description": "融资来源记录：Astrocade · 多轮融资 · 2026-11-28 · 本轮参投 · $12 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-1811bc88b6a13090"
+        },
+        {
           "description": "融资来源记录：BigHat Biosciences · C轮 · 2026-09-24 · 本轮参投 · $75 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-3372eff279ee29db"
         },
         {
           "description": "融资来源记录：Zenity · C轮 · 2026-08-03 · 本轮参投 · $125 Million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-7bf361b38b905ca3"
-        },
-        {
-          "description": "融资来源记录：Astrocade · 多轮融资 · 2026-05-05 · 本轮参投 · $56M。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-1811bc88b6a13090"
         }
       ],
       "contacts": [
@@ -318,6 +358,14 @@
           "quote_hash": "b3e026bc23a67a105ee4769357831abbd5c7ea1d756925beda525ba539955aa6"
         },
         {
+          "source_id": "FISRC-1811bc88b6a13090",
+          "source_url": "https://www.astrocade.com/blog/astrocade-raises-56m-funding",
+          "source_title": "Astrocade Raises $56M in New Funding to Build a New Era of Interactive Entertainment",
+          "source_content_hash": "693c6512091f05ff",
+          "quote": "The funding includes a Series B led by Sequoia Capital and a Series A led by Sea, with participation from Google's AI Futures Fund, NVIDIA, LG Technology Ventures, Dentsu Ventures, Conviction Embed, Chaac Ventures, Rogue VC, and many more",
+          "quote_hash": "15cdeb52626e3d0522d7cb1d21a7ed845e2cac856054fcdf352272c0d7fb4a8f"
+        },
+        {
           "source_id": "FISRC-3372eff279ee29db",
           "source_url": "https://www.bighatbio.com/news/bighat-biosciences-announces-75-million-series-c-financing",
           "source_title": "BigHat Biosciences 宣布完成 7500 万美元 C 轮融资，以推进 AI 设计的治疗药物和领先的智能体数据平台，用于快速蛋白质设计",
@@ -332,14 +380,6 @@
           "source_content_hash": "1335412447baff3bb277c848e9b44b65104b5c73a088edea02c4483b70164744",
           "quote": "New investors Qumra Capital, SoftBank Vision Fund 2, Hitachi Ventures and LG Technology Ventures joined the round",
           "quote_hash": "d5be7f5cb4019d51ad8e98d3a313040c2d36f4907ad52a8b93520922e8711733"
-        },
-        {
-          "source_id": "FISRC-1811bc88b6a13090",
-          "source_url": "https://www.astrocade.com/blog/astrocade-raises-56m-funding",
-          "source_title": "Astrocade 融资 5600 万美元，用于打造互动娱乐新时代",
-          "source_content_hash": "693c6512091f05ffa16b907ec04a3e307326051b109c094cbc783d00543e7a71",
-          "quote": "The funding includes a Series B led by Sequoia Capital and a Series A led by Sea, with participation from Google's AI Futures Fund, NVIDIA, LG Technology Ventures, Dentsu Ventures, Conviction Embed, Chaac Ventures, Rogue VC, and many more",
-          "quote_hash": "15cdeb52626e3d0522d7cb1d21a7ed845e2cac856054fcdf352272c0d7fb4a8f"
         }
       ],
       "last_verified_at": "2026-10-02",

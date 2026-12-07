@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:03:35.632Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,9 +61,9 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 2,
+    "current_round_count": 3,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
@@ -72,7 +72,7 @@
     "first_disclosed_at": "2026-11-19",
     "latest_disclosed_at": "2026-11-30",
     "role_counts": {
-      "participant": 2
+      "participant": 3
     },
     "round_codes": [
       "series_a"
@@ -80,6 +80,11 @@
     "portfolio_companies": [
       {
         "entity_id": "EN-caace168219ba2e2",
+        "canonical_entity_id": "",
+        "name": "Boltz"
+      },
+      {
+        "entity_id": "EN-83402a834f94894c",
         "canonical_entity_id": "",
         "name": "Boltz"
       }
@@ -122,6 +127,46 @@
             "source_content_hash": "d2cb6f2a27ce12b6",
             "quote": "new investors including Greycroft, F-Prime Capital, Hummingbird, and Benchling.",
             "quote_hash": "da6f124619f7b347cec7ddc72f6638dfcd64fb4a7f04a0ecf23c75fb5c91dfa3"
+          }
+        ]
+      },
+      {
+        "activity_id": "IA-1efeee2554707c45",
+        "funding_insight_id": "FI-0be8c76ebbce8320",
+        "event_ids": [
+          "EV-381263d516b3d001"
+        ],
+        "company_entity_id": "EN-83402a834f94894c",
+        "company_canonical_entity_id": "",
+        "company_name": "Boltz",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "Series A",
+        "amount_original": "1.1 亿美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 110000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1.1 亿美元"
+        },
+        "announced_at": "2026-11-28",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-d00bd423b4d13a6f",
+            "source_url": "https://www.lw.com/en/news/2026/11/latham-watkins-advises-boltz-on-series-a",
+            "source_title": "Latham & Watkins Advises Boltz on US$110 Million Series A",
+            "source_content_hash": "d2cb6f2a27ce12b6",
+            "quote": "with participation from existing investors including Andreessen Horowitz, Amplify Partners, Zetta Venture Partners, and Obvious Ventures, and new investors including Greycroft, F-Prime Capital, Hummingbird, and Benchling",
+            "quote_hash": "c467180a3a853930732ed7992753e2a87ca1ef9e7f65e6801ecfdbc01e1712be"
           }
         ]
       },
@@ -174,6 +219,14 @@
         "source_content_hash": "d2cb6f2a27ce12b6",
         "quote": "new investors including Greycroft, F-Prime Capital, Hummingbird, and Benchling.",
         "quote_hash": "da6f124619f7b347cec7ddc72f6638dfcd64fb4a7f04a0ecf23c75fb5c91dfa3"
+      },
+      {
+        "source_id": "FISRC-d00bd423b4d13a6f",
+        "source_url": "https://www.lw.com/en/news/2026/11/latham-watkins-advises-boltz-on-series-a",
+        "source_title": "Latham & Watkins Advises Boltz on US$110 Million Series A",
+        "source_content_hash": "d2cb6f2a27ce12b6",
+        "quote": "with participation from existing investors including Andreessen Horowitz, Amplify Partners, Zetta Venture Partners, and Obvious Ventures, and new investors including Greycroft, F-Prime Capital, Hummingbird, and Benchling",
+        "quote_hash": "c467180a3a853930732ed7992753e2a87ca1ef9e7f65e6801ecfdbc01e1712be"
       },
       {
         "source_id": "FISRC-ece11f408f6f43fa",

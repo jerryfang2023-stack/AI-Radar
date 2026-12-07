@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:03:35.632Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,30 +61,77 @@
     "investor_kind_label": "个人投资者",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-07-16",
-    "latest_disclosed_at": "2026-07-16",
+    "latest_disclosed_at": "2026-12-04",
     "role_counts": {
-      "other_current_round": 1
+      "other_current_round": 1,
+      "participant": 1
     },
     "round_codes": [
-      "seed"
+      "seed",
+      "undisclosed"
     ],
     "portfolio_companies": [
       {
         "entity_id": "EN-2a920347dfcf07a7",
         "canonical_entity_id": "EN-2a920347dfcf07a7",
         "name": "Aina"
+      },
+      {
+        "entity_id": "FICO-cc8a0e5717b9de78",
+        "canonical_entity_id": "",
+        "name": "Magic Inc"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-9920919b89f3c748",
+        "funding_insight_id": "FI-e61dcfa17c03f3eb",
+        "event_ids": [
+          "EV-ea12be3f327657a3"
+        ],
+        "company_entity_id": "FICO-cc8a0e5717b9de78",
+        "company_canonical_entity_id": "",
+        "company_name": "Magic Inc",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "$11 M",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 11000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1100 万美元"
+        },
+        "announced_at": "2026-12-04",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-90b0ce849b0ede20",
+            "source_url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/",
+            "source_title": "Gaurav Munjal 的新消费级 AI 初创公司 Magic 融资 1100 万美元",
+            "source_content_hash": "7e61bb4abea539c4969c5620baac8acf45ee6b70c73717ab910c0370cb672cc8",
+            "quote": "The angels included Groww cofounder Lalit Keshre, CRED founder Kunal Shah, Dream11 cofounder Harsh Jain, Udaan cofounder Sujeet Kumar, Razorpay cofounders Harshil Mathur and Shashank Kumar, Mamaearth cofounder Varun Alagh, and comedian Samay Raina.",
+            "quote_hash": "e691d63dbef3d91eb4db665edeff0cec9cfa9dd9bc01bbd15e8e98b58d00a5b8"
+          }
+        ]
+      },
       {
         "activity_id": "IA-6cecba34bbe7e8c5",
         "funding_insight_id": "FI-20e67383e8533b80",
@@ -128,6 +175,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-90b0ce849b0ede20",
+        "source_url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/",
+        "source_title": "Gaurav Munjal 的新消费级 AI 初创公司 Magic 融资 1100 万美元",
+        "source_content_hash": "7e61bb4abea539c4969c5620baac8acf45ee6b70c73717ab910c0370cb672cc8",
+        "quote": "The angels included Groww cofounder Lalit Keshre, CRED founder Kunal Shah, Dream11 cofounder Harsh Jain, Udaan cofounder Sujeet Kumar, Razorpay cofounders Harshil Mathur and Shashank Kumar, Mamaearth cofounder Varun Alagh, and comedian Samay Raina.",
+        "quote_hash": "e691d63dbef3d91eb4db665edeff0cec9cfa9dd9bc01bbd15e8e98b58d00a5b8"
+      },
+      {
         "source_id": "FISRC-9e755507b523ddb2",
         "source_url": "https://inc42.com/buzz/aina-raises-5-5-mn-from-info-edge-ventures-360-one-asset-to-build-ai-native-interfaces/",
         "source_title": "Aina 从 Info Edge 等机构融资 550 万美元，用于构建 AI 硬件接口",
@@ -166,6 +221,10 @@
           "source_id": "PFSRC-INV-6881615eec556a-1"
         },
         {
+          "description": "融资来源记录：Magic Inc · 轮次未披露 · 2026-12-04 · 本轮参投 · $11 M。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-90b0ce849b0ede20"
+        },
+        {
           "description": "融资来源记录：Aina · 种子轮 · 2026-07-16 · 本轮天使投资人 · 550万美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-9e755507b523ddb2"
         }
@@ -186,6 +245,14 @@
           "source_content_hash": "5c094d866d3a9890c31e57afd89c80648b82fa55e114bcf13eb00bdf1ad61bff",
           "quote": "Harshil Mathur CEO and Co-founder",
           "quote_hash": "15d6d76fb1a6799d49f6d6f0a67fb922783ee821eae3dbf6be8ee522040c9d82"
+        },
+        {
+          "source_id": "FISRC-90b0ce849b0ede20",
+          "source_url": "https://inc42.com/buzz/gaurav-munjals-new-consumer-ai-startup-magic-raises-11-mn-at-55-mn-valuation-_/",
+          "source_title": "Gaurav Munjal 的新消费级 AI 初创公司 Magic 融资 1100 万美元",
+          "source_content_hash": "7e61bb4abea539c4969c5620baac8acf45ee6b70c73717ab910c0370cb672cc8",
+          "quote": "The angels included Groww cofounder Lalit Keshre, CRED founder Kunal Shah, Dream11 cofounder Harsh Jain, Udaan cofounder Sujeet Kumar, Razorpay cofounders Harshil Mathur and Shashank Kumar, Mamaearth cofounder Varun Alagh, and comedian Samay Raina.",
+          "quote_hash": "e691d63dbef3d91eb4db665edeff0cec9cfa9dd9bc01bbd15e8e98b58d00a5b8"
         },
         {
           "source_id": "FISRC-9e755507b523ddb2",

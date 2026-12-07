@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:03:35.632Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -56,17 +56,17 @@
     "id": "INV-b8a0e793124952",
     "name": "Andreessen Horowitz",
     "aliases": [
-      "a16z",
-      "Andreessen Horowitz (a16z)"
+      "Andreessen Horowitz (a16z)",
+      "a16z"
     ],
     "canonical_entity_id": null,
     "investor_kind": "investment_institution",
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 48,
+    "current_round_count": 49,
     "historical_or_ambiguous_count": 11,
-    "portfolio_company_count": 41,
+    "portfolio_company_count": 43,
     "market_regions": [
       "CN",
       "GLOBAL"
@@ -74,12 +74,12 @@
     "china_market_activity_count": 1,
     "china_market_company_count": 1,
     "first_disclosed_at": "2023-04-27",
-    "latest_disclosed_at": "2026-12-03",
+    "latest_disclosed_at": "2026-12-01",
     "role_counts": {
-      "co_lead": 7,
+      "co_lead": 6,
       "historical_or_ambiguous": 11,
       "lead": 21,
-      "participant": 20
+      "participant": 22
     },
     "round_codes": [
       "multi_round",
@@ -112,6 +112,11 @@
       },
       {
         "entity_id": "EN-caace168219ba2e2",
+        "canonical_entity_id": "",
+        "name": "Boltz"
+      },
+      {
+        "entity_id": "EN-83402a834f94894c",
         "canonical_entity_id": "",
         "name": "Boltz"
       },
@@ -226,6 +231,11 @@
         "name": "OpenAI"
       },
       {
+        "entity_id": "EN-52a64a147067857e",
+        "canonical_entity_id": "",
+        "name": "Petual"
+      },
+      {
         "entity_id": "EN-9e1adfdb3b0d1064",
         "canonical_entity_id": "",
         "name": "Phaze"
@@ -303,42 +313,42 @@
     ],
     "activities": [
       {
-        "activity_id": "IA-c256c21ce18695ce",
-        "funding_insight_id": "FI-2f93a1ed88570f5e",
+        "activity_id": "IA-ed665a48d33bfa33",
+        "funding_insight_id": "FI-4c7df36f8d49f0b3",
         "event_ids": [
-          "EV-49e6e8d023de18cf"
+          "EV-cd91e09451dc9ceb"
         ],
-        "company_entity_id": "EN-7d3194f79e645c42",
-        "company_canonical_entity_id": "EN-7d3194f79e645c42",
-        "company_name": "OpenAI",
-        "round": "轮次未披露",
-        "round_code": "undisclosed",
-        "round_original": "轮次未披露",
-        "amount_original": "$50B",
+        "company_entity_id": "EN-52a64a147067857e",
+        "company_canonical_entity_id": "",
+        "company_name": "Petual",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount_original": "$25M",
         "amount_normalized": {
           "currency": "USD",
-          "value": 50000000000,
+          "value": 25000000,
           "min_value": null,
           "max_value": null,
           "unit": "base",
           "status": "exact",
-          "display_zh": "500 亿美元"
+          "display_zh": "2500 万美元"
         },
-        "announced_at": "2026-12-03",
+        "announced_at": "2026-12-01",
         "market_region": "GLOBAL",
         "china_market_match": false,
-        "disclosure_status": "partially_disclosed",
+        "disclosure_status": "disclosed",
         "scope": "current_round",
-        "role": "本轮联合领投",
-        "role_code": "co_lead",
+        "role": "本轮参投",
+        "role_code": "participant",
         "evidence": [
           {
-            "source_id": "FISRC-baca61f09ad04247",
-            "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-            "source_title": "Accelerating the next phase of AI",
-            "source_content_hash": "063bac370a005e54",
-            "quote": "SoftBank co-led the round alongside a16z, D. E. Shaw Ventures, MGX, TPG, and accounts advised by T. Rowe Price Associates, Inc.",
-            "quote_hash": "ff20c2f1776309de37196c5f3b599115f39557c805c30f96094dd461468a0294"
+            "source_id": "FISRC-50596abe2bb7c8f1",
+            "source_url": "https://www.prnewswire.com/news-releases/petual-raises-25m-series-a-led-by-iconiq-to-scale-automated-control-testing-for-internal-audit-302953591.html",
+            "source_title": "Petual 完成由 ICONIQ 领投的 2500 万美元 A 轮融资，以扩展内部审计的自动化控制测试",
+            "source_content_hash": "150a2bc7dfe907ccb2a2aa1c107700a2046b039cd15bd7647e1563a6f1011fab",
+            "quote": "today announced a $25M Series A led by ICONIQ, with participation from existing investors Andreessen Horowitz, First Round Capital, and Cowboy Ventures",
+            "quote_hash": "70bdd5c491394c4344d0f724e789dd446ccc8336d39645463189ef0a7546c3b9"
           }
         ]
       },
@@ -379,6 +389,46 @@
             "source_content_hash": "35b1ba6584d27813906d641275f550836224be3e044e079e07af638458260ffa",
             "quote": "Returning investors Andreessen Horowitz, Amplify Partners, Zetta Venture Partners and Obvious Ventures participated in the round.",
             "quote_hash": "0d22bd6c468b441dd023fc16ddc1916f173899dd6aa6d78d8a8e6015ce018071"
+          }
+        ]
+      },
+      {
+        "activity_id": "IA-d3bf0834e67f81a4",
+        "funding_insight_id": "FI-0be8c76ebbce8320",
+        "event_ids": [
+          "EV-381263d516b3d001"
+        ],
+        "company_entity_id": "EN-83402a834f94894c",
+        "company_canonical_entity_id": "",
+        "company_name": "Boltz",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "Series A",
+        "amount_original": "1.1 亿美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 110000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1.1 亿美元"
+        },
+        "announced_at": "2026-11-28",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-d00bd423b4d13a6f",
+            "source_url": "https://www.lw.com/en/news/2026/11/latham-watkins-advises-boltz-on-series-a",
+            "source_title": "Latham & Watkins Advises Boltz on US$110 Million Series A",
+            "source_content_hash": "d2cb6f2a27ce12b6",
+            "quote": "with participation from existing investors including Andreessen Horowitz, Amplify Partners, Zetta Venture Partners, and Obvious Ventures, and new investors including Greycroft, F-Prime Capital, Hummingbird, and Benchling",
+            "quote_hash": "c467180a3a853930732ed7992753e2a87ca1ef9e7f65e6801ecfdbc01e1712be"
           }
         ]
       },
@@ -2650,12 +2700,12 @@
     ],
     "evidence": [
       {
-        "source_id": "FISRC-baca61f09ad04247",
-        "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-        "source_title": "Accelerating the next phase of AI",
-        "source_content_hash": "063bac370a005e54",
-        "quote": "SoftBank co-led the round alongside a16z, D. E. Shaw Ventures, MGX, TPG, and accounts advised by T. Rowe Price Associates, Inc.",
-        "quote_hash": "ff20c2f1776309de37196c5f3b599115f39557c805c30f96094dd461468a0294"
+        "source_id": "FISRC-50596abe2bb7c8f1",
+        "source_url": "https://www.prnewswire.com/news-releases/petual-raises-25m-series-a-led-by-iconiq-to-scale-automated-control-testing-for-internal-audit-302953591.html",
+        "source_title": "Petual 完成由 ICONIQ 领投的 2500 万美元 A 轮融资，以扩展内部审计的自动化控制测试",
+        "source_content_hash": "150a2bc7dfe907ccb2a2aa1c107700a2046b039cd15bd7647e1563a6f1011fab",
+        "quote": "today announced a $25M Series A led by ICONIQ, with participation from existing investors Andreessen Horowitz, First Round Capital, and Cowboy Ventures",
+        "quote_hash": "70bdd5c491394c4344d0f724e789dd446ccc8336d39645463189ef0a7546c3b9"
       },
       {
         "source_id": "FISRC-40dfd1636ee57673",
@@ -2664,6 +2714,14 @@
         "source_content_hash": "35b1ba6584d27813906d641275f550836224be3e044e079e07af638458260ffa",
         "quote": "Returning investors Andreessen Horowitz, Amplify Partners, Zetta Venture Partners and Obvious Ventures participated in the round.",
         "quote_hash": "0d22bd6c468b441dd023fc16ddc1916f173899dd6aa6d78d8a8e6015ce018071"
+      },
+      {
+        "source_id": "FISRC-d00bd423b4d13a6f",
+        "source_url": "https://www.lw.com/en/news/2026/11/latham-watkins-advises-boltz-on-series-a",
+        "source_title": "Latham & Watkins Advises Boltz on US$110 Million Series A",
+        "source_content_hash": "d2cb6f2a27ce12b6",
+        "quote": "with participation from existing investors including Andreessen Horowitz, Amplify Partners, Zetta Venture Partners, and Obvious Ventures, and new investors including Greycroft, F-Prime Capital, Hummingbird, and Benchling",
+        "quote_hash": "c467180a3a853930732ed7992753e2a87ca1ef9e7f65e6801ecfdbc01e1712be"
       },
       {
         "source_id": "FISRC-2cce17f778912ab3",
@@ -3235,16 +3293,16 @@
           "source_id": "a16z_about"
         },
         {
-          "description": "融资来源记录：OpenAI · 轮次未披露 · 2026-12-03 · 本轮联合领投 · $50B。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-baca61f09ad04247"
+          "description": "融资来源记录：Petual · A轮 · 2026-12-01 · 本轮参投 · $25M。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-50596abe2bb7c8f1"
         },
         {
           "description": "融资来源记录：Boltz · A轮 · 2026-11-30 · 本轮参投 · $110 Million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-40dfd1636ee57673"
         },
         {
-          "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-27 · 本轮参投 · 50亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-2cce17f778912ab3"
+          "description": "融资来源记录：Boltz · A轮 · 2026-11-28 · 本轮参投 · 1.1 亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-d00bd423b4d13a6f"
         }
       ],
       "contacts": [
@@ -3352,12 +3410,12 @@
           "quote_hash": "e99e0a75d100056586e1a241fc521ff6d9da626d9a7fcf9ab6dd36440c63b9bb"
         },
         {
-          "source_id": "FISRC-baca61f09ad04247",
-          "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-          "source_title": "Accelerating the next phase of AI",
-          "source_content_hash": "063bac370a005e54",
-          "quote": "SoftBank co-led the round alongside a16z, D. E. Shaw Ventures, MGX, TPG, and accounts advised by T. Rowe Price Associates, Inc.",
-          "quote_hash": "ff20c2f1776309de37196c5f3b599115f39557c805c30f96094dd461468a0294"
+          "source_id": "FISRC-50596abe2bb7c8f1",
+          "source_url": "https://www.prnewswire.com/news-releases/petual-raises-25m-series-a-led-by-iconiq-to-scale-automated-control-testing-for-internal-audit-302953591.html",
+          "source_title": "Petual 完成由 ICONIQ 领投的 2500 万美元 A 轮融资，以扩展内部审计的自动化控制测试",
+          "source_content_hash": "150a2bc7dfe907ccb2a2aa1c107700a2046b039cd15bd7647e1563a6f1011fab",
+          "quote": "today announced a $25M Series A led by ICONIQ, with participation from existing investors Andreessen Horowitz, First Round Capital, and Cowboy Ventures",
+          "quote_hash": "70bdd5c491394c4344d0f724e789dd446ccc8336d39645463189ef0a7546c3b9"
         },
         {
           "source_id": "FISRC-40dfd1636ee57673",
@@ -3368,12 +3426,12 @@
           "quote_hash": "0d22bd6c468b441dd023fc16ddc1916f173899dd6aa6d78d8a8e6015ce018071"
         },
         {
-          "source_id": "FISRC-2cce17f778912ab3",
-          "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
-          "source_title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
-          "source_content_hash": "3e7f17016bb74b55",
-          "quote": "alongside Andreessen Horowitz (a16z) and several other new investors",
-          "quote_hash": "6da991f0583b9efe74164a18b6542c8f7081a2a5b292aa482c166fe16cb84279"
+          "source_id": "FISRC-d00bd423b4d13a6f",
+          "source_url": "https://www.lw.com/en/news/2026/11/latham-watkins-advises-boltz-on-series-a",
+          "source_title": "Latham & Watkins Advises Boltz on US$110 Million Series A",
+          "source_content_hash": "d2cb6f2a27ce12b6",
+          "quote": "with participation from existing investors including Andreessen Horowitz, Amplify Partners, Zetta Venture Partners, and Obvious Ventures, and new investors including Greycroft, F-Prime Capital, Hummingbird, and Benchling",
+          "quote_hash": "c467180a3a853930732ed7992753e2a87ca1ef9e7f65e6801ecfdbc01e1712be"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -3384,7 +3442,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[48].role": {
+        "activities[49].role": {
           "text": "Seed / Series A 参投（2024年9月）",
           "source_hash": "c3411402f1e86d2923c68d0e84abce44f0b95f63b0018ba2043bab5a9d621936",
           "provider": "deepseek",
@@ -3392,7 +3450,7 @@
           "translated_at": "2026-10-06T00:56:36.371Z",
           "status": "translated"
         },
-        "activities[51].role": {
+        "activities[52].role": {
           "text": "Series D 参投",
           "source_hash": "b636fc29b68473bb47cbe6b906d501c0f7179b98e1550da39b2b1200a5ed7904",
           "provider": "deepseek",

@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:03:35.632Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -53,6 +53,33 @@
     ]
   },
   "hardware": [
+    {
+      "id": "HW-c0c7f2a67f21556f",
+      "eventId": "EV-544cb60ed7230672",
+      "dataDate": "2026-12-05",
+      "date": "2026-12-01",
+      "title": "Ixana 的 Wi-R 芯片进入量产，为 AI 眼镜和可穿戴设备提供动力",
+      "hardwareType": "semiconductor",
+      "eventType": "hardware_capacity",
+      "eventTypeLabel": "硬件产能",
+      "computeLayer": "未披露",
+      "supplier": "Ixana's Wi-R chips",
+      "customer": "未披露",
+      "processNode": "未披露",
+      "capacity": "未披露",
+      "capacityUnit": "",
+      "site": "未披露",
+      "region": "未披露",
+      "contractValue": "未披露",
+      "shipmentDate": "未披露",
+      "tags": [],
+      "sourceUrl": "https://www.business-standard.com/companies/start-ups/ixana-s-wi-r-chips-enter-mass-production-to-power-ai-glasses-wearables-126120101381_1.html",
+      "sourceName": "www.business-standard.com",
+      "sourceDate": "2026-12-01",
+      "entityIds": [
+        "EN-601c245b71bbd869"
+      ]
+    },
     {
       "id": "HW-8e3f64354ff30375",
       "eventId": "EV-5ed60b6f14a05b3e",
@@ -3739,6 +3766,73 @@
     }
   ],
   "hardwareCatalog": [
+    {
+      "id": "HWC-782ab2ce1688fca9",
+      "snapshotKey": "782ab2ce1688fca9",
+      "snapshotId": "HWS-c750689332d661f0",
+      "eventId": "EV-fa78dbc0f90d25c4",
+      "eventIds": [
+        "EV-fa78dbc0f90d25c4"
+      ],
+      "dataDate": "2026-12-05",
+      "date": "2026-12-05",
+      "title": "First Platform for Silent",
+      "subject": "Tacit",
+      "productNames": [
+        "First Platform for Silent"
+      ],
+      "hardwareType": "ai_device",
+      "factTypes": [
+        "product"
+      ],
+      "latestValues": {
+        "product": {
+          "metric_value": "93.5",
+          "unit": "$million",
+          "fact_ref": "HWF-a668c34d744522e2"
+        }
+      },
+      "factCount": 1,
+      "snapshotCount": 1,
+      "changes": [],
+      "capacityFacts": [],
+      "supplyFacts": [],
+      "specificationFacts": [
+        {
+          "data_date": "2026-12-05",
+          "hardware_fact_id": "HWF-a668c34d744522e2",
+          "fact_type": "product",
+          "observed_at": "2026-12-01",
+          "subject_entity_id": "EN-497fd753ad54a793",
+          "subject_name": "Tacit",
+          "product_entity_ids": [
+            "EN-5030a7c64504ab95"
+          ],
+          "product_names": [
+            "First Platform for Silent"
+          ],
+          "component_type": "ai_device",
+          "metric_value": "93.5",
+          "unit": "$million",
+          "source_quote": "SAN FRANCISCO, Dec. 1, 2026 /PRNewswire/ -- Tacit, the world's first platform for silent speech, today emerged from stealth with $93.5 million in funding and unveiled its first product: Tacit Founder Edition headphones, which turn any words a person silently lip syncs into text on a phone or computer.",
+          "event_refs": [
+            "EV-fa78dbc0f90d25c4"
+          ],
+          "claim_ref": "CL-7146d01e761ddf13",
+          "source_refs": [
+            "SA-ee495e4be8c63578"
+          ],
+          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-05/hardware-facts.json"
+        }
+      ],
+      "capexFacts": [],
+      "tags": [],
+      "sourceUrl": "https://www.prnewswire.com/news-releases/tacit-launches-the-worlds-first-platform-for-silent-speech-302953394.html",
+      "entityIds": [
+        "EN-497fd753ad54a793",
+        "EN-5030a7c64504ab95"
+      ]
+    },
     {
       "id": "HWC-329fcf3475ab6d1b",
       "snapshotKey": "329fcf3475ab6d1b",

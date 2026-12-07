@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:03:35.632Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,23 +61,26 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 3,
+    "current_round_count": 5,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 2,
+    "portfolio_company_count": 4,
     "market_regions": [
-      "CN"
+      "CN",
+      "GLOBAL"
     ],
-    "china_market_activity_count": 3,
-    "china_market_company_count": 2,
+    "china_market_activity_count": 4,
+    "china_market_company_count": 3,
     "first_disclosed_at": "2026-06-15",
-    "latest_disclosed_at": "2026-07-01",
+    "latest_disclosed_at": "2026-12-02",
     "role_counts": {
-      "participant": 3
+      "participant": 5
     },
     "round_codes": [
       "infrastructure",
       "multi_round",
-      "series_b2"
+      "series_b2",
+      "series_c",
+      "undisclosed"
     ],
     "portfolio_companies": [
       {
@@ -89,9 +92,100 @@
         "entity_id": "EN-e7492db096492304",
         "canonical_entity_id": "EN-e7492db096492304",
         "name": "极佳视界"
+      },
+      {
+        "entity_id": "EN-da6fab9f6018515f",
+        "canonical_entity_id": "",
+        "name": "翼华科技"
+      },
+      {
+        "entity_id": "EN-4c0c1abf2967ee08",
+        "canonical_entity_id": "",
+        "name": "影微创新"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-8260dcee238363bb",
+        "funding_insight_id": "FI-d9a622b3c3474d20",
+        "event_ids": [
+          "EV-a537849e1762c9b5"
+        ],
+        "company_entity_id": "EN-da6fab9f6018515f",
+        "company_canonical_entity_id": "",
+        "company_name": "翼华科技",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "超10亿元",
+        "amount_normalized": {
+          "currency": "CNY",
+          "value": 1000000000,
+          "min_value": 1000000000,
+          "max_value": null,
+          "unit": "base",
+          "status": "lower_bound",
+          "display_zh": "超过 10 亿元"
+        },
+        "announced_at": "2026-12-02",
+        "market_region": "CN",
+        "china_market_match": true,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-5a2aa260e79670e2",
+            "source_url": "https://news.qq.com/rain/a/20261202A06VQO00",
+            "source_title": "超10亿元融资背后：AI算力竞争为何更看重网络互联与芯片加速",
+            "source_content_hash": "6f202d915009d3bc269043b57dabe3ffb7929d83e12ae545feae3a9964cc702a",
+            "quote": "相关融资由小米产投、北京京能、万界数据、建投投资、招银国际、临港数科、中金汇融、鲁信创投、川商基金、京国瑞、金浦投资等产业资本与财务投资机构参与，泰合资本担任长期财务顾问。",
+            "quote_hash": "2933835287ef64032d060df3900a64eae5d769c21c43e194aba66076ce85be5a"
+          }
+        ]
+      },
+      {
+        "activity_id": "IA-1a1d94feb452fc9a",
+        "funding_insight_id": "FI-9fbf62eb1e1f9027",
+        "event_ids": [
+          "EV-8be5c130ed9ec396",
+          "EV-54ab11463d9844dc"
+        ],
+        "company_entity_id": "EN-4c0c1abf2967ee08",
+        "company_canonical_entity_id": "",
+        "company_name": "影微创新",
+        "round": "C轮",
+        "round_code": "series_c",
+        "round_original": "C轮",
+        "amount_original": "超过10亿元",
+        "amount_normalized": {
+          "currency": "CNY",
+          "value": 1000000000,
+          "min_value": 1000000000,
+          "max_value": null,
+          "unit": "base",
+          "status": "lower_bound",
+          "display_zh": "超过 10 亿元"
+        },
+        "announced_at": "2026-11-30",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-61334952e777d1e7",
+            "source_url": "https://www.sohu.com/a/1108247907_121423427",
+            "source_title": "端侧AI芯片公司影微创新完成C轮融资 半年累计超20亿",
+            "source_content_hash": "424ced828be08887338166a036945c2544659ac23c300b2f6a58bd9250419d10",
+            "quote": "本轮融资由诚通深改领投，苏创投、亦庄国投、建投投资、梁创投等机构跟投",
+            "quote_hash": "dd66dcf57c251795f939185704c00fd7df7e58a6316464f64e189be7839d7e17"
+          }
+        ]
+      },
       {
         "activity_id": "IA-7666beab487ed45f",
         "funding_insight_id": "FI-d94dd0bea44a17d1",
@@ -215,6 +309,22 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-5a2aa260e79670e2",
+        "source_url": "https://news.qq.com/rain/a/20261202A06VQO00",
+        "source_title": "超10亿元融资背后：AI算力竞争为何更看重网络互联与芯片加速",
+        "source_content_hash": "6f202d915009d3bc269043b57dabe3ffb7929d83e12ae545feae3a9964cc702a",
+        "quote": "相关融资由小米产投、北京京能、万界数据、建投投资、招银国际、临港数科、中金汇融、鲁信创投、川商基金、京国瑞、金浦投资等产业资本与财务投资机构参与，泰合资本担任长期财务顾问。",
+        "quote_hash": "2933835287ef64032d060df3900a64eae5d769c21c43e194aba66076ce85be5a"
+      },
+      {
+        "source_id": "FISRC-61334952e777d1e7",
+        "source_url": "https://www.sohu.com/a/1108247907_121423427",
+        "source_title": "端侧AI芯片公司影微创新完成C轮融资 半年累计超20亿",
+        "source_content_hash": "424ced828be08887338166a036945c2544659ac23c300b2f6a58bd9250419d10",
+        "quote": "本轮融资由诚通深改领投，苏创投、亦庄国投、建投投资、梁创投等机构跟投",
+        "quote_hash": "dd66dcf57c251795f939185704c00fd7df7e58a6316464f64e189be7839d7e17"
+      },
+      {
         "source_id": "FISRC-8787a3d3602feb17",
         "source_url": "https://www.ncsti.gov.cn/kjdt/scyq/zgckxc/zgcdt/202607/t20260701_250581.html",
         "source_title": "光轮智能完成新一轮10亿元融资，加速物理AI数据与评测基础设施",
@@ -272,12 +382,16 @@
           "source_id": "jic_activity"
         },
         {
-          "description": "融资来源记录：光轮智能 · 基础设施融资 · 2026-07-01 · 本轮参投 · 10亿元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-8787a3d3602feb17"
+          "description": "融资来源记录：翼华科技 · 轮次未披露 · 2026-12-02 · 本轮参投 · 超10亿元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-5a2aa260e79670e2"
         },
         {
-          "description": "融资来源记录：极佳视界 · B2轮 · 2026-06-15 · 本轮参投 · 10亿元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-ce47b663ca256878"
+          "description": "融资来源记录：影微创新 · C轮 · 2026-11-30 · 本轮参投 · 超过10亿元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-61334952e777d1e7"
+        },
+        {
+          "description": "融资来源记录：光轮智能 · 基础设施融资 · 2026-07-01 · 本轮参投 · 10亿元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-8787a3d3602feb17"
         }
       ],
       "contacts": [],
@@ -307,20 +421,28 @@
           "quote_hash": "e7241984ffd7accc2fbe2718f1b822d3cd0dc41b3686d78ff3b3cc41ef471bad"
         },
         {
+          "source_id": "FISRC-5a2aa260e79670e2",
+          "source_url": "https://news.qq.com/rain/a/20261202A06VQO00",
+          "source_title": "超10亿元融资背后：AI算力竞争为何更看重网络互联与芯片加速",
+          "source_content_hash": "6f202d915009d3bc269043b57dabe3ffb7929d83e12ae545feae3a9964cc702a",
+          "quote": "相关融资由小米产投、北京京能、万界数据、建投投资、招银国际、临港数科、中金汇融、鲁信创投、川商基金、京国瑞、金浦投资等产业资本与财务投资机构参与，泰合资本担任长期财务顾问。",
+          "quote_hash": "2933835287ef64032d060df3900a64eae5d769c21c43e194aba66076ce85be5a"
+        },
+        {
+          "source_id": "FISRC-61334952e777d1e7",
+          "source_url": "https://www.sohu.com/a/1108247907_121423427",
+          "source_title": "端侧AI芯片公司影微创新完成C轮融资 半年累计超20亿",
+          "source_content_hash": "424ced828be08887338166a036945c2544659ac23c300b2f6a58bd9250419d10",
+          "quote": "本轮融资由诚通深改领投，苏创投、亦庄国投、建投投资、梁创投等机构跟投",
+          "quote_hash": "dd66dcf57c251795f939185704c00fd7df7e58a6316464f64e189be7839d7e17"
+        },
+        {
           "source_id": "FISRC-8787a3d3602feb17",
           "source_url": "https://www.ncsti.gov.cn/kjdt/scyq/zgckxc/zgcdt/202607/t20260701_250581.html",
           "source_title": "光轮智能完成新一轮10亿元融资，加速物理AI数据与评测基础设施",
           "source_content_hash": "20bb1f5550c82ab572303b31d101c327f03c9d8cc9fa77681017d9005da78fe3",
           "quote": "老股东建投投资、三七互娱、森马投资等继续跟投。",
           "quote_hash": "f2d1c0c055b9aafffdd907074fa7f7155fa30bf9dee117696c1502100811a778"
-        },
-        {
-          "source_id": "FISRC-ce47b663ca256878",
-          "source_url": "https://news.pedaily.cn/202606/565201.shtml",
-          "source_title": "首发| 极佳视界三个月融资35亿，投资人开抢物理世界OpenAI",
-          "source_content_hash": "a652909321da946b",
-          "quote": "由新加坡顶级跨境投资机构狮城资本（多轮持续追投）、中国-比利时基金（中比基金）、建投投资、万向钱潮、复星锐正、华盖创赢、金创投、德屹资本、华仓资本、元石基金等全球顶级国家队基金、产业资本、财务机构、国资平台共同投资",
-          "quote_hash": "d65491949cddef8dbbeb83255e6b1186dbf2888d42525d5dc2353472077af0ed"
         }
       ],
       "last_verified_at": "2026-10-06"

@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:03:35.632Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,17 +61,18 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-07-08",
-    "latest_disclosed_at": "2026-07-08",
+    "latest_disclosed_at": "2026-12-02",
     "role_counts": {
+      "lead": 1,
       "participant": 1
     },
     "round_codes": [
@@ -79,12 +80,57 @@
     ],
     "portfolio_companies": [
       {
+        "entity_id": "EN-9719c1b672166e62",
+        "canonical_entity_id": "",
+        "name": "Blunom Inc."
+      },
+      {
         "entity_id": "EN-67e8c106650aa683",
         "canonical_entity_id": "",
         "name": "Optimly"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-76cdded5068bb3b2",
+        "funding_insight_id": "FI-5c9d63d705cdf7fc",
+        "event_ids": [
+          "EV-2d55d882e4206937"
+        ],
+        "company_entity_id": "EN-9719c1b672166e62",
+        "company_canonical_entity_id": "",
+        "company_name": "Blunom Inc.",
+        "round": "预种子轮",
+        "round_code": "pre_seed",
+        "round_original": "预种子轮",
+        "amount_original": "$2 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 2000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "200 万美元"
+        },
+        "announced_at": "2026-12-02",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-4cb4ba0369241470",
+            "source_url": "https://www.prnewswire.com/news-releases/blunom-raises-2m-pre-seed-to-help-enterprises-take-back-control-of-ai-302955215.html",
+            "source_title": "Blunom 完成 200 万美元 pre-seed 轮融资，助企业重新掌控 AI",
+            "source_content_hash": "a0f6988231271f3fae2ec651136a65f449a070a4048697004ae0fb6cc22ecf5d",
+            "quote": "The round was led by Seattle's AI House, with participation from Breakers alongside notable angel investors, founders, and leaders from AWS, Microsoft, Google, and NVIDIA.",
+            "quote_hash": "bde7af48cb2cd9a6f326b6ebdd360901e1348a5e883c99d52d334f2a82b883d4"
+          }
+        ]
+      },
       {
         "activity_id": "IA-4b06cd57e05b9ad2",
         "funding_insight_id": "FI-f1922b3b47f9f920",
@@ -128,6 +174,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-4cb4ba0369241470",
+        "source_url": "https://www.prnewswire.com/news-releases/blunom-raises-2m-pre-seed-to-help-enterprises-take-back-control-of-ai-302955215.html",
+        "source_title": "Blunom 完成 200 万美元 pre-seed 轮融资，助企业重新掌控 AI",
+        "source_content_hash": "a0f6988231271f3fae2ec651136a65f449a070a4048697004ae0fb6cc22ecf5d",
+        "quote": "The round was led by Seattle's AI House, with participation from Breakers alongside notable angel investors, founders, and leaders from AWS, Microsoft, Google, and NVIDIA.",
+        "quote_hash": "bde7af48cb2cd9a6f326b6ebdd360901e1348a5e883c99d52d334f2a82b883d4"
+      },
+      {
         "source_id": "FISRC-3841e3507887d97d",
         "source_url": "https://app.dealroom.co/news/note/optimly-raises-800k-pre-seed-to-help-brands-shape-what-ai-says-about-them",
         "source_title": "Optimly 筹集 80 万美元种子前融资，帮助品牌塑造 AI 对它们的评价",
@@ -164,6 +218,10 @@
       ],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：Blunom Inc. · 预种子轮 · 2026-12-02 · 本轮领投 · $2 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-4cb4ba0369241470"
+        },
         {
           "description": "融资来源记录：Optimly · 预种子轮 · 2026-07-08 · 本轮参投 · $800K。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-3841e3507887d97d"
@@ -210,6 +268,14 @@
           "source_content_hash": "6be19e3938b1479f962f7e2ef11f14eddd7a9396ece1150a38030e1cd1c7f49a",
           "quote": "Cash investment Up to $600,000 in funding at a $10 million cap",
           "quote_hash": "a257f1f8ff9be81b67883991bf42174ddf521b47771dbbca68e9aebd419dfb42"
+        },
+        {
+          "source_id": "FISRC-4cb4ba0369241470",
+          "source_url": "https://www.prnewswire.com/news-releases/blunom-raises-2m-pre-seed-to-help-enterprises-take-back-control-of-ai-302955215.html",
+          "source_title": "Blunom 完成 200 万美元 pre-seed 轮融资，助企业重新掌控 AI",
+          "source_content_hash": "a0f6988231271f3fae2ec651136a65f449a070a4048697004ae0fb6cc22ecf5d",
+          "quote": "The round was led by Seattle's AI House, with participation from Breakers alongside notable angel investors, founders, and leaders from AWS, Microsoft, Google, and NVIDIA.",
+          "quote_hash": "bde7af48cb2cd9a6f326b6ebdd360901e1348a5e883c99d52d334f2a82b883d4"
         },
         {
           "source_id": "FISRC-3841e3507887d97d",

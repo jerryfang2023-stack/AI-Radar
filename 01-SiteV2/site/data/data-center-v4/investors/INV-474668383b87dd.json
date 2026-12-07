@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:03:35.632Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,20 +61,21 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-10-07",
-    "latest_disclosed_at": "2026-10-07",
+    "latest_disclosed_at": "2026-12-02",
     "role_counts": {
-      "lead": 1
+      "lead": 2
     },
     "round_codes": [
+      "pre_series_a",
       "seed"
     ],
     "portfolio_companies": [
@@ -82,9 +83,62 @@
         "entity_id": "EN-8c0ffc1f5dd35aae",
         "canonical_entity_id": "",
         "name": "Credfix"
+      },
+      {
+        "entity_id": "EN-48a91403e93cea60",
+        "canonical_entity_id": "",
+        "name": "Matters.AI"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-ead26184fcb87eb1",
+        "funding_insight_id": "FI-6b4aa33d80ba00e6",
+        "event_ids": [
+          "EV-2fcfb4e7071f2ab5"
+        ],
+        "company_entity_id": "EN-48a91403e93cea60",
+        "company_canonical_entity_id": "",
+        "company_name": "Matters.AI",
+        "round": "Pre-A轮",
+        "round_code": "pre_series_a",
+        "round_original": "pre-Series A",
+        "amount_original": "$12 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 12000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1200 万美元"
+        },
+        "announced_at": "2026-12-02",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-d9a4371ae7ddcfba",
+            "source_url": "https://www.globenewswire.com/news-release/2026/12/02/3413650/0/en/matters-ai-raises-12-million-as-it-expands-its-data-security-business-in-north-america.html",
+            "source_title": "Matters.AI 融资 1200 万美元，拓展北美数据安全业务",
+            "source_content_hash": "8304b48e90f81fe0df9a7771148fab28bc927467fb2bedccd25c1de55d75a816",
+            "quote": "announced a $12 million pre-Series A round led by Tanglin Venture Partners",
+            "quote_hash": "31962f1ea8aba6456a820fd4189bb138a319869bc3a07ce0ec4e47c2e0ee452f"
+          },
+          {
+            "source_id": "FISRC-c39e75ecde98c45b",
+            "source_url": "https://kalaari.com/insights-from-the-frontlines/matters-ai-raises-12million-in-pre-series-a-round",
+            "source_title": "Matters.AI raises $12 Million in pre-Series A round",
+            "source_content_hash": "1e10e93f9ced418c",
+            "quote": "has raised $12 million in its pre-Series A round, led by Tanglin Venture Partners",
+            "quote_hash": "95658dfe563bba9cf4d254f8f0738c426b693603c02a93a428349f30cd222bc9"
+          }
+        ]
+      },
       {
         "activity_id": "IA-b2569578eec3509a",
         "funding_insight_id": "FI-ee662545a8c60753",
@@ -128,6 +182,22 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-d9a4371ae7ddcfba",
+        "source_url": "https://www.globenewswire.com/news-release/2026/12/02/3413650/0/en/matters-ai-raises-12-million-as-it-expands-its-data-security-business-in-north-america.html",
+        "source_title": "Matters.AI 融资 1200 万美元，拓展北美数据安全业务",
+        "source_content_hash": "8304b48e90f81fe0df9a7771148fab28bc927467fb2bedccd25c1de55d75a816",
+        "quote": "announced a $12 million pre-Series A round led by Tanglin Venture Partners",
+        "quote_hash": "31962f1ea8aba6456a820fd4189bb138a319869bc3a07ce0ec4e47c2e0ee452f"
+      },
+      {
+        "source_id": "FISRC-c39e75ecde98c45b",
+        "source_url": "https://kalaari.com/insights-from-the-frontlines/matters-ai-raises-12million-in-pre-series-a-round",
+        "source_title": "Matters.AI raises $12 Million in pre-Series A round",
+        "source_content_hash": "1e10e93f9ced418c",
+        "quote": "has raised $12 million in its pre-Series A round, led by Tanglin Venture Partners",
+        "quote_hash": "95658dfe563bba9cf4d254f8f0738c426b693603c02a93a428349f30cd222bc9"
+      },
+      {
         "source_id": "FISRC-ae260f41fda422b0",
         "source_url": "https://entrackr.com/snippets/tanglin-venture-leads-rs-161-cr-seed-round-in-debt-resolution-platform-credfix-12633304",
         "source_title": "Tanglin Venture领投债务解决平台Credfix的Rs 16.1 Cr种子轮融资",
@@ -141,10 +211,18 @@
       "identity_status": "verified",
       "coverage_status": "activity_only",
       "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
-      "summary": "Tanglin Venture Partners 当前按“投资组织”收录。最新融资披露记录日期为 2026-10-07；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+      "summary": "Tanglin Venture Partners 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-02；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
       "facts": [],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：Matters.AI · Pre-A轮 · 2026-12-02 · 本轮领投 · $12 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-d9a4371ae7ddcfba"
+        },
+        {
+          "description": "融资来源记录：Matters.AI · Pre-A轮 · 2026-12-02 · 本轮领投 · $12 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-c39e75ecde98c45b"
+        },
         {
           "description": "融资来源记录：Credfix · 种子轮 · 2026-10-07 · 本轮领投 · Rs 16.1 crore。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-ae260f41fda422b0"
@@ -152,6 +230,22 @@
       ],
       "contacts": [],
       "sources": [
+        {
+          "source_id": "FISRC-d9a4371ae7ddcfba",
+          "source_url": "https://www.globenewswire.com/news-release/2026/12/02/3413650/0/en/matters-ai-raises-12-million-as-it-expands-its-data-security-business-in-north-america.html",
+          "source_title": "Matters.AI 融资 1200 万美元，拓展北美数据安全业务",
+          "source_content_hash": "8304b48e90f81fe0df9a7771148fab28bc927467fb2bedccd25c1de55d75a816",
+          "quote": "announced a $12 million pre-Series A round led by Tanglin Venture Partners",
+          "quote_hash": "31962f1ea8aba6456a820fd4189bb138a319869bc3a07ce0ec4e47c2e0ee452f"
+        },
+        {
+          "source_id": "FISRC-c39e75ecde98c45b",
+          "source_url": "https://kalaari.com/insights-from-the-frontlines/matters-ai-raises-12million-in-pre-series-a-round",
+          "source_title": "Matters.AI raises $12 Million in pre-Series A round",
+          "source_content_hash": "1e10e93f9ced418c",
+          "quote": "has raised $12 million in its pre-Series A round, led by Tanglin Venture Partners",
+          "quote_hash": "95658dfe563bba9cf4d254f8f0738c426b693603c02a93a428349f30cd222bc9"
+        },
         {
           "source_id": "FISRC-ae260f41fda422b0",
           "source_url": "https://entrackr.com/snippets/tanglin-venture-leads-rs-161-cr-seed-round-in-debt-resolution-platform-credfix-12633304",

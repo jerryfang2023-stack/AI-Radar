@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:03:35.632Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,8 +61,8 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 6,
-    "historical_or_ambiguous_count": 1,
+    "current_round_count": 4,
+    "historical_or_ambiguous_count": 0,
     "portfolio_company_count": 3,
     "market_regions": [
       "GLOBAL"
@@ -70,19 +70,17 @@
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-02-12",
-    "latest_disclosed_at": "2026-12-03",
+    "latest_disclosed_at": "2026-11-11",
     "role_counts": {
       "co_lead": 1,
-      "historical_or_ambiguous": 1,
-      "lead": 2,
-      "participant": 3
+      "lead": 1,
+      "participant": 2
     },
     "round_codes": [
       "series_c",
       "series_f",
       "series_g",
-      "series_h",
-      "undisclosed"
+      "series_h"
     ],
     "portfolio_companies": [
       {
@@ -102,86 +100,6 @@
       }
     ],
     "activities": [
-      {
-        "activity_id": "IA-5c5ad472032ef48c",
-        "funding_insight_id": "FI-27bf6098a0b67129",
-        "event_ids": [
-          "EV-63b0f66cebec60e4"
-        ],
-        "company_entity_id": "EN-c70eca6b0f88f44d",
-        "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
-        "company_name": "Anthropic",
-        "round": "H轮",
-        "round_code": "series_h",
-        "round_original": "Series H",
-        "amount_original": "1220亿美元",
-        "amount_normalized": {
-          "currency": "USD",
-          "value": 122000000000,
-          "min_value": null,
-          "max_value": null,
-          "unit": "base",
-          "status": "exact",
-          "display_zh": "1220 亿美元"
-        },
-        "announced_at": "2026-12-03",
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "disclosure_status": "disclosed",
-        "scope": "current_round",
-        "role": "本轮领投",
-        "role_code": "lead",
-        "evidence": [
-          {
-            "source_id": "FISRC-b5e22ae086a6b353",
-            "source_url": "https://www.anthropic.com/news/series-h",
-            "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
-            "source_content_hash": "4fc3b58ff2bd91b8",
-            "quote": "led by Altimeter Capital, Dragoneer, Greenoaks, and Sequoia Capital",
-            "quote_hash": "2681edad0e7e808bb4092cd2127a213eb25d454ace1465b2fcb422ac67cd3f5b"
-          }
-        ]
-      },
-      {
-        "activity_id": "IA-97036de665c9f08b",
-        "funding_insight_id": "FI-2f93a1ed88570f5e",
-        "event_ids": [
-          "EV-49e6e8d023de18cf"
-        ],
-        "company_entity_id": "EN-7d3194f79e645c42",
-        "company_canonical_entity_id": "EN-7d3194f79e645c42",
-        "company_name": "OpenAI",
-        "round": "轮次未披露",
-        "round_code": "undisclosed",
-        "round_original": "轮次未披露",
-        "amount_original": "$50B",
-        "amount_normalized": {
-          "currency": "USD",
-          "value": 50000000000,
-          "min_value": null,
-          "max_value": null,
-          "unit": "base",
-          "status": "exact",
-          "display_zh": "500 亿美元"
-        },
-        "announced_at": "2026-12-03",
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "disclosure_status": "partially_disclosed",
-        "scope": "current_round",
-        "role": "本轮参投",
-        "role_code": "participant",
-        "evidence": [
-          {
-            "source_id": "FISRC-baca61f09ad04247",
-            "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-            "source_title": "Accelerating the next phase of AI",
-            "source_content_hash": "063bac370a005e54",
-            "quote": "There was also significant participation from a diverse set of global institutions including Altimeter, Appaloosa LP, ARK Invest, affiliated funds of BlackRock, Blackstone, Coatue, D1 Capital Partners, Dragoneer, Fidelity Management & Research Company, Goanna Capital, Insight Partners, The Paragon Group, Sands Capital, Sequoia Capital, Sound Ventures, Temasek, Thrive Capital, UC Investments (University of California CIO Office), and Winslow Capital.",
-            "quote_hash": "4bbd26adbb153cde0df0b705a46b81dae9c9215458fc6415173501b58043ffb3"
-          }
-        ]
-      },
       {
         "activity_id": "IA-0d973ea3267cff47",
         "funding_insight_id": "FI-70d164861fee0af8",
@@ -341,57 +259,9 @@
             "quote_hash": "6019b747ab0685aaf7a1a94e528c3bf9e16d73fee9f4b55ee910413ab94d63a7"
           }
         ]
-      },
-      {
-        "activity_id": "IA-a5b06989da258fa9",
-        "funding_insight_id": "FI-27bf6098a0b67129",
-        "event_ids": [
-          "EV-63b0f66cebec60e4"
-        ],
-        "company_entity_id": "EN-c70eca6b0f88f44d",
-        "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
-        "company_name": "Anthropic",
-        "round": "历史轮次未披露",
-        "round_code": "undisclosed",
-        "round_original": "",
-        "amount_original": "",
-        "amount_normalized": null,
-        "announced_at": "",
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "disclosure_status": "unknown",
-        "scope": "historical_or_ambiguous",
-        "role": "Series G 联合领投",
-        "role_code": "historical_or_ambiguous",
-        "evidence": [
-          {
-            "source_id": "FISRC-b58bb99dfec2e318",
-            "source_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
-            "source_title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation",
-            "source_content_hash": "2cafb4244b43dbcb",
-            "quote": "The round was co-led by D. E. Shaw Ventures, Dragoneer, Founders Fund, ICONIQ, and MGX.",
-            "quote_hash": "cf6fe480d77b318b36bf58e1783e3178fd872598f719abd7c871a5ef1fd87be4"
-          }
-        ]
       }
     ],
     "evidence": [
-      {
-        "source_id": "FISRC-b5e22ae086a6b353",
-        "source_url": "https://www.anthropic.com/news/series-h",
-        "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
-        "source_content_hash": "4fc3b58ff2bd91b8",
-        "quote": "led by Altimeter Capital, Dragoneer, Greenoaks, and Sequoia Capital",
-        "quote_hash": "2681edad0e7e808bb4092cd2127a213eb25d454ace1465b2fcb422ac67cd3f5b"
-      },
-      {
-        "source_id": "FISRC-baca61f09ad04247",
-        "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-        "source_title": "Accelerating the next phase of AI",
-        "source_content_hash": "063bac370a005e54",
-        "quote": "There was also significant participation from a diverse set of global institutions including Altimeter, Appaloosa LP, ARK Invest, affiliated funds of BlackRock, Blackstone, Coatue, D1 Capital Partners, Dragoneer, Fidelity Management & Research Company, Goanna Capital, Insight Partners, The Paragon Group, Sands Capital, Sequoia Capital, Sound Ventures, Temasek, Thrive Capital, UC Investments (University of California CIO Office), and Winslow Capital.",
-        "quote_hash": "4bbd26adbb153cde0df0b705a46b81dae9c9215458fc6415173501b58043ffb3"
-      },
       {
         "source_id": "FISRC-59233bfbeb9628bf",
         "source_url": "https://dealroom.co/news/171711-fractile-raises-720m-series-c-at-6-5b-to-challenge-nvidia-on-ai-chips/",
@@ -423,14 +293,6 @@
         "source_content_hash": "c231466686007dd5",
         "quote": "co-led by D. E. Shaw Ventures, Dragoneer, Founders Fund, ICONIQ, and MGX",
         "quote_hash": "6019b747ab0685aaf7a1a94e528c3bf9e16d73fee9f4b55ee910413ab94d63a7"
-      },
-      {
-        "source_id": "FISRC-b58bb99dfec2e318",
-        "source_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
-        "source_title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation",
-        "source_content_hash": "2cafb4244b43dbcb",
-        "quote": "The round was co-led by D. E. Shaw Ventures, Dragoneer, Founders Fund, ICONIQ, and MGX.",
-        "quote_hash": "cf6fe480d77b318b36bf58e1783e3178fd872598f719abd7c871a5ef1fd87be4"
       }
     ],
     "public_profile": {
@@ -462,16 +324,16 @@
       "milestones": [],
       "track_record": [
         {
-          "description": "融资来源记录：Anthropic · H轮 · 2026-12-03 · 本轮领投 · 1220亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+          "description": "融资来源记录：Fractile · C轮 · 2026-11-11 · 本轮参投 · $720 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-59233bfbeb9628bf"
+        },
+        {
+          "description": "融资来源记录：Anthropic · H轮 · 2026-05-28 · 本轮领投 · $65 billion。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-b5e22ae086a6b353"
         },
         {
-          "description": "融资来源记录：OpenAI · 轮次未披露 · 2026-12-03 · 本轮参投 · $50B。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-baca61f09ad04247"
-        },
-        {
-          "description": "融资来源记录：Fractile · C轮 · 2026-11-11 · 本轮参投 · $720 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-59233bfbeb9628bf"
+          "description": "融资来源记录：OpenAI · F轮 · 2026-03-31 · 本轮参投 · $1220亿。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-b86e0fbe62dfd3dc"
         }
       ],
       "contacts": [],
@@ -501,28 +363,28 @@
           "quote_hash": "70532fd58332728e073b2a1552338ecd45e28d7d7d8ba528fff43d52d88800ff"
         },
         {
-          "source_id": "FISRC-b5e22ae086a6b353",
-          "source_url": "https://www.anthropic.com/news/series-h",
-          "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
-          "source_content_hash": "4fc3b58ff2bd91b8",
-          "quote": "led by Altimeter Capital, Dragoneer, Greenoaks, and Sequoia Capital",
-          "quote_hash": "2681edad0e7e808bb4092cd2127a213eb25d454ace1465b2fcb422ac67cd3f5b"
-        },
-        {
-          "source_id": "FISRC-baca61f09ad04247",
-          "source_url": "https://openai.com/index/accelerating-the-next-phase-ai/",
-          "source_title": "Accelerating the next phase of AI",
-          "source_content_hash": "063bac370a005e54",
-          "quote": "There was also significant participation from a diverse set of global institutions including Altimeter, Appaloosa LP, ARK Invest, affiliated funds of BlackRock, Blackstone, Coatue, D1 Capital Partners, Dragoneer, Fidelity Management & Research Company, Goanna Capital, Insight Partners, The Paragon Group, Sands Capital, Sequoia Capital, Sound Ventures, Temasek, Thrive Capital, UC Investments (University of California CIO Office), and Winslow Capital.",
-          "quote_hash": "4bbd26adbb153cde0df0b705a46b81dae9c9215458fc6415173501b58043ffb3"
-        },
-        {
           "source_id": "FISRC-59233bfbeb9628bf",
           "source_url": "https://dealroom.co/news/171711-fractile-raises-720m-series-c-at-6-5b-to-challenge-nvidia-on-ai-chips/",
           "source_title": "Fractile raises $720M at a $7B valuation as Britain backs its bid to take on Nvidia in AI inference chips",
           "source_content_hash": "97c1f5cc5dda1d68",
           "quote": "New investors include CapitalG, Dragoneer, DST Global, BlackRock and T. Rowe Price",
           "quote_hash": "82b669877030389946f1936bd42e4a16b823664f3b7bd6e7f8a2592e5e4b3d2b"
+        },
+        {
+          "source_id": "FISRC-b5e22ae086a6b353",
+          "source_url": "https://www.anthropic.com/news/series-h",
+          "source_title": "Anthropic 在 H 轮融资中筹集 $65B，投后估值 $965B",
+          "source_content_hash": "34fdef480dcd03d80fa88f8f2ccaf4fdb9ec78c9e96df4e65cdd08da9b903b24",
+          "quote": "Anthropic has raised $65 billion in Series H funding led by Altimeter Capital, Dragoneer, Greenoaks, and Sequoia Capital",
+          "quote_hash": "cd04bdd3a7f3b8bdc5c665fe98be28f4f33a81690ade9a2e41926d3627410f97"
+        },
+        {
+          "source_id": "FISRC-b86e0fbe62dfd3dc",
+          "source_url": "https://www.mexc.com/news/996087",
+          "source_title": "OpenAI Closes $122B Funding Round, Hits $852B Valuation as AI Infrastructure Race Intensifies | MEXC News",
+          "source_content_hash": "4e51c91e5fc7160c",
+          "quote": "Altimeter, Coatue, Dragoneer, Insight Partners, and UC Investments also joined the round.",
+          "quote_hash": "f0097151bde761f5e4659ebb163169c9db44274e9eb7a22cc2eab9333678a322"
         }
       ],
       "last_verified_at": "2026-10-04",
@@ -530,18 +392,6 @@
       "career": [],
       "education": [],
       "experience_summary": ""
-    },
-    "translations": {
-      "zh-CN": {
-        "activities[6].role": {
-          "text": "Series G 联合领投",
-          "source_hash": "d03da19d02714cf77e37284de95dbf8c86ae5350948e27e5dea2ad3728bfd765",
-          "provider": "deepseek",
-          "model": "deepseek-flash",
-          "translated_at": "2026-12-06T03:07:33.932Z",
-          "status": "translated"
-        }
-      }
     }
   }
 }

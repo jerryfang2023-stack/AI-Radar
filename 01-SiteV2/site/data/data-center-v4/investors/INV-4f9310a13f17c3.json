@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:03:35.632Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,7 +61,7 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 8,
+    "current_round_count": 7,
     "historical_or_ambiguous_count": 0,
     "portfolio_company_count": 7,
     "market_regions": [
@@ -73,7 +73,7 @@
     "latest_disclosed_at": "2026-12-04",
     "role_counts": {
       "co_lead": 2,
-      "lead": 5,
+      "lead": 4,
       "participant": 1
     },
     "round_codes": [
@@ -158,46 +158,6 @@
             "source_content_hash": "984e48538d52007208c4e50add886db51f89a12792f50cf0968de8a83ee766bf",
             "quote": "Sands Capital and Altimeter Capital were the lead investors.",
             "quote_hash": "4d52b99ad0398d55fe71d860174f38f28c6ec540f25c5f13717a760a2585441b"
-          }
-        ]
-      },
-      {
-        "activity_id": "IA-cb623bd5b1d53755",
-        "funding_insight_id": "FI-27bf6098a0b67129",
-        "event_ids": [
-          "EV-63b0f66cebec60e4"
-        ],
-        "company_entity_id": "EN-c70eca6b0f88f44d",
-        "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
-        "company_name": "Anthropic",
-        "round": "H轮",
-        "round_code": "series_h",
-        "round_original": "Series H",
-        "amount_original": "1220亿美元",
-        "amount_normalized": {
-          "currency": "USD",
-          "value": 122000000000,
-          "min_value": null,
-          "max_value": null,
-          "unit": "base",
-          "status": "exact",
-          "display_zh": "1220 亿美元"
-        },
-        "announced_at": "2026-12-03",
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "disclosure_status": "disclosed",
-        "scope": "current_round",
-        "role": "本轮领投",
-        "role_code": "lead",
-        "evidence": [
-          {
-            "source_id": "FISRC-b5e22ae086a6b353",
-            "source_url": "https://www.anthropic.com/news/series-h",
-            "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
-            "source_content_hash": "4fc3b58ff2bd91b8",
-            "quote": "led by Altimeter Capital, Dragoneer, Greenoaks, and Sequoia Capital",
-            "quote_hash": "2681edad0e7e808bb4092cd2127a213eb25d454ace1465b2fcb422ac67cd3f5b"
           }
         ]
       },
@@ -452,14 +412,6 @@
         "quote_hash": "4d52b99ad0398d55fe71d860174f38f28c6ec540f25c5f13717a760a2585441b"
       },
       {
-        "source_id": "FISRC-b5e22ae086a6b353",
-        "source_url": "https://www.anthropic.com/news/series-h",
-        "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
-        "source_content_hash": "4fc3b58ff2bd91b8",
-        "quote": "led by Altimeter Capital, Dragoneer, Greenoaks, and Sequoia Capital",
-        "quote_hash": "2681edad0e7e808bb4092cd2127a213eb25d454ace1465b2fcb422ac67cd3f5b"
-      },
-      {
         "source_id": "FISRC-d6cdfddf3df8b6d6",
         "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
         "source_title": "推理初创公司 Baseten 以 300 亿美元估值完成 30 亿美元融资",
@@ -536,12 +488,12 @@
           "source_id": "FISRC-f98e92d5339a39ca"
         },
         {
-          "description": "融资来源记录：Anthropic · H轮 · 2026-12-03 · 本轮领投 · 1220亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-b5e22ae086a6b353"
-        },
-        {
           "description": "融资来源记录：Baseten · G轮 · 2026-12-03 · 本轮领投 · $3B。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-d6cdfddf3df8b6d6"
+        },
+        {
+          "description": "融资来源记录：Arda · 轮次未披露 · 2026-10-21 · 本轮领投 · 2.3亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-78b2fb4f563409a9"
         }
       ],
       "contacts": [
@@ -606,20 +558,20 @@
           "quote_hash": "4d52b99ad0398d55fe71d860174f38f28c6ec540f25c5f13717a760a2585441b"
         },
         {
-          "source_id": "FISRC-b5e22ae086a6b353",
-          "source_url": "https://www.anthropic.com/news/series-h",
-          "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
-          "source_content_hash": "4fc3b58ff2bd91b8",
-          "quote": "led by Altimeter Capital, Dragoneer, Greenoaks, and Sequoia Capital",
-          "quote_hash": "2681edad0e7e808bb4092cd2127a213eb25d454ace1465b2fcb422ac67cd3f5b"
-        },
-        {
           "source_id": "FISRC-d6cdfddf3df8b6d6",
           "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
           "source_title": "推理初创公司 Baseten 以 300 亿美元估值完成 30 亿美元融资",
           "source_content_hash": "ac8a1ed5102f96f461d725e02e7a5a2200c34938f6311280f9e6bde59b5265a0",
           "quote": "The round was led by Sands Capital and Altimeter Capital.",
           "quote_hash": "7ee94d70989e102a850817cef706e9a029fcfdffc161ae4fb19649b02c2bb0de"
+        },
+        {
+          "source_id": "FISRC-78b2fb4f563409a9",
+          "source_url": "https://es.tradingview.com/news/panews:dcdaf9329acdf:0/",
+          "source_title": "前OpenAI研究主管Bob McGrew创办的AI制造软件公司Arda完成2.3亿美元融资，估值15亿美元",
+          "source_content_hash": "80d6052be0efbbc20b4e703d264e0a9420c65f5cbac35663185e475d8f9e0b0c",
+          "quote": "本轮由Altimeter Capital、Accel和Khosla Ventures领投",
+          "quote_hash": "0d5e7d69122998b870fac5ec7fde8c424eaccc4cc8fe9b5678925917f3e6df36"
         }
       ],
       "last_verified_at": "2026-09-26",

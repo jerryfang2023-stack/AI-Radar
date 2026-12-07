@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:03:35.632Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,31 +61,37 @@
     "investor_kind_label": "个人投资者",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 3,
-    "historical_or_ambiguous_count": 2,
-    "portfolio_company_count": 3,
+    "current_round_count": 4,
+    "historical_or_ambiguous_count": 3,
+    "portfolio_company_count": 4,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-05-27",
-    "latest_disclosed_at": "2026-11-11",
+    "latest_disclosed_at": "2026-12-01",
     "role_counts": {
-      "historical_or_ambiguous": 2,
+      "historical_or_ambiguous": 3,
       "other_current_round": 1,
-      "participant": 2
+      "participant": 3
     },
     "round_codes": [
       "series_b",
       "series_c",
-      "series_d"
+      "series_d",
+      "undisclosed"
     ],
     "portfolio_companies": [
       {
         "entity_id": "EN-ac32f27ba7a1346f",
         "canonical_entity_id": "",
         "name": "Cognition"
+      },
+      {
+        "entity_id": "EN-d76e458817fb86cc",
+        "canonical_entity_id": "",
+        "name": "Eon"
       },
       {
         "entity_id": "EN-8da5eafb322ee86e",
@@ -99,6 +105,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-793bda2a483e96df",
+        "funding_insight_id": "FI-4535d3465f612b8f",
+        "event_ids": [
+          "EV-99630f7396d641d6"
+        ],
+        "company_entity_id": "EN-d76e458817fb86cc",
+        "company_canonical_entity_id": "",
+        "company_name": "Eon",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "$250 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 250000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "2.5 亿美元"
+        },
+        "announced_at": "2026-12-01",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-e6d1531b4070463b",
+            "source_url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+            "source_title": "AI 数据初创公司 Eon 以 70 亿美元估值完成 2.5 亿美元融资",
+            "source_content_hash": "41c339fe4934a5ee8a53044f215534602f764da11182cd3a586f2eeb1a9defcb",
+            "quote": "Sequoia Capital, Lightspeed Venture Partners, Greenoaks, Elad Gil, among other existing investors also participated.",
+            "quote_hash": "21979e038316d6d06bd9ffab144dbf39004df07edf378e96ec0cbd4ce0881398"
+          }
+        ]
+      },
       {
         "activity_id": "IA-c0576c39da486881",
         "funding_insight_id": "FI-70d164861fee0af8",
@@ -282,9 +328,49 @@
             "quote_hash": "93cc0372f2da422a52d4eb3254b54b92dfabaf341546ea8a7a8aa0e7890dd73f"
           }
         ]
+      },
+      {
+        "activity_id": "IA-d0a225245fb52a72",
+        "funding_insight_id": "FI-4c7df36f8d49f0b3",
+        "event_ids": [
+          "EV-cd91e09451dc9ceb"
+        ],
+        "company_entity_id": "EN-52a64a147067857e",
+        "company_canonical_entity_id": "",
+        "company_name": "Petual",
+        "round": "历史轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "",
+        "amount_original": "",
+        "amount_normalized": null,
+        "announced_at": "",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "unknown",
+        "scope": "historical_or_ambiguous",
+        "role": "种子轮投资方",
+        "role_code": "historical_or_ambiguous",
+        "evidence": [
+          {
+            "source_id": "FISRC-f83506d68b8caa4a",
+            "source_url": "https://petual.com/about",
+            "source_title": "About Petual: automated control testing for internal audit",
+            "source_content_hash": "e6b9faa8e55fb913",
+            "quote": "Backers include ICONIQ, Andreessen Horowitz, First Round Capital, Cowboy Ventures, Elad Gil and the founders of Lyft and Opendoor.",
+            "quote_hash": "69c4971475313c45efe1dc1859dc6c31f48c7b11f3a7ea1b6c9f7dec3c49c7c6"
+          }
+        ]
       }
     ],
     "evidence": [
+      {
+        "source_id": "FISRC-e6d1531b4070463b",
+        "source_url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+        "source_title": "AI 数据初创公司 Eon 以 70 亿美元估值完成 2.5 亿美元融资",
+        "source_content_hash": "41c339fe4934a5ee8a53044f215534602f764da11182cd3a586f2eeb1a9defcb",
+        "quote": "Sequoia Capital, Lightspeed Venture Partners, Greenoaks, Elad Gil, among other existing investors also participated.",
+        "quote_hash": "21979e038316d6d06bd9ffab144dbf39004df07edf378e96ec0cbd4ce0881398"
+      },
       {
         "source_id": "FISRC-59233bfbeb9628bf",
         "source_url": "https://dealroom.co/news/171711-fractile-raises-720m-series-c-at-6-5b-to-challenge-nvidia-on-ai-chips/",
@@ -324,6 +410,14 @@
         "source_content_hash": "cbb996eb7f2c68af",
         "quote": "with backing from Thrive Capital, Elad Gil, and additional angels",
         "quote_hash": "93cc0372f2da422a52d4eb3254b54b92dfabaf341546ea8a7a8aa0e7890dd73f"
+      },
+      {
+        "source_id": "FISRC-f83506d68b8caa4a",
+        "source_url": "https://petual.com/about",
+        "source_title": "About Petual: automated control testing for internal audit",
+        "source_content_hash": "e6b9faa8e55fb913",
+        "quote": "Backers include ICONIQ, Andreessen Horowitz, First Round Capital, Cowboy Ventures, Elad Gil and the founders of Lyft and Opendoor.",
+        "quote_hash": "69c4971475313c45efe1dc1859dc6c31f48c7b11f3a7ea1b6c9f7dec3c49c7c6"
       }
     ],
     "public_profile": {
@@ -409,16 +503,16 @@
           "source_id": "elad_milken"
         },
         {
+          "description": "融资来源记录：Eon · 轮次未披露 · 2026-12-01 · 本轮参投 · $250 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-e6d1531b4070463b"
+        },
+        {
           "description": "融资来源记录：Fractile · C轮 · 2026-11-11 · 本轮参投 · $720 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-59233bfbeb9628bf"
         },
         {
           "description": "融资来源记录：Odyssey ML · B轮 · 2026-06-17 · 本轮天使投资人 · 3.1亿美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-e94365d0212a78f3"
-        },
-        {
-          "description": "融资来源记录：Cognition · D轮 · 2026-05-27 · 既有投资方，本轮参投 · 超过 10 亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-c7d89f6e73a6fe5b"
         }
       ],
       "sources": [
@@ -439,6 +533,14 @@
           "quote_hash": "c76ab80f58ec18c309c91b2774881bfb00422964834be51eda901baa77c0955a"
         },
         {
+          "source_id": "FISRC-e6d1531b4070463b",
+          "source_url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+          "source_title": "AI 数据初创公司 Eon 以 70 亿美元估值完成 2.5 亿美元融资",
+          "source_content_hash": "41c339fe4934a5ee8a53044f215534602f764da11182cd3a586f2eeb1a9defcb",
+          "quote": "Sequoia Capital, Lightspeed Venture Partners, Greenoaks, Elad Gil, among other existing investors also participated.",
+          "quote_hash": "21979e038316d6d06bd9ffab144dbf39004df07edf378e96ec0cbd4ce0881398"
+        },
+        {
           "source_id": "FISRC-59233bfbeb9628bf",
           "source_url": "https://dealroom.co/news/171711-fractile-raises-720m-series-c-at-6-5b-to-challenge-nvidia-on-ai-chips/",
           "source_title": "Fractile raises $720M at a $7B valuation as Britain backs its bid to take on Nvidia in AI inference chips",
@@ -453,14 +555,6 @@
           "source_content_hash": "75587989c4b9271c",
           "quote": "These include Jeff Dean, Elad Gil, Garry Tan, Guillermo Rauch, and Cruise founder Kyle Vogt.",
           "quote_hash": "1dc60799a251a7ee9baca1d4db39e00312e6b360748a03aeaf7039b1ef047a15"
-        },
-        {
-          "source_id": "FISRC-c7d89f6e73a6fe5b",
-          "source_url": "https://techcrunch.com/2026/05/27/ai-coding-startup-cognition-raises-1b-at-25b-pre-money-valuation/",
-          "source_title": "AI 编程初创公司 Cognition 以 250 亿美元投前估值融资 10 亿美元",
-          "source_content_hash": "445b41ae8041de388e8eeed8aa095258418bead9b091cd79f777917d08b87656",
-          "quote": "a host of existing investors pouring in, including Elad Gil, Soma Capital, Omri Casspi, Founders Fund, and a long list of others",
-          "quote_hash": "32a689c79ede37eda5c607e1327b2f71b761bb7b8abe6ff5a893009360891e98"
         }
       ],
       "identity_status": "verified"

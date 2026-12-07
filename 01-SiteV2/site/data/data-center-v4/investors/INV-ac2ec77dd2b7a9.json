@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:03:35.632Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,9 +61,9 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 8,
+    "current_round_count": 9,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 7,
+    "portfolio_company_count": 8,
     "market_regions": [
       "GLOBAL"
     ],
@@ -75,7 +75,7 @@
       "co_lead": 1,
       "historical_or_ambiguous": 1,
       "lead": 2,
-      "participant": 5
+      "participant": 6
     },
     "round_codes": [
       "seed",
@@ -95,6 +95,11 @@
       },
       {
         "entity_id": "EN-caace168219ba2e2",
+        "canonical_entity_id": "",
+        "name": "Boltz"
+      },
+      {
+        "entity_id": "EN-83402a834f94894c",
         "canonical_entity_id": "",
         "name": "Boltz"
       },
@@ -157,6 +162,46 @@
             "source_content_hash": "35b1ba6584d27813906d641275f550836224be3e044e079e07af638458260ffa",
             "quote": "Corso also named Greycroft, F-Prime and Benchling among the new investors.",
             "quote_hash": "a78179e039ad98b0d2b9ae99c441fe8eb1fd76f5ec72f398acf23d4569f93bff"
+          }
+        ]
+      },
+      {
+        "activity_id": "IA-8396d58cd165248d",
+        "funding_insight_id": "FI-0be8c76ebbce8320",
+        "event_ids": [
+          "EV-381263d516b3d001"
+        ],
+        "company_entity_id": "EN-83402a834f94894c",
+        "company_canonical_entity_id": "",
+        "company_name": "Boltz",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "Series A",
+        "amount_original": "1.1 亿美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 110000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1.1 亿美元"
+        },
+        "announced_at": "2026-11-28",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-d00bd423b4d13a6f",
+            "source_url": "https://www.lw.com/en/news/2026/11/latham-watkins-advises-boltz-on-series-a",
+            "source_title": "Latham & Watkins Advises Boltz on US$110 Million Series A",
+            "source_content_hash": "d2cb6f2a27ce12b6",
+            "quote": "with participation from existing investors including Andreessen Horowitz, Amplify Partners, Zetta Venture Partners, and Obvious Ventures, and new investors including Greycroft, F-Prime Capital, Hummingbird, and Benchling",
+            "quote_hash": "c467180a3a853930732ed7992753e2a87ca1ef9e7f65e6801ecfdbc01e1712be"
           }
         ]
       },
@@ -492,6 +537,14 @@
         "quote_hash": "a78179e039ad98b0d2b9ae99c441fe8eb1fd76f5ec72f398acf23d4569f93bff"
       },
       {
+        "source_id": "FISRC-d00bd423b4d13a6f",
+        "source_url": "https://www.lw.com/en/news/2026/11/latham-watkins-advises-boltz-on-series-a",
+        "source_title": "Latham & Watkins Advises Boltz on US$110 Million Series A",
+        "source_content_hash": "d2cb6f2a27ce12b6",
+        "quote": "with participation from existing investors including Andreessen Horowitz, Amplify Partners, Zetta Venture Partners, and Obvious Ventures, and new investors including Greycroft, F-Prime Capital, Hummingbird, and Benchling",
+        "quote_hash": "c467180a3a853930732ed7992753e2a87ca1ef9e7f65e6801ecfdbc01e1712be"
+      },
+      {
         "source_id": "FISRC-ece11f408f6f43fa",
         "source_url": "https://dealroom.co/news/174542-london-s-boltz-raises-110m-series-a-led-by-bessemer-to-scale-its-ai-mode/",
         "source_title": "London's Boltz raises $110M Series A led by Bessemer to scale its AI models for drug discovery",
@@ -613,12 +666,12 @@
           "source_id": "FISRC-40dfd1636ee57673"
         },
         {
-          "description": "融资来源记录：Boltz · A轮 · 2026-11-19 · 本轮参投 · $110m。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-ece11f408f6f43fa"
+          "description": "融资来源记录：Boltz · A轮 · 2026-11-28 · 本轮参投 · 1.1 亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-d00bd423b4d13a6f"
         },
         {
-          "description": "融资来源记录：Arceus Legal · 轮次未披露 · 2026-10-01 · 本轮领投 · $17 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-54220f8d78441b23"
+          "description": "融资来源记录：Boltz · A轮 · 2026-11-19 · 本轮参投 · $110m。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-ece11f408f6f43fa"
         }
       ],
       "contacts": [
@@ -692,20 +745,20 @@
           "quote_hash": "a78179e039ad98b0d2b9ae99c441fe8eb1fd76f5ec72f398acf23d4569f93bff"
         },
         {
+          "source_id": "FISRC-d00bd423b4d13a6f",
+          "source_url": "https://www.lw.com/en/news/2026/11/latham-watkins-advises-boltz-on-series-a",
+          "source_title": "Latham & Watkins Advises Boltz on US$110 Million Series A",
+          "source_content_hash": "d2cb6f2a27ce12b6",
+          "quote": "with participation from existing investors including Andreessen Horowitz, Amplify Partners, Zetta Venture Partners, and Obvious Ventures, and new investors including Greycroft, F-Prime Capital, Hummingbird, and Benchling",
+          "quote_hash": "c467180a3a853930732ed7992753e2a87ca1ef9e7f65e6801ecfdbc01e1712be"
+        },
+        {
           "source_id": "FISRC-ece11f408f6f43fa",
           "source_url": "https://dealroom.co/news/174542-london-s-boltz-raises-110m-series-a-led-by-bessemer-to-scale-its-ai-mode/",
           "source_title": "London's Boltz raises $110M Series A led by Bessemer to scale its AI models for drug discovery",
           "source_content_hash": "4d4ce7485589656c",
           "quote": "Existing backers Andreessen Horowitz, Amplify Partners, Zetta Venture Partners and Obvious Ventures all invested again, joined by new investors Greycroft, F-Prime Capital, Hummingbird and Benchling.",
           "quote_hash": "4b28dd02a98f9f115f803e30da9d2ec984ae0c711524bb8f91646d38a888440f"
-        },
-        {
-          "source_id": "FISRC-54220f8d78441b23",
-          "source_url": "https://www.artificiallawyer.com/2026/10/01/new-model-law-firm-arceus-raises-17m/",
-          "source_title": "新模型律所Arceus融资1700万美元",
-          "source_content_hash": "cc8bef3d921d543f005662af473c08bdb28d09414a2a1db6a1a8e20b22e5a281",
-          "quote": "has just announced a $17 million fundraise led by Greycroft",
-          "quote_hash": "739240f829edc0a628ecd3bd9f134af86bf01adaefea7c94a97ff3d8c9ad7a11"
         }
       ],
       "last_verified_at": "2026-09-25",

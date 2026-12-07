@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:03:35.632Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,8 +61,8 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 10,
-    "historical_or_ambiguous_count": 5,
+    "current_round_count": 9,
+    "historical_or_ambiguous_count": 4,
     "portfolio_company_count": 6,
     "market_regions": [
       "GLOBAL"
@@ -70,10 +70,10 @@
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-02-12",
-    "latest_disclosed_at": "2026-12-03",
+    "latest_disclosed_at": "2026-11-13",
     "role_counts": {
-      "co_lead": 2,
-      "historical_or_ambiguous": 5,
+      "co_lead": 1,
+      "historical_or_ambiguous": 4,
       "lead": 5,
       "participant": 3
     },
@@ -118,46 +118,6 @@
       }
     ],
     "activities": [
-      {
-        "activity_id": "IA-3a30acffa95c65c8",
-        "funding_insight_id": "FI-27bf6098a0b67129",
-        "event_ids": [
-          "EV-63b0f66cebec60e4"
-        ],
-        "company_entity_id": "EN-c70eca6b0f88f44d",
-        "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
-        "company_name": "Anthropic",
-        "round": "H轮",
-        "round_code": "series_h",
-        "round_original": "Series H",
-        "amount_original": "1220亿美元",
-        "amount_normalized": {
-          "currency": "USD",
-          "value": 122000000000,
-          "min_value": null,
-          "max_value": null,
-          "unit": "base",
-          "status": "exact",
-          "display_zh": "1220 亿美元"
-        },
-        "announced_at": "2026-12-03",
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "disclosure_status": "disclosed",
-        "scope": "current_round",
-        "role": "本轮联合领投",
-        "role_code": "co_lead",
-        "evidence": [
-          {
-            "source_id": "FISRC-b5e22ae086a6b353",
-            "source_url": "https://www.anthropic.com/news/series-h",
-            "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
-            "source_content_hash": "4fc3b58ff2bd91b8",
-            "quote": "The round was co-led by Capital Group, Coatue, D1 Capital Partners, GIC, ICONIQ, and XN.",
-            "quote_hash": "1b22b552c9476b33e7d3fec3fb8ee93a12aa097bc9379c4f61a9e2e05f08b075"
-          }
-        ]
-      },
       {
         "activity_id": "IA-d0818f2f6851f197",
         "funding_insight_id": "FI-f2518c11e9cf385e",
@@ -528,38 +488,6 @@
         ]
       },
       {
-        "activity_id": "IA-5d1697373c19c5a5",
-        "funding_insight_id": "FI-27bf6098a0b67129",
-        "event_ids": [
-          "EV-63b0f66cebec60e4"
-        ],
-        "company_entity_id": "EN-c70eca6b0f88f44d",
-        "company_canonical_entity_id": "EN-c70eca6b0f88f44d",
-        "company_name": "Anthropic",
-        "round": "历史轮次未披露",
-        "round_code": "undisclosed",
-        "round_original": "",
-        "amount_original": "",
-        "amount_normalized": null,
-        "announced_at": "",
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "disclosure_status": "unknown",
-        "scope": "historical_or_ambiguous",
-        "role": "Series G 领投",
-        "role_code": "historical_or_ambiguous",
-        "evidence": [
-          {
-            "source_id": "FISRC-b58bb99dfec2e318",
-            "source_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
-            "source_title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation",
-            "source_content_hash": "2cafb4244b43dbcb",
-            "quote": "We have raised $30 billion in Series G funding led by GIC and Coatue",
-            "quote_hash": "9df88ac49a629525a77c8cf77dd50129284edaed5fc0d95ea309594fb3d1f78f"
-          }
-        ]
-      },
-      {
         "activity_id": "IA-0e6d29c89d3156cb",
         "funding_insight_id": "FI-f55b62cf10cb7c98",
         "event_ids": [
@@ -690,14 +618,6 @@
     ],
     "evidence": [
       {
-        "source_id": "FISRC-b5e22ae086a6b353",
-        "source_url": "https://www.anthropic.com/news/series-h",
-        "source_title": "Anthropic 在 H 轮融资中筹集 $65B，投后估值 $965B",
-        "source_content_hash": "34fdef480dcd03d80fa88f8f2ccaf4fdb9ec78c9e96df4e65cdd08da9b903b24",
-        "quote": "The round was co-led by Capital Group, Coatue, D1 Capital Partners, GIC, ICONIQ, and XN.",
-        "quote_hash": "1b22b552c9476b33e7d3fec3fb8ee93a12aa097bc9379c4f61a9e2e05f08b075"
-      },
-      {
         "source_id": "FISRC-b96c8f1ce3eaba55",
         "source_url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
         "source_title": "AI 智能体初创公司 LangChain 估值达 $3B",
@@ -746,6 +666,14 @@
         "quote_hash": "385cc86683082ff62eb9d23c0277054470883367dfa920e337eb24d600b69cca"
       },
       {
+        "source_id": "FISRC-b5e22ae086a6b353",
+        "source_url": "https://www.anthropic.com/news/series-h",
+        "source_title": "Anthropic 在 H 轮融资中筹集 $65B，投后估值 $965B",
+        "source_content_hash": "34fdef480dcd03d80fa88f8f2ccaf4fdb9ec78c9e96df4e65cdd08da9b903b24",
+        "quote": "The round was co-led by Capital Group, Coatue, D1 Capital Partners, GIC, ICONIQ, and XN.",
+        "quote_hash": "1b22b552c9476b33e7d3fec3fb8ee93a12aa097bc9379c4f61a9e2e05f08b075"
+      },
+      {
         "source_id": "FISRC-1f69885afd5fc439",
         "source_url": "https://temporal.io/news/temporal-raises-300M-to-make-agentic-ai-real-for-companies",
         "source_title": "Temporal 完成 D 轮融资",
@@ -768,14 +696,6 @@
         "source_content_hash": "c231466686007dd5",
         "quote": "led by GIC and Coatue",
         "quote_hash": "27b1fcdb8e8102afbf84113bae51103d064733269329486fc94fe8f01b33c8a6"
-      },
-      {
-        "source_id": "FISRC-b58bb99dfec2e318",
-        "source_url": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
-        "source_title": "Anthropic raises $30 billion in Series G funding at $380 billion post-money valuation",
-        "source_content_hash": "2cafb4244b43dbcb",
-        "quote": "We have raised $30 billion in Series G funding led by GIC and Coatue",
-        "quote_hash": "9df88ac49a629525a77c8cf77dd50129284edaed5fc0d95ea309594fb3d1f78f"
       },
       {
         "source_id": "FISRC-2d91b8c40e694677",
@@ -863,16 +783,16 @@
           "source_id": "gic_tech_official"
         },
         {
-          "description": "融资来源记录：Anthropic · H轮 · 2026-12-03 · 本轮联合领投 · 1220亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-b5e22ae086a6b353"
-        },
-        {
           "description": "融资来源记录：LangChain · C轮 · 2026-11-13 · 本轮参投 · $300 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-b96c8f1ce3eaba55"
         },
         {
           "description": "融资来源记录：Ramp · 轮次未披露 · 2026-10-15 · 本轮参投 · $1.85 billion。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-f581afce52cf5bef"
+        },
+        {
+          "description": "融资来源记录：Supabase · 轮次未披露 · 2026-10-02 · 本轮领投 · $150 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-06b7dbbc3fab6c09"
         }
       ],
       "contacts": [
@@ -916,14 +836,6 @@
           "quote_hash": "81c23bdd2b3c8328757d2a64f09211a9d4586a1a477ea1fa1822428323a53bf8"
         },
         {
-          "source_id": "FISRC-b5e22ae086a6b353",
-          "source_url": "https://www.anthropic.com/news/series-h",
-          "source_title": "Anthropic raises $65B in Series H funding at $965B post-money valuation",
-          "source_content_hash": "4fc3b58ff2bd91b8",
-          "quote": "The round was co-led by Capital Group, Coatue, D1 Capital Partners, GIC, ICONIQ, and XN.",
-          "quote_hash": "1b22b552c9476b33e7d3fec3fb8ee93a12aa097bc9379c4f61a9e2e05f08b075"
-        },
-        {
           "source_id": "FISRC-b96c8f1ce3eaba55",
           "source_url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
           "source_title": "AI 智能体初创公司 LangChain 估值达 $3B",
@@ -938,6 +850,14 @@
           "source_content_hash": "61976b793d3a1971357eaeee08901098f4e7dfaa71e53b3e434bfe9d31aeb80e",
           "quote": "Other investors in the round include Capital International, Fidelity Management & Research Company, T. Rowe Price, D1 Capital Partners, Greenoaks, ICONIQ, GIC, 8VC, 1789 Capital, Alpha Wave Global, Ontario Teachers’ Pension Plan, Coatue, D.E. Shaw, Definition Capital, FirstMark, General Catalyst, Generation Investment Management, Glade Brook Capital Partners, Khosla Ventures, Lightspeed Venture Partners, Pinegrove Opportunity Partners, Soma Capital, and Stripes.",
           "quote_hash": "b68105429220d6a5637ef68eab183ae87bacc1514a0160e45ce40e87c7f47248"
+        },
+        {
+          "source_id": "FISRC-06b7dbbc3fab6c09",
+          "source_url": "https://www.prnewswire.com/news-releases/supabase-announces-150m-in-new-funding-and-turso-acquisition-302896752.html",
+          "source_title": "Supabase 宣布获得 1.5 亿美元新融资并收购 Turso",
+          "source_content_hash": "15b4fc697a8917ac6a6fd81eb2fab30c97274ac06ffa37275cc8080eadd5fd4f",
+          "quote": "today announced $150 million in new funding led by GIC",
+          "quote_hash": "727ff81063c40ae5dff3ec8e506e960661eccec18196d83cfcc90d7934b1c1d9"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -946,14 +866,6 @@
     "translations": {
       "zh-CN": {
         "activities[10].role": {
-          "text": "Series G 领投",
-          "source_hash": "f3f6de8acaa7ef2a6e0d57253fb12e64a3ac65374b7b99822bcbd922a39d98b0",
-          "provider": "deepseek",
-          "model": "deepseek-v4-flash",
-          "translated_at": "2026-10-02T06:25:20.177Z",
-          "status": "translated"
-        },
-        "activities[12].role": {
           "text": "Series F 领投",
           "source_hash": "c5845c2f40553b55d43810ad51bc7b1e3d60ffb7e511ae395a869003c56c1dfb",
           "provider": "deepseek",

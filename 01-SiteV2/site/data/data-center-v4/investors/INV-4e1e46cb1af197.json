@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:03:35.632Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,21 +61,21 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 6,
+    "current_round_count": 7,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 6,
+    "portfolio_company_count": 7,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2025-03-12",
-    "latest_disclosed_at": "2026-10-21",
+    "latest_disclosed_at": "2026-12-01",
     "role_counts": {
       "co_lead": 3,
       "historical_or_ambiguous": 1,
       "lead": 1,
-      "participant": 2
+      "participant": 3
     },
     "round_codes": [
       "multi_round",
@@ -109,12 +109,57 @@
         "name": "Onyx"
       },
       {
+        "entity_id": "EN-52a64a147067857e",
+        "canonical_entity_id": "",
+        "name": "Petual"
+      },
+      {
         "entity_id": "EN-5bf8433fda374b42",
         "canonical_entity_id": "",
         "name": "Ploy"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-1ca1681af4fb7e73",
+        "funding_insight_id": "FI-4c7df36f8d49f0b3",
+        "event_ids": [
+          "EV-cd91e09451dc9ceb"
+        ],
+        "company_entity_id": "EN-52a64a147067857e",
+        "company_canonical_entity_id": "",
+        "company_name": "Petual",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount_original": "$25M",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 25000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "2500 万美元"
+        },
+        "announced_at": "2026-12-01",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-50596abe2bb7c8f1",
+            "source_url": "https://www.prnewswire.com/news-releases/petual-raises-25m-series-a-led-by-iconiq-to-scale-automated-control-testing-for-internal-audit-302953591.html",
+            "source_title": "Petual 完成由 ICONIQ 领投的 2500 万美元 A 轮融资，以扩展内部审计的自动化控制测试",
+            "source_content_hash": "150a2bc7dfe907ccb2a2aa1c107700a2046b039cd15bd7647e1563a6f1011fab",
+            "quote": "today announced a $25M Series A led by ICONIQ, with participation from existing investors Andreessen Horowitz, First Round Capital, and Cowboy Ventures",
+            "quote_hash": "70bdd5c491394c4344d0f724e789dd446ccc8336d39645463189ef0a7546c3b9"
+          }
+        ]
+      },
       {
         "activity_id": "IA-571664cbb29d7f57",
         "funding_insight_id": "FI-a200d5b1af02ddc5",
@@ -390,6 +435,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-50596abe2bb7c8f1",
+        "source_url": "https://www.prnewswire.com/news-releases/petual-raises-25m-series-a-led-by-iconiq-to-scale-automated-control-testing-for-internal-audit-302953591.html",
+        "source_title": "Petual 完成由 ICONIQ 领投的 2500 万美元 A 轮融资，以扩展内部审计的自动化控制测试",
+        "source_content_hash": "150a2bc7dfe907ccb2a2aa1c107700a2046b039cd15bd7647e1563a6f1011fab",
+        "quote": "today announced a $25M Series A led by ICONIQ, with participation from existing investors Andreessen Horowitz, First Round Capital, and Cowboy Ventures",
+        "quote_hash": "70bdd5c491394c4344d0f724e789dd446ccc8336d39645463189ef0a7546c3b9"
+      },
+      {
         "source_id": "FISRC-2115ba1066fba41f",
         "source_url": "https://www.prnewswire.com/news-releases/mach9-raises-34m-series-a-to-bring-civil-engineering-into-the-ai-era-302915153.html",
         "source_title": "Mach9 完成 3400 万美元 A 轮融资，将土木工程带入 AI 时代",
@@ -493,16 +546,16 @@
           "source_id": "firstround_who"
         },
         {
+          "description": "融资来源记录：Petual · A轮 · 2026-12-01 · 本轮参投 · $25M。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-50596abe2bb7c8f1"
+        },
+        {
           "description": "融资来源记录：Mach9 · A轮 · 2026-10-21 · 本轮联合领投 · $34 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-2115ba1066fba41f"
         },
         {
           "description": "融资来源记录：Healthleap · 多轮融资 · 2026-10-07 · 本轮联合领投 · $38 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-576f8703e59d7c0a"
-        },
-        {
-          "description": "融资来源记录：Flai · A轮 · 2026-10-06 · 本轮参投 · $27 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-c8bf3839b23b0657"
         }
       ],
       "contacts": [
@@ -568,6 +621,14 @@
           "quote_hash": "761f05201de282f24f4ba605b1a81e7a2c3e67b38526412e93069c51490e4cb0"
         },
         {
+          "source_id": "FISRC-50596abe2bb7c8f1",
+          "source_url": "https://www.prnewswire.com/news-releases/petual-raises-25m-series-a-led-by-iconiq-to-scale-automated-control-testing-for-internal-audit-302953591.html",
+          "source_title": "Petual 完成由 ICONIQ 领投的 2500 万美元 A 轮融资，以扩展内部审计的自动化控制测试",
+          "source_content_hash": "150a2bc7dfe907ccb2a2aa1c107700a2046b039cd15bd7647e1563a6f1011fab",
+          "quote": "today announced a $25M Series A led by ICONIQ, with participation from existing investors Andreessen Horowitz, First Round Capital, and Cowboy Ventures",
+          "quote_hash": "70bdd5c491394c4344d0f724e789dd446ccc8336d39645463189ef0a7546c3b9"
+        },
+        {
           "source_id": "FISRC-2115ba1066fba41f",
           "source_url": "https://www.prnewswire.com/news-releases/mach9-raises-34m-series-a-to-bring-civil-engineering-into-the-ai-era-302915153.html",
           "source_title": "Mach9 完成 3400 万美元 A 轮融资，将土木工程带入 AI 时代",
@@ -582,14 +643,6 @@
           "source_content_hash": "dd3f508c26a35a9ea3719adeef20176779a1b8e6ff16bdd776eb136e375ecdf5",
           "quote": "The financing includes an $8 million seed round co-led by Sequoia Capital and First Round Capital, and a $30 million Series A led by Hummingbird Ventures.",
           "quote_hash": "6660ddca023debc1bb7701deb7bca612fc2833a3a829d8f27f33bd50478952c9"
-        },
-        {
-          "source_id": "FISRC-c8bf3839b23b0657",
-          "source_url": "https://www.useflai.com/blog/flai-series-a-base10",
-          "source_title": "Flai raises $27M led by Base10 Partners to automate car dealership operations",
-          "source_content_hash": "c53320a25185219c",
-          "quote": "We're excited to announce that Flai has raised a $27 million Series A led by Base10 Partners, with participation from Toyota Ventures, First Round Capital, Y Combinator, The Friedkin Group, and Findlay Automotive Group.",
-          "quote_hash": "27712d3c2c719515c0cdaf37039f50ef13095b51d6dc774c8849eca9f25d94c9"
         }
       ],
       "last_verified_at": "2026-09-26",

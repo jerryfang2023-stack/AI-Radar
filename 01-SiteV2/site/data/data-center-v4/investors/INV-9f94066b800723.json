@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-11-23T05:32:48.334Z",
+    "generatedAt": "2026-12-07T04:03:35.632Z",
     "latestDataDate": "2026-12-07",
     "currentDate": "2026-12-07",
-    "eventCount": 4647,
+    "eventCount": 4680,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -55,14 +55,16 @@
   "institution": {
     "id": "INV-9f94066b800723",
     "name": "BOND",
-    "aliases": [],
+    "aliases": [
+      "Bond"
+    ],
     "canonical_entity_id": null,
     "investor_kind": "unverified_investor",
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
     "current_round_count": 2,
-    "historical_or_ambiguous_count": 2,
+    "historical_or_ambiguous_count": 3,
     "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
@@ -72,7 +74,7 @@
     "first_disclosed_at": "2026-02-04",
     "latest_disclosed_at": "2026-12-03",
     "role_counts": {
-      "historical_or_ambiguous": 2,
+      "historical_or_ambiguous": 3,
       "participant": 2
     },
     "round_codes": [
@@ -205,6 +207,38 @@
         ]
       },
       {
+        "activity_id": "IA-a4c74440275172a8",
+        "funding_insight_id": "FI-4535d3465f612b8f",
+        "event_ids": [
+          "EV-99630f7396d641d6"
+        ],
+        "company_entity_id": "EN-d76e458817fb86cc",
+        "company_canonical_entity_id": "",
+        "company_name": "Eon",
+        "round": "历史轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "",
+        "amount_original": "",
+        "amount_normalized": null,
+        "announced_at": "",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "unknown",
+        "scope": "historical_or_ambiguous",
+        "role": "Series C 领投",
+        "role_code": "historical_or_ambiguous",
+        "evidence": [
+          {
+            "source_id": "FISRC-e6d1531b4070463b",
+            "source_url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+            "source_title": "AI 数据初创公司 Eon 以 70 亿美元估值完成 2.5 亿美元融资",
+            "source_content_hash": "41c339fe4934a5ee8a53044f215534602f764da11182cd3a586f2eeb1a9defcb",
+            "quote": "Eon previously raised a $70 million Series C in November, 2024 at a $1.4 billion valuation, with Bond leading that round.",
+            "quote_hash": "6611adaaa86de1834fec5eee39571b5e245c155faa954e3cf76f538cb31ac163"
+          }
+        ]
+      },
+      {
         "activity_id": "IA-11cb38a875e41dc7",
         "funding_insight_id": "FI-345973599099693f",
         "event_ids": [
@@ -255,6 +289,14 @@
         "quote_hash": "13ff7eb47a2d19dad92780954659859c4881c8d955857e73b2d922a07d90ed99"
       },
       {
+        "source_id": "FISRC-e6d1531b4070463b",
+        "source_url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+        "source_title": "AI 数据初创公司 Eon 以 70 亿美元估值完成 2.5 亿美元融资",
+        "source_content_hash": "41c339fe4934a5ee8a53044f215534602f764da11182cd3a586f2eeb1a9defcb",
+        "quote": "Eon previously raised a $70 million Series C in November, 2024 at a $1.4 billion valuation, with Bond leading that round.",
+        "quote_hash": "6611adaaa86de1834fec5eee39571b5e245c155faa954e3cf76f538cb31ac163"
+      },
+      {
         "source_id": "FISRC-439c5c28066fa1c0",
         "source_url": "https://bydrug.pharmcube.com/news/detail/cb482eeed6e1b8e0348aa51009df0536",
         "source_title": "估值120亿美元！AI医疗公司完成2.5亿美元D轮融资 - ByDrug",
@@ -296,8 +338,8 @@
           "source_id": "FISRC-7bbfa0b0946953ff"
         },
         {
-          "description": "融资来源记录：OpenEvidence · 历史轮次未披露 · 历史投资者。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-439c5c28066fa1c0"
+          "description": "融资来源记录：Eon · 历史轮次未披露 · Series C 领投。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-e6d1531b4070463b"
         }
       ],
       "profile_type": "organization",
@@ -351,12 +393,12 @@
           "quote_hash": "13ff7eb47a2d19dad92780954659859c4881c8d955857e73b2d922a07d90ed99"
         },
         {
-          "source_id": "FISRC-439c5c28066fa1c0",
-          "source_url": "https://bydrug.pharmcube.com/news/detail/cb482eeed6e1b8e0348aa51009df0536",
-          "source_title": "估值120亿美元！AI医疗公司完成2.5亿美元D轮融资 - ByDrug",
-          "source_content_hash": "7196cfd22bae066b49d9616a33d81dc0aa57057e10c11718ca4b266bf40235e1",
-          "quote": "之前的投资者包括红杉资本、谷歌风险投资公司、英伟达、凯鹏华盈、黑石、Henry Kravis、Coatue、Thrive Capital、Conviction、ICONIQ、Greycroft、Breyer Capital、BOND、Craft Ventures、Goanna、Meritech、Alkeon和Mayo Clinic等。",
-          "quote_hash": "cb9f28050b0a66987d6938cae09d456814d4d27a81fd367ed9eac889ccdc81fa"
+          "source_id": "FISRC-e6d1531b4070463b",
+          "source_url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+          "source_title": "AI 数据初创公司 Eon 以 70 亿美元估值完成 2.5 亿美元融资",
+          "source_content_hash": "41c339fe4934a5ee8a53044f215534602f764da11182cd3a586f2eeb1a9defcb",
+          "quote": "Eon previously raised a $70 million Series C in November, 2024 at a $1.4 billion valuation, with Bond leading that round.",
+          "quote_hash": "6611adaaa86de1834fec5eee39571b5e245c155faa954e3cf76f538cb31ac163"
         }
       ],
       "last_verified_at": "2026-10-03"
@@ -369,6 +411,14 @@
           "provider": "deepseek",
           "model": "deepseek-v4-flash",
           "translated_at": "2026-10-02T06:25:20.177Z",
+          "status": "translated"
+        },
+        "activities[3].role": {
+          "text": "Series C 领投",
+          "source_hash": "c55ed79792c5d8940ad622d8d48ba34699b43b78b6c1f267f19f91e6570bbcca",
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash",
+          "translated_at": "2026-10-01T19:38:36.584Z",
           "status": "translated"
         }
       }
