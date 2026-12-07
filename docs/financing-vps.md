@@ -232,3 +232,7 @@ Financing amount selection binds the verified canonical action together with its
 
 
 2026-12-06：研究领投校验识别明确的英文复数“lead investors”，继续拒绝仅backed by、participation、营销性的leading investors或相似词缀作为领投依据。受资主体解析在引文锚定及候选排序之前排除独立英文冠词“The”，不影响The Trade Desk等完整专名，也不批准任何实体合并。官方finalizing/proposed/upon closing与媒体完成表述冲突时，绑定两份原文、正文及引文哈希保留责任审核暂缓；不以重采或放宽门禁恢复其余发布。
+
+
+2026-12-07 纠错恢复：已发布目录的明确误记须以事件、原文 SHA256 和短引绑定到负责审核回执，保持有效历史轮次及旧链接，不能用旧检查点的全局投影回滚后来发布的数据。同轮报道仅在应用层归并并保留双方来源，不批准规范实体合并。source-fact-reviews.json 的审核必须逐一绑定实际来源标识、URL、原文 hash、短引及短引 hash；同一 URL 的不同接受采集不能误用另一条采集标识的审核。set to raise 等明确拟融资标题进入待核验，已完成融资后的扩张或产品计划不因此拦截。旧日恢复必须合入最新监测日，再通过原有质量检查、固定提交审核、CI、Pages 与融资站/小程序回读。
+金额解析与引文金额提取同时识别 C$、CA$、CAD、加元和紧邻金额的 (CAD) 标记；保留原币种，不用美元等值替代本轮加元本金或重复统计。
