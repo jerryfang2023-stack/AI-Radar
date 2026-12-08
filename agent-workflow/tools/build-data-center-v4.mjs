@@ -365,6 +365,14 @@ function eventSourceEligibility(raw, artifact, title, dataDate = "", options = {
   if (options.eventType === "funding" && periodicFundingReport && marketTransactionCount) {
     return { accepted: false, reason: "market_overview_not_company_funding_source" };
   }
+  // A counted-company roundup and an explicit global total describe a market,
+  // even if the body also names the largest funded company or a partial close.
+  const countedCompanyFundingReport = /^\d+\s+(?:AI[- ]related\s+)?(?:companies|startups)\s+(?:have\s+)?raised\b/iu.test(title)
+    && /\b(?:startup|venture(?:\s+capital)?)\s+funding\b/iu.test(title);
+  const globalFundingTotal = /\bglobal\s+venture\s+funding\b[^.!?\n]{0,160}\$[\d,.]+\s*(?:billion|million)\b/iu.test(sourceLead);
+  if (options.eventType === "funding" && countedCompanyFundingReport && globalFundingTotal) {
+    return { accepted: false, reason: "market_overview_not_company_funding_source" };
+  }
   // Stage-wide funding statistics are not a financing announcement by a company.
   // Keep the title anchored so a named startup's Series B raise stays eligible.
   if (options.eventType === "funding"
