@@ -1,0 +1,341 @@
+{
+  "meta": {
+    "schema_version": "FUNDING-INSIGHT-V1.3",
+    "date": "2026-12-08",
+    "generated_at": "2026-12-08T00:47:40.771Z",
+    "trigger": "accepted_financing_event_research",
+    "research_provider": "search-gateway+direct-original+deepseek",
+    "model": "deepseek-flash",
+    "human_review_required": false,
+    "auto_publish_gate": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1",
+    "counts": {
+      "funding_events": 10,
+      "auto_published": 0,
+      "blocked": 3,
+      "pending": 1,
+      "deduplicated": 6,
+      "deferred_for_evidence": 2
+    }
+  },
+  "cards": [],
+  "queue": [
+    {
+      "event_id": "EV-af93d6771dbf473c",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-08T00:47:40.561Z"
+    },
+    {
+      "event_id": "EV-b52b7705dc07d839",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-08T00:47:40.561Z"
+    },
+    {
+      "event_id": "EV-aa08f8a1d0db32d0",
+      "company_name": "AI detection start-up Pangram",
+      "status": "blocked",
+      "problems": [
+        "research_sources_insufficient"
+      ],
+      "queries": [
+        "\"AI detection start-up Pangram\" 2026 funding round investors",
+        "\"AI detection start-up Pangram\" $50m funding announcement",
+        "\"AI detection start-up Pangram\" official product customers",
+        "\"AI detection start-up Pangram\" \"why we invested\"",
+        "\"AI detection start-up Pangram\" 2026 raises led by",
+        "\"AI detection start-up Pangram\" founders headquarters product"
+      ],
+      "attempts": [
+        {
+          "provider": "anysearch",
+          "query": "\"AI detection start-up Pangram\" 2026 funding round investors",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "tavily",
+          "query": "\"AI detection start-up Pangram\" 2026 funding round investors",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "exa",
+          "query": "\"AI detection start-up Pangram\" 2026 funding round investors",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"AI detection start-up Pangram\" 2026 funding round investors",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"AI detection start-up Pangram\" $50m funding announcement",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"AI detection start-up Pangram\" $50m funding announcement",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"AI detection start-up Pangram\" official product customers",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"AI detection start-up Pangram\" official product customers",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"AI detection start-up Pangram\" \"why we invested\"",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"AI detection start-up Pangram\" \"why we invested\"",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"AI detection start-up Pangram\" 2026 raises led by",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"AI detection start-up Pangram\" 2026 raises led by",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"AI detection start-up Pangram\" founders headquarters product",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"AI detection start-up Pangram\" founders headquarters product",
+          "status": "completed",
+          "count": 8
+        }
+      ],
+      "updated_at": "2026-12-08T00:47:40.561Z",
+      "deferral": {
+        "version": "FINANCING-RESEARCH-DEFERRAL-1",
+        "event_id": "EV-aa08f8a1d0db32d0",
+        "status": "pending_verification",
+        "reason": "research_sources_insufficient",
+        "sources": [
+          {
+            "raw_id": "RAW-44d01650b3362eb0",
+            "source_ref": "SA-58b7fad5cf58bf7b",
+            "content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+            "source_url": "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z"
+          }
+        ],
+        "input_hash": "a611ec057166efdd0756872d488605fef583fb332b3dd0b76c8aa1c328ff71a4",
+        "next_action": "recover_existing_originals_and_complete_independent_research",
+        "fact_approval": false
+      }
+    },
+    {
+      "event_id": "EV-43717dea3c80f75e",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-08T00:47:40.561Z"
+    },
+    {
+      "event_id": "EV-ff4d1caedabc0bf8",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-08T00:47:40.561Z"
+    },
+    {
+      "event_id": "EV-63327311e5b168d9",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-08T00:47:40.561Z"
+    },
+    {
+      "event_id": "EV-f60602889b545cda",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-08T00:47:40.561Z"
+    },
+    {
+      "event_id": "EV-49e6e8d023de18cf",
+      "company_name": "",
+      "status": "pending",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": ""
+    },
+    {
+      "event_id": "EV-9a937dc5f9388b6c",
+      "company_name": "蓝色起源",
+      "status": "blocked",
+      "problems": [
+        "research_sources_insufficient"
+      ],
+      "queries": [
+        "\"蓝色起源\" 2026 融资 投资方",
+        "\"蓝色起源\" 超100亿美元 融资 领投 跟投",
+        "\"蓝色起源\" 官网 产品 服务",
+        "\"蓝色起源\" 2026 本轮融资 公告",
+        "\"蓝色起源\" 客户 创始人 总部"
+      ],
+      "attempts": [
+        {
+          "provider": "anysearch",
+          "query": "\"蓝色起源\" 2026 融资 投资方",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "tavily",
+          "query": "\"蓝色起源\" 2026 融资 投资方",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "exa",
+          "query": "\"蓝色起源\" 2026 融资 投资方",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"蓝色起源\" 2026 融资 投资方",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"蓝色起源\" 超100亿美元 融资 领投 跟投",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"蓝色起源\" 超100亿美元 融资 领投 跟投",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"蓝色起源\" 官网 产品 服务",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"蓝色起源\" 官网 产品 服务",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "planner",
+          "query": "\"蓝色起源\" 投资机构 融资用途",
+          "status": "skipped",
+          "reason": "accepted_originals_cover_gap"
+        },
+        {
+          "provider": "tavily",
+          "query": "\"蓝色起源\" 2026 本轮融资 公告",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"蓝色起源\" 2026 本轮融资 公告",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"蓝色起源\" 客户 创始人 总部",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"蓝色起源\" 客户 创始人 总部",
+          "status": "completed",
+          "count": 8
+        }
+      ],
+      "updated_at": "2026-12-08T00:47:40.561Z",
+      "deferral": {
+        "version": "FINANCING-RESEARCH-DEFERRAL-1",
+        "event_id": "EV-9a937dc5f9388b6c",
+        "status": "pending_verification",
+        "reason": "research_sources_insufficient",
+        "sources": [
+          {
+            "raw_id": "RAW-81ef385b143b88e7",
+            "source_ref": "SA-dd9faa8947cae1e2",
+            "content_hash": "977ec6afb12781ec94867ac5300d91d099ef4dc67cbc86bf814c475c6749d743",
+            "source_url": "https://www.ithome.com/1/038/249.htm"
+          }
+        ],
+        "input_hash": "b9b202b824496382b3dbb8ffd6a9f665c97bda661190a2497fd0e9841953a6be",
+        "next_action": "recover_existing_originals_and_complete_independent_research",
+        "fact_approval": false
+      }
+    },
+    {
+      "event_id": "EV-1221f6cad26653e4",
+      "status": "blocked",
+      "problems": [
+        "funding_combined_rounds_requires_review"
+      ]
+    }
+  ]
+}

@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-07T04:38:53.472Z",
-    "latestDataDate": "2026-12-07",
-    "currentDate": "2026-12-07",
-    "eventCount": 4680,
+    "latestDataDate": "2026-12-08",
+    "currentDate": "2026-12-08",
+    "eventCount": 4688,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -22434,8 +22434,62 @@
   ],
   "events": [
     {
+      "id": "EV-9a937dc5f9388b6c",
+      "dataDate": "2026-12-08",
+      "date": "2026-12-07",
+      "updatedDate": "2026-12-07",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "announced",
+      "researchDeferral": "research_sources_insufficient",
+      "title": "蓝色起源首次引入外部资本：英伟达 OpenAI 等参投，估值约 1400 亿美元",
+      "originalTitle": "",
+      "subject": "蓝色起源",
+      "action": "funding",
+      "object": "超100亿美元融资",
+      "metrics": [
+        "100 亿",
+        "667.4 亿",
+        "1,400 亿"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-698680196e4e983d",
+        "EN-8d4321d936320802",
+        "EN-7d3194f79e645c42"
+      ],
+      "entityNames": [
+        "蓝色起源",
+        "NVIDIA",
+        "OpenAI"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.ithome.com/1/038/249.htm",
+      "publisher": "www.ithome.com"
+    },
+    {
       "id": "EV-910159c43f49c814",
-      "dataDate": "2026-12-07",
+      "dataDate": "2026-12-08",
       "date": "2026-12-05",
       "updatedDate": "2026-12-05",
       "eventType": "acquisition",
@@ -22711,7 +22765,7 @@
     },
     {
       "id": "EV-60b3c1dfc82b4869",
-      "dataDate": "2026-12-07",
+      "dataDate": "2026-12-08",
       "date": "2026-12-04",
       "updatedDate": "2026-12-04",
       "eventType": "funding",
@@ -22759,7 +22813,7 @@
     },
     {
       "id": "EV-63327311e5b168d9",
-      "dataDate": "2026-12-07",
+      "dataDate": "2026-12-08",
       "date": "2026-12-04",
       "updatedDate": "2026-12-04",
       "eventType": "funding",
@@ -22966,7 +23020,7 @@
     },
     {
       "id": "EV-85ed428e21d9d9ea",
-      "dataDate": "2026-12-07",
+      "dataDate": "2026-12-08",
       "date": "2026-12-04",
       "updatedDate": "2026-12-04",
       "eventType": "funding",
@@ -22992,7 +23046,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-34b5376ec3d379df"
+          "CL-1fe8d0f4d23e6c4f"
         ]
       },
       "missingFields": [],
@@ -23020,6 +23074,86 @@
       "products": [],
       "sourceUrl": "https://news.pedaily.cn/202612/572818.shtml",
       "publisher": "news.pedaily.cn"
+    },
+    {
+      "id": "EV-9aed8eebba86f4ef",
+      "dataDate": "2026-12-08",
+      "date": "2026-12-04",
+      "updatedDate": "2026-12-04",
+      "eventType": "acquisition",
+      "eventTypeLabel": "并购",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "AI 编程初创公司 Cognition 在融资 30 亿美元后估值达 780 亿美元",
+      "originalTitle": "AI coding start-up Cognition valued at $78bn after $3bn raise",
+      "subject": "Cognition",
+      "action": "acquisition",
+      "object": "remaining assets and team at coding AI start-up Windsurf",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-ac32f27ba7a1346f"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-ac32f27ba7a1346f"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-ac32f27ba7a1346f"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-ac32f27ba7a1346f"
+      ],
+      "entityNames": [
+        "Cognition"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.siliconrepublic.com/start-ups/ai-coding-start-up-cognition-valued-at-78bn-after-3bn-raise-devin",
+      "publisher": "www.siliconrepublic.com"
     },
     {
       "id": "EV-9e3bb90d4032730e",
@@ -23421,7 +23555,7 @@
     },
     {
       "id": "EV-49e6e8d023de18cf",
-      "dataDate": "2026-12-07",
+      "dataDate": "2026-12-08",
       "date": "2026-12-03",
       "updatedDate": "2026-12-03",
       "eventType": "funding",
@@ -23639,8 +23773,56 @@
       "publisher": "techcrunch.com"
     },
     {
+      "id": "EV-aa08f8a1d0db32d0",
+      "dataDate": "2026-12-08",
+      "date": "2026-12-03",
+      "updatedDate": "2026-12-03",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "completed",
+      "researchDeferral": "research_sources_insufficient",
+      "title": "AI 检测初创公司 Pangram 在 A16z 领投的融资轮中筹集 5000 万美元",
+      "originalTitle": "AI detection start-up Pangram raises $50m in round led by A16z",
+      "subject": "AI detection start-up Pangram",
+      "action": "raises",
+      "object": "$50m in round led by A16z",
+      "metrics": [
+        "$50m"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-02a600fc507f91e9"
+      ],
+      "entityNames": [
+        "AI detection start-up Pangram"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
+      "publisher": "www.siliconrepublic.com"
+    },
+    {
       "id": "EV-af93d6771dbf473c",
-      "dataDate": "2026-12-07",
+      "dataDate": "2026-12-08",
       "date": "2026-12-03",
       "updatedDate": "2026-12-03",
       "eventType": "funding",
@@ -23970,7 +24152,7 @@
     },
     {
       "id": "EV-1221f6cad26653e4",
-      "dataDate": "2026-12-07",
+      "dataDate": "2026-12-08",
       "date": "2026-12-02",
       "updatedDate": "2026-12-02",
       "eventType": "funding",
@@ -24018,7 +24200,7 @@
     },
     {
       "id": "EV-21c4a3b4d8e5bb2a",
-      "dataDate": "2026-12-07",
+      "dataDate": "2026-12-08",
       "date": "2026-12-02",
       "updatedDate": "2026-12-02",
       "eventType": "funding",
@@ -24509,7 +24691,7 @@
     },
     {
       "id": "EV-d8d76f8b67bfcdb9",
-      "dataDate": "2026-12-07",
+      "dataDate": "2026-12-08",
       "date": "2026-12-02",
       "updatedDate": "2026-12-02",
       "eventType": "acquisition",
@@ -24785,6 +24967,50 @@
       "products": [],
       "sourceUrl": "https://entrackr.com/snippets/away-ai-raises-11-mn-seed-round-led-by-indiaquotient-12855630",
       "publisher": "entrackr.com"
+    },
+    {
+      "id": "EV-1e0ae0cfb87930b9",
+      "dataDate": "2026-12-08",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "acquisition",
+      "eventTypeLabel": "并购",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "AI 聚合初创公司 Aries Global 从 General Catalyst 获得 5 亿美元非稀释性融资",
+      "originalTitle": "AI rollup startup Aries Global lands $500M in nondilutive funding from General Catalyst",
+      "subject": "Aries",
+      "action": "acquisition",
+      "object": "more than 10 businesses, including IS Decisions",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-d66a93cd9ae701f7"
+      ],
+      "entityNames": [
+        "Aries"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+      "publisher": "techcrunch.com"
     },
     {
       "id": "EV-20dc21c108c4c660",
@@ -25096,7 +25322,7 @@
     },
     {
       "id": "EV-3c87656e3a9f56b9",
-      "dataDate": "2026-12-07",
+      "dataDate": "2026-12-08",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
@@ -25139,12 +25365,12 @@
       ],
       "productName": "",
       "products": [],
-      "sourceUrl": "https://news.pedaily.cn/202612/572648.shtml",
-      "publisher": "news.pedaily.cn"
+      "sourceUrl": "https://m.pedaily.cn/news/572648",
+      "publisher": "m.pedaily.cn"
     },
     {
       "id": "EV-43717dea3c80f75e",
-      "dataDate": "2026-12-07",
+      "dataDate": "2026-12-08",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
@@ -25364,6 +25590,50 @@
       "products": [],
       "sourceUrl": "https://dealroom.co/news/177274-injet-power-raises-15m-series-c-for-energy-system-ai/",
       "publisher": "dealroom.co"
+    },
+    {
+      "id": "EV-583dd51dc5767425",
+      "dataDate": "2026-12-08",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "planned",
+      "statusLabel": "计划中",
+      "publicationStatus": "partial",
+      "title": "博登智能完成数亿元B轮融资，拟升级物理AI数据评测验证生态",
+      "originalTitle": "",
+      "subject": "博登智能",
+      "action": "完成数亿元B轮融资",
+      "object": "，拟升级物理AI数据评测验证生态",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-36e7b65ca553a198"
+      ],
+      "entityNames": [
+        "博登智能"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.huxiu.com/article/4909924.html",
+      "publisher": "www.huxiu.com"
     },
     {
       "id": "EV-5932cfdad4f44cef",
@@ -25719,7 +25989,7 @@
     },
     {
       "id": "EV-8a739805e61f17ee",
-      "dataDate": "2026-12-07",
+      "dataDate": "2026-12-08",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
@@ -25819,7 +26089,7 @@
     },
     {
       "id": "EV-9b814b870a214d12",
-      "dataDate": "2026-12-07",
+      "dataDate": "2026-12-08",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
@@ -25971,7 +26241,7 @@
     },
     {
       "id": "EV-b52b7705dc07d839",
-      "dataDate": "2026-12-07",
+      "dataDate": "2026-12-08",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
@@ -26301,7 +26571,7 @@
     },
     {
       "id": "EV-f60602889b545cda",
-      "dataDate": "2026-12-07",
+      "dataDate": "2026-12-08",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
@@ -26393,7 +26663,7 @@
     },
     {
       "id": "EV-ff4d1caedabc0bf8",
-      "dataDate": "2026-12-07",
+      "dataDate": "2026-12-08",
       "date": "2026-12-01",
       "updatedDate": "2026-12-01",
       "eventType": "funding",
@@ -301896,9 +302166,7 @@
         {
           "name": "Baseten",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://baseten.co/blog/nvidia-nemotron-3-diarization",
@@ -310254,9 +310522,7 @@
         {
           "name": "GLM-5.3",
           "type": "产品/服务",
-          "ownerNames": [
-            "DeepSeek"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/990/264.htm",
@@ -310501,9 +310767,7 @@
         {
           "name": "V4 Pro",
           "type": "产品/服务",
-          "ownerNames": [
-            "DeepSeek"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/990/002.htm",
@@ -329676,6 +329940,67 @@
       "publisher": "fedscoop.com"
     },
     {
+      "id": "EV-c5be1ca1072f5c60",
+      "dataDate": "2026-12-08",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "partnership",
+      "eventTypeLabel": "合作",
+      "eventGroup": "商业合作",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "OpenAI与字节跳动合作落地：CapCut视频插件向美国ChatGPT和Codex用户开放",
+      "originalTitle": "",
+      "subject": "OpenAI与字节跳动",
+      "action": "合作",
+      "object": "落地：CapCut视频插件向美国ChatGPT和Codex用户开放",
+      "metrics": [],
+      "locations": [],
+      "marketScope": {
+        "market_region": "CN",
+        "china_market_match": true,
+        "china_market_basis": [
+          "actor_origin"
+        ],
+        "source_registry_ids": [],
+        "claim_refs": [
+          "CL-79c0799fafcc2fe3"
+        ]
+      },
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-7d3194f79e645c42",
+        "EN-5388bc10736a0eff",
+        "EN-3db1f560db626918",
+        "EN-ea3bd73e2b506e00"
+      ],
+      "entityNames": [
+        "OpenAI",
+        "ByteDance",
+        "Canva",
+        "Meta"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.huxiu.com/article/4909990.html",
+      "publisher": "www.huxiu.com"
+    },
+    {
       "id": "EV-195a496342e785af",
       "dataDate": "2026-11-16",
       "date": "2026-11-09",
@@ -345650,7 +345975,7 @@
     },
     {
       "id": "EV-77e060005938aaf5",
-      "dataDate": "2026-12-07",
+      "dataDate": "2026-12-08",
       "date": "2026-12-06",
       "updatedDate": "2026-12-06",
       "eventType": "service_change",
@@ -345708,7 +346033,7 @@
     },
     {
       "id": "EV-9737ecd03fcffc17",
-      "dataDate": "2026-12-07",
+      "dataDate": "2026-12-08",
       "date": "2026-12-05",
       "updatedDate": "2026-12-05",
       "eventType": "product_release",
@@ -346018,6 +346343,62 @@
       "publisher": "www.163.com"
     },
     {
+      "id": "EV-3fedd108f2945506",
+      "dataDate": "2026-12-08",
+      "date": "2026-12-01",
+      "updatedDate": "2026-12-01",
+      "eventType": "product_release",
+      "eventTypeLabel": "产品发布",
+      "eventGroup": "模型、产品与服务",
+      "status": "rumored",
+      "statusLabel": "rumored",
+      "publicationStatus": "disputed",
+      "title": "DeepSeek被曝招聘具身智能方向人才，梁文锋加快布局物理AI",
+      "originalTitle": "",
+      "subject": "undisclosed_subject",
+      "action": "product_release",
+      "object": "DeepSeek被曝招聘具身智能方向人才，梁文锋加快布局物理AI",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-6f7ac1823da81d2e",
+        "EN-7d3194f79e645c42",
+        "EN-fa49768bfc391b9c"
+      ],
+      "entityNames": [
+        "DeepSeek",
+        "OpenAI",
+        "GPT-6-Astra"
+      ],
+      "productName": "GPT-6-Astra",
+      "products": [
+        {
+          "name": "GPT-6-Astra",
+          "type": "产品/服务",
+          "ownerNames": [
+            "OpenAI"
+          ]
+        }
+      ],
+      "sourceUrl": "https://www.huxiu.com/article/4909927.html",
+      "publisher": "www.huxiu.com"
+    },
+    {
       "id": "EV-fa78dbc0f90d25c4",
       "dataDate": "2026-12-05",
       "date": "2026-12-01",
@@ -346243,9 +346624,7 @@
         {
           "name": "Jensen Huang",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://techcrunch.com/2026/11/12/jensen-huangs-exit-puts-nvidias-support-for-open-source-in-question/",
@@ -348358,16 +348737,12 @@
         {
           "name": "AI TOP 100",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "AI TOP 100 B850",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/1/009/046.htm",
@@ -348455,9 +348830,7 @@
         {
           "name": "Kumo Tabular",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://marktechpost.com/2026/09/30/nvidia-releases-kumo-tabular",
@@ -350035,9 +350408,7 @@
         {
           "name": "AI Inference",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://cloudera.com/products/enterprise-ai/ai/ai-inference-service.html",
@@ -350125,9 +350496,7 @@
         {
           "name": "Nemotron 3 Diarization",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://the-decoder.com/nvidia-drops-a-free-100m-parameter-model-that-identifies-up-to-eight-speakers-in-real-time",
@@ -351550,9 +351919,7 @@
         {
           "name": "Nemotron 3 Diarization",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://marktechpost.com/2026/09/23/nvidia-releases-nemotron-3-diarization",
@@ -352422,9 +352789,7 @@
         {
           "name": "Nemotron 3 Diarization",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-diarization",
@@ -353895,16 +354260,12 @@
         {
           "name": "SoL-Pi",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Pi coding",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://marktechpost.com/2026/09/21/nvidia-researchers-have-released-sol-pi",
@@ -354026,9 +354387,7 @@
         {
           "name": "Isaac ROS 5.0",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/isaac-ros-5-0-agentic-open-source-robotics",
@@ -354542,9 +354901,7 @@
         {
           "name": "Dramagic",
           "type": "产品/服务",
-          "ownerNames": [
-            "ByteDance"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://the-decoder.com/bytedance-launches-dramagic-a-full-pipeline-ai-platform-for-producing-short-dramas-from-script-to-screen",
@@ -354632,9 +354989,7 @@
         {
           "name": "DSX Ready",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/dsx-ready-ai-factories-power-cooling",
@@ -358126,23 +358481,17 @@
         {
           "name": "Production Branch",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Docs",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "August 2026.",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://docs.nvidia.com/ai-enterprise",
@@ -358238,23 +358587,17 @@
         {
           "name": "AI Server",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "RTX Pro Server",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "AI Server for Enterprise",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://thecannatareport.com/sharp-is-accepting-orders-for-ai-servers",
@@ -359560,9 +359903,7 @@
         {
           "name": "MLPerf Inference v6.1",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/1/003/575.htm",
@@ -361731,7 +362072,7 @@
           "name": "Nemotron",
           "type": "模型",
           "ownerNames": [
-            "NVIDIA"
+            "Salesforce"
           ]
         }
       ],
@@ -362410,9 +362751,7 @@
         {
           "name": "DeepSeek-V4.1-Flash",
           "type": "模型",
-          "ownerNames": [
-            "DeepSeek"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://fireworks.ai/blog/DeepSeek-V4.1-Flash-Astra",
@@ -362722,9 +363061,7 @@
         {
           "name": "OSMO",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://marktechpost.com/2026/09/14/nvidia-open-sources-osmo-one-yaml-orchestrates-physical-ai-training-simulation-and-robot-testing",
@@ -362818,23 +363155,17 @@
         {
           "name": "GeForce RTX PCs",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "RTX PRO Workstations",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Portable",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/local-ai-perplexity-windows-pcs",
@@ -364515,16 +364846,12 @@
         {
           "name": "AI Linux",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Thelio Mira AI Linux",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://system76.com/workstations/thelio-mira-ai",
@@ -365257,9 +365584,7 @@
         {
           "name": "A.I",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://aidaily.fyi/zh",
@@ -366210,9 +366535,7 @@
         {
           "name": "V4.1-Flash",
           "type": "模型",
-          "ownerNames": [
-            "DeepSeek"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://the-decoder.com/new-deepseek-model-v4-1-flash-cuts-memory-needs-for-ai-agents",
@@ -369564,16 +369887,12 @@
         {
           "name": "Jetson Thor",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "HomeAgent",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/998/879.htm",
@@ -373814,9 +374133,7 @@
         {
           "name": "Tech Industry Intelligence",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://atii.edu-sjtu.cn",
@@ -373919,7 +374236,7 @@
           "name": "Switchyard",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "OpenAI"
           ]
         }
       ],
@@ -380887,9 +381204,7 @@
         {
           "name": "GLM-5.3-Flash",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://the-decoder.com/the-chinese-ai-model-glm-5-3-flash-runs-without-nvidia-and-costs-a-fraction-of-what-the-competition-does",
@@ -382104,9 +382419,7 @@
         {
           "name": "NVHBM",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/994/806.htm",
@@ -382473,16 +382786,12 @@
         {
           "name": "Jetson Orin Nano 2",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Jetson Orin Nano",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://artificialintelligence-news.com/news/nvidia-jetson-orin-nano-2-physical-ai-to-drones-and-robots",
@@ -383582,9 +383891,7 @@
         {
           "name": "Jetson Orin Nano 2",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/994/303.htm",
@@ -385579,23 +385886,17 @@
         {
           "name": "Groq 3",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Groq 3 LPX",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Vera Rubin",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/vera-rubin-lpx-spectrum-x-nvlink-fusion",
@@ -387828,7 +388129,7 @@
           "name": "Opus 4.8",
           "type": "模型",
           "ownerNames": [
-            "DeepSeek"
+            "OpenAI"
           ]
         }
       ],
@@ -393778,9 +394079,7 @@
         {
           "name": "Harness",
           "type": "产品/服务",
-          "ownerNames": [
-            "DeepSeek"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://sspai.com/post/113434",
@@ -394903,9 +395202,7 @@
         {
           "name": "Harness",
           "type": "产品/服务",
-          "ownerNames": [
-            "DeepSeek"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://qbitai.com/2026/08/472208.html",
@@ -395560,9 +395857,7 @@
         {
           "name": "V4 Pro",
           "type": "产品/服务",
-          "ownerNames": [
-            "DeepSeek"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://the-decoder.com/deepseek-launches-an-improved-v4-pro-model-raises-api-prices-and-makes-its-agent-software-open-source",
@@ -395884,9 +396179,7 @@
         {
           "name": "Harness",
           "type": "产品/服务",
-          "ownerNames": [
-            "DeepSeek"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/989/446.htm",
@@ -396396,23 +396689,17 @@
         {
           "name": "Nemotron 3.5",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Nemotron 3.5 Lightning",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Oracle AI",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://blogs.oracle.com/ai-and-datascience/whats-new-in-ai-august-2026",
@@ -397516,23 +397803,17 @@
         {
           "name": "NeMo Switchyard",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Nemotron 3.5 Lightning",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "MoE",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://marktechpost.com/2026/08/11/nvidia-ai-releases-nemotron-3-5-lightning-and-nemo-switchyard",
@@ -397947,9 +398228,7 @@
         {
           "name": "Nemotron 3.5 Lightning",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/988/609.htm",
@@ -398244,23 +398523,17 @@
         {
           "name": "AI GPU Cluster Powered",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "H200 GPUs",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Master Group",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://propakistani.pk/2026/08/12/master-groups-indus-cloud-launches-pakistans-first-cisco-ai-gpu-cluster-powered-by-nvidia-h200-gpus",
@@ -398484,7 +398757,7 @@
           "name": "Nemotron 3.5 Lightning",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "SGLang"
           ]
         }
       ],
@@ -398888,9 +399161,7 @@
         {
           "name": "LTX-2.5",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://marktechpost.com/2026/08/11/the-video-production-stack-now-fits-on-one-desk-ltx-2-5-launches-as-nvidia-accelerated-open-weights-world-model",
@@ -399856,9 +400127,7 @@
         {
           "name": "Nemotron 3.5 Lightning",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/local-ai-open-source-models-agents-nemotron",
@@ -400234,16 +400503,12 @@
         {
           "name": "NeMo Switchyard",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Nemotron 3.5 Lightning",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/nemotron-lightning-switchyard-rtx-dgx",
@@ -403556,23 +403821,17 @@
         {
           "name": "RTX Pro Server",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "RTX PRO Servers",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "AI Factories",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://nvidia.com/en-eu/data-center/products/rtx-pro-server",
@@ -405790,7 +406049,7 @@
           "name": "Alpamayo 2 Super",
           "type": "模型",
           "ownerNames": [
-            "NVIDIA"
+            "Meta"
           ]
         }
       ],
@@ -407303,23 +407562,17 @@
         {
           "name": "White House",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Chinese AI",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Silicon Valley",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://the-decoder.com/silicon-valleys-rift-over-open-source-pushes-back-contemplated-white-house-bans-on-chinese-ai",
@@ -407497,16 +407750,12 @@
         {
           "name": "Alpamayo 2",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Alpamayo 2 Super",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/alpamayo-2-super-open-model-now-available",
@@ -407806,9 +408055,7 @@
         {
           "name": "V4 Flash",
           "type": "产品/服务",
-          "ownerNames": [
-            "DeepSeek"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://qbitai.com/2026/08/465814.html",
@@ -410240,9 +410487,7 @@
         {
           "name": "Seedance 2.5",
           "type": "模型",
-          "ownerNames": [
-            "ByteDance"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://the-decoder.com/bytedances-seedance-2-5-generates-30-second-video-clips-with-built-in-audio",
@@ -411103,9 +411348,7 @@
         {
           "name": "DeepSeek-V4-Flash-0731",
           "type": "产品/服务",
-          "ownerNames": [
-            "DeepSeek"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://marktechpost.com/2026/07/31/deepseek-upgrades-deepseek-v4-flash-0731-with-major-agentic-and-coding-gains",
@@ -415991,9 +416234,7 @@
         {
           "name": "GPU MI355X",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/982/264.htm",
@@ -420752,7 +420993,7 @@
           "name": "Helios AI",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "Microsoft"
           ]
         }
       ],
@@ -421263,9 +421504,7 @@
         {
           "name": "Physical AI",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://artificialintelligence-news.com/news/nvidia-bets-physical-ai-solve-healthcare-robotics-data-problem",
@@ -421321,16 +421560,12 @@
         {
           "name": "Venice CPU",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Helios",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/980/847.htm",
@@ -423215,7 +423450,7 @@
           "name": "SVD",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "Meta"
           ]
         }
       ],
@@ -423891,9 +424126,7 @@
         {
           "name": "Laguna S 2.1",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://marktechpost.com/2026/07/21/poolside-releases-laguna-s-2-1",
@@ -424606,9 +424839,7 @@
         {
           "name": "Vera CPU",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/979/834.htm",
@@ -426576,7 +426807,7 @@
           "name": "AI 材料工厂",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "Meta"
           ]
         }
       ],
@@ -427991,9 +428222,7 @@
         {
           "name": "Cosmos 3 Edge",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://huggingface.co/blog/nvidia/cosmos3edge",
@@ -432887,9 +433116,7 @@
         {
           "name": "Nemotron 3 Embed",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/978/334.htm",
@@ -435188,14 +435415,14 @@
           "name": "SiliconANGLE",
           "type": "模型",
           "ownerNames": [
-            "NVIDIA"
+            "Intel"
           ]
         },
         {
           "name": "Cosmos 3 Edge",
           "type": "模型",
           "ownerNames": [
-            "NVIDIA"
+            "Intel"
           ]
         }
       ],
@@ -437358,21 +437585,21 @@
           "name": "Jetson Thor",
           "type": "AI 硬件",
           "ownerNames": [
-            "NVIDIA"
+            "Amazon"
           ]
         },
         {
           "name": "Advance Mainstream Robotics",
           "type": "AI 硬件",
           "ownerNames": [
-            "NVIDIA"
+            "Amazon"
           ]
         },
         {
           "name": "Edge AI",
           "type": "AI 硬件",
           "ownerNames": [
-            "NVIDIA"
+            "Amazon"
           ]
         }
       ],
@@ -437766,7 +437993,7 @@
           "name": "Cosmos 3 Edge",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "Intel"
           ]
         }
       ],
@@ -442708,9 +442935,7 @@
         {
           "name": "Nexus",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/975/977.htm",
@@ -445324,9 +445549,7 @@
         {
           "name": "Booster T2",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/975/340.htm",
@@ -447789,9 +448012,7 @@
         {
           "name": "Hot French",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://techcrunch.com/2026/07/08/hot-french-startup-zml-releases-free-product-to-speed-inference-across-lots-of-ai-chips",
@@ -449554,14 +449775,14 @@
           "name": "Nemotron-Labs-Audex-30B-A3B",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "Intel"
           ]
         },
         {
           "name": "Audex",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "Intel"
           ]
         }
       ],
@@ -452915,16 +453136,12 @@
         {
           "name": "Advance Autonomous Vehicle Ecosystem",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Releases New AI",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/autonomous-vehicle-ecosystem-ai-models-developer-tools",
@@ -453725,9 +453942,7 @@
         {
           "name": "Nemotron-Labs-TwoTower",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/972/162.htm",
@@ -453830,7 +454045,7 @@
           "name": "DeepSeek-V4",
           "type": "产品/服务",
           "ownerNames": [
-            "DeepSeek"
+            "Tencent"
           ]
         }
       ],
@@ -453921,9 +454136,7 @@
         {
           "name": "FPC-9309W-G5",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/972/250.htm",
@@ -462128,16 +462341,12 @@
         {
           "name": "Jetson Thor",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "MS-NAT5000",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/967/992.htm",
@@ -464072,9 +464281,7 @@
         {
           "name": "PowerEdge XE8812",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/967/661.htm",
@@ -465577,9 +465784,7 @@
         {
           "name": "Halos for Robotics",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/967/212.htm",
@@ -465679,9 +465884,7 @@
         {
           "name": "RTX Spark",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/967/102.htm",
@@ -466688,23 +466891,17 @@
         {
           "name": "BioNeMo",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Massive Foundation Model for",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Biomolecular Sciences Now Available",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/evo-2-biomolecular-ai",
@@ -466959,21 +467156,21 @@
           "name": "GPT-5.2",
           "type": "模型",
           "ownerNames": [
-            "NVIDIA"
+            "OpenAI"
           ]
         },
         {
           "name": "AI Grows More Complex",
           "type": "模型",
           "ownerNames": [
-            "NVIDIA"
+            "OpenAI"
           ]
         },
         {
           "name": "As AI Grows More",
           "type": "模型",
           "ownerNames": [
-            "NVIDIA"
+            "OpenAI"
           ]
         }
       ],
@@ -471271,23 +471468,17 @@
         {
           "name": "AI Factory",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "RTX PRO Blackwell",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Server Edition GPUs",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://markets.ft.com/data/announce/full?dockey=600-202606161230BIZWIRE_USPRX____20260616_BW590642-1",
@@ -471742,7 +471933,7 @@
           "name": "DeepSeek-V3.2",
           "type": "产品/服务",
           "ownerNames": [
-            "DeepSeek"
+            "Tencent"
           ]
         }
       ],
@@ -472425,7 +472616,7 @@
           "name": "Seedance 2.0 Mini",
           "type": "模型",
           "ownerNames": [
-            "ByteDance"
+            "Volcano Engine"
           ]
         }
       ],
@@ -474108,7 +474299,7 @@
           "name": "AWS Marketplace",
           "type": "产品/服务",
           "ownerNames": [
-            "DeepSeek"
+            "Rime"
           ]
         }
       ],
@@ -478567,9 +478758,7 @@
         {
           "name": "MusaCoder",
           "type": "模型",
-          "ownerNames": [
-            "DeepSeek"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/962/509.htm",
@@ -482003,7 +482192,7 @@
           "name": "Agentic AI",
           "type": "模型",
           "ownerNames": [
-            "DeepSeek"
+            "Huawei"
           ]
         }
       ],
@@ -482216,9 +482405,7 @@
         {
           "name": "RTX Spark",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/krafton-nc-t1-korea-gaming-pc-bang-rtx-spark",
@@ -482556,14 +482743,14 @@
           "name": "Blackwell",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "Intel"
           ]
         },
         {
           "name": "Open Source",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "Intel"
           ]
         }
       ],
@@ -483259,9 +483446,7 @@
         {
           "name": "Nemotron 3.5 ASR",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://marktechpost.com/2026/06/06/nvidia-releases-nemotron-3-5-asr-a-600m-parameter-cache-aware-streaming-model-transcribing-40-language-locales-in-real-time",
@@ -483983,9 +484168,7 @@
         {
           "name": "Nemotron 3 Ultra",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://marktechpost.com/2026/06/04/nvidia-ai-releases-nemotron-3-ultra-an-open-550b-mixture-of-experts-hybrid-mamba-transformer-for-long-running-agents",
@@ -485400,9 +485583,7 @@
         {
           "name": "NemoClaw",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/industrial-software-leaders-secure-autonomous-ai-engineers-nemoclaw",
@@ -486381,16 +486562,12 @@
         {
           "name": "EdgeMesa N AI",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "RTX Spark",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/958/482.htm",
@@ -486626,16 +486803,12 @@
         {
           "name": "OpenShell",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "RTX Spark",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/rtx-ai-garage-computex-spark-local-agents",
@@ -486930,9 +487103,7 @@
         {
           "name": "Cosmos 3",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/958/103.htm",
@@ -487077,9 +487248,7 @@
         {
           "name": "Alpamayo 2 Super",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/958/092.htm",
@@ -487231,9 +487400,7 @@
         {
           "name": "Nemotron 3 Ultra",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/958/090.htm",
@@ -487444,9 +487611,7 @@
         {
           "name": "Cosmos 3 Edge",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://marktechpost.com/2026/07/21/nvidia-releases-cosmos-3-edge-a-4b-parameter-open-world-model-that-reasons-and-generates-robot-actions-on-device",
@@ -490938,21 +491103,21 @@
           "name": "AI Processing Chip",
           "type": "AI 硬件",
           "ownerNames": [
-            "NVIDIA"
+            "OpenAI"
           ]
         },
         {
           "name": "Set",
           "type": "AI 硬件",
           "ownerNames": [
-            "NVIDIA"
+            "OpenAI"
           ]
         },
         {
           "name": "It Plans",
           "type": "AI 硬件",
           "ownerNames": [
-            "NVIDIA"
+            "OpenAI"
           ]
         }
       ],
@@ -492074,21 +492239,21 @@
           "name": "RTX PRO 6000",
           "type": "AI 硬件",
           "ownerNames": [
-            "NVIDIA"
+            "Intel"
           ]
         },
         {
           "name": "H200 NVL",
           "type": "AI 硬件",
           "ownerNames": [
-            "NVIDIA"
+            "Intel"
           ]
         },
         {
           "name": "Optimized Systems Supporting",
           "type": "AI 硬件",
           "ownerNames": [
-            "NVIDIA"
+            "Intel"
           ]
         }
       ],
@@ -492300,6 +492465,86 @@
       ],
       "sourceUrl": "https://simonwillison.net/2026/Jul/20/sam-altman",
       "publisher": "Simon Willison 博客"
+    },
+    {
+      "id": "EV-48ecb6a0e108878c",
+      "dataDate": "2026-12-08",
+      "date": "2026-12-07",
+      "updatedDate": "2026-12-07",
+      "eventType": "ipo_listing",
+      "eventTypeLabel": "IPO 与上市",
+      "eventGroup": "融资与并购",
+      "status": "planned",
+      "statusLabel": "计划中",
+      "publicationStatus": "partial",
+      "title": "中国会迎来机器人领域的“ChatGPT时刻”吗？",
+      "originalTitle": "🤖Will Robotics’ ‘ChatGPT Moment’ Come From China?",
+      "subject": "Unitree Robotics",
+      "action": "ipo_listing",
+      "object": "Shanghai Star Market",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [
+          {
+            "dimensionId": "use_case",
+            "dimensionName": "应用场景",
+            "id": "physical_automation",
+            "name": "物理自动化",
+            "entityIds": [
+              "EN-24794a38bd0662b8"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "physical_automation",
+          "name": "物理自动化",
+          "entityIds": [
+            "EN-24794a38bd0662b8"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "physical_automation",
+          "name": "物理自动化",
+          "entityIds": [
+            "EN-24794a38bd0662b8"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-24794a38bd0662b8"
+      ],
+      "entityNames": [
+        "Unitree Robotics"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.recodechinaai.com/p/will-robotics-chatgpt-moment-come",
+      "publisher": "www.recodechinaai.com"
     },
     {
       "id": "EV-5085da61040c388b",
@@ -499043,9 +499288,7 @@
         {
           "name": "SWE-Serve",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://developer.nvidia.com/blog/how-swe-serve-exposes-the-gap-between-local-tests-and-live-serving",
@@ -501530,9 +501773,7 @@
         {
           "name": "AIPerf",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://developer.nvidia.com/blog/benchmarking-llm-inference-at-scale-with-aiperf",
@@ -502452,16 +502693,12 @@
         {
           "name": "TensorRT Edge-LLM",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "AGX Thor",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://developer.nvidia.com/blog/tensorrt-edge-llm-completes-the-mlperf-edge-agentic-benchmark-6-4x-faster-on-jetson-agx-thor",
@@ -520332,16 +520569,12 @@
         {
           "name": "Rubin NVL72",
           "type": "产品/服务",
-          "ownerNames": [
-            "DeepSeek"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Vera Rubin NVL72",
           "type": "产品/服务",
-          "ownerNames": [
-            "DeepSeek"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/979/825.htm",
@@ -523163,7 +523396,7 @@
           "name": "Mozilla 2026",
           "type": "产品/服务",
           "ownerNames": [
-            "DeepSeek"
+            "OpenRouter"
           ]
         }
       ],
