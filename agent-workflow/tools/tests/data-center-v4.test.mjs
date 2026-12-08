@@ -3323,3 +3323,25 @@ test("reviewed first-person funding repair does not retain the pronoun as a seco
  const names=bundle.entities.filter(e=>event.entities.includes(e.entity_id)).map(e=>e.canonical_name);
  assert.ok(names.includes("Every"));assert.equal(names.includes("We"),false);
 });
+
+
+test('counted-company funding roundups cannot attribute a global monthly total to a named company', () => {
+  const title = '11 Companies Raised More Than Half Of November’s $50B In Startup Funding';
+  const body = 'Global venture funding rose 18% year over year to $50 billion in November. More than half of that money went to just 11 AI-related companies. OpenAI closed an $11 billion first tranche, separate from the global total.';
+  const source = entry('counted-company-market-total', title, body, {published_at:'2026-12-03', language:'en'});
+  const decision = eventSourceEligibility(source.raw, {source_url:source.raw.original_url}, title, '2026-12-08', {eventType:'funding'});
+  assert.equal(decision.accepted, false);
+  assert.equal(decision.reason, 'market_overview_not_company_funding_source');
+  const bundle = buildBundle([source], taxonomy, '2026-12-08', '2026-12-08T00:00:00Z');
+  assert.equal(bundle.canonical_events.filter(event=>event.event_type==='funding').length, 0);
+  assert.ok(bundle.qa_queue.some(row=>row.reason==='market_overview_not_company_funding_source'));
+});
+
+test('market totals in background do not block explicit company funding headlines', () => {
+  const body = 'Acme develops AI security software and has raised $12 million in Series A financing. Global venture funding rose to $50 billion in November.';
+  for (const title of ['Acme raises $12 million in Series A financing', '11 Companies raises $12 million for its AI product']) {
+    assert.equal(eventSourceEligibility({published_at:'2026-12-07',clean_text:body},{source_url:'https://example.com/acme'},title,'2026-12-08',{eventType:'funding'}).accepted,true,title);
+  }
+  const title='11 Companies Raised More Than Half Of November’s $50B In Startup Funding';
+  assert.notEqual(eventSourceEligibility({published_at:'2026-12-07',clean_text:'Acme develops AI software and raised $12 million.'},{source_url:'https://example.com/acme'},title,'2026-12-08',{eventType:'funding'}).reason,'market_overview_not_company_funding_source');
+});
