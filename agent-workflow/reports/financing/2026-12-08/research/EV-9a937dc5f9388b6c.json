@@ -1,0 +1,154 @@
+{
+  "event_id": "EV-9a937dc5f9388b6c",
+  "company_name": "蓝色起源",
+  "status": "blocked",
+  "problems": [
+    "ai_primary_business_unverified"
+  ],
+  "source_resolution": {
+    "event_title": "蓝色起源首次引入外部资本：英伟达 OpenAI 等参投，估值约 1400 亿美元",
+    "event_source_refs": [
+      "SA-dd9faa8947cae1e2"
+    ],
+    "event_claim_refs": [
+      "CL-84e247e36961dc8c"
+    ],
+    "event_entities": [
+      {
+        "entity_id": "EN-698680196e4e983d",
+        "canonical_name": "蓝色起源"
+      },
+      {
+        "entity_id": "EN-8d4321d936320802",
+        "canonical_name": "NVIDIA"
+      },
+      {
+        "entity_id": "EN-7d3194f79e645c42",
+        "canonical_name": "OpenAI"
+      }
+    ],
+    "event_metrics": [
+      "100 亿",
+      "667.4 亿",
+      "1,400 亿"
+    ],
+    "accepted_funding_claims": [
+      {
+        "claim_id": "CL-84e247e36961dc8c",
+        "raw_id": "RAW-81ef385b143b88e7",
+        "subject": "蓝色起源",
+        "object": "超100亿美元融资",
+        "source_quote_length": 72
+      }
+    ],
+    "intake_documents": [],
+    "source_quote_count": 2,
+    "resolved_company": "蓝色起源"
+  },
+  "queries": [
+    "\"蓝色起源\" 2026 融资 投资方",
+    "\"蓝色起源\" 超100亿美元 融资 领投 跟投",
+    "\"蓝色起源\" 官网 产品 服务",
+    "\"蓝色起源\" 2026 本轮融资 公告",
+    "\"蓝色起源\" 客户 创始人 总部"
+  ],
+  "attempts": [
+    {
+      "provider": "anysearch",
+      "query": "\"蓝色起源\" 2026 融资 投资方",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "tavily",
+      "query": "\"蓝色起源\" 2026 融资 投资方",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"蓝色起源\" 2026 融资 投资方",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"蓝色起源\" 2026 融资 投资方",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"蓝色起源\" 超100亿美元 融资 领投 跟投",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"蓝色起源\" 超100亿美元 融资 领投 跟投",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"蓝色起源\" 官网 产品 服务",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"蓝色起源\" 官网 产品 服务",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "planner",
+      "query": "\"蓝色起源\" 投资机构 融资用途",
+      "status": "skipped",
+      "reason": "accepted_originals_cover_gap"
+    },
+    {
+      "provider": "tavily",
+      "query": "\"蓝色起源\" 2026 本轮融资 公告",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"蓝色起源\" 2026 本轮融资 公告",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"蓝色起源\" 客户 创始人 总部",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"蓝色起源\" 客户 创始人 总部",
+      "status": "completed",
+      "count": 8
+    }
+  ],
+  "previous_research_problems": [
+    "research_sources_insufficient"
+  ],
+  "responsible_followup": {
+    "reviewed_by": "Codex responsible original-source reviewer",
+    "reviewed_at": "2026-12-08T02:50:18.535Z",
+    "original_response_retained_privately": true,
+    "old_deferral_retracted": true,
+    "source_review": "responsible-recovery.json",
+    "replacement_event_id": null,
+    "scope_status": "pending"
+  }
+}

@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-12-07T04:38:53.472Z",
-    "latestDataDate": "2026-12-07",
-    "currentDate": "2026-12-07",
-    "eventCount": 4680,
+    "generatedAt": "2026-12-08T03:13:17.521Z",
+    "latestDataDate": "2026-12-08",
+    "currentDate": "2026-12-08",
+    "eventCount": 4687,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -60,6 +60,7 @@
     "valueId": "agentic_execution",
     "eventIds": [
       "EV-7091b4e26b714bcd",
+      "EV-9aed8eebba86f4ef",
       "EV-36aa7553721c8699",
       "EV-d8d76f8b67bfcdb9",
       "EV-5932cfdad4f44cef",
@@ -770,6 +771,7 @@
     ],
     "entityIds": [
       "EN-8e77f6ecaeff678f",
+      "EN-ac32f27ba7a1346f",
       "EN-61d8788bec8d013f",
       "EN-59719e65a648bd46",
       "EN-22bce14df231ec70",
@@ -1392,6 +1394,86 @@
       "publisher": "feng.ifeng.com"
     },
     {
+      "id": "EV-9aed8eebba86f4ef",
+      "dataDate": "2026-12-08",
+      "date": "2026-12-04",
+      "updatedDate": "2026-12-04",
+      "eventType": "acquisition",
+      "eventTypeLabel": "并购",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "AI 编程初创公司 Cognition 在融资 30 亿美元后估值达 780 亿美元",
+      "originalTitle": "AI coding start-up Cognition valued at $78bn after $3bn raise",
+      "subject": "Cognition",
+      "action": "acquisition",
+      "object": "remaining assets and team at coding AI start-up Windsurf",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-ac32f27ba7a1346f"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-ac32f27ba7a1346f"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-ac32f27ba7a1346f"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-ac32f27ba7a1346f"
+      ],
+      "entityNames": [
+        "Cognition"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.siliconrepublic.com/start-ups/ai-coding-start-up-cognition-valued-at-78bn-after-3bn-raise-devin",
+      "publisher": "www.siliconrepublic.com"
+    },
+    {
       "id": "EV-36aa7553721c8699",
       "dataDate": "2026-12-04",
       "date": "2026-12-03",
@@ -1512,7 +1594,7 @@
     },
     {
       "id": "EV-d8d76f8b67bfcdb9",
-      "dataDate": "2026-12-07",
+      "dataDate": "2026-12-08",
       "date": "2026-12-02",
       "updatedDate": "2026-12-02",
       "eventType": "acquisition",
@@ -51689,9 +51771,7 @@
         {
           "name": "V4 Pro",
           "type": "产品/服务",
-          "ownerNames": [
-            "DeepSeek"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/990/002.htm",
@@ -73776,9 +73856,7 @@
         {
           "name": "Harness",
           "type": "产品/服务",
-          "ownerNames": [
-            "DeepSeek"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/989/446.htm",
@@ -100032,7 +100110,7 @@
           "name": "DeepSeek-V3.2",
           "type": "产品/服务",
           "ownerNames": [
-            "DeepSeek"
+            "Tencent"
           ]
         }
       ],
@@ -110434,7 +110512,7 @@
           "name": "Mozilla 2026",
           "type": "产品/服务",
           "ownerNames": [
-            "DeepSeek"
+            "OpenRouter"
           ]
         }
       ],
@@ -111543,6 +111621,40 @@
       "lastSeen": "2026-12-05"
     },
     {
+      "id": "EN-ac32f27ba7a1346f",
+      "name": "Cognition",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-2362b10b8904f58e",
+        "EV-555629df4aa90ae0",
+        "EV-9aed8eebba86f4ef",
+        "EV-a8ff3d00ea828e87",
+        "EV-842f6d47e9cae7e7",
+        "EV-fe49d2ee580cfea2",
+        "EV-d23895daabadfa32",
+        "EV-5762fe51987bc5ff"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-technology-agentic_execution",
+        "TX-technology-code_generation",
+        "TX-use_case-software_development",
+        "TX-target_user-developer",
+        "TX-ai_market_category-enterprise_applications",
+        "TX-product_form-developer_tool",
+        "TX-ai_market_subcategory-software_development_coding"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-05-27",
+      "lastSeen": "2026-12-08"
+    },
+    {
       "id": "EN-61d8788bec8d013f",
       "name": "Assuric",
       "entityType": "organization_candidate",
@@ -111585,7 +111697,7 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-07-08",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-08"
     },
     {
       "id": "EN-22bce14df231ec70",
@@ -111610,7 +111722,7 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-01",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-08"
     },
     {
       "id": "EN-5d69825fe9a39338",
@@ -111913,6 +112025,7 @@
         "EV-8abf5adc3e72fbb8",
         "EV-3a704c40204ecfd9",
         "EV-777eb5b7783b71fb",
+        "EV-c5be1ca1072f5c60",
         "EV-1b3b7ad66d2a9a05",
         "EV-8e56fdb3485ef7f2",
         "EV-defd9eb250a2b925",
@@ -111949,6 +112062,7 @@
         "EV-3c4d6d70ac763885",
         "EV-9737ecd03fcffc17",
         "EV-c006d06db6838014",
+        "EV-3fedd108f2945506",
         "EV-3e41f698057bab5e",
         "EV-49e7226293c03487",
         "EV-eabe86122d47bac7",
@@ -112445,7 +112559,7 @@
         "EN-b9db1ff13ae8496e"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-08"
     },
     {
       "id": "EN-45524c831447998f",
@@ -113954,7 +114068,7 @@
         "EN-bdfecbcd7dbf76d2"
       ],
       "firstSeen": "2025-10-09",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-08"
     },
     {
       "id": "EN-8bacc14fb816a980",
@@ -116661,7 +116775,7 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2023-03-21",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-08"
     },
     {
       "id": "EN-a9aff9e0737a5d4a",
@@ -118753,6 +118867,7 @@
         "EV-9efcf6480f6c6f48",
         "EV-cf76f090a1a20a36",
         "EV-43301de739fe560e",
+        "EV-c5be1ca1072f5c60",
         "EV-fcf3c96afc642c8b",
         "EV-fec6117165d02cd1",
         "EV-b86890a5d3330971",
@@ -118900,7 +119015,7 @@
         "EN-e71558a14e7ed6ab"
       ],
       "firstSeen": "2026-01-28",
-      "lastSeen": "2026-11-13"
+      "lastSeen": "2026-12-08"
     },
     {
       "id": "EN-866e1f18c9370d5d",
@@ -120360,6 +120475,7 @@
         "EV-0121f0a9e9a975ec",
         "EV-eda9fcba2f9fe358",
         "EV-3664fd6826c319bb",
+        "EV-3fedd108f2945506",
         "EV-d56a4707a2456970",
         "EV-94d9c9c5f225ccca",
         "EV-0990ee74c4bc9c1a",
@@ -120432,7 +120548,7 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-04-24",
-      "lastSeen": "2026-12-04"
+      "lastSeen": "2026-12-08"
     },
     {
       "id": "EN-5e668f42eb6cf15d",
@@ -121124,7 +121240,7 @@
         "EN-da20c5952dba19d8"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-08"
     },
     {
       "id": "EN-6fcba5d96a4fadfd",
@@ -123867,6 +123983,7 @@
       "eventIds": [
         "EV-136b2edc9b9f3be8",
         "EV-2d6d2dc0ead4be10",
+        "EV-c5be1ca1072f5c60",
         "EV-f17aeb4a86a6387c",
         "EV-6aabfaa0c7c7f838",
         "EV-ad111bcc8e2bd103",
@@ -123889,7 +124006,7 @@
         "EN-954dc5d6516f127c"
       ],
       "firstSeen": "2026-06-11",
-      "lastSeen": "2026-09-16"
+      "lastSeen": "2026-12-08"
     },
     {
       "id": "EN-b9776d7ddf459c9a",
@@ -124057,6 +124174,7 @@
         "EV-97fdf068afbbe555",
         "EV-47a84a0f1a85c29c",
         "EV-6c361125c3f50bb6",
+        "EV-c5be1ca1072f5c60",
         "EV-30f226e60b20de03",
         "EV-10e1ebf738d9a122",
         "EV-650e4b23d45d5758",
@@ -124089,7 +124207,7 @@
         "EN-4f96127fdacbb405"
       ],
       "firstSeen": "2026-02-27",
-      "lastSeen": "2026-10-21"
+      "lastSeen": "2026-12-08"
     },
     {
       "id": "EN-42f0b44cc91cc5e0",
@@ -124855,7 +124973,7 @@
         "EN-45b5216872656eb3"
       ],
       "firstSeen": "2026-03-12",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2026-12-08"
     },
     {
       "id": "EN-0502bb9ed34980aa",

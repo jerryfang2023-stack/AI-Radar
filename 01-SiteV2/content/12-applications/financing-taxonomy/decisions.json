@@ -43262,7 +43262,48 @@
       "provider": "deepseek",
       "model": "deepseek-flash",
       "generated_at": "2026-12-07T03:35:54.516Z"
+    },
+    "EV-79bff54ad921df81": {
+      "id": "EV-79bff54ad921df81",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "developer-data",
+      "subsector_id": "evaluation",
+      "product_form_id": "developer-platform",
+      "customer_ids": [
+        "business",
+        "consumer"
+      ],
+      "evidence_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "rationale": "Pangram 提供检测 AI 生成文本、图像和视频的软件，并通过 API/MCP 供企业接入，属于模型与内容评测治理工具。",
+      "input_hash": "c03261a916d9c2e4cd3d76c2a1463bd1313c013aec23f90cff938cfc83337187",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-941f0a9ae6897e07",
+          "quote": "Pangram scores content from 100% human to 100% AI, and marks which parts were AI-assisted (edited) versus fully AI-generated."
+        },
+        {
+          "source_id": "FISRC-e854caae188f4060",
+          "quote": "Pangram has built software designed to detect AI-generated content, including text, images and videos."
+        },
+        {
+          "source_id": "FISRC-941f0a9ae6897e07",
+          "quote": "As a consumer, you can use Pangram as a web app, a Chrome extension or Gmail plug-in, or tag @pangram in posts on X."
+        },
+        {
+          "source_id": "FISRC-941f0a9ae6897e07",
+          "quote": "Enterprises can access Pangram via API, MCP, or custom integrations."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-08T02:54:25.490Z"
     }
   },
-  "generated_at": "2026-12-07T03:35:54.517Z"
+  "generated_at": "2026-12-08T02:54:25.490Z"
 }

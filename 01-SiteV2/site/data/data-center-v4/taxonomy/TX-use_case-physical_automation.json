@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-12-07T04:38:53.472Z",
-    "latestDataDate": "2026-12-07",
-    "currentDate": "2026-12-07",
-    "eventCount": 4680,
+    "generatedAt": "2026-12-08T03:13:17.521Z",
+    "latestDataDate": "2026-12-08",
+    "currentDate": "2026-12-08",
+    "eventCount": 4687,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -305,6 +305,7 @@
       "EV-7da59380bb30e76a",
       "EV-67f32771d69084d6",
       "EV-df3f5cf6bc985a9c",
+      "EV-48ecb6a0e108878c",
       "EV-8082f31e5b1fabc6",
       "EV-1fd2dfea0a3f7322",
       "EV-de976687caf47511",
@@ -497,6 +498,7 @@
       "EN-7f6333102da9e8bd",
       "EN-5e1fcba4c9f1cf69",
       "EN-80ea42a231357d12",
+      "EN-24794a38bd0662b8",
       "EN-5d29ba33b45111a1",
       "EN-a2878edf5c6c1bfa",
       "EN-0a7411a215b0fa5b"
@@ -525,7 +527,7 @@
       "HW-dca442211b264bbe"
     ],
     "firstSeen": "2026-01-12",
-    "lastSeen": "2026-12-02"
+    "lastSeen": "2026-12-08"
   },
   "events": [
     {
@@ -53273,9 +53275,7 @@
         {
           "name": "Harness",
           "type": "产品/服务",
-          "ownerNames": [
-            "DeepSeek"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://sspai.com/post/113434",
@@ -58510,6 +58510,86 @@
       ],
       "sourceUrl": "https://ithome.com/0/954/530.htm",
       "publisher": "IT之家（RSS）"
+    },
+    {
+      "id": "EV-48ecb6a0e108878c",
+      "dataDate": "2026-12-08",
+      "date": "2026-12-07",
+      "updatedDate": "2026-12-07",
+      "eventType": "ipo_listing",
+      "eventTypeLabel": "IPO 与上市",
+      "eventGroup": "融资与并购",
+      "status": "planned",
+      "statusLabel": "计划中",
+      "publicationStatus": "partial",
+      "title": "中国会迎来机器人领域的“ChatGPT时刻”吗？",
+      "originalTitle": "🤖Will Robotics’ ‘ChatGPT Moment’ Come From China?",
+      "subject": "Unitree Robotics",
+      "action": "ipo_listing",
+      "object": "Shanghai Star Market",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [
+          {
+            "dimensionId": "use_case",
+            "dimensionName": "应用场景",
+            "id": "physical_automation",
+            "name": "物理自动化",
+            "entityIds": [
+              "EN-24794a38bd0662b8"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "physical_automation",
+          "name": "物理自动化",
+          "entityIds": [
+            "EN-24794a38bd0662b8"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "physical_automation",
+          "name": "物理自动化",
+          "entityIds": [
+            "EN-24794a38bd0662b8"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-24794a38bd0662b8"
+      ],
+      "entityNames": [
+        "Unitree Robotics"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.recodechinaai.com/p/will-robotics-chatgpt-moment-come",
+      "publisher": "www.recodechinaai.com"
     },
     {
       "id": "EV-8082f31e5b1fabc6",
@@ -64380,6 +64460,27 @@
       "relatedEntityIds": [],
       "firstSeen": "2026-05-24",
       "lastSeen": "2026-05-25"
+    },
+    {
+      "id": "EN-24794a38bd0662b8",
+      "name": "Unitree Robotics",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-48ecb6a0e108878c"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-use_case-physical_automation"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-08"
     },
     {
       "id": "EN-5d29ba33b45111a1",

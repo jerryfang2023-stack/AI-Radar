@@ -1,0 +1,160 @@
+{
+  "event_id": "EV-aa08f8a1d0db32d0",
+  "company_name": "AI detection start-up Pangram",
+  "status": "superseded",
+  "problems": [
+    "superseded_by_responsible_identity_and_round_repair"
+  ],
+  "source_resolution": {
+    "event_title": "AI 检测初创公司 Pangram 在 A16z 领投的融资轮中筹集 5000 万美元",
+    "event_source_refs": [
+      "SA-58b7fad5cf58bf7b"
+    ],
+    "event_claim_refs": [
+      "CL-1e11730bb3191b36",
+      "CL-09ecde80f7c382b5"
+    ],
+    "event_entities": [
+      {
+        "entity_id": "EN-02a600fc507f91e9",
+        "canonical_name": "AI detection start-up Pangram"
+      }
+    ],
+    "event_metrics": [
+      "$50m"
+    ],
+    "accepted_funding_claims": [
+      {
+        "claim_id": "CL-1e11730bb3191b36",
+        "raw_id": "RAW-44d01650b3362eb0",
+        "subject": "AI detection start-up Pangram",
+        "object": "$50m in round led by A16z",
+        "source_quote_length": 50
+      },
+      {
+        "claim_id": "CL-09ecde80f7c382b5",
+        "raw_id": "RAW-44d01650b3362eb0",
+        "subject": "AI detection start-up Pangram",
+        "object": "$50m in round led by A16z",
+        "source_quote_length": 102
+      }
+    ],
+    "intake_documents": [],
+    "source_quote_count": 2,
+    "resolved_company": "AI detection start-up Pangram"
+  },
+  "queries": [
+    "\"AI detection start-up Pangram\" 2026 funding round investors",
+    "\"AI detection start-up Pangram\" $50m funding announcement",
+    "\"AI detection start-up Pangram\" official product customers",
+    "\"AI detection start-up Pangram\" \"why we invested\"",
+    "\"AI detection start-up Pangram\" 2026 raises led by",
+    "\"AI detection start-up Pangram\" founders headquarters product"
+  ],
+  "attempts": [
+    {
+      "provider": "anysearch",
+      "query": "\"AI detection start-up Pangram\" 2026 funding round investors",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "tavily",
+      "query": "\"AI detection start-up Pangram\" 2026 funding round investors",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"AI detection start-up Pangram\" 2026 funding round investors",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"AI detection start-up Pangram\" 2026 funding round investors",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"AI detection start-up Pangram\" $50m funding announcement",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"AI detection start-up Pangram\" $50m funding announcement",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"AI detection start-up Pangram\" official product customers",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"AI detection start-up Pangram\" official product customers",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"AI detection start-up Pangram\" \"why we invested\"",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"AI detection start-up Pangram\" \"why we invested\"",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"AI detection start-up Pangram\" 2026 raises led by",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"AI detection start-up Pangram\" 2026 raises led by",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"AI detection start-up Pangram\" founders headquarters product",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"AI detection start-up Pangram\" founders headquarters product",
+      "status": "completed",
+      "count": 8
+    }
+  ],
+  "previous_research_problems": [
+    "research_sources_insufficient"
+  ],
+  "responsible_followup": {
+    "reviewed_by": "Codex responsible original-source reviewer",
+    "reviewed_at": "2026-12-08T02:50:18.534Z",
+    "original_response_retained_privately": true,
+    "old_deferral_retracted": true,
+    "source_review": "responsible-recovery.json",
+    "replacement_event_id": "EV-79bff54ad921df81",
+    "scope_status": null
+  }
+}
