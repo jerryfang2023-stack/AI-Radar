@@ -344,36 +344,16 @@
     "verification_status": "accepted"
   },
   {
-    "claim_id": "CL-1e11730bb3191b36",
+    "claim_id": "CL-cf27d3efe0a7c759",
     "raw_id": "RAW-44d01650b3362eb0",
     "claim_type": "funding",
-    "subject": "AI detection start-up Pangram",
+    "subject": "Pangram Labs",
     "predicate": "funding",
-    "object": "$50m in round led by A16z",
+    "object": "$50m Series A financing",
     "qualifiers": {
-      "event_status": "completed",
-      "sequence": 1
-    },
-    "source_span": {
-      "raw_id": "RAW-44d01650b3362eb0",
-      "start": 11,
-      "end": 73
-    },
-    "source_quote": "AI detection start-up Pangram raises $50m in round led by A16z",
-    "extraction_method": "deterministic_source_span",
-    "extraction_confidence": 0.9,
-    "verification_status": "accepted"
-  },
-  {
-    "claim_id": "CL-09ecde80f7c382b5",
-    "raw_id": "RAW-44d01650b3362eb0",
-    "claim_type": "funding",
-    "subject": "AI detection start-up Pangram",
-    "predicate": "funding",
-    "object": "$50m in round led by A16z",
-    "qualifiers": {
-      "event_status": "completed",
-      "sequence": 2
+      "event_status": "announced",
+      "sequence": 1,
+      "model_candidate_id": "MAC-d4274ac2eda8a228"
     },
     "source_span": {
       "raw_id": "RAW-44d01650b3362eb0",
@@ -381,8 +361,8 @@
       "end": 418
     },
     "source_quote": "AI detection start-up Pangram Labs has raised $50m in a Series A round led by prominent tech VC firm Andreessen Horowitz (A16z).",
-    "extraction_method": "deterministic_source_span",
-    "extraction_confidence": 0.82,
+    "extraction_method": "model_source_span",
+    "extraction_confidence": 0.72,
     "verification_status": "accepted"
   },
   {
@@ -575,90 +555,6 @@
     "verification_status": "accepted"
   },
   {
-    "claim_id": "CL-50c0058bb2daca0d",
-    "raw_id": "RAW-64b0c956e54631ac",
-    "claim_type": "funding",
-    "subject": "11 Companies",
-    "predicate": "funding",
-    "object": "More Than Half Of November’s $50B In Startup Funding",
-    "qualifiers": {
-      "event_status": "completed",
-      "sequence": 1
-    },
-    "source_span": {
-      "raw_id": "RAW-64b0c956e54631ac",
-      "start": 163,
-      "end": 321
-    },
-    "source_quote": "More than half of that money went to just 11 AI-related companies, each of which raised at least $500 million after already raising capital earlier this year.",
-    "extraction_method": "deterministic_source_span",
-    "extraction_confidence": 0.9,
-    "verification_status": "accepted"
-  },
-  {
-    "claim_id": "CL-397f1689fd89bbb7",
-    "raw_id": "RAW-64b0c956e54631ac",
-    "claim_type": "funding",
-    "subject": "11 Companies",
-    "predicate": "funding",
-    "object": "More Than Half Of November’s $50B In Startup Funding",
-    "qualifiers": {
-      "event_status": "completed",
-      "sequence": 2
-    },
-    "source_span": {
-      "raw_id": "RAW-64b0c956e54631ac",
-      "start": 1059,
-      "end": 1227
-    },
-    "source_quote": "Each of these companies had already raised funding earlier in the year, including OpenAI, which in March closed the largest private financing on record at $122 billion.",
-    "extraction_method": "deterministic_source_span",
-    "extraction_confidence": 0.82,
-    "verification_status": "accepted"
-  },
-  {
-    "claim_id": "CL-1946f88e5cabbb89",
-    "raw_id": "RAW-64b0c956e54631ac",
-    "claim_type": "funding",
-    "subject": "11 Companies",
-    "predicate": "funding",
-    "object": "More Than Half Of November’s $50B In Startup Funding",
-    "qualifiers": {
-      "event_status": "completed",
-      "sequence": 3
-    },
-    "source_span": {
-      "raw_id": "RAW-64b0c956e54631ac",
-      "start": 1904,
-      "end": 2012
-    },
-    "source_quote": "U.S.-based companies raised $31 billion, or 62% of global venture funding last month, Crunchbase data shows.",
-    "extraction_method": "deterministic_source_span",
-    "extraction_confidence": 0.82,
-    "verification_status": "accepted"
-  },
-  {
-    "claim_id": "CL-48a3c93ecd4d7107",
-    "raw_id": "RAW-64b0c956e54631ac",
-    "claim_type": "funding",
-    "subject": "11 Companies",
-    "predicate": "funding",
-    "object": "More Than Half Of November’s $50B In Startup Funding",
-    "qualifiers": {
-      "event_status": "completed",
-      "sequence": 4
-    },
-    "source_span": {
-      "raw_id": "RAW-64b0c956e54631ac",
-      "start": 2013,
-      "end": 2127
-    },
-    "source_quote": "European companies raised $10.7 billion, more than 20% of the total, with UK-based companies raising $7.5 billion.",
-    "extraction_method": "deterministic_source_span",
-    "extraction_confidence": 0.82,
-    "verification_status": "accepted"
-  },
-  {
     "claim_id": "CL-fbd2e76f2345fc12",
     "raw_id": "RAW-e6480b212d53ebdd",
     "claim_type": "acquisition",
@@ -785,27 +681,5 @@
     "extraction_method": "deterministic_source_span",
     "extraction_confidence": 0.9,
     "verification_status": "disputed"
-  },
-  {
-    "claim_id": "CL-84e247e36961dc8c",
-    "raw_id": "RAW-81ef385b143b88e7",
-    "claim_type": "funding",
-    "subject": "蓝色起源",
-    "predicate": "funding",
-    "object": "超100亿美元融资",
-    "qualifiers": {
-      "event_status": "announced",
-      "sequence": 1,
-      "model_candidate_id": "MAC-8f0ff0b362d8e516"
-    },
-    "source_span": {
-      "raw_id": "RAW-81ef385b143b88e7",
-      "start": 51,
-      "end": 139
-    },
-    "source_quote": "杰夫 · 贝索斯旗下蓝色起源近日完成超 100 亿美元（IT之家注：现汇率约合 667.4 亿元人民币）融资，这是该公司首次从外部投资者筹集资金，投后估值约 1,400 亿美元",
-    "extraction_method": "model_source_span",
-    "extraction_confidence": 0.72,
-    "verification_status": "accepted"
   }
 ]

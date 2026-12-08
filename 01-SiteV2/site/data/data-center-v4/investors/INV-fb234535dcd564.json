@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-12-07T04:38:53.472Z",
+    "generatedAt": "2026-12-08T03:13:17.521Z",
     "latestDataDate": "2026-12-08",
     "currentDate": "2026-12-08",
-    "eventCount": 4688,
+    "eventCount": 4687,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,20 +61,20 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 3,
+    "current_round_count": 4,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 3,
+    "portfolio_company_count": 4,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-10-14",
-    "latest_disclosed_at": "2026-10-20",
+    "latest_disclosed_at": "2026-12-03",
     "role_counts": {
       "co_lead": 1,
       "lead": 1,
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
       "series_a",
@@ -93,12 +93,57 @@
         "name": "Fragment"
       },
       {
+        "entity_id": "EN-f8f20c501877fdbd",
+        "canonical_entity_id": "",
+        "name": "Pangram Labs"
+      },
+      {
         "entity_id": "EN-f7d9f5a90479d632",
         "canonical_entity_id": "",
         "name": "Ramp"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-5ce070fa5246dca7",
+        "funding_insight_id": "FI-d6807fcaf1f1935f",
+        "event_ids": [
+          "EV-79bff54ad921df81"
+        ],
+        "company_entity_id": "EN-f8f20c501877fdbd",
+        "company_canonical_entity_id": "",
+        "company_name": "Pangram Labs",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount_original": "$50m",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 50000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "5000 万美元"
+        },
+        "announced_at": "2026-12-03",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-e854caae188f4060",
+            "source_url": "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
+            "source_title": "AI 检测初创公司 Pangram 在 A16z 领投的融资轮中筹集 5000 万美元",
+            "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+            "quote": "The round also saw participation from FirstMark, Menlo Ventures, Haystack, and ScOp Venture Capital.",
+            "quote_hash": "b75e0b98b11d4d47d52d2407545d597b97abf04a7e8f405dfc1fe2a6a64fb9cb"
+          }
+        ]
+      },
       {
         "activity_id": "IA-e107259973bb43e0",
         "funding_insight_id": "FI-8e1f21a79a3f480d",
@@ -222,6 +267,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-e854caae188f4060",
+        "source_url": "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
+        "source_title": "AI 检测初创公司 Pangram 在 A16z 领投的融资轮中筹集 5000 万美元",
+        "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+        "quote": "The round also saw participation from FirstMark, Menlo Ventures, Haystack, and ScOp Venture Capital.",
+        "quote_hash": "b75e0b98b11d4d47d52d2407545d597b97abf04a7e8f405dfc1fe2a6a64fb9cb"
+      },
+      {
         "source_id": "FISRC-c5dadf72976d5866",
         "source_url": "https://techfundingnews.com/daytona-raises-60m-at-1b-valuation-to-build-a-cloud-for-ai-agents/",
         "source_title": "Daytona 以 $1B 估值融资 $60M，用于构建面向 AI 智能体的云平台",
@@ -251,10 +304,14 @@
       "identity_status": "pending_verification",
       "coverage_status": "identity_unverified",
       "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
-      "summary": "FirstMark 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-10-20；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+      "summary": "FirstMark 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-12-03；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
       "facts": [],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：Pangram Labs · A轮 · 2026-12-03 · 本轮参投 · $50m。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-e854caae188f4060"
+        },
         {
           "description": "融资来源记录：Daytona · B轮 · 2026-10-20 · 本轮领投 · $60M。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-c5dadf72976d5866"
@@ -262,14 +319,18 @@
         {
           "description": "融资来源记录：Ramp · 轮次未披露 · 2026-10-15 · 本轮参投 · $1.85 billion。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-f581afce52cf5bef"
-        },
-        {
-          "description": "融资来源记录：Fragment · A轮 · 2026-10-14 · 本轮联合领投 · $12 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-190cf7761da55954"
         }
       ],
       "contacts": [],
       "sources": [
+        {
+          "source_id": "FISRC-e854caae188f4060",
+          "source_url": "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
+          "source_title": "AI 检测初创公司 Pangram 在 A16z 领投的融资轮中筹集 5000 万美元",
+          "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+          "quote": "The round also saw participation from FirstMark, Menlo Ventures, Haystack, and ScOp Venture Capital.",
+          "quote_hash": "b75e0b98b11d4d47d52d2407545d597b97abf04a7e8f405dfc1fe2a6a64fb9cb"
+        },
         {
           "source_id": "FISRC-c5dadf72976d5866",
           "source_url": "https://techfundingnews.com/daytona-raises-60m-at-1b-valuation-to-build-a-cloud-for-ai-agents/",
@@ -285,14 +346,6 @@
           "source_content_hash": "61976b793d3a1971357eaeee08901098f4e7dfaa71e53b3e434bfe9d31aeb80e",
           "quote": "Other investors in the round include Capital International, Fidelity Management & Research Company, T. Rowe Price, D1 Capital Partners, Greenoaks, ICONIQ, GIC, 8VC, 1789 Capital, Alpha Wave Global, Ontario Teachers’ Pension Plan, Coatue, D.E. Shaw, Definition Capital, FirstMark, General Catalyst, Generation Investment Management, Glade Brook Capital Partners, Khosla Ventures, Lightspeed Venture Partners, Pinegrove Opportunity Partners, Soma Capital, and Stripes.",
           "quote_hash": "b68105429220d6a5637ef68eab183ae87bacc1514a0160e45ce40e87c7f47248"
-        },
-        {
-          "source_id": "FISRC-190cf7761da55954",
-          "source_url": "https://fortune.com/2026/10/14/fragment-raises-12-million-to-help-keep-ai-agents-from-going-rogue-with-company-money/",
-          "source_title": "Fragment 融资 1200 万美元，用于防止 AI 智能体擅自动用公司资金",
-          "source_content_hash": "b1836148704c875d73c39ecb882c1bb3e5cf4d4bb1e590b53934960582f0b1e9",
-          "quote": "Early-stage venture capital firms FirstMark and BoxGroup co-led the financing.",
-          "quote_hash": "4d0d7469024c86283bfbd39cba13c2a05f29120c101155f5442175a1a421d677"
         }
       ],
       "last_verified_at": "2026-10-06"

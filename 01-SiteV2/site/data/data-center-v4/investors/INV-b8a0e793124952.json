@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-12-07T04:38:53.472Z",
+    "generatedAt": "2026-12-08T03:13:17.521Z",
     "latestDataDate": "2026-12-08",
     "currentDate": "2026-12-08",
-    "eventCount": 4688,
+    "eventCount": 4687,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -56,6 +56,7 @@
     "id": "INV-b8a0e793124952",
     "name": "Andreessen Horowitz",
     "aliases": [
+      "Andreessen Horowitz (A16z)",
       "Andreessen Horowitz (a16z)",
       "a16z"
     ],
@@ -64,9 +65,9 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 49,
+    "current_round_count": 50,
     "historical_or_ambiguous_count": 11,
-    "portfolio_company_count": 43,
+    "portfolio_company_count": 44,
     "market_regions": [
       "CN",
       "GLOBAL"
@@ -74,11 +75,11 @@
     "china_market_activity_count": 1,
     "china_market_company_count": 1,
     "first_disclosed_at": "2023-04-27",
-    "latest_disclosed_at": "2026-12-01",
+    "latest_disclosed_at": "2026-12-03",
     "role_counts": {
       "co_lead": 6,
       "historical_or_ambiguous": 11,
-      "lead": 21,
+      "lead": 22,
       "participant": 22
     },
     "round_codes": [
@@ -231,6 +232,11 @@
         "name": "OpenAI"
       },
       {
+        "entity_id": "EN-f8f20c501877fdbd",
+        "canonical_entity_id": "",
+        "name": "Pangram Labs"
+      },
+      {
         "entity_id": "EN-52a64a147067857e",
         "canonical_entity_id": "",
         "name": "Petual"
@@ -312,6 +318,54 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-2ae293c772051277",
+        "funding_insight_id": "FI-d6807fcaf1f1935f",
+        "event_ids": [
+          "EV-79bff54ad921df81"
+        ],
+        "company_entity_id": "EN-f8f20c501877fdbd",
+        "company_canonical_entity_id": "",
+        "company_name": "Pangram Labs",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount_original": "$50m",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 50000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "5000 万美元"
+        },
+        "announced_at": "2026-12-03",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-e854caae188f4060",
+            "source_url": "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
+            "source_title": "AI 检测初创公司 Pangram 在 A16z 领投的融资轮中筹集 5000 万美元",
+            "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+            "quote": "AI detection start-up Pangram Labs has raised $50m in a Series A round led by prominent tech VC firm Andreessen Horowitz (A16z).",
+            "quote_hash": "34f817bf82c57720e2869b308588af92dc88b74518bc0637e99018cef6942ea5"
+          },
+          {
+            "source_id": "FISRC-941f0a9ae6897e07",
+            "source_url": "https://www.a16z.news/p/investing-in-pangram",
+            "source_title": "Investing in Pangram",
+            "source_content_hash": "4af1dded99dfff81",
+            "quote": "which is why we at a16z are excited to lead their $50 million Series A",
+            "quote_hash": "09671630b1cd2b854d34b9414ac2b965ec7ce684bae25bde7517452685fdc1c0"
+          }
+        ]
+      },
       {
         "activity_id": "IA-ed665a48d33bfa33",
         "funding_insight_id": "FI-4c7df36f8d49f0b3",
@@ -2700,6 +2754,22 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-e854caae188f4060",
+        "source_url": "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
+        "source_title": "AI 检测初创公司 Pangram 在 A16z 领投的融资轮中筹集 5000 万美元",
+        "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+        "quote": "AI detection start-up Pangram Labs has raised $50m in a Series A round led by prominent tech VC firm Andreessen Horowitz (A16z).",
+        "quote_hash": "34f817bf82c57720e2869b308588af92dc88b74518bc0637e99018cef6942ea5"
+      },
+      {
+        "source_id": "FISRC-941f0a9ae6897e07",
+        "source_url": "https://www.a16z.news/p/investing-in-pangram",
+        "source_title": "Investing in Pangram",
+        "source_content_hash": "4af1dded99dfff81",
+        "quote": "which is why we at a16z are excited to lead their $50 million Series A",
+        "quote_hash": "09671630b1cd2b854d34b9414ac2b965ec7ce684bae25bde7517452685fdc1c0"
+      },
+      {
         "source_id": "FISRC-50596abe2bb7c8f1",
         "source_url": "https://www.prnewswire.com/news-releases/petual-raises-25m-series-a-led-by-iconiq-to-scale-automated-control-testing-for-internal-audit-302953591.html",
         "source_title": "Petual 完成由 ICONIQ 领投的 2500 万美元 A 轮融资，以扩展内部审计的自动化控制测试",
@@ -3293,16 +3363,12 @@
           "source_id": "a16z_about"
         },
         {
+          "description": "融资来源记录：Pangram Labs · A轮 · 2026-12-03 · 本轮领投 · $50m。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-e854caae188f4060"
+        },
+        {
           "description": "融资来源记录：Petual · A轮 · 2026-12-01 · 本轮参投 · $25M。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-50596abe2bb7c8f1"
-        },
-        {
-          "description": "融资来源记录：Boltz · A轮 · 2026-11-30 · 本轮参投 · $110 Million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-40dfd1636ee57673"
-        },
-        {
-          "description": "融资来源记录：Boltz · A轮 · 2026-11-28 · 本轮参投 · 1.1 亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-d00bd423b4d13a6f"
         }
       ],
       "contacts": [
@@ -3410,28 +3476,28 @@
           "quote_hash": "e99e0a75d100056586e1a241fc521ff6d9da626d9a7fcf9ab6dd36440c63b9bb"
         },
         {
+          "source_id": "FISRC-e854caae188f4060",
+          "source_url": "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
+          "source_title": "AI 检测初创公司 Pangram 在 A16z 领投的融资轮中筹集 5000 万美元",
+          "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+          "quote": "AI detection start-up Pangram Labs has raised $50m in a Series A round led by prominent tech VC firm Andreessen Horowitz (A16z).",
+          "quote_hash": "34f817bf82c57720e2869b308588af92dc88b74518bc0637e99018cef6942ea5"
+        },
+        {
+          "source_id": "FISRC-941f0a9ae6897e07",
+          "source_url": "https://www.a16z.news/p/investing-in-pangram",
+          "source_title": "Investing in Pangram",
+          "source_content_hash": "4af1dded99dfff81",
+          "quote": "which is why we at a16z are excited to lead their $50 million Series A",
+          "quote_hash": "09671630b1cd2b854d34b9414ac2b965ec7ce684bae25bde7517452685fdc1c0"
+        },
+        {
           "source_id": "FISRC-50596abe2bb7c8f1",
           "source_url": "https://www.prnewswire.com/news-releases/petual-raises-25m-series-a-led-by-iconiq-to-scale-automated-control-testing-for-internal-audit-302953591.html",
           "source_title": "Petual 完成由 ICONIQ 领投的 2500 万美元 A 轮融资，以扩展内部审计的自动化控制测试",
           "source_content_hash": "150a2bc7dfe907ccb2a2aa1c107700a2046b039cd15bd7647e1563a6f1011fab",
           "quote": "today announced a $25M Series A led by ICONIQ, with participation from existing investors Andreessen Horowitz, First Round Capital, and Cowboy Ventures",
           "quote_hash": "70bdd5c491394c4344d0f724e789dd446ccc8336d39645463189ef0a7546c3b9"
-        },
-        {
-          "source_id": "FISRC-40dfd1636ee57673",
-          "source_url": "https://pulse2.com/boltz-raises-110-million-to-expand-its-ai-platform-for-drug-discovery/",
-          "source_title": "Boltz 融资 1.1 亿美元，以扩展其用于药物发现的 AI 平台",
-          "source_content_hash": "35b1ba6584d27813906d641275f550836224be3e044e079e07af638458260ffa",
-          "quote": "Returning investors Andreessen Horowitz, Amplify Partners, Zetta Venture Partners and Obvious Ventures participated in the round.",
-          "quote_hash": "0d22bd6c468b441dd023fc16ddc1916f173899dd6aa6d78d8a8e6015ce018071"
-        },
-        {
-          "source_id": "FISRC-d00bd423b4d13a6f",
-          "source_url": "https://www.lw.com/en/news/2026/11/latham-watkins-advises-boltz-on-series-a",
-          "source_title": "Latham & Watkins Advises Boltz on US$110 Million Series A",
-          "source_content_hash": "d2cb6f2a27ce12b6",
-          "quote": "with participation from existing investors including Andreessen Horowitz, Amplify Partners, Zetta Venture Partners, and Obvious Ventures, and new investors including Greycroft, F-Prime Capital, Hummingbird, and Benchling",
-          "quote_hash": "c467180a3a853930732ed7992753e2a87ca1ef9e7f65e6801ecfdbc01e1712be"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -3442,7 +3508,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[49].role": {
+        "activities[50].role": {
           "text": "Seed / Series A 参投（2024年9月）",
           "source_hash": "c3411402f1e86d2923c68d0e84abce44f0b95f63b0018ba2043bab5a9d621936",
           "provider": "deepseek",
@@ -3450,7 +3516,7 @@
           "translated_at": "2026-10-06T00:56:36.371Z",
           "status": "translated"
         },
-        "activities[52].role": {
+        "activities[53].role": {
           "text": "Series D 参投",
           "source_hash": "b636fc29b68473bb47cbe6b906d501c0f7179b98e1550da39b2b1200a5ed7904",
           "provider": "deepseek",

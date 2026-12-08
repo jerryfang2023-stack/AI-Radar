@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-12-07T04:38:53.472Z",
+    "generatedAt": "2026-12-08T03:13:17.521Z",
     "latestDataDate": "2026-12-08",
     "currentDate": "2026-12-08",
-    "eventCount": 4688,
+    "eventCount": 4687,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,25 +61,31 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 2,
+    "current_round_count": 3,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 2,
+    "portfolio_company_count": 3,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-07-29",
-    "latest_disclosed_at": "2026-08-18",
+    "latest_disclosed_at": "2026-12-03",
     "role_counts": {
       "historical_or_ambiguous": 1,
-      "participant": 2
+      "participant": 3
     },
     "round_codes": [
       "seed",
+      "series_a",
       "undisclosed"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-f8f20c501877fdbd",
+        "canonical_entity_id": "",
+        "name": "Pangram Labs"
+      },
       {
         "entity_id": "EN-770ef1d2b6e24172",
         "canonical_entity_id": "",
@@ -92,6 +98,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-9e1aac0771181565",
+        "funding_insight_id": "FI-d6807fcaf1f1935f",
+        "event_ids": [
+          "EV-79bff54ad921df81"
+        ],
+        "company_entity_id": "EN-f8f20c501877fdbd",
+        "company_canonical_entity_id": "",
+        "company_name": "Pangram Labs",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount_original": "$50m",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 50000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "5000 万美元"
+        },
+        "announced_at": "2026-12-03",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-e854caae188f4060",
+            "source_url": "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
+            "source_title": "AI 检测初创公司 Pangram 在 A16z 领投的融资轮中筹集 5000 万美元",
+            "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+            "quote": "The round also saw participation from FirstMark, Menlo Ventures, Haystack, and ScOp Venture Capital.",
+            "quote_hash": "b75e0b98b11d4d47d52d2407545d597b97abf04a7e8f405dfc1fe2a6a64fb9cb"
+          }
+        ]
+      },
       {
         "activity_id": "IA-2ab32517a1db6983",
         "funding_insight_id": "FI-234ea139e379bc15",
@@ -207,6 +253,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-e854caae188f4060",
+        "source_url": "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
+        "source_title": "AI 检测初创公司 Pangram 在 A16z 领投的融资轮中筹集 5000 万美元",
+        "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+        "quote": "The round also saw participation from FirstMark, Menlo Ventures, Haystack, and ScOp Venture Capital.",
+        "quote_hash": "b75e0b98b11d4d47d52d2407545d597b97abf04a7e8f405dfc1fe2a6a64fb9cb"
+      },
+      {
         "source_id": "FISRC-7cafec2373293af1",
         "source_url": "https://www.synthefy.com/blog/synthefy-raises-6-5m-for-structured-data-foundation-models",
         "source_title": "为全球结构化数据构建基础模型",
@@ -236,10 +290,14 @@
       "identity_status": "pending_verification",
       "coverage_status": "identity_unverified",
       "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
-      "summary": "Haystack 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-08-18；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+      "summary": "Haystack 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-12-03；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
       "facts": [],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：Pangram Labs · A轮 · 2026-12-03 · 本轮参投 · $50m。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-e854caae188f4060"
+        },
         {
           "description": "融资来源记录：Synthefy · 种子轮 · 2026-08-18 · 本轮参投 · $6.5M。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-7cafec2373293af1"
@@ -247,14 +305,18 @@
         {
           "description": "融资来源记录：Pangram Labs · 轮次未披露 · 2026-07-29 · 本轮参投 · $9,000,000。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-d8e4be597a9ace83"
-        },
-        {
-          "description": "融资来源记录：Synthefy · 历史轮次未披露 · 2024年种子轮投资方。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-9b81f36f21118a46"
         }
       ],
       "contacts": [],
       "sources": [
+        {
+          "source_id": "FISRC-e854caae188f4060",
+          "source_url": "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
+          "source_title": "AI 检测初创公司 Pangram 在 A16z 领投的融资轮中筹集 5000 万美元",
+          "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+          "quote": "The round also saw participation from FirstMark, Menlo Ventures, Haystack, and ScOp Venture Capital.",
+          "quote_hash": "b75e0b98b11d4d47d52d2407545d597b97abf04a7e8f405dfc1fe2a6a64fb9cb"
+        },
         {
           "source_id": "FISRC-7cafec2373293af1",
           "source_url": "https://www.synthefy.com/blog/synthefy-raises-6-5m-for-structured-data-foundation-models",
@@ -270,14 +332,6 @@
           "source_content_hash": "ec0790da5452a390",
           "quote": "with participation from Haystack, ScOp, Script Capital, and Cadenza",
           "quote_hash": "23f2bea538a26d72cef7666f71e0842a8f814ce4e13ba2350d226f7c3e58e3db"
-        },
-        {
-          "source_id": "FISRC-9b81f36f21118a46",
-          "source_url": "https://tracxn.com/d/companies/synthefy/__nsEHRKjRRtrsRHA1MCWtLHuwMzKXT4JS4mneZSJQ_j0/funding-and-investors",
-          "source_title": "Synthefy",
-          "source_content_hash": "d3434c245dbd8ea5",
-          "quote": "Haystack, located in Menlo Park (United States), made their first investment in Synthefy on 2024 in its Seed round.",
-          "quote_hash": "f2b3810a940c2e8cea3834c389f1f4407e6a7e3b458182c84e87863768c16e52"
         }
       ],
       "last_verified_at": "2026-09-25"

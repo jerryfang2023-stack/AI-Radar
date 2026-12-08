@@ -4518,6 +4518,67 @@
         }
       ],
       "generated_at": "2026-12-08T00:46:55.401Z"
+    },
+    {
+      "candidate_id": "MAC-d4274ac2eda8a228",
+      "task_type": "qa_repair",
+      "asset_id": "QA-responsible-pangram-recipient-series-a",
+      "raw_id": "RAW-44d01650b3362eb0",
+      "source_ref": "SA-58b7fad5cf58bf7b",
+      "source_hash": "944921ca601fe3da",
+      "provider": "manual_review",
+      "model": "Codex",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "action": "extract_claim",
+        "quote": "AI detection start-up Pangram Labs has raised $50m in a Series A round led by prominent tech VC firm Andreessen Horowitz (A16z).",
+        "reason": "The complete original paragraph explicitly names Pangram Labs as recipient and Series A as the current round. The AI detection start-up prefix is descriptive, not the company name. Preserve the original headline and all prior candidates. This source-specific fact repair does not approve a canonical entity merge.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "Pangram Labs",
+            "object": "$50m Series A financing",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 290,
+          "end": 418,
+          "quote": "AI detection start-up Pangram Labs has raised $50m in a Series A round led by prominent tech VC firm Andreessen Horowitz (A16z)."
+        }
+      ],
+      "review": {
+        "decision": "accept",
+        "reviewer": "Codex responsible original-source reviewer",
+        "reviewed_at": "2026-12-08T02:44:52.684Z",
+        "note": "Cross-checked recipient, USD50M Series A and a16z leadership against the already accepted issuer/investor original; company alias Checkfor.ai is explicit in the same reporting, not inferred from name similarity."
+      },
+      "generated_at": "2026-12-08T02:44:52.684Z",
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        }
+      ]
     }
   ]
 }

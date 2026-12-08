@@ -2,22 +2,658 @@
   "meta": {
     "schema_version": "FUNDING-INSIGHT-V1.3",
     "date": "2026-12-08",
-    "generated_at": "2026-12-08T00:47:40.771Z",
+    "generated_at": "2026-12-08T03:07:07.451Z",
     "trigger": "accepted_financing_event_research",
     "research_provider": "search-gateway+direct-original+deepseek",
     "model": "deepseek-flash",
     "human_review_required": false,
     "auto_publish_gate": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1",
     "counts": {
-      "funding_events": 10,
-      "auto_published": 0,
-      "blocked": 3,
-      "pending": 1,
+      "funding_events": 8,
+      "auto_published": 1,
+      "blocked": 1,
+      "pending": 0,
       "deduplicated": 6,
-      "deferred_for_evidence": 2
+      "deferred_for_evidence": 0
     }
   },
-  "cards": [],
+  "cards": [
+    {
+      "schema_version": "FUNDING-INSIGHT-V1.3",
+      "funding_insight_id": "FI-986158b352fab91f",
+      "triggered_by_event_id": "EV-79bff54ad921df81",
+      "as_of_date": "2026-12-08",
+      "company": {
+        "entity_id": "EN-f8f20c501877fdbd",
+        "name": "Pangram Labs",
+        "full_name": "Pangram Labs",
+        "website": "pangram.com",
+        "summary": "Pangram Labs 是一家 AI 检测初创公司，开发用于检测 AI 生成内容（包括文本、图像和视频）的软件，并区分完全由 AI 生成的内容与 AI 辅助写作。",
+        "headquarters": "纽约",
+        "founders": [
+          {
+            "name": "Max Spero",
+            "role": "联合创始人",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-e854caae188f4060",
+                "quote": "Pangram was founded in New York in 2023 by Max Spero and Bradley Emi",
+                "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+                "quote_hash": "e7a56364f1839bad1ec8cee8b922224a4caaf810770614cec365c5c1a330089a"
+              },
+              {
+                "source_id": "FISRC-941f0a9ae6897e07",
+                "quote": "Co-founders Max Spero and Bradley Emi were freshman-dormmates at Stanford",
+                "source_content_hash": "4af1dded99dfff81",
+                "quote_hash": "1a74d682fc72082802772617e1b4119ef10c1f430c64c0fd4c9fb200a6a3520d"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Bradley Emi",
+            "role": "联合创始人",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-e854caae188f4060",
+                "quote": "Pangram was founded in New York in 2023 by Max Spero and Bradley Emi",
+                "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+                "quote_hash": "e7a56364f1839bad1ec8cee8b922224a4caaf810770614cec365c5c1a330089a"
+              },
+              {
+                "source_id": "FISRC-941f0a9ae6897e07",
+                "quote": "Co-founders Max Spero and Bradley Emi were freshman-dormmates at Stanford",
+                "source_content_hash": "4af1dded99dfff81",
+                "quote_hash": "1a74d682fc72082802772617e1b4119ef10c1f430c64c0fd4c9fb200a6a3520d"
+              }
+            ],
+            "entity_id": null
+          }
+        ],
+        "team_size": {
+          "value": "",
+          "observed_at": "",
+          "evidence_refs": []
+        },
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-e854caae188f4060",
+            "quote": "AI detection start-up Pangram Labs has raised $50m in a Series A round led by prominent tech VC firm Andreessen Horowitz (A16z).",
+            "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+            "quote_hash": "34f817bf82c57720e2869b308588af92dc88b74518bc0637e99018cef6942ea5"
+          },
+          {
+            "source_id": "FISRC-941f0a9ae6897e07",
+            "quote": "Pangram scores content from 100% human to 100% AI, and marks which parts were AI-assisted (edited) versus fully AI-generated.",
+            "source_content_hash": "4af1dded99dfff81",
+            "quote_hash": "6bf6b4a1b729f4cd2ded09484c226bd2d978fa09f68b21e18262609b2ea5f91f"
+          }
+        ],
+        "application_entity_id": "EN-f8f20c501877fdbd",
+        "canonical_entity_consistent": false
+      },
+      "financing": {
+        "round": "A轮",
+        "amount": "$50m",
+        "total_raised": "",
+        "announced_at": "2026-12-03",
+        "investor_disclosure_status": "disclosed",
+        "investors": [
+          {
+            "name": "Andreessen Horowitz (A16z)",
+            "role": "本轮领投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-e854caae188f4060",
+                "quote": "AI detection start-up Pangram Labs has raised $50m in a Series A round led by prominent tech VC firm Andreessen Horowitz (A16z).",
+                "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+                "quote_hash": "34f817bf82c57720e2869b308588af92dc88b74518bc0637e99018cef6942ea5"
+              },
+              {
+                "source_id": "FISRC-941f0a9ae6897e07",
+                "quote": "which is why we at a16z are excited to lead their $50 million Series A",
+                "source_content_hash": "4af1dded99dfff81",
+                "quote_hash": "09671630b1cd2b854d34b9414ac2b965ec7ce684bae25bde7517452685fdc1c0"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "FirstMark",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-e854caae188f4060",
+                "quote": "The round also saw participation from FirstMark, Menlo Ventures, Haystack, and ScOp Venture Capital.",
+                "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+                "quote_hash": "b75e0b98b11d4d47d52d2407545d597b97abf04a7e8f405dfc1fe2a6a64fb9cb"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Menlo Ventures",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-e854caae188f4060",
+                "quote": "The round also saw participation from FirstMark, Menlo Ventures, Haystack, and ScOp Venture Capital.",
+                "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+                "quote_hash": "b75e0b98b11d4d47d52d2407545d597b97abf04a7e8f405dfc1fe2a6a64fb9cb"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Haystack",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-e854caae188f4060",
+                "quote": "The round also saw participation from FirstMark, Menlo Ventures, Haystack, and ScOp Venture Capital.",
+                "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+                "quote_hash": "b75e0b98b11d4d47d52d2407545d597b97abf04a7e8f405dfc1fe2a6a64fb9cb"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "ScOp Venture Capital",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-e854caae188f4060",
+                "quote": "The round also saw participation from FirstMark, Menlo Ventures, Haystack, and ScOp Venture Capital.",
+                "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+                "quote_hash": "b75e0b98b11d4d47d52d2407545d597b97abf04a7e8f405dfc1fe2a6a64fb9cb"
+              }
+            ],
+            "entity_id": null
+          }
+        ],
+        "other_round_investors": [],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-e854caae188f4060",
+            "quote": "AI detection start-up Pangram Labs has raised $50m in a Series A round led by prominent tech VC firm Andreessen Horowitz (A16z).",
+            "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+            "quote_hash": "34f817bf82c57720e2869b308588af92dc88b74518bc0637e99018cef6942ea5"
+          },
+          {
+            "source_id": "FISRC-941f0a9ae6897e07",
+            "quote": "which is why we at a16z are excited to lead their $50 million Series A",
+            "source_content_hash": "4af1dded99dfff81",
+            "quote_hash": "09671630b1cd2b854d34b9414ac2b965ec7ce684bae25bde7517452685fdc1c0"
+          }
+        ],
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount_original": "$50m",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 50000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "5000 万美元"
+        },
+        "total_raised_original": "",
+        "total_raised_normalized": {
+          "currency": "",
+          "value": null,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "undisclosed",
+          "display_zh": ""
+        },
+        "risk_markers": [],
+        "disclosures": [
+          {
+            "event_id": "EV-79bff54ad921df81",
+            "round_original": "A轮",
+            "amount": "$50m",
+            "announced_at": "2026-12-03",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-e854caae188f4060",
+                "quote": "AI detection start-up Pangram Labs has raised $50m in a Series A round led by prominent tech VC firm Andreessen Horowitz (A16z).",
+                "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+                "quote_hash": "34f817bf82c57720e2869b308588af92dc88b74518bc0637e99018cef6942ea5"
+              },
+              {
+                "source_id": "FISRC-941f0a9ae6897e07",
+                "quote": "which is why we at a16z are excited to lead their $50 million Series A",
+                "source_content_hash": "4af1dded99dfff81",
+                "quote_hash": "09671630b1cd2b854d34b9414ac2b965ec7ce684bae25bde7517452685fdc1c0"
+              }
+            ]
+          }
+        ],
+        "disclosure_status": "disclosed"
+      },
+      "products": [
+        {
+          "name": "Pangram AI 检测器",
+          "description": "用于检测 AI 生成内容的软件，可检测文本、图像和视频，并对内容从 100% 人类到 100% AI 打分，标记 AI 辅助编辑与完全 AI 生成的部分。",
+          "target_customers": "消费者、企业、学校、出版商、招聘方、研究人员",
+          "features": [
+            "检测 ChatGPT、Claude 和 Gemini 生成的文本",
+            "区分完全 AI 生成与 AI 辅助写作",
+            "对图像和视频进行评分",
+            "误报率约万分之一"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-e854caae188f4060",
+              "quote": "Pangram has built software designed to detect AI-generated content, including text, images and videos.",
+              "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+              "quote_hash": "b8147f0dce8e9b67807d93f2bfa6a42468492bca3657d9f015438265ab988e28"
+            },
+            {
+              "source_id": "FISRC-941f0a9ae6897e07",
+              "quote": "Pangram scores content from 100% human to 100% AI, and marks which parts were AI-assisted (edited) versus fully AI-generated.",
+              "source_content_hash": "4af1dded99dfff81",
+              "quote_hash": "6bf6b4a1b729f4cd2ded09484c226bd2d978fa09f68b21e18262609b2ea5f91f"
+            }
+          ],
+          "entity_id": null
+        },
+        {
+          "name": "Pangram 网页应用与浏览器扩展",
+          "description": "面向消费者的使用形态，包括网页应用、Chrome 扩展、Gmail 插件，以及在 X 帖子中 @pangram 调用。",
+          "target_customers": "消费者",
+          "features": [
+            "网页应用",
+            "Chrome 扩展",
+            "Gmail 插件",
+            "在 X 帖子中 @pangram"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-941f0a9ae6897e07",
+              "quote": "As a consumer, you can use Pangram as a web app, a Chrome extension or Gmail plug-in, or tag @pangram in posts on X.",
+              "source_content_hash": "4af1dded99dfff81",
+              "quote_hash": "9bb837133ca836a5ab43a56d28b33ef3d3d3df6ee6a6535076e2f97e5a35efd0"
+            }
+          ],
+          "entity_id": null
+        },
+        {
+          "name": "Pangram 企业接入（API/MCP/定制集成）",
+          "description": "面向企业的接入方式，可通过 API、MCP 或定制集成使用 Pangram 的检测能力。",
+          "target_customers": "企业",
+          "features": [
+            "API",
+            "MCP",
+            "定制集成"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-941f0a9ae6897e07",
+              "quote": "Enterprises can access Pangram via API, MCP, or custom integrations.",
+              "source_content_hash": "4af1dded99dfff81",
+              "quote_hash": "0c86928087b746d70a91836b68116689619e71f0d636ebbf4dcfd35fe410eba2"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "customers": [],
+      "comparisons": [],
+      "metrics": [
+        {
+          "label": "A轮融资金额",
+          "value": "5000万美元",
+          "observed_at": "2026-12-03",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-e854caae188f4060",
+              "quote": "AI detection start-up Pangram Labs has raised $50m in a Series A round",
+              "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+              "quote_hash": "638d593618009705209fcd9cec32566dc8c08007d9915138c12d9512f909a981"
+            },
+            {
+              "source_id": "FISRC-941f0a9ae6897e07",
+              "quote": "lead their $50 million Series A",
+              "source_content_hash": "4af1dded99dfff81",
+              "quote_hash": "4e780af4ab1f30e0236b249f01240d41892a11e226b39e906984b18954bfbeb9"
+            }
+          ]
+        },
+        {
+          "label": "误报率",
+          "value": "约万分之一",
+          "observed_at": "2026-12-03",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-941f0a9ae6897e07",
+              "quote": "Pangram’s false positive rate is about 1 in 10,000",
+              "source_content_hash": "4af1dded99dfff81",
+              "quote_hash": "6c2cf7983f00d58ea24913f73da59cf4417ca763498e9a537a9b69b6687687ba"
+            }
+          ]
+        },
+        {
+          "label": "GPT-6 Astra 发布当日检测准确率",
+          "value": "99.6%",
+          "observed_at": "2026-12-03",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-941f0a9ae6897e07",
+              "quote": "On the day GPT-6 Astra was released, Pangram was 99.6% accurate on its outputs",
+              "source_content_hash": "4af1dded99dfff81",
+              "quote_hash": "1fab608ad1862e66fe8990c5cfe80dff531ba540c965c647d226b16f88e1acb2"
+            }
+          ]
+        },
+        {
+          "label": "征文比赛投稿同比增长",
+          "value": "53%",
+          "observed_at": "2026-12-03",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-941f0a9ae6897e07",
+              "quote": "Essay contest submissions are up 53% year over year",
+              "source_content_hash": "4af1dded99dfff81",
+              "quote_hash": "459834defa6b977092e6a3d6b4fe348fd4040f3083fe60d09c755e7362ff933e"
+            }
+          ]
+        },
+        {
+          "label": "求职申请同比增长",
+          "value": "43%",
+          "observed_at": "2026-12-03",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-941f0a9ae6897e07",
+              "quote": "job applications are up 43%",
+              "source_content_hash": "4af1dded99dfff81",
+              "quote_hash": "84aed24c80cc5be23f76f3dcef7055cf2bb521bc4fa13dafaa2887c15bef1ec0"
+            }
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "speaker": "Max Spero",
+          "quote": "We built Pangram because we believe in the inherent value of human creativity.",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-e854caae188f4060",
+              "quote": "We built Pangram because we believe in the inherent value of human creativity",
+              "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+              "quote_hash": "feaa0031628b9279b5c91c9c6f61e0453ea91ff309d9be0fd47c3f6a5b14aa2e"
+            }
+          ]
+        },
+        {
+          "speaker": "Max Spero",
+          "quote": "We intend to use this funding to push the frontier of AI detection for text, images, and now video.",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-e854caae188f4060",
+              "quote": "We intend to use this funding to push the frontier of AI detection for text, images, and now video.",
+              "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+              "quote_hash": "8d4d9f9e3d1a183b3736f34c15150e0cdb1ec87229deb92a4479cebaf58bfd98"
+            }
+          ]
+        },
+        {
+          "speaker": "Olivia Moore",
+          "quote": "In a world where all content can be infinitely generated by AI on demand, the most scarce and valuable resource becomes human input.",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-e854caae188f4060",
+              "quote": "In a world where all content can be infinitely generated by AI on demand, the most scarce and valuable resource becomes human input",
+              "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+              "quote_hash": "c6de0fc71596662aa3187513d234568c759f79573a8b5c2aacff27ec8e8939c3"
+            }
+          ]
+        },
+        {
+          "speaker": "Olivia Moore",
+          "quote": "Pangram is the foundational layer that makes that human input verifiable.",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-e854caae188f4060",
+              "quote": "Pangram is the foundational layer that makes that human input verifiable.",
+              "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+              "quote_hash": "768aea001620385e820c8a55cb2c99ab1d2e3f60c1fb572e0f0285f808216b6a"
+            }
+          ]
+        }
+      ],
+      "analysis": {
+        "investment_rationale": [
+          {
+            "institution": "Andreessen Horowitz (A16z)",
+            "speaker": "Olivia Moore",
+            "speaker_role": "A16z 合伙人",
+            "rationale": "在 AI 可无限生成内容的世界里，人类输入成为稀缺资源，Pangram 让人类输入可验证，因此 a16z 领投本轮。",
+            "quote": "In a world where all content can be infinitely generated by AI on-demand, the most scarce and valuable resource becomes human input. Pangram is the foundational layer that makes that human input verifiable, which is why we at a16z are excited to lead their $50 million Series A.",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-941f0a9ae6897e07",
+                "quote": "In a world where all content can be infinitely generated by AI on-demand, the most scarce and valuable resource becomes human input. Pangram is the foundational layer that makes that human input verifiable, which is why we at a16z are excited to lead their $50 million Series A.",
+                "source_content_hash": "4af1dded99dfff81",
+                "quote_hash": "0f1ca222474ef3f6e61aaa81e63e22d404284f0f8e023bcd5c505aa820e5a7af"
+              }
+            ]
+          }
+        ],
+        "capital_judgment": "资本押注的核心变量是 AI 检测在误报与漏报均可承受的前提下能否接近完美，以及 Pangram 能否把文本检测优势扩展到图像和视频。已验证信号包括：A16z 领投的 5000 万美元 A 轮、来源披露的约万分之一误报率、GPT-6 Astra 发布当日 99.6% 准确率，以及学校、出版商和招聘方等场景中 AI 生成投稿增长。证据边界在于：准确率与误报率来自公司公开研究或投资方转述，尚未经独立第三方复核；累计融资额、客户名单与合同收入均未披露。",
+        "validated_signals": [
+          "完成由 A16z 领投的 5000 万美元 A 轮融资",
+          "来源披露误报率约万分之一",
+          "GPT-6 Astra 发布当日检测准确率 99.6%",
+          "产品已覆盖文本、图像和视频检测",
+          "提供网页应用、Chrome 扩展、Gmail 插件及企业 API/MCP 接入"
+        ],
+        "risks": [
+          "准确率与误报率数据来自公司公开研究或投资方转述，尚待独立验证",
+          "AI 检测市场对误报和漏报高度敏感，产品需接近完美才能成立",
+          "图像和视频检测为较新扩展方向，实际效果与客户采用情况未披露",
+          "累计融资额、客户名单与收入均未披露，商业化规模无法核实"
+        ],
+        "related_direction_id": "",
+        "taxonomy_version": "TAG-V4.1",
+        "product_form_id": "end_user_application",
+        "market_category_id": "infrastructure_compute",
+        "market_subcategory_id": "observability_evaluation",
+        "market_application_id": "ai_observability_governance",
+        "use_case_ids": [
+          "content_creation",
+          "knowledge_search",
+          "security_operations"
+        ],
+        "industry_ids": [
+          "education",
+          "media_entertainment",
+          "professional_services"
+        ],
+        "target_user_ids": [
+          "consumer",
+          "business_user",
+          "researcher"
+        ],
+        "sector": "AI 生成内容检测与内容溯源",
+        "investment_thesis": {
+          "statement": "资本押注的核心变量是 AI 检测在误报与漏报均可承受的前提下能否接近完美，以及 Pangram 能否把文本检测优势扩展到图像和视频。已验证信号包括：A16z 领投的 5000 万美元 A 轮、来源披露的约万分之一误报率、GPT-6 Astra 发布当日 99.6% 准确率，以及学校、出版商和招聘方等场景中 AI 生成投稿增长。证据边界在于：准确率与误报率来自公司公开研究或投资方转述，尚未经独立第三方复核；累计融资额、客户名单与合同收入均未披露。",
+          "evidence_signals": [
+            "完成由 A16z 领投的 5000 万美元 A 轮融资",
+            "来源披露误报率约万分之一",
+            "GPT-6 Astra 发布当日检测准确率 99.6%",
+            "产品已覆盖文本、图像和视频检测",
+            "提供网页应用、Chrome 扩展、Gmail 插件及企业 API/MCP 接入"
+          ],
+          "risks": [
+            "准确率与误报率数据来自公司公开研究或投资方转述，尚待独立验证",
+            "AI 检测市场对误报和漏报高度敏感，产品需接近完美才能成立",
+            "图像和视频检测为较新扩展方向，实际效果与客户采用情况未披露",
+            "累计融资额、客户名单与收入均未披露，商业化规模无法核实"
+          ],
+          "institutional_rationale_status": "disclosed"
+        }
+      },
+      "entity_links": [
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "Pangram AI 检测器",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "Pangram 网页应用与浏览器扩展",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "Pangram 企业接入（API/MCP/定制集成）",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "founded_by",
+          "target_kind": "person",
+          "research_name": "Max Spero",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "founded_by",
+          "target_kind": "person",
+          "research_name": "Bradley Emi",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Andreessen Horowitz (A16z)",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "FirstMark",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Menlo Ventures",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Haystack",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "ScOp Venture Capital",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        }
+      ],
+      "funding_history": [
+        {
+          "event_id": "EV-79bff54ad921df81",
+          "date": "2026-12-03",
+          "title": "AI 检测初创公司 Pangram 在 A16z 领投的融资轮中筹集 5000 万美元",
+          "amount": "$50m",
+          "source_refs": [
+            "SA-58b7fad5cf58bf7b"
+          ]
+        }
+      ],
+      "research_sources": [
+        {
+          "source_id": "FISRC-e854caae188f4060",
+          "source_url": "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
+          "title": "AI 检测初创公司 Pangram 在 A16z 领投的融资轮中筹集 5000 万美元",
+          "publisher": "www.siliconrepublic.com",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2026-12-08T00:17:41.209Z",
+          "content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+          "source_artifact_id": "SA-58b7fad5cf58bf7b",
+          "raw_id": "RAW-44d01650b3362eb0"
+        },
+        {
+          "source_id": "FISRC-941f0a9ae6897e07",
+          "source_url": "https://www.a16z.news/p/investing-in-pangram",
+          "title": "Investing in Pangram",
+          "publisher": "a16z.news",
+          "source_class": "investor_candidate",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-12-08T00:17:04.199Z",
+          "content_hash": "4af1dded99dfff81",
+          "source_artifact_id": null,
+          "raw_id": null
+        }
+      ],
+      "model_provenance": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "attempts": 1,
+        "prompt_version": "FUNDING-INSIGHT-DEEPSEEK-V1.8",
+        "generated_at": "2026-12-08T02:48:27.582Z"
+      },
+      "auto_publish_gate": {
+        "passed": true,
+        "problems": [],
+        "gate_version": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1"
+      },
+      "publication_status": "auto_published",
+      "published_at": "2026-12-08T02:48:27.582Z",
+      "customer_research": {
+        "status": "no_verified_customer_found",
+        "verified_customer_count": 0,
+        "searched_source_count": 2
+      },
+      "entity_link_coverage": {
+        "products": {
+          "linked": 0,
+          "total": 3,
+          "unresolved_names": [
+            "Pangram AI 检测器",
+            "Pangram 企业接入（API/MCP/定制集成）",
+            "Pangram 网页应用与浏览器扩展"
+          ]
+        },
+        "founders": {
+          "linked": 0,
+          "total": 2,
+          "unresolved_names": [
+            "Bradley Emi",
+            "Max Spero"
+          ]
+        }
+      },
+      "source_event_ids": [
+        "EV-79bff54ad921df81"
+      ],
+      "aggregation": {
+        "key": "EN-f8f20c501877fdbd|series_a",
+        "event_count": 1,
+        "strategy": "company_and_normalized_round"
+      }
+    }
+  ],
   "queue": [
     {
       "event_id": "EV-af93d6771dbf473c",
@@ -38,132 +674,23 @@
       "updated_at": "2026-12-08T00:47:40.561Z"
     },
     {
-      "event_id": "EV-aa08f8a1d0db32d0",
-      "company_name": "AI detection start-up Pangram",
-      "status": "blocked",
-      "problems": [
-        "research_sources_insufficient"
-      ],
+      "event_id": "EV-79bff54ad921df81",
+      "company_name": "Pangram Labs",
+      "status": "auto_published",
+      "problems": [],
       "queries": [
-        "\"AI detection start-up Pangram\" 2026 funding round investors",
-        "\"AI detection start-up Pangram\" $50m funding announcement",
-        "\"AI detection start-up Pangram\" official product customers",
-        "\"AI detection start-up Pangram\" \"why we invested\"",
-        "\"AI detection start-up Pangram\" 2026 raises led by",
-        "\"AI detection start-up Pangram\" founders headquarters product"
+        "Pangram Labs USD50 million Series A a16z 2026-12-03; reuse accepted reporter and investor originals"
       ],
       "attempts": [
         {
-          "provider": "anysearch",
-          "query": "\"AI detection start-up Pangram\" 2026 funding round investors",
-          "status": "quota_exhausted",
-          "http_status": 402,
-          "retry_after": ""
-        },
-        {
-          "provider": "tavily",
-          "query": "\"AI detection start-up Pangram\" 2026 funding round investors",
-          "status": "failed",
-          "http_status": 432,
-          "retry_after": ""
-        },
-        {
-          "provider": "exa",
-          "query": "\"AI detection start-up Pangram\" 2026 funding round investors",
-          "status": "quota_exhausted",
-          "http_status": 402,
-          "retry_after": ""
-        },
-        {
-          "provider": "bing_rss",
-          "query": "\"AI detection start-up Pangram\" 2026 funding round investors",
+          "provider": "responsible_agent_accepted_intake_review",
+          "query": "Pangram Labs USD50 million Series A a16z 2026-12-03; reuse accepted reporter and investor originals",
+          "url": "https://www.a16z.news/p/investing-in-pangram",
           "status": "completed",
-          "count": 8
-        },
-        {
-          "provider": "tavily",
-          "query": "\"AI detection start-up Pangram\" $50m funding announcement",
-          "status": "failed",
-          "http_status": 432,
-          "retry_after": ""
-        },
-        {
-          "provider": "bing_rss",
-          "query": "\"AI detection start-up Pangram\" $50m funding announcement",
-          "status": "completed",
-          "count": 8
-        },
-        {
-          "provider": "tavily",
-          "query": "\"AI detection start-up Pangram\" official product customers",
-          "status": "failed",
-          "http_status": 432,
-          "retry_after": ""
-        },
-        {
-          "provider": "bing_rss",
-          "query": "\"AI detection start-up Pangram\" official product customers",
-          "status": "completed",
-          "count": 8
-        },
-        {
-          "provider": "tavily",
-          "query": "\"AI detection start-up Pangram\" \"why we invested\"",
-          "status": "failed",
-          "http_status": 432,
-          "retry_after": ""
-        },
-        {
-          "provider": "bing_rss",
-          "query": "\"AI detection start-up Pangram\" \"why we invested\"",
-          "status": "completed",
-          "count": 8
-        },
-        {
-          "provider": "tavily",
-          "query": "\"AI detection start-up Pangram\" 2026 raises led by",
-          "status": "failed",
-          "http_status": 432,
-          "retry_after": ""
-        },
-        {
-          "provider": "bing_rss",
-          "query": "\"AI detection start-up Pangram\" 2026 raises led by",
-          "status": "completed",
-          "count": 8
-        },
-        {
-          "provider": "tavily",
-          "query": "\"AI detection start-up Pangram\" founders headquarters product",
-          "status": "failed",
-          "http_status": 432,
-          "retry_after": ""
-        },
-        {
-          "provider": "bing_rss",
-          "query": "\"AI detection start-up Pangram\" founders headquarters product",
-          "status": "completed",
-          "count": 8
+          "error": ""
         }
       ],
-      "updated_at": "2026-12-08T00:47:40.561Z",
-      "deferral": {
-        "version": "FINANCING-RESEARCH-DEFERRAL-1",
-        "event_id": "EV-aa08f8a1d0db32d0",
-        "status": "pending_verification",
-        "reason": "research_sources_insufficient",
-        "sources": [
-          {
-            "raw_id": "RAW-44d01650b3362eb0",
-            "source_ref": "SA-58b7fad5cf58bf7b",
-            "content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
-            "source_url": "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z"
-          }
-        ],
-        "input_hash": "a611ec057166efdd0756872d488605fef583fb332b3dd0b76c8aa1c328ff71a4",
-        "next_action": "recover_existing_originals_and_complete_independent_research",
-        "fact_approval": false
-      }
+      "updated_at": "2026-12-08T03:07:06.906Z"
     },
     {
       "event_id": "EV-43717dea3c80f75e",
@@ -200,135 +727,6 @@
       "queries": [],
       "attempts": [],
       "updated_at": "2026-12-08T00:47:40.561Z"
-    },
-    {
-      "event_id": "EV-49e6e8d023de18cf",
-      "company_name": "",
-      "status": "pending",
-      "problems": [],
-      "queries": [],
-      "attempts": [],
-      "updated_at": ""
-    },
-    {
-      "event_id": "EV-9a937dc5f9388b6c",
-      "company_name": "蓝色起源",
-      "status": "blocked",
-      "problems": [
-        "research_sources_insufficient"
-      ],
-      "queries": [
-        "\"蓝色起源\" 2026 融资 投资方",
-        "\"蓝色起源\" 超100亿美元 融资 领投 跟投",
-        "\"蓝色起源\" 官网 产品 服务",
-        "\"蓝色起源\" 2026 本轮融资 公告",
-        "\"蓝色起源\" 客户 创始人 总部"
-      ],
-      "attempts": [
-        {
-          "provider": "anysearch",
-          "query": "\"蓝色起源\" 2026 融资 投资方",
-          "status": "quota_exhausted",
-          "http_status": 402,
-          "retry_after": ""
-        },
-        {
-          "provider": "tavily",
-          "query": "\"蓝色起源\" 2026 融资 投资方",
-          "status": "failed",
-          "http_status": 432,
-          "retry_after": ""
-        },
-        {
-          "provider": "exa",
-          "query": "\"蓝色起源\" 2026 融资 投资方",
-          "status": "quota_exhausted",
-          "http_status": 402,
-          "retry_after": ""
-        },
-        {
-          "provider": "bing_rss",
-          "query": "\"蓝色起源\" 2026 融资 投资方",
-          "status": "completed",
-          "count": 8
-        },
-        {
-          "provider": "tavily",
-          "query": "\"蓝色起源\" 超100亿美元 融资 领投 跟投",
-          "status": "failed",
-          "http_status": 432,
-          "retry_after": ""
-        },
-        {
-          "provider": "bing_rss",
-          "query": "\"蓝色起源\" 超100亿美元 融资 领投 跟投",
-          "status": "completed",
-          "count": 8
-        },
-        {
-          "provider": "tavily",
-          "query": "\"蓝色起源\" 官网 产品 服务",
-          "status": "failed",
-          "http_status": 432,
-          "retry_after": ""
-        },
-        {
-          "provider": "bing_rss",
-          "query": "\"蓝色起源\" 官网 产品 服务",
-          "status": "completed",
-          "count": 8
-        },
-        {
-          "provider": "planner",
-          "query": "\"蓝色起源\" 投资机构 融资用途",
-          "status": "skipped",
-          "reason": "accepted_originals_cover_gap"
-        },
-        {
-          "provider": "tavily",
-          "query": "\"蓝色起源\" 2026 本轮融资 公告",
-          "status": "failed",
-          "http_status": 432,
-          "retry_after": ""
-        },
-        {
-          "provider": "bing_rss",
-          "query": "\"蓝色起源\" 2026 本轮融资 公告",
-          "status": "completed",
-          "count": 8
-        },
-        {
-          "provider": "tavily",
-          "query": "\"蓝色起源\" 客户 创始人 总部",
-          "status": "failed",
-          "http_status": 432,
-          "retry_after": ""
-        },
-        {
-          "provider": "bing_rss",
-          "query": "\"蓝色起源\" 客户 创始人 总部",
-          "status": "completed",
-          "count": 8
-        }
-      ],
-      "updated_at": "2026-12-08T00:47:40.561Z",
-      "deferral": {
-        "version": "FINANCING-RESEARCH-DEFERRAL-1",
-        "event_id": "EV-9a937dc5f9388b6c",
-        "status": "pending_verification",
-        "reason": "research_sources_insufficient",
-        "sources": [
-          {
-            "raw_id": "RAW-81ef385b143b88e7",
-            "source_ref": "SA-dd9faa8947cae1e2",
-            "content_hash": "977ec6afb12781ec94867ac5300d91d099ef4dc67cbc86bf814c475c6749d743",
-            "source_url": "https://www.ithome.com/1/038/249.htm"
-          }
-        ],
-        "input_hash": "b9b202b824496382b3dbb8ffd6a9f665c97bda661190a2497fd0e9841953a6be",
-        "next_action": "recover_existing_originals_and_complete_independent_research",
-        "fact_approval": false
-      }
     },
     {
       "event_id": "EV-1221f6cad26653e4",

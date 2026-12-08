@@ -69709,13 +69709,11 @@
         "fact_approval": false
       },
       "fact_review_completed": true,
-      "unresolved_event_ids": [
-        "EV-9a937dc5f9388b6c"
+      "unresolved_event_ids": [],
+      "qa_hints": [
+        "reviewed_source_lead_only"
       ],
-      "qa_hints": [],
-      "pending_reasons": [
-        "research_sources_insufficient"
-      ],
+      "pending_reasons": [],
       "results": [],
       "review_refs": [
         "01-SiteV2/content/11-databases/data-center-v4/2026-12-08/qa-queue.json",
@@ -147029,9 +147027,58 @@
         "RAW-44d01650b3362eb0"
       ],
       "content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
-      "status": "pending",
-      "reason": "no_accepted_financing_event_manual_review_required",
-      "research_deferral": {
+      "status": "verified",
+      "reason": "existing_gates_reconciled",
+      "checks": {
+        "company_identity": "accepted_by_existing_gates_not_full_disclosure",
+        "ai_relevance": "accepted_by_existing_gates_not_full_disclosure",
+        "date": "accepted_by_existing_gates_not_full_disclosure",
+        "amount": "accepted_by_existing_gates_not_full_disclosure",
+        "round": "accepted_by_existing_gates_not_full_disclosure",
+        "deduplication": "accepted_by_existing_gates_not_full_disclosure"
+      },
+      "alternate_source": false,
+      "fact_review_completed": true,
+      "unresolved_event_ids": [],
+      "qa_hints": [],
+      "pending_reasons": [],
+      "results": [
+        {
+          "card_id": "FI-986158b352fab91f",
+          "event_id": "EV-79bff54ad921df81",
+          "accepted": true,
+          "scope": "included",
+          "reason": "existing_gates_passed",
+          "company": "Pangram Labs",
+          "announced_at": "2026-12-03",
+          "amount": "$50m",
+          "round": "A轮",
+          "disclosure_status": "disclosed",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-e854caae188f4060",
+              "quote_hash": "34f817bf82c57720e2869b308588af92dc88b74518bc0637e99018cef6942ea5"
+            },
+            {
+              "source_id": "FISRC-941f0a9ae6897e07",
+              "quote_hash": "6bf6b4a1b729f4cd2ded09484c226bd2d978fa09f68b21e18262609b2ea5f91f"
+            },
+            {
+              "source_id": "FISRC-e854caae188f4060",
+              "quote_hash": "34f817bf82c57720e2869b308588af92dc88b74518bc0637e99018cef6942ea5"
+            },
+            {
+              "source_id": "FISRC-941f0a9ae6897e07",
+              "quote_hash": "09671630b1cd2b854d34b9414ac2b965ec7ce684bae25bde7517452685fdc1c0"
+            }
+          ]
+        }
+      ],
+      "review_refs": [
+        "01-SiteV2/content/11-databases/data-center-v4/2026-12-08/qa-queue.json",
+        "01-SiteV2/content/12-applications/funding-insights/2026-12-08.json"
+      ],
+      "resolved_research_deferral": {
         "version": "FINANCING-RESEARCH-DEFERRAL-1",
         "event_id": "EV-aa08f8a1d0db32d0",
         "status": "pending_verification",
@@ -147046,30 +147093,10 @@
         ],
         "input_hash": "a611ec057166efdd0756872d488605fef583fb332b3dd0b76c8aa1c328ff71a4",
         "next_action": "recover_existing_originals_and_complete_independent_research",
-        "fact_approval": false
-      },
-      "checks": {
-        "company_identity": "pending",
-        "ai_relevance": "pending",
-        "date": "pending",
-        "amount": "pending",
-        "round": "pending",
-        "deduplication": "pending"
-      },
-      "alternate_source": false,
-      "fact_review_completed": true,
-      "unresolved_event_ids": [
-        "EV-aa08f8a1d0db32d0"
-      ],
-      "qa_hints": [],
-      "pending_reasons": [
-        "research_sources_insufficient"
-      ],
-      "results": [],
-      "review_refs": [
-        "01-SiteV2/content/11-databases/data-center-v4/2026-12-08/qa-queue.json",
-        "01-SiteV2/content/12-applications/funding-insights/2026-12-08.json"
-      ]
+        "fact_approval": false,
+        "resolved_at": "2026-12-08",
+        "resolution": "verified"
+      }
     }
   },
   "publication_holds": {
@@ -147104,9 +147131,9 @@
   "status": "completed",
   "counts": {
     "total": 1385,
-    "verified": 0,
+    "verified": 1,
     "excluded": 41,
     "reviewed": 0,
-    "pending": 1344
+    "pending": 1343
   }
 }

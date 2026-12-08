@@ -5,10 +5,10 @@
     "entityVersion": "ENTITY-V1.0",
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
-    "generatedAt": "2026-12-07T04:38:53.472Z",
+    "generatedAt": "2026-12-08T03:13:17.521Z",
     "latestDataDate": "2026-12-08",
     "currentDate": "2026-12-08",
-    "eventCount": 4688,
+    "eventCount": 4687,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,21 +61,21 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 18,
+    "current_round_count": 19,
     "historical_or_ambiguous_count": 6,
-    "portfolio_company_count": 16,
+    "portfolio_company_count": 17,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2024-09-05",
-    "latest_disclosed_at": "2026-11-16",
+    "latest_disclosed_at": "2026-12-03",
     "role_counts": {
       "co_lead": 1,
       "historical_or_ambiguous": 6,
       "lead": 6,
-      "participant": 11
+      "participant": 12
     },
     "round_codes": [
       "seed",
@@ -158,6 +158,11 @@
         "name": "Nous Research"
       },
       {
+        "entity_id": "EN-f8f20c501877fdbd",
+        "canonical_entity_id": "",
+        "name": "Pangram Labs"
+      },
+      {
         "entity_id": "EN-586937124e151c46",
         "canonical_entity_id": "EN-586937124e151c46",
         "name": "Suno"
@@ -169,6 +174,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-328cae0334268f1a",
+        "funding_insight_id": "FI-d6807fcaf1f1935f",
+        "event_ids": [
+          "EV-79bff54ad921df81"
+        ],
+        "company_entity_id": "EN-f8f20c501877fdbd",
+        "company_canonical_entity_id": "",
+        "company_name": "Pangram Labs",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount_original": "$50m",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 50000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "5000 万美元"
+        },
+        "announced_at": "2026-12-03",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-e854caae188f4060",
+            "source_url": "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
+            "source_title": "AI 检测初创公司 Pangram 在 A16z 领投的融资轮中筹集 5000 万美元",
+            "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+            "quote": "The round also saw participation from FirstMark, Menlo Ventures, Haystack, and ScOp Venture Capital.",
+            "quote_hash": "b75e0b98b11d4d47d52d2407545d597b97abf04a7e8f405dfc1fe2a6a64fb9cb"
+          }
+        ]
+      },
       {
         "activity_id": "IA-bcb34277cf1a0925",
         "funding_insight_id": "FI-bba3909d662ded6a",
@@ -1103,6 +1148,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-e854caae188f4060",
+        "source_url": "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
+        "source_title": "AI 检测初创公司 Pangram 在 A16z 领投的融资轮中筹集 5000 万美元",
+        "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+        "quote": "The round also saw participation from FirstMark, Menlo Ventures, Haystack, and ScOp Venture Capital.",
+        "quote_hash": "b75e0b98b11d4d47d52d2407545d597b97abf04a7e8f405dfc1fe2a6a64fb9cb"
+      },
+      {
         "source_id": "FISRC-ea7b0f44d05b19b1",
         "source_url": "https://www.geekwire.com/2026/former-uw-ai-researchers-yejin-choi-and-carlos-guestrin-raise-110m-for-ai-startup-noeri/",
         "source_title": "前华盛顿大学AI研究员Yejin Choi与Carlos Guestrin为AI初创公司Noeri融资1.1亿美元",
@@ -1354,16 +1407,16 @@
           "source_id": "menlo_about"
         },
         {
+          "description": "融资来源记录：Pangram Labs · A轮 · 2026-12-03 · 本轮参投 · $50m。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-e854caae188f4060"
+        },
+        {
           "description": "融资来源记录：Noeri · 轮次未披露 · 2026-11-16 · 本轮领投 · $110 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-ea7b0f44d05b19b1"
         },
         {
           "description": "融资来源记录：Legora · E轮 · 2026-10-21 · 本轮参投 · €489 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-c4c53e6f607010be"
-        },
-        {
-          "description": "融资来源记录：Modal · D轮 · 2026-10-14 · 本轮参投 · $750 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-b54b83abf2f3608c"
         }
       ],
       "contacts": [
@@ -1414,6 +1467,14 @@
           "quote_hash": "6b65a50b891d8c111e5bfd530d4bc9eb08bdefcd9718bf4b8706cad0502cd1ab"
         },
         {
+          "source_id": "FISRC-e854caae188f4060",
+          "source_url": "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
+          "source_title": "AI 检测初创公司 Pangram 在 A16z 领投的融资轮中筹集 5000 万美元",
+          "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
+          "quote": "The round also saw participation from FirstMark, Menlo Ventures, Haystack, and ScOp Venture Capital.",
+          "quote_hash": "b75e0b98b11d4d47d52d2407545d597b97abf04a7e8f405dfc1fe2a6a64fb9cb"
+        },
+        {
           "source_id": "FISRC-ea7b0f44d05b19b1",
           "source_url": "https://www.geekwire.com/2026/former-uw-ai-researchers-yejin-choi-and-carlos-guestrin-raise-110m-for-ai-startup-noeri/",
           "source_title": "前华盛顿大学AI研究员Yejin Choi与Carlos Guestrin为AI初创公司Noeri融资1.1亿美元",
@@ -1428,14 +1489,6 @@
           "source_content_hash": "f3c7efce8da1beb6",
           "quote": "Every major existing investor, including Accel, Benchmark, Bessemer Venture Partners, General Catalyst, ICONIQ, Insight Venture Partners, Menlo Ventures, Redpoint Ventures, Salesforce Ventures, and Sands Capital, is also participating",
           "quote_hash": "2f6d772d35f2702816ad0190c53952960cc76aa1765f93cd55d48d250b6d8080"
-        },
-        {
-          "source_id": "FISRC-b54b83abf2f3608c",
-          "source_url": "https://modal.com/blog/1-billion-annualized-run-rate-series-d",
-          "source_title": "Modal crosses $1B in Annualized Run Rate and raises $750M Series D",
-          "source_content_hash": "ef996bef620416ce",
-          "quote": "including Menlo Ventures, General Catalyst, Redpoint, Lux Capital, Amplify Partners, and Bain Capital Ventures.",
-          "quote_hash": "70643ce7995b337732d2320fe1a0146d9b001afb6cf48b6fd70308dddf300333"
         }
       ],
       "last_verified_at": "2026-09-25",
