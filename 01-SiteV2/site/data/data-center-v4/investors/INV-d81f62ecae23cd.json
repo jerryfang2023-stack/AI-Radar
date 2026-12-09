@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4714,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,19 +61,19 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 8,
+    "current_round_count": 9,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 7,
+    "portfolio_company_count": 8,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2025-03-25",
-    "latest_disclosed_at": "2026-11-11",
+    "latest_disclosed_at": "2026-12-07",
     "role_counts": {
       "lead": 3,
-      "participant": 5
+      "participant": 6
     },
     "round_codes": [
       "seed",
@@ -87,6 +87,11 @@
         "entity_id": "EN-572e31f55b6ac1b1",
         "canonical_entity_id": "",
         "name": "Arena"
+      },
+      {
+        "entity_id": "EN-77409a021e8daf4b",
+        "canonical_entity_id": "",
+        "name": "DatologyAI"
       },
       {
         "entity_id": "EN-0decbc3b45f73b2b",
@@ -120,6 +125,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-7540efb296ceb6ea",
+        "funding_insight_id": "FI-471134cb23e8ff05",
+        "event_ids": [
+          "EV-19677779f27c13c3"
+        ],
+        "company_entity_id": "EN-77409a021e8daf4b",
+        "company_canonical_entity_id": "",
+        "company_name": "DatologyAI",
+        "round": "B轮",
+        "round_code": "series_b",
+        "round_original": "Series B",
+        "amount_original": "$100 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 100000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1 亿美元"
+        },
+        "announced_at": "2026-12-07",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-88bc6571e1c92680",
+            "source_url": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
+            "source_title": "AI 数据初创公司 Datology 以 10 亿美元估值融资 1 亿美元",
+            "source_content_hash": "65bbfcf1b686e2f6a07e29c1fabf2262e3be072f71bf3ae1ccf7629422e950f3",
+            "quote": "Amplify Partners, Felicis and Radical Ventures returned",
+            "quote_hash": "3909d58db755baeb0a6e01ae7b498c656a8f0fe54faad06831732074cd00fef7"
+          }
+        ]
+      },
       {
         "activity_id": "IA-ccb18f5e1338dc40",
         "funding_insight_id": "FI-70d164861fee0af8",
@@ -451,6 +496,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-88bc6571e1c92680",
+        "source_url": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
+        "source_title": "AI 数据初创公司 Datology 以 10 亿美元估值融资 1 亿美元",
+        "source_content_hash": "65bbfcf1b686e2f6a07e29c1fabf2262e3be072f71bf3ae1ccf7629422e950f3",
+        "quote": "Amplify Partners, Felicis and Radical Ventures returned",
+        "quote_hash": "3909d58db755baeb0a6e01ae7b498c656a8f0fe54faad06831732074cd00fef7"
+      },
+      {
         "source_id": "FISRC-59233bfbeb9628bf",
         "source_url": "https://dealroom.co/news/171711-fractile-raises-720m-series-c-at-6-5b-to-challenge-nvidia-on-ai-chips/",
         "source_title": "Fractile raises $720M at a $7B valuation as Britain backs its bid to take on Nvidia in AI inference chips",
@@ -573,16 +626,16 @@
           "source_id": "felicis_portfolio"
         },
         {
+          "description": "融资来源记录：DatologyAI · B轮 · 2026-12-07 · 本轮参投 · $100 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-88bc6571e1c92680"
+        },
+        {
           "description": "融资来源记录：Fractile · C轮 · 2026-11-11 · 本轮参投 · $720 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-59233bfbeb9628bf"
         },
         {
           "description": "融资来源记录：Arena · B轮 · 2026-10-08 · 本轮参投 · $200 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-99134731fc9bfd4f"
-        },
-        {
-          "description": "融资来源记录：Runlayer · A轮 · 2026-06-24 · 本轮领投，种子轮领投 · 3000万美元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-06082ac5aeed96c9"
         }
       ],
       "contacts": [
@@ -614,6 +667,14 @@
           "quote_hash": "b9a5ee78916eb3f518f18a5938b6de0d0cfb0b5d3a89f6eee512e9971c660433"
         },
         {
+          "source_id": "FISRC-88bc6571e1c92680",
+          "source_url": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
+          "source_title": "AI 数据初创公司 Datology 以 10 亿美元估值融资 1 亿美元",
+          "source_content_hash": "65bbfcf1b686e2f6a07e29c1fabf2262e3be072f71bf3ae1ccf7629422e950f3",
+          "quote": "Amplify Partners, Felicis and Radical Ventures returned",
+          "quote_hash": "3909d58db755baeb0a6e01ae7b498c656a8f0fe54faad06831732074cd00fef7"
+        },
+        {
           "source_id": "FISRC-59233bfbeb9628bf",
           "source_url": "https://dealroom.co/news/171711-fractile-raises-720m-series-c-at-6-5b-to-challenge-nvidia-on-ai-chips/",
           "source_title": "Fractile raises $720M at a $7B valuation as Britain backs its bid to take on Nvidia in AI inference chips",
@@ -628,14 +689,6 @@
           "source_content_hash": "10f47ea163bf49128a9693df697e285e22ba44f1456e2a61601ee8bc4db18632",
           "quote": "The round was led by Lightspeed Venture Partners and Khosla Ventures, with Salesforce Ventures, 01 Advisors, Dell Technologies Capital, Endeavor Catalyst, a16z, Felicis, and others joining in.",
           "quote_hash": "a74b3d1411234aa07fe88ea7b200ae64481666dac9426591d6fb0a9f541a829c"
-        },
-        {
-          "source_id": "FISRC-06082ac5aeed96c9",
-          "source_url": "https://www.prnewswire.com/news-releases/runlayer-raises-30m-series-a-to-help-enterprises-go-all-in-on-ai-302809271.html",
-          "source_title": "Runlayer 获 3000 万美元 A 轮融资，助力企业全面拥抱 AI",
-          "source_content_hash": "6fd7da0cbf7f6306",
-          "quote": "a $30 million Series A led by Felicis",
-          "quote_hash": "58e264e73bd127873513433688e7704fb3ff322bddc5ddfc22c474947b5a0fda"
         }
       ],
       "last_verified_at": "2026-09-25",

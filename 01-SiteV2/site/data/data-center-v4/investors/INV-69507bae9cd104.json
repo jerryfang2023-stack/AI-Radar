@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4714,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,18 +63,18 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 9,
+    "current_round_count": 10,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 8,
+    "portfolio_company_count": 9,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2022-04-12",
-    "latest_disclosed_at": "2026-11-16",
+    "latest_disclosed_at": "2026-12-07",
     "role_counts": {
-      "co_lead": 1,
+      "co_lead": 2,
       "historical_or_ambiguous": 1,
       "lead": 3,
       "participant": 5
@@ -97,6 +97,11 @@
         "entity_id": "EN-63482586c768cea7",
         "canonical_entity_id": "",
         "name": "Corma"
+      },
+      {
+        "entity_id": "EN-77409a021e8daf4b",
+        "canonical_entity_id": "",
+        "name": "DatologyAI"
       },
       {
         "entity_id": "EN-06c8aaa93d80a768",
@@ -130,6 +135,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-795107d64f1798d4",
+        "funding_insight_id": "FI-471134cb23e8ff05",
+        "event_ids": [
+          "EV-19677779f27c13c3"
+        ],
+        "company_entity_id": "EN-77409a021e8daf4b",
+        "company_canonical_entity_id": "",
+        "company_name": "DatologyAI",
+        "round": "B轮",
+        "round_code": "series_b",
+        "round_original": "Series B",
+        "amount_original": "$100 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 100000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1 亿美元"
+        },
+        "announced_at": "2026-12-07",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮联合领投",
+        "role_code": "co_lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-88bc6571e1c92680",
+            "source_url": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
+            "source_title": "AI 数据初创公司 Datology 以 10 亿美元估值融资 1 亿美元",
+            "source_content_hash": "65bbfcf1b686e2f6a07e29c1fabf2262e3be072f71bf3ae1ccf7629422e950f3",
+            "quote": "Bain Capital Ventures and New Enterprise Associates co-led the Series B round.",
+            "quote_hash": "8222e8d192382230b698b7f9e517916ae3ce9fab6f53fe182740385fbf506bfc"
+          }
+        ]
+      },
       {
         "activity_id": "IA-659befb5faa5a9bb",
         "funding_insight_id": "FI-0437f90099ed8828",
@@ -541,6 +586,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-88bc6571e1c92680",
+        "source_url": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
+        "source_title": "AI 数据初创公司 Datology 以 10 亿美元估值融资 1 亿美元",
+        "source_content_hash": "65bbfcf1b686e2f6a07e29c1fabf2262e3be072f71bf3ae1ccf7629422e950f3",
+        "quote": "Bain Capital Ventures and New Enterprise Associates co-led the Series B round.",
+        "quote_hash": "8222e8d192382230b698b7f9e517916ae3ce9fab6f53fe182740385fbf506bfc"
+      },
+      {
         "source_id": "FISRC-24baf68da2c147d6",
         "source_url": "https://techcrunch.com/2026/11/16/cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months/",
         "source_title": "网络安全 AI 初创公司 Corma 约 3 个月内估值达 $1B",
@@ -690,16 +743,16 @@
           "source_id": "nea_about"
         },
         {
+          "description": "融资来源记录：DatologyAI · B轮 · 2026-12-07 · 本轮联合领投 · $100 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-88bc6571e1c92680"
+        },
+        {
           "description": "融资来源记录：Corma · A轮 · 2026-11-16 · 本轮领投 · $125 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-24baf68da2c147d6"
         },
         {
           "description": "融资来源记录：Noeri · 轮次未披露 · 2026-11-16 · 本轮参投 · $110 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-ea7b0f44d05b19b1"
-        },
-        {
-          "description": "融资来源记录：Clockwork.io · 轮次未披露 · 2026-10-05 · 本轮参投 · $31M。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-bffca0091f22129f"
         }
       ],
       "contacts": [
@@ -774,6 +827,14 @@
           "quote_hash": "b657f17ea54811c9e0d34913681f9e271da506b4610184ed87b3242622786271"
         },
         {
+          "source_id": "FISRC-88bc6571e1c92680",
+          "source_url": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
+          "source_title": "AI 数据初创公司 Datology 以 10 亿美元估值融资 1 亿美元",
+          "source_content_hash": "65bbfcf1b686e2f6a07e29c1fabf2262e3be072f71bf3ae1ccf7629422e950f3",
+          "quote": "Bain Capital Ventures and New Enterprise Associates co-led the Series B round.",
+          "quote_hash": "8222e8d192382230b698b7f9e517916ae3ce9fab6f53fe182740385fbf506bfc"
+        },
+        {
           "source_id": "FISRC-24baf68da2c147d6",
           "source_url": "https://techcrunch.com/2026/11/16/cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months/",
           "source_title": "网络安全 AI 初创公司 Corma 约 3 个月内估值达 $1B",
@@ -788,14 +849,6 @@
           "source_content_hash": "29e10db17f2da1980446cbe8ece4fa842305c02feaabceaf6788d1805843b34d",
           "quote": "Menlo Ventures led the round, with participation from Seattle-based Madrona, Kindred Ventures, Wing Venture Capital and NEA.",
           "quote_hash": "9555545b6fa225a52eabadfa7ffb693fdb90f5586c15fa9fbe87893e329591be"
-        },
-        {
-          "source_id": "FISRC-bffca0091f22129f",
-          "source_url": "https://www.prnewswire.com/news-releases/clockworkio-raises-31m-as-linkedin-together-ai-and-whitefiber-adopt-its-resilience-software-to-stop-wasting-gpu-hours-302897588.html",
-          "source_title": "Clockwork.io 融资 3100 万美元，LinkedIn、Together AI 和 WhiteFiber 采用其韧性软件以停止浪费 GPU 小时",
-          "source_content_hash": "e22fa368aac97459de6e31993e95c70d6b18d275b6c9a1c777d51a5f414caf25",
-          "quote": "The round was co-led by Premji Invest, Wing Venture Capital, and Seligman Ventures, with participation from existing investors NEA and e& Capital.",
-          "quote_hash": "4ddcf70543125357cdea74b2a8fd21735326f6efe40df67d153b70c69e08afe1"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -804,7 +857,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[9].role": {
+        "activities[10].role": {
           "text": "Series C 参投",
           "source_hash": "40d04e04356cbd3cf6d4e583f8da1f4327d1e6750db0b1f0d3397000376f8f4d",
           "provider": "deepseek",

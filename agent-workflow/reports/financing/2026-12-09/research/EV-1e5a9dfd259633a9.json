@@ -1,0 +1,185 @@
+{
+  "event_id": "EV-1e5a9dfd259633a9",
+  "company_name": "Legion Health",
+  "status": "blocked",
+  "problems": [
+    "research_sources_insufficient"
+  ],
+  "source_resolution": {
+    "event_title": "Legion Health 完成 1700 万美元 A 轮融资，宣布在犹他州试点 AI 辅助精神科处方续开",
+    "event_source_refs": [
+      "SA-1d04643885210108"
+    ],
+    "event_claim_refs": [
+      "CL-b97ef45031ff1f64",
+      "CL-220972e0bfb76f9a",
+      "CL-c350948fa17c8cdd"
+    ],
+    "event_entities": [
+      {
+        "entity_id": "EN-1a2290470e0aa754",
+        "canonical_name": "SAN FRANCISCO"
+      },
+      {
+        "entity_id": "EN-fc86da9e904ce3c6",
+        "canonical_name": "Legion Health"
+      }
+    ],
+    "event_metrics": [
+      "$17 million",
+      "$23 million"
+    ],
+    "accepted_funding_claims": [
+      {
+        "claim_id": "CL-b97ef45031ff1f64",
+        "raw_id": "RAW-49900af359673ff0",
+        "subject": "Legion Health",
+        "object": "$17 Million Series A, Announces Utah Pilot for AI-Assisted Psychiatric Prescription Renewals",
+        "source_quote_length": 257
+      },
+      {
+        "claim_id": "CL-220972e0bfb76f9a",
+        "raw_id": "RAW-49900af359673ff0",
+        "subject": "Legion Health",
+        "object": "$17 Million Series A, Announces Utah Pilot for AI-Assisted Psychiatric Prescription Renewals",
+        "source_quote_length": 48
+      },
+      {
+        "claim_id": "CL-c350948fa17c8cdd",
+        "raw_id": "RAW-49900af359673ff0",
+        "subject": "Legion Health",
+        "object": "$17 Million Series A, Announces Utah Pilot for AI-Assisted Psychiatric Prescription Renewals",
+        "source_quote_length": 316
+      }
+    ],
+    "intake_documents": [],
+    "source_quote_count": 2,
+    "resolved_company": "Legion Health"
+  },
+  "queries": [
+    "\"Legion Health\" 2026 funding round investors",
+    "\"Legion Health\" $17 million funding announcement",
+    "\"Legion Health\" official product customers",
+    "\"Legion Health\" \"why we invested\"",
+    "\"Legion Health\" 2026 raises led by",
+    "\"Legion Health\" founders headquarters product"
+  ],
+  "attempts": [
+    {
+      "provider": "anysearch",
+      "query": "\"Legion Health\" 2026 funding round investors",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Legion Health\" 2026 funding round investors",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"Legion Health\" 2026 funding round investors",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Legion Health\" 2026 funding round investors",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "original",
+      "url": "https://legion.co/login-mobile/",
+      "status": "excluded",
+      "reason": "company_not_in_original"
+    },
+    {
+      "provider": "original",
+      "url": "https://legion.co/",
+      "status": "excluded",
+      "reason": "company_not_in_original"
+    },
+    {
+      "provider": "original",
+      "url": "https://www.legion.org/",
+      "status": "excluded",
+      "reason": "company_not_in_original"
+    },
+    {
+      "provider": "original",
+      "url": "https://www.legion.org/member-services",
+      "status": "excluded",
+      "reason": "company_not_in_original"
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Legion Health\" $17 million funding announcement",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Legion Health\" $17 million funding announcement",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Legion Health\" official product customers",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Legion Health\" official product customers",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Legion Health\" \"why we invested\"",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Legion Health\" \"why we invested\"",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Legion Health\" 2026 raises led by",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Legion Health\" 2026 raises led by",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Legion Health\" founders headquarters product",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Legion Health\" founders headquarters product",
+      "status": "completed",
+      "count": 8
+    }
+  ]
+}

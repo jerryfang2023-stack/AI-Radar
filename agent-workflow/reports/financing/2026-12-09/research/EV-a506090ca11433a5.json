@@ -1,0 +1,141 @@
+{
+  "event_id": "EV-a506090ca11433a5",
+  "company_name": "White Circle",
+  "status": "blocked",
+  "problems": [
+    "research_sources_insufficient"
+  ],
+  "source_resolution": {
+    "event_title": "White Circle 融资 6000 万美元，扩展 AI 智能体安全平台",
+    "event_source_refs": [
+      "SA-8d2af4eb8a718b2a"
+    ],
+    "event_claim_refs": [
+      "CL-24375188518f5fc1"
+    ],
+    "event_entities": [
+      {
+        "entity_id": "EN-de0e7a1319a9b5e3",
+        "canonical_name": "White Circle"
+      }
+    ],
+    "event_metrics": [
+      "$60 million",
+      "$500 million"
+    ],
+    "accepted_funding_claims": [
+      {
+        "claim_id": "CL-24375188518f5fc1",
+        "raw_id": "RAW-35b9558d023285d6",
+        "subject": "White Circle",
+        "object": "$60 Million to Expand AI Agent Safety Platform",
+        "source_quote_length": 206
+      }
+    ],
+    "intake_documents": [],
+    "source_quote_count": 2,
+    "resolved_company": "White Circle"
+  },
+  "queries": [
+    "\"White Circle\" 2026 funding round investors",
+    "\"White Circle\" $60 million funding announcement",
+    "\"White Circle\" official product customers",
+    "\"White Circle\" \"why we invested\"",
+    "\"White Circle\" 2026 raises led by",
+    "\"White Circle\" founders headquarters product"
+  ],
+  "attempts": [
+    {
+      "provider": "anysearch",
+      "query": "\"White Circle\" 2026 funding round investors",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "tavily",
+      "query": "\"White Circle\" 2026 funding round investors",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"White Circle\" 2026 funding round investors",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"White Circle\" 2026 funding round investors",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"White Circle\" $60 million funding announcement",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"White Circle\" $60 million funding announcement",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"White Circle\" official product customers",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"White Circle\" official product customers",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"White Circle\" \"why we invested\"",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"White Circle\" \"why we invested\"",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"White Circle\" 2026 raises led by",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"White Circle\" 2026 raises led by",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"White Circle\" founders headquarters product",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"White Circle\" founders headquarters product",
+      "status": "completed",
+      "count": 8
+    }
+  ]
+}

@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4714,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,18 +61,18 @@
     "investor_kind_label": "个人投资者",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 3,
+    "current_round_count": 4,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 3,
+    "portfolio_company_count": 4,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-02-27",
-    "latest_disclosed_at": "2026-06-30",
+    "latest_disclosed_at": "2026-12-08",
     "role_counts": {
-      "other_current_round": 2,
+      "other_current_round": 3,
       "participant": 1
     },
     "round_codes": [
@@ -83,6 +83,11 @@
         "entity_id": "EN-befc92b3a019d04c",
         "canonical_entity_id": "",
         "name": "AgentMail"
+      },
+      {
+        "entity_id": "EN-da5e11efa36720a4",
+        "canonical_entity_id": "",
+        "name": "Concept"
       },
       {
         "entity_id": "EN-ee00b93bf0631b3e",
@@ -96,6 +101,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-b6c1ad413b7e7c66",
+        "funding_insight_id": "FI-76eef00c1401a52f",
+        "event_ids": [
+          "EV-a3c09cf53cad32da"
+        ],
+        "company_entity_id": "EN-da5e11efa36720a4",
+        "company_canonical_entity_id": "",
+        "company_name": "Concept",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$18 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 18000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1800 万美元"
+        },
+        "announced_at": "2026-12-08",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮天使投资",
+        "role_code": "other_current_round",
+        "evidence": [
+          {
+            "source_id": "FISRC-0f00f103776920d1",
+            "source_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+            "source_title": "Concept 融资 1800 万美元，教 AI 智能体如何成为好同事",
+            "source_content_hash": "79f252358d486594200076baf4b86cd4469d4aaf140243a8569d07801f17a4b5",
+            "quote": "as well as angel funding from Ramp co-founders Eric Glyman and Karim Atiyeh",
+            "quote_hash": "8a6bcadfd55ff50f30501e4a59eeee4f9ea502eff76443f56bc0508499fd7431"
+          }
+        ]
+      },
       {
         "activity_id": "IA-96b2b3ed8977d541",
         "funding_insight_id": "FI-12131c1300a2d205",
@@ -219,6 +264,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-0f00f103776920d1",
+        "source_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+        "source_title": "Concept 融资 1800 万美元，教 AI 智能体如何成为好同事",
+        "source_content_hash": "79f252358d486594200076baf4b86cd4469d4aaf140243a8569d07801f17a4b5",
+        "quote": "as well as angel funding from Ramp co-founders Eric Glyman and Karim Atiyeh",
+        "quote_hash": "8a6bcadfd55ff50f30501e4a59eeee4f9ea502eff76443f56bc0508499fd7431"
+      },
+      {
         "source_id": "FISRC-907e4297862ddd8c",
         "source_url": "https://www.thesaasnews.com/news/monogram-raises-40m-seed/",
         "source_title": "Monogram 获 4000 万美元种子轮融资",
@@ -281,16 +334,16 @@
           "source_id": "atiyeh_ramp"
         },
         {
+          "description": "融资来源记录：Concept · 种子轮 · 2026-12-08 · 本轮天使投资 · $18 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-0f00f103776920d1"
+        },
+        {
           "description": "融资来源记录：Monogram AI, Inc. · 种子轮 · 2026-06-30 · 本轮天使投资人 · $40M。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-907e4297862ddd8c"
         },
         {
           "description": "融资来源记录：AgentMail · 种子轮 · 2026-03-10 · 本轮天使投资人 · $6M。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-f961f60a13274764"
-        },
-        {
-          "description": "融资来源记录：Pensive · 种子轮 · 2026-02-27 · 本轮参投 · $6.8M。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-4c101bd2bd412982"
         }
       ],
       "sources": [
@@ -311,6 +364,14 @@
           "quote_hash": "0ab1360e5eef1ada7ed4f5a2224216e7e57e1558cfe16a1ea7645472c24961fe"
         },
         {
+          "source_id": "FISRC-0f00f103776920d1",
+          "source_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+          "source_title": "Concept 融资 1800 万美元，教 AI 智能体如何成为好同事",
+          "source_content_hash": "79f252358d486594200076baf4b86cd4469d4aaf140243a8569d07801f17a4b5",
+          "quote": "as well as angel funding from Ramp co-founders Eric Glyman and Karim Atiyeh",
+          "quote_hash": "8a6bcadfd55ff50f30501e4a59eeee4f9ea502eff76443f56bc0508499fd7431"
+        },
+        {
           "source_id": "FISRC-907e4297862ddd8c",
           "source_url": "https://www.thesaasnews.com/news/monogram-raises-40m-seed/",
           "source_title": "Monogram 获 4000 万美元种子轮融资",
@@ -325,14 +386,6 @@
           "source_content_hash": "789e41b1b6992f50",
           "quote": "Karim Atiyeh (CTO of Ramp)",
           "quote_hash": "32fb3cf8724533475a1a22c64657c9fe3352503da53e1f02d0689e7c89cfb6b8"
-        },
-        {
-          "source_id": "FISRC-4c101bd2bd412982",
-          "source_url": "https://en.wowtale.net/2026/02/27/233611/",
-          "source_title": "Pensive 完成 680 万美元种子轮融资，以扩展 AI 辅助评分与个性化学习",
-          "source_content_hash": "62914606188121c3bf7ac553a380a252a151f715f085247c9ee332c76555e8ab",
-          "quote": "The round was led by Mayfield, with participation from Reach Capital, Anti Fund, a Sequoia Capital scout fund, an a16z scout fund, Bass Ventures, Vela Partners, Vlad Tenev (co-founder and CEO of Robinhood), Karim Atiyeh (co-founder and CTO of Ramp), the founders of Gradescope, and others.",
-          "quote_hash": "68cae16c208ad078245932de8e4db9ec442b5e1bfff85b3c544606bbfccdb8ed"
         }
       ],
       "last_verified_at": "2026-09-25",

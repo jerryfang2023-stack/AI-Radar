@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-09",
+  "status": "native_gates_passed_awaiting_formal_review",
+  "stages": [
+    {
+      "id": "facts",
+      "started_at": "2026-12-09T02:48:52.284Z",
+      "commands": [
+        {
+          "script": "agent-workflow/tools/build-data-center-v4.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/assert-data-center-model-assist.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/build-data-center-v4.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/backfill-source-title-translations.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/build-data-center-v4.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/assert-data-center-v4.mjs",
+          "exit": 0,
+          "error": null
+        }
+      ],
+      "completed_at": "2026-12-09T02:49:03.523Z"
+    },
+    {
+      "id": "research",
+      "started_at": "2026-12-09T02:50:29.794Z",
+      "commands": [
+        {
+          "script": "agent-workflow/tools/generate-funding-insights-deepseek.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/assert-funding-insights-v1.mjs",
+          "exit": 0,
+          "error": null
+        }
+      ],
+      "completed_at": "2026-12-09T02:50:39.845Z"
+    },
+    {
+      "id": "projections",
+      "started_at": "2026-12-09T02:50:39.847Z",
+      "commands": [
+        {
+          "script": "01-SiteV2/site/scripts/build-funding-insights-frontstage.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/build-investment-institutions-v1.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/sync-light-data-lake.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "01-SiteV2/site/scripts/build-data-center-v4-frontstage.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/build-public-entity-profile-coverage-v1.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/apply-public-entity-profiles-v1.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/translate-public-structured-fields-deepseek.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "01-SiteV2/site/scripts/build-funding-insights-frontstage.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/sync-light-data-lake.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "01-SiteV2/site/scripts/build-data-center-v4-frontstage.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/apply-public-entity-profiles-v1.mjs",
+          "exit": 0,
+          "error": null
+        }
+      ],
+      "completed_at": "2026-12-09T02:54:43.063Z"
+    },
+    {
+      "id": "financing_tags",
+      "started_at": "2026-12-09T02:54:43.066Z",
+      "commands": [
+        {
+          "script": "agent-workflow/financing/classify.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "01-SiteV2/site/scripts/build-funding-insights-frontstage.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/build-investment-institutions-v1.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "01-SiteV2/site/scripts/build-data-center-v4-frontstage.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/build-public-entity-profile-coverage-v1.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/apply-public-entity-profiles-v1.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/financing/catalog.mjs",
+          "exit": 0,
+          "error": null
+        }
+      ],
+      "completed_at": "2026-12-09T02:57:00.420Z"
+    },
+    {
+      "id": "release_gate",
+      "started_at": "2026-12-09T02:57:00.421Z",
+      "commands": [
+        {
+          "script": "agent-workflow/financing/read-model.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/assert-data-lake-v4.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/assert-funding-insights-v1.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/assert-investment-institutions-v1.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/assert-public-entity-profiles-v1.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/assert-public-evidence-boundary.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/assert-taxonomy-consistency-v4-1.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/frontstage-regression-gate.mjs",
+          "exit": 0,
+          "error": null
+        }
+      ],
+      "completed_at": "2026-12-09T02:57:56.591Z"
+    }
+  ],
+  "source_base": "5b9ff0e14c71a65801a4495275f061152c4ac7e0",
+  "code_merge": "426abdcfba1640121ba8831b8a7f531c52265b99",
+  "original_candidates_preserved": 116,
+  "total_candidates": 116,
+  "no_recollection": true,
+  "historical_events_preserved": 843,
+  "historical_company_and_financing_fields_unchanged": 843,
+  "new_financing": 10,
+  "invalid_new_event_excluded": "EV-dc4086da01c6d89e"
+}

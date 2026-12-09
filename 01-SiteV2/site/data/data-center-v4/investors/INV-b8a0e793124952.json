@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4714,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -56,8 +56,8 @@
     "id": "INV-b8a0e793124952",
     "name": "Andreessen Horowitz",
     "aliases": [
-      "Andreessen Horowitz (A16z)",
       "Andreessen Horowitz (a16z)",
+      "Andreessen Horowitz (A16z)",
       "a16z"
     ],
     "canonical_entity_id": null,
@@ -65,9 +65,9 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 50,
+    "current_round_count": 52,
     "historical_or_ambiguous_count": 11,
-    "portfolio_company_count": 44,
+    "portfolio_company_count": 46,
     "market_regions": [
       "CN",
       "GLOBAL"
@@ -75,11 +75,11 @@
     "china_market_activity_count": 1,
     "china_market_company_count": 1,
     "first_disclosed_at": "2023-04-27",
-    "latest_disclosed_at": "2026-12-03",
+    "latest_disclosed_at": "2026-12-08",
     "role_counts": {
       "co_lead": 6,
       "historical_or_ambiguous": 11,
-      "lead": 22,
+      "lead": 24,
       "participant": 22
     },
     "round_codes": [
@@ -127,6 +127,11 @@
         "name": "Cognition AI"
       },
       {
+        "entity_id": "EN-da5e11efa36720a4",
+        "canonical_entity_id": "",
+        "name": "Concept"
+      },
+      {
         "entity_id": "EN-4728b0c37dc84206",
         "canonical_entity_id": "",
         "name": "Convey"
@@ -155,6 +160,11 @@
         "entity_id": "EN-4968d0cf3b24d26d",
         "canonical_entity_id": "",
         "name": "Exa"
+      },
+      {
+        "entity_id": "EN-b92231fc15698337",
+        "canonical_entity_id": "",
+        "name": "Formal"
       },
       {
         "entity_id": "EN-0830e0bf8e8fa471",
@@ -318,6 +328,86 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-87c6e3396b28f151",
+        "funding_insight_id": "FI-76eef00c1401a52f",
+        "event_ids": [
+          "EV-a3c09cf53cad32da"
+        ],
+        "company_entity_id": "EN-da5e11efa36720a4",
+        "company_canonical_entity_id": "",
+        "company_name": "Concept",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$18 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 18000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1800 万美元"
+        },
+        "announced_at": "2026-12-08",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-0f00f103776920d1",
+            "source_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+            "source_title": "Concept 融资 1800 万美元，教 AI 智能体如何成为好同事",
+            "source_content_hash": "79f252358d486594200076baf4b86cd4469d4aaf140243a8569d07801f17a4b5",
+            "quote": "The round was led by Andreessen Horowitz, with support from Abstract, Definition, and Conviction, as well as angel funding from Ramp co-founders Eric Glyman and Karim Atiyeh.",
+            "quote_hash": "89d69b572927d2bb70808686ce0f79cb8ed7288756cfec283fb9c70ff5477c47"
+          }
+        ]
+      },
+      {
+        "activity_id": "IA-898f343f368979ff",
+        "funding_insight_id": "FI-1de8ea2824e5a96b",
+        "event_ids": [
+          "EV-348c7f80ca41f62e"
+        ],
+        "company_entity_id": "EN-b92231fc15698337",
+        "company_canonical_entity_id": "",
+        "company_name": "Formal",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount_original": "$35 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 35000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "3500 万美元"
+        },
+        "announced_at": "2026-12-08",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-996b8597496bdd44",
+            "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+            "source_title": "Formal 完成由 a16z 领投的 3500 万美元 A 轮融资，以保障 AI 智能体对企业数据的访问安全",
+            "source_content_hash": "93cb1effcfd6538284a08e67eda0e31282ee148937466d58903d9239125d846d",
+            "quote": "a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital",
+            "quote_hash": "280193a7900b645c7db364304bbf67c438009999c6a36e5016727b29d3fd729c"
+          }
+        ]
+      },
       {
         "activity_id": "IA-2ae293c772051277",
         "funding_insight_id": "FI-d6807fcaf1f1935f",
@@ -2754,6 +2844,22 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-0f00f103776920d1",
+        "source_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+        "source_title": "Concept 融资 1800 万美元，教 AI 智能体如何成为好同事",
+        "source_content_hash": "79f252358d486594200076baf4b86cd4469d4aaf140243a8569d07801f17a4b5",
+        "quote": "The round was led by Andreessen Horowitz, with support from Abstract, Definition, and Conviction, as well as angel funding from Ramp co-founders Eric Glyman and Karim Atiyeh.",
+        "quote_hash": "89d69b572927d2bb70808686ce0f79cb8ed7288756cfec283fb9c70ff5477c47"
+      },
+      {
+        "source_id": "FISRC-996b8597496bdd44",
+        "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+        "source_title": "Formal 完成由 a16z 领投的 3500 万美元 A 轮融资，以保障 AI 智能体对企业数据的访问安全",
+        "source_content_hash": "93cb1effcfd6538284a08e67eda0e31282ee148937466d58903d9239125d846d",
+        "quote": "a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital",
+        "quote_hash": "280193a7900b645c7db364304bbf67c438009999c6a36e5016727b29d3fd729c"
+      },
+      {
         "source_id": "FISRC-e854caae188f4060",
         "source_url": "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
         "source_title": "AI 检测初创公司 Pangram 在 A16z 领投的融资轮中筹集 5000 万美元",
@@ -3363,12 +3469,16 @@
           "source_id": "a16z_about"
         },
         {
-          "description": "融资来源记录：Pangram Labs · A轮 · 2026-12-03 · 本轮领投 · $50m。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-e854caae188f4060"
+          "description": "融资来源记录：Concept · 种子轮 · 2026-12-08 · 本轮领投 · $18 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-0f00f103776920d1"
         },
         {
-          "description": "融资来源记录：Petual · A轮 · 2026-12-01 · 本轮参投 · $25M。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-50596abe2bb7c8f1"
+          "description": "融资来源记录：Formal · A轮 · 2026-12-08 · 本轮领投 · $35 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-996b8597496bdd44"
+        },
+        {
+          "description": "融资来源记录：Pangram Labs · A轮 · 2026-12-03 · 本轮领投 · $50m。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-e854caae188f4060"
         }
       ],
       "contacts": [
@@ -3476,28 +3586,28 @@
           "quote_hash": "e99e0a75d100056586e1a241fc521ff6d9da626d9a7fcf9ab6dd36440c63b9bb"
         },
         {
+          "source_id": "FISRC-0f00f103776920d1",
+          "source_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+          "source_title": "Concept 融资 1800 万美元，教 AI 智能体如何成为好同事",
+          "source_content_hash": "79f252358d486594200076baf4b86cd4469d4aaf140243a8569d07801f17a4b5",
+          "quote": "The round was led by Andreessen Horowitz, with support from Abstract, Definition, and Conviction, as well as angel funding from Ramp co-founders Eric Glyman and Karim Atiyeh.",
+          "quote_hash": "89d69b572927d2bb70808686ce0f79cb8ed7288756cfec283fb9c70ff5477c47"
+        },
+        {
+          "source_id": "FISRC-996b8597496bdd44",
+          "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+          "source_title": "Formal 完成由 a16z 领投的 3500 万美元 A 轮融资，以保障 AI 智能体对企业数据的访问安全",
+          "source_content_hash": "93cb1effcfd6538284a08e67eda0e31282ee148937466d58903d9239125d846d",
+          "quote": "a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital",
+          "quote_hash": "280193a7900b645c7db364304bbf67c438009999c6a36e5016727b29d3fd729c"
+        },
+        {
           "source_id": "FISRC-e854caae188f4060",
           "source_url": "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
           "source_title": "AI 检测初创公司 Pangram 在 A16z 领投的融资轮中筹集 5000 万美元",
           "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
           "quote": "AI detection start-up Pangram Labs has raised $50m in a Series A round led by prominent tech VC firm Andreessen Horowitz (A16z).",
           "quote_hash": "34f817bf82c57720e2869b308588af92dc88b74518bc0637e99018cef6942ea5"
-        },
-        {
-          "source_id": "FISRC-941f0a9ae6897e07",
-          "source_url": "https://www.a16z.news/p/investing-in-pangram",
-          "source_title": "Investing in Pangram",
-          "source_content_hash": "4af1dded99dfff81",
-          "quote": "which is why we at a16z are excited to lead their $50 million Series A",
-          "quote_hash": "09671630b1cd2b854d34b9414ac2b965ec7ce684bae25bde7517452685fdc1c0"
-        },
-        {
-          "source_id": "FISRC-50596abe2bb7c8f1",
-          "source_url": "https://www.prnewswire.com/news-releases/petual-raises-25m-series-a-led-by-iconiq-to-scale-automated-control-testing-for-internal-audit-302953591.html",
-          "source_title": "Petual 完成由 ICONIQ 领投的 2500 万美元 A 轮融资，以扩展内部审计的自动化控制测试",
-          "source_content_hash": "150a2bc7dfe907ccb2a2aa1c107700a2046b039cd15bd7647e1563a6f1011fab",
-          "quote": "today announced a $25M Series A led by ICONIQ, with participation from existing investors Andreessen Horowitz, First Round Capital, and Cowboy Ventures",
-          "quote_hash": "70bdd5c491394c4344d0f724e789dd446ccc8336d39645463189ef0a7546c3b9"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -3508,7 +3618,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[50].role": {
+        "activities[52].role": {
           "text": "Seed / Series A 参投（2024年9月）",
           "source_hash": "c3411402f1e86d2923c68d0e84abce44f0b95f63b0018ba2043bab5a9d621936",
           "provider": "deepseek",
@@ -3516,7 +3626,7 @@
           "translated_at": "2026-10-06T00:56:36.371Z",
           "status": "translated"
         },
-        "activities[53].role": {
+        "activities[55].role": {
           "text": "Series D 参投",
           "source_hash": "b636fc29b68473bb47cbe6b906d501c0f7179b98e1550da39b2b1200a5ed7904",
           "provider": "deepseek",

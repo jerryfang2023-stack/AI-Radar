@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4714,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,19 +61,19 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 8,
+    "current_round_count": 9,
     "historical_or_ambiguous_count": 3,
-    "portfolio_company_count": 7,
+    "portfolio_company_count": 8,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-01-14",
-    "latest_disclosed_at": "2026-12-03",
+    "latest_disclosed_at": "2026-12-08",
     "role_counts": {
       "historical_or_ambiguous": 3,
-      "participant": 8
+      "participant": 9
     },
     "round_codes": [
       "seed",
@@ -87,6 +87,11 @@
         "entity_id": "FICO-add1d262225075c0",
         "canonical_entity_id": "",
         "name": "Baseten"
+      },
+      {
+        "entity_id": "EN-da5e11efa36720a4",
+        "canonical_entity_id": "",
+        "name": "Concept"
       },
       {
         "entity_id": "EN-8da5eafb322ee86e",
@@ -120,6 +125,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-82f1d65013c296ca",
+        "funding_insight_id": "FI-76eef00c1401a52f",
+        "event_ids": [
+          "EV-a3c09cf53cad32da"
+        ],
+        "company_entity_id": "EN-da5e11efa36720a4",
+        "company_canonical_entity_id": "",
+        "company_name": "Concept",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$18 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 18000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1800 万美元"
+        },
+        "announced_at": "2026-12-08",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-0f00f103776920d1",
+            "source_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+            "source_title": "Concept 融资 1800 万美元，教 AI 智能体如何成为好同事",
+            "source_content_hash": "79f252358d486594200076baf4b86cd4469d4aaf140243a8569d07801f17a4b5",
+            "quote": "The round was led by Andreessen Horowitz, with support from Abstract, Definition, and Conviction, as well as angel funding from Ramp co-founders Eric Glyman and Karim Atiyeh.",
+            "quote_hash": "89d69b572927d2bb70808686ce0f79cb8ed7288756cfec283fb9c70ff5477c47"
+          }
+        ]
+      },
       {
         "activity_id": "IA-258a25a9c30e838a",
         "funding_insight_id": "FI-98d2d19d61cd28fc",
@@ -541,6 +586,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-0f00f103776920d1",
+        "source_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+        "source_title": "Concept 融资 1800 万美元，教 AI 智能体如何成为好同事",
+        "source_content_hash": "79f252358d486594200076baf4b86cd4469d4aaf140243a8569d07801f17a4b5",
+        "quote": "The round was led by Andreessen Horowitz, with support from Abstract, Definition, and Conviction, as well as angel funding from Ramp co-founders Eric Glyman and Karim Atiyeh.",
+        "quote_hash": "89d69b572927d2bb70808686ce0f79cb8ed7288756cfec283fb9c70ff5477c47"
+      },
+      {
         "source_id": "FISRC-d6cdfddf3df8b6d6",
         "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
         "source_title": "推理初创公司 Baseten 以 300 亿美元估值完成 30 亿美元融资",
@@ -662,6 +715,10 @@
           "source_id": "FISRC-3fa34b4b7b9a1a77"
         },
         {
+          "description": "融资来源记录：Concept · 种子轮 · 2026-12-08 · 本轮参投 · $18 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-0f00f103776920d1"
+        },
+        {
           "description": "融资来源记录：Baseten · G轮 · 2026-12-03 · 本轮参投 · $3B。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-d6cdfddf3df8b6d6"
         },
@@ -697,6 +754,14 @@
           "quote_hash": "ce5ea03e28fd86c9883f2df930f3e6c84c5f888518ae8ef19b7dc7ec056191c0"
         },
         {
+          "source_id": "FISRC-0f00f103776920d1",
+          "source_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+          "source_title": "Concept 融资 1800 万美元，教 AI 智能体如何成为好同事",
+          "source_content_hash": "79f252358d486594200076baf4b86cd4469d4aaf140243a8569d07801f17a4b5",
+          "quote": "The round was led by Andreessen Horowitz, with support from Abstract, Definition, and Conviction, as well as angel funding from Ramp co-founders Eric Glyman and Karim Atiyeh.",
+          "quote_hash": "89d69b572927d2bb70808686ce0f79cb8ed7288756cfec283fb9c70ff5477c47"
+        },
+        {
           "source_id": "FISRC-d6cdfddf3df8b6d6",
           "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
           "source_title": "推理初创公司 Baseten 以 300 亿美元估值完成 30 亿美元融资",
@@ -721,7 +786,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[9].role": {
+        "activities[10].role": {
           "text": "Series A 参投",
           "source_hash": "594415bdfe0982734009cfb0cabab985d97ffe82e705eda46fc59f72accb1091",
           "provider": "deepseek",

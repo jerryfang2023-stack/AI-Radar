@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4714,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -59,6 +59,7 @@
     "typeLabel": "行业",
     "valueId": "food_hospitality",
     "eventIds": [
+      "EV-30fafadb6994b6bb",
       "EV-0a0b4e592c70cd80",
       "EV-ef669a52c9a3f94f",
       "EV-cbec329253108e80",
@@ -84,6 +85,7 @@
       "EV-d7652e5b3dbe4620"
     ],
     "entityIds": [
+      "EN-98a4f7655958a385",
       "EN-f8849d864257947c",
       "EN-1d79127e9d90e89b",
       "EN-ee2dce6ecf9a1bab",
@@ -110,9 +112,91 @@
     "fdeIds": [],
     "hardwareIds": [],
     "firstSeen": "2026-01-29",
-    "lastSeen": "2026-11-25"
+    "lastSeen": "2026-12-09"
   },
   "events": [
+    {
+      "id": "EV-30fafadb6994b6bb",
+      "dataDate": "2026-12-09",
+      "date": "2026-12-07",
+      "updatedDate": "2026-12-07",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "Papaya 融资 300 万美元，用于扩展 AI 餐厅工具",
+      "originalTitle": "Papaya raises USD $3 million to expand AI restaurant tools",
+      "subject": "Papaya",
+      "action": "raises",
+      "object": "USD $3 million to expand AI restaurant tools",
+      "metrics": [
+        "$3 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [
+          {
+            "dimensionId": "industry",
+            "dimensionName": "行业",
+            "id": "food_hospitality",
+            "name": "餐饮与酒店",
+            "entityIds": [
+              "EN-98a4f7655958a385"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "industry",
+          "dimensionName": "行业",
+          "id": "food_hospitality",
+          "name": "餐饮与酒店",
+          "entityIds": [
+            "EN-98a4f7655958a385"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "industry",
+          "dimensionName": "行业",
+          "id": "food_hospitality",
+          "name": "餐饮与酒店",
+          "entityIds": [
+            "EN-98a4f7655958a385"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-98a4f7655958a385"
+      ],
+      "entityNames": [
+        "Papaya"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://itbrief.asia/story/papaya-raises-usd-3-million-to-expand-ai-restaurant-tools",
+      "publisher": "itbrief.asia"
+    },
     {
       "id": "EV-0a0b4e592c70cd80",
       "dataDate": "2026-11-25",
@@ -14025,6 +14109,27 @@
   ],
   "entities": [
     {
+      "id": "EN-98a4f7655958a385",
+      "name": "Papaya",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-30fafadb6994b6bb"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-industry-food_hospitality"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-09"
+    },
+    {
       "id": "EN-f8849d864257947c",
       "name": "Deepgram",
       "entityType": "organization_candidate",
@@ -14086,15 +14191,15 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-product_form-model",
+        "TX-industry-food_hospitality",
         "TX-industry-healthcare_life_sciences",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
-        "TX-product_form-model",
         "TX-industry-media_entertainment",
         "TX-use_case-research_discovery",
         "TX-industry-manufacturing",
-        "TX-industry-food_hospitality",
         "TX-use_case-content_creation",
         "TX-industry-legal_services",
         "TX-use_case-education_learning",
@@ -14149,9 +14254,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-industry-food_hospitality",
         "TX-technology-embodied_ai",
         "TX-use_case-physical_automation",
-        "TX-industry-food_hospitality",
         "TX-target_user-business_user",
         "TX-product_form-robotic_system",
         "TX-target_user-consumer",
@@ -14174,6 +14279,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-a3a24523e3cec646",
         "EV-f999053d4df423a6",
         "EV-e16ea24e86235bcb",
         "EV-0a0d2b11832f0be5",
@@ -14508,24 +14614,25 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-embodied_ai",
+        "TX-product_form-chip_accelerator",
         "TX-technology-agentic_execution",
+        "TX-product_form-model",
+        "TX-industry-food_hospitality",
+        "TX-technology-embodied_ai",
         "TX-product_form-compute_cloud_service",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
+        "TX-product_form-ai_infrastructure_software",
         "TX-product_form-enterprise_software_platform",
-        "TX-product_form-model",
         "TX-industry-media_entertainment",
-        "TX-product_form-chip_accelerator",
         "TX-use_case-research_discovery",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
         "TX-use_case-physical_automation",
         "TX-industry-manufacturing",
-        "TX-industry-food_hospitality",
         "TX-technology-speech_audio",
         "TX-technology-open_weights",
         "TX-industry-legal_services",
@@ -14549,7 +14656,6 @@
         "TX-use_case-data_analysis",
         "TX-industry-education",
         "TX-technology-multimodal",
-        "TX-product_form-ai_infrastructure_software",
         "TX-industry-government_public_sector",
         "TX-product_form-ai_compute_system",
         "TX-ai_market_application-computing_infrastructure",
@@ -14592,7 +14698,7 @@
         "EN-171fa23d27b5894b"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-09"
     },
     {
       "id": "EN-6fae0bc5a895aab8",
@@ -14609,12 +14715,12 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-industry-food_hospitality",
         "TX-product_form-compute_cloud_service",
         "TX-industry-healthcare_life_sciences",
         "TX-industry-financial_services",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
-        "TX-industry-food_hospitality",
         "TX-industry-legal_services",
         "TX-ai_market_category-infrastructure_compute",
         "TX-ai_market_subcategory-hardware_computing",
@@ -14653,13 +14759,13 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-industry-food_hospitality",
         "TX-industry-healthcare_life_sciences",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
-        "TX-industry-food_hospitality",
         "TX-industry-legal_services",
         "TX-ai_market_category-infrastructure_compute",
         "TX-industry-automotive_transportation",
@@ -14698,11 +14804,11 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-product_form-model",
+        "TX-industry-food_hospitality",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
-        "TX-product_form-model",
         "TX-industry-manufacturing",
-        "TX-industry-food_hospitality",
         "TX-industry-automotive_transportation",
         "TX-target_user-business_user",
         "TX-use_case-sales",
@@ -14732,12 +14838,12 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-industry-food_hospitality",
         "TX-industry-healthcare_life_sciences",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
-        "TX-industry-food_hospitality",
         "TX-industry-legal_services",
         "TX-industry-automotive_transportation",
         "TX-industry-telecommunications",
@@ -14776,10 +14882,10 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-industry-food_hospitality",
         "TX-technology-embodied_ai",
         "TX-industry-financial_services",
         "TX-use_case-physical_automation",
-        "TX-industry-food_hospitality",
         "TX-target_user-business_user",
         "TX-product_form-robotic_system",
         "TX-industry-retail_ecommerce",
@@ -14835,13 +14941,13 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
+        "TX-industry-food_hospitality",
         "TX-industry-healthcare_life_sciences",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
-        "TX-industry-food_hospitality",
         "TX-industry-legal_services",
         "TX-ai_market_category-infrastructure_compute",
         "TX-industry-automotive_transportation",
@@ -14884,8 +14990,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-enterprise_software_platform",
         "TX-industry-food_hospitality",
+        "TX-product_form-enterprise_software_platform",
         "TX-target_user-business_user",
         "TX-industry-retail_ecommerce",
         "TX-ai_market_category-enterprise_applications",
@@ -14912,13 +15018,14 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
+        "TX-industry-food_hospitality",
         "TX-industry-healthcare_life_sciences",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
+        "TX-product_form-ai_infrastructure_software",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
-        "TX-industry-food_hospitality",
         "TX-industry-legal_services",
         "TX-ai_market_category-infrastructure_compute",
         "TX-industry-automotive_transportation",
@@ -14932,7 +15039,6 @@
         "TX-industry-retail_ecommerce",
         "TX-industry-energy_utilities",
         "TX-industry-education",
-        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_application-ai_development_orchestration",
         "TX-industry-government_public_sector",
         "TX-industry-professional_services",
@@ -14957,12 +15063,12 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-product_form-model",
+        "TX-industry-food_hospitality",
         "TX-industry-healthcare_life_sciences",
         "TX-industry-financial_services",
-        "TX-product_form-model",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
-        "TX-industry-food_hospitality",
         "TX-industry-legal_services",
         "TX-product_form-end_user_application",
         "TX-industry-automotive_transportation",
@@ -15001,11 +15107,11 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-industry-food_hospitality",
         "TX-industry-healthcare_life_sciences",
         "TX-industry-financial_services",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
-        "TX-industry-food_hospitality",
         "TX-industry-legal_services",
         "TX-product_form-end_user_application",
         "TX-industry-automotive_transportation",
@@ -15047,12 +15153,13 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
+        "TX-industry-food_hospitality",
         "TX-industry-healthcare_life_sciences",
         "TX-use_case-software_development",
         "TX-industry-financial_services",
+        "TX-product_form-ai_infrastructure_software",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
-        "TX-industry-food_hospitality",
         "TX-industry-legal_services",
         "TX-ai_market_category-infrastructure_compute",
         "TX-industry-automotive_transportation",
@@ -15065,7 +15172,6 @@
         "TX-industry-retail_ecommerce",
         "TX-industry-energy_utilities",
         "TX-industry-education",
-        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_application-ai_development_orchestration",
         "TX-industry-government_public_sector",
         "TX-industry-professional_services",
@@ -15091,11 +15197,11 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
+        "TX-industry-food_hospitality",
         "TX-industry-healthcare_life_sciences",
         "TX-industry-financial_services",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
-        "TX-industry-food_hospitality",
         "TX-industry-legal_services",
         "TX-product_form-end_user_application",
         "TX-industry-automotive_transportation",
@@ -15133,9 +15239,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-industry-food_hospitality",
         "TX-use_case-physical_automation",
         "TX-industry-manufacturing",
-        "TX-industry-food_hospitality",
         "TX-target_user-business_user",
         "TX-product_form-robotic_system",
         "TX-ai_market_category-physical_ai"
@@ -15161,8 +15267,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-physical_automation",
         "TX-industry-food_hospitality",
+        "TX-use_case-physical_automation",
         "TX-target_user-business_user",
         "TX-product_form-robotic_system",
         "TX-industry-agriculture",
@@ -15314,9 +15420,9 @@
       "classificationRefs": [
         "TX-technology-agentic_execution",
         "TX-product_form-model",
+        "TX-industry-food_hospitality",
         "TX-technology-on_device",
-        "TX-deployment_model-edge_device",
-        "TX-industry-food_hospitality"
+        "TX-deployment_model-edge_device"
       ],
       "relatedEntityIds": [
         "EN-7d3194f79e645c42",
@@ -15329,7 +15435,7 @@
         "EN-45b5216872656eb3"
       ],
       "firstSeen": "2026-03-12",
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2026-12-09"
     },
     {
       "id": "EN-c27dc0124e23e7fe",

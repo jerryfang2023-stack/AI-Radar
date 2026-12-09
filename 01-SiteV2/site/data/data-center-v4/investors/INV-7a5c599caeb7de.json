@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4714,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -64,20 +64,20 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 42,
-    "historical_or_ambiguous_count": 10,
-    "portfolio_company_count": 41,
+    "current_round_count": 45,
+    "historical_or_ambiguous_count": 11,
+    "portfolio_company_count": 44,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2016-03",
-    "latest_disclosed_at": "2026-11-19",
+    "latest_disclosed_at": "2026-12-08",
     "role_counts": {
-      "historical_or_ambiguous": 10,
+      "historical_or_ambiguous": 11,
       "lead": 4,
-      "participant": 38
+      "participant": 41
     },
     "round_codes": [
       "multi_round",
@@ -89,7 +89,8 @@
       "series_b_extension",
       "series_c",
       "series_d",
-      "series_f"
+      "series_f",
+      "undisclosed"
     ],
     "portfolio_companies": [
       {
@@ -138,6 +139,11 @@
         "name": "Flai"
       },
       {
+        "entity_id": "EN-b92231fc15698337",
+        "canonical_entity_id": "",
+        "name": "Formal"
+      },
+      {
         "entity_id": "EN-21b747de22dbb757",
         "canonical_entity_id": "",
         "name": "Garage"
@@ -161,6 +167,11 @@
         "entity_id": "EN-eaa1c24270a0d057",
         "canonical_entity_id": "",
         "name": "Harper"
+      },
+      {
+        "entity_id": "EN-e5b0685fb1fcb5ec",
+        "canonical_entity_id": "",
+        "name": "Hesper AI"
       },
       {
         "entity_id": "EN-f346eaca864441f9",
@@ -191,6 +202,11 @@
         "entity_id": "EN-ef2bee7868007cd4",
         "canonical_entity_id": "",
         "name": "Lio Technologies GmbH"
+      },
+      {
+        "entity_id": "EN-dcc8d7506b63db23",
+        "canonical_entity_id": "",
+        "name": "LiteLLM（Berrie AI Incorporated）"
       },
       {
         "entity_id": "EN-5c178682f5573d29",
@@ -299,6 +315,126 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-cf58b6d3bbf1485e",
+        "funding_insight_id": "FI-1de8ea2824e5a96b",
+        "event_ids": [
+          "EV-348c7f80ca41f62e"
+        ],
+        "company_entity_id": "EN-b92231fc15698337",
+        "company_canonical_entity_id": "",
+        "company_name": "Formal",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount_original": "$35 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 35000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "3500 万美元"
+        },
+        "announced_at": "2026-12-08",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-996b8597496bdd44",
+            "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+            "source_title": "Formal 完成由 a16z 领投的 3500 万美元 A 轮融资，以保障 AI 智能体对企业数据的访问安全",
+            "source_content_hash": "93cb1effcfd6538284a08e67eda0e31282ee148937466d58903d9239125d846d",
+            "quote": "a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital",
+            "quote_hash": "280193a7900b645c7db364304bbf67c438009999c6a36e5016727b29d3fd729c"
+          }
+        ]
+      },
+      {
+        "activity_id": "IA-52ad0ca849d3c29d",
+        "funding_insight_id": "FI-0d9e80134b1469a6",
+        "event_ids": [
+          "EV-18d4155f504180ba"
+        ],
+        "company_entity_id": "EN-dcc8d7506b63db23",
+        "company_canonical_entity_id": "",
+        "company_name": "LiteLLM（Berrie AI Incorporated）",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "$24.7M",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 24700000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "2470 万美元"
+        },
+        "announced_at": "2026-12-08",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-0592ab34c3969048",
+            "source_url": "https://www.prnewswire.com/news-releases/litellm-raises-24-7m-led-by-kleiner-perkins-to-become-the-control-layer-for-enterprise-ai-302960566.html",
+            "source_title": "LiteLLM 获 Kleiner Perkins 领投 2470 万美元融资，成为企业 AI 的控制层",
+            "source_content_hash": "77e834b52ccb81df0a39975706e1910c418883d7bfe3cae6fab3f97e68560263",
+            "quote": "Other participating investors include First Harmonic, Y Combinator, Gravity Fund and Pioneer Fund.",
+            "quote_hash": "eec05dca9e5d02a0290f52dab7f0607f035425f2d986cf66852177f747753ac6"
+          }
+        ]
+      },
+      {
+        "activity_id": "IA-1aa286b115717db2",
+        "funding_insight_id": "FI-36b5dc6fc787dbae",
+        "event_ids": [
+          "EV-2b40f6b798d7bbbc"
+        ],
+        "company_entity_id": "EN-e5b0685fb1fcb5ec",
+        "company_canonical_entity_id": "",
+        "company_name": "Hesper AI",
+        "round": "预种子轮",
+        "round_code": "pre_seed",
+        "round_original": "预种子轮",
+        "amount_original": "$1.5 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 1500000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "150 万美元"
+        },
+        "announced_at": "2026-12-07",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-58ff3f1557924c33",
+            "source_url": "https://entrackr.com/snippets/hesper-ai-raises-15-mn-in-pre-seed-round-led-by-afore-capital-12874308",
+            "source_title": "Hesper AI 完成 150 万美元 pre-seed 轮融资，由 Afore Capital 领投",
+            "source_content_hash": "bae5376bd3e5fdf4fdd1e3bfd3a6f4268b9e93357d7950ea23319238277a171f",
+            "quote": "Afore Capital invested $1 million, while Y Combinator contributed the remaining $500,000 as part of its Fall 2026 batch.",
+            "quote_hash": "3a4ce8461dbd0eccaa34c05351acaa62a4c487eb671dc5c8c1ea9c39b35f6410"
+          }
+        ]
+      },
       {
         "activity_id": "IA-648a8e2e540a9cc3",
         "funding_insight_id": "FI-61142ae0e9616dc5",
@@ -2204,6 +2340,38 @@
         ]
       },
       {
+        "activity_id": "IA-2447bab06b196629",
+        "funding_insight_id": "FI-0d9e80134b1469a6",
+        "event_ids": [
+          "EV-18d4155f504180ba"
+        ],
+        "company_entity_id": "EN-dcc8d7506b63db23",
+        "company_canonical_entity_id": "",
+        "company_name": "LiteLLM（Berrie AI Incorporated）",
+        "round": "历史轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "",
+        "amount_original": "",
+        "amount_normalized": null,
+        "announced_at": "",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "unknown",
+        "scope": "historical_or_ambiguous",
+        "role": "种子轮投资方",
+        "role_code": "historical_or_ambiguous",
+        "evidence": [
+          {
+            "source_id": "FISRC-680847ed4a8f4ff6",
+            "source_url": "https://www.litellm.ai/about",
+            "source_title": "About LiteLLM | The Open-Source AI Gateway",
+            "source_content_hash": "836b5caad3b78490",
+            "quote": "The company got a $1.6M seed round from Y Combinator, Gravity Fund and Pioneer Fund.",
+            "quote_hash": "bf4e1ac036fb58d656eec27d8688f766a3949d2d430efdb5f6eb1fa80abc5fc3"
+          }
+        ]
+      },
+      {
         "activity_id": "IA-ae41855538894eb0",
         "funding_insight_id": "FI-920fe5e68b71a61c",
         "event_ids": [
@@ -2333,6 +2501,30 @@
       }
     ],
     "evidence": [
+      {
+        "source_id": "FISRC-996b8597496bdd44",
+        "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+        "source_title": "Formal 完成由 a16z 领投的 3500 万美元 A 轮融资，以保障 AI 智能体对企业数据的访问安全",
+        "source_content_hash": "93cb1effcfd6538284a08e67eda0e31282ee148937466d58903d9239125d846d",
+        "quote": "a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital",
+        "quote_hash": "280193a7900b645c7db364304bbf67c438009999c6a36e5016727b29d3fd729c"
+      },
+      {
+        "source_id": "FISRC-0592ab34c3969048",
+        "source_url": "https://www.prnewswire.com/news-releases/litellm-raises-24-7m-led-by-kleiner-perkins-to-become-the-control-layer-for-enterprise-ai-302960566.html",
+        "source_title": "LiteLLM 获 Kleiner Perkins 领投 2470 万美元融资，成为企业 AI 的控制层",
+        "source_content_hash": "77e834b52ccb81df0a39975706e1910c418883d7bfe3cae6fab3f97e68560263",
+        "quote": "Other participating investors include First Harmonic, Y Combinator, Gravity Fund and Pioneer Fund.",
+        "quote_hash": "eec05dca9e5d02a0290f52dab7f0607f035425f2d986cf66852177f747753ac6"
+      },
+      {
+        "source_id": "FISRC-58ff3f1557924c33",
+        "source_url": "https://entrackr.com/snippets/hesper-ai-raises-15-mn-in-pre-seed-round-led-by-afore-capital-12874308",
+        "source_title": "Hesper AI 完成 150 万美元 pre-seed 轮融资，由 Afore Capital 领投",
+        "source_content_hash": "bae5376bd3e5fdf4fdd1e3bfd3a6f4268b9e93357d7950ea23319238277a171f",
+        "quote": "Afore Capital invested $1 million, while Y Combinator contributed the remaining $500,000 as part of its Fall 2026 batch.",
+        "quote_hash": "3a4ce8461dbd0eccaa34c05351acaa62a4c487eb671dc5c8c1ea9c39b35f6410"
+      },
       {
         "source_id": "FISRC-2c6ef9e7725b0d1d",
         "source_url": "https://tech.eu/2026/11/19/lato-secures-47m-to-automate-customer-and-expert-interviews-with-ai/",
@@ -2750,6 +2942,14 @@
         "quote_hash": "3c5d64f387dfed0f2eb7eb52d6b537f62744f3c3b8d545732d2954fae7752a86"
       },
       {
+        "source_id": "FISRC-680847ed4a8f4ff6",
+        "source_url": "https://www.litellm.ai/about",
+        "source_title": "About LiteLLM | The Open-Source AI Gateway",
+        "source_content_hash": "836b5caad3b78490",
+        "quote": "The company got a $1.6M seed round from Y Combinator, Gravity Fund and Pioneer Fund.",
+        "quote_hash": "bf4e1ac036fb58d656eec27d8688f766a3949d2d430efdb5f6eb1fa80abc5fc3"
+      },
+      {
         "source_id": "FISRC-1f322d172be14af7",
         "source_url": "https://www.vcbacked.co/company/ontora",
         "source_title": "Ontora Funding & Investors - Pre-Seed - Dover | VCBacked",
@@ -2819,12 +3019,16 @@
           "source_id": "yc_press"
         },
         {
-          "description": "融资来源记录：LATO · 种子轮 · 2026-11-19 · 本轮参投 · $4.7 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-2c6ef9e7725b0d1d"
+          "description": "融资来源记录：Formal · A轮 · 2026-12-08 · 本轮参投 · $35 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-996b8597496bdd44"
         },
         {
-          "description": "融资来源记录：LanceDB · B轮 · 2026-11-17 · 本轮参投 · $57.5m。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-0552c4db6b7fbb24"
+          "description": "融资来源记录：LiteLLM（Berrie AI Incorporated） · 轮次未披露 · 2026-12-08 · 本轮参投 · $24.7M。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-0592ab34c3969048"
+        },
+        {
+          "description": "融资来源记录：Hesper AI · 预种子轮 · 2026-12-07 · 本轮参投 · $1.5 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-58ff3f1557924c33"
         }
       ],
       "contacts": [
@@ -2868,28 +3072,28 @@
           "quote_hash": "4ed4875e0047c94acb0efae75ec6e5f47b2b446f507a0d444211c08edd926a82"
         },
         {
-          "source_id": "FISRC-2c6ef9e7725b0d1d",
-          "source_url": "https://tech.eu/2026/11/19/lato-secures-47m-to-automate-customer-and-expert-interviews-with-ai/",
-          "source_title": "LATO 获 470 万美元融资，用 AI 自动化客户与专家访谈",
-          "source_content_hash": "2ed497ba4bd1b8ff143444a5428e57c1aaed402a683607035203b043988251e2",
-          "quote": "Its backers also include Y Combinator, Montis VC and Inception Fund, alongside angel investors including Paul Graham and co-founders of ElevenLabs, Vercel, Snowflake and Rogo.",
-          "quote_hash": "48dd15f4a7418d5ec7ff8ad9df3b163f0b3d772b3052a92ef1040e87bf110d31"
+          "source_id": "FISRC-996b8597496bdd44",
+          "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+          "source_title": "Formal 完成由 a16z 领投的 3500 万美元 A 轮融资，以保障 AI 智能体对企业数据的访问安全",
+          "source_content_hash": "93cb1effcfd6538284a08e67eda0e31282ee148937466d58903d9239125d846d",
+          "quote": "a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital",
+          "quote_hash": "280193a7900b645c7db364304bbf67c438009999c6a36e5016727b29d3fd729c"
         },
         {
-          "source_id": "FISRC-9ce5c4314dbde151",
-          "source_url": "https://techfundingnews.com/yc-backed-lato-raises-4-7m-seed-to-put-ai-agents-on-private-equitys-due-diligence-calls/",
-          "source_title": "YC-backed LATO raises $4.7M seed to put AI agents on private equity’s due diligence calls",
-          "source_content_hash": "2f3705b84fffb136",
-          "quote": "The round also includes Y Combinator, Montis VC and Inception Fund, alongside angel investors including Paul Graham and co-founders of ElevenLabs, Vercel, Snowflake, and Rogo.",
-          "quote_hash": "b563116a29014cac1a4c1074093e265dd04dd91e9103f6e4815bea571d07d0d0"
+          "source_id": "FISRC-0592ab34c3969048",
+          "source_url": "https://www.prnewswire.com/news-releases/litellm-raises-24-7m-led-by-kleiner-perkins-to-become-the-control-layer-for-enterprise-ai-302960566.html",
+          "source_title": "LiteLLM 获 Kleiner Perkins 领投 2470 万美元融资，成为企业 AI 的控制层",
+          "source_content_hash": "77e834b52ccb81df0a39975706e1910c418883d7bfe3cae6fab3f97e68560263",
+          "quote": "Other participating investors include First Harmonic, Y Combinator, Gravity Fund and Pioneer Fund.",
+          "quote_hash": "eec05dca9e5d02a0290f52dab7f0607f035425f2d986cf66852177f747753ac6"
         },
         {
-          "source_id": "FISRC-0552c4db6b7fbb24",
-          "source_url": "https://www.lancedb.com/blog/lancedb-series-b-funding",
-          "source_title": "LanceDB Raises $57.5M as AI Research Outgrows the Modern Data Stack",
-          "source_content_hash": "14eff5c4826ab01e",
-          "quote": "Our Series B is led by Bessemer Venture Partners and Innovation Endeavors with participation from Theory Ventures, Dimension, Swift Ventures, CRV, and Y Combinator",
-          "quote_hash": "ab8945000890056892e6b331541cfbf4d7c28ff7fb4bfa59739b9f984a856888"
+          "source_id": "FISRC-58ff3f1557924c33",
+          "source_url": "https://entrackr.com/snippets/hesper-ai-raises-15-mn-in-pre-seed-round-led-by-afore-capital-12874308",
+          "source_title": "Hesper AI 完成 150 万美元 pre-seed 轮融资，由 Afore Capital 领投",
+          "source_content_hash": "bae5376bd3e5fdf4fdd1e3bfd3a6f4268b9e93357d7950ea23319238277a171f",
+          "quote": "Afore Capital invested $1 million, while Y Combinator contributed the remaining $500,000 as part of its Fall 2026 batch.",
+          "quote_hash": "3a4ce8461dbd0eccaa34c05351acaa62a4c487eb671dc5c8c1ea9c39b35f6410"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -2900,7 +3104,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[45].role": {
+        "activities[48].role": {
           "text": "Series C 参投",
           "source_hash": "40d04e04356cbd3cf6d4e583f8da1f4327d1e6750db0b1f0d3397000376f8f4d",
           "provider": "deepseek",

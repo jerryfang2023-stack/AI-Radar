@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4714,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -59,8 +59,9 @@
     "typeLabel": "技术",
     "valueId": "agentic_execution",
     "eventIds": [
+      "EV-f5c0a1346d9729ef",
+      "EV-6d476564ac819066",
       "EV-7091b4e26b714bcd",
-      "EV-9aed8eebba86f4ef",
       "EV-36aa7553721c8699",
       "EV-d8d76f8b67bfcdb9",
       "EV-5932cfdad4f44cef",
@@ -770,8 +771,9 @@
       "EV-c17f5a364ed6a3ac"
     ],
     "entityIds": [
+      "EN-5ab0e7c336683067",
+      "EN-b6e1288527a6032c",
       "EN-8e77f6ecaeff678f",
-      "EN-ac32f27ba7a1346f",
       "EN-61d8788bec8d013f",
       "EN-59719e65a648bd46",
       "EN-22bce14df231ec70",
@@ -1288,6 +1290,171 @@
   },
   "events": [
     {
+      "id": "EV-f5c0a1346d9729ef",
+      "dataDate": "2026-12-09",
+      "date": "2026-12-08",
+      "updatedDate": "2026-12-08",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "Inco AI 融资 4500 万美元，用 AI 智能体优化推理",
+      "originalTitle": "Inco AI Raises $45 Million to Optimize Inference With AI Agents",
+      "subject": "Inco AI",
+      "action": "Raises",
+      "object": "$45 Million to Optimize Inference With AI Agents",
+      "metrics": [
+        "$45 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-5ab0e7c336683067"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-5ab0e7c336683067"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-5ab0e7c336683067"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-5ab0e7c336683067"
+      ],
+      "entityNames": [
+        "Inco AI"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.tokenpost.com/news/technology/71101",
+      "publisher": "www.tokenpost.com"
+    },
+    {
+      "id": "EV-6d476564ac819066",
+      "dataDate": "2026-12-09",
+      "date": "2026-12-04",
+      "updatedDate": "2026-12-04",
+      "eventType": "acquisition",
+      "eventTypeLabel": "并购",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "西雅图 F5 将以 7 亿美元收购 AI 智能体安全初创公司 Zenity，并上调营收展望",
+      "originalTitle": "Seattle&#8217;s F5 to buy AI agent security startup Zenity for $700M as it raises revenue outlook",
+      "subject": "F5",
+      "action": "acquisition",
+      "object": "CalypsoAI",
+      "metrics": [
+        "$700 million",
+        "$180 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-b6e1288527a6032c"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-b6e1288527a6032c"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-b6e1288527a6032c"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-b6e1288527a6032c"
+      ],
+      "entityNames": [
+        "F5"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.geekwire.com/2026/seattles-f5-to-buy-ai-agent-security-startup-zenity-for-700m-as-it-raises-revenue-outlook/",
+      "publisher": "www.geekwire.com"
+    },
+    {
       "id": "EV-7091b4e26b714bcd",
       "dataDate": "2026-12-05",
       "date": "2026-12-04",
@@ -1392,86 +1559,6 @@
       "products": [],
       "sourceUrl": "https://feng.ifeng.com/c/8yaHB1gKxIA",
       "publisher": "feng.ifeng.com"
-    },
-    {
-      "id": "EV-9aed8eebba86f4ef",
-      "dataDate": "2026-12-08",
-      "date": "2026-12-04",
-      "updatedDate": "2026-12-04",
-      "eventType": "acquisition",
-      "eventTypeLabel": "并购",
-      "eventGroup": "融资与并购",
-      "status": "announced",
-      "statusLabel": "已公布",
-      "publicationStatus": "verified",
-      "title": "AI 编程初创公司 Cognition 在融资 30 亿美元后估值达 780 亿美元",
-      "originalTitle": "AI coding start-up Cognition valued at $78bn after $3bn raise",
-      "subject": "Cognition",
-      "action": "acquisition",
-      "object": "remaining assets and team at coding AI start-up Windsurf",
-      "metrics": [],
-      "locations": [],
-      "missingFields": [],
-      "conflicts": [],
-      "tags": [
-        {
-          "dimensionId": "technology",
-          "dimensionName": "技术",
-          "id": "agentic_execution",
-          "name": "智能体",
-          "entityIds": [
-            "EN-ac32f27ba7a1346f"
-          ],
-          "provenance": "claim_assertion",
-          "assertionId": ""
-        }
-      ],
-      "facets": {
-        "ai_market_category": [],
-        "ai_market_subcategory": [],
-        "ai_market_application": [],
-        "product_form": [],
-        "use_case": [],
-        "industry": [],
-        "deployment_model": [],
-        "target_user": []
-      },
-      "classifications": [
-        {
-          "dimensionId": "technology",
-          "dimensionName": "技术",
-          "id": "agentic_execution",
-          "name": "智能体",
-          "entityIds": [
-            "EN-ac32f27ba7a1346f"
-          ],
-          "provenance": "claim_assertion",
-          "assertionId": ""
-        }
-      ],
-      "displayTags": [
-        {
-          "dimensionId": "technology",
-          "dimensionName": "技术",
-          "id": "agentic_execution",
-          "name": "智能体",
-          "entityIds": [
-            "EN-ac32f27ba7a1346f"
-          ],
-          "provenance": "claim_assertion",
-          "assertionId": ""
-        }
-      ],
-      "entityIds": [
-        "EN-ac32f27ba7a1346f"
-      ],
-      "entityNames": [
-        "Cognition"
-      ],
-      "productName": "",
-      "products": [],
-      "sourceUrl": "https://www.siliconrepublic.com/start-ups/ai-coding-start-up-cognition-valued-at-78bn-after-3bn-raise-devin",
-      "publisher": "www.siliconrepublic.com"
     },
     {
       "id": "EV-36aa7553721c8699",
@@ -1594,7 +1681,7 @@
     },
     {
       "id": "EV-d8d76f8b67bfcdb9",
-      "dataDate": "2026-12-08",
+      "dataDate": "2026-12-09",
       "date": "2026-12-02",
       "updatedDate": "2026-12-02",
       "eventType": "acquisition",
@@ -111600,6 +111687,48 @@
   ],
   "entities": [
     {
+      "id": "EN-5ab0e7c336683067",
+      "name": "Inco AI",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-f5c0a1346d9729ef"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-technology-agentic_execution"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-09"
+    },
+    {
+      "id": "EN-b6e1288527a6032c",
+      "name": "F5",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-6d476564ac819066"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-technology-agentic_execution"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-09"
+    },
+    {
       "id": "EN-8e77f6ecaeff678f",
       "name": "OpenAI洽谈",
       "entityType": "organization_candidate",
@@ -111619,40 +111748,6 @@
       "relatedEntityIds": [],
       "firstSeen": "2026-12-04",
       "lastSeen": "2026-12-05"
-    },
-    {
-      "id": "EN-ac32f27ba7a1346f",
-      "name": "Cognition",
-      "entityType": "organization_candidate",
-      "typeLabel": "公司与机构",
-      "aliases": [],
-      "verificationStatus": "candidate",
-      "datasetScopes": [
-        "canonical"
-      ],
-      "eventIds": [
-        "EV-2362b10b8904f58e",
-        "EV-555629df4aa90ae0",
-        "EV-9aed8eebba86f4ef",
-        "EV-a8ff3d00ea828e87",
-        "EV-842f6d47e9cae7e7",
-        "EV-fe49d2ee580cfea2",
-        "EV-d23895daabadfa32",
-        "EV-5762fe51987bc5ff"
-      ],
-      "viewpointIds": [],
-      "classificationRefs": [
-        "TX-technology-agentic_execution",
-        "TX-technology-code_generation",
-        "TX-use_case-software_development",
-        "TX-target_user-developer",
-        "TX-ai_market_category-enterprise_applications",
-        "TX-product_form-developer_tool",
-        "TX-ai_market_subcategory-software_development_coding"
-      ],
-      "relatedEntityIds": [],
-      "firstSeen": "2026-05-27",
-      "lastSeen": "2026-12-08"
     },
     {
       "id": "EN-61d8788bec8d013f",
@@ -111697,7 +111792,7 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-07-08",
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2026-12-09"
     },
     {
       "id": "EN-22bce14df231ec70",
@@ -111717,8 +111812,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-embodied_ai",
-        "TX-technology-agentic_execution"
+        "TX-technology-agentic_execution",
+        "TX-technology-embodied_ai"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-01",
@@ -112062,6 +112157,7 @@
         "EV-3c4d6d70ac763885",
         "EV-9737ecd03fcffc17",
         "EV-c006d06db6838014",
+        "EV-91ac71aa6dc52a21",
         "EV-3fedd108f2945506",
         "EV-3e41f698057bab5e",
         "EV-49e7226293c03487",
@@ -112491,16 +112587,16 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-product_form-chip_accelerator",
         "TX-technology-agentic_execution",
+        "TX-product_form-model",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
-        "TX-product_form-model",
         "TX-industry-media_entertainment",
-        "TX-product_form-chip_accelerator",
         "TX-use_case-research_discovery",
         "TX-technology-speech_audio",
         "TX-use_case-content_creation",
@@ -112559,7 +112655,7 @@
         "EN-b9db1ff13ae8496e"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2026-12-09"
     },
     {
       "id": "EN-45524c831447998f",
@@ -112619,8 +112715,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-use_case-security_operations",
-        "TX-product_form-model"
+        "TX-product_form-model",
+        "TX-use_case-security_operations"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-11-03",
@@ -113024,8 +113120,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-product_form-enterprise_software_platform",
         "TX-product_form-model",
+        "TX-product_form-enterprise_software_platform",
         "TX-target_user-business_user"
       ],
       "relatedEntityIds": [],
@@ -113236,6 +113332,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-9f277593f8bbe7a0",
         "EV-c0b3ec3c5e9ee0bd",
         "EV-b84f9955d0e55497",
         "EV-7c8a2573ab3781e9",
@@ -113431,8 +113528,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-use_case-security_operations",
         "TX-product_form-model",
+        "TX-use_case-security_operations",
         "TX-industry-manufacturing",
         "TX-target_user-business_user",
         "TX-target_user-consumer",
@@ -113459,7 +113556,7 @@
         "EN-10fce287b4b1464c"
       ],
       "firstSeen": "2026-01-14",
-      "lastSeen": "2026-11-26"
+      "lastSeen": "2026-12-09"
     },
     {
       "id": "EN-e66d5fd225ed6b0a",
@@ -113566,8 +113663,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-use_case-security_operations",
         "TX-product_form-model",
+        "TX-use_case-security_operations",
         "TX-target_user-public_sector_user"
       ],
       "relatedEntityIds": [],
@@ -113591,10 +113688,10 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-product_form-chip_accelerator",
         "TX-technology-agentic_execution",
-        "TX-technology-code_generation",
         "TX-product_form-model",
-        "TX-product_form-chip_accelerator"
+        "TX-technology-code_generation"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-10-01",
@@ -113678,6 +113775,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-aed0fab261e78e21",
         "EV-910159c43f49c814",
         "EV-ea6b570541ec28f3",
         "EV-6b76983df1c13857",
@@ -114008,15 +114106,15 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
+        "TX-product_form-model",
+        "TX-technology-embodied_ai",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
-        "TX-product_form-model",
         "TX-industry-media_entertainment",
         "TX-use_case-research_discovery",
         "TX-technology-on_device",
@@ -114068,7 +114166,7 @@
         "EN-bdfecbcd7dbf76d2"
       ],
       "firstSeen": "2025-10-09",
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2026-12-09"
     },
     {
       "id": "EN-8bacc14fb816a980",
@@ -114442,8 +114540,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-product_form-enterprise_software_platform",
         "TX-product_form-model",
+        "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing"
       ],
@@ -114705,8 +114803,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-product_form-enterprise_software_platform",
         "TX-product_form-model",
+        "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
         "TX-use_case-content_creation",
         "TX-ai_market_category-infrastructure_compute",
@@ -114758,13 +114856,13 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
+        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
         "TX-target_user-developer",
         "TX-ai_market_subcategory-development_deployment",
         "TX-use_case-data_analysis",
         "TX-technology-multimodal",
-        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_application-ai_development_orchestration",
         "TX-use_case-knowledge_search"
       ],
@@ -114839,10 +114937,10 @@
       "classificationRefs": [
         "TX-technology-agentic_execution",
         "TX-use_case-software_development",
+        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-developer",
         "TX-use_case-productivity_enterprise_workflows",
-        "TX-product_form-ai_infrastructure_software",
         "TX-industry-professional_services",
         "TX-ai_market_subcategory-observability_evaluation",
         "TX-ai_market_application-ai_observability_governance"
@@ -114901,11 +114999,11 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-embodied_ai",
+        "TX-product_form-chip_accelerator",
         "TX-technology-agentic_execution",
+        "TX-technology-embodied_ai",
         "TX-use_case-software_development",
         "TX-product_form-enterprise_software_platform",
-        "TX-product_form-chip_accelerator",
         "TX-use_case-physical_automation",
         "TX-industry-manufacturing",
         "TX-use_case-content_creation",
@@ -114942,10 +115040,10 @@
       "classificationRefs": [
         "TX-technology-agentic_execution",
         "TX-use_case-software_development",
+        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-developer",
         "TX-ai_market_subcategory-data",
-        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_application-data_preparation_curation"
       ],
       "relatedEntityIds": [],
@@ -115245,8 +115343,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
+        "TX-technology-embodied_ai",
         "TX-industry-healthcare_life_sciences",
         "TX-industry-media_entertainment",
         "TX-technology-multimodal"
@@ -115298,10 +115396,10 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
+        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-developer",
         "TX-ai_market_subcategory-development_deployment",
-        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_application-monetization"
       ],
       "relatedEntityIds": [],
@@ -115541,13 +115639,13 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-use_case-software_development",
-        "TX-product_form-enterprise_software_platform",
         "TX-product_form-model",
+        "TX-use_case-software_development",
+        "TX-product_form-ai_infrastructure_software",
+        "TX-product_form-enterprise_software_platform",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-developer",
         "TX-ai_market_subcategory-development_deployment",
-        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_application-ai_development_orchestration",
         "TX-industry-professional_services"
       ],
@@ -115806,12 +115904,12 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
+        "TX-product_form-ai_infrastructure_software",
         "TX-use_case-research_discovery",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-developer",
         "TX-target_user-researcher",
         "TX-ai_market_subcategory-development_deployment",
-        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_application-ai_development_orchestration"
       ],
       "relatedEntityIds": [
@@ -115836,8 +115934,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-product_form-chip_accelerator",
+        "TX-technology-agentic_execution",
         "TX-ai_market_application-chips",
         "TX-ai_market_category-infrastructure_compute",
         "TX-ai_market_subcategory-hardware_computing",
@@ -115885,11 +115983,11 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
+        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-developer",
         "TX-ai_market_subcategory-development_deployment",
         "TX-use_case-productivity_enterprise_workflows",
-        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_application-monetization"
       ],
       "relatedEntityIds": [],
@@ -116184,13 +116282,13 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
+        "TX-industry-food_hospitality",
         "TX-industry-healthcare_life_sciences",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
-        "TX-industry-food_hospitality",
         "TX-industry-legal_services",
         "TX-ai_market_category-infrastructure_compute",
         "TX-industry-automotive_transportation",
@@ -116281,13 +116379,14 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
+        "TX-industry-food_hospitality",
         "TX-industry-healthcare_life_sciences",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
+        "TX-product_form-ai_infrastructure_software",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
-        "TX-industry-food_hospitality",
         "TX-industry-legal_services",
         "TX-ai_market_category-infrastructure_compute",
         "TX-industry-automotive_transportation",
@@ -116301,7 +116400,6 @@
         "TX-industry-retail_ecommerce",
         "TX-industry-energy_utilities",
         "TX-industry-education",
-        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_application-ai_development_orchestration",
         "TX-industry-government_public_sector",
         "TX-industry-professional_services",
@@ -116328,10 +116426,10 @@
       "classificationRefs": [
         "TX-technology-agentic_execution",
         "TX-use_case-software_development",
+        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-developer",
         "TX-ai_market_subcategory-development_deployment",
-        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_application-model_deployment"
       ],
       "relatedEntityIds": [],
@@ -116523,10 +116621,10 @@
       "classificationRefs": [
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
+        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
         "TX-target_user-developer",
-        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_subcategory-observability_evaluation",
         "TX-ai_market_application-ai_observability_governance"
       ],
@@ -116550,8 +116648,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-product_form-enterprise_software_platform",
         "TX-product_form-model",
+        "TX-product_form-enterprise_software_platform",
         "TX-use_case-content_creation",
         "TX-target_user-business_user",
         "TX-use_case-productivity_enterprise_workflows",
@@ -116775,7 +116873,7 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2023-03-21",
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2026-12-09"
     },
     {
       "id": "EN-a9aff9e0737a5d4a",
@@ -116793,10 +116891,10 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
+        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-developer",
         "TX-ai_market_subcategory-data",
-        "TX-product_form-ai_infrastructure_software",
         "TX-use_case-knowledge_search",
         "TX-ai_market_application-data_preparation_curation",
         "TX-technology-retrieval_augmented_generation"
@@ -116877,12 +116975,12 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-use_case-software_development",
         "TX-product_form-model",
+        "TX-use_case-software_development",
+        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-developer",
         "TX-ai_market_subcategory-development_deployment",
-        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_application-ai_development_orchestration"
       ],
       "relatedEntityIds": [],
@@ -117193,8 +117291,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-industry-financial_services",
         "TX-product_form-model",
+        "TX-industry-financial_services",
         "TX-use_case-research_discovery",
         "TX-product_form-end_user_application",
         "TX-target_user-business_user",
@@ -117424,12 +117522,13 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
+        "TX-industry-food_hospitality",
         "TX-industry-healthcare_life_sciences",
         "TX-use_case-software_development",
         "TX-industry-financial_services",
+        "TX-product_form-ai_infrastructure_software",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
-        "TX-industry-food_hospitality",
         "TX-industry-legal_services",
         "TX-ai_market_category-infrastructure_compute",
         "TX-industry-automotive_transportation",
@@ -117442,7 +117541,6 @@
         "TX-industry-retail_ecommerce",
         "TX-industry-energy_utilities",
         "TX-industry-education",
-        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_application-ai_development_orchestration",
         "TX-industry-government_public_sector",
         "TX-industry-professional_services",
@@ -117506,11 +117604,11 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
+        "TX-industry-food_hospitality",
         "TX-industry-healthcare_life_sciences",
         "TX-industry-financial_services",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
-        "TX-industry-food_hospitality",
         "TX-industry-legal_services",
         "TX-product_form-end_user_application",
         "TX-industry-automotive_transportation",
@@ -117742,9 +117840,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-product_form-chip_accelerator",
         "TX-technology-agentic_execution",
         "TX-product_form-enterprise_software_platform",
-        "TX-product_form-chip_accelerator",
         "TX-industry-manufacturing"
       ],
       "relatedEntityIds": [],
@@ -118089,8 +118187,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
-        "TX-product_form-chip_accelerator"
+        "TX-product_form-chip_accelerator",
+        "TX-technology-agentic_execution"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-09-19",
@@ -118140,8 +118238,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-product_form-chip_accelerator",
+        "TX-technology-agentic_execution",
         "TX-use_case-productivity_enterprise_workflows",
         "TX-use_case-customer_support"
       ],
@@ -118208,16 +118306,16 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
-        "TX-product_form-compute_cloud_service",
-        "TX-product_form-model",
         "TX-product_form-chip_accelerator",
+        "TX-technology-agentic_execution",
+        "TX-product_form-model",
+        "TX-product_form-compute_cloud_service",
+        "TX-product_form-ai_infrastructure_software",
         "TX-industry-manufacturing",
         "TX-technology-open_weights",
         "TX-target_user-business_user",
         "TX-target_user-developer",
         "TX-target_user-researcher",
-        "TX-product_form-ai_infrastructure_software",
         "TX-product_form-ai_compute_system",
         "TX-technology-fine_tuning"
       ],
@@ -118473,8 +118571,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-technology-code_generation",
         "TX-product_form-model",
+        "TX-technology-code_generation",
         "TX-technology-speech_audio",
         "TX-target_user-business_user",
         "TX-product_form-ai_device",
@@ -118828,6 +118926,9 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-4bfd13f08a2dc975",
+        "EV-9f277593f8bbe7a0",
+        "EV-818b6768b97d114f",
         "EV-99d43689311ebc25",
         "EV-d67ba29bdfe65e82",
         "EV-e1a99aa97c73cc9c",
@@ -118975,14 +119076,14 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-product_form-chip_accelerator",
         "TX-technology-agentic_execution",
+        "TX-product_form-model",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
         "TX-product_form-enterprise_software_platform",
-        "TX-product_form-model",
         "TX-industry-media_entertainment",
-        "TX-product_form-chip_accelerator",
         "TX-industry-manufacturing",
         "TX-use_case-content_creation",
         "TX-technology-open_weights",
@@ -119015,7 +119116,7 @@
         "EN-e71558a14e7ed6ab"
       ],
       "firstSeen": "2026-01-28",
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2026-12-09"
     },
     {
       "id": "EN-866e1f18c9370d5d",
@@ -119407,6 +119508,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-a3a24523e3cec646",
         "EV-f999053d4df423a6",
         "EV-e16ea24e86235bcb",
         "EV-0a0d2b11832f0be5",
@@ -119741,24 +119843,25 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-embodied_ai",
+        "TX-product_form-chip_accelerator",
         "TX-technology-agentic_execution",
+        "TX-product_form-model",
+        "TX-industry-food_hospitality",
+        "TX-technology-embodied_ai",
         "TX-product_form-compute_cloud_service",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
+        "TX-product_form-ai_infrastructure_software",
         "TX-product_form-enterprise_software_platform",
-        "TX-product_form-model",
         "TX-industry-media_entertainment",
-        "TX-product_form-chip_accelerator",
         "TX-use_case-research_discovery",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
         "TX-use_case-physical_automation",
         "TX-industry-manufacturing",
-        "TX-industry-food_hospitality",
         "TX-technology-speech_audio",
         "TX-technology-open_weights",
         "TX-industry-legal_services",
@@ -119782,7 +119885,6 @@
         "TX-use_case-data_analysis",
         "TX-industry-education",
         "TX-technology-multimodal",
-        "TX-product_form-ai_infrastructure_software",
         "TX-industry-government_public_sector",
         "TX-product_form-ai_compute_system",
         "TX-ai_market_application-computing_infrastructure",
@@ -119825,7 +119927,7 @@
         "EN-171fa23d27b5894b"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-02"
+      "lastSeen": "2026-12-09"
     },
     {
       "id": "EN-28d0bd981118a907",
@@ -119909,11 +120011,11 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
+        "TX-product_form-model",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
-        "TX-product_form-model",
         "TX-technology-speech_audio",
         "TX-industry-telecommunications",
         "TX-industry-retail_ecommerce",
@@ -120375,8 +120477,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-product_form-chip_accelerator",
+        "TX-technology-agentic_execution",
         "TX-product_form-ai_infrastructure_software",
         "TX-deployment_model-on_premise"
       ],
@@ -120532,10 +120634,10 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
-        "TX-use_case-software_development",
         "TX-product_form-model",
+        "TX-technology-embodied_ai",
+        "TX-use_case-software_development",
         "TX-use_case-research_discovery",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
@@ -120649,6 +120751,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-9f277593f8bbe7a0",
         "EV-60b3c1dfc82b4869",
         "EV-471935cae3200f2c",
         "EV-638209012a462005",
@@ -120773,6 +120876,7 @@
         "EV-fe63a869fe4cee45",
         "EV-35be62272c77c556",
         "EV-c0a65877001ed413",
+        "EV-91ac71aa6dc52a21",
         "EV-9eaa0fb6398cb15d",
         "EV-fec6117165d02cd1",
         "EV-44b4a5564faf8106",
@@ -121173,17 +121277,17 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-embodied_ai",
+        "TX-product_form-chip_accelerator",
         "TX-technology-agentic_execution",
+        "TX-product_form-model",
+        "TX-technology-embodied_ai",
         "TX-product_form-compute_cloud_service",
         "TX-industry-healthcare_life_sciences",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
-        "TX-product_form-model",
         "TX-industry-media_entertainment",
-        "TX-product_form-chip_accelerator",
         "TX-use_case-research_discovery",
         "TX-technology-open_weights",
         "TX-industry-legal_services",
@@ -121240,7 +121344,7 @@
         "EN-da20c5952dba19d8"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2026-12-09"
     },
     {
       "id": "EN-6fcba5d96a4fadfd",
@@ -121314,9 +121418,9 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
+        "TX-product_form-model",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
-        "TX-product_form-model",
         "TX-technology-open_weights",
         "TX-product_form-end_user_application",
         "TX-deployment_model-cloud"
@@ -121658,8 +121762,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-industry-financial_services",
         "TX-product_form-model",
+        "TX-industry-financial_services",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device"
       ],
@@ -121842,15 +121946,15 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-embodied_ai",
+        "TX-product_form-chip_accelerator",
         "TX-technology-agentic_execution",
+        "TX-product_form-model",
+        "TX-technology-embodied_ai",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
         "TX-product_form-enterprise_software_platform",
-        "TX-product_form-model",
         "TX-industry-media_entertainment",
-        "TX-product_form-chip_accelerator",
         "TX-use_case-research_discovery",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
@@ -122271,8 +122375,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
+        "TX-technology-embodied_ai",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
         "TX-use_case-physical_automation",
@@ -122458,10 +122562,10 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
+        "TX-product_form-model",
         "TX-product_form-compute_cloud_service",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
-        "TX-product_form-model",
         "TX-use_case-physical_automation",
         "TX-industry-telecommunications",
         "TX-target_user-business_user",
@@ -122592,11 +122696,11 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-product_form-chip_accelerator",
         "TX-technology-agentic_execution",
+        "TX-product_form-model",
         "TX-industry-healthcare_life_sciences",
         "TX-industry-financial_services",
-        "TX-product_form-model",
-        "TX-product_form-chip_accelerator",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
         "TX-technology-open_weights",
@@ -122739,12 +122843,12 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-product_form-chip_accelerator",
         "TX-technology-agentic_execution",
+        "TX-product_form-model",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
-        "TX-product_form-model",
-        "TX-product_form-chip_accelerator",
         "TX-product_form-ai_device",
         "TX-deployment_model-cloud",
         "TX-technology-multimodal",
@@ -122987,10 +123091,10 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-product_form-chip_accelerator",
         "TX-technology-agentic_execution",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
-        "TX-product_form-chip_accelerator",
         "TX-technology-guardrails_safety"
       ],
       "relatedEntityIds": [],
@@ -123462,8 +123566,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-use_case-software_development",
         "TX-product_form-model",
+        "TX-use_case-software_development",
         "TX-use_case-content_creation",
         "TX-ai_market_category-infrastructure_compute",
         "TX-industry-automotive_transportation",
@@ -123554,8 +123658,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-embodied_ai",
-        "TX-technology-agentic_execution"
+        "TX-technology-agentic_execution",
+        "TX-technology-embodied_ai"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-07-18",
@@ -124031,7 +124135,7 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-06-04",
-      "lastSeen": "2026-12-06"
+      "lastSeen": "2026-12-09"
     },
     {
       "id": "EN-a4105d5dca667827",
@@ -124336,9 +124440,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-product_form-chip_accelerator",
         "TX-technology-agentic_execution",
         "TX-product_form-compute_cloud_service",
-        "TX-product_form-chip_accelerator",
         "TX-product_form-end_user_application"
       ],
       "relatedEntityIds": [
@@ -124412,8 +124516,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-product_form-enterprise_software_platform",
         "TX-product_form-model",
+        "TX-product_form-enterprise_software_platform",
         "TX-use_case-productivity_enterprise_workflows",
         "TX-technology-retrieval_augmented_generation"
       ],
@@ -124958,9 +125062,9 @@
       "classificationRefs": [
         "TX-technology-agentic_execution",
         "TX-product_form-model",
+        "TX-industry-food_hospitality",
         "TX-technology-on_device",
-        "TX-deployment_model-edge_device",
-        "TX-industry-food_hospitality"
+        "TX-deployment_model-edge_device"
       ],
       "relatedEntityIds": [
         "EN-7d3194f79e645c42",
@@ -124973,7 +125077,7 @@
         "EN-45b5216872656eb3"
       ],
       "firstSeen": "2026-03-12",
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2026-12-09"
     },
     {
       "id": "EN-0502bb9ed34980aa",
@@ -125127,9 +125231,9 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
+        "TX-product_form-model",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
-        "TX-product_form-model",
         "TX-use_case-content_creation",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
@@ -125284,9 +125388,9 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
+        "TX-product_form-model",
         "TX-industry-healthcare_life_sciences",
         "TX-product_form-enterprise_software_platform",
-        "TX-product_form-model",
         "TX-industry-manufacturing",
         "TX-industry-retail_ecommerce",
         "TX-use_case-knowledge_search",
@@ -125596,10 +125700,10 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
-        "TX-industry-healthcare_life_sciences",
-        "TX-product_form-model",
         "TX-product_form-chip_accelerator",
+        "TX-technology-agentic_execution",
+        "TX-product_form-model",
+        "TX-industry-healthcare_life_sciences",
         "TX-industry-manufacturing",
         "TX-industry-retail_ecommerce",
         "TX-technology-fine_tuning"
@@ -125786,9 +125890,9 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
+        "TX-product_form-model",
         "TX-industry-healthcare_life_sciences",
         "TX-industry-financial_services",
-        "TX-product_form-model",
         "TX-technology-multimodal",
         "TX-technology-vision_language"
       ],

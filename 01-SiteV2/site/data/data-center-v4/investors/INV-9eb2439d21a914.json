@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4714,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,20 +61,20 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 17,
+    "current_round_count": 18,
     "historical_or_ambiguous_count": 6,
-    "portfolio_company_count": 16,
+    "portfolio_company_count": 17,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2025-03-31",
-    "latest_disclosed_at": "2026-12-02",
+    "latest_disclosed_at": "2026-12-08",
     "role_counts": {
       "co_lead": 1,
       "historical_or_ambiguous": 6,
-      "lead": 5,
+      "lead": 6,
       "participant": 11
     },
     "round_codes": [
@@ -128,6 +128,11 @@
         "name": "Flapping Airplanes"
       },
       {
+        "entity_id": "EN-dcc8d7506b63db23",
+        "canonical_entity_id": "",
+        "name": "LiteLLM（Berrie AI Incorporated）"
+      },
+      {
         "entity_id": "EN-b81b59c4259c46d6",
         "canonical_entity_id": "",
         "name": "Mirendil"
@@ -169,6 +174,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-26b9206df469728f",
+        "funding_insight_id": "FI-0d9e80134b1469a6",
+        "event_ids": [
+          "EV-18d4155f504180ba"
+        ],
+        "company_entity_id": "EN-dcc8d7506b63db23",
+        "company_canonical_entity_id": "",
+        "company_name": "LiteLLM（Berrie AI Incorporated）",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "$24.7M",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 24700000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "2470 万美元"
+        },
+        "announced_at": "2026-12-08",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-0592ab34c3969048",
+            "source_url": "https://www.prnewswire.com/news-releases/litellm-raises-24-7m-led-by-kleiner-perkins-to-become-the-control-layer-for-enterprise-ai-302960566.html",
+            "source_title": "LiteLLM 获 Kleiner Perkins 领投 2470 万美元融资，成为企业 AI 的控制层",
+            "source_content_hash": "77e834b52ccb81df0a39975706e1910c418883d7bfe3cae6fab3f97e68560263",
+            "quote": "today announced $24.7M in funding led by Kleiner Perkins",
+            "quote_hash": "85dce42767c9ea1d465dbd6ee3874e78bdb36798e9485f9c6f274dcb644b61bf"
+          }
+        ]
+      },
       {
         "activity_id": "IA-039ae9e59e7a89a5",
         "funding_insight_id": "FI-2a29e250f5d426a7",
@@ -1059,6 +1104,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-0592ab34c3969048",
+        "source_url": "https://www.prnewswire.com/news-releases/litellm-raises-24-7m-led-by-kleiner-perkins-to-become-the-control-layer-for-enterprise-ai-302960566.html",
+        "source_title": "LiteLLM 获 Kleiner Perkins 领投 2470 万美元融资，成为企业 AI 的控制层",
+        "source_content_hash": "77e834b52ccb81df0a39975706e1910c418883d7bfe3cae6fab3f97e68560263",
+        "quote": "today announced $24.7M in funding led by Kleiner Perkins",
+        "quote_hash": "85dce42767c9ea1d465dbd6ee3874e78bdb36798e9485f9c6f274dcb644b61bf"
+      },
+      {
         "source_id": "FISRC-101567cac501078c",
         "source_url": "https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
         "source_title": "前谷歌首席科学家Jeff Dean的AI初创公司Discovery Loop完成12亿美元种子轮融资",
@@ -1277,6 +1330,10 @@
           "source_id": "kp_about"
         },
         {
+          "description": "融资来源记录：LiteLLM（Berrie AI Incorporated） · 轮次未披露 · 2026-12-08 · 本轮领投 · $24.7M。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-0592ab34c3969048"
+        },
+        {
           "description": "融资来源记录：Discovery Loop · 种子轮 · 2026-12-02 · 本轮参投 · $1.2 billion。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-101567cac501078c"
         },
@@ -1304,6 +1361,14 @@
           "quote_hash": "ef9f5d49eeaa7661a644ec18334f865187a5bd9565cfd4e41c5149c6687ae704"
         },
         {
+          "source_id": "FISRC-0592ab34c3969048",
+          "source_url": "https://www.prnewswire.com/news-releases/litellm-raises-24-7m-led-by-kleiner-perkins-to-become-the-control-layer-for-enterprise-ai-302960566.html",
+          "source_title": "LiteLLM 获 Kleiner Perkins 领投 2470 万美元融资，成为企业 AI 的控制层",
+          "source_content_hash": "77e834b52ccb81df0a39975706e1910c418883d7bfe3cae6fab3f97e68560263",
+          "quote": "today announced $24.7M in funding led by Kleiner Perkins",
+          "quote_hash": "85dce42767c9ea1d465dbd6ee3874e78bdb36798e9485f9c6f274dcb644b61bf"
+        },
+        {
           "source_id": "FISRC-101567cac501078c",
           "source_url": "https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
           "source_title": "前谷歌首席科学家Jeff Dean的AI初创公司Discovery Loop完成12亿美元种子轮融资",
@@ -1318,14 +1383,6 @@
           "source_content_hash": "0beb9045d104b2aba43b3330b0a1eb2af397cf85f3c4b9383b93dd424fc4ba13",
           "quote": "announced $12 million in seed funding led by Kleiner Perkins, with participation from SignalFire and SV Angel",
           "quote_hash": "4c7ade77ae334d3121a8a7a64686dff2c6eb9df9ad93a4c20f672cbdc31faefb"
-        },
-        {
-          "source_id": "FISRC-9aa7e0bbc5d3e7a1",
-          "source_url": "https://www.prnewswire.com/news-releases/voyage-labs-raises-12m-to-build-atlas-a-personal-ai-agent-that-helps-people-experience-more-of-the-world-302941872.html",
-          "source_title": "Voyage Labs Raises $12M to Build Atlas, a Personal AI Agent That Helps People Experience More of the World",
-          "source_content_hash": "9aa4fd32cfa8aad0",
-          "quote": "raised $12 million in seed funding led by Kleiner Perkins, with participation from SignalFire, SV Angel and several prominent angel investors",
-          "quote_hash": "f275497432650b4bc34b246ef8f6a82b77c19c47a1c1f4d3b7b686f11f62bf03"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -1336,7 +1393,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[17].role": {
+        "activities[18].role": {
           "text": "Seed 参投",
           "source_hash": "5a82b6b5ec5714f4399d33f301da7f41a22fc3218a4bca553666f08acc0877ac",
           "provider": "deepseek",

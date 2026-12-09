@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4714,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,18 +61,18 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 3,
+    "current_round_count": 4,
     "historical_or_ambiguous_count": 3,
-    "portfolio_company_count": 3,
+    "portfolio_company_count": 4,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2025-03-31",
-    "latest_disclosed_at": "2026-08-06",
+    "latest_disclosed_at": "2026-12-02",
     "role_counts": {
-      "co_lead": 1,
+      "co_lead": 2,
       "historical_or_ambiguous": 3,
       "lead": 1,
       "participant": 1
@@ -80,9 +80,15 @@
     "round_codes": [
       "series_b",
       "series_c",
-      "series_d"
+      "series_d",
+      "undisclosed"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-1975f83105d9a3fe",
+        "canonical_entity_id": "",
+        "name": "Antseed"
+      },
       {
         "entity_id": "EN-373da2ec629326c0",
         "canonical_entity_id": "",
@@ -100,6 +106,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-ff258e9aa569e7cc",
+        "funding_insight_id": "FI-5769f9e7c1d887a7",
+        "event_ids": [
+          "EV-36e026a367d58e8e"
+        ],
+        "company_entity_id": "EN-1975f83105d9a3fe",
+        "company_canonical_entity_id": "",
+        "company_name": "Antseed",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "$3.3 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 3300000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "330 万美元"
+        },
+        "announced_at": "2026-12-02",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮联合领投",
+        "role_code": "co_lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-b3321584448a637a",
+            "source_url": "https://www.tokenpost.com/news/business/66505",
+            "source_title": "Antseed 完成 330 万美元融资，由 1confirmation 和 Spark Capital 领投",
+            "source_content_hash": "e97f67ab7724139ee5a9f0f573ef38f919aa9f4ac0ee39bbb332e8b91d595539",
+            "quote": "Antseed raised $3.3 million in a funding round co-led by 1confirmation and Spark Capital",
+            "quote_hash": "1465838300f09a5bbb9f7a770e2b6819ca4ed1027af0c35439eb5371f08768c0"
+          }
+        ]
+      },
       {
         "activity_id": "IA-ba0f020c5ac1df07",
         "funding_insight_id": "FI-0df914fcc4086c90",
@@ -327,6 +373,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-b3321584448a637a",
+        "source_url": "https://www.tokenpost.com/news/business/66505",
+        "source_title": "Antseed 完成 330 万美元融资，由 1confirmation 和 Spark Capital 领投",
+        "source_content_hash": "e97f67ab7724139ee5a9f0f573ef38f919aa9f4ac0ee39bbb332e8b91d595539",
+        "quote": "Antseed raised $3.3 million in a funding round co-led by 1confirmation and Spark Capital",
+        "quote_hash": "1465838300f09a5bbb9f7a770e2b6819ca4ed1027af0c35439eb5371f08768c0"
+      },
+      {
         "source_id": "FISRC-a967da2448674734",
         "source_url": "https://siliconangle.com/2026/08/06/optical-networking-startup-lumilens-launches-900m-funding/",
         "source_title": "光网络初创公司Lumilens以9亿美元资金启动",
@@ -421,6 +475,10 @@
           "source_id": "spark_partner"
         },
         {
+          "description": "融资来源记录：Antseed · 轮次未披露 · 2026-12-02 · 本轮联合领投 · $3.3 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-b3321584448a637a"
+        },
+        {
           "description": "融资来源记录：Lumilens Inc. · C轮 · 2026-08-06 · 本轮联合领投 · $900M。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-a967da2448674734"
         },
@@ -478,6 +536,14 @@
           "quote_hash": "d8cebc182257144e675c36c81540abca987cb50c3db630736c4156910e7e7e84"
         },
         {
+          "source_id": "FISRC-b3321584448a637a",
+          "source_url": "https://www.tokenpost.com/news/business/66505",
+          "source_title": "Antseed 完成 330 万美元融资，由 1confirmation 和 Spark Capital 领投",
+          "source_content_hash": "e97f67ab7724139ee5a9f0f573ef38f919aa9f4ac0ee39bbb332e8b91d595539",
+          "quote": "Antseed raised $3.3 million in a funding round co-led by 1confirmation and Spark Capital",
+          "quote_hash": "1465838300f09a5bbb9f7a770e2b6819ca4ed1027af0c35439eb5371f08768c0"
+        },
+        {
           "source_id": "FISRC-a967da2448674734",
           "source_url": "https://siliconangle.com/2026/08/06/optical-networking-startup-lumilens-launches-900m-funding/",
           "source_title": "光网络初创公司Lumilens以9亿美元资金启动",
@@ -492,14 +558,6 @@
           "source_content_hash": "2cff7bb3dd7cdd322441afbee191b44f945f92beebfc451f70a4eb2aa5e138c6",
           "quote": "Participants include Spark Capital, Daniel Gross and Nat Friedman’s fund, Patrick and John Collison, Triatomic Capital, Harpoon Ventures, Andrej Karpathy, Dwarkesh Patel, and others.",
           "quote_hash": "f9c420645022484a3cf7b40de0f2d9f7f6fb7a023bf4533cb6ea80cf33bd2b4a"
-        },
-        {
-          "source_id": "FISRC-e80cfbcccb0ffdce",
-          "source_url": "https://techcrunch.com/2026/02/24/nvidia-challenger-ai-chip-startup-matx-raised-500m/",
-          "source_title": "Nvidia challenger AI chip startup MatX raised $500M",
-          "source_content_hash": "296df8014db458cc",
-          "quote": "Other investors in the round include Marvell Technology, NFDG, Spark Capital, and Stripe co-founders Patrick Collison and John Collison",
-          "quote_hash": "c0746d402cad00a6dadd4ea97d380a0318d92843bfe117ec98a40bef3be3e71d"
         }
       ],
       "last_verified_at": "2026-09-26",

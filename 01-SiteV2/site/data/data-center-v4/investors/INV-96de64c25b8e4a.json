@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4714,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,18 +61,18 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 10,
+    "current_round_count": 11,
     "historical_or_ambiguous_count": 3,
-    "portfolio_company_count": 9,
+    "portfolio_company_count": 10,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2025-01",
-    "latest_disclosed_at": "2026-11-11",
+    "latest_disclosed_at": "2026-12-07",
     "role_counts": {
-      "co_lead": 1,
+      "co_lead": 2,
       "historical_or_ambiguous": 3,
       "participant": 9
     },
@@ -104,6 +104,11 @@
         "name": "Cognition AI"
       },
       {
+        "entity_id": "EN-77409a021e8daf4b",
+        "canonical_entity_id": "",
+        "name": "DatologyAI"
+      },
+      {
         "entity_id": "FICO-etched",
         "canonical_entity_id": "",
         "name": "Etched"
@@ -130,6 +135,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-8ef21af1342c8b8c",
+        "funding_insight_id": "FI-471134cb23e8ff05",
+        "event_ids": [
+          "EV-19677779f27c13c3"
+        ],
+        "company_entity_id": "EN-77409a021e8daf4b",
+        "company_canonical_entity_id": "",
+        "company_name": "DatologyAI",
+        "round": "B轮",
+        "round_code": "series_b",
+        "round_original": "Series B",
+        "amount_original": "$100 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 100000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1 亿美元"
+        },
+        "announced_at": "2026-12-07",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮联合领投",
+        "role_code": "co_lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-88bc6571e1c92680",
+            "source_url": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
+            "source_title": "AI 数据初创公司 Datology 以 10 亿美元估值融资 1 亿美元",
+            "source_content_hash": "65bbfcf1b686e2f6a07e29c1fabf2262e3be072f71bf3ae1ccf7629422e950f3",
+            "quote": "Bain Capital Ventures and New Enterprise Associates co-led the Series B round.",
+            "quote_hash": "8222e8d192382230b698b7f9e517916ae3ce9fab6f53fe182740385fbf506bfc"
+          }
+        ]
+      },
       {
         "activity_id": "IA-cdf7fb5c322e16ba",
         "funding_insight_id": "FI-70d164861fee0af8",
@@ -632,6 +677,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-88bc6571e1c92680",
+        "source_url": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
+        "source_title": "AI 数据初创公司 Datology 以 10 亿美元估值融资 1 亿美元",
+        "source_content_hash": "65bbfcf1b686e2f6a07e29c1fabf2262e3be072f71bf3ae1ccf7629422e950f3",
+        "quote": "Bain Capital Ventures and New Enterprise Associates co-led the Series B round.",
+        "quote_hash": "8222e8d192382230b698b7f9e517916ae3ce9fab6f53fe182740385fbf506bfc"
+      },
+      {
         "source_id": "FISRC-59233bfbeb9628bf",
         "source_url": "https://dealroom.co/news/171711-fractile-raises-720m-series-c-at-6-5b-to-challenge-nvidia-on-ai-chips/",
         "source_title": "Fractile raises $720M at a $7B valuation as Britain backs its bid to take on Nvidia in AI inference chips",
@@ -789,16 +842,16 @@
           "source_id": "bain_ventures"
         },
         {
+          "description": "融资来源记录：DatologyAI · B轮 · 2026-12-07 · 本轮联合领投 · $100 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-88bc6571e1c92680"
+        },
+        {
           "description": "融资来源记录：Fractile · C轮 · 2026-11-11 · 本轮参投 · $720 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-59233bfbeb9628bf"
         },
         {
           "description": "融资来源记录：Charta Health · B轮 · 2026-11-10 · 本轮参投 · $55 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-e5678cb427ad6e69"
-        },
-        {
-          "description": "融资来源记录：Modal · D轮 · 2026-10-14 · 本轮参投 · $750 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-b54b83abf2f3608c"
         }
       ],
       "contacts": [
@@ -870,6 +923,14 @@
           "quote_hash": "8e973d500d2e3e18b63efcde4308fd116c686f878b846379039b8f90cf9bd061"
         },
         {
+          "source_id": "FISRC-88bc6571e1c92680",
+          "source_url": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
+          "source_title": "AI 数据初创公司 Datology 以 10 亿美元估值融资 1 亿美元",
+          "source_content_hash": "65bbfcf1b686e2f6a07e29c1fabf2262e3be072f71bf3ae1ccf7629422e950f3",
+          "quote": "Bain Capital Ventures and New Enterprise Associates co-led the Series B round.",
+          "quote_hash": "8222e8d192382230b698b7f9e517916ae3ce9fab6f53fe182740385fbf506bfc"
+        },
+        {
           "source_id": "FISRC-59233bfbeb9628bf",
           "source_url": "https://dealroom.co/news/171711-fractile-raises-720m-series-c-at-6-5b-to-challenge-nvidia-on-ai-chips/",
           "source_title": "Fractile raises $720M at a $7B valuation as Britain backs its bid to take on Nvidia in AI inference chips",
@@ -884,14 +945,6 @@
           "source_content_hash": "745052fe5fb1b81cc50c9c8709f4d34889d365592744683070a0e85a65cf7f3d",
           "quote": "Existing investors Madrona, Bain Capital Ventures, and South Park Commons also participated, alongside QuantumLight.",
           "quote_hash": "5ae9bf3feaac941e73806185ccc31d1968dd05322dcc1a502ccb60c4fd53d831"
-        },
-        {
-          "source_id": "FISRC-b54b83abf2f3608c",
-          "source_url": "https://modal.com/blog/1-billion-annualized-run-rate-series-d",
-          "source_title": "Modal crosses $1B in Annualized Run Rate and raises $750M Series D",
-          "source_content_hash": "ef996bef620416ce",
-          "quote": "including Menlo Ventures, General Catalyst, Redpoint, Lux Capital, Amplify Partners, and Bain Capital Ventures.",
-          "quote_hash": "70643ce7995b337732d2320fe1a0146d9b001afb6cf48b6fd70308dddf300333"
         }
       ],
       "coverage_status": "researched",

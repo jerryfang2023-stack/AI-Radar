@@ -1,0 +1,75 @@
+{
+  "verification": {
+    "version": "FINANCING-VERIFICATION-1",
+    "status": "completed",
+    "counts": {
+      "total": 1419,
+      "verified": 0,
+      "excluded": 44,
+      "reviewed": 0,
+      "pending": 1375
+    },
+    "ledger": "verification.json",
+    "deferred_research": [
+      {
+        "event_id": "EV-a30a1bbeff29178e",
+        "reason": "research_sources_insufficient",
+        "input_hash": "97df331b656779a7c539067b3d3627923baf036a9687ae6bed247529f50644be"
+      },
+      {
+        "event_id": "EV-7d7a22a46e8945be",
+        "reason": "research_sources_insufficient",
+        "input_hash": "89455ddc49798857780e2b7cea7041fd12421809c69ee1366b02c30ae540d680"
+      },
+      {
+        "event_id": "EV-1e5a9dfd259633a9",
+        "reason": "research_sources_insufficient",
+        "input_hash": "151bd0257d8f4259608431307ba1db52200c0d0f466f5a56f52993a9a1ec0c16"
+      },
+      {
+        "event_id": "EV-a3a24523e3cec646",
+        "reason": "research_sources_insufficient",
+        "input_hash": "e6c691ce672652aac6717835890b13b7c44156736efc992abed8e4505bc4e2fd"
+      },
+      {
+        "event_id": "EV-a506090ca11433a5",
+        "reason": "research_sources_insufficient",
+        "input_hash": "16157da8ca7922a973265079e93e978a34efeed197618ccf3a47caef6069a17e"
+      },
+      {
+        "event_id": "EV-aa08f8a1d0db32d0",
+        "reason": "research_sources_insufficient",
+        "input_hash": "df129b741d6b893fca500add7da9cbc1742739aeb166ef51600fb901bccb865a"
+      },
+      {
+        "event_id": "EV-16c693fd8ab7a617",
+        "reason": "research_sources_insufficient",
+        "input_hash": "196f74f043a968026491e9e05694da93e5c94c51d9458cff0483ab4848a713aa"
+      },
+      {
+        "event_id": "EV-4bfd13f08a2dc975",
+        "reason": "research_sources_insufficient",
+        "input_hash": "1d261fca108c1e4fbc49d59f251bd3720750ed83e2abe513419eeaf6c3ef7f63"
+      },
+      {
+        "event_id": "EV-7bad886be59e53ab",
+        "reason": "research_sources_insufficient",
+        "input_hash": "eea0f077a60e611c17f6b5260bc78137ab38acf7ac75010f6f443b13df6e371c"
+      }
+    ]
+  },
+  "version": "FINANCING-MONITOR-1",
+  "date": "2026-12-09",
+  "status": "ready_for_review",
+  "counts": {
+    "leads": 481,
+    "accepted_originals": 134,
+    "pending": 251,
+    "excluded": 96
+  },
+  "next": "merge_pages_portal_and_live_parity",
+  "generated_at": "2026-12-09T02:58:53.930Z",
+  "responsible_recovery": "responsible-source-review.json",
+  "recovered_from_accepted_data": true,
+  "no_discovery_recollection": true
+}
