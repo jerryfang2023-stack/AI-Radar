@@ -3345,3 +3345,32 @@ test('market totals in background do not block explicit company funding headline
   const title='11 Companies Raised More Than Half Of November’s $50B In Startup Funding';
   assert.notEqual(eventSourceEligibility({published_at:'2026-12-07',clean_text:'Acme develops AI software and raised $12 million.'},{source_url:'https://example.com/acme'},title,'2026-12-08',{eventType:'funding'}).reason,'market_overview_not_company_funding_source');
 });
+
+
+test('relative-year historical rounds cannot acquire an analysis article publication date', () => {
+  const title = '警惕OpenAI，成为AI产业下一个「大雷」';
+  const check = (body, publishedAt = '2026-12-04', headline = title) => eventSourceEligibility(
+    {published_at:publishedAt, clean_text:body}, {source_url:'https://example.com/analysis'},
+    headline, '2026-12-09', {eventType:'funding'},
+  );
+  for (const body of [
+    '今年3月，OpenAI顶着8520亿美元估值，一口气融了1220亿美元。OpenAI最新一轮200亿美元的融资却迟迟无法完成。据彭博社11月6日报道，OpenAI当时仅完成约110亿美元的融资。',
+    '今年3月，Acme完成了1200万美元融资。Acme新一轮尚未完成融资。',
+    '去年12月，Acme完成了1200万美元融资。',
+    '前年3月，Acme募得1200万美元。',
+  ]) {
+    assert.equal(check(body).reason, 'historical_funding_reference_requires_original_date', body);
+  }
+  for (const body of [
+    '今年12月，Acme完成了1200万美元融资。',
+    '据彭博社12月3日报道，Acme完成了1200万美元融资。',
+    '今年13月，Acme完成了1200万美元融资。',
+    'Acme完成了1200万美元融资。',
+    '今年3月，Acme完成了1200万美元融资。Acme今日宣布完成2000万美元新一轮融资。',
+  ]) {
+    assert.notEqual(check(body).reason, 'historical_funding_reference_requires_original_date', body);
+  }
+  for (const headline of ['Acme宣布完成新一轮融资', 'Acme raises $20 million in Series A financing']) {
+    assert.equal(check('今年3月，Acme完成了1200万美元融资。', '2026-12-04', headline).accepted, true, headline);
+  }
+});

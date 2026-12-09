@@ -305,12 +305,19 @@ function eventSourceEligibility(raw, artifact, title, dataDate = "", options = {
   // Defer only when every completed-funding sentence has an explicit older
   // year/month; an undated/current announcement remains a separate candidate.
   if (options.eventType === "funding" && /^\d{4}-\d{2}-\d{2}$/u.test(publishedDate)
-      && !/(?:完成|宣布|获得|获).{0,24}融资|融资.{0,12}(?:完成|交割|到账)/u.test(title)) {
+      && !/(?:完成|宣布|获得|获).{0,24}融资|融资.{0,12}(?:完成|交割|到账)|\b(?:raises?|raised|secured|closes?|closed)\b/iu.test(title)) {
     const fundingSentences = sourceLead.split(/[。！？\n]/u)
-      .filter(sentence => /(?:完成|宣布|获得|获|筹集).{0,28}(?:融资|轮)/u.test(sentence));
+      .filter(sentence => /(?:完成|宣布|获得|获|筹集).{0,28}(?:融资|轮)|(?:融了|融得|募得).{0,28}(?:美元|人民币|融资|轮)/u.test(sentence)
+        && !/(?:尚未|未能|未|无法|难以).{0,6}完成/u.test(sentence));
     if (fundingSentences.length && fundingSentences.every(sentence => {
-      const month = sentence.match(/(\d{4})\s*年\s*(1[0-2]|0?[1-9])\s*月/u);
-      return month && `${month[1]}-${month[2].padStart(2, "0")}` < publishedDate.slice(0, 7);
+      const month = sentence.match(/(?:(\d{4})\s*年|(今年|去年|前年))\s*(1[0-2]|0?[1-9])\s*月/u);
+      if (month) {
+        const year = month[1] || String(Number(publishedDate.slice(0, 4))
+          - { 今年: 0, 去年: 1, 前年: 2 }[month[2]]);
+        return `${year}-${month[3].padStart(2, "0")}` < publishedDate.slice(0, 7);
+      }
+      const datedMonth = sentence.match(/(?:^|[^\d年])(1[0-2]|0?[1-9])\s*月\s*(?:0?[1-9]|[12]\d|3[01])\s*日/u);
+      return datedMonth && Number(datedMonth[1]) < Number(publishedDate.slice(5, 7));
     })) return { accepted: false, reason: "historical_funding_reference_requires_original_date" };
   }
   // A target or its adjustment is not proceeds from a completed financing.
