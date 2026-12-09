@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4715,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -54,25 +54,27 @@
   },
   "institution": {
     "id": "INV-29dba14fb09f8a",
-    "name": "daphni",
-    "aliases": [],
+    "name": "Daphni",
+    "aliases": [
+      "daphni"
+    ],
     "canonical_entity_id": null,
     "investor_kind": "unverified_investor",
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-03-12",
-    "latest_disclosed_at": "2026-03-12",
+    "latest_disclosed_at": "2026-12-03",
     "role_counts": {
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
       "seed"
@@ -82,9 +84,54 @@
         "entity_id": "EN-a83a3af1a4866fd5",
         "canonical_entity_id": "",
         "name": "Advanced Machine Intelligence Labs (AMI Labs)"
+      },
+      {
+        "entity_id": "FICO-ab8d05ffb6509740",
+        "canonical_entity_id": "",
+        "name": "Fly Media"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-37fad6a4d4faa5cf",
+        "funding_insight_id": "FI-72db81e6d54e4547",
+        "event_ids": [
+          "EV-818b6768b97d114f"
+        ],
+        "company_entity_id": "FICO-ab8d05ffb6509740",
+        "company_canonical_entity_id": "",
+        "company_name": "Fly Media",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$10 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 10000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1000 万美元"
+        },
+        "announced_at": "2026-12-03",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-bdad5d6f15ce424e",
+            "source_url": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/",
+            "source_title": "独家：巴西Fly Media融资1000万美元，将其动画角色引入美国",
+            "source_content_hash": "256ed849ff1461700a78868a2948bf409447e72ed1b1903f067a3748f1cc1359",
+            "quote": "FJ Labs, Daphni and early Spotify investor and former executive vice president at Warner Music Group Alex Zubillaga participated, along with Big Bets, Norte Ventures, MAYA Capital, Alter VC, Valutia, OneVC and Paros Ventures.",
+            "quote_hash": "9c432e3ce846badd93494d238197d4a908ecac1968e43c45999aa3b9a798e758"
+          }
+        ]
+      },
       {
         "activity_id": "IA-bd354653fa87f7d4",
         "funding_insight_id": "FI-9c3c02658ff94312",
@@ -128,6 +175,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-bdad5d6f15ce424e",
+        "source_url": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/",
+        "source_title": "独家：巴西Fly Media融资1000万美元，将其动画角色引入美国",
+        "source_content_hash": "256ed849ff1461700a78868a2948bf409447e72ed1b1903f067a3748f1cc1359",
+        "quote": "FJ Labs, Daphni and early Spotify investor and former executive vice president at Warner Music Group Alex Zubillaga participated, along with Big Bets, Norte Ventures, MAYA Capital, Alter VC, Valutia, OneVC and Paros Ventures.",
+        "quote_hash": "9c432e3ce846badd93494d238197d4a908ecac1968e43c45999aa3b9a798e758"
+      },
+      {
         "source_id": "FISRC-f7589987753ab2c6",
         "source_url": "https://www.linkedin.com/posts/cathay-innovation_ami-labs-x-cathay-innovation-activity-7437049850921152513-l6Ou",
         "source_title": "AMI Labs Secures €890M Seed Round Led by [Your Company] | Cathay Innovation posted on the topic | LinkedIn",
@@ -159,6 +214,10 @@
       "milestones": [],
       "track_record": [
         {
+          "description": "融资来源记录：Fly Media · 种子轮 · 2026-12-03 · 本轮参投 · $10 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-bdad5d6f15ce424e"
+        },
+        {
           "description": "融资来源记录：Advanced Machine Intelligence Labs (AMI Labs) · 种子轮 · 2026-03-12 · 本轮参投 · 10.3亿美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-f7589987753ab2c6"
         }
@@ -184,6 +243,14 @@
           "source_content_hash": "9a1c45bfbc2e1e6101f67458bebbe47fd14dfe7a0eb32f12b2f5f3ed0fb2bc82",
           "quote": "3 active funds with 3 different strategies",
           "quote_hash": "dce1d215d20ce9f77cf5e8de5c7ab1aebee905daa2d6c3ec7be7ff86c1bab8db"
+        },
+        {
+          "source_id": "FISRC-bdad5d6f15ce424e",
+          "source_url": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/",
+          "source_title": "独家：巴西Fly Media融资1000万美元，将其动画角色引入美国",
+          "source_content_hash": "256ed849ff1461700a78868a2948bf409447e72ed1b1903f067a3748f1cc1359",
+          "quote": "FJ Labs, Daphni and early Spotify investor and former executive vice president at Warner Music Group Alex Zubillaga participated, along with Big Bets, Norte Ventures, MAYA Capital, Alter VC, Valutia, OneVC and Paros Ventures.",
+          "quote_hash": "9c432e3ce846badd93494d238197d4a908ecac1968e43c45999aa3b9a798e758"
         },
         {
           "source_id": "FISRC-f7589987753ab2c6",

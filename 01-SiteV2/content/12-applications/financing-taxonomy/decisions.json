@@ -43303,7 +43303,392 @@
       "provider": "deepseek",
       "model": "deepseek-flash",
       "generated_at": "2026-12-08T02:54:25.490Z"
+    },
+    "EV-19677779f27c13c3": {
+      "id": "EV-19677779f27c13c3",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "developer-data",
+      "subsector_id": "data-services",
+      "product_form_id": "developer-platform",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        1,
+        2,
+        3
+      ],
+      "rationale": "DatologyAI 为 AI 团队提供训练数据筛选与精炼软件，属数据标注与合成类开发数据服务。",
+      "input_hash": "a8c839000163119c3b6d93cedb25da7fa8528b37d0ff6870de85b7bd39e67921",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-c03e375e4b164e4a",
+          "quote": "DatologyAI is the frontier data research lab building the data refinery that AI teams use to curate high-quality data to train their own models"
+        },
+        {
+          "source_id": "FISRC-c03e375e4b164e4a",
+          "quote": "Datology Curation Studio makes our frontier data curation engine available as a straightforward, guided experience, with presets and automation on top of our algorithms"
+        },
+        {
+          "source_id": "FISRC-88bc6571e1c92680",
+          "quote": "The company sells software that selects and generates training data inside a customer's own cloud"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-09T00:50:31.978Z"
+    },
+    "EV-348c7f80ca41f62e": {
+      "id": "EV-348c7f80ca41f62e",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "enterprise",
+      "subsector_id": "cybersecurity",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        1,
+        2,
+        3
+      ],
+      "rationale": "Formal 提供端点与云环境连接监控及安全策略管理平台，属企业网络安全产品。",
+      "input_hash": "31ac59d216f3679db9e601a3725ee2001cd6a122e3858d58de9b918c7fbd2146",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-996b8597496bdd44",
+          "quote": "Formal Endpoint, an egress-proxy that monitors connections from employee devices and cloud environments"
+        },
+        {
+          "source_id": "FISRC-996b8597496bdd44",
+          "quote": "Formal Connector, a reverse-proxy that protects sensitive systems"
+        },
+        {
+          "source_id": "FISRC-996b8597496bdd44",
+          "quote": "Formal Control Plane, a central platform for managing security policies"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-09T00:50:31.978Z"
+    },
+    "EV-dc4086da01c6d89e": {
+      "id": "EV-dc4086da01c6d89e",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "models",
+      "subsector_id": "general-models",
+      "product_form_id": "model-api",
+      "customer_ids": [
+        "developer",
+        "consumer"
+      ],
+      "evidence_indices": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "rationale": "OpenAI 研发并部署通用人工智能模型，ChatGPT、Codex、Whisper 均基于其基础模型。",
+      "input_hash": "7abbbe859b4786b2d47fa33d9569c8d214c8f7b4d4f3e5753ea753e675cf3565",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-c4dfd08ec547eb08",
+          "quote": "OpenAI is an AI research and deployment company dedicated to ensuring that general-purpose artificial intelligence benefits all of humanity."
+        },
+        {
+          "source_id": "FISRC-e544cbbb6ef7808d",
+          "quote": "ChatGPT: An AI chatbot that generates text and answers to user prompts and questions."
+        },
+        {
+          "source_id": "FISRC-e544cbbb6ef7808d",
+          "quote": "Codex: Codex is like ChatGPT but for code. It’s trained on tons of code in different programming languages to simplify the coding process for developers"
+        },
+        {
+          "source_id": "FISRC-e544cbbb6ef7808d",
+          "quote": "Whisper: Whisper is an automatic speech recognition tool that’s trained on audio data in dozens of languages so that it can transcribe and translate speech."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-09T00:50:31.978Z"
+    },
+    "EV-aed0fab261e78e21": {
+      "id": "EV-aed0fab261e78e21",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "industry",
+      "subsector_id": "commerce",
+      "product_form_id": "consumer-software",
+      "customer_ids": [
+        "consumer",
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        2,
+        3
+      ],
+      "rationale": "Bites 是 AI 原生餐饮订购平台，连接食客与餐厅，属电商零售与供应链行业应用。",
+      "input_hash": "40bbb654c5253a30c388b3014584d5caa4ec2b324d5eece134d79b82c93cd48b",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-50454235b460d28e",
+          "quote": "Bites, an AI-native food ordering platform, has raised $6 million in a seed funding round led by Google Ventures to fuel its national expansion, even as the company says it doesn’t actually need the capital to grow."
+        },
+        {
+          "source_id": "FISRC-50454235b460d28e",
+          "quote": "Bites is reducing costs by connecting diners directly with restaurants through their existing websites and point-of-sale (POS) systems, while still allowing users to order from multiple restaurants in one place. The startup charges customers and restaurants $1 each per order, and delivery orders are fulfilled through the restaurant’s third-party delivery provider."
+        },
+        {
+          "source_id": "FISRC-50454235b460d28e",
+          "quote": "The startup’s platform is currently compatible with ChatGPT, and it plans to explore distribution partnerships with Gemini, Meta’s Muse, Instinct, and Grok."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-09T00:50:31.978Z"
+    },
+    "EV-a3c09cf53cad32da": {
+      "id": "EV-a3c09cf53cad32da",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "enterprise",
+      "subsector_id": "operations",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        2,
+        3,
+        4
+      ],
+      "rationale": "Concept 的 Operator 是替代人工员工的 AI 智能体，需入职式配置，属企业业务流程智能体。",
+      "input_hash": "4c5fb54c414b02461c5901865ca9c07bf602e601a1678d5b6ad2d300a29bd240",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-0f00f103776920d1",
+          "quote": "Operator, an AI agent designed to substitute for a human worker"
+        },
+        {
+          "source_id": "FISRC-0f00f103776920d1",
+          "quote": "Operator requires a full onboarding process, similar to what you would provide to a new employee"
+        },
+        {
+          "source_id": "FISRC-0f00f103776920d1",
+          "quote": "Concept pre-trained Operator with an emphasis on communication skills"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-09T00:50:31.978Z"
+    },
+    "EV-2b40f6b798d7bbbc": {
+      "id": "EV-2b40f6b798d7bbbc",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "industry",
+      "subsector_id": "financial-services",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        1,
+        2
+      ],
+      "rationale": "面向财险承运商和MGA的AI理赔处理平台，属金融保险行业AI。",
+      "input_hash": "02e24470f18d0238a04fce4279da98d975d4225e53d69d767499f7d2d9eb33b4",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-6c6887074adc0092",
+          "quote": "Hesper AI is an AI claims resolution platform for property and casualty carriers, TPAs and MGAs."
+        },
+        {
+          "source_id": "FISRC-58ff3f1557924c33",
+          "quote": "uses AI agents to review claim files, verify policy coverage, validate documents and examine claimant histories before preparing cases for resolution."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-09T00:50:32.319Z"
+    },
+    "EV-818b6768b97d114f": {
+      "id": "EV-818b6768b97d114f",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "consumer",
+      "subsector_id": "content-creation",
+      "product_form_id": "consumer-software",
+      "customer_ids": [
+        "consumer"
+      ],
+      "evidence_indices": [
+        0,
+        1
+      ],
+      "rationale": "用AI软件将脚本转为动画视频并在社交平台发布内容。",
+      "input_hash": "f049440ed15e33dfee81eb5daddebf4a01a9c775f6537b6076a6cac270df3d85",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-bdad5d6f15ce424e",
+          "quote": "Malu is one of several animated characters created by Fly Media, a Brazilian company that uses AI to make videos for YouTube, TikTok and Instagram."
+        },
+        {
+          "source_id": "FISRC-bdad5d6f15ce424e",
+          "quote": "Fly Media’s creators write the stories and use the company’s AI software, Fly Studio, to turn their scripts into videos."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-09T00:50:32.319Z"
+    },
+    "EV-36e026a367d58e8e": {
+      "id": "EV-36e026a367d58e8e",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "compute",
+      "subsector_id": "compute-cloud",
+      "product_form_id": "developer-platform",
+      "customer_ids": [
+        "developer",
+        "business"
+      ],
+      "evidence_indices": [
+        1,
+        2,
+        5
+      ],
+      "rationale": "开放AI推理网络，提供网关与API密钥供应用调用模型。",
+      "input_hash": "4036ab15cdc680dcdd537d49d2ff850fa8eee9b37bc38e3e66d97d38b3a99d7e",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-4fce6af1b2bf215d",
+          "quote": "Antseed is the open intelligence network. Anyone can provide AI directly to buyers. Providers compete for every request, and you choose who serves you."
+        },
+        {
+          "source_id": "FISRC-4fce6af1b2bf215d",
+          "quote": "Run your own Antseed gateway and manage it from a web console. Give people and apps their own API keys with budgets and model limits, fund a workspace by card or USDC, see usage and logs, and point any OpenAI- or Anthropic-compatible tool at one base URL."
+        },
+        {
+          "source_id": "FISRC-4fce6af1b2bf215d",
+          "quote": "Headless machines, scripts and CI. antseed buyer start runs the local buyer proxy at http://localhost:8377/v1, with no console, keys or budgets."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-09T00:50:32.319Z"
+    },
+    "EV-30fafadb6994b6bb": {
+      "id": "EV-30fafadb6994b6bb",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "industry",
+      "subsector_id": "commerce",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        2,
+        4,
+        5
+      ],
+      "rationale": "面向餐厅的POS与运营平台，内置AI助手处理餐厅工作流。",
+      "input_hash": "8531d0e28d4a898b1dbd4bd17e59455b986afbe4d046b0ea3e833b1986ede380",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-d048a6f0d061c121",
+          "quote": "Papaya sells a platform for restaurants, cafés and bars that combines point-of-sale, payments, QR ordering, inventory tools, customer loyalty functions, analytics and third-party integrations."
+        },
+        {
+          "source_id": "FISRC-d048a6f0d061c121",
+          "quote": "At the centre of the product is Pip, which Papaya describes as an assistant that carries out tasks within restaurant workflows."
+        },
+        {
+          "source_id": "FISRC-d048a6f0d061c121",
+          "quote": "The tool can create menu items, generate product photos, suggest price changes and flag suspicious transactions."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-09T00:50:32.319Z"
+    },
+    "EV-f5c0a1346d9729ef": {
+      "id": "EV-f5c0a1346d9729ef",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "compute",
+      "subsector_id": "compute-cloud",
+      "product_form_id": "compute",
+      "customer_ids": [
+        "developer",
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        2,
+        5
+      ],
+      "rationale": "用AI智能体优化模型推理，提供无服务器模型与专用吞吐服务。",
+      "input_hash": "5ce3dfa4e55dbca8f2dc4b94d3e010553518373c0c8a50beb94ef19868d1415d",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-61c8a46820129ced",
+          "quote": "Palo Alto-based Inco AI said it raised $45 million in seed funding to use AI agents to optimize model inference"
+        },
+        {
+          "source_id": "FISRC-76adddb3e0173718",
+          "quote": "01Inco PlatformBetaServerless open-weight modelsLearn more →"
+        },
+        {
+          "source_id": "FISRC-76adddb3e0173718",
+          "quote": "03Inco EndpointsDedicated throughput for your teamLearn more →"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-09T00:50:32.319Z"
+    },
+    "EV-18d4155f504180ba": {
+      "id": "EV-18d4155f504180ba",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "developer-data",
+      "subsector_id": "model-platforms",
+      "product_form_id": "developer-platform",
+      "customer_ids": [
+        "developer",
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        2,
+        3
+      ],
+      "rationale": "开源AI网关，为开发者提供统一API接入多家模型供应商。",
+      "input_hash": "071e385074a01bbe7d043b64c324cd60be372c34bdc71edb5edd197d350f1fe9",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-0592ab34c3969048",
+          "quote": "LiteLLM is the open-source AI gateway that sits between an organization's applications and every AI model."
+        },
+        {
+          "source_id": "FISRC-680847ed4a8f4ff6",
+          "quote": "The gateway gives all of your teams one OpenAI-compatible API to 140+ providers and 1,892 models."
+        },
+        {
+          "source_id": "FISRC-0592ab34c3969048",
+          "quote": "LiteLLM is a self-hosted AI gateway that gives developers access to more than 140 AI providers through a single API"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-09T00:50:32.319Z"
     }
   },
-  "generated_at": "2026-12-08T02:54:25.490Z"
+  "generated_at": "2026-12-09T00:50:32.319Z"
 }

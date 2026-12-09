@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4715,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,26 +61,27 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 8,
+    "current_round_count": 9,
     "historical_or_ambiguous_count": 2,
-    "portfolio_company_count": 8,
+    "portfolio_company_count": 9,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2023-06-27",
-    "latest_disclosed_at": "2026-12-02",
+    "latest_disclosed_at": "2026-12-07",
     "role_counts": {
       "historical_or_ambiguous": 2,
       "lead": 4,
-      "participant": 4
+      "participant": 5
     },
     "round_codes": [
       "multi_round",
       "pre_seed",
       "seed",
       "series_a",
+      "series_b",
       "series_f",
       "undisclosed"
     ],
@@ -94,6 +95,11 @@
         "entity_id": "EN-d41ebd9f02722fc8",
         "canonical_entity_id": "EN-d41ebd9f02722fc8",
         "name": "Crusoe"
+      },
+      {
+        "entity_id": "EN-77409a021e8daf4b",
+        "canonical_entity_id": "",
+        "name": "DatologyAI"
       },
       {
         "entity_id": "FICO-4cee5ca45e608721",
@@ -127,6 +133,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-8b14ccc5693e9b2b",
+        "funding_insight_id": "FI-471134cb23e8ff05",
+        "event_ids": [
+          "EV-19677779f27c13c3"
+        ],
+        "company_entity_id": "EN-77409a021e8daf4b",
+        "company_canonical_entity_id": "",
+        "company_name": "DatologyAI",
+        "round": "B轮",
+        "round_code": "series_b",
+        "round_original": "Series B",
+        "amount_original": "$100 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 100000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1 亿美元"
+        },
+        "announced_at": "2026-12-07",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-88bc6571e1c92680",
+            "source_url": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
+            "source_title": "AI 数据初创公司 Datology 以 10 亿美元估值融资 1 亿美元",
+            "source_content_hash": "65bbfcf1b686e2f6a07e29c1fabf2262e3be072f71bf3ae1ccf7629422e950f3",
+            "quote": "Amplify Partners, Felicis and Radical Ventures returned",
+            "quote_hash": "3909d58db755baeb0a6e01ae7b498c656a8f0fe54faad06831732074cd00fef7"
+          }
+        ]
+      },
       {
         "activity_id": "IA-b0313c71f51a6261",
         "funding_insight_id": "FI-2a29e250f5d426a7",
@@ -524,6 +570,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-88bc6571e1c92680",
+        "source_url": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
+        "source_title": "AI 数据初创公司 Datology 以 10 亿美元估值融资 1 亿美元",
+        "source_content_hash": "65bbfcf1b686e2f6a07e29c1fabf2262e3be072f71bf3ae1ccf7629422e950f3",
+        "quote": "Amplify Partners, Felicis and Radical Ventures returned",
+        "quote_hash": "3909d58db755baeb0a6e01ae7b498c656a8f0fe54faad06831732074cd00fef7"
+      },
+      {
         "source_id": "FISRC-101567cac501078c",
         "source_url": "https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
         "source_title": "前谷歌首席科学家Jeff Dean的AI初创公司Discovery Loop完成12亿美元种子轮融资",
@@ -668,16 +722,16 @@
           "source_id": "radical_home"
         },
         {
+          "description": "融资来源记录：DatologyAI · B轮 · 2026-12-07 · 本轮参投 · $100 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-88bc6571e1c92680"
+        },
+        {
           "description": "融资来源记录：Discovery Loop · 种子轮 · 2026-12-02 · 本轮领投 · $1.2 billion。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-101567cac501078c"
         },
         {
           "description": "融资来源记录：AutoInference · 预种子轮 · 2026-12-01 · 本轮参投 · C$8 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-fe175a53e36e86b2"
-        },
-        {
-          "description": "融资来源记录：Crusoe · F轮 · 2026-09-17 · 本轮参投 · $3.9B。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-5fc65e3f4fb1b347"
         }
       ],
       "contacts": [
@@ -738,6 +792,14 @@
           "quote_hash": "c328ec3ee463768524ab05e733cace397f8538d18abe2b1cbe1e9836263feebf"
         },
         {
+          "source_id": "FISRC-88bc6571e1c92680",
+          "source_url": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
+          "source_title": "AI 数据初创公司 Datology 以 10 亿美元估值融资 1 亿美元",
+          "source_content_hash": "65bbfcf1b686e2f6a07e29c1fabf2262e3be072f71bf3ae1ccf7629422e950f3",
+          "quote": "Amplify Partners, Felicis and Radical Ventures returned",
+          "quote_hash": "3909d58db755baeb0a6e01ae7b498c656a8f0fe54faad06831732074cd00fef7"
+        },
+        {
           "source_id": "FISRC-101567cac501078c",
           "source_url": "https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
           "source_title": "前谷歌首席科学家Jeff Dean的AI初创公司Discovery Loop完成12亿美元种子轮融资",
@@ -752,14 +814,6 @@
           "source_content_hash": "356428e2fd3b829658c5a5f9e6d33c27c6f987d93f50a1cef47d6d657bfb10c1",
           "quote": "The round was led by Staircase Ventures, with backing from Congruent Ventures, Radical Ventures, Encoded Ventures, Octave Fund, Propagator Ventures and Gandhi AI Fund.",
           "quote_hash": "41d4aee708574e22cca87570ef26ac1e966f2f278bed9adffe136bae2806dada"
-        },
-        {
-          "source_id": "FISRC-5fc65e3f4fb1b347",
-          "source_url": "https://kingliber.com/the-ai-infrastructure-boom-crusoe-secures-3-9-billion-series-f-at-a-30-9-billion-valuation-to-power-the-next-generation-of-compute/",
-          "source_title": "The AI Infrastructure Boom: Crusoe Secures $3.9 Billion Series F at a $30.9 Billion Valuation to Power the Next Generation of Compute – King Liber",
-          "source_content_hash": "a5d809d221408d5b",
-          "quote": "They were joined by a roster of elite institutional and corporate investors, including Founders Fund , GIC , Nvidia , the Qatar Investment Authority (QIA) , Radical Ventures , and TPG .",
-          "quote_hash": "f095cfa01d7214cc37d55b841ff30c29ca4c63f1172dcbde315aadbad247b8e2"
         }
       ],
       "last_verified_at": "2026-09-25",

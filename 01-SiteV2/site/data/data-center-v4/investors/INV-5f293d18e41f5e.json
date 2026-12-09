@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4715,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,9 +61,9 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 13,
+    "current_round_count": 14,
     "historical_or_ambiguous_count": 2,
-    "portfolio_company_count": 12,
+    "portfolio_company_count": 13,
     "market_regions": [
       "CN",
       "GLOBAL"
@@ -71,12 +71,12 @@
     "china_market_activity_count": 1,
     "china_market_company_count": 1,
     "first_disclosed_at": "2023-06-28",
-    "latest_disclosed_at": "2026-11-27",
+    "latest_disclosed_at": "2026-12-08",
     "role_counts": {
       "co_lead": 3,
       "historical_or_ambiguous": 2,
       "lead": 3,
-      "participant": 7
+      "participant": 8
     },
     "round_codes": [
       "seed",
@@ -92,6 +92,11 @@
         "entity_id": "EN-77a82bb9aafc81d9",
         "canonical_entity_id": "",
         "name": "Ellis AI"
+      },
+      {
+        "entity_id": "EN-b92231fc15698337",
+        "canonical_entity_id": "",
+        "name": "Formal"
       },
       {
         "entity_id": "EN-8da5eafb322ee86e",
@@ -150,6 +155,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-31b72cf19d8075e0",
+        "funding_insight_id": "FI-1de8ea2824e5a96b",
+        "event_ids": [
+          "EV-348c7f80ca41f62e"
+        ],
+        "company_entity_id": "EN-b92231fc15698337",
+        "company_canonical_entity_id": "",
+        "company_name": "Formal",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount_original": "$35 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 35000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "3500 万美元"
+        },
+        "announced_at": "2026-12-08",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-996b8597496bdd44",
+            "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+            "source_title": "Formal 完成由 a16z 领投的 3500 万美元 A 轮融资，以保障 AI 智能体对企业数据的访问安全",
+            "source_content_hash": "93cb1effcfd6538284a08e67eda0e31282ee148937466d58903d9239125d846d",
+            "quote": "a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital",
+            "quote_hash": "280193a7900b645c7db364304bbf67c438009999c6a36e5016727b29d3fd729c"
+          }
+        ]
+      },
       {
         "activity_id": "IA-d38672420628e2aa",
         "funding_insight_id": "FI-c469fc56ed0f868c",
@@ -761,6 +806,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-996b8597496bdd44",
+        "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+        "source_title": "Formal 完成由 a16z 领投的 3500 万美元 A 轮融资，以保障 AI 智能体对企业数据的访问安全",
+        "source_content_hash": "93cb1effcfd6538284a08e67eda0e31282ee148937466d58903d9239125d846d",
+        "quote": "a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital",
+        "quote_hash": "280193a7900b645c7db364304bbf67c438009999c6a36e5016727b29d3fd729c"
+      },
+      {
         "source_id": "FISRC-2cce17f778912ab3",
         "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
         "source_title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
@@ -929,16 +982,16 @@
       "experience_summary": "官网公开内容支持其为科技领域投资机构，并提供一般联络渠道；未从第三方报道推断未披露的基金规模、个人履历或回报表现。",
       "track_record": [
         {
+          "description": "融资来源记录：Formal · A轮 · 2026-12-08 · 本轮参投 · $35 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-996b8597496bdd44"
+        },
+        {
           "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-27 · 本轮参投 · 50亿美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-2cce17f778912ab3"
         },
         {
           "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-23 · 本轮参投 · 50亿美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-69368d0d67198c92"
-        },
-        {
-          "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-17 · 本轮参投 · €4.5 billion。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-172c6eda5dfd3979"
         }
       ],
       "contacts": [
@@ -982,6 +1035,14 @@
           "quote_hash": "bf8f75c2a6fb056494a728ec92284b1773f900b34abf39f6e24f5a9f07235291"
         },
         {
+          "source_id": "FISRC-996b8597496bdd44",
+          "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+          "source_title": "Formal 完成由 a16z 领投的 3500 万美元 A 轮融资，以保障 AI 智能体对企业数据的访问安全",
+          "source_content_hash": "93cb1effcfd6538284a08e67eda0e31282ee148937466d58903d9239125d846d",
+          "quote": "a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital",
+          "quote_hash": "280193a7900b645c7db364304bbf67c438009999c6a36e5016727b29d3fd729c"
+        },
+        {
           "source_id": "FISRC-2cce17f778912ab3",
           "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
           "source_title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
@@ -996,14 +1057,6 @@
           "source_content_hash": "f1f638563ba34067",
           "quote": "本轮由Greenoaks与红杉资本联合领投，a16z作为新进投资方参与，Alphabet持续大额加注，Thrive Capital、MGX、GV、CapitalG、淡马锡、英国主权AI基金等老股东全部跟投。",
           "quote_hash": "38473016ecb0d0d75159d1e2d1ce697b2a83701b83a8e3db9d9ca5db585503c4"
-        },
-        {
-          "source_id": "FISRC-172c6eda5dfd3979",
-          "source_url": "https://www.eu-startups.com/2026/11/ai-drug-discovery-giant-isomorphic-labs-raises-e4-5-billion-in-blockbuster-funding-round/",
-          "source_title": "AI 药物发现巨头 Isomorphic Labs 完成 45 亿欧元重磅融资",
-          "source_content_hash": "affc7898baa312c39d8222f02042df59a4a4522d6d56eae3ebac64b71609aa3d",
-          "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
-          "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
         }
       ],
       "last_verified_at": "2026-09-26",

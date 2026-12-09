@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4715,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -58,21 +58,23 @@
     "entityType": "organization_candidate",
     "typeLabel": "公司与机构",
     "aliases": [],
-    "verificationStatus": "candidate",
+    "verificationStatus": "verified",
     "datasetScopes": [
       "canonical"
     ],
     "eventIds": [
+      "EV-e67e37ac15390245",
       "EV-7e46fa1f034a8ca8"
     ],
     "viewpointIds": [],
     "classificationRefs": [],
     "relatedEntityIds": [],
     "firstSeen": "2026-08-05",
-    "lastSeen": "2026-09-12",
+    "lastSeen": "2026-12-09",
     "relationIds": [],
     "groupedEventIds": {
       "fundingAcquisition": [
+        "EV-e67e37ac15390245",
         "EV-7e46fa1f034a8ca8"
       ],
       "deployments": [],
@@ -83,6 +85,34 @@
       "other": []
     },
     "timeline": [
+      {
+        "id": "EV-e67e37ac15390245",
+        "dataDate": "2026-12-09",
+        "date": "2026-12-02",
+        "eventType": "funding",
+        "eventTypeLabel": "融资",
+        "eventGroup": "融资与并购",
+        "status": "completed",
+        "statusLabel": "已完成",
+        "title": "联汇科技完成新一轮融资 聚焦物理AI基础模型_大风号",
+        "displayTags": [
+          {
+            "dimensionId": "industry",
+            "dimensionName": "行业",
+            "id": "financial_services",
+            "name": "金融服务",
+            "entityIds": [
+              "EN-7d690d67321c4dc9"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "entityIds": [
+          "EN-7d690d67321c4dc9",
+          "EN-1cc0172508633072"
+        ]
+      },
       {
         "id": "EV-7e46fa1f034a8ca8",
         "dataDate": "2026-09-12",

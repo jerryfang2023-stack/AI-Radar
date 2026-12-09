@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4715,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,18 +61,18 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 3,
+    "current_round_count": 4,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 3,
+    "portfolio_company_count": 4,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-10-16",
-    "latest_disclosed_at": "2026-11-16",
+    "latest_disclosed_at": "2026-12-03",
     "role_counts": {
-      "participant": 3
+      "participant": 4
     },
     "round_codes": [
       "seed",
@@ -83,6 +83,11 @@
         "entity_id": "EN-7a61d6fcd1c55451",
         "canonical_entity_id": "",
         "name": "Alecto"
+      },
+      {
+        "entity_id": "FICO-ab8d05ffb6509740",
+        "canonical_entity_id": "",
+        "name": "Fly Media"
       },
       {
         "entity_id": "EN-21b747de22dbb757",
@@ -96,6 +101,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-22571c0f57ee7819",
+        "funding_insight_id": "FI-72db81e6d54e4547",
+        "event_ids": [
+          "EV-818b6768b97d114f"
+        ],
+        "company_entity_id": "FICO-ab8d05ffb6509740",
+        "company_canonical_entity_id": "",
+        "company_name": "Fly Media",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$10 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 10000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1000 万美元"
+        },
+        "announced_at": "2026-12-03",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-bdad5d6f15ce424e",
+            "source_url": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/",
+            "source_title": "独家：巴西Fly Media融资1000万美元，将其动画角色引入美国",
+            "source_content_hash": "256ed849ff1461700a78868a2948bf409447e72ed1b1903f067a3748f1cc1359",
+            "quote": "FJ Labs, Daphni and early Spotify investor and former executive vice president at Warner Music Group Alex Zubillaga participated, along with Big Bets, Norte Ventures, MAYA Capital, Alter VC, Valutia, OneVC and Paros Ventures.",
+            "quote_hash": "9c432e3ce846badd93494d238197d4a908ecac1968e43c45999aa3b9a798e758"
+          }
+        ]
+      },
       {
         "activity_id": "IA-b71f04893d9e33fc",
         "funding_insight_id": "FI-ad6591d548b068cb",
@@ -219,6 +264,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-bdad5d6f15ce424e",
+        "source_url": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/",
+        "source_title": "独家：巴西Fly Media融资1000万美元，将其动画角色引入美国",
+        "source_content_hash": "256ed849ff1461700a78868a2948bf409447e72ed1b1903f067a3748f1cc1359",
+        "quote": "FJ Labs, Daphni and early Spotify investor and former executive vice president at Warner Music Group Alex Zubillaga participated, along with Big Bets, Norte Ventures, MAYA Capital, Alter VC, Valutia, OneVC and Paros Ventures.",
+        "quote_hash": "9c432e3ce846badd93494d238197d4a908ecac1968e43c45999aa3b9a798e758"
+      },
+      {
         "source_id": "FISRC-4e9ab0fad1358cd1",
         "source_url": "https://www.eu-startups.com/2026/11/alecto-lands-e18-million-to-scale-its-ai-powered-law-firm-beyond-property-transactions/",
         "source_title": "Alecto 获 €18 million，以将其 AI 驱动的律师事务所业务扩展至房地产交易之外",
@@ -248,10 +301,14 @@
       "identity_status": "pending_verification",
       "coverage_status": "identity_unverified",
       "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
-      "summary": "FJ Labs 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-11-16；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+      "summary": "FJ Labs 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-12-03；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
       "facts": [],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：Fly Media · 种子轮 · 2026-12-03 · 本轮参投 · $10 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-bdad5d6f15ce424e"
+        },
         {
           "description": "融资来源记录：Alecto · 种子轮 · 2026-11-16 · 本轮参投 · €18 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-4e9ab0fad1358cd1"
@@ -259,14 +316,18 @@
         {
           "description": "融资来源记录：Garage · B轮 · 2026-11-10 · 本轮参投 · $41 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-49f6d3c8199f72d9"
-        },
-        {
-          "description": "融资来源记录：Goodweek · 种子轮 · 2026-10-16 · 本轮参投 · €10.69 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-7c72ba0a0a31cafe"
         }
       ],
       "contacts": [],
       "sources": [
+        {
+          "source_id": "FISRC-bdad5d6f15ce424e",
+          "source_url": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/",
+          "source_title": "独家：巴西Fly Media融资1000万美元，将其动画角色引入美国",
+          "source_content_hash": "256ed849ff1461700a78868a2948bf409447e72ed1b1903f067a3748f1cc1359",
+          "quote": "FJ Labs, Daphni and early Spotify investor and former executive vice president at Warner Music Group Alex Zubillaga participated, along with Big Bets, Norte Ventures, MAYA Capital, Alter VC, Valutia, OneVC and Paros Ventures.",
+          "quote_hash": "9c432e3ce846badd93494d238197d4a908ecac1968e43c45999aa3b9a798e758"
+        },
         {
           "source_id": "FISRC-4e9ab0fad1358cd1",
           "source_url": "https://www.eu-startups.com/2026/11/alecto-lands-e18-million-to-scale-its-ai-powered-law-firm-beyond-property-transactions/",
@@ -282,14 +343,6 @@
           "source_content_hash": "fdc11b6f3162a7164ff38084278314d7c84eec79d5cd426f59def463882b4ee3",
           "quote": "today announced $41 million in Series B funding led by Invus Opportunities, along with Infinity Ventures, Initialized Capital, Y Combinator, Benchstrength, and FJ Labs.",
           "quote_hash": "bf7d92ecf80f026f4ab682d8e62e620e1cfdc7c6f3c272cf511a3cb35fcc658d"
-        },
-        {
-          "source_id": "FISRC-7c72ba0a0a31cafe",
-          "source_url": "https://www.eu-startups.com/2026/10/strasbourg-founded-goodweek-raises-e10-69-million-to-become-the-ai-manager-for-smbs/",
-          "source_title": "总部位于斯特拉斯堡的Goodweek融资1069万欧元，致力于成为中小企业的AI管理者",
-          "source_content_hash": "a83c36086fe5ac6ae81e6cbfc56c018afe044bac67f0222803cf0bf0b27f336a",
-          "quote": "The round also saw participation from Anamcara Capital, BGV, BY Venture Partners, CentraleSupélec Venture, FJ Labs, Interlace Ventures, True Ventures, and Bpifrance.",
-          "quote_hash": "b02b855e944a2ee5cca51f99f69e214e51c728d4cfcd5ece73576d05ad592584"
         }
       ],
       "last_verified_at": "2026-10-06"

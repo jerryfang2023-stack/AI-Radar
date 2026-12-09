@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4715,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,23 +61,30 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-04-22",
-    "latest_disclosed_at": "2026-04-22",
+    "latest_disclosed_at": "2026-12-07",
     "role_counts": {
+      "lead": 1,
       "participant": 1
     },
     "round_codes": [
+      "pre_seed",
       "seed"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-e5b0685fb1fcb5ec",
+        "canonical_entity_id": "",
+        "name": "Hesper AI"
+      },
       {
         "entity_id": "EN-7ea76c82c786a5e1",
         "canonical_entity_id": "",
@@ -85,6 +92,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-f2db072172aabfbd",
+        "funding_insight_id": "FI-36b5dc6fc787dbae",
+        "event_ids": [
+          "EV-2b40f6b798d7bbbc"
+        ],
+        "company_entity_id": "EN-e5b0685fb1fcb5ec",
+        "company_canonical_entity_id": "",
+        "company_name": "Hesper AI",
+        "round": "预种子轮",
+        "round_code": "pre_seed",
+        "round_original": "预种子轮",
+        "amount_original": "$1.5 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 1500000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "150 万美元"
+        },
+        "announced_at": "2026-12-07",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-58ff3f1557924c33",
+            "source_url": "https://entrackr.com/snippets/hesper-ai-raises-15-mn-in-pre-seed-round-led-by-afore-capital-12874308",
+            "source_title": "Hesper AI 完成 150 万美元 pre-seed 轮融资，由 Afore Capital 领投",
+            "source_content_hash": "bae5376bd3e5fdf4fdd1e3bfd3a6f4268b9e93357d7950ea23319238277a171f",
+            "quote": "has raised $1.5 million (around Rs 13.5 crore) in a pre-seed funding round led by US-based venture capital firm Afore Capital.",
+            "quote_hash": "bf30e4dfb306c2356e181a5f0989e5c8cf388581d85a24325c8761253b100a36"
+          }
+        ]
+      },
       {
         "activity_id": "IA-4e9fcc7e12f13f60",
         "funding_insight_id": "FI-c3c9d28a06664fef",
@@ -127,6 +174,14 @@
       }
     ],
     "evidence": [
+      {
+        "source_id": "FISRC-58ff3f1557924c33",
+        "source_url": "https://entrackr.com/snippets/hesper-ai-raises-15-mn-in-pre-seed-round-led-by-afore-capital-12874308",
+        "source_title": "Hesper AI 完成 150 万美元 pre-seed 轮融资，由 Afore Capital 领投",
+        "source_content_hash": "bae5376bd3e5fdf4fdd1e3bfd3a6f4268b9e93357d7950ea23319238277a171f",
+        "quote": "has raised $1.5 million (around Rs 13.5 crore) in a pre-seed funding round led by US-based venture capital firm Afore Capital.",
+        "quote_hash": "bf30e4dfb306c2356e181a5f0989e5c8cf388581d85a24325c8761253b100a36"
+      },
       {
         "source_id": "FISRC-01d50cf4c52275e9",
         "source_url": "https://thoughtly.com/blog/thoughtly-raises-usd8m-to-build-omnichannel-agents-for-revenue-teams",
@@ -179,6 +234,10 @@
         {
           "description": "Thoughtly’s April 2026 financing announcement named Afore Capital among returning investors. Its individual contribution was not disclosed.",
           "source_id": "FISRC-01d50cf4c52275e9"
+        },
+        {
+          "description": "融资来源记录：Hesper AI · 预种子轮 · 2026-12-07 · 本轮领投 · $1.5 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-58ff3f1557924c33"
         }
       ],
       "contacts": [
@@ -206,6 +265,14 @@
           "source_content_hash": "daf6c182c79d0bb4",
           "quote": "and returning investors Afore Capital and Greycroft",
           "quote_hash": "8ade989f4db52563b4753209f1eea55f614d902291ce7a34a15cde0b2862c3ea"
+        },
+        {
+          "source_id": "FISRC-58ff3f1557924c33",
+          "source_url": "https://entrackr.com/snippets/hesper-ai-raises-15-mn-in-pre-seed-round-led-by-afore-capital-12874308",
+          "source_title": "Hesper AI 完成 150 万美元 pre-seed 轮融资，由 Afore Capital 领投",
+          "source_content_hash": "bae5376bd3e5fdf4fdd1e3bfd3a6f4268b9e93357d7950ea23319238277a171f",
+          "quote": "has raised $1.5 million (around Rs 13.5 crore) in a pre-seed funding round led by US-based venture capital firm Afore Capital.",
+          "quote_hash": "bf30e4dfb306c2356e181a5f0989e5c8cf388581d85a24325c8761253b100a36"
         }
       ],
       "last_verified_at": "2026-09-27"

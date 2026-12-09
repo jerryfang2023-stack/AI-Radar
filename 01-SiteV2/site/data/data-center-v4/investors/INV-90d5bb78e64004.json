@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4715,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,9 +63,9 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 17,
+    "current_round_count": 18,
     "historical_or_ambiguous_count": 4,
-    "portfolio_company_count": 16,
+    "portfolio_company_count": 17,
     "market_regions": [
       "CN",
       "GLOBAL"
@@ -73,10 +73,10 @@
     "china_market_activity_count": 1,
     "china_market_company_count": 1,
     "first_disclosed_at": "2025-03",
-    "latest_disclosed_at": "2026-11-27",
+    "latest_disclosed_at": "2026-12-08",
     "role_counts": {
       "historical_or_ambiguous": 4,
-      "lead": 2,
+      "lead": 3,
       "participant": 15
     },
     "round_codes": [
@@ -98,6 +98,11 @@
         "entity_id": "EN-f8223ea5a9c41813",
         "canonical_entity_id": "",
         "name": "Armadin"
+      },
+      {
+        "entity_id": "EN-e3740b74427fb30b",
+        "canonical_entity_id": "",
+        "name": "Bites"
       },
       {
         "entity_id": "EN-8eae6c54657e94be",
@@ -171,6 +176,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-5bf3d1f0d4340208",
+        "funding_insight_id": "FI-94e2660a0fb3b0ca",
+        "event_ids": [
+          "EV-aed0fab261e78e21"
+        ],
+        "company_entity_id": "EN-e3740b74427fb30b",
+        "company_canonical_entity_id": "",
+        "company_name": "Bites",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$6 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 6000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "600 万美元"
+        },
+        "announced_at": "2026-12-08",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-50454235b460d28e",
+            "source_url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+            "source_title": "Grubhub 联合创始人创办的 AI 原生食品订购初创公司 Bites 融资 600 万美元",
+            "source_content_hash": "691bcff464df3788a88596ee215d53bee849a803094a48139a6266cee0e61100",
+            "quote": "has raised $6 million in a seed funding round led by Google Ventures",
+            "quote_hash": "58de34140fe1013034259651646c5a90b09ba5d3167fda7c48d894e9b1321620"
+          }
+        ]
+      },
       {
         "activity_id": "IA-943844300ea8a24e",
         "funding_insight_id": "FI-c469fc56ed0f868c",
@@ -1000,6 +1045,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-50454235b460d28e",
+        "source_url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+        "source_title": "Grubhub 联合创始人创办的 AI 原生食品订购初创公司 Bites 融资 600 万美元",
+        "source_content_hash": "691bcff464df3788a88596ee215d53bee849a803094a48139a6266cee0e61100",
+        "quote": "has raised $6 million in a seed funding round led by Google Ventures",
+        "quote_hash": "58de34140fe1013034259651646c5a90b09ba5d3167fda7c48d894e9b1321620"
+      },
+      {
         "source_id": "FISRC-2cce17f778912ab3",
         "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
         "source_title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
@@ -1256,16 +1309,16 @@
           "source_id": "gv_about"
         },
         {
+          "description": "融资来源记录：Bites · 种子轮 · 2026-12-08 · 本轮领投 · $6 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-50454235b460d28e"
+        },
+        {
           "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-27 · 本轮参投 · 50亿美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-2cce17f778912ab3"
         },
         {
           "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-23 · 本轮参投 · 50亿美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-69368d0d67198c92"
-        },
-        {
-          "description": "融资来源记录：Sierra · F轮 · 2026-11-23 · 本轮参投 · $1.75 billion。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-10ed8c9647ecbbfb"
         }
       ],
       "contacts": [
@@ -1289,6 +1342,14 @@
           "quote_hash": "90cbdf37bd32985fe0287193ec4b8eaee618ac9632610f1ef38fb1e68a388701"
         },
         {
+          "source_id": "FISRC-50454235b460d28e",
+          "source_url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+          "source_title": "Grubhub 联合创始人创办的 AI 原生食品订购初创公司 Bites 融资 600 万美元",
+          "source_content_hash": "691bcff464df3788a88596ee215d53bee849a803094a48139a6266cee0e61100",
+          "quote": "has raised $6 million in a seed funding round led by Google Ventures",
+          "quote_hash": "58de34140fe1013034259651646c5a90b09ba5d3167fda7c48d894e9b1321620"
+        },
+        {
           "source_id": "FISRC-2cce17f778912ab3",
           "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
           "source_title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
@@ -1303,14 +1364,6 @@
           "source_content_hash": "f1f638563ba34067",
           "quote": "本轮由Greenoaks与红杉资本联合领投，a16z作为新进投资方参与，Alphabet持续大额加注，Thrive Capital、MGX、GV、CapitalG、淡马锡、英国主权AI基金等老股东全部跟投。",
           "quote_hash": "38473016ecb0d0d75159d1e2d1ce697b2a83701b83a8e3db9d9ca5db585503c4"
-        },
-        {
-          "source_id": "FISRC-10ed8c9647ecbbfb",
-          "source_url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
-          "source_title": "Sierra估值六个月内翻倍至300亿美元，CX领域AI需求激增",
-          "source_content_hash": "a9b6da66e5a7960a722fb3401c5946f7fec1a80a95a68511b0104c5dd75656b7",
-          "quote": "with participation from existing investors who have led previous rounds, including Benchmark, Sequoia, Greenoaks, GV, and Tiger Global",
-          "quote_hash": "0fbc2c10112dcac602d49cb090d7b608cc16470eeb6bd393f6eec7b76ed28f98"
         }
       ],
       "last_verified_at": "2026-09-25",

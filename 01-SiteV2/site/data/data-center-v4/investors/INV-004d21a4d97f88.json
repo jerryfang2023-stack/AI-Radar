@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4715,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,25 +61,31 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 2,
+    "current_round_count": 3,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 2,
+    "portfolio_company_count": 3,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-01-14",
-    "latest_disclosed_at": "2026-06-03",
+    "latest_disclosed_at": "2026-12-07",
     "role_counts": {
       "lead": 1,
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
       "pre_seed",
+      "pre_series_a",
       "series_c"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-98a4f7655958a385",
+        "canonical_entity_id": "",
+        "name": "Papaya"
+      },
       {
         "entity_id": "EN-57cbf9481b8ad9b7",
         "canonical_entity_id": "",
@@ -92,6 +98,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-bcaab61ca946191e",
+        "funding_insight_id": "FI-23431eed775dce42",
+        "event_ids": [
+          "EV-30fafadb6994b6bb"
+        ],
+        "company_entity_id": "EN-98a4f7655958a385",
+        "company_canonical_entity_id": "",
+        "company_name": "Papaya",
+        "round": "Pre-A轮",
+        "round_code": "pre_series_a",
+        "round_original": "pre-Series A",
+        "amount_original": "$3 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 3000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "300 万美元"
+        },
+        "announced_at": "2026-12-07",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-d048a6f0d061c121",
+            "source_url": "https://itbrief.asia/story/papaya-raises-usd-3-million-to-expand-ai-restaurant-tools",
+            "source_title": "Papaya 融资 300 万美元，用于扩展 AI 餐厅工具",
+            "source_content_hash": "3433d06e8ec23ce2dc0d0ec8f80bb5a18ca182f76ece100bc2679b8453936093",
+            "quote": "The funding round also included Raisewell Ventures, Tekton Ventures, BEENEXT and angel investors.",
+            "quote_hash": "5eb36e7e0a825e131996d3727d7edc7df0e8fdfba5a3889f84857d4e32949612"
+          }
+        ]
+      },
       {
         "activity_id": "IA-891e83fb6f29f49c",
         "funding_insight_id": "FI-3f12c272c41b3506",
@@ -175,6 +221,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-d048a6f0d061c121",
+        "source_url": "https://itbrief.asia/story/papaya-raises-usd-3-million-to-expand-ai-restaurant-tools",
+        "source_title": "Papaya 融资 300 万美元，用于扩展 AI 餐厅工具",
+        "source_content_hash": "3433d06e8ec23ce2dc0d0ec8f80bb5a18ca182f76ece100bc2679b8453936093",
+        "quote": "The funding round also included Raisewell Ventures, Tekton Ventures, BEENEXT and angel investors.",
+        "quote_hash": "5eb36e7e0a825e131996d3727d7edc7df0e8fdfba5a3889f84857d4e32949612"
+      },
+      {
         "source_id": "FISRC-4b309c6cf2daefde",
         "source_url": "https://businessnewsthisweek.com/education/prolearn-secures-inr-30-crore-pre-seed-round-led-by-beenext/",
         "source_title": "ProLearn 获得由 BEENEXT 领投的 INR 30 Crore 种子前轮融资",
@@ -203,6 +257,10 @@
       ],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：Papaya · Pre-A轮 · 2026-12-07 · 本轮参投 · $3 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-d048a6f0d061c121"
+        },
         {
           "description": "融资来源记录：ProLearn · 预种子轮 · 2026-06-03 · 本轮领投 · INR 30 crore。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-4b309c6cf2daefde"
@@ -237,6 +295,14 @@
           "source_url": "https://www.beenext.com/",
           "quote": "Our Portfolio We’ve invested in some amazing startups",
           "quote_hash": "f5e0d0308ee3de66e7ab2cd0c1ee653c3ca68dfb29e7758710bee7b651a169d0"
+        },
+        {
+          "source_id": "FISRC-d048a6f0d061c121",
+          "source_url": "https://itbrief.asia/story/papaya-raises-usd-3-million-to-expand-ai-restaurant-tools",
+          "source_title": "Papaya 融资 300 万美元，用于扩展 AI 餐厅工具",
+          "source_content_hash": "3433d06e8ec23ce2dc0d0ec8f80bb5a18ca182f76ece100bc2679b8453936093",
+          "quote": "The funding round also included Raisewell Ventures, Tekton Ventures, BEENEXT and angel investors.",
+          "quote_hash": "5eb36e7e0a825e131996d3727d7edc7df0e8fdfba5a3889f84857d4e32949612"
         },
         {
           "source_id": "FISRC-4b309c6cf2daefde",

@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4715,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,19 +61,19 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 7,
+    "current_round_count": 8,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 7,
+    "portfolio_company_count": 8,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-02-05",
-    "latest_disclosed_at": "2026-10-14",
+    "latest_disclosed_at": "2026-12-08",
     "role_counts": {
       "historical_or_ambiguous": 1,
-      "lead": 4,
+      "lead": 5,
       "participant": 3
     },
     "round_codes": [
@@ -94,6 +94,11 @@
         "entity_id": "EN-641a309108850fc9",
         "canonical_entity_id": "",
         "name": "Goodfire AI"
+      },
+      {
+        "entity_id": "EN-5ab0e7c336683067",
+        "canonical_entity_id": "",
+        "name": "Inco AI"
       },
       {
         "entity_id": "EN-ce084d4801691907",
@@ -122,6 +127,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-227b6031c7766356",
+        "funding_insight_id": "FI-16575bebef8426ce",
+        "event_ids": [
+          "EV-f5c0a1346d9729ef"
+        ],
+        "company_entity_id": "EN-5ab0e7c336683067",
+        "company_canonical_entity_id": "",
+        "company_name": "Inco AI",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$45 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 45000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "4500 万美元"
+        },
+        "announced_at": "2026-12-08",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-61c8a46820129ced",
+            "source_url": "https://www.tokenpost.com/news/technology/71101",
+            "source_title": "Inco AI 融资 4500 万美元，用 AI 智能体优化推理",
+            "source_content_hash": "b94a78a354c8712c1bf7d3fca4589a1d0684fe1ec386084bea00a29dc7fbfe49",
+            "quote": "B Capital, E14 and Tectonic led the round.",
+            "quote_hash": "fed83b814be285aff27ac6875d434904353fb87d5ba090b176483dd73c5d3ff9"
+          }
+        ]
+      },
       {
         "activity_id": "IA-c241288d78e74b1e",
         "funding_insight_id": "FI-0c6b560baefe49e0",
@@ -446,6 +491,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-61c8a46820129ced",
+        "source_url": "https://www.tokenpost.com/news/technology/71101",
+        "source_title": "Inco AI 融资 4500 万美元，用 AI 智能体优化推理",
+        "source_content_hash": "b94a78a354c8712c1bf7d3fca4589a1d0684fe1ec386084bea00a29dc7fbfe49",
+        "quote": "B Capital, E14 and Tectonic led the round.",
+        "quote_hash": "fed83b814be285aff27ac6875d434904353fb87d5ba090b176483dd73c5d3ff9"
+      },
+      {
         "source_id": "FISRC-31a53dcde47855a0",
         "source_url": "https://www.prnewswire.com/news-releases/labelbox-raises-100-million-in-series-e-funding-to-advance-reinforcement-learning-and-enterprise-ai-agents-302909147.html",
         "source_title": "Labelbox 在 E 轮融资中筹集超 1 亿美元，以推进强化学习和企业 AI 智能体",
@@ -566,16 +619,16 @@
           "source_id": "bcapital_home"
         },
         {
+          "description": "融资来源记录：Inco AI · 种子轮 · 2026-12-08 · 本轮领投 · $45 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-61c8a46820129ced"
+        },
+        {
           "description": "融资来源记录：Labelbox · E轮 · 2026-10-14 · 本轮参投 · more than $100 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-31a53dcde47855a0"
         },
         {
           "description": "融资来源记录：Sonilo · 其他融资 · 2026-10-14 · 本轮领投 · $11 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-fa27e646262b9440"
-        },
-        {
-          "description": "融资来源记录：PaleBlueDot AI · C轮 · 2026-10-01 · 本轮参投 · $200 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-05cde27c80650d6f"
         }
       ],
       "contacts": [
@@ -613,6 +666,14 @@
           "quote_hash": "5a44a49f589dddc7f986598627306800a43e0491082d1a7b737f0a0036bc2f08"
         },
         {
+          "source_id": "FISRC-61c8a46820129ced",
+          "source_url": "https://www.tokenpost.com/news/technology/71101",
+          "source_title": "Inco AI 融资 4500 万美元，用 AI 智能体优化推理",
+          "source_content_hash": "b94a78a354c8712c1bf7d3fca4589a1d0684fe1ec386084bea00a29dc7fbfe49",
+          "quote": "B Capital, E14 and Tectonic led the round.",
+          "quote_hash": "fed83b814be285aff27ac6875d434904353fb87d5ba090b176483dd73c5d3ff9"
+        },
+        {
           "source_id": "FISRC-31a53dcde47855a0",
           "source_url": "https://www.prnewswire.com/news-releases/labelbox-raises-100-million-in-series-e-funding-to-advance-reinforcement-learning-and-enterprise-ai-agents-302909147.html",
           "source_title": "Labelbox 在 E 轮融资中筹集超 1 亿美元，以推进强化学习和企业 AI 智能体",
@@ -627,14 +688,6 @@
           "source_content_hash": "1d93f371b2cc8122882f00c3311bf6a27b443818f8bb2adbf3719bb2dc278400",
           "quote": "an $11 million funding round led by B Capital, with participation from Redpoint",
           "quote_hash": "f3ead6b535cc5a338e962324b6a7c728f82cf55c246190d44f2f0ab6d94c1d46"
-        },
-        {
-          "source_id": "FISRC-05cde27c80650d6f",
-          "source_url": "https://www.prnewswire.com/news-releases/palebluedot-ai-raises-200m-series-c-round-to-scale-super-intelligence-infrastructure-platform-302896601.html",
-          "source_title": "PaleBlueDot AI 完成 2 亿美元 C 轮融资，以扩展超级智能基础设施平台",
-          "source_content_hash": "6e420312a93cf1d9fb0c5dc88ec2b95cb97f03a273ccf1896a5f466aad867989",
-          "quote": "B Capital, an existing shareholder, participated in the Series C along with other global investors.",
-          "quote_hash": "1043fc03f0085f30abd22fdd944799f6255d995bcbb6d45705a95d31f851a03d"
         }
       ],
       "last_verified_at": "2026-09-25",

@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4715,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,6 +63,8 @@
       "canonical"
     ],
     "eventIds": [
+      "EV-348c7f80ca41f62e",
+      "EV-1e5a9dfd259633a9",
       "EV-cd91e09451dc9ceb",
       "EV-28354a9359e59d75",
       "EV-b97542658971c6a9",
@@ -90,10 +92,12 @@
     "classificationRefs": [],
     "relatedEntityIds": [],
     "firstSeen": "2026-01-14",
-    "lastSeen": "2026-12-05",
+    "lastSeen": "2026-12-09",
     "relationIds": [],
     "groupedEventIds": {
       "fundingAcquisition": [
+        "EV-348c7f80ca41f62e",
+        "EV-1e5a9dfd259633a9",
         "EV-cd91e09451dc9ceb",
         "EV-28354a9359e59d75",
         "EV-b97542658971c6a9",
@@ -125,6 +129,38 @@
       "other": []
     },
     "timeline": [
+      {
+        "id": "EV-348c7f80ca41f62e",
+        "dataDate": "2026-12-09",
+        "date": "2026-12-08",
+        "eventType": "funding",
+        "eventTypeLabel": "融资",
+        "eventGroup": "融资与并购",
+        "status": "completed",
+        "statusLabel": "已完成",
+        "title": "Formal 完成由 a16z 领投的 3500 万美元 A 轮融资，以保障 AI 智能体对企业数据的访问安全",
+        "displayTags": [],
+        "entityIds": [
+          "EN-1a2290470e0aa754",
+          "EN-b92231fc15698337"
+        ]
+      },
+      {
+        "id": "EV-1e5a9dfd259633a9",
+        "dataDate": "2026-12-09",
+        "date": "2026-12-02",
+        "eventType": "funding",
+        "eventTypeLabel": "融资",
+        "eventGroup": "融资与并购",
+        "status": "pending_verification",
+        "statusLabel": "待核验",
+        "title": "Legion Health 完成 1700 万美元 A 轮融资，宣布在犹他州试点 AI 辅助精神科处方续开",
+        "displayTags": [],
+        "entityIds": [
+          "EN-1a2290470e0aa754",
+          "EN-fc86da9e904ce3c6"
+        ]
+      },
       {
         "id": "EV-cd91e09451dc9ceb",
         "dataDate": "2026-12-05",

@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4715,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,24 +61,30 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-07-01",
-    "latest_disclosed_at": "2026-07-01",
+    "latest_disclosed_at": "2026-12-02",
     "role_counts": {
       "historical_or_ambiguous": 1,
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
-      "series_a"
+      "series_a",
+      "undisclosed"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-1975f83105d9a3fe",
+        "canonical_entity_id": "",
+        "name": "Antseed"
+      },
       {
         "entity_id": "EN-858b4458c482f7d2",
         "canonical_entity_id": "",
@@ -86,6 +92,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-4b81a5dfd12f3a89",
+        "funding_insight_id": "FI-5769f9e7c1d887a7",
+        "event_ids": [
+          "EV-36e026a367d58e8e"
+        ],
+        "company_entity_id": "EN-1975f83105d9a3fe",
+        "company_canonical_entity_id": "",
+        "company_name": "Antseed",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "$3.3 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 3300000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "330 万美元"
+        },
+        "announced_at": "2026-12-02",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-b3321584448a637a",
+            "source_url": "https://www.tokenpost.com/news/business/66505",
+            "source_title": "Antseed 完成 330 万美元融资，由 1confirmation 和 Spark Capital 领投",
+            "source_content_hash": "e97f67ab7724139ee5a9f0f573ef38f919aa9f4ac0ee39bbb332e8b91d595539",
+            "quote": "Collider Ventures, DCG, North Island Ventures, Reciprocal Ventures, Relayer Capital, Venice and The Rollup also participated.",
+            "quote_hash": "6766ee475838d9272509d42fc730b5039d45f8f83c2ea50f126fcbebe2740e46"
+          }
+        ]
+      },
       {
         "activity_id": "IA-a6e86c5e4cf9401f",
         "funding_insight_id": "FI-2b699f33e9d207e8",
@@ -168,6 +214,14 @@
       }
     ],
     "evidence": [
+      {
+        "source_id": "FISRC-b3321584448a637a",
+        "source_url": "https://www.tokenpost.com/news/business/66505",
+        "source_title": "Antseed 完成 330 万美元融资，由 1confirmation 和 Spark Capital 领投",
+        "source_content_hash": "e97f67ab7724139ee5a9f0f573ef38f919aa9f4ac0ee39bbb332e8b91d595539",
+        "quote": "Collider Ventures, DCG, North Island Ventures, Reciprocal Ventures, Relayer Capital, Venice and The Rollup also participated.",
+        "quote_hash": "6766ee475838d9272509d42fc730b5039d45f8f83c2ea50f126fcbebe2740e46"
+      },
       {
         "source_id": "FISRC-41cdbf30cbfd4eed",
         "source_url": "https://techcrunch.com/2026/07/01/venice-ai-becomes-a-unicorn-with-65m-series-a-as-its-privacy-first-ai-platform-takes-off",
@@ -266,8 +320,8 @@
           "source_id": "FISRC-831c2961f3373587"
         },
         {
-          "description": "融资来源记录：Nous Research · 历史轮次未披露 · 种子轮参投。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-b72ee092e2938985"
+          "description": "融资来源记录：Antseed · 轮次未披露 · 2026-12-02 · 本轮参投 · $3.3 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-b3321584448a637a"
         }
       ],
       "profile_type": "organization",
@@ -326,12 +380,12 @@
           "quote_hash": "f99d233087df9c799c8e8b7c994fd15a7ddc145d8d594f19c79d263532ad40c3"
         },
         {
-          "source_id": "FISRC-b72ee092e2938985",
-          "source_url": "https://dealroom.co/companies/nous-research/",
-          "source_title": "Nous Research — Unicorn company profile | Dealroom",
-          "source_content_hash": "33d86cd105ac7abd",
-          "quote": "North Island Ventures · Delphi Ventures · Distributed Global · OSS Capital",
-          "quote_hash": "412a9941fba3cd17360cce4723cb9a085b691d48a9ac7ff14603fbb68933d4f6"
+          "source_id": "FISRC-b3321584448a637a",
+          "source_url": "https://www.tokenpost.com/news/business/66505",
+          "source_title": "Antseed 完成 330 万美元融资，由 1confirmation 和 Spark Capital 领投",
+          "source_content_hash": "e97f67ab7724139ee5a9f0f573ef38f919aa9f4ac0ee39bbb332e8b91d595539",
+          "quote": "Collider Ventures, DCG, North Island Ventures, Reciprocal Ventures, Relayer Capital, Venice and The Rollup also participated.",
+          "quote_hash": "6766ee475838d9272509d42fc730b5039d45f8f83c2ea50f126fcbebe2740e46"
         }
       ],
       "last_verified_at": "2026-09-27"

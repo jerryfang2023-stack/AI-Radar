@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4715,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,19 +61,19 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 8,
+    "current_round_count": 9,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 8,
+    "portfolio_company_count": 9,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2025-11-05",
-    "latest_disclosed_at": "2026-12-03",
+    "latest_disclosed_at": "2026-12-07",
     "role_counts": {
       "lead": 3,
-      "participant": 5
+      "participant": 6
     },
     "round_codes": [
       "seed",
@@ -93,6 +93,11 @@
         "entity_id": "FICO-add1d262225075c0",
         "canonical_entity_id": "",
         "name": "Baseten"
+      },
+      {
+        "entity_id": "EN-77409a021e8daf4b",
+        "canonical_entity_id": "",
+        "name": "DatologyAI"
       },
       {
         "entity_id": "EN-b81b59c4259c46d6",
@@ -126,6 +131,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-61dc5b4fd570a0c6",
+        "funding_insight_id": "FI-471134cb23e8ff05",
+        "event_ids": [
+          "EV-19677779f27c13c3"
+        ],
+        "company_entity_id": "EN-77409a021e8daf4b",
+        "company_canonical_entity_id": "",
+        "company_name": "DatologyAI",
+        "round": "B轮",
+        "round_code": "series_b",
+        "round_original": "Series B",
+        "amount_original": "$100 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 100000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1 亿美元"
+        },
+        "announced_at": "2026-12-07",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-88bc6571e1c92680",
+            "source_url": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
+            "source_title": "AI 数据初创公司 Datology 以 10 亿美元估值融资 1 亿美元",
+            "source_content_hash": "65bbfcf1b686e2f6a07e29c1fabf2262e3be072f71bf3ae1ccf7629422e950f3",
+            "quote": "Battery Ventures and HRT Ventures joined as new investors",
+            "quote_hash": "ecf8b1fd91ac0c3c8ca1b8589e941e8dd4f8371502bbb981a819eabe77d0d8dd"
+          }
+        ]
+      },
       {
         "activity_id": "IA-78938c767656d5ba",
         "funding_insight_id": "FI-98d2d19d61cd28fc",
@@ -473,6 +518,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-88bc6571e1c92680",
+        "source_url": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
+        "source_title": "AI 数据初创公司 Datology 以 10 亿美元估值融资 1 亿美元",
+        "source_content_hash": "65bbfcf1b686e2f6a07e29c1fabf2262e3be072f71bf3ae1ccf7629422e950f3",
+        "quote": "Battery Ventures and HRT Ventures joined as new investors",
+        "quote_hash": "ecf8b1fd91ac0c3c8ca1b8589e941e8dd4f8371502bbb981a819eabe77d0d8dd"
+      },
+      {
         "source_id": "FISRC-d6cdfddf3df8b6d6",
         "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
         "source_title": "推理初创公司 Baseten 以 300 亿美元估值完成 30 亿美元融资",
@@ -621,16 +674,16 @@
           "source_id": "battery_company"
         },
         {
+          "description": "融资来源记录：DatologyAI · B轮 · 2026-12-07 · 本轮参投 · $100 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-88bc6571e1c92680"
+        },
+        {
           "description": "融资来源记录：Baseten · G轮 · 2026-12-03 · 本轮参投 · $3B。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-d6cdfddf3df8b6d6"
         },
         {
           "description": "融资来源记录：Mirendil · A轮 · 2026-11-12 · 本轮参投 · $1B。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-91b5c399f66248bf"
-        },
-        {
-          "description": "融资来源记录：Shackleton AI · 种子轮 · 2026-11-05 · 本轮领投 · $5 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-48ad2f372a4431f7"
         }
       ],
       "contacts": [
@@ -703,6 +756,14 @@
           "quote_hash": "abc8cfd33806d0c91159718c14f7544ac05f817502f2f099f26552079ec3f602"
         },
         {
+          "source_id": "FISRC-88bc6571e1c92680",
+          "source_url": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
+          "source_title": "AI 数据初创公司 Datology 以 10 亿美元估值融资 1 亿美元",
+          "source_content_hash": "65bbfcf1b686e2f6a07e29c1fabf2262e3be072f71bf3ae1ccf7629422e950f3",
+          "quote": "Battery Ventures and HRT Ventures joined as new investors",
+          "quote_hash": "ecf8b1fd91ac0c3c8ca1b8589e941e8dd4f8371502bbb981a819eabe77d0d8dd"
+        },
+        {
           "source_id": "FISRC-d6cdfddf3df8b6d6",
           "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
           "source_title": "推理初创公司 Baseten 以 300 亿美元估值完成 30 亿美元融资",
@@ -717,14 +778,6 @@
           "source_content_hash": "3a507d989858111854c9d6d67f86dec8ab20ab80df74730ee7e6e2d1d313eb67",
           "quote": "with participation from Battery Ventures, Doerr Capital, Gil & Co, Google, M13, Pear VC, and S32",
           "quote_hash": "7be8f56a6119d09b7e402db0a72479f1902342332062dd6251595be332a3fe2a"
-        },
-        {
-          "source_id": "FISRC-48ad2f372a4431f7",
-          "source_url": "https://www.prnewswire.com/news-releases/shackleton-ai-unveils-agentic-operating-system-for-construction-raises-5-million-led-by-battery-ventures-302928375.html",
-          "source_title": "更正 - Shackleton AI",
-          "source_content_hash": "d0ceafd547981f79a4f887d4277f2a5f22d08f9467173a4cbb8cf8d24f96e372",
-          "quote": "The company also announced it raised $5 million in seed funding led by Battery Ventures",
-          "quote_hash": "f47089f1e9d419f3632f06ef4ee12820cec8be5192e926b76e155a56819ed370"
         }
       ],
       "last_verified_at": "2026-09-26",

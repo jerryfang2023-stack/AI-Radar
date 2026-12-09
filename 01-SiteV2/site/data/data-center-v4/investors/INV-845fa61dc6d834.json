@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-08",
-    "currentDate": "2026-12-08",
-    "eventCount": 4687,
+    "latestDataDate": "2026-12-09",
+    "currentDate": "2026-12-09",
+    "eventCount": 4715,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,24 +61,30 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-10-06",
-    "latest_disclosed_at": "2026-10-06",
+    "latest_disclosed_at": "2026-12-08",
     "role_counts": {
       "historical_or_ambiguous": 1,
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
-      "other"
+      "other",
+      "seed"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-da5e11efa36720a4",
+        "canonical_entity_id": "",
+        "name": "Concept"
+      },
       {
         "entity_id": "EN-5f43904e99289cdd",
         "canonical_entity_id": "",
@@ -86,6 +92,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-b62e555427205604",
+        "funding_insight_id": "FI-76eef00c1401a52f",
+        "event_ids": [
+          "EV-a3c09cf53cad32da"
+        ],
+        "company_entity_id": "EN-da5e11efa36720a4",
+        "company_canonical_entity_id": "",
+        "company_name": "Concept",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$18 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 18000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1800 万美元"
+        },
+        "announced_at": "2026-12-08",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-0f00f103776920d1",
+            "source_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+            "source_title": "Concept 融资 1800 万美元，教 AI 智能体如何成为好同事",
+            "source_content_hash": "79f252358d486594200076baf4b86cd4469d4aaf140243a8569d07801f17a4b5",
+            "quote": "The round was led by Andreessen Horowitz, with support from Abstract, Definition, and Conviction, as well as angel funding from Ramp co-founders Eric Glyman and Karim Atiyeh.",
+            "quote_hash": "89d69b572927d2bb70808686ce0f79cb8ed7288756cfec283fb9c70ff5477c47"
+          }
+        ]
+      },
       {
         "activity_id": "IA-741bd5efcbe14865",
         "funding_insight_id": "FI-758038d218987ca7",
@@ -161,6 +207,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-0f00f103776920d1",
+        "source_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+        "source_title": "Concept 融资 1800 万美元，教 AI 智能体如何成为好同事",
+        "source_content_hash": "79f252358d486594200076baf4b86cd4469d4aaf140243a8569d07801f17a4b5",
+        "quote": "The round was led by Andreessen Horowitz, with support from Abstract, Definition, and Conviction, as well as angel funding from Ramp co-founders Eric Glyman and Karim Atiyeh.",
+        "quote_hash": "89d69b572927d2bb70808686ce0f79cb8ed7288756cfec283fb9c70ff5477c47"
+      },
+      {
         "source_id": "FISRC-6f2893ccf0aa3194",
         "source_url": "https://www.trysignalbase.com/news/funding/torch-systems-raises-11-5m-for-outdoor",
         "source_title": "Torch Systems 为户外业务融资 1150 万美元",
@@ -198,6 +252,10 @@
           "source_id": "PROFILE-B5-INV-845fa61dc6d834-2"
         },
         {
+          "description": "融资来源记录：Concept · 种子轮 · 2026-12-08 · 本轮参投 · $18 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-0f00f103776920d1"
+        },
+        {
           "description": "融资来源记录：Torch Systems · 其他融资 · 2026-10-06 · 本轮参投 · $11.5 Million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-6f2893ccf0aa3194"
         },
@@ -223,6 +281,14 @@
           "source_content_hash": "4a58a6748da5245891d6fab518dd341fce8de6a27b49f43b2f54282683eae6bb",
           "quote": "The round was supported by Human Capital, Abstract, Genius Ventures",
           "quote_hash": "999026e9d8a6a2020974266ba6692da119e82354ed17ddd85f3b69fc8b50dcd2"
+        },
+        {
+          "source_id": "FISRC-0f00f103776920d1",
+          "source_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+          "source_title": "Concept 融资 1800 万美元，教 AI 智能体如何成为好同事",
+          "source_content_hash": "79f252358d486594200076baf4b86cd4469d4aaf140243a8569d07801f17a4b5",
+          "quote": "The round was led by Andreessen Horowitz, with support from Abstract, Definition, and Conviction, as well as angel funding from Ramp co-founders Eric Glyman and Karim Atiyeh.",
+          "quote_hash": "89d69b572927d2bb70808686ce0f79cb8ed7288756cfec283fb9c70ff5477c47"
         },
         {
           "source_id": "FISRC-6f2893ccf0aa3194",
