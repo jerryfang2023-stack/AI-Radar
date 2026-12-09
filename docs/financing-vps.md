@@ -161,7 +161,7 @@ VPS 本地运行盘约 69 GiB；`/lhcos-data` 的对象存储挂载不增加 `/s
 
 ### Pages部署超时恢复（2026-11-10）
 
-已接受融资等待Pages时，主控核对指定workflow、主仓main和接受提交（手动部署按标题绑定source SHA）。只有失败步骤仅为Deploy to GitHub Pages，且日志仅出现syncing_files阶段的Timeout reached，才自动重跑同一运行的失败作业；不会重新采集融资。每个接受提交最多两次自动恢复，GitHub运行总attempt达到3时停止。意图先写入私有运行回执，响应未知时不重放同一attempt，等待API观察或人工处理。构建/事实失败、权限错误、取消及其他未知失败明确进入needs_attention，不再伪装为无限等待Pages。成功后继续原Portal/小程序发布及线上验收，不绕过CI、审核或发布锁。
+已接受融资等待Pages时，主控核对指定workflow、主仓main和接受提交（手动部署按标题绑定source SHA）。只有失败步骤仅为Deploy to GitHub Pages，且属于以下已核验部署故障，才自动重跑同一运行的失败作业：syncing_files阶段仅报Timeout reached；或上传步骤成功、部署查找明确报当前run/attempt产物不存在，而该运行的Artifacts API已返回与上传日志ID/名称完全一致、未过期且非空的唯一产物。后者还核对可用的workflow_run身份；额外错误、上传/构建失败、缺失或不匹配的产物仍阻断。不会重新采集融资。每个接受提交最多两次自动恢复，GitHub运行总attempt达到3时停止。意图先写入私有运行回执，响应未知时不重放同一attempt，等待API观察或人工处理。构建/事实失败、权限错误、取消及其他未知失败明确进入needs_attention，不再伪装为无限等待Pages。成功后继续原Portal/小程序发布及线上验收，不绕过CI、审核或发布锁。
 
 Pages上传和部署均使用 `github-pages-${{ github.run_id }}-${{ github.run_attempt }}`，避免同一运行重试留下同名产物。部署参数依据 [deploy-pages官方artifact_name输入](https://github.com/actions/deploy-pages/blob/v5/action.yml)。自动恢复先核对运行对应workflow确有这套唯一命名；旧版本固定名称不自动重跑，需经新版本部署恢复。保留旧产物，不通过删除接受产物掩盖重名。
 
