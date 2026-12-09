@@ -19,3 +19,38 @@ test('Pages upload and deployment select the same artifact unique to both run an
  assert.equal(retrySafePagesArtifact(workflow),true);
  for(const broken of [workflow.replaceAll('${{ github.run_attempt }}','1'),workflow.replaceAll('${{ github.run_id }}','1'),workflow.replace('artifact_name: github-pages-','artifact_name: different-')])assert.equal(retrySafePagesArtifact(broken),false);
 });
+
+
+const artifactName='github-pages-10-1',artifactId=91;
+const lookupFailure={
+ ...failure,
+ jobs:[{conclusion:'failure',steps:[{name:'Build',conclusion:'success'},{name:'Upload Frontstage artifact',conclusion:'success'},{name:'Deploy to GitHub Pages',conclusion:'failure'}]}],
+ logs:'Artifact '+artifactName+' has been successfully uploaded! Final size is 123 bytes. Artifact ID is '+artifactId+'\n##[error]Fetching artifact metadata failed. Is githubstatus.com reporting issues with API requests, Pages, or Actions? Please re-run the deployment at a later time.\n##[error]Error: No artifacts named "'+artifactName+'" were found for this workflow run. Ensure artifacts are uploaded with actions/upload-artifact@v4 or later.',
+ artifacts:{artifacts:[{id:artifactId,name:artifactName,expired:false,size_in_bytes:123,workflow_run:{id:run.id,head_sha:run.head_sha}}]},
+};
+test('a successful upload with an independently visible exact artifact can recover a deployment lookup failure',()=>{
+ const r=check({result:lookupFailure});assert.equal(r.output.status,'rerun_requested');assert.deepEqual(r.writes,[10]);assert.equal(r.receipts[0].artifact_id,artifactId);assert.equal(r.receipts[0].artifact_name,artifactName);assert.equal(r.receipts[0].failure_kind,'uploaded_artifact_lookup_unavailable');
+});
+test('lookup recovery rejects missing, ambiguous, stale, expired or empty artifacts',()=>{
+ const valid=lookupFailure.artifacts.artifacts[0];
+ for(const artifacts of [undefined,{artifacts:[]},{artifacts:[valid,valid]},...[
+  {id:92},{name:'github-pages-10-2'},{expired:true},{size_in_bytes:0},{workflow_run:{id:11,head_sha:sha}},{workflow_run:{id:10,head_sha:'b'.repeat(40)}}
+ ].map(patch=>({artifacts:[{...valid,...patch}]}))]){
+  const r=check({result:{...lookupFailure,artifacts}});assert.equal(r.output.status,'blocked');assert.equal(r.writes.length,0);
+ }
+});
+test('an artifact alone cannot waive upload, build or mixed-error failures',()=>{
+ for(const result of [
+  {...lookupFailure,jobs:failure.jobs},
+  {...lookupFailure,jobs:[{conclusion:'failure',steps:[{name:'Upload Frontstage artifact',conclusion:'failure'},{name:'Deploy to GitHub Pages',conclusion:'failure'}]}]},
+  {...lookupFailure,logs:lookupFailure.logs+'\n##[error]Forbidden'},
+  {...lookupFailure,logs:lookupFailure.logs+'\n##[error]Fact quality failed'},
+  {...lookupFailure,logs:lookupFailure.logs.replace('Artifact ID is 91','Artifact ID is 92')},
+ ]){const r=check({result});assert.equal(r.output.status,'blocked');assert.equal(r.writes.length,0);}
+});
+test('artifact lookup recovery obeys the same attempt limits and unknown-write protection',()=>{
+ for(const data of [{runs:[{...run,run_attempt:3}]},{attempts:{one:{source_sha:sha},two:{source_sha:sha}}},{attempts:{'10:1':{source_sha:sha,status:'unknown'}}}]){
+  const r=check({...data,result:lookupFailure});assert.equal(r.output.status,'blocked');assert.equal(r.writes.length,0);
+ }
+ const lost=check({result:lookupFailure,writeError:true});assert.equal(lost.output.reason,'rerun_outcome_unconfirmed');assert.equal(lost.receipts.at(-1).status,'unknown');
+});
