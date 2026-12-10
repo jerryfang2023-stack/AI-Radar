@@ -1,0 +1,146 @@
+{
+  "event_id": "EV-70e0e5cc6659f9cf",
+  "company_name": "Perimeter Compute",
+  "status": "blocked",
+  "problems": [
+    "research_sources_insufficient"
+  ],
+  "source_resolution": {
+    "event_title": "Perimeter Compute 融资 4100 万美元，将闲置建筑电力转化为 AI 算力",
+    "event_source_refs": [
+      "SA-9d6cece4410e4520"
+    ],
+    "event_claim_refs": [
+      "CL-1b0b8cfca3891e76"
+    ],
+    "event_entities": [
+      {
+        "entity_id": "EN-f5d95b4cc9b808a3",
+        "canonical_name": "Perimeter Compute"
+      }
+    ],
+    "event_metrics": [
+      "$41 million"
+    ],
+    "accepted_funding_claims": [
+      {
+        "claim_id": "CL-1b0b8cfca3891e76",
+        "raw_id": "RAW-6160f0964570acdb",
+        "subject": "Perimeter Compute",
+        "object": "$41M to Turn Stranded Building Power Into AI Compute",
+        "source_quote_length": 173
+      }
+    ],
+    "intake_documents": [],
+    "source_quote_count": 2,
+    "resolved_company": "Perimeter Compute"
+  },
+  "queries": [
+    "\"Perimeter Compute\" 2026 funding round investors",
+    "\"Perimeter Compute\" $41 million funding announcement",
+    "\"Perimeter Compute\" official product customers",
+    "\"Perimeter Compute\" \"why we invested\"",
+    "\"Perimeter Compute\" 2026 raises led by",
+    "\"Perimeter Compute\" founders headquarters product"
+  ],
+  "attempts": [
+    {
+      "provider": "anysearch",
+      "query": "\"Perimeter Compute\" 2026 funding round investors",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Perimeter Compute\" 2026 funding round investors",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"Perimeter Compute\" 2026 funding round investors",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Perimeter Compute\" 2026 funding round investors",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "original",
+      "url": "https://www.perimeter.org/",
+      "status": "failed",
+      "reason": "original_capture_failed"
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Perimeter Compute\" $41 million funding announcement",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Perimeter Compute\" $41 million funding announcement",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Perimeter Compute\" official product customers",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Perimeter Compute\" official product customers",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Perimeter Compute\" \"why we invested\"",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Perimeter Compute\" \"why we invested\"",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Perimeter Compute\" 2026 raises led by",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Perimeter Compute\" 2026 raises led by",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Perimeter Compute\" founders headquarters product",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Perimeter Compute\" founders headquarters product",
+      "status": "completed",
+      "count": 8
+    }
+  ]
+}

@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-09",
-    "currentDate": "2026-12-09",
-    "eventCount": 4714,
+    "latestDataDate": "2026-12-10",
+    "currentDate": "2026-12-10",
+    "eventCount": 4724,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,6 +63,7 @@
       "canonical"
     ],
     "eventIds": [
+      "EV-cf9db2fb3b102aad",
       "EV-72f7f97d9e977246",
       "EV-933b02f5736a0366"
     ],
@@ -70,10 +71,11 @@
     "classificationRefs": [],
     "relatedEntityIds": [],
     "firstSeen": "2026-08-06",
-    "lastSeen": "2026-11-30",
+    "lastSeen": "2026-12-10",
     "relationIds": [],
     "groupedEventIds": {
       "fundingAcquisition": [
+        "EV-cf9db2fb3b102aad",
         "EV-72f7f97d9e977246",
         "EV-933b02f5736a0366"
       ],
@@ -85,6 +87,47 @@
       "other": []
     },
     "timeline": [
+      {
+        "id": "EV-cf9db2fb3b102aad",
+        "dataDate": "2026-12-10",
+        "date": "2026-12-09",
+        "eventType": "funding",
+        "eventTypeLabel": "融资",
+        "eventGroup": "融资与并购",
+        "status": "announced",
+        "statusLabel": "已公布",
+        "title": "World Mechanics 以 3000 万美元启动，深入探究驱动机器人的 AI",
+        "displayTags": [
+          {
+            "dimensionId": "product_form",
+            "dimensionName": "产品形态",
+            "id": "model",
+            "name": "模型",
+            "entityIds": [
+              "EN-26cb2c8fc68d615a"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          },
+          {
+            "dimensionId": "technology",
+            "dimensionName": "技术",
+            "id": "embodied_ai",
+            "name": "具身智能",
+            "entityIds": [
+              "EN-26cb2c8fc68d615a"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "entityIds": [
+          "EN-ed5eb9a37e2d8231",
+          "EN-26cb2c8fc68d615a",
+          "EN-ea3bd73e2b506e00",
+          "EN-c70eca6b0f88f44d"
+        ]
+      },
       {
         "id": "EV-72f7f97d9e977246",
         "dataDate": "2026-11-30",

@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-09",
-    "currentDate": "2026-12-09",
-    "eventCount": 4714,
+    "latestDataDate": "2026-12-10",
+    "currentDate": "2026-12-10",
+    "eventCount": 4724,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,23 +61,29 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-11-17",
-    "latest_disclosed_at": "2026-11-17",
+    "latest_disclosed_at": "2026-12-09",
     "role_counts": {
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
+      "seed",
       "series_b"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-e1f6745c5c62c898",
+        "canonical_entity_id": "",
+        "name": "AgentPhone"
+      },
       {
         "entity_id": "EN-57feacd12af9d043",
         "canonical_entity_id": "",
@@ -85,6 +91,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-ee0f6c85da9c832c",
+        "funding_insight_id": "FI-f4ac534070abc198",
+        "event_ids": [
+          "EV-512c6be25050f301"
+        ],
+        "company_entity_id": "EN-e1f6745c5c62c898",
+        "company_canonical_entity_id": "",
+        "company_name": "AgentPhone",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$4.5 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 4500000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "450 万美元"
+        },
+        "announced_at": "2026-12-09",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-1d6d97387a99dea4",
+            "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+            "source_title": "AgentPhone 融资 450 万美元，为 AI 智能体提供专属电话号码",
+            "source_content_hash": "cc35c9741287fab1a9ddd063d1f9b60b5d4b7531685bce87fb8a1c3f3779408b",
+            "quote": "Investors in the startup include Robinhood Ventures, Swift Ventures, YC, Pioneer Fund, and Rebel Fund.",
+            "quote_hash": "daa22cb8d53180da6799e6f9ebab7f529d756f11fb8b8ad9ed71d50ee404a5df"
+          }
+        ]
+      },
       {
         "activity_id": "IA-a21ad696f0f8ce46",
         "funding_insight_id": "FI-9c0d79cb9d5c371d",
@@ -128,6 +174,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-1d6d97387a99dea4",
+        "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+        "source_title": "AgentPhone 融资 450 万美元，为 AI 智能体提供专属电话号码",
+        "source_content_hash": "cc35c9741287fab1a9ddd063d1f9b60b5d4b7531685bce87fb8a1c3f3779408b",
+        "quote": "Investors in the startup include Robinhood Ventures, Swift Ventures, YC, Pioneer Fund, and Rebel Fund.",
+        "quote_hash": "daa22cb8d53180da6799e6f9ebab7f529d756f11fb8b8ad9ed71d50ee404a5df"
+      },
+      {
         "source_id": "FISRC-0552c4db6b7fbb24",
         "source_url": "https://www.lancedb.com/blog/lancedb-series-b-funding",
         "source_title": "LanceDB Raises $57.5M as AI Research Outgrows the Modern Data Stack",
@@ -141,10 +195,14 @@
       "identity_status": "verified",
       "coverage_status": "activity_only",
       "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
-      "summary": "Swift Ventures 当前按“投资组织”收录。最新融资披露记录日期为 2026-11-17；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+      "summary": "Swift Ventures 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-09；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
       "facts": [],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：AgentPhone · 种子轮 · 2026-12-09 · 本轮参投 · $4.5 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-1d6d97387a99dea4"
+        },
         {
           "description": "融资来源记录：LanceDB · B轮 · 2026-11-17 · 本轮参投 · $57.5m。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-0552c4db6b7fbb24"
@@ -152,6 +210,14 @@
       ],
       "contacts": [],
       "sources": [
+        {
+          "source_id": "FISRC-1d6d97387a99dea4",
+          "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+          "source_title": "AgentPhone 融资 450 万美元，为 AI 智能体提供专属电话号码",
+          "source_content_hash": "cc35c9741287fab1a9ddd063d1f9b60b5d4b7531685bce87fb8a1c3f3779408b",
+          "quote": "Investors in the startup include Robinhood Ventures, Swift Ventures, YC, Pioneer Fund, and Rebel Fund.",
+          "quote_hash": "daa22cb8d53180da6799e6f9ebab7f529d756f11fb8b8ad9ed71d50ee404a5df"
+        },
         {
           "source_id": "FISRC-0552c4db6b7fbb24",
           "source_url": "https://www.lancedb.com/blog/lancedb-series-b-funding",

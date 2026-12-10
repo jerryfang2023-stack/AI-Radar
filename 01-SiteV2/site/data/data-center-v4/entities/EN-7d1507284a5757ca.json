@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-09",
-    "currentDate": "2026-12-09",
-    "eventCount": 4714,
+    "latestDataDate": "2026-12-10",
+    "currentDate": "2026-12-10",
+    "eventCount": 4724,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -65,6 +65,7 @@
     "eventIds": [
       "EV-b93b6abf31662339",
       "EV-22f0d8caaa65a6a2",
+      "EV-d0ba59c15f68fd23",
       "EV-615ca31845cfc570",
       "EV-69a82f50c60d4a64",
       "EV-0d862d59b05361cc",
@@ -90,7 +91,7 @@
       "EN-761a66c29a55bc53"
     ],
     "firstSeen": "2026-06-02",
-    "lastSeen": "2026-10-25",
+    "lastSeen": "2026-12-10",
     "relationIds": [
       "REL2-f2a574345a7b8fa5",
       "REL2-4c6be3fd3d25d6c2",
@@ -109,6 +110,7 @@
         "EV-22f0d8caaa65a6a2"
       ],
       "productsServices": [
+        "EV-d0ba59c15f68fd23",
         "EV-615ca31845cfc570",
         "EV-69a82f50c60d4a64",
         "EV-0d862d59b05361cc",
@@ -123,6 +125,34 @@
       "other": []
     },
     "timeline": [
+      {
+        "id": "EV-d0ba59c15f68fd23",
+        "dataDate": "2026-12-10",
+        "date": "2026-12-04",
+        "eventType": "product_release",
+        "eventTypeLabel": "产品发布",
+        "eventGroup": "模型、产品与服务",
+        "status": "announced",
+        "statusLabel": "已公布",
+        "title": "AWS 更新面向 AI、资金与安全的合作伙伴工具",
+        "displayTags": [
+          {
+            "dimensionId": "technology",
+            "dimensionName": "技术",
+            "id": "agentic_execution",
+            "name": "智能体",
+            "entityIds": [
+              "EN-7d1507284a5757ca"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "entityIds": [
+          "EN-7d1507284a5757ca",
+          "EN-1746a6442305c71f"
+        ]
+      },
       {
         "id": "EV-5112093b7b857728",
         "dataDate": "2026-10-25",
@@ -866,16 +896,16 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-technology-agentic_execution",
-        "TX-product_form-model",
-        "TX-industry-food_hospitality",
+        "TX-use_case-security_operations",
         "TX-technology-embodied_ai",
+        "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
+        "TX-industry-food_hospitality",
         "TX-product_form-compute_cloud_service",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
-        "TX-use_case-security_operations",
         "TX-industry-financial_services",
         "TX-product_form-ai_infrastructure_software",
         "TX-product_form-enterprise_software_platform",
@@ -1024,8 +1054,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-use_case-research_discovery",
         "TX-industry-manufacturing",
         "TX-ai_market_category-infrastructure_compute",
@@ -1202,6 +1232,7 @@
       "typeLabel": "技术",
       "valueId": "agentic_execution",
       "eventIds": [
+        "EV-1195205dd1ae16ad",
         "EV-f5c0a1346d9729ef",
         "EV-6d476564ac819066",
         "EV-7091b4e26b714bcd",
@@ -1530,6 +1561,7 @@
         "EV-8fcb52bb6ec980af",
         "EV-c0a65877001ed413",
         "EV-05a87b578967c83e",
+        "EV-d0ba59c15f68fd23",
         "EV-e120eaba7fc9e768",
         "EV-30f226e60b20de03",
         "EV-be28f5b571b80f7c",
@@ -1914,6 +1946,7 @@
         "EV-c17f5a364ed6a3ac"
       ],
       "entityIds": [
+        "EN-b92231fc15698337",
         "EN-5ab0e7c336683067",
         "EN-b6e1288527a6032c",
         "EN-8e77f6ecaeff678f",
@@ -2176,6 +2209,7 @@
         "EN-a08cc489f1c7c830",
         "EN-f4bec299df3f4f27",
         "EN-19e41212c0556603",
+        "EN-7d1507284a5757ca",
         "EN-71d5ac1c6c30f2b0",
         "EN-6f7ac1823da81d2e",
         "EN-5e668f42eb6cf15d",
@@ -2307,7 +2341,6 @@
         "EN-bc1fc5140040180e",
         "EN-f19600b9e18f7f27",
         "EN-27b78f50b2d3d969",
-        "EN-7d1507284a5757ca",
         "EN-8a96f1a807787797",
         "EN-3a13916345b60fad",
         "EN-28d79881d0386305",

@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-09",
-    "currentDate": "2026-12-09",
-    "eventCount": 4714,
+    "latestDataDate": "2026-12-10",
+    "currentDate": "2026-12-10",
+    "eventCount": 4724,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -66,6 +66,7 @@
       "EV-f81af6fce431eb06",
       "EV-6808f7d1be84c23c",
       "EV-30d7f1c5dc8ea464",
+      "EV-97dab93c3702ce42",
       "EV-9eaa0fb6398cb15d",
       "EV-358643eefe0a5df5",
       "EV-c5e9220424a3e463",
@@ -82,11 +83,12 @@
       "TX-product_form-model",
       "TX-industry-financial_services",
       "TX-technology-on_device",
-      "TX-deployment_model-edge_device"
+      "TX-deployment_model-edge_device",
+      "TX-technology-tool_use"
     ],
     "relatedEntityIds": [],
     "firstSeen": "2023-03-21",
-    "lastSeen": "2026-11-19",
+    "lastSeen": "2026-12-10",
     "relationIds": [],
     "groupedEventIds": {
       "fundingAcquisition": [
@@ -99,6 +101,7 @@
       ],
       "partnerships": [],
       "productsServices": [
+        "EV-97dab93c3702ce42",
         "EV-9eaa0fb6398cb15d",
         "EV-358643eefe0a5df5",
         "EV-c5e9220424a3e463",
@@ -115,6 +118,34 @@
       ]
     },
     "timeline": [
+      {
+        "id": "EV-97dab93c3702ce42",
+        "dataDate": "2026-12-10",
+        "date": "2026-12-04",
+        "eventType": "product_release",
+        "eventTypeLabel": "产品发布",
+        "eventGroup": "模型、产品与服务",
+        "status": "announced",
+        "statusLabel": "已公布",
+        "title": "AI 3D，等一个Seedance时刻",
+        "displayTags": [
+          {
+            "dimensionId": "technology",
+            "dimensionName": "技术",
+            "id": "tool_use",
+            "name": "工具调用",
+            "entityIds": [
+              "EN-32e83e92d45d71f6"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "entityIds": [
+          "EN-32e83e92d45d71f6",
+          "EN-9c8ae69b84f21a2e"
+        ]
+      },
       {
         "id": "EV-9eaa0fb6398cb15d",
         "dataDate": "2026-11-19",
@@ -380,6 +411,7 @@
       "typeLabel": "技术",
       "valueId": "agentic_execution",
       "eventIds": [
+        "EV-1195205dd1ae16ad",
         "EV-f5c0a1346d9729ef",
         "EV-6d476564ac819066",
         "EV-7091b4e26b714bcd",
@@ -708,6 +740,7 @@
         "EV-8fcb52bb6ec980af",
         "EV-c0a65877001ed413",
         "EV-05a87b578967c83e",
+        "EV-d0ba59c15f68fd23",
         "EV-e120eaba7fc9e768",
         "EV-30f226e60b20de03",
         "EV-be28f5b571b80f7c",
@@ -1092,6 +1125,7 @@
         "EV-c17f5a364ed6a3ac"
       ],
       "entityIds": [
+        "EN-b92231fc15698337",
         "EN-5ab0e7c336683067",
         "EN-b6e1288527a6032c",
         "EN-8e77f6ecaeff678f",
@@ -1354,6 +1388,7 @@
         "EN-a08cc489f1c7c830",
         "EN-f4bec299df3f4f27",
         "EN-19e41212c0556603",
+        "EN-7d1507284a5757ca",
         "EN-71d5ac1c6c30f2b0",
         "EN-6f7ac1823da81d2e",
         "EN-5e668f42eb6cf15d",
@@ -1485,7 +1520,6 @@
         "EN-bc1fc5140040180e",
         "EN-f19600b9e18f7f27",
         "EN-27b78f50b2d3d969",
-        "EN-7d1507284a5757ca",
         "EN-8a96f1a807787797",
         "EN-3a13916345b60fad",
         "EN-28d79881d0386305",
@@ -1616,6 +1650,7 @@
       "typeLabel": "产品形态",
       "valueId": "model",
       "eventIds": [
+        "EV-cf9db2fb3b102aad",
         "EV-19677779f27c13c3",
         "EV-a3a24523e3cec646",
         "EV-ea1b992d241dbdbc",
@@ -2038,6 +2073,7 @@
         "EV-5208aa6dcd06cecb"
       ],
       "entityIds": [
+        "EN-26cb2c8fc68d615a",
         "EN-1d12624a85aae2f0",
         "EN-13b458afb1ead2ae",
         "EN-23dc1de0b3554032",
@@ -2322,7 +2358,7 @@
         "HW-19692cd9428f2e0f"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-09"
+      "lastSeen": "2026-12-10"
     },
     {
       "id": "TX-industry-financial_services",
@@ -2789,6 +2825,57 @@
       "hardwareIds": [],
       "firstSeen": "2026-01-06",
       "lastSeen": "2026-12-07"
+    },
+    {
+      "id": "TX-technology-tool_use",
+      "name": "工具调用",
+      "nodeType": "technology",
+      "typeLabel": "技术",
+      "valueId": "tool_use",
+      "eventIds": [
+        "EV-baa76a4f03b84980",
+        "EV-97fdf068afbbe555",
+        "EV-97dab93c3702ce42",
+        "EV-01eaadc83f55095a",
+        "EV-91ecc81010a43bd9",
+        "EV-9ec1b90f071eef44",
+        "EV-b2573b146a89c48a",
+        "EV-58e18eab1b072c9a",
+        "EV-09e1eafc857c79fd",
+        "EV-19bcfc6d7c1612cb",
+        "EV-0a9617a5118564db",
+        "EV-a8a8f26c5128d894",
+        "EV-29e069ac093f0e34",
+        "EV-3433ad1746695875",
+        "EV-9496f90f3e808992",
+        "EV-2ffbe4560e69992a",
+        "EV-9c4b862020202f6c",
+        "EV-7449d239223d4928",
+        "EV-c5b8faec223a4caf",
+        "EV-d53cd33e8f541a65"
+      ],
+      "entityIds": [
+        "EN-7f90f96bd6306bff",
+        "EN-d8cb1acd1b39854a",
+        "EN-32e83e92d45d71f6",
+        "EN-7d3194f79e645c42",
+        "EN-c5da36ead951ea76",
+        "EN-8d4321d936320802",
+        "EN-f1649339197f76d6",
+        "EN-2abf8289b2f2113f",
+        "EN-81baf57e05f11276",
+        "EN-3a9b395103419892",
+        "EN-bbdefa2950f49882",
+        "EN-cb4754c48f8023d0",
+        "EN-ea3bd73e2b506e00",
+        "EN-c70eca6b0f88f44d",
+        "EN-916a98f0fa2a39af",
+        "EN-630dc133336bc266"
+      ],
+      "fdeIds": [],
+      "hardwareIds": [],
+      "firstSeen": "2026-05-25",
+      "lastSeen": "2026-12-10"
     }
   ],
   "fde": [

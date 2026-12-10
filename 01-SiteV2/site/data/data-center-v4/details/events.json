@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-09",
-    "currentDate": "2026-12-09",
-    "eventCount": 4714,
+    "latestDataDate": "2026-12-10",
+    "currentDate": "2026-12-10",
+    "eventCount": 4724,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -54,8 +54,586 @@
   },
   "events": [
     {
+      "id": "EV-1195205dd1ae16ad",
+      "dataDate": "2026-12-10",
+      "date": "2026-12-09",
+      "updatedDate": "2026-12-09",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "Formal 获 3500 万美元 AI 网络安全融资，用于限制智能体访问",
+      "originalTitle": "Formal raises $35M in AI cybersecurity funding to limit agent access",
+      "subject": "Formal",
+      "action": "raises",
+      "object": "$35M in AI cybersecurity funding to limit agent access",
+      "metrics": [
+        "$35M",
+        "$35 million",
+        "$40 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-b92231fc15698337"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [
+          {
+            "dimensionId": "use_case",
+            "dimensionName": "应用场景",
+            "id": "security_operations",
+            "name": "安全运营",
+            "entityIds": [
+              "EN-b92231fc15698337"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-b92231fc15698337"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "security_operations",
+          "name": "安全运营",
+          "entityIds": [
+            "EN-b92231fc15698337"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "security_operations",
+          "name": "安全运营",
+          "entityIds": [
+            "EN-b92231fc15698337"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-b92231fc15698337"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-b92231fc15698337",
+        "EN-1a2290470e0aa754"
+      ],
+      "entityNames": [
+        "Formal",
+        "SAN FRANCISCO"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-5e7292a250314374",
+          "subject": "Formal",
+          "object": "$35M in AI cybersecurity funding to limit agent access",
+          "quote": "Formal raises $35M in AI cybersecurity funding to limit agent access"
+        },
+        {
+          "id": "CL-9d3a29a0c974d41f",
+          "subject": "Formal",
+          "object": "$35M in AI cybersecurity funding to limit agent access",
+          "quote": "Formal has raised $35 million in AI cybersecurity funding to tackle a permissions problem: AI agents can inherit broad access to company systems and carry out thousands of actions quickly."
+        },
+        {
+          "id": "CL-af73c595d2dce834",
+          "subject": "Formal",
+          "object": "$35M in AI cybersecurity funding to limit agent access",
+          "quote": "Formal’s Series A brings total funding to about $40 million, founder Mokhtar Bacha says."
+        },
+        {
+          "id": "CL-c1ff565669d91418",
+          "subject": "Formal",
+          "object": "$35M in AI cybersecurity funding to limit agent access",
+          "quote": "Andreessen Horowitz leads Formal’s AI cybersecurity funding round"
+        },
+        {
+          "id": "CL-dfc12906c1b88981",
+          "subject": "Formal",
+          "object": "$35 Million Series A Led by a16z to Secure AI Agents' Access to Enterprise Data",
+          "quote": "SAN FRANCISCO, Dec. 8, 2026 /PRNewswire/ -- Formal today announced a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-8f534e9b60450010",
+          "publisher": "cryptonews.net",
+          "url": "https://cryptonews.net/news/finance/33871507/"
+        },
+        {
+          "id": "SA-f07ea2485b128c4c",
+          "publisher": "www.prnewswire.com",
+          "url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html"
+        }
+      ],
+      "sourceUrl": "https://cryptonews.net/news/finance/33871507/",
+      "publisher": "cryptonews.net",
+      "sourceExcerpt": "Formal raises $35M in AI cybersecurity funding to limit agent access"
+    },
+    {
+      "id": "EV-4e1cb181ff2e7d0a",
+      "dataDate": "2026-12-10",
+      "date": "2026-12-09",
+      "updatedDate": "2026-12-09",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "completed",
+      "researchDeferral": "research_sources_insufficient",
+      "title": "诺宇医药完成近3亿元B轮及B+轮融资，加速核药核心管线商业化与AI药物研发",
+      "originalTitle": "",
+      "subject": "诺宇医药",
+      "action": "完成近3亿元B轮及B+轮融资",
+      "object": "，加速核药核心管线商业化与AI药物研发",
+      "metrics": [
+        "3亿"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-ecfb189be9902d9e"
+      ],
+      "entityNames": [
+        "诺宇医药"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-4a16b26d4c52369b",
+          "subject": "诺宇医药",
+          "object": "，加速核药核心管线商业化与AI药物研发",
+          "quote": "投资界（ID：pedaily2012）12月9日消息，诺宇医药宣布完成近3亿元B轮及B+轮融资。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-ca6abc882fec83d7",
+          "publisher": "news.pedaily.cn",
+          "url": "https://news.pedaily.cn/202612/573019.shtml"
+        }
+      ],
+      "sourceUrl": "https://news.pedaily.cn/202612/573019.shtml",
+      "publisher": "news.pedaily.cn",
+      "sourceExcerpt": "投资界（ID：pedaily2012）12月9日消息，诺宇医药宣布完成近3亿元B轮及B+轮融资。"
+    },
+    {
+      "id": "EV-4f3bd24e98da5af9",
+      "dataDate": "2026-12-10",
+      "date": "2026-12-09",
+      "updatedDate": "2026-12-09",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "AI 药物发现初创公司 Valkai 在获得 Sequoia、Index、a16z 投资后估值达 $1.5B",
+      "originalTitle": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "subject": "Valkai",
+      "action": "funding",
+      "object": "Series B funding; current-round amount not disclosed; cumulative funding more than $250 million; valuation $1.5 billion",
+      "metrics": [
+        "$1.5 billion",
+        "$250 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-9aeb25a89a36eeeb"
+      ],
+      "entityNames": [
+        "Valkai"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-9b9b75c2cec29f9f",
+          "subject": "Valkai",
+          "object": "Series B funding; current-round amount not disclosed; cumulative funding more than $250 million; valuation $1.5 billion",
+          "quote": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B funding round on Wednesday that values the nearly two-year-old company at $1.5 billion, TechCrunch has confirmed. While the company didn’t reveal the amount it raised in this round, it says it’s now raised more than $250 million."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-d0998b8c54902305",
+          "publisher": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+        }
+      ],
+      "sourceUrl": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "publisher": "techcrunch.com",
+      "sourceExcerpt": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B funding round on Wednesday that values the nearly two-year-old company at $1.5 billion, TechCrunch has confirmed. While the company didn’t reveal the amount it raised in this round, it says it’s now raised more than $250 million."
+    },
+    {
+      "id": "EV-512c6be25050f301",
+      "dataDate": "2026-12-10",
+      "date": "2026-12-09",
+      "updatedDate": "2026-12-09",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "AgentPhone 融资 450 万美元，为 AI 智能体提供专属电话号码",
+      "originalTitle": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "subject": "AgentPhone",
+      "action": "raises",
+      "object": "$4.5M to give AI agents their own phone numbers",
+      "metrics": [
+        "$4.5 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-e1f6745c5c62c898"
+      ],
+      "entityNames": [
+        "AgentPhone"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-27a21e7aa502ed4a",
+          "subject": "AgentPhone",
+          "object": "$4.5 million seed funding",
+          "quote": "Now the company is announcing that it’s raised $4.5 million in seed funding to expand its business."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-4e67ddfc23aa6633",
+          "publisher": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
+        }
+      ],
+      "sourceUrl": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "publisher": "techcrunch.com",
+      "sourceExcerpt": "Now the company is announcing that it’s raised $4.5 million in seed funding to expand its business."
+    },
+    {
+      "id": "EV-70e0e5cc6659f9cf",
+      "dataDate": "2026-12-10",
+      "date": "2026-12-09",
+      "updatedDate": "2026-12-09",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "completed",
+      "researchDeferral": "research_sources_insufficient",
+      "title": "Perimeter Compute 融资 4100 万美元，将闲置建筑电力转化为 AI 算力",
+      "originalTitle": "Perimeter Compute Raises $41M to Turn Stranded Building Power Into AI Compute",
+      "subject": "Perimeter Compute",
+      "action": "Raises",
+      "object": "$41M to Turn Stranded Building Power Into AI Compute",
+      "metrics": [
+        "$41 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-f5d95b4cc9b808a3"
+      ],
+      "entityNames": [
+        "Perimeter Compute"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-1b0b8cfca3891e76",
+          "subject": "Perimeter Compute",
+          "object": "$41M to Turn Stranded Building Power Into AI Compute",
+          "quote": "Perimeter Compute raised $41 million in seed funding led by Prelude Ventures, with participation from Jane Street, Castle Island Ventures, Constellation Technology Ventures (CTV), Broadscale Group, and others."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-9d6cece4410e4520",
+          "publisher": "www.prnewswire.com",
+          "url": "https://www.prnewswire.com/news-releases/perimeter-compute-raises-41m-to-turn-stranded-building-power-into-ai-compute-302962380.html"
+        }
+      ],
+      "sourceUrl": "https://www.prnewswire.com/news-releases/perimeter-compute-raises-41m-to-turn-stranded-building-power-into-ai-compute-302962380.html",
+      "publisher": "www.prnewswire.com",
+      "sourceExcerpt": "Perimeter Compute raised $41 million in seed funding led by Prelude Ventures, with participation from Jane Street, Castle Island Ventures, Constellation Technology Ventures (CTV), Broadscale Group, and others."
+    },
+    {
+      "id": "EV-cf9db2fb3b102aad",
+      "dataDate": "2026-12-10",
+      "date": "2026-12-09",
+      "updatedDate": "2026-12-09",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "World Mechanics 以 3000 万美元启动，深入探究驱动机器人的 AI",
+      "originalTitle": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "subject": "World Mechanics",
+      "action": "funding",
+      "object": "$30 million pre-seed financing",
+      "metrics": [
+        "$30 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [
+          {
+            "dimensionId": "product_form",
+            "dimensionName": "产品形态",
+            "id": "model",
+            "name": "模型",
+            "entityIds": [
+              "EN-26cb2c8fc68d615a"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "model",
+          "name": "模型",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "model",
+          "name": "模型",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-ed5eb9a37e2d8231",
+        "EN-26cb2c8fc68d615a",
+        "EN-ea3bd73e2b506e00",
+        "EN-c70eca6b0f88f44d"
+      ],
+      "entityNames": [
+        "Now",
+        "World Mechanics",
+        "Meta",
+        "Anthropic"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-7cb73aa8529b3fbe",
+          "subject": "World Mechanics",
+          "object": "$30 million pre-seed financing",
+          "quote": "Now, World Mechanics, a new research-focused AI company, is launching to solve that problem. Its specialty is interpretability, a kind of research that has largely been limited to large language models. World Mechanics wants to apply it to AI that controls robots and other machines—that is, plumbing the structure of a physical AI model’s neural network to try and understand exactly what it is thinking. The co-founders are Sonia Joseph, a former Meta AI researcher; Constantin Venhoff, who had stints at Meta and Anthropic while working on his PhD, and Ananya Kachru, who formerly worked at the consulting firm Incandesecent. They raised a $30 million “pre-seed” round led by a16z, with participat…"
+        },
+        {
+          "id": "CL-1b34d70e558f6ced",
+          "subject": "World Mechanics",
+          "object": "$30 million pre-seed financing",
+          "quote": "Now, World Mechanics, a new research-focused AI company, is launching to solve that problem. Its specialty is interpretability, a kind of research that has largely been limited to large language models. World Mechanics wants to apply it to AI that controls robots and other machines—that is, plumbing the structure of a physical AI model’s neural network to try and understand exactly what it is thinking. The co-founders are Sonia Joseph, a former Meta AI researcher; Constantin Venhoff, who had stints at Meta and Anthropic while working on his PhD, and Ananya Kachru, who formerly worked at the consulting firm Incandesecent. They raised a $30 million “pre-seed” round led by a16z, with participat…"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-8d925ac50dd0b80d",
+          "publisher": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+        },
+        {
+          "id": "SA-742b28a76e0ae90a",
+          "publisher": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+        }
+      ],
+      "sourceUrl": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "publisher": "techcrunch.com",
+      "sourceExcerpt": "Now, World Mechanics, a new research-focused AI company, is launching to solve that problem. Its specialty is interpretability, a kind of research that has largely been limited to large language models. World Mechanics wants to apply it to AI that controls robots and other machines—that is, plumbing the structure of a physical AI model’s neural network to try and understand exactly what it is thinking. The co-founders are Sonia Joseph, a former Meta AI researcher; Constantin Venhoff, who had stints at Meta and Anthropic while working on his PhD, and Ananya Kachru, who formerly worked at the consulting firm Incandesecent. They raised a $30 million “pre-seed” round led by a16z, with participat…"
+    },
+    {
       "id": "EV-16c693fd8ab7a617",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -100,7 +678,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-b33ab49f00169583",
+          "id": "CL-1f0fcd31c580a207",
           "subject": "博辉合生",
           "object": "，专注AI+合成生物",
           "quote": "投资界（ID：pedaily2012）12月8日消息，博辉合生完成数千万元Pre-A轮融资。"
@@ -119,7 +697,7 @@
     },
     {
       "id": "EV-18d4155f504180ba",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -162,7 +740,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-3ec6af11bd0c1635",
+          "id": "CL-6777b815d2b72110",
           "subject": "LiteLLM",
           "object": "$24.7M in funding led by Kleiner Perkins",
           "quote": "today announced $24.7M in funding led by Kleiner Perkins"
@@ -245,17 +823,15 @@
     },
     {
       "id": "EV-4bfd13f08a2dc975",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
       "eventTypeLabel": "融资",
       "eventGroup": "融资与并购",
-      "status": "pending_verification",
-      "statusLabel": "待核验",
-      "publicationStatus": "pending_verification",
-      "reportedStatus": "completed",
-      "researchDeferral": "research_sources_insufficient",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
       "title": "独家：前Meta工程师融资650万美元，助AI跟上工作变化",
       "originalTitle": "Exclusive: Ex-Meta Engineers Raise $6.5M To Help AI Keep Up with Changes At Work",
       "subject": "Exclusive: Ex-Meta Engineers",
@@ -294,7 +870,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-07e04486e21423b3",
+          "id": "CL-24957b9b1acefa6c",
           "subject": "Exclusive: Ex-Meta Engineers",
           "object": "$6.5M To Help AI Keep Up with Changes At Work",
           "quote": "ContextPath, a London-based startup founded by two former Meta engineers who helped build WhatsApp Business Messaging, has raised $6.5 million in its first outside funding round, it tells Crunchbase News exclusively."
@@ -302,7 +878,7 @@
       ],
       "sources": [
         {
-          "id": "SA-1bd5c0a9e9c6bfc8",
+          "id": "SA-4fb8c48c58a6afa7",
           "publisher": "news.crunchbase.com",
           "url": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/"
         }
@@ -313,7 +889,7 @@
     },
     {
       "id": "EV-5bcf7c63ec80737c",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -339,7 +915,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-8fe8b32d0ba6d14d"
+          "CL-8d90a5357c790b8d"
         ]
       },
       "missingFields": [],
@@ -367,7 +943,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-8fe8b32d0ba6d14d",
+          "id": "CL-8d90a5357c790b8d",
           "subject": "潞晨科技",
           "object": "，专注于大模型训练与推理优化",
           "quote": "投资界（ID：pedaily2012）12月8日消息，潞晨科技（HPC-AI Tech）完成新一轮融资，投后估值达 71 亿元人民币。"
@@ -386,7 +962,7 @@
     },
     {
       "id": "EV-a3c09cf53cad32da",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -429,7 +1005,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-a0d2a23ae42a3891",
+          "id": "CL-a5c1950f3ea5c23e",
           "subject": "Concept",
           "object": "$18 million in seed funding",
           "quote": "It emerged from stealth on Tuesday with $18 million in seed funding."
@@ -437,7 +1013,7 @@
       ],
       "sources": [
         {
-          "id": "SA-93d4d52a9295426f",
+          "id": "SA-e5e6e13e16473eea",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
         }
@@ -549,7 +1125,7 @@
     },
     {
       "id": "EV-aed0fab261e78e21",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -559,10 +1135,10 @@
       "statusLabel": "已完成",
       "publicationStatus": "verified",
       "title": "Grubhub 联合创始人创办的 AI 原生食品订购初创公司 Bites 融资 600 万美元",
-      "originalTitle": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-      "subject": "Grubhub co-founder’s AI-native food ordering startup Bites",
+      "originalTitle": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
+      "subject": "Grubhub co-founder’s AI-native food-ordering startup Bites",
       "action": "raises",
-      "object": "$6 million",
+      "object": "$6M",
       "metrics": [
         "$6 million"
       ],
@@ -594,15 +1170,15 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-570a853dacc174c0",
-          "subject": "Grubhub co-founder’s AI-native food ordering startup Bites",
-          "object": "$6 million",
+          "id": "CL-7beee1cc37191065",
+          "subject": "Grubhub co-founder’s AI-native food-ordering startup Bites",
+          "object": "$6M",
           "quote": "Bites, an AI-native food ordering platform, has raised $6 million in a seed funding round led by Google Ventures to fuel its national expansion, even as the company says it doesn’t actually need the capital to grow."
         }
       ],
       "sources": [
         {
-          "id": "SA-80fa675eb993dcc4",
+          "id": "SA-abb3224e5069fb45",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
         }
@@ -613,7 +1189,7 @@
     },
     {
       "id": "EV-bdc4b8d4b3cf2a9b",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -639,7 +1215,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-6d8dd613c04dd0cb"
+          "CL-b74b71991329671f"
         ]
       },
       "missingFields": [],
@@ -667,7 +1243,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-6d8dd613c04dd0cb",
+          "id": "CL-b74b71991329671f",
           "subject": "首发| 莫界科技",
           "object": "10亿：造出最轻有显AI眼镜",
           "quote": "投资界获悉，有显AI眼镜核心光学技术提供商莫界科技相继完成A轮、B轮融资，总金额达10亿元。"
@@ -686,7 +1262,7 @@
     },
     {
       "id": "EV-f5c0a1346d9729ef",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -765,7 +1341,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-8eba29173c42f6a7",
+          "id": "CL-943fd499e5cf1c54",
           "subject": "Inco AI",
           "object": "$45 Million to Optimize Inference With AI Agents",
           "quote": "Data center windows glow softly against the evening sky / TokenPost.aiPalo Alto-based Inco AI said it raised $45 million in seed funding to use AI agents to optimize model inference, targeting faster and less expensive workloads as demand for AI services grows."
@@ -784,7 +1360,7 @@
     },
     {
       "id": "EV-19677779f27c13c3",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-07",
       "updatedDate": "2026-12-07",
       "eventType": "funding",
@@ -866,13 +1442,13 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-5dde9fe7d71ce949",
+          "id": "CL-4d89ac9497f0f7f9",
           "subject": "AI data startup Datology",
           "object": "$100 million at $1 billion valuation",
           "quote": "AI data startup Datology raises $100 million at $1 billion valuation"
         },
         {
-          "id": "CL-5a15fd7dbc74c2ba",
+          "id": "CL-118db58e7a9ace01",
           "subject": "AI data startup Datology",
           "object": "$100 million at $1 billion valuation",
           "quote": "Dec 7 : DatologyAI, a startup that curates data for training AI models, has raised $100 million at a $1 billion valuation, as enterprise demand to build proprietary models surges, the company said on Monday."
@@ -1228,7 +1804,7 @@
     },
     {
       "id": "EV-910159c43f49c814",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-05",
       "updatedDate": "2026-12-05",
       "eventType": "acquisition",
@@ -1273,7 +1849,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-a9f1465f629a171f",
+          "id": "CL-2428f048d19a9d43",
           "subject": "Alphabet Inc.'s Google",
           "object": "internal data from bankrupt Spirit Airlines for $10 million",
           "quote": "After a court battle, Alphabet Inc.’s Google won approval in November to pay $10 million for a trove of internal data from bankrupt Spirit Airlines"
@@ -1292,7 +1868,7 @@
     },
     {
       "id": "EV-2362b10b8904f58e",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-04",
       "updatedDate": "2026-12-04",
       "eventType": "funding",
@@ -1319,7 +1895,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-b5597c9c7ff8e27e"
+          "CL-8d62f997c180bdb6"
         ]
       },
       "missingFields": [],
@@ -1349,13 +1925,13 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-b5597c9c7ff8e27e",
+          "id": "CL-8d62f997c180bdb6",
           "subject": "Cognition",
           "object": "估值达780亿美元",
           "quote": "智通财经APP获悉，当地时间12月3日，AI软件工程公司Cognition宣布完成超过30亿美元融资，公司估值达到780亿美元。"
         },
         {
-          "id": "CL-3e94eeb55acfb898",
+          "id": "CL-95721c91b69cd36b",
           "subject": "AI编程公司Cognition",
           "object": "超30亿美元 估值达780亿",
           "quote": "IT时代网12月4日消息，AI编程初创公司Cognition宣布完成新一轮超过30亿美元融资，估值达780亿美元。"
@@ -1537,7 +2113,7 @@
     },
     {
       "id": "EV-4ca91673cbed4db4",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-04",
       "updatedDate": "2026-12-04",
       "eventType": "funding",
@@ -1564,7 +2140,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-2094e3f7db0d30a4"
+          "CL-bd3e0072b63cc38d"
         ]
       },
       "missingFields": [],
@@ -1594,7 +2170,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-2094e3f7db0d30a4",
+          "id": "CL-bd3e0072b63cc38d",
           "subject": "Cognition",
           "object": "超过30亿美元融资，投后估值780亿美元",
           "quote": "AI 代码初创企业 Cognition 于周四宣布，完成超过 30 亿美元融资，投后估值 780 亿美元。"
@@ -1680,7 +2256,7 @@
     },
     {
       "id": "EV-60b3c1dfc82b4869",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-04",
       "updatedDate": "2026-12-04",
       "eventType": "funding",
@@ -1725,7 +2301,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-288863d62464be17",
+          "id": "CL-f42c995364d5ebab",
           "subject": "Ode",
           "object": "$1.5 billion in total funding from Anthropic, Blackstone, Hellman & Friedman and other investors",
           "quote": "Ode launched in July with $1.5 billion in total funding from Anthropic, Blackstone, Hellman & Friedman and other investors."
@@ -1744,7 +2320,7 @@
     },
     {
       "id": "EV-63327311e5b168d9",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-04",
       "updatedDate": "2026-12-04",
       "eventType": "funding",
@@ -1787,7 +2363,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-6b387af479d4ddd8",
+          "id": "CL-be3ca152d3d6918a",
           "subject": "丛容地",
           "object": "，瞄准「AI时代的LVMH」",
           "quote": "投资界（ID：pedaily2012）12月4日消息，近日，丛容地完成数千万元人民币种子轮融资，投资方为钟鼎资本和金沙江创投。"
@@ -2116,7 +2692,7 @@
     },
     {
       "id": "EV-7d7a22a46e8945be",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-04",
       "updatedDate": "2026-12-04",
       "eventType": "funding",
@@ -2162,7 +2738,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-701bf54e932e1662",
+          "id": "CL-8ce63c7205a1f347",
           "subject": "Cognition AI Inc.",
           "object": "more than $3 billion in funding at a $78 billion valuation",
           "quote": "Cognition AI Inc. has raised more than $3 billion in funding at a $78 billion valuation"
@@ -2181,7 +2757,7 @@
     },
     {
       "id": "EV-85ed428e21d9d9ea",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-04",
       "updatedDate": "2026-12-04",
       "eventType": "funding",
@@ -2207,7 +2783,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-bcdcae18c6f32cff"
+          "CL-1f19f74c0c17a4ac"
         ]
       },
       "missingFields": [],
@@ -2235,7 +2811,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-bcdcae18c6f32cff",
+          "id": "CL-1f19f74c0c17a4ac",
           "subject": "开源中国",
           "object": "，推进「供给-交付-联盟」三位一体AI产业体系建设",
           "quote": "投资界（ID：pedaily2012）12月4日消息，开源中国完成D轮融资，学大教育、广投资本等多家机构联合投资。"
@@ -2646,6 +3222,79 @@
       "sourceExcerpt": "Inference startup Baseten raises $3B at $30B valuation"
     },
     {
+      "id": "EV-2f1d0573941665ce",
+      "dataDate": "2026-12-10",
+      "date": "2026-12-03",
+      "updatedDate": "2026-12-03",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "completed",
+      "researchDeferral": "research_sources_insufficient",
+      "title": "AI4S站上风口 Discovery Loop种子轮即融资12亿美元",
+      "originalTitle": "",
+      "subject": "AI4S站上风口 Discovery Loop种子轮即",
+      "action": "融资",
+      "object": "12亿美元",
+      "metrics": [
+        "12亿",
+        "79.9亿"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-5ca505ff9cd315a1",
+        "EN-bbdefa2950f49882"
+      ],
+      "entityNames": [
+        "AI4S站上风口 Discovery Loop种子轮即",
+        "Google"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-3e2698340691bc1b",
+          "subject": "AI4S站上风口 Discovery Loop种子轮即",
+          "object": "12亿美元",
+          "quote": "AI4S站上风口 Discovery Loop种子轮即融资12亿美元"
+        },
+        {
+          "id": "CL-bd83c99ac68523bb",
+          "subject": "AI4S站上风口 Discovery Loop种子轮即",
+          "object": "12亿美元",
+          "quote": "【AI4S站上风口 Discovery Loop种子轮即融资12亿美元】财联社12月3日电，当地时间12月2日，由前谷歌首席科学家杰夫•迪恩（Jeff Dean）联合创办的AI for Science（AI4S）企业Discovery Loop官宣完成12亿美元（约合人民币79.9亿元）种子轮融资，这是该公司的首轮正式融资。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-1fa482502fdc52ad",
+          "publisher": "news.qq.com",
+          "url": "https://news.qq.com/rain/a/20261203A0B2DN00"
+        }
+      ],
+      "sourceUrl": "https://news.qq.com/rain/a/20261203A0B2DN00",
+      "publisher": "news.qq.com",
+      "sourceExcerpt": "AI4S站上风口 Discovery Loop种子轮即融资12亿美元"
+    },
+    {
       "id": "EV-3551fe143064d404",
       "dataDate": "2026-12-07",
       "date": "2026-12-03",
@@ -2994,7 +3643,7 @@
     },
     {
       "id": "EV-818b6768b97d114f",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-03",
       "updatedDate": "2026-12-03",
       "eventType": "funding",
@@ -3041,19 +3690,19 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-7a441951c92ee1a6",
+          "id": "CL-191fbb99fac57c0a",
           "subject": "Exclusive: Brazil’s Fly Media",
           "object": "$10M To Bring Its Animated Characters To The U.S.",
           "quote": "The startup has now raised $10 million in seed funding and is moving its headquarters from São Paulo to Miami, it tells Crunchbase News exclusively."
         },
         {
-          "id": "CL-a119ecb1f825d853",
+          "id": "CL-3df4349ebbfc2d08",
           "subject": "Exclusive: Brazil’s Fly Media",
           "object": "$10M To Bring Its Animated Characters To The U.S.",
           "quote": "Fly Media previously raised $3.7 million in pre-seed funding in 2025, the year it was founded, Trindade said in an interview."
         },
         {
-          "id": "CL-8e2f4d4e60b707e9",
+          "id": "CL-1b1d6a74497f7a94",
           "subject": "Exclusive: Brazil’s Fly Media",
           "object": "$10M To Bring Its Animated Characters To The U.S.",
           "quote": "Exclusive: Ex-Meta Engineers Raise $6.5M To Help AI Keep Up with Changes At Work"
@@ -3061,7 +3710,7 @@
       ],
       "sources": [
         {
-          "id": "SA-b480a7178d2dd796",
+          "id": "SA-aa8b3cdf49db5ee5",
           "publisher": "news.crunchbase.com",
           "url": "https://news.crunchbase.com/media-entertainment/fly-media-brazil-malu-sinistra-ai-youtube-influencers/"
         }
@@ -3351,7 +4000,7 @@
     },
     {
       "id": "EV-af93d6771dbf473c",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-03",
       "updatedDate": "2026-12-03",
       "eventType": "funding",
@@ -3433,7 +4082,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-2797e3222a2f5e26",
+          "id": "CL-b990f575901618a3",
           "subject": "Aikido Security",
           "object": "$370 million Series C funding round",
           "quote": "Aikido Security, a Belgium-based startup offering AI-powered security tools, announced Thursday that it raised $370 million in a new funding round, valuing it at $4 billion and making it Europe’s most valuable cybersecurity startup."
@@ -3441,7 +4090,7 @@
       ],
       "sources": [
         {
-          "id": "SA-a811af3ee52bf617",
+          "id": "SA-456edd5971978049",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
         }
@@ -382920,7 +383569,7 @@
     },
     {
       "id": "EV-77e060005938aaf5",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-06",
       "updatedDate": "2026-12-06",
       "eventType": "service_change",
@@ -382975,25 +383624,25 @@
       ],
       "claims": [
         {
-          "id": "CL-002b7c9effaddcc8",
+          "id": "CL-f23f97c5b58b859f",
           "subject": "Vibe-coding startup Anything",
           "object": "its AI app builder a year after reaching $100M valuation",
           "quote": "In a notice on its website, it also said it will disable its app editor on December 11 and discontinue hosting services on January 4, 2027, taking apps running on the platform offline."
         },
         {
-          "id": "CL-0a6e836868bf46e4",
+          "id": "CL-627e541ab50c921a",
           "subject": "Vibe-coding startup Anything",
           "object": "its AI app builder a year after reaching $100M valuation",
           "quote": "Earlier this year, Anything clashed with Apple, as the iPhone maker twice removed the startup’s app from the App Store."
         },
         {
-          "id": "CL-3fbc501921ac3312",
+          "id": "CL-4b32c7981d0b2b7a",
           "subject": "Vibe-coding startup Anything",
           "object": "its AI app builder a year after reaching $100M valuation",
           "quote": "It is unclear what prompted the startup to shut down its app builder and wind down Skydive’s existing platform, or what it plans to do next."
         },
         {
-          "id": "CL-86816e894997673b",
+          "id": "CL-75f5de6edfaf4b95",
           "subject": "Vibe-coding startup Anything",
           "object": "its AI app builder a year after reaching $100M valuation",
           "quote": "Anything, a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation."
@@ -383001,7 +383650,7 @@
       ],
       "sources": [
         {
-          "id": "SA-e698848c3e8ac003",
+          "id": "SA-9575dc30d8345704",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
         }
@@ -383012,7 +383661,7 @@
     },
     {
       "id": "EV-9737ecd03fcffc17",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-05",
       "updatedDate": "2026-12-05",
       "eventType": "product_release",
@@ -383089,19 +383738,19 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-f8a9b45b2c3d143e",
+          "id": "CL-3e896f7756b080a8",
           "subject": "OpenAI",
           "object": "OpenAI 布罗克曼内部发话：公司上市前要“向钱看”",
           "quote": "报道称，新一代 GPT-6.2 模型发布后表现不及预期，是增长放缓的因素之一。"
         },
         {
-          "id": "CL-c10a7aa4d8ef0fda",
+          "id": "CL-53c76abf2d0140ed",
           "subject": "OpenAI",
           "object": "OpenAI 布罗克曼内部发话：公司上市前要“向钱看”",
           "quote": "对于营收增速放缓的报道，OpenAI 发言人回应称，公司第三季度的企业业务年化收入规模比上一季度翻了一番，广告业务正在快速扩张，网络安全等新领域也带来了可观的商业机会。"
         },
         {
-          "id": "CL-4e4ea370f32fe0ab",
+          "id": "CL-e13cc752aab03641",
           "subject": "OpenAI",
           "object": "OpenAI 布罗克曼内部发话：公司上市前要“向钱看”",
           "quote": "该发言人还表示，这项技术的经济潜力才刚刚开始释放。"
@@ -383217,6 +383866,234 @@
       "sourceUrl": "https://wisevoter.com/world/2026/12/04/nothing-ear-note-ai-earbuds-record-calls",
       "publisher": "wisevoter.com",
       "sourceExcerpt": "Nothing Launches Ear Note AI Earbuds to Record Calls"
+    },
+    {
+      "id": "EV-97dab93c3702ce42",
+      "dataDate": "2026-12-10",
+      "date": "2026-12-04",
+      "updatedDate": "2026-12-04",
+      "eventType": "product_release",
+      "eventTypeLabel": "产品发布",
+      "eventGroup": "模型、产品与服务",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "AI 3D，等一个Seedance时刻",
+      "originalTitle": "",
+      "subject": "AI",
+      "action": "product_release",
+      "object": "AI 3D，等一个Seedance时刻",
+      "metrics": [
+        "80亿"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "tool_use",
+          "name": "工具调用",
+          "entityIds": [
+            "EN-32e83e92d45d71f6"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "tool_use",
+          "name": "工具调用",
+          "entityIds": [
+            "EN-32e83e92d45d71f6"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "tool_use",
+          "name": "工具调用",
+          "entityIds": [
+            "EN-32e83e92d45d71f6"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-32e83e92d45d71f6",
+        "EN-9c8ae69b84f21a2e"
+      ],
+      "entityNames": [
+        "AI",
+        "Tencent"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-3a632707a9e83c5a",
+          "subject": "AI",
+          "object": "AI 3D，等一个Seedance时刻",
+          "quote": "此前一周，VAST、Meshy、腾讯混元也相继发布新一代3D模型，分别在复杂结构还原、低模生成、高精度建模及材质贴图等方面进行升级。"
+        },
+        {
+          "id": "CL-b5abf7fa429727bf",
+          "subject": "AI",
+          "object": "AI 3D，等一个Seedance时刻",
+          "quote": "除了字节，腾讯等大厂已经推出专门的3D生成模型，随着编程和工具调用能力提升，GPT-6 Astra等通用大模型也可以制作3D模型。"
+        },
+        {
+          "id": "CL-2df5882564fad1c5",
+          "subject": "AI",
+          "object": "AI 3D，等一个Seedance时刻",
+          "quote": "几家厂商的发力方向各有侧重，但都在解决一个问题：如何让AI生成的3D模型更好地进入实际生产流程。"
+        },
+        {
+          "id": "CL-bec82901b95266f5",
+          "subject": "AI",
+          "object": "AI 3D，等一个Seedance时刻",
+          "quote": "今年以来，VAST、Meshy、影眸科技等AI 3D模型公司接连获得大额融资，半年累计融资超过80亿元。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-2f9a7c7187849ea9",
+          "publisher": "news.pedaily.cn",
+          "url": "https://news.pedaily.cn/202612/572778.shtml"
+        }
+      ],
+      "sourceUrl": "https://news.pedaily.cn/202612/572778.shtml",
+      "publisher": "news.pedaily.cn",
+      "sourceExcerpt": "此前一周，VAST、Meshy、腾讯混元也相继发布新一代3D模型，分别在复杂结构还原、低模生成、高精度建模及材质贴图等方面进行升级。"
+    },
+    {
+      "id": "EV-d0ba59c15f68fd23",
+      "dataDate": "2026-12-10",
+      "date": "2026-12-04",
+      "updatedDate": "2026-12-04",
+      "eventType": "product_release",
+      "eventTypeLabel": "产品发布",
+      "eventGroup": "模型、产品与服务",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "AWS 更新面向 AI、资金与安全的合作伙伴工具",
+      "originalTitle": "AWS refreshes partner tools for AI, funding & security",
+      "subject": "AWS",
+      "action": "product_release",
+      "object": "Forward Deployed Engineering Competency",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-7d1507284a5757ca"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-7d1507284a5757ca"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-7d1507284a5757ca"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-7d1507284a5757ca",
+        "EN-1746a6442305c71f"
+      ],
+      "entityNames": [
+        "AWS",
+        "Forward Deployed Engineering Competency"
+      ],
+      "productName": "Forward Deployed Engineering Competency",
+      "products": [
+        {
+          "name": "Forward Deployed Engineering Competency",
+          "type": "产品/服务",
+          "ownerNames": []
+        }
+      ],
+      "claims": [
+        {
+          "id": "CL-d3a6a5c2199db7f8",
+          "subject": "AWS",
+          "object": "Forward Deployed Engineering Competency",
+          "quote": "It also introduced a new Forward Deployed Engineering Competency for partners delivering agentic AI systems into production."
+        },
+        {
+          "id": "CL-1235bb275bd063d5",
+          "subject": "AWS",
+          "object": "Demand Centre in AWS Partner Central",
+          "quote": "A new Demand Centre in AWS Partner Central combines co-marketing, co-selling and Market Development Funds in one system, while lead enrichment uses AWS intent signals to help partners identify prospects."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-a20da8215d364407",
+          "publisher": "itbrief.asia",
+          "url": "https://itbrief.asia/story/aws-refreshes-partner-tools-for-ai-funding-security"
+        }
+      ],
+      "sourceUrl": "https://itbrief.asia/story/aws-refreshes-partner-tools-for-ai-funding-security",
+      "publisher": "itbrief.asia",
+      "sourceExcerpt": "It also introduced a new Forward Deployed Engineering Competency for partners delivering agentic AI systems into production."
     },
     {
       "id": "EV-c006d06db6838014",
@@ -576522,6 +577399,68 @@
       "sourceExcerpt": "one thing we’d like to do soon is to create a language model with the approximate capability of GPT-3 that can run locally on consumer hardware and release that."
     },
     {
+      "id": "EV-52c50ef8389115b6",
+      "dataDate": "2026-12-10",
+      "date": "2026-12-09",
+      "updatedDate": "2026-12-09",
+      "eventType": "ipo_listing",
+      "eventTypeLabel": "IPO 与上市",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "与前沿实验室一道，这些是2026年融资翻倍以上的其他领先初创领域",
+      "originalTitle": "Along With Frontier Labs, These Are The Other Leading Startup Sectors Where Funding More Than Doubled In 2026",
+      "subject": "Anthropic",
+      "action": "ipo_listing",
+      "object": "public listing raising more than $100 billion",
+      "metrics": [
+        "$100 billion"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-c70eca6b0f88f44d"
+      ],
+      "entityNames": [
+        "Anthropic"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-8724d7ede3ca5764",
+          "subject": "Anthropic",
+          "object": "public listing raising more than $100 billion",
+          "quote": "The industry also notched the largest IPO on record when Anthropic last month went public, raising more than $100 billion in the process."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-78706cd1c81a514c",
+          "publisher": "news.crunchbase.com",
+          "url": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/"
+        }
+      ],
+      "sourceUrl": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/",
+      "publisher": "news.crunchbase.com",
+      "sourceExcerpt": "The industry also notched the largest IPO on record when Anthropic last month went public, raising more than $100 billion in the process."
+    },
+    {
       "id": "EV-48ecb6a0e108878c",
       "dataDate": "2026-12-08",
       "date": "2026-12-07",
@@ -576772,7 +577711,7 @@
     },
     {
       "id": "EV-efbedf44e254608c",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-04",
       "updatedDate": "2026-12-04",
       "eventType": "financial_performance",
@@ -576856,21 +577795,21 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-06717140f04f396f",
+          "id": "CL-f553a60fdb082df9",
           "subject": "我国股权投资市场",
           "object": "前三季度完成9195起投资案例，投资金额约9364.13亿元，同比增长27.5%",
           "quote": "今年前三季度，我国股权投资市场共完成9195起投资案例，投资金额约9364.13亿元，同比增长27.5%"
         },
         {
-          "id": "CL-fdc99a2946e6b2de",
+          "id": "CL-abdd72e980b84221",
           "subject": "AI与机器人领域投资",
-          "object": "同比增长212%，投资案例超2000起，金额超4000亿元",
+          "object": "前三季度投资同比增长212%，投资案例超2000起，金额超4000亿元",
           "quote": "前三季度AI与机器人领域的投资同比增长212%，投资案例超2000起，金额超4000亿元"
         }
       ],
       "sources": [
         {
-          "id": "SA-23bfbb2a358bd036",
+          "id": "SA-d94edbe34cd58eb6",
           "publisher": "stock.jrj.com.cn",
           "url": "https://stock.jrj.com.cn/2026/12/04150959383179.shtml"
         }

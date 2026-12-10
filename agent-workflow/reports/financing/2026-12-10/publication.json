@@ -1,0 +1,55 @@
+{
+  "verification": {
+    "version": "FINANCING-VERIFICATION-1",
+    "status": "completed",
+    "counts": {
+      "total": 1443,
+      "verified": 1,
+      "excluded": 51,
+      "reviewed": 0,
+      "pending": 1391
+    },
+    "ledger": "verification.json",
+    "deferred_research": [
+      {
+        "event_id": "EV-2f1d0573941665ce",
+        "reason": "research_sources_insufficient",
+        "input_hash": "ddf82c7c82664825671c6d95687e5c20c95fb22cdd90a8212942b94636fc726c"
+      },
+      {
+        "event_id": "EV-7d7a22a46e8945be",
+        "reason": "research_sources_insufficient",
+        "input_hash": "571b9007302c7876c0cf2340ff86207e2146c5170c68b40ecd6f8fd93016d4d7"
+      },
+      {
+        "event_id": "EV-70e0e5cc6659f9cf",
+        "reason": "research_sources_insufficient",
+        "input_hash": "e54ee9b08f8763492d7eb8fd1b42cfb34eb3873b1b103f66d47a13414ff12232"
+      },
+      {
+        "event_id": "EV-16c693fd8ab7a617",
+        "reason": "research_sources_insufficient",
+        "input_hash": "515c52222499148e16d3e0de3c451aa520a5832c927b13bf901b3a660f0d6e11"
+      },
+      {
+        "event_id": "EV-4e1cb181ff2e7d0a",
+        "reason": "research_sources_insufficient",
+        "input_hash": "5de7e5814a3f381d861491d5ed082294e8a57a22d6c70524d067bc79067b8844"
+      }
+    ]
+  },
+  "version": "FINANCING-MONITOR-1",
+  "date": "2026-12-10",
+  "status": "ready_for_review",
+  "counts": {
+    "leads": 501,
+    "accepted_originals": 122,
+    "pending": 249,
+    "excluded": 130
+  },
+  "next": "merge_pages_portal_and_live_parity",
+  "generated_at": "2026-12-10T16:30:52.339Z",
+  "responsible_recovery": "responsible-source-review.json",
+  "recovered_from_accepted_data": true,
+  "no_discovery_recollection": true
+}

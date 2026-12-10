@@ -43688,7 +43688,213 @@
       "provider": "deepseek",
       "model": "deepseek-flash",
       "generated_at": "2026-12-09T00:50:32.319Z"
+    },
+    "EV-4bfd13f08a2dc975": {
+      "id": "EV-4bfd13f08a2dc975",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "enterprise",
+      "subsector_id": "operations",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        2,
+        3
+      ],
+      "rationale": "ContextPath 平台整合企业运营信号并部署 AI 智能体优化业务流程，属企业通用 AI 业务流程。",
+      "input_hash": "345f02df969fcf63bf0651e0c44cbd8049a835198b3c9af93cd6aa58140f4a0a",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-0da1fa66a10d2dac",
+          "quote": "Our platform brings together the operational signals that are normally scattered across the tools a business already uses."
+        },
+        {
+          "source_id": "FISRC-ebcba7399485ea1b",
+          "quote": "In two weeks, ContextPath maps how your company works and where money leaks. Then it deploys AI agents that keep improving from every outcome."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-10T00:48:47.261Z"
+    },
+    "EV-1195205dd1ae16ad": {
+      "id": "EV-1195205dd1ae16ad",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "enterprise",
+      "subsector_id": "cybersecurity",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "rationale": "Formal 提供面向智能体与员工访问的网络安全代理与策略平台，属企业网络安全。",
+      "input_hash": "f8c7933833fa7f305b158b2e55ceb5597aa585df38ff5851bde888ac2e24e4dc",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-996b8597496bdd44",
+          "quote": "Formal enforces least privilege at the network layer, where agents and humans communicate with external systems."
+        },
+        {
+          "source_id": "FISRC-996b8597496bdd44",
+          "quote": "Formal's platform combines the Formal Endpoint, an egress-proxy that monitors connections from employee devices and cloud environments, Formal Connector, a reverse-proxy that protects sensitive systems and Formal Control Plane, a central platform for managing security policies."
+        },
+        {
+          "source_id": "FISRC-996b8597496bdd44",
+          "quote": "Formal Endpoint, an egress-proxy that monitors connections from employee devices and cloud environments"
+        },
+        {
+          "source_id": "FISRC-996b8597496bdd44",
+          "quote": "Formal Connector, a reverse-proxy that protects sensitive systems"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-10T00:48:47.261Z"
+    },
+    "EV-512c6be25050f301": {
+      "id": "EV-512c6be25050f301",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "developer-data",
+      "subsector_id": "agent-platforms",
+      "product_form_id": "developer-platform",
+      "customer_ids": [
+        "developer"
+      ],
+      "evidence_indices": [
+        1,
+        2,
+        3
+      ],
+      "rationale": "AgentPhone 为 AI 智能体提供电话号码与统一通信 API、SDK 和 MCP 服务，属开发者智能体开发平台。",
+      "input_hash": "acfe7f20e205373bf76c5ca3d1c1fd4aae75c7aabd000d16b282139b3721116c",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-60388e36e43d0c08",
+          "quote": "AgentPhone gives your AI its own phone number. Handle voice and messages through one unified webhook."
+        },
+        {
+          "source_id": "FISRC-60388e36e43d0c08",
+          "quote": "Python SDK, Node.js SDK, REST API, or MCP server. Works with Claude Code, Cursor, OpenClaw, Windsurf, and any MCP client."
+        },
+        {
+          "source_id": "FISRC-abc41cd63efb25c7",
+          "quote": "Send SMS or MMS from a US/Canadian number"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-10T00:48:47.261Z"
+    },
+    "EV-f76b6b538d73590c": {
+      "id": "EV-f76b6b538d73590c",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "developer-data",
+      "subsector_id": "evaluation",
+      "product_form_id": "developer-platform",
+      "customer_ids": [
+        "business",
+        "research"
+      ],
+      "evidence_indices": [
+        0,
+        2
+      ],
+      "rationale": "World Mechanics 提供白盒工具帮助合作方调试、解释与验证模型内部行为，属模型评测与治理。",
+      "input_hash": "8680a215110669ac35531158bca41a460c327e126f660954aa8c2259fb3a9ff0",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-943c5e21e1fbae6d",
+          "quote": "Now, World Mechanics, a new research-focused AI company, is launching to solve that problem."
+        },
+        {
+          "source_id": "FISRC-943c5e21e1fbae6d",
+          "quote": "World Mechanics is collaborating with companies in fields including security, healthcare and aerospace to develop “white-box tooling with our design partners to debug their models, better interpret their models, and overall verify their models based off internals, as well, to make sure that they’re behaving appropriately,”"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-10T00:48:47.261Z"
+    },
+    "EV-4f3bd24e98da5af9": {
+      "id": "EV-4f3bd24e98da5af9",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "industry",
+      "subsector_id": "life-sciences",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        1,
+        4
+      ],
+      "rationale": "公司为药企与生物科技公司提供生命科学全流程智能体系统，辅助临床试验设计与监管申报。",
+      "input_hash": "dcfd148069443d7e53e57aadb3e656a2da29f688242fc4c9f680f3cb49156c34",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-f2944333fc3d4fb9",
+          "quote": "Valkai is an AI system built for the life sciences."
+        },
+        {
+          "source_id": "FISRC-447b177bc5f946c6",
+          "quote": "Valkai deploys agent systems that accelerate the world's largest pharma, biotech, and medical device companies."
+        },
+        {
+          "source_id": "FISRC-f2944333fc3d4fb9",
+          "quote": "It grabs data from siloed internal systems to help design drug trials, document evidence, prepare regulatory filings and otherwise assist with the paperwork that can slow down the pharma industry."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-10T15:13:30.751Z"
+    },
+    "EV-cf9db2fb3b102aad": {
+      "id": "EV-cf9db2fb3b102aad",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "developer-data",
+      "subsector_id": "evaluation",
+      "product_form_id": "developer-platform",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        2,
+        3,
+        4
+      ],
+      "rationale": "公司为设计伙伴提供白盒可解释性工具与模型评测服务，属面向开发团队的评测与治理平台。",
+      "input_hash": "98c9e011a3347cbcf24cddfde443dc0948d5fdbe6197bbb08080cc894d8f4d24",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-943c5e21e1fbae6d",
+          "quote": "white-box tooling with our design partners to debug their models, better interpret their models, and overall verify their models based off internals"
+        },
+        {
+          "source_id": "FISRC-8a86807ba11fd634",
+          "quote": "Our initial commercial focus is white-box evaluation of foundation models during development and before deployment."
+        },
+        {
+          "source_id": "FISRC-8a86807ba11fd634",
+          "quote": "We are building a Forward-Deployed Interpretability team to work directly with customers, diagnose model failures, and develop solutions."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-10T15:13:30.751Z"
     }
   },
-  "generated_at": "2026-12-09T00:50:32.319Z"
+  "generated_at": "2026-12-10T15:13:30.752Z"
 }

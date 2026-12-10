@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-09",
-    "currentDate": "2026-12-09",
-    "eventCount": 4714,
+    "latestDataDate": "2026-12-10",
+    "currentDate": "2026-12-10",
+    "eventCount": 4724,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,6 +61,7 @@
     "eventIds": [
       "EV-baa76a4f03b84980",
       "EV-97fdf068afbbe555",
+      "EV-97dab93c3702ce42",
       "EV-01eaadc83f55095a",
       "EV-91ecc81010a43bd9",
       "EV-9ec1b90f071eef44",
@@ -82,6 +83,7 @@
     "entityIds": [
       "EN-7f90f96bd6306bff",
       "EN-d8cb1acd1b39854a",
+      "EN-32e83e92d45d71f6",
       "EN-7d3194f79e645c42",
       "EN-c5da36ead951ea76",
       "EN-8d4321d936320802",
@@ -99,7 +101,7 @@
     "fdeIds": [],
     "hardwareIds": [],
     "firstSeen": "2026-05-25",
-    "lastSeen": "2026-09-23"
+    "lastSeen": "2026-12-10"
   },
   "events": [
     {
@@ -296,6 +298,90 @@
       "products": [],
       "sourceUrl": "https://ithome.com/0/963/725.htm",
       "publisher": "IT之家（RSS）"
+    },
+    {
+      "id": "EV-97dab93c3702ce42",
+      "dataDate": "2026-12-10",
+      "date": "2026-12-04",
+      "updatedDate": "2026-12-04",
+      "eventType": "product_release",
+      "eventTypeLabel": "产品发布",
+      "eventGroup": "模型、产品与服务",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "AI 3D，等一个Seedance时刻",
+      "originalTitle": "",
+      "subject": "AI",
+      "action": "product_release",
+      "object": "AI 3D，等一个Seedance时刻",
+      "metrics": [
+        "80亿"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "tool_use",
+          "name": "工具调用",
+          "entityIds": [
+            "EN-32e83e92d45d71f6"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "tool_use",
+          "name": "工具调用",
+          "entityIds": [
+            "EN-32e83e92d45d71f6"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "tool_use",
+          "name": "工具调用",
+          "entityIds": [
+            "EN-32e83e92d45d71f6"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-32e83e92d45d71f6",
+        "EN-9c8ae69b84f21a2e"
+      ],
+      "entityNames": [
+        "AI",
+        "Tencent"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://news.pedaily.cn/202612/572778.shtml",
+      "publisher": "news.pedaily.cn"
     },
     {
       "id": "EV-01eaadc83f55095a",
@@ -3247,6 +3333,44 @@
       "lastSeen": "2026-07-06"
     },
     {
+      "id": "EN-32e83e92d45d71f6",
+      "name": "AI",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-f81af6fce431eb06",
+        "EV-6808f7d1be84c23c",
+        "EV-30d7f1c5dc8ea464",
+        "EV-97dab93c3702ce42",
+        "EV-9eaa0fb6398cb15d",
+        "EV-358643eefe0a5df5",
+        "EV-c5e9220424a3e463",
+        "EV-f29c0c51a5cbfd84",
+        "EV-497344d95d593cf6",
+        "EV-8f0c63ed7bb153dc",
+        "EV-33b97d1284a43d30",
+        "EV-06cf7bb28b462980",
+        "EV-889f518dcce85a8f"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-technology-agentic_execution",
+        "TX-product_form-model",
+        "TX-industry-financial_services",
+        "TX-technology-on_device",
+        "TX-deployment_model-edge_device",
+        "TX-technology-tool_use"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2023-03-21",
+      "lastSeen": "2026-12-10"
+    },
+    {
       "id": "EN-7d3194f79e645c42",
       "name": "OpenAI",
       "entityType": "organization_candidate",
@@ -3844,13 +3968,13 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
-        "TX-use_case-security_operations",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
@@ -3912,7 +4036,7 @@
         "EN-b9db1ff13ae8496e"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-09"
+      "lastSeen": "2026-12-10"
     },
     {
       "id": "EN-c5da36ead951ea76",
@@ -4287,16 +4411,16 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-technology-agentic_execution",
-        "TX-product_form-model",
-        "TX-industry-food_hospitality",
+        "TX-use_case-security_operations",
         "TX-technology-embodied_ai",
+        "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
+        "TX-industry-food_hospitality",
         "TX-product_form-compute_cloud_service",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
-        "TX-use_case-security_operations",
         "TX-industry-financial_services",
         "TX-product_form-ai_infrastructure_software",
         "TX-product_form-enterprise_software_platform",
@@ -4443,6 +4567,7 @@
       "eventIds": [
         "EV-aed0fab261e78e21",
         "EV-910159c43f49c814",
+        "EV-2f1d0573941665ce",
         "EV-ea6b570541ec28f3",
         "EV-6b76983df1c13857",
         "EV-f8599fbcd337c245",
@@ -4773,12 +4898,12 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-product_form-model",
+        "TX-use_case-security_operations",
         "TX-technology-embodied_ai",
+        "TX-product_form-model",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
-        "TX-use_case-security_operations",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
@@ -4832,7 +4957,7 @@
         "EN-bdfecbcd7dbf76d2"
       ],
       "firstSeen": "2025-10-09",
-      "lastSeen": "2026-12-09"
+      "lastSeen": "2026-12-10"
     },
     {
       "id": "EN-cb4754c48f8023d0",
@@ -4948,6 +5073,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-cf9db2fb3b102aad",
         "EV-4bfd13f08a2dc975",
         "EV-9f277593f8bbe7a0",
         "EV-818b6768b97d114f",
@@ -5098,9 +5224,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-technology-agentic_execution",
         "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
@@ -5138,7 +5264,7 @@
         "EN-e71558a14e7ed6ab"
       ],
       "firstSeen": "2026-01-28",
-      "lastSeen": "2026-12-09"
+      "lastSeen": "2026-12-10"
     },
     {
       "id": "EN-c70eca6b0f88f44d",
@@ -5151,6 +5277,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-cf9db2fb3b102aad",
         "EV-9f277593f8bbe7a0",
         "EV-60b3c1dfc82b4869",
         "EV-471935cae3200f2c",
@@ -5518,6 +5645,7 @@
         "EV-8115dd18f2812a29",
         "EV-cf496e0f8a56ca97",
         "EV-8cb5b0ed18c7cdd8",
+        "EV-52c50ef8389115b6",
         "EV-01f2b125844de734",
         "EV-7a1e31407a718ba8",
         "EV-d00516d3545d11de",
@@ -5677,14 +5805,14 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-technology-agentic_execution",
-        "TX-product_form-model",
+        "TX-use_case-security_operations",
         "TX-technology-embodied_ai",
+        "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-product_form-compute_cloud_service",
         "TX-industry-healthcare_life_sciences",
         "TX-use_case-software_development",
-        "TX-use_case-security_operations",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
@@ -5744,7 +5872,7 @@
         "EN-da20c5952dba19d8"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-12-09"
+      "lastSeen": "2026-12-10"
     },
     {
       "id": "EN-916a98f0fa2a39af",
@@ -5783,9 +5911,9 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-product_form-model",
         "TX-use_case-software_development",
-        "TX-use_case-security_operations",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
         "TX-technology-speech_audio",
