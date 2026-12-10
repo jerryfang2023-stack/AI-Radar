@@ -3954,3 +3954,21 @@ test("unpublished institutions, different actors and conflicting round roles are
   assert.equal(unlinked.length, 3);
   assert.ok(unlinked.every(row => !row.institution_id));
 });
+
+test("round aggregation retains older same-name investor evidence before alias deduplication", () => {
+  const older = validCard(), newer = structuredClone(older);
+  older.triggered_by_event_id = "EV-OLDER";
+  newer.triggered_by_event_id = "EV-NEWER";
+  older.financing.investors = [{ name: "Andreessen Horowitz (a16z)", role: "本轮领投", evidence_refs: evidence("SRC-OLDER", "a16z led this round.") },
+    { name: "Thrive Capital", role: "本轮参投", evidence_refs: evidence("SRC-OLDER", "Thrive Capital participated.") }];
+  newer.financing.investors = [{ name: "Andreessen Horowitz", role: "本轮领投", evidence_refs: evidence("SRC-NEWER", "Andreessen Horowitz led the round.") },
+    { name: "Thrive Capital", role: "本轮参投", evidence_refs: evidence("SRC-NEWER", "Thrive Capital joined the round.") }];
+  const inputs = structuredClone([older, newer]), ids = ["a16z", "Thrive Capital"].map(name => ({ id: investmentInstitutionId(name) }));
+  const [result] = enrichFundingHistory(aggregateFundingRoundCards([older, newer]), { investors: ids });
+  assert.equal(result.financing.investors.length, 2);
+  for (const investor of result.financing.investors) assert.deepEqual(new Set(investor.evidence_refs.map(ref => ref.source_id)), new Set(["SRC-OLDER", "SRC-NEWER"]));
+  assert.deepEqual([older, newer], inputs);
+  newer.financing.investors[1].role = "本轮领投";
+  const [conflict] = enrichFundingHistory(aggregateFundingRoundCards([older, newer]), { investors: ids });
+  assert.equal(conflict.financing.investors.filter(row => row.name === "Thrive Capital").length, 2);
+});
