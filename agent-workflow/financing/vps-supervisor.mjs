@@ -11,7 +11,7 @@ import {productionCIState} from '../tools/wait-for-production-code-checks.mjs';
 import {githubRead} from './github-read.mjs';
 import {writePublicationReviewContext} from './review-context.mjs';
 import {assertWorkspaceCapacity} from './storage-capacity.mjs';
-import {reconcileDispatchAttempts,dispatchRecoveryAllowed,completedReview,reviewRetryDue,nextReviewAttempt} from './recovery-policy.mjs';
+import {reconcileDispatchAttempts,dispatchRecoveryAllowed,completedReview,reviewRetryDue,nextReviewAttempt,distinctReviewCapacity} from './recovery-policy.mjs';
 import {failureRecovery,reviewFailure} from './failure-policy.mjs';
 import {recoverFailedPages} from './pages-recovery.mjs';
 
@@ -258,7 +258,9 @@ async function cycle(args) {
     if(report.verification?.status!=='completed')throw new Error('financing_pending_verification_stage_missing');
     const base=command('git',['rev-parse','origin/main']);
     const reviewKey=digest([head,base]);
-    if(!state.reviews[reviewKey] && Object.keys(state.reviews).length>=3)return save({status:'needs_attention',error:'daily_distinct_review_budget'});
+    const capacity=distinctReviewCapacity(process.env.GUANLAN_FINANCING_MAX_DISTINCT_REVIEWS||'3',process.env.GUANLAN_FINANCING_REVIEW_CAPACITY_REASON||'');
+    if(capacity.override)save({review_capacity:{...capacity,date,head_sha:head}});
+    if(!state.reviews[reviewKey] && Object.keys(state.reviews).length>=capacity.limit)return save({status:'needs_attention',error:'daily_distinct_review_budget'});
     let review=state.reviews[reviewKey];
     const reviewRoot=path.join(directory,`review-${head.slice(0,12)}-${base.slice(0,12)}`);
     const previousAttempt=state.review_attempts?.[reviewKey];

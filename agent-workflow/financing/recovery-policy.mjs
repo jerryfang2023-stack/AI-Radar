@@ -40,3 +40,13 @@ export function nextReviewAttempt(prior,now=Date.now()) {
   const count=(prior?.count || 0)+1;
   return {count,started_at:new Date(now).toISOString(),next_retry_at:new Date(now+Math.min(60,10*2**Math.min(count-1,3))*60000).toISOString()};
 }
+
+// Capacity is separate from factual approval. Keep every review/attempt receipt;
+// an operator may reserve a bounded recovery allowance with an explicit reason.
+export function distinctReviewCapacity(value='3',reason='') {
+  const text=String(value).trim(),limit=Number(text);
+  if(!/^[0-9]+$/u.test(text)||!Number.isInteger(limit)||limit<1||limit>12)throw new Error('invalid_distinct_review_capacity');
+  const note=String(reason).trim();
+  if(limit>3&&!note)throw new Error('review_capacity_override_requires_reason');
+  return {limit,default_limit:3,override:limit>3,reason:note||null};
+}
