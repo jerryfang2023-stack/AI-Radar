@@ -1,0 +1,8 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {distinctReviewCapacity} from '../recovery-policy.mjs';
+import {acceptedReview} from '../vps-supervisor.mjs';
+test('review recovery retains the default bounded allowance',()=>{assert.deepEqual(distinctReviewCapacity(),{limit:3,default_limit:3,override:false,reason:null});});
+test('extra capacity requires an operator reason and remains bounded',()=>{assert.throws(()=>distinctReviewCapacity('6'),/requires_reason/);assert.deepEqual(distinctReviewCapacity('6','recover accepted batch; preserve all receipts'),{limit:6,default_limit:3,override:true,reason:'recover accepted batch; preserve all receipts'});assert.equal(distinctReviewCapacity('12','bounded recovery').limit,12);});
+test('invalid values cannot turn the review budget into an unlimited loop',()=>{for(const value of ['0','-1','1.5','NaN','Infinity','13','6x',''])assert.throws(()=>distinctReviewCapacity(value,'operator reason'),/invalid_distinct_review_capacity/);});
+test('capacity never converts a held or incomplete factual review into approval',()=>{const review={date:'2026-12-10',head_sha:'abc',verdict:'hold',checks:{sources:true,facts:false,scope:true,classification:true,preservation:true},evidence:['bound original'],issues:['amount conflict']};assert.equal(distinctReviewCapacity('6','review corrected head').limit,6);const identity={date:review.date,head:review.head_sha};assert.equal(acceptedReview(review,identity),false);assert.equal(acceptedReview({...review,verdict:'approved'},identity),false);assert.equal(acceptedReview({...review,verdict:'unknown',checks:{...review.checks,facts:true},issues:[]},identity),false);});
