@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-10",
-    "currentDate": "2026-12-10",
-    "eventCount": 4724,
+    "latestDataDate": "2026-12-11",
+    "currentDate": "2026-12-11",
+    "eventCount": 4730,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -65,9 +65,9 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 53,
+    "current_round_count": 54,
     "historical_or_ambiguous_count": 11,
-    "portfolio_company_count": 48,
+    "portfolio_company_count": 49,
     "market_regions": [
       "CN",
       "GLOBAL"
@@ -79,7 +79,7 @@
     "role_counts": {
       "co_lead": 5,
       "historical_or_ambiguous": 11,
-      "lead": 25,
+      "lead": 26,
       "participant": 23
     },
     "round_codes": [
@@ -333,6 +333,11 @@
         "name": "Wabi"
       },
       {
+        "entity_id": "EN-151e58a831306903",
+        "canonical_entity_id": "",
+        "name": "World Mechanics"
+      },
+      {
         "entity_id": "EN-26cb2c8fc68d615a",
         "canonical_entity_id": "",
         "name": "World Mechanics"
@@ -376,6 +381,46 @@
             "source_content_hash": "62b165c81bb8cff4c195725b686ab0a38fc21e2ead9c2f5c763e02c58d5d74be",
             "quote": "what makes Valkai notable is the big-name funds backing it: Sequoia Capital, Andreessen Horowitz and Index Ventures.",
             "quote_hash": "53ed8bc9d3e81a39967703c62aff227ced5a0413b4194a494c9f7149435ec700"
+          }
+        ]
+      },
+      {
+        "activity_id": "IA-756387dc7bdb7f8f",
+        "funding_insight_id": "FI-0fd145dd5e1b9885",
+        "event_ids": [
+          "EV-f76b6b538d73590c"
+        ],
+        "company_entity_id": "EN-151e58a831306903",
+        "company_canonical_entity_id": "",
+        "company_name": "World Mechanics",
+        "round": "预种子轮",
+        "round_code": "pre_seed",
+        "round_original": "预种子轮",
+        "amount_original": "$30 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 30000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "3000 万美元"
+        },
+        "announced_at": "2026-12-09",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-943c5e21e1fbae6d",
+            "source_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+            "source_title": "World Mechanics 以 3000 万美元启动，深入探究驱动机器人的 AI",
+            "source_content_hash": "7981f3e769201636bab94f4becd4124227686185c8346f69b89edf5fb6cef7e6",
+            "quote": "They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others.",
+            "quote_hash": "a2729754847a1c048b2e13e0da5e29c9908078cb4c30f898b9cdae01bee7fa24"
           }
         ]
       },
@@ -3699,7 +3744,7 @@
           "source_id": "FISRC-943c5e21e1fbae6d",
           "source_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
           "source_title": "World Mechanics 以 3000 万美元启动，深入探究驱动机器人的 AI",
-          "source_content_hash": "e30016b7b7f21b6bea248ba55ee5c63fe84885e5302a928827b980d78ae9a698",
+          "source_content_hash": "7981f3e769201636bab94f4becd4124227686185c8346f69b89edf5fb6cef7e6",
           "quote": "They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others.",
           "quote_hash": "a2729754847a1c048b2e13e0da5e29c9908078cb4c30f898b9cdae01bee7fa24"
         },
@@ -3720,7 +3765,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[53].role": {
+        "activities[54].role": {
           "text": "Seed / Series A 参投（2024年9月）",
           "source_hash": "c3411402f1e86d2923c68d0e84abce44f0b95f63b0018ba2043bab5a9d621936",
           "provider": "deepseek",
@@ -3728,7 +3773,7 @@
           "translated_at": "2026-10-06T00:56:36.371Z",
           "status": "translated"
         },
-        "activities[56].role": {
+        "activities[57].role": {
           "text": "Series D 参投",
           "source_hash": "b636fc29b68473bb47cbe6b906d501c0f7179b98e1550da39b2b1200a5ed7904",
           "provider": "deepseek",
