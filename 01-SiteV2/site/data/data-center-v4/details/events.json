@@ -297,7 +297,7 @@
       "originalTitle": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
       "subject": "Valkai",
       "action": "funding",
-      "object": "Series B funding round",
+      "object": "Series B funding; current-round amount not disclosed; cumulative funding more than $250 million; valuation $1.5 billion",
       "metrics": [
         "$1.5 billion",
         "$250 million"
@@ -328,16 +328,10 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-786ad2254b9557fe",
+          "id": "CL-9b9b75c2cec29f9f",
           "subject": "Valkai",
-          "object": "Series B funding round",
-          "quote": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B funding round on Wednesday that values the nearly two-year-old company at $1.5 billion, TechCrunch has confirmed."
-        },
-        {
-          "id": "CL-8ee2138a31c114b1",
-          "subject": "Valkai",
-          "object": "more than $250 million raised",
-          "quote": "While the company didn’t reveal the amount it raised in this round, it says it’s now raised more than $250 million."
+          "object": "Series B funding; current-round amount not disclosed; cumulative funding more than $250 million; valuation $1.5 billion",
+          "quote": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B funding round on Wednesday that values the nearly two-year-old company at $1.5 billion, TechCrunch has confirmed. While the company didn’t reveal the amount it raised in this round, it says it’s now raised more than $250 million."
         }
       ],
       "sources": [
@@ -349,7 +343,7 @@
       ],
       "sourceUrl": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
       "publisher": "techcrunch.com",
-      "sourceExcerpt": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B funding round on Wednesday that values the nearly two-year-old company at $1.5 billion, TechCrunch has confirmed."
+      "sourceExcerpt": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B funding round on Wednesday that values the nearly two-year-old company at $1.5 billion, TechCrunch has confirmed. While the company didn’t reveal the amount it raised in this round, it says it’s now raised more than $250 million."
     },
     {
       "id": "EV-512c6be25050f301",
@@ -478,7 +472,7 @@
       "sourceExcerpt": "Perimeter Compute raised $41 million in seed funding led by Prelude Ventures, with participation from Jane Street, Castle Island Ventures, Constellation Technology Ventures (CTV), Broadscale Group, and others."
     },
     {
-      "id": "EV-f76b6b538d73590c",
+      "id": "EV-cf9db2fb3b102aad",
       "dataDate": "2026-12-10",
       "date": "2026-12-09",
       "updatedDate": "2026-12-09",
@@ -491,49 +485,134 @@
       "title": "World Mechanics 以 3000 万美元启动，深入探究驱动机器人的 AI",
       "originalTitle": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
       "subject": "World Mechanics",
-      "action": "launches with $3",
-      "object": "0 million to peer inside the AI that powers robots",
+      "action": "funding",
+      "object": "$30 million pre-seed financing",
       "metrics": [
         "$30 million"
       ],
       "locations": [],
       "missingFields": [],
       "conflicts": [],
-      "tags": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
       "facets": {
         "ai_market_category": [],
         "ai_market_subcategory": [],
         "ai_market_application": [],
-        "product_form": [],
+        "product_form": [
+          {
+            "dimensionId": "product_form",
+            "dimensionName": "产品形态",
+            "id": "model",
+            "name": "模型",
+            "entityIds": [
+              "EN-26cb2c8fc68d615a"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
         "use_case": [],
         "industry": [],
         "deployment_model": [],
         "target_user": []
       },
-      "classifications": [],
-      "displayTags": [],
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "model",
+          "name": "模型",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "model",
+          "name": "模型",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
       "entityIds": [
+        "EN-ed5eb9a37e2d8231",
         "EN-26cb2c8fc68d615a",
-        "EN-151e58a831306903"
+        "EN-ea3bd73e2b506e00",
+        "EN-c70eca6b0f88f44d"
       ],
       "entityNames": [
+        "Now",
         "World Mechanics",
-        "They"
+        "Meta",
+        "Anthropic"
       ],
       "productName": "",
       "products": [],
       "claims": [
         {
-          "id": "CL-9920d4e18b64a41e",
+          "id": "CL-7cb73aa8529b3fbe",
           "subject": "World Mechanics",
-          "object": "$30 million pre-seed round led by a16z with participation from Radical Ventures, Laude Ventures, and others",
-          "quote": "They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others."
+          "object": "$30 million pre-seed financing",
+          "quote": "Now, World Mechanics, a new research-focused AI company, is launching to solve that problem. Its specialty is interpretability, a kind of research that has largely been limited to large language models. World Mechanics wants to apply it to AI that controls robots and other machines—that is, plumbing the structure of a physical AI model’s neural network to try and understand exactly what it is thinking. The co-founders are Sonia Joseph, a former Meta AI researcher; Constantin Venhoff, who had stints at Meta and Anthropic while working on his PhD, and Ananya Kachru, who formerly worked at the consulting firm Incandesecent. They raised a $30 million “pre-seed” round led by a16z, with participat…"
         },
         {
-          "id": "CL-66dc5b51c43f5521",
+          "id": "CL-1b34d70e558f6ced",
           "subject": "World Mechanics",
-          "object": "$30 million pre-seed round led by a16z with participation from Radical Ventures, Laude Ventures, and others",
-          "quote": "They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others."
+          "object": "$30 million pre-seed financing",
+          "quote": "Now, World Mechanics, a new research-focused AI company, is launching to solve that problem. Its specialty is interpretability, a kind of research that has largely been limited to large language models. World Mechanics wants to apply it to AI that controls robots and other machines—that is, plumbing the structure of a physical AI model’s neural network to try and understand exactly what it is thinking. The co-founders are Sonia Joseph, a former Meta AI researcher; Constantin Venhoff, who had stints at Meta and Anthropic while working on his PhD, and Ananya Kachru, who formerly worked at the consulting firm Incandesecent. They raised a $30 million “pre-seed” round led by a16z, with participat…"
         }
       ],
       "sources": [
@@ -550,7 +629,7 @@
       ],
       "sourceUrl": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
       "publisher": "techcrunch.com",
-      "sourceExcerpt": "They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others."
+      "sourceExcerpt": "Now, World Mechanics, a new research-focused AI company, is launching to solve that problem. Its specialty is interpretability, a kind of research that has largely been limited to large language models. World Mechanics wants to apply it to AI that controls robots and other machines—that is, plumbing the structure of a physical AI model’s neural network to try and understand exactly what it is thinking. The co-founders are Sonia Joseph, a former Meta AI researcher; Constantin Venhoff, who had stints at Meta and Anthropic while working on his PhD, and Ananya Kachru, who formerly worked at the consulting firm Incandesecent. They raised a $30 million “pre-seed” round led by a16z, with participat…"
     },
     {
       "id": "EV-16c693fd8ab7a617",

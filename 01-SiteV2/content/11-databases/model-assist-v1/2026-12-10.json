@@ -5852,6 +5852,190 @@
         }
       ],
       "generated_at": "2026-12-10T00:46:04.734Z"
+    },
+    {
+      "candidate_id": "MAC-3ed89203b536056e",
+      "task_type": "qa_repair",
+      "asset_id": "QA-responsible-20261210-World-Mechanics",
+      "raw_id": "RAW-edd6435e5b91808f",
+      "source_ref": "SA-8d925ac50dd0b80d",
+      "source_hash": "f649185ca9c85235",
+      "provider": "manual_review",
+      "model": "Codex",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "action": "extract_claim",
+        "quote": "Now, World Mechanics, a new research-focused AI company, is launching to solve that problem. Its specialty is interpretability, a kind of research that has largely been limited to large language models. World Mechanics wants to apply it to AI that controls robots and other machines—that is, plumbing the structure of a physical AI model’s neural network to try and understand exactly what it is thinking.\nThe co-founders are Sonia Joseph, a former Meta AI researcher; Constantin Venhoff, who had stints at Meta and Anthropic while working on his PhD, and Ananya Kachru, who formerly worked at the consulting firm Incandesecent. They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others.",
+        "reason": "The pronoun They refers to the immediately identified World Mechanics. Independent issuer and lead-investor originals confirm the same pre-seed proceeds. Source-bound recipient correction does not approve merging the erroneous They entity with any canonical company.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "World Mechanics",
+            "object": "$30 million pre-seed financing",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 804,
+          "end": 1558,
+          "quote": "Now, World Mechanics, a new research-focused AI company, is launching to solve that problem. Its specialty is interpretability, a kind of research that has largely been limited to large language models. World Mechanics wants to apply it to AI that controls robots and other machines—that is, plumbing the structure of a physical AI model’s neural network to try and understand exactly what it is thinking.\nThe co-founders are Sonia Joseph, a former Meta AI researcher; Constantin Venhoff, who had stints at Meta and Anthropic while working on his PhD, and Ananya Kachru, who formerly worked at the consulting firm Incandesecent. They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others."
+        }
+      ],
+      "review": {
+        "decision": "accept",
+        "reviewer": "Codex responsible original-source reviewer",
+        "reviewed_at": "2026-12-10T15:01:06.607Z",
+        "note": "Reviewed company identity, exact financing paragraph and issuer/lead-investor originals; model interpretability/evaluation software for engineers, including healthcare/security customers; robotics clients alone do not trigger manufacturer exclusion. Exact contiguous span includes named-company introduction and subsequent pronoun financing paragraph; do not rank pronoun as a separate company."
+      },
+      "generated_at": "2026-12-10T15:01:06.607Z",
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        }
+      ]
+    },
+    {
+      "candidate_id": "MAC-118fef3f9bbac151",
+      "task_type": "qa_repair",
+      "asset_id": "QA-responsible-20261210-World-Mechanics",
+      "raw_id": "RAW-becd67ad42458230",
+      "source_ref": "SA-742b28a76e0ae90a",
+      "source_hash": "f649185ca9c85235",
+      "provider": "manual_review",
+      "model": "Codex",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "action": "extract_claim",
+        "quote": "Now, World Mechanics, a new research-focused AI company, is launching to solve that problem. Its specialty is interpretability, a kind of research that has largely been limited to large language models. World Mechanics wants to apply it to AI that controls robots and other machines—that is, plumbing the structure of a physical AI model’s neural network to try and understand exactly what it is thinking.\nThe co-founders are Sonia Joseph, a former Meta AI researcher; Constantin Venhoff, who had stints at Meta and Anthropic while working on his PhD, and Ananya Kachru, who formerly worked at the consulting firm Incandesecent. They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others.",
+        "reason": "The pronoun They refers to the immediately identified World Mechanics. Independent issuer and lead-investor originals confirm the same pre-seed proceeds. Source-bound recipient correction does not approve merging the erroneous They entity with any canonical company.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "World Mechanics",
+            "object": "$30 million pre-seed financing",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 804,
+          "end": 1558,
+          "quote": "Now, World Mechanics, a new research-focused AI company, is launching to solve that problem. Its specialty is interpretability, a kind of research that has largely been limited to large language models. World Mechanics wants to apply it to AI that controls robots and other machines—that is, plumbing the structure of a physical AI model’s neural network to try and understand exactly what it is thinking.\nThe co-founders are Sonia Joseph, a former Meta AI researcher; Constantin Venhoff, who had stints at Meta and Anthropic while working on his PhD, and Ananya Kachru, who formerly worked at the consulting firm Incandesecent. They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others."
+        }
+      ],
+      "review": {
+        "decision": "accept",
+        "reviewer": "Codex responsible original-source reviewer",
+        "reviewed_at": "2026-12-10T15:01:06.607Z",
+        "note": "Reviewed company identity, exact financing paragraph and issuer/lead-investor originals; model interpretability/evaluation software for engineers, including healthcare/security customers; robotics clients alone do not trigger manufacturer exclusion. Exact contiguous span includes named-company introduction and subsequent pronoun financing paragraph; do not rank pronoun as a separate company."
+      },
+      "generated_at": "2026-12-10T15:01:06.607Z",
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        }
+      ]
+    },
+    {
+      "candidate_id": "MAC-5ebb56d371bc9f6e",
+      "task_type": "qa_repair",
+      "asset_id": "QA-responsible-20261210-Valkai",
+      "raw_id": "RAW-59f87355144294e8",
+      "source_ref": "SA-d0998b8c54902305",
+      "source_hash": "ff8e5db161858503",
+      "provider": "manual_review",
+      "model": "Codex",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "action": "extract_claim",
+        "quote": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B funding round on Wednesday that values the nearly two-year-old company at $1.5 billion, TechCrunch has confirmed.\nWhile the company didn’t reveal the amount it raised in this round, it says it’s now raised more than $250 million.",
+        "reason": "The original explicitly withholds THIS round amount. The larger disclosed total is cumulative and the headline amount is valuation. Preserve all three disclosures in their proper roles; this is a completed Series B, not a disclosed numeric round.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "Valkai",
+            "object": "Series B funding; current-round amount not disclosed; cumulative funding more than $250 million; valuation $1.5 billion",
+            "evidence_index": 0,
+            "amount_disclosure": "not_disclosed"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 153,
+          "end": 459,
+          "quote": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B funding round on Wednesday that values the nearly two-year-old company at $1.5 billion, TechCrunch has confirmed.\nWhile the company didn’t reveal the amount it raised in this round, it says it’s now raised more than $250 million."
+        }
+      ],
+      "review": {
+        "decision": "accept",
+        "reviewer": "Codex responsible original-source reviewer",
+        "reviewed_at": "2026-12-10T15:01:06.607Z",
+        "note": "Reviewed company, completed Series B, current amount undisclosed, cumulative/valuation distinction against both bound original spans. Expanded the exact contiguous financing paragraph to bind announced round and explicit current-amount withholding in one claim span; no original accepted candidate was changed."
+      },
+      "generated_at": "2026-12-10T15:01:06.607Z",
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        }
+      ]
     }
   ]
 }

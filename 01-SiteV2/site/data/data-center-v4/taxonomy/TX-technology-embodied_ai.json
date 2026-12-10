@@ -59,6 +59,7 @@
     "typeLabel": "技术",
     "valueId": "embodied_ai",
     "eventIds": [
+      "EV-cf9db2fb3b102aad",
       "EV-44adce54a016b8bc",
       "EV-22c9456f8de77c07",
       "EV-2afd1c73713ed3ab",
@@ -204,6 +205,7 @@
       "EV-08f736f61f2b46f3"
     ],
     "entityIds": [
+      "EN-26cb2c8fc68d615a",
       "EN-b1a392a5c748031b",
       "EN-da817ac6c30d7f3c",
       "EN-569ea658b687862d",
@@ -341,9 +343,142 @@
       "HW-1450585d9cd5879f"
     ],
     "firstSeen": "2026-01-12",
-    "lastSeen": "2026-12-08"
+    "lastSeen": "2026-12-10"
   },
   "events": [
+    {
+      "id": "EV-cf9db2fb3b102aad",
+      "dataDate": "2026-12-10",
+      "date": "2026-12-09",
+      "updatedDate": "2026-12-09",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "World Mechanics 以 3000 万美元启动，深入探究驱动机器人的 AI",
+      "originalTitle": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "subject": "World Mechanics",
+      "action": "funding",
+      "object": "$30 million pre-seed financing",
+      "metrics": [
+        "$30 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [
+          {
+            "dimensionId": "product_form",
+            "dimensionName": "产品形态",
+            "id": "model",
+            "name": "模型",
+            "entityIds": [
+              "EN-26cb2c8fc68d615a"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "model",
+          "name": "模型",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "model",
+          "name": "模型",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-ed5eb9a37e2d8231",
+        "EN-26cb2c8fc68d615a",
+        "EN-ea3bd73e2b506e00",
+        "EN-c70eca6b0f88f44d"
+      ],
+      "entityNames": [
+        "Now",
+        "World Mechanics",
+        "Meta",
+        "Anthropic"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "publisher": "techcrunch.com"
+    },
     {
       "id": "EV-44adce54a016b8bc",
       "dataDate": "2026-12-06",
@@ -28459,6 +28594,28 @@
   ],
   "entities": [
     {
+      "id": "EN-26cb2c8fc68d615a",
+      "name": "World Mechanics",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-cf9db2fb3b102aad"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-technology-embodied_ai",
+        "TX-product_form-model"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-10"
+    },
+    {
       "id": "EN-b1a392a5c748031b",
       "name": "36氪首发丨北大项目孵化，具身智能“大小脑”融合芯片公司",
       "entityType": "organization_candidate",
@@ -28876,8 +29033,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-product_form-chip_accelerator",
         "TX-technology-embodied_ai",
+        "TX-product_form-chip_accelerator",
         "TX-use_case-software_development",
         "TX-product_form-enterprise_software_platform",
         "TX-use_case-physical_automation",
@@ -28937,8 +29094,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
-        "TX-technology-embodied_ai"
+        "TX-technology-embodied_ai",
+        "TX-product_form-chip_accelerator"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-09-28",
@@ -29023,8 +29180,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-technology-embodied_ai",
+        "TX-product_form-chip_accelerator",
         "TX-use_case-physical_automation",
         "TX-industry-manufacturing",
         "TX-ai_market_application-chips",
@@ -29054,8 +29211,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-technology-embodied_ai",
+        "TX-product_form-model",
         "TX-use_case-physical_automation",
         "TX-target_user-business_user",
         "TX-product_form-robotic_system",
@@ -29103,8 +29260,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-technology-embodied_ai",
+        "TX-product_form-model",
         "TX-use_case-physical_automation"
       ],
       "relatedEntityIds": [],
@@ -29213,8 +29370,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-industry-food_hospitality",
         "TX-technology-embodied_ai",
+        "TX-industry-food_hospitality",
         "TX-use_case-physical_automation",
         "TX-target_user-business_user",
         "TX-product_form-robotic_system",
@@ -29735,8 +29892,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-industry-food_hospitality",
         "TX-technology-embodied_ai",
+        "TX-industry-food_hospitality",
         "TX-industry-financial_services",
         "TX-use_case-physical_automation",
         "TX-target_user-business_user",
@@ -30423,8 +30580,8 @@
       "classificationRefs": [
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
-        "TX-product_form-model",
         "TX-technology-embodied_ai",
+        "TX-product_form-model",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
@@ -30685,8 +30842,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-technology-embodied_ai",
+        "TX-product_form-model",
         "TX-use_case-physical_automation"
       ],
       "relatedEntityIds": [],
@@ -31408,10 +31565,10 @@
       "classificationRefs": [
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
-        "TX-product_form-chip_accelerator",
-        "TX-product_form-model",
-        "TX-industry-food_hospitality",
         "TX-technology-embodied_ai",
+        "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
+        "TX-industry-food_hospitality",
         "TX-product_form-compute_cloud_service",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
@@ -31597,8 +31754,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
-        "TX-technology-embodied_ai"
+        "TX-technology-embodied_ai",
+        "TX-product_form-model"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-09-07",
@@ -31623,8 +31780,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-technology-embodied_ai",
+        "TX-product_form-model",
         "TX-use_case-physical_automation",
         "TX-industry-manufacturing",
         "TX-industry-automotive_transportation",
@@ -31648,6 +31805,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-cf9db2fb3b102aad",
         "EV-9f277593f8bbe7a0",
         "EV-60b3c1dfc82b4869",
         "EV-471935cae3200f2c",
@@ -32177,9 +32335,9 @@
       "classificationRefs": [
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
-        "TX-product_form-chip_accelerator",
-        "TX-product_form-model",
         "TX-technology-embodied_ai",
+        "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-product_form-compute_cloud_service",
         "TX-industry-healthcare_life_sciences",
         "TX-use_case-software_development",
@@ -32453,9 +32611,9 @@
       "classificationRefs": [
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
-        "TX-product_form-chip_accelerator",
-        "TX-product_form-model",
         "TX-technology-embodied_ai",
+        "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
         "TX-product_form-enterprise_software_platform",
@@ -32633,8 +32791,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
-        "TX-technology-embodied_ai"
+        "TX-technology-embodied_ai",
+        "TX-product_form-model"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-06-17",
@@ -32679,8 +32837,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
-        "TX-technology-embodied_ai"
+        "TX-technology-embodied_ai",
+        "TX-product_form-chip_accelerator"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-06-15",
@@ -32813,8 +32971,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-product_form-model",
         "TX-technology-embodied_ai",
+        "TX-product_form-model",
         "TX-use_case-software_development",
         "TX-use_case-research_discovery",
         "TX-technology-on_device",

@@ -399,7 +399,7 @@
       "originalTitle": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
       "subject": "Valkai",
       "action": "funding",
-      "object": "Series B funding round",
+      "object": "Series B funding; current-round amount not disclosed; cumulative funding more than $250 million; valuation $1.5 billion",
       "metrics": [
         "$1.5 billion",
         "$250 million"
@@ -430,16 +430,10 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-786ad2254b9557fe",
+          "id": "CL-9b9b75c2cec29f9f",
           "subject": "Valkai",
-          "object": "Series B funding round",
-          "quote": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B funding round on Wednesday that values the nearly two-year-old company at $1.5 billion, TechCrunch has confirmed."
-        },
-        {
-          "id": "CL-8ee2138a31c114b1",
-          "subject": "Valkai",
-          "object": "more than $250 million raised",
-          "quote": "While the company didn’t reveal the amount it raised in this round, it says it’s now raised more than $250 million."
+          "object": "Series B funding; current-round amount not disclosed; cumulative funding more than $250 million; valuation $1.5 billion",
+          "quote": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B funding round on Wednesday that values the nearly two-year-old company at $1.5 billion, TechCrunch has confirmed. While the company didn’t reveal the amount it raised in this round, it says it’s now raised more than $250 million."
         }
       ],
       "sources": [
@@ -451,7 +445,7 @@
       ],
       "sourceUrl": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
       "publisher": "techcrunch.com",
-      "sourceExcerpt": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B funding round on Wednesday that values the nearly two-year-old company at $1.5 billion, TechCrunch has confirmed."
+      "sourceExcerpt": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B funding round on Wednesday that values the nearly two-year-old company at $1.5 billion, TechCrunch has confirmed. While the company didn’t reveal the amount it raised in this round, it says it’s now raised more than $250 million."
     },
     {
       "id": "EV-512c6be25050f301",
@@ -580,7 +574,7 @@
       "sourceExcerpt": "Perimeter Compute raised $41 million in seed funding led by Prelude Ventures, with participation from Jane Street, Castle Island Ventures, Constellation Technology Ventures (CTV), Broadscale Group, and others."
     },
     {
-      "id": "EV-f76b6b538d73590c",
+      "id": "EV-cf9db2fb3b102aad",
       "dataDate": "2026-12-10",
       "date": "2026-12-09",
       "updatedDate": "2026-12-09",
@@ -593,49 +587,134 @@
       "title": "World Mechanics 以 3000 万美元启动，深入探究驱动机器人的 AI",
       "originalTitle": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
       "subject": "World Mechanics",
-      "action": "launches with $3",
-      "object": "0 million to peer inside the AI that powers robots",
+      "action": "funding",
+      "object": "$30 million pre-seed financing",
       "metrics": [
         "$30 million"
       ],
       "locations": [],
       "missingFields": [],
       "conflicts": [],
-      "tags": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
       "facets": {
         "ai_market_category": [],
         "ai_market_subcategory": [],
         "ai_market_application": [],
-        "product_form": [],
+        "product_form": [
+          {
+            "dimensionId": "product_form",
+            "dimensionName": "产品形态",
+            "id": "model",
+            "name": "模型",
+            "entityIds": [
+              "EN-26cb2c8fc68d615a"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
         "use_case": [],
         "industry": [],
         "deployment_model": [],
         "target_user": []
       },
-      "classifications": [],
-      "displayTags": [],
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "model",
+          "name": "模型",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "model",
+          "name": "模型",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-26cb2c8fc68d615a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
       "entityIds": [
+        "EN-ed5eb9a37e2d8231",
         "EN-26cb2c8fc68d615a",
-        "EN-151e58a831306903"
+        "EN-ea3bd73e2b506e00",
+        "EN-c70eca6b0f88f44d"
       ],
       "entityNames": [
+        "Now",
         "World Mechanics",
-        "They"
+        "Meta",
+        "Anthropic"
       ],
       "productName": "",
       "products": [],
       "claims": [
         {
-          "id": "CL-9920d4e18b64a41e",
+          "id": "CL-7cb73aa8529b3fbe",
           "subject": "World Mechanics",
-          "object": "$30 million pre-seed round led by a16z with participation from Radical Ventures, Laude Ventures, and others",
-          "quote": "They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others."
+          "object": "$30 million pre-seed financing",
+          "quote": "Now, World Mechanics, a new research-focused AI company, is launching to solve that problem. Its specialty is interpretability, a kind of research that has largely been limited to large language models. World Mechanics wants to apply it to AI that controls robots and other machines—that is, plumbing the structure of a physical AI model’s neural network to try and understand exactly what it is thinking. The co-founders are Sonia Joseph, a former Meta AI researcher; Constantin Venhoff, who had stints at Meta and Anthropic while working on his PhD, and Ananya Kachru, who formerly worked at the consulting firm Incandesecent. They raised a $30 million “pre-seed” round led by a16z, with participat…"
         },
         {
-          "id": "CL-66dc5b51c43f5521",
+          "id": "CL-1b34d70e558f6ced",
           "subject": "World Mechanics",
-          "object": "$30 million pre-seed round led by a16z with participation from Radical Ventures, Laude Ventures, and others",
-          "quote": "They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others."
+          "object": "$30 million pre-seed financing",
+          "quote": "Now, World Mechanics, a new research-focused AI company, is launching to solve that problem. Its specialty is interpretability, a kind of research that has largely been limited to large language models. World Mechanics wants to apply it to AI that controls robots and other machines—that is, plumbing the structure of a physical AI model’s neural network to try and understand exactly what it is thinking. The co-founders are Sonia Joseph, a former Meta AI researcher; Constantin Venhoff, who had stints at Meta and Anthropic while working on his PhD, and Ananya Kachru, who formerly worked at the consulting firm Incandesecent. They raised a $30 million “pre-seed” round led by a16z, with participat…"
         }
       ],
       "sources": [
@@ -652,7 +731,7 @@
       ],
       "sourceUrl": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
       "publisher": "techcrunch.com",
-      "sourceExcerpt": "They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others."
+      "sourceExcerpt": "Now, World Mechanics, a new research-focused AI company, is launching to solve that problem. Its specialty is interpretability, a kind of research that has largely been limited to large language models. World Mechanics wants to apply it to AI that controls robots and other machines—that is, plumbing the structure of a physical AI model’s neural network to try and understand exactly what it is thinking. The co-founders are Sonia Joseph, a former Meta AI researcher; Constantin Venhoff, who had stints at Meta and Anthropic while working on his PhD, and Ananya Kachru, who formerly worked at the consulting firm Incandesecent. They raised a $30 million “pre-seed” round led by a16z, with participat…"
     },
     {
       "id": "EV-16c693fd8ab7a617",
@@ -633356,8 +633435,8 @@
       ],
       "tags": [
         "智能体",
-        "芯片与加速器",
         "模型",
+        "芯片与加速器",
         "医疗与生命科学",
         "代码生成"
       ],
@@ -634347,8 +634426,8 @@
       "sourceType": "organization_candidate",
       "aliases": [],
       "tags": [
-        "芯片与加速器",
         "模型",
+        "芯片与加速器",
         "代码生成",
         "软件开发"
       ],
@@ -634376,8 +634455,8 @@
         "深圳墨奇智能技术有限公司"
       ],
       "tags": [
-        "餐饮与酒店",
         "具身智能",
+        "餐饮与酒店",
         "金融服务",
         "物理自动化",
         "企业用户"
@@ -635071,8 +635150,8 @@
         "深朴智能（Simple AI）"
       ],
       "tags": [
-        "餐饮与酒店",
         "具身智能",
+        "餐饮与酒店",
         "物理自动化",
         "企业用户",
         "机器人系统"
@@ -635290,8 +635369,8 @@
       "sourceType": "organization_candidate",
       "aliases": [],
       "tags": [
-        "模型",
         "具身智能",
+        "模型",
         "物理自动化",
         "制造业",
         "汽车与交通"
@@ -636360,8 +636439,8 @@
       "sourceType": "organization_candidate",
       "aliases": [],
       "tags": [
-        "模型",
         "具身智能",
+        "模型",
         "物理自动化",
         "企业用户",
         "机器人系统"
@@ -637274,8 +637353,8 @@
       "sourceType": "organization_candidate",
       "aliases": [],
       "tags": [
-        "芯片与加速器",
         "模型",
+        "芯片与加速器",
         "科研与发现",
         "制造业",
         "基础设施与算力"
@@ -637358,8 +637437,8 @@
       "aliases": [],
       "tags": [
         "智能体",
-        "芯片与加速器",
         "具身智能",
+        "芯片与加速器",
         "软件开发",
         "企业软件平台"
       ],
@@ -637441,11 +637520,12 @@
       "tags": [
         "智能体",
         "安全运营",
-        "芯片与加速器",
+        "具身智能",
         "模型",
-        "具身智能"
+        "芯片与加速器"
       ],
       "eventIds": [
+        "EV-cf9db2fb3b102aad",
         "EV-9f277593f8bbe7a0",
         "EV-60b3c1dfc82b4869",
         "EV-471935cae3200f2c",
@@ -638459,8 +638539,8 @@
         "百度"
       ],
       "tags": [
-        "芯片与加速器",
         "模型",
+        "芯片与加速器",
         "法律服务",
         "多模态"
       ],
@@ -639060,8 +639140,8 @@
       ],
       "tags": [
         "智能体",
-        "模型",
         "具身智能",
+        "模型",
         "软件开发",
         "科研与发现"
       ],
@@ -639506,8 +639586,8 @@
       "tags": [
         "智能体",
         "安全运营",
-        "模型",
         "具身智能",
+        "模型",
         "医疗与生命科学"
       ],
       "eventIds": [
@@ -639990,9 +640070,9 @@
       "tags": [
         "智能体",
         "安全运营",
-        "芯片与加速器",
+        "具身智能",
         "模型",
-        "具身智能"
+        "芯片与加速器"
       ],
       "eventIds": [
         "EV-11328b5d1c9282f8",
@@ -640653,8 +640733,8 @@
         "Korea Telecom"
       ],
       "tags": [
-        "芯片与加速器",
         "模型",
+        "芯片与加速器",
         "RAG"
       ],
       "eventIds": [
@@ -640791,12 +640871,13 @@
       "aliases": [],
       "tags": [
         "智能体",
-        "芯片与加速器",
         "模型",
+        "芯片与加速器",
         "医疗与生命科学",
         "代码生成"
       ],
       "eventIds": [
+        "EV-cf9db2fb3b102aad",
         "EV-4bfd13f08a2dc975",
         "EV-9f277593f8bbe7a0",
         "EV-818b6768b97d114f",
@@ -641572,9 +641653,9 @@
       "tags": [
         "智能体",
         "安全运营",
-        "芯片与加速器",
+        "具身智能",
         "模型",
-        "餐饮与酒店"
+        "芯片与加速器"
       ],
       "eventIds": [
         "EV-a3a24523e3cec646",
@@ -642022,8 +642103,8 @@
       "tags": [
         "智能体",
         "安全运营",
-        "芯片与加速器",
         "模型",
+        "芯片与加速器",
         "医疗与生命科学"
       ],
       "eventIds": [
@@ -643493,8 +643574,8 @@
         "三星"
       ],
       "tags": [
-        "芯片与加速器",
         "模型",
+        "芯片与加速器",
         "端侧",
         "边缘与端侧",
         "芯片"
@@ -644163,8 +644244,8 @@
       "aliases": [],
       "tags": [
         "智能体",
-        "芯片与加速器",
         "模型",
+        "芯片与加速器",
         "医疗与生命科学",
         "制造业"
       ],
@@ -652747,8 +652828,8 @@
       "sourceType": "product_candidate",
       "aliases": [],
       "tags": [
-        "芯片与加速器",
-        "模型"
+        "模型",
+        "芯片与加速器"
       ],
       "eventIds": [
         "EV-eff92e59afe2e412",
@@ -680612,15 +680693,15 @@
       "name": "Andreessen Horowitz",
       "aliases": [
         "a16z",
-        "Andreessen Horowitz (a16z)",
-        "Andreessen Horowitz (A16z)"
+        "Andreessen Horowitz (A16z)",
+        "Andreessen Horowitz (a16z)"
       ],
       "canonical_entity_id": null,
       "investor_kind": "investment_institution",
       "investor_kind_label": "投资机构",
       "classification_confidence": "evidence_bounded",
       "collection_status": "evidence_backed",
-      "current_round_count": 55,
+      "current_round_count": 53,
       "historical_or_ambiguous_count": 11,
       "portfolio_company_count": 48,
       "market_regions": [
@@ -680632,9 +680713,9 @@
       "first_disclosed_at": "2023-04-27",
       "latest_disclosed_at": "2026-12-09",
       "role_counts": {
-        "co_lead": 6,
+        "co_lead": 5,
         "historical_or_ambiguous": 11,
-        "lead": 26,
+        "lead": 25,
         "participant": 23
       },
       "round_codes": [
@@ -680708,16 +680789,16 @@
             "source_id": "a16z_about"
           },
           {
-            "description": "融资来源记录：Valkai · B轮 · 2026-12-09 · 本轮参投 · more than $250 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "description": "融资来源记录：Formal · A轮 · 2026-12-09 · 本轮领投 · $35M。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-996b8597496bdd44"
+          },
+          {
+            "description": "融资来源记录：Valkai · B轮 · 2026-12-09 · 本轮参投 · 未披露。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-f2944333fc3d4fb9"
           },
           {
             "description": "融资来源记录：World Mechanics · 预种子轮 · 2026-12-09 · 本轮领投 · $30 million。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-943c5e21e1fbae6d"
-          },
-          {
-            "description": "融资来源记录：Concept · 种子轮 · 2026-12-08 · 本轮领投 · $18 million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-0f00f103776920d1"
           }
         ],
         "contacts": [
@@ -680825,6 +680906,14 @@
             "quote_hash": "e99e0a75d100056586e1a241fc521ff6d9da626d9a7fcf9ab6dd36440c63b9bb"
           },
           {
+            "source_id": "FISRC-996b8597496bdd44",
+            "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+            "source_title": "Formal 完成由 a16z 领投的 3500 万美元 A 轮融资，以保障 AI 智能体对企业数据的访问安全",
+            "source_content_hash": "93cb1effcfd6538284a08e67eda0e31282ee148937466d58903d9239125d846d",
+            "quote": "Formal today announced a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital.",
+            "quote_hash": "809f84c96c1701402181f1f89330a64b2bc67077f40c1bb683f57208504d9941"
+          },
+          {
             "source_id": "FISRC-f2944333fc3d4fb9",
             "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
             "source_title": "AI 药物发现初创公司 Valkai 在获得 Sequoia、Index、a16z 投资后估值达 $1.5B",
@@ -680839,14 +680928,6 @@
             "source_content_hash": "e30016b7b7f21b6bea248ba55ee5c63fe84885e5302a928827b980d78ae9a698",
             "quote": "They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others.",
             "quote_hash": "a2729754847a1c048b2e13e0da5e29c9908078cb4c30f898b9cdae01bee7fa24"
-          },
-          {
-            "source_id": "FISRC-0f00f103776920d1",
-            "source_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-            "source_title": "Concept 融资 1800 万美元，教 AI 智能体如何成为好同事",
-            "source_content_hash": "79f252358d486594200076baf4b86cd4469d4aaf140243a8569d07801f17a4b5",
-            "quote": "The round was led by Andreessen Horowitz, with support from Abstract, Definition, and Conviction, as well as angel funding from Ramp co-founders Eric Glyman and Karim Atiyeh.",
-            "quote_hash": "89d69b572927d2bb70808686ce0f79cb8ed7288756cfec283fb9c70ff5477c47"
           }
         ],
         "last_verified_at": "2026-09-25",
@@ -680855,7 +680936,7 @@
         "coverage_status": "researched",
         "coverage_note": "本档案包含官网、本人公开资料或一手披露核验内容；详细来源和原文摘录见下方。"
       },
-      "activity_count": 66,
+      "activity_count": 64,
       "portfolio_companies": [
         {
           "entity_id": "EN-572e31f55b6ac1b1",
@@ -680920,8 +681001,38 @@
       ],
       "latest_activities": [
         {
-          "activity_id": "IA-8aedcb2d6d183d72",
-          "funding_insight_id": "FI-13b7b6ca2990c87c",
+          "activity_id": "IA-f0222dab3dac9181",
+          "funding_insight_id": "FI-9d51969242be5f60",
+          "event_ids": [
+            "EV-1195205dd1ae16ad"
+          ],
+          "company_entity_id": "EN-b92231fc15698337",
+          "company_canonical_entity_id": "",
+          "company_name": "Formal",
+          "round": "A轮",
+          "round_code": "series_a",
+          "round_original": "A轮",
+          "amount_original": "$35M",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 35000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "3500 万美元"
+          },
+          "announced_at": "2026-12-09",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮领投",
+          "role_code": "lead"
+        },
+        {
+          "activity_id": "IA-c1c2af5a045ba6d2",
+          "funding_insight_id": "FI-50fcb7c468d8b526",
           "event_ids": [
             "EV-4f3bd24e98da5af9"
           ],
@@ -680931,31 +681042,31 @@
           "round": "B轮",
           "round_code": "series_b",
           "round_original": "B轮",
-          "amount_original": "more than $250 million",
+          "amount_original": "未披露",
           "amount_normalized": {
-            "currency": "USD",
-            "value": 250000000,
-            "min_value": 250000000,
+            "currency": "",
+            "value": null,
+            "min_value": null,
             "max_value": null,
             "unit": "base",
-            "status": "lower_bound",
-            "display_zh": "超过 2.5 亿美元"
+            "status": "unparsed",
+            "display_zh": "未披露"
           },
           "announced_at": "2026-12-09",
           "market_region": "GLOBAL",
           "china_market_match": false,
-          "disclosure_status": "disclosed",
+          "disclosure_status": "partially_disclosed",
           "scope": "current_round",
           "role": "本轮参投",
           "role_code": "participant"
         },
         {
-          "activity_id": "IA-756387dc7bdb7f8f",
-          "funding_insight_id": "FI-0fd145dd5e1b9885",
+          "activity_id": "IA-00281fd980e67eaa",
+          "funding_insight_id": "FI-ed7479bf6142cb5f",
           "event_ids": [
-            "EV-f76b6b538d73590c"
+            "EV-cf9db2fb3b102aad"
           ],
-          "company_entity_id": "EN-151e58a831306903",
+          "company_entity_id": "EN-26cb2c8fc68d615a",
           "company_canonical_entity_id": "",
           "company_name": "World Mechanics",
           "round": "预种子轮",
@@ -680972,36 +681083,6 @@
             "display_zh": "3000 万美元"
           },
           "announced_at": "2026-12-09",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮领投",
-          "role_code": "lead"
-        },
-        {
-          "activity_id": "IA-87c6e3396b28f151",
-          "funding_insight_id": "FI-76eef00c1401a52f",
-          "event_ids": [
-            "EV-a3c09cf53cad32da"
-          ],
-          "company_entity_id": "EN-da5e11efa36720a4",
-          "company_canonical_entity_id": "",
-          "company_name": "Concept",
-          "round": "种子轮",
-          "round_code": "seed",
-          "round_original": "种子轮",
-          "amount_original": "$18 million",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 18000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "1800 万美元"
-          },
-          "announced_at": "2026-12-08",
           "market_region": "GLOBAL",
           "china_market_match": false,
           "disclosure_status": "disclosed",
@@ -681120,7 +681201,7 @@
             "source_id": "FISRC-1d6d97387a99dea4"
           },
           {
-            "description": "融资来源记录：Formal · A轮 · 2026-12-08 · 本轮参投 · $35M。这是本库收录的披露案例，不代表完整投资组合。",
+            "description": "融资来源记录：Formal · A轮 · 2026-12-09 · 本轮参投 · $35M。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-996b8597496bdd44"
           },
           {
@@ -681295,10 +681376,9 @@
         },
         {
           "activity_id": "IA-206716bbf52e5fe8",
-          "funding_insight_id": "FI-1de8ea2824e5a96b",
+          "funding_insight_id": "FI-9d51969242be5f60",
           "event_ids": [
-            "EV-1195205dd1ae16ad",
-            "EV-348c7f80ca41f62e"
+            "EV-1195205dd1ae16ad"
           ],
           "company_entity_id": "EN-b92231fc15698337",
           "company_canonical_entity_id": "",
@@ -681316,7 +681396,7 @@
             "status": "exact",
             "display_zh": "3500 万美元"
           },
-          "announced_at": "2026-12-08",
+          "announced_at": "2026-12-09",
           "market_region": "GLOBAL",
           "china_market_match": false,
           "disclosure_status": "disclosed",
@@ -681432,7 +681512,7 @@
             "source_id": "sequoia_history"
           },
           {
-            "description": "融资来源记录：Valkai · B轮 · 2026-12-09 · 本轮参投 · more than $250 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "description": "融资来源记录：Valkai · B轮 · 2026-12-09 · 本轮参投 · 未披露。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-f2944333fc3d4fb9"
           },
           {
@@ -681566,8 +681646,8 @@
       ],
       "latest_activities": [
         {
-          "activity_id": "IA-805b06381beaeecc",
-          "funding_insight_id": "FI-13b7b6ca2990c87c",
+          "activity_id": "IA-99a84137b4de2d38",
+          "funding_insight_id": "FI-50fcb7c468d8b526",
           "event_ids": [
             "EV-4f3bd24e98da5af9"
           ],
@@ -681577,20 +681657,20 @@
           "round": "B轮",
           "round_code": "series_b",
           "round_original": "B轮",
-          "amount_original": "more than $250 million",
+          "amount_original": "未披露",
           "amount_normalized": {
-            "currency": "USD",
-            "value": 250000000,
-            "min_value": 250000000,
+            "currency": "",
+            "value": null,
+            "min_value": null,
             "max_value": null,
             "unit": "base",
-            "status": "lower_bound",
-            "display_zh": "超过 2.5 亿美元"
+            "status": "unparsed",
+            "display_zh": "未披露"
           },
           "announced_at": "2026-12-09",
           "market_region": "GLOBAL",
           "china_market_match": false,
-          "disclosure_status": "disclosed",
+          "disclosure_status": "partially_disclosed",
           "scope": "current_round",
           "role": "本轮参投",
           "role_code": "participant"
@@ -681696,7 +681776,7 @@
       "investor_kind_label": "投资机构",
       "classification_confidence": "evidence_bounded",
       "collection_status": "evidence_backed",
-      "current_round_count": 39,
+      "current_round_count": 38,
       "historical_or_ambiguous_count": 9,
       "portfolio_company_count": 34,
       "market_regions": [
@@ -681709,7 +681789,7 @@
       "role_counts": {
         "co_lead": 4,
         "historical_or_ambiguous": 9,
-        "lead": 14,
+        "lead": 13,
         "participant": 21
       },
       "round_codes": [
@@ -681857,7 +681937,7 @@
         "coverage_status": "researched",
         "coverage_note": "本档案包含官网、本人公开资料或一手披露核验内容；详细来源和原文摘录见下方。"
       },
-      "activity_count": 48,
+      "activity_count": 47,
       "portfolio_companies": [
         {
           "entity_id": "EN-e3797aea6accf7d7",
@@ -685278,350 +685358,6 @@
       ]
     },
     {
-      "id": "INV-0d309b859ee1fe",
-      "name": "Coatue",
-      "aliases": [
-        "Coatue Management"
-      ],
-      "canonical_entity_id": null,
-      "investor_kind": "investment_institution",
-      "investor_kind_label": "投资机构",
-      "classification_confidence": "evidence_bounded",
-      "collection_status": "evidence_backed",
-      "current_round_count": 18,
-      "historical_or_ambiguous_count": 5,
-      "portfolio_company_count": 13,
-      "market_regions": [
-        "GLOBAL"
-      ],
-      "china_market_activity_count": 0,
-      "china_market_company_count": 0,
-      "first_disclosed_at": "2023-04-27",
-      "latest_disclosed_at": "2026-11-16",
-      "role_counts": {
-        "co_lead": 2,
-        "historical_or_ambiguous": 5,
-        "lead": 4,
-        "participant": 12
-      },
-      "round_codes": [
-        "seed",
-        "series_a",
-        "series_b",
-        "series_b_extension",
-        "series_c",
-        "series_d",
-        "series_f",
-        "series_g",
-        "series_h",
-        "strategic",
-        "undisclosed"
-      ],
-      "public_profile": {
-        "summary": "Coatue Management, L.L.C. 是横跨私募与公开市场的投资管理机构。官网将策略分为早期 Venture、晚期 Growth、Tactical 债务与股权解决方案，以及公开市场投资，并披露其活跃私募组合包含250多家科技公司。官网公开媒体邮箱和多个办公室地址；媒体邮箱不代表投资申请渠道。",
-        "facts": [
-          {
-            "field": "legal_name",
-            "label": "官网法律名称",
-            "value": "Coatue Management, L.L.C.",
-            "source_id": "coatue_home"
-          },
-          {
-            "field": "strategies",
-            "label": "官网列示策略",
-            "value": [
-              "Venture（早期）",
-              "Growth（晚期）",
-              "Tactical（债务与股权方案）",
-              "公开市场"
-            ],
-            "source_id": "coatue_home"
-          },
-          {
-            "field": "private_portfolio",
-            "label": "活跃私募组合",
-            "value": "超过250家科技公司（官网当前披露口径）",
-            "source_id": "coatue_home"
-          },
-          {
-            "field": "portfolio_examples",
-            "label": "官网精选组合示例",
-            "value": [
-              "Anthropic",
-              "OpenAI",
-              "Databricks",
-              "Stripe",
-              "SpaceX",
-              "Cursor"
-            ],
-            "source_id": "coatue_home"
-          }
-        ],
-        "milestones": [],
-        "track_record": [
-          {
-            "description": "官网展示 Anthropic、OpenAI、Databricks、Stripe、SpaceX、Cursor 等私募投资示例，并明确提示这些公司不是全部组合或任何单一基金的代表样本。",
-            "source_id": "coatue_home"
-          },
-          {
-            "description": "融资来源记录：Corma · A轮 · 2026-11-16 · 本轮参投 · $125 million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-22718666b95dac32"
-          },
-          {
-            "description": "融资来源记录：OpenAI · 轮次未披露 · 2026-11-07 · 本轮参投 · $11 billion。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-3952ae60d488ad95"
-          },
-          {
-            "description": "融资来源记录：Ramp · 轮次未披露 · 2026-10-15 · 本轮参投 · $1.85 billion。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-f581afce52cf5bef"
-          }
-        ],
-        "contacts": [
-          {
-            "kind": "website",
-            "label": "官方网站",
-            "value": "Coatue",
-            "url": "https://www.coatue.com/",
-            "source_id": "coatue_home"
-          },
-          {
-            "kind": "email",
-            "label": "媒体联系（非投资申请渠道）",
-            "value": "media@coatue.com",
-            "url": "https://www.coatue.com/",
-            "source_id": "coatue_home"
-          },
-          {
-            "kind": "email",
-            "label": "招聘联系",
-            "value": "talent@coatue.com",
-            "url": "https://www.coatue.com/",
-            "source_id": "coatue_home"
-          },
-          {
-            "kind": "address",
-            "label": "纽约办公室",
-            "value": "9 W 57th Street, 25th Floor, New York, NY 10019",
-            "url": "https://www.coatue.com/",
-            "source_id": "coatue_home"
-          },
-          {
-            "kind": "address",
-            "label": "香港办公室",
-            "value": "Suite 6701/F2, International Finance Centre, 8 Finance Street, Hong Kong",
-            "url": "https://www.coatue.com/",
-            "source_id": "coatue_home"
-          }
-        ],
-        "sources": [
-          {
-            "source_id": "coatue_home",
-            "source_url": "https://www.coatue.com/",
-            "source_title": "Homepage | Coatue",
-            "source_content_hash": "31ef51fb937039852556f2d660c118130b9dbaf43a3b0d3c02a318785e9b31a3",
-            "quote": "Our active private portfolio includes over 250 tech companies.",
-            "quote_hash": "7d269a691e28d24667fba1220aa52921d36a066250ef7a113f3e6bfee4795916"
-          },
-          {
-            "source_id": "FISRC-22718666b95dac32",
-            "source_url": "https://dealroom.co/news/173034-israel-s-corma-hits-1b-valuation-with-125m-series-a-three-months-after-l/",
-            "source_title": "Israel's Corma hits $1B valuation with $125M Series A, three months after launch",
-            "source_content_hash": "73f907a0c9e5cd24",
-            "quote": "NEA led the financing, with existing investors Sequoia Capital, Khosla Ventures, and Coatue participating.",
-            "quote_hash": "142ae296f2844290e1d4f9d595ca6d9d3405abeff6fa91ba27b6c60ad9b27272"
-          },
-          {
-            "source_id": "FISRC-3952ae60d488ad95",
-            "source_url": "https://the-decoder.com/openai-lands-an-11-billion-funding-round-but-has-to-court-dentists-for-more-capital/",
-            "source_title": "OpenAI 获得 110 亿美元融资，但不得不争取牙医提供更多资金",
-            "source_content_hash": "a751ffa70bcd34506eb341c7bc3b1a0b1208e3e958d1d04a99d4d778c6b0ac57",
-            "quote": "Investors include Coatue Management, T. Rowe Price, SoftBank, Sequoia Capital, Founders Fund, Andreessen Horowitz, and a consortium from the United Arab Emirates.",
-            "quote_hash": "01b47bbf806f698f9bca58a0ccb6958118d16b4bb951a0a2fe9d7b785c1e9b5e"
-          },
-          {
-            "source_id": "FISRC-f581afce52cf5bef",
-            "source_url": "https://techcrunch.com/2026/10/15/ramp-reaches-60b-valuation-as-it-pushes-deeper-into-ai/",
-            "source_title": "Ramp估值达600亿美元，深入布局AI",
-            "source_content_hash": "61976b793d3a1971357eaeee08901098f4e7dfaa71e53b3e434bfe9d31aeb80e",
-            "quote": "Other investors in the round include Capital International, Fidelity Management & Research Company, T. Rowe Price, D1 Capital Partners, Greenoaks, ICONIQ, GIC, 8VC, 1789 Capital, Alpha Wave Global, Ontario Teachers’ Pension Plan, Coatue, D.E. Shaw, Definition Capital, FirstMark, General Catalyst, Generation Investment Management, Glade Brook Capital Partners, Khosla Ventures, Lightspeed Venture Partners, Pinegrove Opportunity Partners, Soma Capital, and Stripes.",
-            "quote_hash": "b68105429220d6a5637ef68eab183ae87bacc1514a0160e45ce40e87c7f47248"
-          }
-        ],
-        "last_verified_at": "2026-09-25",
-        "profile_type": "organization",
-        "identity_status": "verified",
-        "coverage_status": "researched",
-        "coverage_note": "本档案包含官网、本人公开资料或一手披露核验内容；详细来源和原文摘录见下方。"
-      },
-      "activity_count": 23,
-      "portfolio_companies": [
-        {
-          "entity_id": "EN-c70eca6b0f88f44d",
-          "canonical_entity_id": "EN-c70eca6b0f88f44d",
-          "name": "Anthropic"
-        },
-        {
-          "entity_id": "EN-2f4436342c46decc",
-          "canonical_entity_id": "",
-          "name": "Cerebras Systems"
-        },
-        {
-          "entity_id": "EN-63482586c768cea7",
-          "canonical_entity_id": "",
-          "name": "Corma"
-        },
-        {
-          "entity_id": "EN-2dc010636b9dce91",
-          "canonical_entity_id": "EN-2dc010636b9dce91",
-          "name": "Databricks"
-        },
-        {
-          "entity_id": "FICO-instinct",
-          "canonical_entity_id": "",
-          "name": "Instinct"
-        },
-        {
-          "entity_id": "EN-e2e2d8b189801fe6",
-          "canonical_entity_id": "",
-          "name": "Lightfield"
-        },
-        {
-          "entity_id": "EN-e3baa3a2daee23ae",
-          "canonical_entity_id": "",
-          "name": "Miter"
-        },
-        {
-          "entity_id": "EN-712dffae168fe622",
-          "canonical_entity_id": "",
-          "name": "Nomos Ai Inc."
-        },
-        {
-          "entity_id": "EN-7d3194f79e645c42",
-          "canonical_entity_id": "EN-7d3194f79e645c42",
-          "name": "OpenAI"
-        },
-        {
-          "entity_id": "EN-f7d9f5a90479d632",
-          "canonical_entity_id": "",
-          "name": "Ramp"
-        },
-        {
-          "entity_id": "EN-53b69ef92c836777",
-          "canonical_entity_id": "",
-          "name": "Replit"
-        },
-        {
-          "entity_id": "EN-4d7594e57f7d03f3",
-          "canonical_entity_id": "",
-          "name": "Supabase"
-        }
-      ],
-      "latest_activities": [
-        {
-          "activity_id": "IA-8f91f0b7e4df2617",
-          "funding_insight_id": "FI-0437f90099ed8828",
-          "event_ids": [
-            "EV-fa34f7342de666dd"
-          ],
-          "company_entity_id": "EN-63482586c768cea7",
-          "company_canonical_entity_id": "",
-          "company_name": "Corma",
-          "round": "A轮",
-          "round_code": "series_a",
-          "round_original": "A轮",
-          "amount_original": "$125 million",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 125000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "1.25 亿美元"
-          },
-          "announced_at": "2026-11-16",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant"
-        },
-        {
-          "activity_id": "IA-f9d8be6ab35b696b",
-          "funding_insight_id": "FI-7183666b813db13e",
-          "event_ids": [
-            "EV-aaf041c83cebba9a"
-          ],
-          "company_entity_id": "EN-7d3194f79e645c42",
-          "company_canonical_entity_id": "EN-7d3194f79e645c42",
-          "company_name": "OpenAI",
-          "round": "轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "轮次未披露",
-          "amount_original": "$11 billion",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 11000000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "110 亿美元"
-          },
-          "announced_at": "2026-11-07",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "partially_disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant"
-        },
-        {
-          "activity_id": "IA-bb32cdffb91a739d",
-          "funding_insight_id": "FI-49e5e02e3f1e2d52",
-          "event_ids": [
-            "EV-cc272c08ca12639d"
-          ],
-          "company_entity_id": "EN-f7d9f5a90479d632",
-          "company_canonical_entity_id": "",
-          "company_name": "Ramp",
-          "round": "轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "新一轮融资",
-          "amount_original": "$1.85 billion",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 1850000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "18.5 亿美元"
-          },
-          "announced_at": "2026-10-15",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "partially_disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant"
-        }
-      ],
-      "translations": {
-        "zh-CN": {
-          "public_profile.track_record[0].description": {
-            "text": "官网展示 Anthropic、OpenAI、Databricks、Stripe、SpaceX、Cursor 等私募投资示例，并明确提示这些公司不是全部组合或任何单一基金的代表样本。",
-            "source_hash": "3174892f4385b22d4632b97b3de05d7b44d47a85bf981ef9ffd383887936c37f",
-            "provider": "deepseek",
-            "model": "deepseek-v4-flash",
-            "translated_at": "2026-09-28T00:54:27.500Z",
-            "status": "translated"
-          }
-        }
-      }
-    },
-    {
       "id": "INV-694c1d69c893d8",
       "name": "Index Ventures",
       "aliases": [],
@@ -685704,7 +685440,7 @@
             "source_id": "index_companies"
           },
           {
-            "description": "融资来源记录：Valkai · B轮 · 2026-12-09 · 本轮领投 · more than $250 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "description": "融资来源记录：Valkai · B轮 · 2026-12-09 · 本轮领投 · 未披露。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-f2944333fc3d4fb9"
           },
           {
@@ -685881,8 +685617,8 @@
       ],
       "latest_activities": [
         {
-          "activity_id": "IA-e6be53c2c7abd5e8",
-          "funding_insight_id": "FI-13b7b6ca2990c87c",
+          "activity_id": "IA-5932122cdfe94b91",
+          "funding_insight_id": "FI-50fcb7c468d8b526",
           "event_ids": [
             "EV-4f3bd24e98da5af9"
           ],
@@ -685892,20 +685628,20 @@
           "round": "B轮",
           "round_code": "series_b",
           "round_original": "B轮",
-          "amount_original": "more than $250 million",
+          "amount_original": "未披露",
           "amount_normalized": {
-            "currency": "USD",
-            "value": 250000000,
-            "min_value": 250000000,
+            "currency": "",
+            "value": null,
+            "min_value": null,
             "max_value": null,
             "unit": "base",
-            "status": "lower_bound",
-            "display_zh": "超过 2.5 亿美元"
+            "status": "unparsed",
+            "display_zh": "未披露"
           },
           "announced_at": "2026-12-09",
           "market_region": "GLOBAL",
           "china_market_match": false,
-          "disclosure_status": "disclosed",
+          "disclosure_status": "partially_disclosed",
           "scope": "current_round",
           "role": "本轮领投",
           "role_code": "lead"
@@ -685985,6 +685721,350 @@
       }
     },
     {
+      "id": "INV-0d309b859ee1fe",
+      "name": "Coatue",
+      "aliases": [
+        "Coatue Management"
+      ],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 17,
+      "historical_or_ambiguous_count": 5,
+      "portfolio_company_count": 13,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2023-04-27",
+      "latest_disclosed_at": "2026-11-16",
+      "role_counts": {
+        "co_lead": 2,
+        "historical_or_ambiguous": 5,
+        "lead": 3,
+        "participant": 12
+      },
+      "round_codes": [
+        "seed",
+        "series_a",
+        "series_b",
+        "series_b_extension",
+        "series_c",
+        "series_d",
+        "series_f",
+        "series_g",
+        "series_h",
+        "strategic",
+        "undisclosed"
+      ],
+      "public_profile": {
+        "summary": "Coatue Management, L.L.C. 是横跨私募与公开市场的投资管理机构。官网将策略分为早期 Venture、晚期 Growth、Tactical 债务与股权解决方案，以及公开市场投资，并披露其活跃私募组合包含250多家科技公司。官网公开媒体邮箱和多个办公室地址；媒体邮箱不代表投资申请渠道。",
+        "facts": [
+          {
+            "field": "legal_name",
+            "label": "官网法律名称",
+            "value": "Coatue Management, L.L.C.",
+            "source_id": "coatue_home"
+          },
+          {
+            "field": "strategies",
+            "label": "官网列示策略",
+            "value": [
+              "Venture（早期）",
+              "Growth（晚期）",
+              "Tactical（债务与股权方案）",
+              "公开市场"
+            ],
+            "source_id": "coatue_home"
+          },
+          {
+            "field": "private_portfolio",
+            "label": "活跃私募组合",
+            "value": "超过250家科技公司（官网当前披露口径）",
+            "source_id": "coatue_home"
+          },
+          {
+            "field": "portfolio_examples",
+            "label": "官网精选组合示例",
+            "value": [
+              "Anthropic",
+              "OpenAI",
+              "Databricks",
+              "Stripe",
+              "SpaceX",
+              "Cursor"
+            ],
+            "source_id": "coatue_home"
+          }
+        ],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "官网展示 Anthropic、OpenAI、Databricks、Stripe、SpaceX、Cursor 等私募投资示例，并明确提示这些公司不是全部组合或任何单一基金的代表样本。",
+            "source_id": "coatue_home"
+          },
+          {
+            "description": "融资来源记录：Corma · A轮 · 2026-11-16 · 本轮参投 · $125 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-22718666b95dac32"
+          },
+          {
+            "description": "融资来源记录：OpenAI · 轮次未披露 · 2026-11-07 · 本轮参投 · $11 billion。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-3952ae60d488ad95"
+          },
+          {
+            "description": "融资来源记录：Ramp · 轮次未披露 · 2026-10-15 · 本轮参投 · $1.85 billion。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-f581afce52cf5bef"
+          }
+        ],
+        "contacts": [
+          {
+            "kind": "website",
+            "label": "官方网站",
+            "value": "Coatue",
+            "url": "https://www.coatue.com/",
+            "source_id": "coatue_home"
+          },
+          {
+            "kind": "email",
+            "label": "媒体联系（非投资申请渠道）",
+            "value": "media@coatue.com",
+            "url": "https://www.coatue.com/",
+            "source_id": "coatue_home"
+          },
+          {
+            "kind": "email",
+            "label": "招聘联系",
+            "value": "talent@coatue.com",
+            "url": "https://www.coatue.com/",
+            "source_id": "coatue_home"
+          },
+          {
+            "kind": "address",
+            "label": "纽约办公室",
+            "value": "9 W 57th Street, 25th Floor, New York, NY 10019",
+            "url": "https://www.coatue.com/",
+            "source_id": "coatue_home"
+          },
+          {
+            "kind": "address",
+            "label": "香港办公室",
+            "value": "Suite 6701/F2, International Finance Centre, 8 Finance Street, Hong Kong",
+            "url": "https://www.coatue.com/",
+            "source_id": "coatue_home"
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "coatue_home",
+            "source_url": "https://www.coatue.com/",
+            "source_title": "Homepage | Coatue",
+            "source_content_hash": "31ef51fb937039852556f2d660c118130b9dbaf43a3b0d3c02a318785e9b31a3",
+            "quote": "Our active private portfolio includes over 250 tech companies.",
+            "quote_hash": "7d269a691e28d24667fba1220aa52921d36a066250ef7a113f3e6bfee4795916"
+          },
+          {
+            "source_id": "FISRC-22718666b95dac32",
+            "source_url": "https://dealroom.co/news/173034-israel-s-corma-hits-1b-valuation-with-125m-series-a-three-months-after-l/",
+            "source_title": "Israel's Corma hits $1B valuation with $125M Series A, three months after launch",
+            "source_content_hash": "73f907a0c9e5cd24",
+            "quote": "NEA led the financing, with existing investors Sequoia Capital, Khosla Ventures, and Coatue participating.",
+            "quote_hash": "142ae296f2844290e1d4f9d595ca6d9d3405abeff6fa91ba27b6c60ad9b27272"
+          },
+          {
+            "source_id": "FISRC-3952ae60d488ad95",
+            "source_url": "https://the-decoder.com/openai-lands-an-11-billion-funding-round-but-has-to-court-dentists-for-more-capital/",
+            "source_title": "OpenAI 获得 110 亿美元融资，但不得不争取牙医提供更多资金",
+            "source_content_hash": "a751ffa70bcd34506eb341c7bc3b1a0b1208e3e958d1d04a99d4d778c6b0ac57",
+            "quote": "Investors include Coatue Management, T. Rowe Price, SoftBank, Sequoia Capital, Founders Fund, Andreessen Horowitz, and a consortium from the United Arab Emirates.",
+            "quote_hash": "01b47bbf806f698f9bca58a0ccb6958118d16b4bb951a0a2fe9d7b785c1e9b5e"
+          },
+          {
+            "source_id": "FISRC-f581afce52cf5bef",
+            "source_url": "https://techcrunch.com/2026/10/15/ramp-reaches-60b-valuation-as-it-pushes-deeper-into-ai/",
+            "source_title": "Ramp估值达600亿美元，深入布局AI",
+            "source_content_hash": "61976b793d3a1971357eaeee08901098f4e7dfaa71e53b3e434bfe9d31aeb80e",
+            "quote": "Other investors in the round include Capital International, Fidelity Management & Research Company, T. Rowe Price, D1 Capital Partners, Greenoaks, ICONIQ, GIC, 8VC, 1789 Capital, Alpha Wave Global, Ontario Teachers’ Pension Plan, Coatue, D.E. Shaw, Definition Capital, FirstMark, General Catalyst, Generation Investment Management, Glade Brook Capital Partners, Khosla Ventures, Lightspeed Venture Partners, Pinegrove Opportunity Partners, Soma Capital, and Stripes.",
+            "quote_hash": "b68105429220d6a5637ef68eab183ae87bacc1514a0160e45ce40e87c7f47248"
+          }
+        ],
+        "last_verified_at": "2026-09-25",
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "researched",
+        "coverage_note": "本档案包含官网、本人公开资料或一手披露核验内容；详细来源和原文摘录见下方。"
+      },
+      "activity_count": 22,
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-c70eca6b0f88f44d",
+          "canonical_entity_id": "EN-c70eca6b0f88f44d",
+          "name": "Anthropic"
+        },
+        {
+          "entity_id": "EN-2f4436342c46decc",
+          "canonical_entity_id": "",
+          "name": "Cerebras Systems"
+        },
+        {
+          "entity_id": "EN-63482586c768cea7",
+          "canonical_entity_id": "",
+          "name": "Corma"
+        },
+        {
+          "entity_id": "EN-2dc010636b9dce91",
+          "canonical_entity_id": "EN-2dc010636b9dce91",
+          "name": "Databricks"
+        },
+        {
+          "entity_id": "FICO-instinct",
+          "canonical_entity_id": "",
+          "name": "Instinct"
+        },
+        {
+          "entity_id": "EN-e2e2d8b189801fe6",
+          "canonical_entity_id": "",
+          "name": "Lightfield"
+        },
+        {
+          "entity_id": "EN-e3baa3a2daee23ae",
+          "canonical_entity_id": "",
+          "name": "Miter"
+        },
+        {
+          "entity_id": "EN-712dffae168fe622",
+          "canonical_entity_id": "",
+          "name": "Nomos Ai Inc."
+        },
+        {
+          "entity_id": "EN-7d3194f79e645c42",
+          "canonical_entity_id": "EN-7d3194f79e645c42",
+          "name": "OpenAI"
+        },
+        {
+          "entity_id": "EN-f7d9f5a90479d632",
+          "canonical_entity_id": "",
+          "name": "Ramp"
+        },
+        {
+          "entity_id": "EN-53b69ef92c836777",
+          "canonical_entity_id": "",
+          "name": "Replit"
+        },
+        {
+          "entity_id": "EN-4d7594e57f7d03f3",
+          "canonical_entity_id": "",
+          "name": "Supabase"
+        }
+      ],
+      "latest_activities": [
+        {
+          "activity_id": "IA-8f91f0b7e4df2617",
+          "funding_insight_id": "FI-0437f90099ed8828",
+          "event_ids": [
+            "EV-fa34f7342de666dd"
+          ],
+          "company_entity_id": "EN-63482586c768cea7",
+          "company_canonical_entity_id": "",
+          "company_name": "Corma",
+          "round": "A轮",
+          "round_code": "series_a",
+          "round_original": "A轮",
+          "amount_original": "$125 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 125000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "1.25 亿美元"
+          },
+          "announced_at": "2026-11-16",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        },
+        {
+          "activity_id": "IA-f9d8be6ab35b696b",
+          "funding_insight_id": "FI-7183666b813db13e",
+          "event_ids": [
+            "EV-aaf041c83cebba9a"
+          ],
+          "company_entity_id": "EN-7d3194f79e645c42",
+          "company_canonical_entity_id": "EN-7d3194f79e645c42",
+          "company_name": "OpenAI",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "$11 billion",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 11000000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "110 亿美元"
+          },
+          "announced_at": "2026-11-07",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        },
+        {
+          "activity_id": "IA-bb32cdffb91a739d",
+          "funding_insight_id": "FI-49e5e02e3f1e2d52",
+          "event_ids": [
+            "EV-cc272c08ca12639d"
+          ],
+          "company_entity_id": "EN-f7d9f5a90479d632",
+          "company_canonical_entity_id": "",
+          "company_name": "Ramp",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "新一轮融资",
+          "amount_original": "$1.85 billion",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 1850000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "18.5 亿美元"
+          },
+          "announced_at": "2026-10-15",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        }
+      ],
+      "translations": {
+        "zh-CN": {
+          "public_profile.track_record[0].description": {
+            "text": "官网展示 Anthropic、OpenAI、Databricks、Stripe、SpaceX、Cursor 等私募投资示例，并明确提示这些公司不是全部组合或任何单一基金的代表样本。",
+            "source_hash": "3174892f4385b22d4632b97b3de05d7b44d47a85bf981ef9ffd383887936c37f",
+            "provider": "deepseek",
+            "model": "deepseek-v4-flash",
+            "translated_at": "2026-09-28T00:54:27.500Z",
+            "status": "translated"
+          }
+        }
+      }
+    },
+    {
       "id": "INV-5f293d18e41f5e",
       "name": "Thrive Capital",
       "aliases": [],
@@ -686003,7 +686083,7 @@
       "china_market_activity_count": 1,
       "china_market_company_count": 1,
       "first_disclosed_at": "2023-06-28",
-      "latest_disclosed_at": "2026-12-08",
+      "latest_disclosed_at": "2026-12-09",
       "role_counts": {
         "co_lead": 3,
         "historical_or_ambiguous": 2,
@@ -686043,7 +686123,7 @@
         "experience_summary": "官网公开内容支持其为科技领域投资机构，并提供一般联络渠道；未从第三方报道推断未披露的基金规模、个人履历或回报表现。",
         "track_record": [
           {
-            "description": "融资来源记录：Formal · A轮 · 2026-12-08 · 本轮参投 · $35M。这是本库收录的披露案例，不代表完整投资组合。",
+            "description": "融资来源记录：Formal · A轮 · 2026-12-09 · 本轮参投 · $35M。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-996b8597496bdd44"
           },
           {
@@ -686191,10 +686271,9 @@
       "latest_activities": [
         {
           "activity_id": "IA-dd3ca0be5d796ce7",
-          "funding_insight_id": "FI-1de8ea2824e5a96b",
+          "funding_insight_id": "FI-9d51969242be5f60",
           "event_ids": [
-            "EV-1195205dd1ae16ad",
-            "EV-348c7f80ca41f62e"
+            "EV-1195205dd1ae16ad"
           ],
           "company_entity_id": "EN-b92231fc15698337",
           "company_canonical_entity_id": "",
@@ -686212,7 +686291,7 @@
             "status": "exact",
             "display_zh": "3500 万美元"
           },
-          "announced_at": "2026-12-08",
+          "announced_at": "2026-12-09",
           "market_region": "GLOBAL",
           "china_market_match": false,
           "disclosure_status": "disclosed",
@@ -689591,344 +689670,6 @@
       ]
     },
     {
-      "id": "INV-1996308273c587",
-      "name": "Benchmark",
-      "aliases": [
-        "Benchmark Capital"
-      ],
-      "canonical_entity_id": null,
-      "investor_kind": "investment_institution",
-      "investor_kind_label": "投资机构",
-      "classification_confidence": "evidence_bounded",
-      "collection_status": "evidence_backed",
-      "current_round_count": 11,
-      "historical_or_ambiguous_count": 5,
-      "portfolio_company_count": 8,
-      "market_regions": [
-        "CN",
-        "GLOBAL"
-      ],
-      "china_market_activity_count": 0,
-      "china_market_company_count": 0,
-      "first_disclosed_at": "2025-04",
-      "latest_disclosed_at": "2026-11-23",
-      "role_counts": {
-        "co_lead": 2,
-        "historical_or_ambiguous": 5,
-        "lead": 2,
-        "participant": 7
-      },
-      "round_codes": [
-        "seed",
-        "series_a",
-        "series_a_extension",
-        "series_b",
-        "series_c",
-        "series_e",
-        "series_f",
-        "series_h"
-      ],
-      "public_profile": {
-        "summary": "Benchmark 是总部位于加州的风险投资机构，长期投资早期科技公司。2026年媒体报道指出，该机构新设一支7.5亿美元早期基金及一支12.5亿美元成长基金；这标志着其首次设立成长基金。媒体还报道 Benchmark 曾投资 eBay、Snap、Uber、Twitter 与 Cerebras 等公司。报道中的单项回报数字不等于基金整体业绩。",
-        "facts": [
-          {
-            "field": "headquarters",
-            "label": "官网列示办公地点",
-            "value": [
-              "140 New Montgomery Street, San Francisco, CA 94105",
-              "2965 Woodside Road, Woodside, CA 94062"
-            ],
-            "source_id": "benchmark_home"
-          },
-          {
-            "field": "investment_stages",
-            "label": "媒体报道的投资阶段",
-            "value": [
-              "早期",
-              "成长期（2026年首次设立成长基金）"
-            ],
-            "source_id": "benchmark_2026"
-          },
-          {
-            "field": "new_funds",
-            "label": "2026年新基金报道规模",
-            "value": "两支基金合计约20亿美元：7.5亿美元早期基金及12.5亿美元成长基金；媒体报道口径",
-            "source_id": "benchmark_2026"
-          }
-        ],
-        "milestones": [
-          {
-            "date": "2026-06",
-            "description": "媒体报道 Benchmark 完成7.5亿美元早期基金及12.5亿美元成长基金募集。",
-            "source_id": "benchmark_2026"
-          }
-        ],
-        "track_record": [
-          {
-            "description": "TechCrunch报道列举 Benchmark 对 eBay、Snap、Uber、Twitter 的早期投资。",
-            "source_id": "benchmark_2026"
-          },
-          {
-            "description": "TechCrunch报道表示 Cerebras IPO 按发行价计算为 Benchmark 带来约32.5亿美元回报；这是媒体报道的单一投资结果，不代表基金整体回报率。",
-            "source_id": "benchmark_2026"
-          },
-          {
-            "description": "2026年融资报道将 Benchmark 列为 Instinct 融资轮联合领投方。",
-            "source_id": "benchmark_instinct"
-          },
-          {
-            "description": "融资来源记录：Sierra · F轮 · 2026-11-23 · 本轮参投 · $1.75 billion。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-10ed8c9647ecbbfb"
-          },
-          {
-            "description": "融资来源记录：Legora · E轮 · 2026-10-21 · 本轮参投 · €489 million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-c4c53e6f607010be"
-          }
-        ],
-        "contacts": [
-          {
-            "kind": "website",
-            "label": "官方网站",
-            "value": "Benchmark",
-            "url": "https://www.benchmark.com/",
-            "source_id": "benchmark_home"
-          },
-          {
-            "kind": "address",
-            "label": "旧金山办公室",
-            "value": "140 New Montgomery Street, San Francisco, California 94105",
-            "url": "https://www.benchmark.com/",
-            "source_id": "benchmark_home"
-          },
-          {
-            "kind": "address",
-            "label": "Woodside办公室",
-            "value": "2965 Woodside Road, Woodside, California 94062",
-            "url": "https://www.benchmark.com/",
-            "source_id": "benchmark_home"
-          }
-        ],
-        "sources": [
-          {
-            "source_id": "benchmark_home",
-            "source_url": "https://www.benchmark.com/",
-            "source_title": "Benchmark",
-            "source_content_hash": "1f7e71b7cf9c13dde9c4f586a01cf29b6e7b312f6a284cc01ec599eee62e9d4c",
-            "quote": "Benchmark 官网列示旧金山 140 New Montgomery Street 及 Woodside 2965 Woodside Road 两处办公地址。",
-            "quote_hash": "6c8ad24cd3dea5cd4060327d73881953a64dae79871893175ccc8c88f170d8e4"
-          },
-          {
-            "source_id": "benchmark_2026",
-            "source_url": "https://techcrunch.com/2026/06/03/benchmark-raises-its-first-ever-growth-fund-as-part-of-2b-capital-raise/",
-            "source_title": "Benchmark raises its first-ever growth fund as part of $2B capital haul | TechCrunch",
-            "source_content_hash": "68f5a265afc9e42e3db2d691ad590ae6e59315cebe48b974910dcefa0242d87c",
-            "quote": "TechCrunch 报道 Benchmark 新基金合计约20亿美元，包括7.5亿美元早期基金和12.5亿美元成长基金；报道列举其对 eBay、Snap、Uber、Twitter、Cerebras 等公司的投资。",
-            "quote_hash": "2f9b2ff9d6897b23a89d7adeae399512061aa077c1906e272dde36871ce60134"
-          },
-          {
-            "source_id": "benchmark_instinct",
-            "source_url": "https://techcrunch.com/2026/08/26/viral-ai-startup-instinct-has-raised-350-million-at-a-2-5-billion-valuation/",
-            "source_title": "Viral AI startup Instinct has raised $350M at a $2.5B valuation | TechCrunch",
-            "source_content_hash": "28377be7f767ea42403462607928add95907a070fab77b20440999d53d22da65",
-            "quote": "TechCrunch 报道，Instinct 2026年B轮由 Index Ventures 与 Benchmark 联合领投。",
-            "quote_hash": "670df8237bdcca7f69e9383728e8fb609db69e4dc603334230596f80fba3706c"
-          },
-          {
-            "source_id": "FISRC-10ed8c9647ecbbfb",
-            "source_url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
-            "source_title": "Sierra估值六个月内翻倍至300亿美元，CX领域AI需求激增",
-            "source_content_hash": "a9b6da66e5a7960a722fb3401c5946f7fec1a80a95a68511b0104c5dd75656b7",
-            "quote": "with participation from existing investors who have led previous rounds, including Benchmark, Sequoia, Greenoaks, GV, and Tiger Global",
-            "quote_hash": "0fbc2c10112dcac602d49cb090d7b608cc16470eeb6bd393f6eec7b76ed28f98"
-          },
-          {
-            "source_id": "FISRC-95ff370bf7bf1e30",
-            "source_url": "https://sierra.ai/blog/series-f-30b",
-            "source_title": "Building the digital front door",
-            "source_content_hash": "203b319d8f4eb3d0",
-            "quote": "all our previous lead investors — Benchmark, Sequoia, Greenoaks, GV, and Tiger Global — are doubling down on Sierra",
-            "quote_hash": "8ca5e383cb7eb85ba54eb7eb04e3ea5dd99c46f9fdd7043260d8a8704b16ce32"
-          },
-          {
-            "source_id": "FISRC-c4c53e6f607010be",
-            "source_url": "https://legora.com/blog/series-e",
-            "source_title": "Legora raises $550 million Series E at $8.8 billion valuation to accelerate growth",
-            "source_content_hash": "f3c7efce8da1beb6",
-            "quote": "Every major existing investor, including Accel, Benchmark, Bessemer Venture Partners, General Catalyst, ICONIQ, Insight Venture Partners, Menlo Ventures, Redpoint Ventures, Salesforce Ventures, and Sands Capital, is also participating",
-            "quote_hash": "2f6d772d35f2702816ad0190c53952960cc76aa1765f93cd55d48d250b6d8080"
-          }
-        ],
-        "last_verified_at": "2026-09-26",
-        "profile_type": "organization",
-        "coverage_status": "researched",
-        "coverage_note": "规模和投资结果取自媒体报道，官网公开页仅核验办公地点；未据单笔回报推算机构整体回报率。",
-        "identity_status": "verified"
-      },
-      "activity_count": 16,
-      "portfolio_companies": [
-        {
-          "entity_id": "EN-2f4436342c46decc",
-          "canonical_entity_id": "",
-          "name": "Cerebras Systems"
-        },
-        {
-          "entity_id": "EN-4b6cef91ffb05303",
-          "canonical_entity_id": "",
-          "name": "Cognition AI"
-        },
-        {
-          "entity_id": "EN-6528f84b7b8653d7",
-          "canonical_entity_id": "",
-          "name": "Hone"
-        },
-        {
-          "entity_id": "FICO-instinct",
-          "canonical_entity_id": "",
-          "name": "Instinct"
-        },
-        {
-          "entity_id": "EN-22dc02488a037639",
-          "canonical_entity_id": "",
-          "name": "Legora"
-        },
-        {
-          "entity_id": "EN-dca6ec9510fc0176",
-          "canonical_entity_id": "EN-dca6ec9510fc0176",
-          "name": "Sierra"
-        },
-        {
-          "entity_id": "EN-8d8b8c50b8da244b",
-          "canonical_entity_id": "",
-          "name": "Spear Street Technology"
-        },
-        {
-          "entity_id": "EN-607a596a603dd679",
-          "canonical_entity_id": "",
-          "name": "Starcloud"
-        }
-      ],
-      "latest_activities": [
-        {
-          "activity_id": "IA-91350a94bf8ad432",
-          "funding_insight_id": "FI-a4c54e0a0719d2bf",
-          "event_ids": [
-            "EV-394bc5ac70f3d714"
-          ],
-          "company_entity_id": "EN-dca6ec9510fc0176",
-          "company_canonical_entity_id": "EN-dca6ec9510fc0176",
-          "company_name": "Sierra",
-          "round": "F轮",
-          "round_code": "series_f",
-          "round_original": "F轮",
-          "amount_original": "$1.75 billion",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 1750000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "17.5 亿美元"
-          },
-          "announced_at": "2026-11-23",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant"
-        },
-        {
-          "activity_id": "IA-dafba094054b3265",
-          "funding_insight_id": "FI-b875723282f11479",
-          "event_ids": [
-            "EV-07911ca790bdfc5a"
-          ],
-          "company_entity_id": "EN-22dc02488a037639",
-          "company_canonical_entity_id": "",
-          "company_name": "Legora",
-          "round": "E轮",
-          "round_code": "series_e",
-          "round_original": "E轮",
-          "amount_original": "€489 million",
-          "amount_normalized": {
-            "currency": "EUR",
-            "value": 489000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "4.89 亿欧元"
-          },
-          "announced_at": "2026-10-21",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant"
-        },
-        {
-          "activity_id": "IA-ab769fd4ed7975af",
-          "funding_insight_id": "FI-a42717e5e5dfeb81",
-          "event_ids": [
-            "EV-45559cdee71aaa17"
-          ],
-          "company_entity_id": "EN-6528f84b7b8653d7",
-          "company_canonical_entity_id": "",
-          "company_name": "Hone",
-          "round": "种子轮",
-          "round_code": "seed",
-          "round_original": "种子轮",
-          "amount_original": "$60 million",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 60000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "6000 万美元"
-          },
-          "announced_at": "2026-10-08",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮领投",
-          "role_code": "lead"
-        }
-      ],
-      "translations": {
-        "zh-CN": {
-          "public_profile.track_record[0].description": {
-            "text": "TechCrunch报道列举 Benchmark 对 eBay、Snap、Uber、Twitter 的早期投资。",
-            "source_hash": "448b35a89f4720aa59850c61f085da233cb2981693d002d30752a59398ba7205",
-            "provider": "deepseek",
-            "model": "deepseek-v4-flash",
-            "translated_at": "2026-09-28T00:54:33.721Z",
-            "status": "translated"
-          },
-          "public_profile.track_record[2].description": {
-            "text": "2026年融资报道将 Benchmark 列为 Instinct 融资轮联合领投方。",
-            "source_hash": "e1650d5a9a1316521e6844db134a4e4f2952c0f611616f071c9ae18c1bbd1a47",
-            "provider": "deepseek",
-            "model": "deepseek-v4-flash",
-            "translated_at": "2026-09-28T00:54:33.721Z",
-            "status": "translated"
-          },
-          "public_profile.contacts[2].label": {
-            "text": "Woodside办公室",
-            "source_hash": "d67a89b466608ef741744ab4f2d9618e26f3c69a1747a0f62e1b4f34f7f256c0",
-            "provider": "deepseek",
-            "model": "deepseek-v4-flash",
-            "translated_at": "2026-09-28T00:54:33.721Z",
-            "status": "translated"
-          }
-        }
-      }
-    },
-    {
       "id": "INV-581465289348eb",
       "name": "IDG资本",
       "aliases": [
@@ -691139,7 +690880,7 @@
           "name": "Trajectory"
         },
         {
-          "entity_id": "EN-151e58a831306903",
+          "entity_id": "EN-26cb2c8fc68d615a",
           "canonical_entity_id": "",
           "name": "World Mechanics"
         }
@@ -691147,11 +690888,11 @@
       "latest_activities": [
         {
           "activity_id": "IA-5939e4b896a880fd",
-          "funding_insight_id": "FI-0fd145dd5e1b9885",
+          "funding_insight_id": "FI-ed7479bf6142cb5f",
           "event_ids": [
-            "EV-f76b6b538d73590c"
+            "EV-cf9db2fb3b102aad"
           ],
-          "company_entity_id": "EN-151e58a831306903",
+          "company_entity_id": "EN-26cb2c8fc68d615a",
           "company_canonical_entity_id": "",
           "company_name": "World Mechanics",
           "round": "预种子轮",
@@ -691916,6 +691657,344 @@
             "provider": "deepseek",
             "model": "deepseek-flash",
             "translated_at": "2026-10-04T00:34:09.005Z",
+            "status": "translated"
+          }
+        }
+      }
+    },
+    {
+      "id": "INV-1996308273c587",
+      "name": "Benchmark",
+      "aliases": [
+        "Benchmark Capital"
+      ],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 10,
+      "historical_or_ambiguous_count": 5,
+      "portfolio_company_count": 8,
+      "market_regions": [
+        "CN",
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2025-04",
+      "latest_disclosed_at": "2026-11-23",
+      "role_counts": {
+        "co_lead": 2,
+        "historical_or_ambiguous": 5,
+        "lead": 2,
+        "participant": 6
+      },
+      "round_codes": [
+        "seed",
+        "series_a",
+        "series_a_extension",
+        "series_b",
+        "series_c",
+        "series_e",
+        "series_f",
+        "series_h"
+      ],
+      "public_profile": {
+        "summary": "Benchmark 是总部位于加州的风险投资机构，长期投资早期科技公司。2026年媒体报道指出，该机构新设一支7.5亿美元早期基金及一支12.5亿美元成长基金；这标志着其首次设立成长基金。媒体还报道 Benchmark 曾投资 eBay、Snap、Uber、Twitter 与 Cerebras 等公司。报道中的单项回报数字不等于基金整体业绩。",
+        "facts": [
+          {
+            "field": "headquarters",
+            "label": "官网列示办公地点",
+            "value": [
+              "140 New Montgomery Street, San Francisco, CA 94105",
+              "2965 Woodside Road, Woodside, CA 94062"
+            ],
+            "source_id": "benchmark_home"
+          },
+          {
+            "field": "investment_stages",
+            "label": "媒体报道的投资阶段",
+            "value": [
+              "早期",
+              "成长期（2026年首次设立成长基金）"
+            ],
+            "source_id": "benchmark_2026"
+          },
+          {
+            "field": "new_funds",
+            "label": "2026年新基金报道规模",
+            "value": "两支基金合计约20亿美元：7.5亿美元早期基金及12.5亿美元成长基金；媒体报道口径",
+            "source_id": "benchmark_2026"
+          }
+        ],
+        "milestones": [
+          {
+            "date": "2026-06",
+            "description": "媒体报道 Benchmark 完成7.5亿美元早期基金及12.5亿美元成长基金募集。",
+            "source_id": "benchmark_2026"
+          }
+        ],
+        "track_record": [
+          {
+            "description": "TechCrunch报道列举 Benchmark 对 eBay、Snap、Uber、Twitter 的早期投资。",
+            "source_id": "benchmark_2026"
+          },
+          {
+            "description": "TechCrunch报道表示 Cerebras IPO 按发行价计算为 Benchmark 带来约32.5亿美元回报；这是媒体报道的单一投资结果，不代表基金整体回报率。",
+            "source_id": "benchmark_2026"
+          },
+          {
+            "description": "2026年融资报道将 Benchmark 列为 Instinct 融资轮联合领投方。",
+            "source_id": "benchmark_instinct"
+          },
+          {
+            "description": "融资来源记录：Sierra · F轮 · 2026-11-23 · 本轮参投 · $1.75 billion。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-10ed8c9647ecbbfb"
+          },
+          {
+            "description": "融资来源记录：Legora · E轮 · 2026-10-21 · 本轮参投 · €489 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-c4c53e6f607010be"
+          }
+        ],
+        "contacts": [
+          {
+            "kind": "website",
+            "label": "官方网站",
+            "value": "Benchmark",
+            "url": "https://www.benchmark.com/",
+            "source_id": "benchmark_home"
+          },
+          {
+            "kind": "address",
+            "label": "旧金山办公室",
+            "value": "140 New Montgomery Street, San Francisco, California 94105",
+            "url": "https://www.benchmark.com/",
+            "source_id": "benchmark_home"
+          },
+          {
+            "kind": "address",
+            "label": "Woodside办公室",
+            "value": "2965 Woodside Road, Woodside, California 94062",
+            "url": "https://www.benchmark.com/",
+            "source_id": "benchmark_home"
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "benchmark_home",
+            "source_url": "https://www.benchmark.com/",
+            "source_title": "Benchmark",
+            "source_content_hash": "1f7e71b7cf9c13dde9c4f586a01cf29b6e7b312f6a284cc01ec599eee62e9d4c",
+            "quote": "Benchmark 官网列示旧金山 140 New Montgomery Street 及 Woodside 2965 Woodside Road 两处办公地址。",
+            "quote_hash": "6c8ad24cd3dea5cd4060327d73881953a64dae79871893175ccc8c88f170d8e4"
+          },
+          {
+            "source_id": "benchmark_2026",
+            "source_url": "https://techcrunch.com/2026/06/03/benchmark-raises-its-first-ever-growth-fund-as-part-of-2b-capital-raise/",
+            "source_title": "Benchmark raises its first-ever growth fund as part of $2B capital haul | TechCrunch",
+            "source_content_hash": "68f5a265afc9e42e3db2d691ad590ae6e59315cebe48b974910dcefa0242d87c",
+            "quote": "TechCrunch 报道 Benchmark 新基金合计约20亿美元，包括7.5亿美元早期基金和12.5亿美元成长基金；报道列举其对 eBay、Snap、Uber、Twitter、Cerebras 等公司的投资。",
+            "quote_hash": "2f9b2ff9d6897b23a89d7adeae399512061aa077c1906e272dde36871ce60134"
+          },
+          {
+            "source_id": "benchmark_instinct",
+            "source_url": "https://techcrunch.com/2026/08/26/viral-ai-startup-instinct-has-raised-350-million-at-a-2-5-billion-valuation/",
+            "source_title": "Viral AI startup Instinct has raised $350M at a $2.5B valuation | TechCrunch",
+            "source_content_hash": "28377be7f767ea42403462607928add95907a070fab77b20440999d53d22da65",
+            "quote": "TechCrunch 报道，Instinct 2026年B轮由 Index Ventures 与 Benchmark 联合领投。",
+            "quote_hash": "670df8237bdcca7f69e9383728e8fb609db69e4dc603334230596f80fba3706c"
+          },
+          {
+            "source_id": "FISRC-10ed8c9647ecbbfb",
+            "source_url": "https://techcrunch.com/2026/11/23/sierra-doubles-valuation-to-30b-within-six-months-as-demand-for-ai-in-cx-takes-off/",
+            "source_title": "Sierra估值六个月内翻倍至300亿美元，CX领域AI需求激增",
+            "source_content_hash": "a9b6da66e5a7960a722fb3401c5946f7fec1a80a95a68511b0104c5dd75656b7",
+            "quote": "with participation from existing investors who have led previous rounds, including Benchmark, Sequoia, Greenoaks, GV, and Tiger Global",
+            "quote_hash": "0fbc2c10112dcac602d49cb090d7b608cc16470eeb6bd393f6eec7b76ed28f98"
+          },
+          {
+            "source_id": "FISRC-95ff370bf7bf1e30",
+            "source_url": "https://sierra.ai/blog/series-f-30b",
+            "source_title": "Building the digital front door",
+            "source_content_hash": "203b319d8f4eb3d0",
+            "quote": "all our previous lead investors — Benchmark, Sequoia, Greenoaks, GV, and Tiger Global — are doubling down on Sierra",
+            "quote_hash": "8ca5e383cb7eb85ba54eb7eb04e3ea5dd99c46f9fdd7043260d8a8704b16ce32"
+          },
+          {
+            "source_id": "FISRC-c4c53e6f607010be",
+            "source_url": "https://legora.com/blog/series-e",
+            "source_title": "Legora raises $550 million Series E at $8.8 billion valuation to accelerate growth",
+            "source_content_hash": "f3c7efce8da1beb6",
+            "quote": "Every major existing investor, including Accel, Benchmark, Bessemer Venture Partners, General Catalyst, ICONIQ, Insight Venture Partners, Menlo Ventures, Redpoint Ventures, Salesforce Ventures, and Sands Capital, is also participating",
+            "quote_hash": "2f6d772d35f2702816ad0190c53952960cc76aa1765f93cd55d48d250b6d8080"
+          }
+        ],
+        "last_verified_at": "2026-09-26",
+        "profile_type": "organization",
+        "coverage_status": "researched",
+        "coverage_note": "规模和投资结果取自媒体报道，官网公开页仅核验办公地点；未据单笔回报推算机构整体回报率。",
+        "identity_status": "verified"
+      },
+      "activity_count": 15,
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-2f4436342c46decc",
+          "canonical_entity_id": "",
+          "name": "Cerebras Systems"
+        },
+        {
+          "entity_id": "EN-4b6cef91ffb05303",
+          "canonical_entity_id": "",
+          "name": "Cognition AI"
+        },
+        {
+          "entity_id": "EN-6528f84b7b8653d7",
+          "canonical_entity_id": "",
+          "name": "Hone"
+        },
+        {
+          "entity_id": "FICO-instinct",
+          "canonical_entity_id": "",
+          "name": "Instinct"
+        },
+        {
+          "entity_id": "EN-22dc02488a037639",
+          "canonical_entity_id": "",
+          "name": "Legora"
+        },
+        {
+          "entity_id": "EN-dca6ec9510fc0176",
+          "canonical_entity_id": "EN-dca6ec9510fc0176",
+          "name": "Sierra"
+        },
+        {
+          "entity_id": "EN-8d8b8c50b8da244b",
+          "canonical_entity_id": "",
+          "name": "Spear Street Technology"
+        },
+        {
+          "entity_id": "EN-607a596a603dd679",
+          "canonical_entity_id": "",
+          "name": "Starcloud"
+        }
+      ],
+      "latest_activities": [
+        {
+          "activity_id": "IA-91350a94bf8ad432",
+          "funding_insight_id": "FI-a4c54e0a0719d2bf",
+          "event_ids": [
+            "EV-394bc5ac70f3d714"
+          ],
+          "company_entity_id": "EN-dca6ec9510fc0176",
+          "company_canonical_entity_id": "EN-dca6ec9510fc0176",
+          "company_name": "Sierra",
+          "round": "F轮",
+          "round_code": "series_f",
+          "round_original": "F轮",
+          "amount_original": "$1.75 billion",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 1750000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "17.5 亿美元"
+          },
+          "announced_at": "2026-11-23",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        },
+        {
+          "activity_id": "IA-dafba094054b3265",
+          "funding_insight_id": "FI-b875723282f11479",
+          "event_ids": [
+            "EV-07911ca790bdfc5a"
+          ],
+          "company_entity_id": "EN-22dc02488a037639",
+          "company_canonical_entity_id": "",
+          "company_name": "Legora",
+          "round": "E轮",
+          "round_code": "series_e",
+          "round_original": "E轮",
+          "amount_original": "€489 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 489000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "4.89 亿欧元"
+          },
+          "announced_at": "2026-10-21",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        },
+        {
+          "activity_id": "IA-ab769fd4ed7975af",
+          "funding_insight_id": "FI-a42717e5e5dfeb81",
+          "event_ids": [
+            "EV-45559cdee71aaa17"
+          ],
+          "company_entity_id": "EN-6528f84b7b8653d7",
+          "company_canonical_entity_id": "",
+          "company_name": "Hone",
+          "round": "种子轮",
+          "round_code": "seed",
+          "round_original": "种子轮",
+          "amount_original": "$60 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 60000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "6000 万美元"
+          },
+          "announced_at": "2026-10-08",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮领投",
+          "role_code": "lead"
+        }
+      ],
+      "translations": {
+        "zh-CN": {
+          "public_profile.track_record[0].description": {
+            "text": "TechCrunch报道列举 Benchmark 对 eBay、Snap、Uber、Twitter 的早期投资。",
+            "source_hash": "448b35a89f4720aa59850c61f085da233cb2981693d002d30752a59398ba7205",
+            "provider": "deepseek",
+            "model": "deepseek-v4-flash",
+            "translated_at": "2026-09-28T00:54:33.721Z",
+            "status": "translated"
+          },
+          "public_profile.track_record[2].description": {
+            "text": "2026年融资报道将 Benchmark 列为 Instinct 融资轮联合领投方。",
+            "source_hash": "e1650d5a9a1316521e6844db134a4e4f2952c0f611616f071c9ae18c1bbd1a47",
+            "provider": "deepseek",
+            "model": "deepseek-v4-flash",
+            "translated_at": "2026-09-28T00:54:33.721Z",
+            "status": "translated"
+          },
+          "public_profile.contacts[2].label": {
+            "text": "Woodside办公室",
+            "source_hash": "d67a89b466608ef741744ab4f2d9618e26f3c69a1747a0f62e1b4f34f7f256c0",
+            "provider": "deepseek",
+            "model": "deepseek-v4-flash",
+            "translated_at": "2026-09-28T00:54:33.721Z",
             "status": "translated"
           }
         }
@@ -743804,7 +743883,7 @@
       "china_market_activity_count": 0,
       "china_market_company_count": 0,
       "first_disclosed_at": "2026-05-27",
-      "latest_disclosed_at": "2026-12-08",
+      "latest_disclosed_at": "2026-12-09",
       "role_counts": {
         "participant": 3
       },
@@ -743832,7 +743911,7 @@
         "milestones": [],
         "track_record": [
           {
-            "description": "融资来源记录：Formal · A轮 · 2026-12-08 · 本轮参投 · $35M。这是本库收录的披露案例，不代表完整投资组合。",
+            "description": "融资来源记录：Formal · A轮 · 2026-12-09 · 本轮参投 · $35M。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-996b8597496bdd44"
           },
           {
@@ -743948,10 +744027,9 @@
       "latest_activities": [
         {
           "activity_id": "IA-49d8e2e7b302f52e",
-          "funding_insight_id": "FI-1de8ea2824e5a96b",
+          "funding_insight_id": "FI-9d51969242be5f60",
           "event_ids": [
-            "EV-1195205dd1ae16ad",
-            "EV-348c7f80ca41f62e"
+            "EV-1195205dd1ae16ad"
           ],
           "company_entity_id": "EN-b92231fc15698337",
           "company_canonical_entity_id": "",
@@ -743969,7 +744047,7 @@
             "status": "exact",
             "display_zh": "3500 万美元"
           },
-          "announced_at": "2026-12-08",
+          "announced_at": "2026-12-09",
           "market_region": "GLOBAL",
           "china_market_match": false,
           "disclosure_status": "disclosed",
@@ -867438,7 +867516,7 @@
       "activity_count": 2,
       "portfolio_companies": [
         {
-          "entity_id": "EN-151e58a831306903",
+          "entity_id": "EN-26cb2c8fc68d615a",
           "canonical_entity_id": "",
           "name": "World Mechanics"
         }
@@ -867446,11 +867524,11 @@
       "latest_activities": [
         {
           "activity_id": "IA-dcb7aa0f135c5c82",
-          "funding_insight_id": "FI-0fd145dd5e1b9885",
+          "funding_insight_id": "FI-ed7479bf6142cb5f",
           "event_ids": [
-            "EV-f76b6b538d73590c"
+            "EV-cf9db2fb3b102aad"
           ],
-          "company_entity_id": "EN-151e58a831306903",
+          "company_entity_id": "EN-26cb2c8fc68d615a",
           "company_canonical_entity_id": "",
           "company_name": "World Mechanics",
           "round": "预种子轮",
@@ -1265679,6 +1265757,7 @@
       "typeLabel": "技术",
       "valueId": "embodied_ai",
       "eventIds": [
+        "EV-cf9db2fb3b102aad",
         "EV-44adce54a016b8bc",
         "EV-22c9456f8de77c07",
         "EV-2afd1c73713ed3ab",
@@ -1265824,6 +1265903,7 @@
         "EV-08f736f61f2b46f3"
       ],
       "entityIds": [
+        "EN-26cb2c8fc68d615a",
         "EN-b1a392a5c748031b",
         "EN-da817ac6c30d7f3c",
         "EN-569ea658b687862d",
@@ -1265961,7 +1266041,7 @@
         "HW-1450585d9cd5879f"
       ],
       "firstSeen": "2026-01-12",
-      "lastSeen": "2026-12-08"
+      "lastSeen": "2026-12-10"
     },
     {
       "id": "TX-ai_market_subcategory-development_deployment",
@@ -1267610,6 +1267690,7 @@
       "typeLabel": "产品形态",
       "valueId": "model",
       "eventIds": [
+        "EV-cf9db2fb3b102aad",
         "EV-19677779f27c13c3",
         "EV-a3a24523e3cec646",
         "EV-ea1b992d241dbdbc",
@@ -1268032,6 +1268113,7 @@
         "EV-5208aa6dcd06cecb"
       ],
       "entityIds": [
+        "EN-26cb2c8fc68d615a",
         "EN-1d12624a85aae2f0",
         "EN-13b458afb1ead2ae",
         "EN-23dc1de0b3554032",
@@ -1298780,8 +1298862,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-technology-embodied_ai",
+        "TX-product_form-chip_accelerator",
         "TX-use_case-physical_automation",
         "TX-industry-manufacturing",
         "TX-ai_market_application-chips",
@@ -1315005,8 +1315087,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-product_form-chip_accelerator",
         "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
@@ -1331371,8 +1331453,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
-        "TX-technology-embodied_ai"
+        "TX-technology-embodied_ai",
+        "TX-product_form-chip_accelerator"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-06-15",
@@ -1340854,8 +1340936,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-technology-code_generation",
         "TX-use_case-software_development"
       ],
@@ -1341378,8 +1341460,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-industry-food_hospitality",
         "TX-technology-embodied_ai",
+        "TX-industry-food_hospitality",
         "TX-industry-financial_services",
         "TX-use_case-physical_automation",
         "TX-target_user-business_user",
@@ -1348854,8 +1348936,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-industry-financial_services"
       ],
       "relatedEntityIds": [],
@@ -1359394,8 +1359476,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-industry-food_hospitality",
         "TX-technology-embodied_ai",
+        "TX-industry-food_hospitality",
         "TX-use_case-physical_automation",
         "TX-target_user-business_user",
         "TX-product_form-robotic_system",
@@ -1368143,8 +1368225,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-technology-embodied_ai",
+        "TX-product_form-model",
         "TX-use_case-physical_automation",
         "TX-industry-manufacturing",
         "TX-industry-automotive_transportation",
@@ -1384858,8 +1384940,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-technology-embodied_ai",
+        "TX-product_form-model",
         "TX-use_case-physical_automation"
       ],
       "relatedEntityIds": [],
@@ -1387484,8 +1387566,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-technology-embodied_ai",
+        "TX-product_form-model",
         "TX-use_case-physical_automation"
       ],
       "relatedEntityIds": [],
@@ -1398013,8 +1398095,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-technology-embodied_ai",
+        "TX-product_form-model",
         "TX-use_case-physical_automation",
         "TX-target_user-business_user",
         "TX-product_form-robotic_system",
@@ -1402500,8 +1402582,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
-        "TX-technology-embodied_ai"
+        "TX-technology-embodied_ai",
+        "TX-product_form-model"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-09-07",
@@ -1444896,8 +1444978,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-use_case-research_discovery",
         "TX-industry-manufacturing",
         "TX-ai_market_category-infrastructure_compute",
@@ -1447080,8 +1447162,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-product_form-chip_accelerator",
         "TX-technology-embodied_ai",
+        "TX-product_form-chip_accelerator",
         "TX-use_case-software_development",
         "TX-product_form-enterprise_software_platform",
         "TX-use_case-physical_automation",
@@ -1451190,6 +1451272,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-cf9db2fb3b102aad",
         "EV-9f277593f8bbe7a0",
         "EV-60b3c1dfc82b4869",
         "EV-471935cae3200f2c",
@@ -1451719,9 +1451802,9 @@
       "classificationRefs": [
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
-        "TX-product_form-chip_accelerator",
-        "TX-product_form-model",
         "TX-technology-embodied_ai",
+        "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-product_form-compute_cloud_service",
         "TX-industry-healthcare_life_sciences",
         "TX-use_case-software_development",
@@ -1451845,6 +1451928,7 @@
       ],
       "groupedEventIds": {
         "fundingAcquisition": [
+          "EV-cf9db2fb3b102aad",
           "EV-60b3c1dfc82b4869",
           "EV-52c50ef8389115b6",
           "EV-9f277593f8bbe7a0",
@@ -1452384,6 +1452468,47 @@
         ]
       },
       "timeline": [
+        {
+          "id": "EV-cf9db2fb3b102aad",
+          "dataDate": "2026-12-10",
+          "date": "2026-12-09",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "announced",
+          "statusLabel": "已公布",
+          "title": "World Mechanics 以 3000 万美元启动，深入探究驱动机器人的 AI",
+          "displayTags": [
+            {
+              "dimensionId": "product_form",
+              "dimensionName": "产品形态",
+              "id": "model",
+              "name": "模型",
+              "entityIds": [
+                "EN-26cb2c8fc68d615a"
+              ],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            },
+            {
+              "dimensionId": "technology",
+              "dimensionName": "技术",
+              "id": "embodied_ai",
+              "name": "具身智能",
+              "entityIds": [
+                "EN-26cb2c8fc68d615a"
+              ],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            }
+          ],
+          "entityIds": [
+            "EN-ed5eb9a37e2d8231",
+            "EN-26cb2c8fc68d615a",
+            "EN-ea3bd73e2b506e00",
+            "EN-c70eca6b0f88f44d"
+          ]
+        },
         {
           "id": "EV-60b3c1dfc82b4869",
           "dataDate": "2026-12-10",
@@ -1482678,8 +1482803,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-industry-legal_services",
         "TX-technology-multimodal"
       ],
@@ -1517891,8 +1518016,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-product_form-model",
         "TX-technology-embodied_ai",
+        "TX-product_form-model",
         "TX-use_case-software_development",
         "TX-use_case-research_discovery",
         "TX-technology-on_device",
@@ -1532203,8 +1532328,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-industry-manufacturing"
       ],
       "relatedEntityIds": [],
@@ -1541961,8 +1542086,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-ai_market_application-chips",
         "TX-ai_market_category-infrastructure_compute",
         "TX-ai_market_subcategory-hardware_computing",
@@ -1554331,8 +1554456,8 @@
       "classificationRefs": [
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
-        "TX-product_form-model",
         "TX-technology-embodied_ai",
+        "TX-product_form-model",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
@@ -1565499,9 +1565624,9 @@
       "classificationRefs": [
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
-        "TX-product_form-chip_accelerator",
-        "TX-product_form-model",
         "TX-technology-embodied_ai",
+        "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
         "TX-product_form-enterprise_software_platform",
@@ -1604930,8 +1605055,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-technology-open_weights"
       ],
       "relatedEntityIds": [],
@@ -1606767,8 +1606892,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-technology-retrieval_augmented_generation"
       ],
       "relatedEntityIds": [],
@@ -1607626,8 +1607751,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-product_form-chip_accelerator",
         "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-product_form-compute_cloud_service",
         "TX-product_form-ai_infrastructure_software",
         "TX-industry-manufacturing",
@@ -1610416,8 +1610541,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
         "TX-technology-multimodal",
@@ -1620273,8 +1620398,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-industry-government_public_sector",
         "TX-product_form-ai_compute_system",
         "TX-technology-fine_tuning"
@@ -1623459,6 +1623584,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-cf9db2fb3b102aad",
         "EV-4bfd13f08a2dc975",
         "EV-9f277593f8bbe7a0",
         "EV-818b6768b97d114f",
@@ -1623610,8 +1623736,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-product_form-chip_accelerator",
         "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
@@ -1623664,6 +1623790,7 @@
       ],
       "groupedEventIds": {
         "fundingAcquisition": [
+          "EV-cf9db2fb3b102aad",
           "EV-4bfd13f08a2dc975",
           "EV-818b6768b97d114f",
           "EV-9f277593f8bbe7a0",
@@ -1623826,6 +1623953,47 @@
         ]
       },
       "timeline": [
+        {
+          "id": "EV-cf9db2fb3b102aad",
+          "dataDate": "2026-12-10",
+          "date": "2026-12-09",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "announced",
+          "statusLabel": "已公布",
+          "title": "World Mechanics 以 3000 万美元启动，深入探究驱动机器人的 AI",
+          "displayTags": [
+            {
+              "dimensionId": "product_form",
+              "dimensionName": "产品形态",
+              "id": "model",
+              "name": "模型",
+              "entityIds": [
+                "EN-26cb2c8fc68d615a"
+              ],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            },
+            {
+              "dimensionId": "technology",
+              "dimensionName": "技术",
+              "id": "embodied_ai",
+              "name": "具身智能",
+              "entityIds": [
+                "EN-26cb2c8fc68d615a"
+              ],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            }
+          ],
+          "entityIds": [
+            "EN-ed5eb9a37e2d8231",
+            "EN-26cb2c8fc68d615a",
+            "EN-ea3bd73e2b506e00",
+            "EN-c70eca6b0f88f44d"
+          ]
+        },
         {
           "id": "EV-4bfd13f08a2dc975",
           "dataDate": "2026-12-10",
@@ -1652657,8 +1652825,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
-        "TX-product_form-model"
+        "TX-product_form-model",
+        "TX-product_form-chip_accelerator"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-01-22",
@@ -1654093,8 +1654261,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-product_form-ai_infrastructure_software",
         "TX-target_user-business_user"
       ],
@@ -1657447,6 +1657615,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-cf9db2fb3b102aad",
         "EV-72f7f97d9e977246",
         "EV-933b02f5736a0366"
       ],
@@ -1657454,10 +1657623,11 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-08-06",
-      "lastSeen": "2026-11-30",
+      "lastSeen": "2026-12-10",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
+          "EV-cf9db2fb3b102aad",
           "EV-72f7f97d9e977246",
           "EV-933b02f5736a0366"
         ],
@@ -1657469,6 +1657639,47 @@
         "other": []
       },
       "timeline": [
+        {
+          "id": "EV-cf9db2fb3b102aad",
+          "dataDate": "2026-12-10",
+          "date": "2026-12-09",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "announced",
+          "statusLabel": "已公布",
+          "title": "World Mechanics 以 3000 万美元启动，深入探究驱动机器人的 AI",
+          "displayTags": [
+            {
+              "dimensionId": "product_form",
+              "dimensionName": "产品形态",
+              "id": "model",
+              "name": "模型",
+              "entityIds": [
+                "EN-26cb2c8fc68d615a"
+              ],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            },
+            {
+              "dimensionId": "technology",
+              "dimensionName": "技术",
+              "id": "embodied_ai",
+              "name": "具身智能",
+              "entityIds": [
+                "EN-26cb2c8fc68d615a"
+              ],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            }
+          ],
+          "entityIds": [
+            "EN-ed5eb9a37e2d8231",
+            "EN-26cb2c8fc68d615a",
+            "EN-ea3bd73e2b506e00",
+            "EN-c70eca6b0f88f44d"
+          ]
+        },
         {
           "id": "EV-72f7f97d9e977246",
           "dataDate": "2026-11-30",
@@ -1658738,10 +1658949,10 @@
       "classificationRefs": [
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
-        "TX-product_form-chip_accelerator",
-        "TX-product_form-model",
-        "TX-industry-food_hospitality",
         "TX-technology-embodied_ai",
+        "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
+        "TX-industry-food_hospitality",
         "TX-product_form-compute_cloud_service",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
@@ -1672121,8 +1672332,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-use_case-software_development",
         "TX-industry-manufacturing",
         "TX-ai_market_application-chips",
@@ -1676047,8 +1676258,8 @@
       "classificationRefs": [
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
-        "TX-product_form-chip_accelerator",
         "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
@@ -1709652,8 +1709863,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-product_form-chip_accelerator",
         "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-industry-healthcare_life_sciences",
         "TX-industry-financial_services",
         "TX-technology-on_device",
@@ -1717034,8 +1717245,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
-        "TX-technology-embodied_ai"
+        "TX-technology-embodied_ai",
+        "TX-product_form-model"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-06-17",
@@ -1718000,8 +1718211,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
-        "TX-product_form-model"
+        "TX-product_form-model",
+        "TX-product_form-chip_accelerator"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-07-20",
@@ -1733492,8 +1733703,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
         "TX-ai_market_application-chips",
@@ -1745000,8 +1745211,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
-        "TX-technology-embodied_ai"
+        "TX-technology-embodied_ai",
+        "TX-product_form-chip_accelerator"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-09-28",
@@ -1758987,8 +1759198,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-product_form-chip_accelerator",
         "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-industry-healthcare_life_sciences",
         "TX-industry-manufacturing",
         "TX-industry-retail_ecommerce",
@@ -1766910,56 +1767121,6 @@
             "EN-0d52825aa423b229",
             "EN-a206dcacbd3dee8f",
             "EN-77935c29f9374478"
-          ]
-        }
-      ],
-      "viewpoints": []
-    },
-    {
-      "id": "EN-151e58a831306903",
-      "name": "They",
-      "entityType": "organization_candidate",
-      "typeLabel": "公司与机构",
-      "aliases": [],
-      "verificationStatus": "candidate",
-      "datasetScopes": [
-        "canonical"
-      ],
-      "eventIds": [
-        "EV-f76b6b538d73590c"
-      ],
-      "viewpointIds": [],
-      "classificationRefs": [],
-      "relatedEntityIds": [],
-      "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-10",
-      "relationIds": [],
-      "groupedEventIds": {
-        "fundingAcquisition": [
-          "EV-f76b6b538d73590c"
-        ],
-        "deployments": [],
-        "partnerships": [],
-        "productsServices": [],
-        "hardware": [],
-        "organizationPeople": [],
-        "other": []
-      },
-      "timeline": [
-        {
-          "id": "EV-f76b6b538d73590c",
-          "dataDate": "2026-12-10",
-          "date": "2026-12-09",
-          "eventType": "funding",
-          "eventTypeLabel": "融资",
-          "eventGroup": "融资与并购",
-          "status": "announced",
-          "statusLabel": "已公布",
-          "title": "World Mechanics 以 3000 万美元启动，深入探究驱动机器人的 AI",
-          "displayTags": [],
-          "entityIds": [
-            "EN-26cb2c8fc68d615a",
-            "EN-151e58a831306903"
           ]
         }
       ],
@@ -1783622,8 +1783783,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-agentic_execution",
-        "TX-product_form-chip_accelerator",
         "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-technology-code_generation"
       ],
       "relatedEntityIds": [],
@@ -1789124,17 +1789285,20 @@
         "canonical"
       ],
       "eventIds": [
-        "EV-f76b6b538d73590c"
+        "EV-cf9db2fb3b102aad"
       ],
       "viewpointIds": [],
-      "classificationRefs": [],
+      "classificationRefs": [
+        "TX-technology-embodied_ai",
+        "TX-product_form-model"
+      ],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-09",
       "lastSeen": "2026-12-10",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
-          "EV-f76b6b538d73590c"
+          "EV-cf9db2fb3b102aad"
         ],
         "deployments": [],
         "partnerships": [],
@@ -1789145,7 +1789309,7 @@
       },
       "timeline": [
         {
-          "id": "EV-f76b6b538d73590c",
+          "id": "EV-cf9db2fb3b102aad",
           "dataDate": "2026-12-10",
           "date": "2026-12-09",
           "eventType": "funding",
@@ -1789154,10 +1789318,35 @@
           "status": "announced",
           "statusLabel": "已公布",
           "title": "World Mechanics 以 3000 万美元启动，深入探究驱动机器人的 AI",
-          "displayTags": [],
+          "displayTags": [
+            {
+              "dimensionId": "product_form",
+              "dimensionName": "产品形态",
+              "id": "model",
+              "name": "模型",
+              "entityIds": [
+                "EN-26cb2c8fc68d615a"
+              ],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            },
+            {
+              "dimensionId": "technology",
+              "dimensionName": "技术",
+              "id": "embodied_ai",
+              "name": "具身智能",
+              "entityIds": [
+                "EN-26cb2c8fc68d615a"
+              ],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            }
+          ],
           "entityIds": [
+            "EN-ed5eb9a37e2d8231",
             "EN-26cb2c8fc68d615a",
-            "EN-151e58a831306903"
+            "EN-ea3bd73e2b506e00",
+            "EN-c70eca6b0f88f44d"
           ]
         }
       ],
@@ -1806486,8 +1806675,8 @@
       }
     },
     "counts": {
-      "entities": 4476,
-      "organizations": 3234,
+      "entities": 4475,
+      "organizations": 3233,
       "products": 1020,
       "people": 222,
       "taxonomyNodes": 113,

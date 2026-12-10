@@ -43838,11 +43838,10 @@
       "evidence_indices": [
         0,
         1,
-        2,
         4
       ],
-      "rationale": "Valkai 面向生命科学企业部署智能体系统，辅助临床试验设计与监管文书，属生命科学行业 AI。",
-      "input_hash": "ada25d619685d50763c0fd23bdb26ff14d481cda6b5808f77840503d01391aa3",
+      "rationale": "公司为药企与生物科技公司提供生命科学全流程智能体系统，辅助临床试验设计与监管申报。",
+      "input_hash": "dcfd148069443d7e53e57aadb3e656a2da29f688242fc4c9f680f3cb49156c34",
       "evidence_refs": [
         {
           "source_id": "FISRC-f2944333fc3d4fb9",
@@ -43853,18 +43852,49 @@
           "quote": "Valkai deploys agent systems that accelerate the world's largest pharma, biotech, and medical device companies."
         },
         {
-          "source_id": "FISRC-80a5883ba204e544",
-          "quote": "Over 200 agent systems orchestrate workflows from start to finish, across the full life sciences lifecycle."
-        },
-        {
           "source_id": "FISRC-f2944333fc3d4fb9",
           "quote": "It grabs data from siloed internal systems to help design drug trials, document evidence, prepare regulatory filings and otherwise assist with the paperwork that can slow down the pharma industry."
         }
       ],
       "provider": "deepseek",
       "model": "deepseek-flash",
-      "generated_at": "2026-12-10T00:48:47.261Z"
+      "generated_at": "2026-12-10T15:13:30.751Z"
+    },
+    "EV-cf9db2fb3b102aad": {
+      "id": "EV-cf9db2fb3b102aad",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "developer-data",
+      "subsector_id": "evaluation",
+      "product_form_id": "developer-platform",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        2,
+        3,
+        4
+      ],
+      "rationale": "公司为设计伙伴提供白盒可解释性工具与模型评测服务，属面向开发团队的评测与治理平台。",
+      "input_hash": "98c9e011a3347cbcf24cddfde443dc0948d5fdbe6197bbb08080cc894d8f4d24",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-943c5e21e1fbae6d",
+          "quote": "white-box tooling with our design partners to debug their models, better interpret their models, and overall verify their models based off internals"
+        },
+        {
+          "source_id": "FISRC-8a86807ba11fd634",
+          "quote": "Our initial commercial focus is white-box evaluation of foundation models during development and before deployment."
+        },
+        {
+          "source_id": "FISRC-8a86807ba11fd634",
+          "quote": "We are building a Forward-Deployed Interpretability team to work directly with customers, diagnose model failures, and develop solutions."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-10T15:13:30.751Z"
     }
   },
-  "generated_at": "2026-12-10T00:48:47.261Z"
+  "generated_at": "2026-12-10T15:13:30.752Z"
 }
