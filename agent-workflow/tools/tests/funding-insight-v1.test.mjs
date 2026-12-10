@@ -3973,3 +3973,19 @@ test("round aggregation retains older same-name investor evidence before alias d
   assert.equal(conflict.financing.investors.filter(row => row.name === "Thrive Capital").length, 1);
   assert.equal(conflict.financing.investors.find(row => row.name === "Thrive Capital").role, "本轮参投");
 });
+
+test("current batch evidence refresh preserves unrelated accepted historical rounds", () => {
+  const first = validCard(), second = structuredClone(first), current = structuredClone(first);
+  first.triggered_by_event_id = "EV-HIST-FIRST"; second.triggered_by_event_id = "EV-HIST-LATER";
+  first.published_at = "2026-07-26T01:00:00Z"; second.published_at = "2026-07-26T02:00:00Z";
+  first.financing.investors[0].evidence_refs = evidence("SRC-HIST-FIRST", "Northstar Ventures joined.");
+  second.financing.investors[0].evidence_refs = evidence("SRC-HIST-LATER", "Northstar Ventures participated.");
+  current.triggered_by_event_id = "EV-CURRENT"; current.as_of_date = "2026-07-27";
+  current.company = { ...current.company, entity_id: "EN-OTHER", application_entity_id: "EN-OTHER", name: "Other", full_name: "Other" };
+  const rows = aggregateFundingRoundCards([first, second, current]), historical = rows.find(card => card.source_event_ids.includes("EV-HIST-LATER"));
+  assert.equal(rows.length, 2);
+  assert.deepEqual(historical.financing.investors[0].evidence_refs.map(ref => ref.source_id), ["SRC-HIST-LATER"]);
+  second.as_of_date = "2026-07-27";
+  const refreshed = aggregateFundingRoundCards([first, second, current]).find(card => card.source_event_ids.includes("EV-HIST-LATER"));
+  assert.deepEqual(new Set(refreshed.financing.investors[0].evidence_refs.map(ref => ref.source_id)), new Set(["SRC-HIST-FIRST", "SRC-HIST-LATER"]));
+});

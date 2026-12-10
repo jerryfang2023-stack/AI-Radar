@@ -239,7 +239,7 @@ function selectBestCumulativeDisclosure(group) {
     })[0] || null;
 }
 
-function mergeFundingCardGroup(group, entityIndex, entityDecisions, companyIdentityReview) {
+function mergeFundingCardGroup(group, entityIndex, entityDecisions, companyIdentityReview, activeResearchDate) {
   const ranked = [...group].sort((left, right) => (
     cardCompleteness(right) - cardCompleteness(left)
     || String(right.published_at || "").localeCompare(String(left.published_at || ""))
@@ -252,7 +252,9 @@ function mergeFundingCardGroup(group, entityIndex, entityDecisions, companyIdent
   );
   const named = (items) => uniqueObjects(items, (item) => normalizedListKey(item?.name));
   base.company.founders = named(group.flatMap((card) => card.company?.founders || []));
-  const namedInvestors = (items) => items.reduce((result, item) => {
+  const namedInvestors = (items) => !activeResearchDate || !group.some(card => card.as_of_date === activeResearchDate)
+    ? named(items)
+    : items.reduce((result, item) => {
     const previous = result.find((entry) => (
       normalizedListKey(entry.name) === normalizedListKey(item.name)
     ));
@@ -364,8 +366,11 @@ export function aggregateFundingRoundCards(
     if (!groups.has(key)) groups.set(key, []);
     groups.get(key).push(card);
   }
+  // Refresh evidence for rounds researched in this batch. Older accepted
+  // rounds retain their prior selection until an explicit research refresh.
+  const activeResearchDate = cards.map(card => card.as_of_date || "").filter(Boolean).sort().at(-1) || "";
   return [...groups.values()].map((group) => (
-    mergeFundingCardGroup(group, entityIndex, entityDecisions, companyIdentityReview)
+    mergeFundingCardGroup(group, entityIndex, entityDecisions, companyIdentityReview, activeResearchDate)
   ));
 }
 
