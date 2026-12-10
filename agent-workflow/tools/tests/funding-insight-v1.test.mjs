@@ -3970,5 +3970,6 @@ test("round aggregation retains older same-name investor evidence before alias d
   assert.deepEqual([older, newer], inputs);
   newer.financing.investors[1].role = "本轮领投";
   const [conflict] = enrichFundingHistory(aggregateFundingRoundCards([older, newer]), { investors: ids });
-  assert.equal(conflict.financing.investors.filter(row => row.name === "Thrive Capital").length, 2);
+  assert.equal(conflict.financing.investors.filter(row => row.name === "Thrive Capital").length, 1);
+  assert.equal(conflict.financing.investors.find(row => row.name === "Thrive Capital").role, "本轮参投");
 });

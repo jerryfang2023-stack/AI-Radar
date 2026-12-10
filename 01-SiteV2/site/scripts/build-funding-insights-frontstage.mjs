@@ -254,7 +254,7 @@ function mergeFundingCardGroup(group, entityIndex, entityDecisions, companyIdent
   base.company.founders = named(group.flatMap((card) => card.company?.founders || []));
   const namedInvestors = (items) => items.reduce((result, item) => {
     const previous = result.find((entry) => (
-      normalizedListKey(entry.name) === normalizedListKey(item.name) && entry.role === item.role
+      normalizedListKey(entry.name) === normalizedListKey(item.name)
     ));
     if (!previous) result.push(structuredClone(item));
     else previous.evidence_refs = uniqueObjects(
