@@ -3925,3 +3925,32 @@ test("named-company recovery binds the proceeds immediately after its own fundin
   const namedCity="Software company AUCKLAND has raised A$183m.";
   assert.equal(subjectCompanyForEvent(event,entities,{},[{...claim,subject:"AUCKLAND",source_quote:namedCity}],[namedCity]).canonical_name,"AUCKLAND");
 });
+
+test("published institution aliases share a round role without losing either original quote", () => {
+  const card = validCard(), first = { ...card.financing.investors[0], name: "Andreessen Horowitz (a16z)", role: "本轮领投", evidence_refs: evidence("SRC-OLDER", "a16z led the round.") };
+  const alias = { ...first, name: "Andreessen Horowitz", evidence_refs: evidence("SRC-NEWER", "Andreessen Horowitz led the round.") };
+  const id = investmentInstitutionId(first.name);
+  card.financing.investors = [first, alias];
+  const [result] = enrichFundingHistory([card], { investors: [{ id }] });
+  assert.equal(result.financing.investors.length, 1);
+  assert.equal(result.financing.investors[0].name, first.name);
+  assert.equal(result.financing.investors[0].institution_id, id);
+  assert.deepEqual(result.financing.investors[0].evidence_refs.map(row => row.source_id), ["SRC-OLDER", "SRC-NEWER"]);
+  assert.equal(card.financing.investors.length, 2);
+  assert.equal(first.evidence_refs.length, 1);
+});
+
+test("unpublished institutions, different actors and conflicting round roles are not collapsed", () => {
+  const card = validCard();
+  card.financing.investors = [
+    { name: "a16z", role: "本轮领投", evidence_refs: evidence() },
+    { name: "Andreessen Horowitz", role: "本轮参投", evidence_refs: evidence() },
+    { name: "Northstar Ventures", role: "本轮领投", evidence_refs: evidence() },
+  ];
+  const id = investmentInstitutionId("a16z");
+  assert.equal(enrichFundingHistory([card], { investors: [{ id }] })[0].financing.investors.length, 3);
+  card.financing.investors[1].role = "本轮领投";
+  const unlinked = enrichFundingHistory([card], { investors: [] })[0].financing.investors;
+  assert.equal(unlinked.length, 3);
+  assert.ok(unlinked.every(row => !row.institution_id));
+});

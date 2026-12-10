@@ -432,7 +432,19 @@ export function enrichFundingHistory(cards = [], entityIndex = null) {
       enriched.institution_id = institutionId;
     }
     return enriched;
-  });
+  }).reduce((result, item) => {
+    // Collapse only an already published institution with the same round role.
+    // Unresolved names and conflicting roles remain separate for review.
+    const previous = item.institution_id && result.find((entry) => (
+      entry.institution_id === item.institution_id && entry.role === item.role
+    ));
+    if (!previous) result.push(item);
+    else previous.evidence_refs = uniqueObjects(
+      [...(previous.evidence_refs || []), ...(item.evidence_refs || [])],
+      (ref) => `${ref.source_id}|${ref.quote}`,
+    );
+    return result;
+  }, []);
   const byCompany = new Map();
   for (const card of cards) {
     const key = card.company?.application_entity_id
