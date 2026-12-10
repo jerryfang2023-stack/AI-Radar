@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-09",
-    "currentDate": "2026-12-09",
-    "eventCount": 4714,
+    "latestDataDate": "2026-12-10",
+    "currentDate": "2026-12-10",
+    "eventCount": 4724,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,20 +61,20 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 16,
+    "current_round_count": 17,
     "historical_or_ambiguous_count": 3,
-    "portfolio_company_count": 14,
+    "portfolio_company_count": 15,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2019-03",
-    "latest_disclosed_at": "2026-10-21",
+    "latest_disclosed_at": "2026-12-09",
     "role_counts": {
       "co_lead": 4,
       "historical_or_ambiguous": 3,
-      "lead": 4,
+      "lead": 5,
       "participant": 8
     },
     "round_codes": [
@@ -152,12 +152,57 @@
         "name": "Temporal Technologies"
       },
       {
+        "entity_id": "EN-9aeb25a89a36eeeb",
+        "canonical_entity_id": "",
+        "name": "Valkai"
+      },
+      {
         "entity_id": "FICO-wonderful",
         "canonical_entity_id": "",
         "name": "Wonderful"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-e6be53c2c7abd5e8",
+        "funding_insight_id": "FI-13b7b6ca2990c87c",
+        "event_ids": [
+          "EV-4f3bd24e98da5af9"
+        ],
+        "company_entity_id": "EN-9aeb25a89a36eeeb",
+        "company_canonical_entity_id": "",
+        "company_name": "Valkai",
+        "round": "B轮",
+        "round_code": "series_b",
+        "round_original": "B轮",
+        "amount_original": "more than $250 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 250000000,
+          "min_value": 250000000,
+          "max_value": null,
+          "unit": "base",
+          "status": "lower_bound",
+          "display_zh": "超过 2.5 亿美元"
+        },
+        "announced_at": "2026-12-09",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-f2944333fc3d4fb9",
+            "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+            "source_title": "AI 药物发现初创公司 Valkai 在获得 Sequoia、Index、a16z 投资后估值达 $1.5B",
+            "source_content_hash": "62b165c81bb8cff4c195725b686ab0a38fc21e2ead9c2f5c763e02c58d5d74be",
+            "quote": "Index led the latest round.",
+            "quote_hash": "c74dfcdb58ae200e04c3e9c9c870f567f365152755d3b05a1be398b4f1acf13a"
+          }
+        ]
+      },
       {
         "activity_id": "IA-7ff87c6db3fc933b",
         "funding_insight_id": "FI-f6024633a1bff4e3",
@@ -903,6 +948,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-f2944333fc3d4fb9",
+        "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+        "source_title": "AI 药物发现初创公司 Valkai 在获得 Sequoia、Index、a16z 投资后估值达 $1.5B",
+        "source_content_hash": "62b165c81bb8cff4c195725b686ab0a38fc21e2ead9c2f5c763e02c58d5d74be",
+        "quote": "Index led the latest round.",
+        "quote_hash": "c74dfcdb58ae200e04c3e9c9c870f567f365152755d3b05a1be398b4f1acf13a"
+      },
+      {
         "source_id": "FISRC-d40817bd8696706a",
         "source_url": "https://techcrunch.com/2026/10/21/year-old-ai-lab-flapping-airplanes-raises-1b-at-a-6b-valuation/",
         "source_title": "Year-old AI lab Flapping Airplanes raises $1B at a $6B valuation",
@@ -1105,16 +1158,16 @@
           "source_id": "index_companies"
         },
         {
+          "description": "融资来源记录：Valkai · B轮 · 2026-12-09 · 本轮领投 · more than $250 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-f2944333fc3d4fb9"
+        },
+        {
           "description": "融资来源记录：Flapping Airplanes · A轮 · 2026-10-21 · 本轮联合领投 · $1B。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-d40817bd8696706a"
         },
         {
           "description": "融资来源记录：Opply · 轮次未披露 · 2026-10-21 · 本轮参投 · $7.5 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-2ca21eb263dc4078"
-        },
-        {
-          "description": "融资来源记录：Hone · 种子轮 · 2026-10-08 · 本轮领投 · $60 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-8c0d1c03dad4f31e"
         }
       ],
       "contacts": [
@@ -1187,6 +1240,14 @@
           "quote_hash": "bc6cf3a73c5e4cb585af2fb2c8eff4b8e5d50acc30b9b2ab934de8377b9689cc"
         },
         {
+          "source_id": "FISRC-f2944333fc3d4fb9",
+          "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+          "source_title": "AI 药物发现初创公司 Valkai 在获得 Sequoia、Index、a16z 投资后估值达 $1.5B",
+          "source_content_hash": "62b165c81bb8cff4c195725b686ab0a38fc21e2ead9c2f5c763e02c58d5d74be",
+          "quote": "Index led the latest round.",
+          "quote_hash": "c74dfcdb58ae200e04c3e9c9c870f567f365152755d3b05a1be398b4f1acf13a"
+        },
+        {
           "source_id": "FISRC-d40817bd8696706a",
           "source_url": "https://techcrunch.com/2026/10/21/year-old-ai-lab-flapping-airplanes-raises-1b-at-a-6b-valuation/",
           "source_title": "Year-old AI lab Flapping Airplanes raises $1B at a $6B valuation",
@@ -1201,14 +1262,6 @@
           "source_content_hash": "1042c65e64d982798af4c5a549d07a4fc11da7ed18278045a4a2eab91c3a67f9",
           "quote": "has raised $7.5 million in a funding round led by Chalfen Ventures, with participation from Index Ventures, Anthemis, Entrepreneurs First, In This Together and Ventures Together",
           "quote_hash": "c3a01fae6fa83d7f992e1ba0dd47f8dcf4b8b3a4fd8e36e46fb5117bf0363e06"
-        },
-        {
-          "source_id": "FISRC-8c0d1c03dad4f31e",
-          "source_url": "https://m.economictimes.com/tech/artificial-intelligence/former-openai-cognition-staffers-want-ai-agents-running-businesses/amp_articleshow/134794471.cms",
-          "source_title": "前OpenAI、Cognition员工希望AI智能体运营企业",
-          "source_content_hash": "a9357446332666762ff606b668b8241d81676f13bdfe55719ba3f413c3f3f0bb",
-          "quote": "Benchmark and Index Ventures led the financing",
-          "quote_hash": "e18707e5b2b7067aced012102e016be904e4a344e13751575f5ab06cb45b01cb"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -1219,7 +1272,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[17].role": {
+        "activities[18].role": {
           "text": "Series B 联合领投",
           "source_hash": "df85403fc7ccc1dfc164ef363e563fceb9055deb495ed979d8fbb70df3719147",
           "provider": "deepseek",

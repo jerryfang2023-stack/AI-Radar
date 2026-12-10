@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-09",
-    "currentDate": "2026-12-09",
-    "eventCount": 4714,
+    "latestDataDate": "2026-12-10",
+    "currentDate": "2026-12-10",
+    "eventCount": 4724,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -56,28 +56,28 @@
     "id": "INV-7a5c599caeb7de",
     "name": "Y Combinator",
     "aliases": [
-      "YCombinator",
-      "YC"
+      "YC",
+      "YCombinator"
     ],
     "canonical_entity_id": "EN-275b0f4a4023d91c",
     "investor_kind": "investment_institution",
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 45,
+    "current_round_count": 46,
     "historical_or_ambiguous_count": 11,
-    "portfolio_company_count": 44,
+    "portfolio_company_count": 45,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2016-03",
-    "latest_disclosed_at": "2026-12-08",
+    "latest_disclosed_at": "2026-12-09",
     "role_counts": {
       "historical_or_ambiguous": 11,
       "lead": 4,
-      "participant": 41
+      "participant": 42
     },
     "round_codes": [
       "multi_round",
@@ -102,6 +102,11 @@
         "entity_id": "EN-befc92b3a019d04c",
         "canonical_entity_id": "",
         "name": "AgentMail"
+      },
+      {
+        "entity_id": "EN-e1f6745c5c62c898",
+        "canonical_entity_id": "",
+        "name": "AgentPhone"
       },
       {
         "entity_id": "EN-2f88f41306209dd7",
@@ -316,9 +321,50 @@
     ],
     "activities": [
       {
-        "activity_id": "IA-cf58b6d3bbf1485e",
+        "activity_id": "IA-6796320c7be8c3b8",
+        "funding_insight_id": "FI-f4ac534070abc198",
+        "event_ids": [
+          "EV-512c6be25050f301"
+        ],
+        "company_entity_id": "EN-e1f6745c5c62c898",
+        "company_canonical_entity_id": "",
+        "company_name": "AgentPhone",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$4.5 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 4500000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "450 万美元"
+        },
+        "announced_at": "2026-12-09",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-1d6d97387a99dea4",
+            "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+            "source_title": "AgentPhone 融资 450 万美元，为 AI 智能体提供专属电话号码",
+            "source_content_hash": "cc35c9741287fab1a9ddd063d1f9b60b5d4b7531685bce87fb8a1c3f3779408b",
+            "quote": "Investors in the startup include Robinhood Ventures, Swift Ventures, YC, Pioneer Fund, and Rebel Fund.",
+            "quote_hash": "daa22cb8d53180da6799e6f9ebab7f529d756f11fb8b8ad9ed71d50ee404a5df"
+          }
+        ]
+      },
+      {
+        "activity_id": "IA-206716bbf52e5fe8",
         "funding_insight_id": "FI-1de8ea2824e5a96b",
         "event_ids": [
+          "EV-1195205dd1ae16ad",
           "EV-348c7f80ca41f62e"
         ],
         "company_entity_id": "EN-b92231fc15698337",
@@ -327,7 +373,7 @@
         "round": "A轮",
         "round_code": "series_a",
         "round_original": "A轮",
-        "amount_original": "$35 million",
+        "amount_original": "$35M",
         "amount_normalized": {
           "currency": "USD",
           "value": 35000000,
@@ -350,8 +396,8 @@
             "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
             "source_title": "Formal 完成由 a16z 领投的 3500 万美元 A 轮融资，以保障 AI 智能体对企业数据的访问安全",
             "source_content_hash": "93cb1effcfd6538284a08e67eda0e31282ee148937466d58903d9239125d846d",
-            "quote": "a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital",
-            "quote_hash": "280193a7900b645c7db364304bbf67c438009999c6a36e5016727b29d3fd729c"
+            "quote": "Formal today announced a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital.",
+            "quote_hash": "809f84c96c1701402181f1f89330a64b2bc67077f40c1bb683f57208504d9941"
           }
         ]
       },
@@ -2502,12 +2548,20 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-1d6d97387a99dea4",
+        "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+        "source_title": "AgentPhone 融资 450 万美元，为 AI 智能体提供专属电话号码",
+        "source_content_hash": "cc35c9741287fab1a9ddd063d1f9b60b5d4b7531685bce87fb8a1c3f3779408b",
+        "quote": "Investors in the startup include Robinhood Ventures, Swift Ventures, YC, Pioneer Fund, and Rebel Fund.",
+        "quote_hash": "daa22cb8d53180da6799e6f9ebab7f529d756f11fb8b8ad9ed71d50ee404a5df"
+      },
+      {
         "source_id": "FISRC-996b8597496bdd44",
         "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
         "source_title": "Formal 完成由 a16z 领投的 3500 万美元 A 轮融资，以保障 AI 智能体对企业数据的访问安全",
         "source_content_hash": "93cb1effcfd6538284a08e67eda0e31282ee148937466d58903d9239125d846d",
-        "quote": "a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital",
-        "quote_hash": "280193a7900b645c7db364304bbf67c438009999c6a36e5016727b29d3fd729c"
+        "quote": "Formal today announced a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital.",
+        "quote_hash": "809f84c96c1701402181f1f89330a64b2bc67077f40c1bb683f57208504d9941"
       },
       {
         "source_id": "FISRC-0592ab34c3969048",
@@ -3019,16 +3073,16 @@
           "source_id": "yc_press"
         },
         {
-          "description": "融资来源记录：Formal · A轮 · 2026-12-08 · 本轮参投 · $35 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "description": "融资来源记录：AgentPhone · 种子轮 · 2026-12-09 · 本轮参投 · $4.5 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-1d6d97387a99dea4"
+        },
+        {
+          "description": "融资来源记录：Formal · A轮 · 2026-12-08 · 本轮参投 · $35M。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-996b8597496bdd44"
         },
         {
           "description": "融资来源记录：LiteLLM（Berrie AI Incorporated） · 轮次未披露 · 2026-12-08 · 本轮参投 · $24.7M。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-0592ab34c3969048"
-        },
-        {
-          "description": "融资来源记录：Hesper AI · 预种子轮 · 2026-12-07 · 本轮参投 · $1.5 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-58ff3f1557924c33"
         }
       ],
       "contacts": [
@@ -3072,12 +3126,20 @@
           "quote_hash": "4ed4875e0047c94acb0efae75ec6e5f47b2b446f507a0d444211c08edd926a82"
         },
         {
+          "source_id": "FISRC-1d6d97387a99dea4",
+          "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+          "source_title": "AgentPhone 融资 450 万美元，为 AI 智能体提供专属电话号码",
+          "source_content_hash": "cc35c9741287fab1a9ddd063d1f9b60b5d4b7531685bce87fb8a1c3f3779408b",
+          "quote": "Investors in the startup include Robinhood Ventures, Swift Ventures, YC, Pioneer Fund, and Rebel Fund.",
+          "quote_hash": "daa22cb8d53180da6799e6f9ebab7f529d756f11fb8b8ad9ed71d50ee404a5df"
+        },
+        {
           "source_id": "FISRC-996b8597496bdd44",
           "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
           "source_title": "Formal 完成由 a16z 领投的 3500 万美元 A 轮融资，以保障 AI 智能体对企业数据的访问安全",
           "source_content_hash": "93cb1effcfd6538284a08e67eda0e31282ee148937466d58903d9239125d846d",
-          "quote": "a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital",
-          "quote_hash": "280193a7900b645c7db364304bbf67c438009999c6a36e5016727b29d3fd729c"
+          "quote": "Formal today announced a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital.",
+          "quote_hash": "809f84c96c1701402181f1f89330a64b2bc67077f40c1bb683f57208504d9941"
         },
         {
           "source_id": "FISRC-0592ab34c3969048",
@@ -3086,14 +3148,6 @@
           "source_content_hash": "77e834b52ccb81df0a39975706e1910c418883d7bfe3cae6fab3f97e68560263",
           "quote": "Other participating investors include First Harmonic, Y Combinator, Gravity Fund and Pioneer Fund.",
           "quote_hash": "eec05dca9e5d02a0290f52dab7f0607f035425f2d986cf66852177f747753ac6"
-        },
-        {
-          "source_id": "FISRC-58ff3f1557924c33",
-          "source_url": "https://entrackr.com/snippets/hesper-ai-raises-15-mn-in-pre-seed-round-led-by-afore-capital-12874308",
-          "source_title": "Hesper AI 完成 150 万美元 pre-seed 轮融资，由 Afore Capital 领投",
-          "source_content_hash": "bae5376bd3e5fdf4fdd1e3bfd3a6f4268b9e93357d7950ea23319238277a171f",
-          "quote": "Afore Capital invested $1 million, while Y Combinator contributed the remaining $500,000 as part of its Fall 2026 batch.",
-          "quote_hash": "3a4ce8461dbd0eccaa34c05351acaa62a4c487eb671dc5c8c1ea9c39b35f6410"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -3104,7 +3158,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[48].role": {
+        "activities[49].role": {
           "text": "Series C 参投",
           "source_hash": "40d04e04356cbd3cf6d4e583f8da1f4327d1e6750db0b1f0d3397000376f8f4d",
           "provider": "deepseek",

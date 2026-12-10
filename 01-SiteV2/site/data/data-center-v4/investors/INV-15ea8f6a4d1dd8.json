@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-09",
-    "currentDate": "2026-12-09",
-    "eventCount": 4714,
+    "latestDataDate": "2026-12-10",
+    "currentDate": "2026-12-10",
+    "eventCount": 4724,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,20 +61,20 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 9,
+    "current_round_count": 10,
     "historical_or_ambiguous_count": 2,
-    "portfolio_company_count": 9,
+    "portfolio_company_count": 10,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2023-06-27",
-    "latest_disclosed_at": "2026-12-07",
+    "latest_disclosed_at": "2026-12-09",
     "role_counts": {
       "historical_or_ambiguous": 2,
       "lead": 4,
-      "participant": 5
+      "participant": 6
     },
     "round_codes": [
       "multi_round",
@@ -130,9 +130,54 @@
         "entity_id": "EN-c32662785b597e46",
         "canonical_entity_id": "",
         "name": "Trajectory"
+      },
+      {
+        "entity_id": "EN-151e58a831306903",
+        "canonical_entity_id": "",
+        "name": "World Mechanics"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-5939e4b896a880fd",
+        "funding_insight_id": "FI-0fd145dd5e1b9885",
+        "event_ids": [
+          "EV-f76b6b538d73590c"
+        ],
+        "company_entity_id": "EN-151e58a831306903",
+        "company_canonical_entity_id": "",
+        "company_name": "World Mechanics",
+        "round": "预种子轮",
+        "round_code": "pre_seed",
+        "round_original": "预种子轮",
+        "amount_original": "$30 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 30000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "3000 万美元"
+        },
+        "announced_at": "2026-12-09",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-943c5e21e1fbae6d",
+            "source_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+            "source_title": "World Mechanics 以 3000 万美元启动，深入探究驱动机器人的 AI",
+            "source_content_hash": "e30016b7b7f21b6bea248ba55ee5c63fe84885e5302a928827b980d78ae9a698",
+            "quote": "They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others.",
+            "quote_hash": "a2729754847a1c048b2e13e0da5e29c9908078cb4c30f898b9cdae01bee7fa24"
+          }
+        ]
+      },
       {
         "activity_id": "IA-8b14ccc5693e9b2b",
         "funding_insight_id": "FI-471134cb23e8ff05",
@@ -570,6 +615,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-943c5e21e1fbae6d",
+        "source_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+        "source_title": "World Mechanics 以 3000 万美元启动，深入探究驱动机器人的 AI",
+        "source_content_hash": "e30016b7b7f21b6bea248ba55ee5c63fe84885e5302a928827b980d78ae9a698",
+        "quote": "They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others.",
+        "quote_hash": "a2729754847a1c048b2e13e0da5e29c9908078cb4c30f898b9cdae01bee7fa24"
+      },
+      {
         "source_id": "FISRC-88bc6571e1c92680",
         "source_url": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
         "source_title": "AI 数据初创公司 Datology 以 10 亿美元估值融资 1 亿美元",
@@ -722,16 +775,16 @@
           "source_id": "radical_home"
         },
         {
+          "description": "融资来源记录：World Mechanics · 预种子轮 · 2026-12-09 · 本轮参投 · $30 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-943c5e21e1fbae6d"
+        },
+        {
           "description": "融资来源记录：DatologyAI · B轮 · 2026-12-07 · 本轮参投 · $100 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-88bc6571e1c92680"
         },
         {
           "description": "融资来源记录：Discovery Loop · 种子轮 · 2026-12-02 · 本轮领投 · $1.2 billion。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-101567cac501078c"
-        },
-        {
-          "description": "融资来源记录：AutoInference · 预种子轮 · 2026-12-01 · 本轮参投 · C$8 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-fe175a53e36e86b2"
         }
       ],
       "contacts": [
@@ -792,6 +845,14 @@
           "quote_hash": "c328ec3ee463768524ab05e733cace397f8538d18abe2b1cbe1e9836263feebf"
         },
         {
+          "source_id": "FISRC-943c5e21e1fbae6d",
+          "source_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+          "source_title": "World Mechanics 以 3000 万美元启动，深入探究驱动机器人的 AI",
+          "source_content_hash": "e30016b7b7f21b6bea248ba55ee5c63fe84885e5302a928827b980d78ae9a698",
+          "quote": "They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others.",
+          "quote_hash": "a2729754847a1c048b2e13e0da5e29c9908078cb4c30f898b9cdae01bee7fa24"
+        },
+        {
           "source_id": "FISRC-88bc6571e1c92680",
           "source_url": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
           "source_title": "AI 数据初创公司 Datology 以 10 亿美元估值融资 1 亿美元",
@@ -806,14 +867,6 @@
           "source_content_hash": "c8bd55bd9d0e921788330c721d0471a98a130b486b43a99e3d5373c44275db0c",
           "quote": "closed a $1.2 billion seed round led by Radical Ventures and Khosla Ventures",
           "quote_hash": "96f10cd5042e4d745d53a376f8210acd740c53a25cb1d64797904485565b1b37"
-        },
-        {
-          "source_id": "FISRC-fe175a53e36e86b2",
-          "source_url": "https://www.prnewswire.com/news-releases/autoinference-emerges-from-stealth-to-make-ai-inference-autonomous-delivering-up-to-10x-performance-on-same-compute-302953810.html",
-          "source_title": "AutoInference 结束隐身模式，实现 AI 推理自主化，在同等算力下性能提升最高达 10 倍",
-          "source_content_hash": "356428e2fd3b829658c5a5f9e6d33c27c6f987d93f50a1cef47d6d657bfb10c1",
-          "quote": "The round was led by Staircase Ventures, with backing from Congruent Ventures, Radical Ventures, Encoded Ventures, Octave Fund, Propagator Ventures and Gandhi AI Fund.",
-          "quote_hash": "41d4aee708574e22cca87570ef26ac1e966f2f278bed9adffe136bae2806dada"
         }
       ],
       "last_verified_at": "2026-09-25",

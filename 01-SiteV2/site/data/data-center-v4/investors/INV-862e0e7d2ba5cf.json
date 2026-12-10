@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-09",
-    "currentDate": "2026-12-09",
-    "eventCount": 4714,
+    "latestDataDate": "2026-12-10",
+    "currentDate": "2026-12-10",
+    "eventCount": 4724,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,22 +63,22 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 42,
+    "current_round_count": 43,
     "historical_or_ambiguous_count": 15,
-    "portfolio_company_count": 35,
+    "portfolio_company_count": 36,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2024-09",
-    "latest_disclosed_at": "2026-12-01",
+    "latest_disclosed_at": "2026-12-09",
     "role_counts": {
       "co_lead": 6,
       "historical_or_ambiguous": 15,
       "lead": 15,
       "other_current_round": 1,
-      "participant": 20
+      "participant": 21
     },
     "round_codes": [
       "multi_round",
@@ -268,9 +268,54 @@
         "entity_id": "EN-fc67129ea8fe8366",
         "canonical_entity_id": "EN-fc67129ea8fe8366",
         "name": "TypeSafe AI"
+      },
+      {
+        "entity_id": "EN-9aeb25a89a36eeeb",
+        "canonical_entity_id": "",
+        "name": "Valkai"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-805b06381beaeecc",
+        "funding_insight_id": "FI-13b7b6ca2990c87c",
+        "event_ids": [
+          "EV-4f3bd24e98da5af9"
+        ],
+        "company_entity_id": "EN-9aeb25a89a36eeeb",
+        "company_canonical_entity_id": "",
+        "company_name": "Valkai",
+        "round": "B轮",
+        "round_code": "series_b",
+        "round_original": "B轮",
+        "amount_original": "more than $250 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 250000000,
+          "min_value": 250000000,
+          "max_value": null,
+          "unit": "base",
+          "status": "lower_bound",
+          "display_zh": "超过 2.5 亿美元"
+        },
+        "announced_at": "2026-12-09",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-f2944333fc3d4fb9",
+            "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+            "source_title": "AI 药物发现初创公司 Valkai 在获得 Sequoia、Index、a16z 投资后估值达 $1.5B",
+            "source_content_hash": "62b165c81bb8cff4c195725b686ab0a38fc21e2ead9c2f5c763e02c58d5d74be",
+            "quote": "what makes Valkai notable is the big-name funds backing it: Sequoia Capital, Andreessen Horowitz and Index Ventures.",
+            "quote_hash": "53ed8bc9d3e81a39967703c62aff227ced5a0413b4194a494c9f7149435ec700"
+          }
+        ]
+      },
       {
         "activity_id": "IA-ce2e26177e0b9514",
         "funding_insight_id": "FI-4535d3465f612b8f",
@@ -2478,6 +2523,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-f2944333fc3d4fb9",
+        "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+        "source_title": "AI 药物发现初创公司 Valkai 在获得 Sequoia、Index、a16z 投资后估值达 $1.5B",
+        "source_content_hash": "62b165c81bb8cff4c195725b686ab0a38fc21e2ead9c2f5c763e02c58d5d74be",
+        "quote": "what makes Valkai notable is the big-name funds backing it: Sequoia Capital, Andreessen Horowitz and Index Ventures.",
+        "quote_hash": "53ed8bc9d3e81a39967703c62aff227ced5a0413b4194a494c9f7149435ec700"
+      },
+      {
         "source_id": "FISRC-e6d1531b4070463b",
         "source_url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
         "source_title": "AI 数据初创公司 Eon 以 70 亿美元估值完成 2.5 亿美元融资",
@@ -3001,16 +3054,16 @@
           "source_id": "sequoia_history"
         },
         {
+          "description": "融资来源记录：Valkai · B轮 · 2026-12-09 · 本轮参投 · more than $250 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-f2944333fc3d4fb9"
+        },
+        {
           "description": "融资来源记录：Eon · 轮次未披露 · 2026-12-01 · 本轮参投 · $250 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-e6d1531b4070463b"
         },
         {
           "description": "融资来源记录：Astrocade · 多轮融资 · 2026-11-28 · 本轮领投 · $12 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-1811bc88b6a13090"
-        },
-        {
-          "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-27 · 本轮联合领投 · 50亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-2cce17f778912ab3"
         }
       ],
       "contacts": [
@@ -3040,6 +3093,14 @@
           "quote_hash": "4a2f68c042b10690a950656cdd8c8d78ddbacadab8cdf2e8a4566b83347cc5ac"
         },
         {
+          "source_id": "FISRC-f2944333fc3d4fb9",
+          "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+          "source_title": "AI 药物发现初创公司 Valkai 在获得 Sequoia、Index、a16z 投资后估值达 $1.5B",
+          "source_content_hash": "62b165c81bb8cff4c195725b686ab0a38fc21e2ead9c2f5c763e02c58d5d74be",
+          "quote": "what makes Valkai notable is the big-name funds backing it: Sequoia Capital, Andreessen Horowitz and Index Ventures.",
+          "quote_hash": "53ed8bc9d3e81a39967703c62aff227ced5a0413b4194a494c9f7149435ec700"
+        },
+        {
           "source_id": "FISRC-e6d1531b4070463b",
           "source_url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
           "source_title": "AI 数据初创公司 Eon 以 70 亿美元估值完成 2.5 亿美元融资",
@@ -3054,14 +3115,6 @@
           "source_content_hash": "693c6512091f05ff",
           "quote": "The funding includes a Series B led by Sequoia Capital and a Series A led by Sea, with participation from Google's AI Futures Fund, NVIDIA, LG Technology Ventures, Dentsu Ventures, Conviction Embed, Chaac Ventures, Rogue VC, and many more",
           "quote_hash": "15cdeb52626e3d0522d7cb1d21a7ed845e2cac856054fcdf352272c0d7fb4a8f"
-        },
-        {
-          "source_id": "FISRC-2cce17f778912ab3",
-          "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
-          "source_title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
-          "source_content_hash": "3e7f17016bb74b55",
-          "quote": "The round was co-led by Greenoaks and Sequoia Capital",
-          "quote_hash": "d6154167c0a299c06b42e1f595574692b8c169e0ff817e7698c090af66bbce67"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -3072,7 +3125,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[42].role": {
+        "activities[43].role": {
           "text": "Seed / Series A 参投（2024年9月）",
           "source_hash": "c3411402f1e86d2923c68d0e84abce44f0b95f63b0018ba2043bab5a9d621936",
           "provider": "deepseek",
@@ -3080,7 +3133,7 @@
           "translated_at": "2026-10-06T00:56:36.371Z",
           "status": "translated"
         },
-        "activities[44].role": {
+        "activities[45].role": {
           "text": "Series D 领投",
           "source_hash": "b1ad54c261addee1c044320cc302024b488ee22b0810e11ab5f9b281dda6d2b7",
           "provider": "deepseek",
@@ -3088,7 +3141,7 @@
           "translated_at": "2026-10-03T00:37:44.351Z",
           "status": "translated"
         },
-        "activities[46].role": {
+        "activities[47].role": {
           "text": "Series C 参投",
           "source_hash": "40d04e04356cbd3cf6d4e583f8da1f4327d1e6750db0b1f0d3397000376f8f4d",
           "provider": "deepseek",
@@ -3096,7 +3149,7 @@
           "translated_at": "2026-10-01T19:38:36.584Z",
           "status": "translated"
         },
-        "activities[47].role": {
+        "activities[48].role": {
           "text": "Series E 领投",
           "source_hash": "690f798efb7982fbdc4a1f48772d7084ecdb7c19aa13a5ca0c6a2b5ade634927",
           "provider": "deepseek",
@@ -3104,7 +3157,7 @@
           "translated_at": "2026-11-04T00:53:48.846Z",
           "status": "translated"
         },
-        "activities[50].role": {
+        "activities[51].role": {
           "text": "Series A 领投",
           "source_hash": "9dc315c2d030c9a91d0875c615446b332950b1124b561ac00b2f3978572ccf24",
           "provider": "deepseek",

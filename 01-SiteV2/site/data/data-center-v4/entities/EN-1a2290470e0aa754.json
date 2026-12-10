@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-09",
-    "currentDate": "2026-12-09",
-    "eventCount": 4714,
+    "latestDataDate": "2026-12-10",
+    "currentDate": "2026-12-10",
+    "eventCount": 4724,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,6 +63,7 @@
       "canonical"
     ],
     "eventIds": [
+      "EV-1195205dd1ae16ad",
       "EV-348c7f80ca41f62e",
       "EV-1e5a9dfd259633a9",
       "EV-cd91e09451dc9ceb",
@@ -92,10 +93,11 @@
     "classificationRefs": [],
     "relatedEntityIds": [],
     "firstSeen": "2026-01-14",
-    "lastSeen": "2026-12-09",
+    "lastSeen": "2026-12-10",
     "relationIds": [],
     "groupedEventIds": {
       "fundingAcquisition": [
+        "EV-1195205dd1ae16ad",
         "EV-348c7f80ca41f62e",
         "EV-1e5a9dfd259633a9",
         "EV-cd91e09451dc9ceb",
@@ -129,6 +131,45 @@
       "other": []
     },
     "timeline": [
+      {
+        "id": "EV-1195205dd1ae16ad",
+        "dataDate": "2026-12-10",
+        "date": "2026-12-09",
+        "eventType": "funding",
+        "eventTypeLabel": "融资",
+        "eventGroup": "融资与并购",
+        "status": "completed",
+        "statusLabel": "已完成",
+        "title": "Formal 获 3500 万美元 AI 网络安全融资，用于限制智能体访问",
+        "displayTags": [
+          {
+            "dimensionId": "use_case",
+            "dimensionName": "应用场景",
+            "id": "security_operations",
+            "name": "安全运营",
+            "entityIds": [
+              "EN-b92231fc15698337"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          },
+          {
+            "dimensionId": "technology",
+            "dimensionName": "技术",
+            "id": "agentic_execution",
+            "name": "智能体",
+            "entityIds": [
+              "EN-b92231fc15698337"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "entityIds": [
+          "EN-b92231fc15698337",
+          "EN-1a2290470e0aa754"
+        ]
+      },
       {
         "id": "EV-348c7f80ca41f62e",
         "dataDate": "2026-12-09",

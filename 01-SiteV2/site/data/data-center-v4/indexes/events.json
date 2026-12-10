@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-09",
-    "currentDate": "2026-12-09",
-    "eventCount": 4714,
+    "latestDataDate": "2026-12-10",
+    "currentDate": "2026-12-10",
+    "eventCount": 4724,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -156,8 +156,365 @@
   },
   "events": [
     {
+      "id": "EV-1195205dd1ae16ad",
+      "dataDate": "2026-12-10",
+      "date": "2026-12-09",
+      "updatedDate": "2026-12-09",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "Formal 获 3500 万美元 AI 网络安全融资，用于限制智能体访问",
+      "originalTitle": "Formal raises $35M in AI cybersecurity funding to limit agent access",
+      "subject": "Formal",
+      "action": "raises",
+      "object": "$35M in AI cybersecurity funding to limit agent access",
+      "metrics": [
+        "$35M",
+        "$35 million",
+        "$40 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-b92231fc15698337"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [
+          {
+            "dimensionId": "use_case",
+            "dimensionName": "应用场景",
+            "id": "security_operations",
+            "name": "安全运营",
+            "entityIds": [
+              "EN-b92231fc15698337"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-b92231fc15698337"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "security_operations",
+          "name": "安全运营",
+          "entityIds": [
+            "EN-b92231fc15698337"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "security_operations",
+          "name": "安全运营",
+          "entityIds": [
+            "EN-b92231fc15698337"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-b92231fc15698337"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-b92231fc15698337",
+        "EN-1a2290470e0aa754"
+      ],
+      "entityNames": [
+        "Formal",
+        "SAN FRANCISCO"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://cryptonews.net/news/finance/33871507/",
+      "publisher": "cryptonews.net"
+    },
+    {
+      "id": "EV-4e1cb181ff2e7d0a",
+      "dataDate": "2026-12-10",
+      "date": "2026-12-09",
+      "updatedDate": "2026-12-09",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "completed",
+      "researchDeferral": "research_sources_insufficient",
+      "title": "诺宇医药完成近3亿元B轮及B+轮融资，加速核药核心管线商业化与AI药物研发",
+      "originalTitle": "",
+      "subject": "诺宇医药",
+      "action": "完成近3亿元B轮及B+轮融资",
+      "object": "，加速核药核心管线商业化与AI药物研发",
+      "metrics": [
+        "3亿"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-ecfb189be9902d9e"
+      ],
+      "entityNames": [
+        "诺宇医药"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://news.pedaily.cn/202612/573019.shtml",
+      "publisher": "news.pedaily.cn"
+    },
+    {
+      "id": "EV-4f3bd24e98da5af9",
+      "dataDate": "2026-12-10",
+      "date": "2026-12-09",
+      "updatedDate": "2026-12-09",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "AI 药物发现初创公司 Valkai 在获得 Sequoia、Index、a16z 投资后估值达 $1.5B",
+      "originalTitle": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "subject": "Valkai",
+      "action": "funding",
+      "object": "Series B funding round",
+      "metrics": [
+        "$1.5 billion",
+        "$250 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-9aeb25a89a36eeeb"
+      ],
+      "entityNames": [
+        "Valkai"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "publisher": "techcrunch.com"
+    },
+    {
+      "id": "EV-512c6be25050f301",
+      "dataDate": "2026-12-10",
+      "date": "2026-12-09",
+      "updatedDate": "2026-12-09",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "AgentPhone 融资 450 万美元，为 AI 智能体提供专属电话号码",
+      "originalTitle": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "subject": "AgentPhone",
+      "action": "raises",
+      "object": "$4.5M to give AI agents their own phone numbers",
+      "metrics": [
+        "$4.5 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-e1f6745c5c62c898"
+      ],
+      "entityNames": [
+        "AgentPhone"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "publisher": "techcrunch.com"
+    },
+    {
+      "id": "EV-70e0e5cc6659f9cf",
+      "dataDate": "2026-12-10",
+      "date": "2026-12-09",
+      "updatedDate": "2026-12-09",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "completed",
+      "researchDeferral": "research_sources_insufficient",
+      "title": "Perimeter Compute 融资 4100 万美元，将闲置建筑电力转化为 AI 算力",
+      "originalTitle": "Perimeter Compute Raises $41M to Turn Stranded Building Power Into AI Compute",
+      "subject": "Perimeter Compute",
+      "action": "Raises",
+      "object": "$41M to Turn Stranded Building Power Into AI Compute",
+      "metrics": [
+        "$41 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-f5d95b4cc9b808a3"
+      ],
+      "entityNames": [
+        "Perimeter Compute"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.prnewswire.com/news-releases/perimeter-compute-raises-41m-to-turn-stranded-building-power-into-ai-compute-302962380.html",
+      "publisher": "www.prnewswire.com"
+    },
+    {
+      "id": "EV-f76b6b538d73590c",
+      "dataDate": "2026-12-10",
+      "date": "2026-12-09",
+      "updatedDate": "2026-12-09",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "World Mechanics 以 3000 万美元启动，深入探究驱动机器人的 AI",
+      "originalTitle": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "subject": "World Mechanics",
+      "action": "launches with $3",
+      "object": "0 million to peer inside the AI that powers robots",
+      "metrics": [
+        "$30 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-26cb2c8fc68d615a",
+        "EN-151e58a831306903"
+      ],
+      "entityNames": [
+        "World Mechanics",
+        "They"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "publisher": "techcrunch.com"
+    },
+    {
       "id": "EV-16c693fd8ab7a617",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -205,7 +562,7 @@
     },
     {
       "id": "EV-18d4155f504180ba",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -299,17 +656,15 @@
     },
     {
       "id": "EV-4bfd13f08a2dc975",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
       "eventTypeLabel": "融资",
       "eventGroup": "融资与并购",
-      "status": "pending_verification",
-      "statusLabel": "待核验",
-      "publicationStatus": "pending_verification",
-      "reportedStatus": "completed",
-      "researchDeferral": "research_sources_insufficient",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
       "title": "独家：前Meta工程师融资650万美元，助AI跟上工作变化",
       "originalTitle": "Exclusive: Ex-Meta Engineers Raise $6.5M To Help AI Keep Up with Changes At Work",
       "subject": "Exclusive: Ex-Meta Engineers",
@@ -351,7 +706,7 @@
     },
     {
       "id": "EV-5bcf7c63ec80737c",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -377,7 +732,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-8fe8b32d0ba6d14d"
+          "CL-8d90a5357c790b8d"
         ]
       },
       "missingFields": [],
@@ -408,7 +763,7 @@
     },
     {
       "id": "EV-a3c09cf53cad32da",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -539,7 +894,7 @@
     },
     {
       "id": "EV-aed0fab261e78e21",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -549,10 +904,10 @@
       "statusLabel": "已完成",
       "publicationStatus": "verified",
       "title": "Grubhub 联合创始人创办的 AI 原生食品订购初创公司 Bites 融资 600 万美元",
-      "originalTitle": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-      "subject": "Grubhub co-founder’s AI-native food ordering startup Bites",
+      "originalTitle": "Grubhub co-founder’s AI-native food-ordering startup Bites raises $6M",
+      "subject": "Grubhub co-founder’s AI-native food-ordering startup Bites",
       "action": "raises",
-      "object": "$6 million",
+      "object": "$6M",
       "metrics": [
         "$6 million"
       ],
@@ -587,7 +942,7 @@
     },
     {
       "id": "EV-bdc4b8d4b3cf2a9b",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -613,7 +968,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-6d8dd613c04dd0cb"
+          "CL-b74b71991329671f"
         ]
       },
       "missingFields": [],
@@ -644,7 +999,7 @@
     },
     {
       "id": "EV-f5c0a1346d9729ef",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -726,7 +1081,7 @@
     },
     {
       "id": "EV-19677779f27c13c3",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-07",
       "updatedDate": "2026-12-07",
       "eventType": "funding",
@@ -1078,7 +1433,7 @@
     },
     {
       "id": "EV-910159c43f49c814",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-05",
       "updatedDate": "2026-12-05",
       "eventType": "acquisition",
@@ -1126,7 +1481,7 @@
     },
     {
       "id": "EV-2362b10b8904f58e",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-04",
       "updatedDate": "2026-12-04",
       "eventType": "funding",
@@ -1153,7 +1508,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-b5597c9c7ff8e27e"
+          "CL-8d62f997c180bdb6"
         ]
       },
       "missingFields": [],
@@ -1312,7 +1667,7 @@
     },
     {
       "id": "EV-4ca91673cbed4db4",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-04",
       "updatedDate": "2026-12-04",
       "eventType": "funding",
@@ -1339,7 +1694,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-2094e3f7db0d30a4"
+          "CL-bd3e0072b63cc38d"
         ]
       },
       "missingFields": [],
@@ -1423,7 +1778,7 @@
     },
     {
       "id": "EV-60b3c1dfc82b4869",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-04",
       "updatedDate": "2026-12-04",
       "eventType": "funding",
@@ -1471,7 +1826,7 @@
     },
     {
       "id": "EV-63327311e5b168d9",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-04",
       "updatedDate": "2026-12-04",
       "eventType": "funding",
@@ -1761,7 +2116,7 @@
     },
     {
       "id": "EV-7d7a22a46e8945be",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-04",
       "updatedDate": "2026-12-04",
       "eventType": "funding",
@@ -1810,7 +2165,7 @@
     },
     {
       "id": "EV-85ed428e21d9d9ea",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-04",
       "updatedDate": "2026-12-04",
       "eventType": "funding",
@@ -1836,7 +2191,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-bcdcae18c6f32cff"
+          "CL-1f19f74c0c17a4ac"
         ]
       },
       "missingFields": [],
@@ -2143,6 +2498,57 @@
       "publisher": "techcrunch.com"
     },
     {
+      "id": "EV-2f1d0573941665ce",
+      "dataDate": "2026-12-10",
+      "date": "2026-12-03",
+      "updatedDate": "2026-12-03",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "completed",
+      "researchDeferral": "research_sources_insufficient",
+      "title": "AI4S站上风口 Discovery Loop种子轮即融资12亿美元",
+      "originalTitle": "",
+      "subject": "AI4S站上风口 Discovery Loop种子轮即",
+      "action": "融资",
+      "object": "12亿美元",
+      "metrics": [
+        "12亿",
+        "79.9亿"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-5ca505ff9cd315a1",
+        "EN-bbdefa2950f49882"
+      ],
+      "entityNames": [
+        "AI4S站上风口 Discovery Loop种子轮即",
+        "Google"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://news.qq.com/rain/a/20261203A0B2DN00",
+      "publisher": "news.qq.com"
+    },
+    {
       "id": "EV-3551fe143064d404",
       "dataDate": "2026-12-07",
       "date": "2026-12-03",
@@ -2409,7 +2815,7 @@
     },
     {
       "id": "EV-818b6768b97d114f",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-03",
       "updatedDate": "2026-12-03",
       "eventType": "funding",
@@ -2672,7 +3078,7 @@
     },
     {
       "id": "EV-af93d6771dbf473c",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-03",
       "updatedDate": "2026-12-03",
       "eventType": "funding",
@@ -325183,7 +325589,7 @@
     },
     {
       "id": "EV-77e060005938aaf5",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-06",
       "updatedDate": "2026-12-06",
       "eventType": "service_change",
@@ -325241,7 +325647,7 @@
     },
     {
       "id": "EV-9737ecd03fcffc17",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-05",
       "updatedDate": "2026-12-05",
       "eventType": "product_release",
@@ -325384,6 +325790,178 @@
       ],
       "sourceUrl": "https://wisevoter.com/world/2026/12/04/nothing-ear-note-ai-earbuds-record-calls",
       "publisher": "wisevoter.com"
+    },
+    {
+      "id": "EV-97dab93c3702ce42",
+      "dataDate": "2026-12-10",
+      "date": "2026-12-04",
+      "updatedDate": "2026-12-04",
+      "eventType": "product_release",
+      "eventTypeLabel": "产品发布",
+      "eventGroup": "模型、产品与服务",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "AI 3D，等一个Seedance时刻",
+      "originalTitle": "",
+      "subject": "AI",
+      "action": "product_release",
+      "object": "AI 3D，等一个Seedance时刻",
+      "metrics": [
+        "80亿"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "tool_use",
+          "name": "工具调用",
+          "entityIds": [
+            "EN-32e83e92d45d71f6"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "tool_use",
+          "name": "工具调用",
+          "entityIds": [
+            "EN-32e83e92d45d71f6"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "tool_use",
+          "name": "工具调用",
+          "entityIds": [
+            "EN-32e83e92d45d71f6"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-32e83e92d45d71f6",
+        "EN-9c8ae69b84f21a2e"
+      ],
+      "entityNames": [
+        "AI",
+        "Tencent"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://news.pedaily.cn/202612/572778.shtml",
+      "publisher": "news.pedaily.cn"
+    },
+    {
+      "id": "EV-d0ba59c15f68fd23",
+      "dataDate": "2026-12-10",
+      "date": "2026-12-04",
+      "updatedDate": "2026-12-04",
+      "eventType": "product_release",
+      "eventTypeLabel": "产品发布",
+      "eventGroup": "模型、产品与服务",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "AWS 更新面向 AI、资金与安全的合作伙伴工具",
+      "originalTitle": "AWS refreshes partner tools for AI, funding & security",
+      "subject": "AWS",
+      "action": "product_release",
+      "object": "Forward Deployed Engineering Competency",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-7d1507284a5757ca"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-7d1507284a5757ca"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-7d1507284a5757ca"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-7d1507284a5757ca",
+        "EN-1746a6442305c71f"
+      ],
+      "entityNames": [
+        "AWS",
+        "Forward Deployed Engineering Competency"
+      ],
+      "productName": "Forward Deployed Engineering Competency",
+      "products": [
+        {
+          "name": "Forward Deployed Engineering Competency",
+          "type": "产品/服务",
+          "ownerNames": []
+        }
+      ],
+      "sourceUrl": "https://itbrief.asia/story/aws-refreshes-partner-tools-for-ai-funding-security",
+      "publisher": "itbrief.asia"
     },
     {
       "id": "EV-c006d06db6838014",
@@ -471930,6 +472508,52 @@
       "publisher": "Simon Willison 博客"
     },
     {
+      "id": "EV-52c50ef8389115b6",
+      "dataDate": "2026-12-10",
+      "date": "2026-12-09",
+      "updatedDate": "2026-12-09",
+      "eventType": "ipo_listing",
+      "eventTypeLabel": "IPO 与上市",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "与前沿实验室一道，这些是2026年融资翻倍以上的其他领先初创领域",
+      "originalTitle": "Along With Frontier Labs, These Are The Other Leading Startup Sectors Where Funding More Than Doubled In 2026",
+      "subject": "Anthropic",
+      "action": "ipo_listing",
+      "object": "public listing raising more than $100 billion",
+      "metrics": [
+        "$100 billion"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-c70eca6b0f88f44d"
+      ],
+      "entityNames": [
+        "Anthropic"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/",
+      "publisher": "news.crunchbase.com"
+    },
+    {
       "id": "EV-48ecb6a0e108878c",
       "dataDate": "2026-12-08",
       "date": "2026-12-07",
@@ -472108,7 +472732,7 @@
     },
     {
       "id": "EV-efbedf44e254608c",
-      "dataDate": "2026-12-09",
+      "dataDate": "2026-12-10",
       "date": "2026-12-04",
       "updatedDate": "2026-12-04",
       "eventType": "financial_performance",

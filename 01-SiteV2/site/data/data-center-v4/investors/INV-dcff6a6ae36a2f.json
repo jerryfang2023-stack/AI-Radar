@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-09",
-    "currentDate": "2026-12-09",
-    "eventCount": 4714,
+    "latestDataDate": "2026-12-10",
+    "currentDate": "2026-12-10",
+    "eventCount": 4724,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,24 +61,31 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2025-07",
-    "latest_disclosed_at": "2026-10-09",
+    "latest_disclosed_at": "2026-12-08",
     "role_counts": {
       "historical_or_ambiguous": 1,
+      "lead": 1,
       "participant": 1
     },
     "round_codes": [
+      "first_external",
       "seed"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-6bce3b844c7e8c3b",
+        "canonical_entity_id": "",
+        "name": "ContextPath Ltd"
+      },
       {
         "entity_id": "EN-f6da9e44c982f0d4",
         "canonical_entity_id": "",
@@ -86,6 +93,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-dd3f566ae85607dd",
+        "funding_insight_id": "FI-9357d52776e38279",
+        "event_ids": [
+          "EV-4bfd13f08a2dc975"
+        ],
+        "company_entity_id": "EN-6bce3b844c7e8c3b",
+        "company_canonical_entity_id": "",
+        "company_name": "ContextPath Ltd",
+        "round": "首次外部融资",
+        "round_code": "first_external",
+        "round_original": "首轮外部融资",
+        "amount_original": "$6.5 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 6500000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "650 万美元"
+        },
+        "announced_at": "2026-12-08",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-e60e3ce02a542838",
+            "source_url": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/",
+            "source_title": "独家：前Meta工程师融资650万美元，助AI跟上工作变化",
+            "source_content_hash": "2c2da6d9be62a69e13278cf8167132156dd9aa50dfff04a4a6be9a9f62998ca5",
+            "quote": "DIG Ventures led the financing.",
+            "quote_hash": "62764baba202dd3d1f44ebd23a75fc5cd920430cf0d10c2c212bce620396c46a"
+          }
+        ]
+      },
       {
         "activity_id": "IA-5b58617f293e3523",
         "funding_insight_id": "FI-7719d36b334dba3f",
@@ -161,6 +208,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-e60e3ce02a542838",
+        "source_url": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/",
+        "source_title": "独家：前Meta工程师融资650万美元，助AI跟上工作变化",
+        "source_content_hash": "2c2da6d9be62a69e13278cf8167132156dd9aa50dfff04a4a6be9a9f62998ca5",
+        "quote": "DIG Ventures led the financing.",
+        "quote_hash": "62764baba202dd3d1f44ebd23a75fc5cd920430cf0d10c2c212bce620396c46a"
+      },
+      {
         "source_id": "FISRC-a624307985a32fe5",
         "source_url": "https://ollygarden.com/resources/press-releases/ollygarden-raises-4m-launches-minimum-viable-instrumentation",
         "source_title": "OllyGarden 获 400 万美元融资并推出“Minimum Viable Instrumentation”，加速解决不良遥测问题",
@@ -179,7 +234,7 @@
     ],
     "translations": {
       "zh-CN": {
-        "activities[1].role": {
+        "activities[2].role": {
           "text": "2025年7月 pre-seed 轮领投",
           "source_hash": "3054f1a4e6b6d85cc1401fab9355d66c225378b89842cb195b71fbff66884fc0",
           "provider": "deepseek",
@@ -194,10 +249,14 @@
       "identity_status": "verified",
       "coverage_status": "activity_only",
       "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
-      "summary": "DIG Ventures 当前按“投资组织”收录。最新融资披露记录日期为 2026-10-09；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+      "summary": "DIG Ventures 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-08；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
       "facts": [],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：ContextPath Ltd · 首次外部融资 · 2026-12-08 · 本轮领投 · $6.5 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-e60e3ce02a542838"
+        },
         {
           "description": "融资来源记录：OllyGarden · 种子轮 · 2026-10-09 · 本轮参投 · $4m。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-a624307985a32fe5"
@@ -209,6 +268,14 @@
       ],
       "contacts": [],
       "sources": [
+        {
+          "source_id": "FISRC-e60e3ce02a542838",
+          "source_url": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/",
+          "source_title": "独家：前Meta工程师融资650万美元，助AI跟上工作变化",
+          "source_content_hash": "2c2da6d9be62a69e13278cf8167132156dd9aa50dfff04a4a6be9a9f62998ca5",
+          "quote": "DIG Ventures led the financing.",
+          "quote_hash": "62764baba202dd3d1f44ebd23a75fc5cd920430cf0d10c2c212bce620396c46a"
+        },
         {
           "source_id": "FISRC-a624307985a32fe5",
           "source_url": "https://ollygarden.com/resources/press-releases/ollygarden-raises-4m-launches-minimum-viable-instrumentation",

@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-09",
-    "currentDate": "2026-12-09",
-    "eventCount": 4714,
+    "latestDataDate": "2026-12-10",
+    "currentDate": "2026-12-10",
+    "eventCount": 4724,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -56,18 +56,18 @@
     "id": "INV-b8a0e793124952",
     "name": "Andreessen Horowitz",
     "aliases": [
+      "a16z",
       "Andreessen Horowitz (a16z)",
-      "Andreessen Horowitz (A16z)",
-      "a16z"
+      "Andreessen Horowitz (A16z)"
     ],
     "canonical_entity_id": null,
     "investor_kind": "investment_institution",
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 52,
+    "current_round_count": 55,
     "historical_or_ambiguous_count": 11,
-    "portfolio_company_count": 46,
+    "portfolio_company_count": 48,
     "market_regions": [
       "CN",
       "GLOBAL"
@@ -75,16 +75,17 @@
     "china_market_activity_count": 1,
     "china_market_company_count": 1,
     "first_disclosed_at": "2023-04-27",
-    "latest_disclosed_at": "2026-12-08",
+    "latest_disclosed_at": "2026-12-09",
     "role_counts": {
       "co_lead": 6,
       "historical_or_ambiguous": 11,
-      "lead": 24,
-      "participant": 22
+      "lead": 26,
+      "participant": 23
     },
     "round_codes": [
       "multi_round",
       "other",
+      "pre_seed",
       "seed",
       "series_a",
       "series_b",
@@ -302,6 +303,11 @@
         "name": "TypeSafe AI"
       },
       {
+        "entity_id": "EN-9aeb25a89a36eeeb",
+        "canonical_entity_id": "",
+        "name": "Valkai"
+      },
+      {
         "entity_id": "EN-aab373badaa83178",
         "canonical_entity_id": "",
         "name": "Valon Technologies"
@@ -325,9 +331,94 @@
         "entity_id": "EN-27392c283df47b1a",
         "canonical_entity_id": "",
         "name": "Wabi"
+      },
+      {
+        "entity_id": "EN-151e58a831306903",
+        "canonical_entity_id": "",
+        "name": "World Mechanics"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-8aedcb2d6d183d72",
+        "funding_insight_id": "FI-13b7b6ca2990c87c",
+        "event_ids": [
+          "EV-4f3bd24e98da5af9"
+        ],
+        "company_entity_id": "EN-9aeb25a89a36eeeb",
+        "company_canonical_entity_id": "",
+        "company_name": "Valkai",
+        "round": "B轮",
+        "round_code": "series_b",
+        "round_original": "B轮",
+        "amount_original": "more than $250 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 250000000,
+          "min_value": 250000000,
+          "max_value": null,
+          "unit": "base",
+          "status": "lower_bound",
+          "display_zh": "超过 2.5 亿美元"
+        },
+        "announced_at": "2026-12-09",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-f2944333fc3d4fb9",
+            "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+            "source_title": "AI 药物发现初创公司 Valkai 在获得 Sequoia、Index、a16z 投资后估值达 $1.5B",
+            "source_content_hash": "62b165c81bb8cff4c195725b686ab0a38fc21e2ead9c2f5c763e02c58d5d74be",
+            "quote": "what makes Valkai notable is the big-name funds backing it: Sequoia Capital, Andreessen Horowitz and Index Ventures.",
+            "quote_hash": "53ed8bc9d3e81a39967703c62aff227ced5a0413b4194a494c9f7149435ec700"
+          }
+        ]
+      },
+      {
+        "activity_id": "IA-756387dc7bdb7f8f",
+        "funding_insight_id": "FI-0fd145dd5e1b9885",
+        "event_ids": [
+          "EV-f76b6b538d73590c"
+        ],
+        "company_entity_id": "EN-151e58a831306903",
+        "company_canonical_entity_id": "",
+        "company_name": "World Mechanics",
+        "round": "预种子轮",
+        "round_code": "pre_seed",
+        "round_original": "预种子轮",
+        "amount_original": "$30 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 30000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "3000 万美元"
+        },
+        "announced_at": "2026-12-09",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-943c5e21e1fbae6d",
+            "source_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+            "source_title": "World Mechanics 以 3000 万美元启动，深入探究驱动机器人的 AI",
+            "source_content_hash": "e30016b7b7f21b6bea248ba55ee5c63fe84885e5302a928827b980d78ae9a698",
+            "quote": "They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others.",
+            "quote_hash": "a2729754847a1c048b2e13e0da5e29c9908078cb4c30f898b9cdae01bee7fa24"
+          }
+        ]
+      },
       {
         "activity_id": "IA-87c6e3396b28f151",
         "funding_insight_id": "FI-76eef00c1401a52f",
@@ -369,9 +460,10 @@
         ]
       },
       {
-        "activity_id": "IA-898f343f368979ff",
+        "activity_id": "IA-f0222dab3dac9181",
         "funding_insight_id": "FI-1de8ea2824e5a96b",
         "event_ids": [
+          "EV-1195205dd1ae16ad",
           "EV-348c7f80ca41f62e"
         ],
         "company_entity_id": "EN-b92231fc15698337",
@@ -380,7 +472,48 @@
         "round": "A轮",
         "round_code": "series_a",
         "round_original": "A轮",
-        "amount_original": "$35 million",
+        "amount_original": "$35M",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 35000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "3500 万美元"
+        },
+        "announced_at": "2026-12-08",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-996b8597496bdd44",
+            "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+            "source_title": "Formal 完成由 a16z 领投的 3500 万美元 A 轮融资，以保障 AI 智能体对企业数据的访问安全",
+            "source_content_hash": "93cb1effcfd6538284a08e67eda0e31282ee148937466d58903d9239125d846d",
+            "quote": "Formal today announced a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital.",
+            "quote_hash": "809f84c96c1701402181f1f89330a64b2bc67077f40c1bb683f57208504d9941"
+          }
+        ]
+      },
+      {
+        "activity_id": "IA-898f343f368979ff",
+        "funding_insight_id": "FI-1de8ea2824e5a96b",
+        "event_ids": [
+          "EV-1195205dd1ae16ad",
+          "EV-348c7f80ca41f62e"
+        ],
+        "company_entity_id": "EN-b92231fc15698337",
+        "company_canonical_entity_id": "",
+        "company_name": "Formal",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount_original": "$35M",
         "amount_normalized": {
           "currency": "USD",
           "value": 35000000,
@@ -2844,12 +2977,36 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-f2944333fc3d4fb9",
+        "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+        "source_title": "AI 药物发现初创公司 Valkai 在获得 Sequoia、Index、a16z 投资后估值达 $1.5B",
+        "source_content_hash": "62b165c81bb8cff4c195725b686ab0a38fc21e2ead9c2f5c763e02c58d5d74be",
+        "quote": "what makes Valkai notable is the big-name funds backing it: Sequoia Capital, Andreessen Horowitz and Index Ventures.",
+        "quote_hash": "53ed8bc9d3e81a39967703c62aff227ced5a0413b4194a494c9f7149435ec700"
+      },
+      {
+        "source_id": "FISRC-943c5e21e1fbae6d",
+        "source_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+        "source_title": "World Mechanics 以 3000 万美元启动，深入探究驱动机器人的 AI",
+        "source_content_hash": "e30016b7b7f21b6bea248ba55ee5c63fe84885e5302a928827b980d78ae9a698",
+        "quote": "They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others.",
+        "quote_hash": "a2729754847a1c048b2e13e0da5e29c9908078cb4c30f898b9cdae01bee7fa24"
+      },
+      {
         "source_id": "FISRC-0f00f103776920d1",
         "source_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
         "source_title": "Concept 融资 1800 万美元，教 AI 智能体如何成为好同事",
         "source_content_hash": "79f252358d486594200076baf4b86cd4469d4aaf140243a8569d07801f17a4b5",
         "quote": "The round was led by Andreessen Horowitz, with support from Abstract, Definition, and Conviction, as well as angel funding from Ramp co-founders Eric Glyman and Karim Atiyeh.",
         "quote_hash": "89d69b572927d2bb70808686ce0f79cb8ed7288756cfec283fb9c70ff5477c47"
+      },
+      {
+        "source_id": "FISRC-996b8597496bdd44",
+        "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+        "source_title": "Formal 完成由 a16z 领投的 3500 万美元 A 轮融资，以保障 AI 智能体对企业数据的访问安全",
+        "source_content_hash": "93cb1effcfd6538284a08e67eda0e31282ee148937466d58903d9239125d846d",
+        "quote": "Formal today announced a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital.",
+        "quote_hash": "809f84c96c1701402181f1f89330a64b2bc67077f40c1bb683f57208504d9941"
       },
       {
         "source_id": "FISRC-996b8597496bdd44",
@@ -3469,16 +3626,16 @@
           "source_id": "a16z_about"
         },
         {
+          "description": "融资来源记录：Valkai · B轮 · 2026-12-09 · 本轮参投 · more than $250 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-f2944333fc3d4fb9"
+        },
+        {
+          "description": "融资来源记录：World Mechanics · 预种子轮 · 2026-12-09 · 本轮领投 · $30 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-943c5e21e1fbae6d"
+        },
+        {
           "description": "融资来源记录：Concept · 种子轮 · 2026-12-08 · 本轮领投 · $18 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-0f00f103776920d1"
-        },
-        {
-          "description": "融资来源记录：Formal · A轮 · 2026-12-08 · 本轮领投 · $35 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-996b8597496bdd44"
-        },
-        {
-          "description": "融资来源记录：Pangram Labs · A轮 · 2026-12-03 · 本轮领投 · $50m。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-e854caae188f4060"
         }
       ],
       "contacts": [
@@ -3586,28 +3743,28 @@
           "quote_hash": "e99e0a75d100056586e1a241fc521ff6d9da626d9a7fcf9ab6dd36440c63b9bb"
         },
         {
+          "source_id": "FISRC-f2944333fc3d4fb9",
+          "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+          "source_title": "AI 药物发现初创公司 Valkai 在获得 Sequoia、Index、a16z 投资后估值达 $1.5B",
+          "source_content_hash": "62b165c81bb8cff4c195725b686ab0a38fc21e2ead9c2f5c763e02c58d5d74be",
+          "quote": "what makes Valkai notable is the big-name funds backing it: Sequoia Capital, Andreessen Horowitz and Index Ventures.",
+          "quote_hash": "53ed8bc9d3e81a39967703c62aff227ced5a0413b4194a494c9f7149435ec700"
+        },
+        {
+          "source_id": "FISRC-943c5e21e1fbae6d",
+          "source_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+          "source_title": "World Mechanics 以 3000 万美元启动，深入探究驱动机器人的 AI",
+          "source_content_hash": "e30016b7b7f21b6bea248ba55ee5c63fe84885e5302a928827b980d78ae9a698",
+          "quote": "They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others.",
+          "quote_hash": "a2729754847a1c048b2e13e0da5e29c9908078cb4c30f898b9cdae01bee7fa24"
+        },
+        {
           "source_id": "FISRC-0f00f103776920d1",
           "source_url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
           "source_title": "Concept 融资 1800 万美元，教 AI 智能体如何成为好同事",
           "source_content_hash": "79f252358d486594200076baf4b86cd4469d4aaf140243a8569d07801f17a4b5",
           "quote": "The round was led by Andreessen Horowitz, with support from Abstract, Definition, and Conviction, as well as angel funding from Ramp co-founders Eric Glyman and Karim Atiyeh.",
           "quote_hash": "89d69b572927d2bb70808686ce0f79cb8ed7288756cfec283fb9c70ff5477c47"
-        },
-        {
-          "source_id": "FISRC-996b8597496bdd44",
-          "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
-          "source_title": "Formal 完成由 a16z 领投的 3500 万美元 A 轮融资，以保障 AI 智能体对企业数据的访问安全",
-          "source_content_hash": "93cb1effcfd6538284a08e67eda0e31282ee148937466d58903d9239125d846d",
-          "quote": "a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital",
-          "quote_hash": "280193a7900b645c7db364304bbf67c438009999c6a36e5016727b29d3fd729c"
-        },
-        {
-          "source_id": "FISRC-e854caae188f4060",
-          "source_url": "https://www.siliconrepublic.com/start-ups/ai-detection-start-up-pangram-raises-50m-in-round-led-by-a16z",
-          "source_title": "AI 检测初创公司 Pangram 在 A16z 领投的融资轮中筹集 5000 万美元",
-          "source_content_hash": "d7c187eb421310fbc13304ce634dae7b0c13211351030e8c9d1ec8588e6d6394",
-          "quote": "AI detection start-up Pangram Labs has raised $50m in a Series A round led by prominent tech VC firm Andreessen Horowitz (A16z).",
-          "quote_hash": "34f817bf82c57720e2869b308588af92dc88b74518bc0637e99018cef6942ea5"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -3618,7 +3775,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[52].role": {
+        "activities[55].role": {
           "text": "Seed / Series A 参投（2024年9月）",
           "source_hash": "c3411402f1e86d2923c68d0e84abce44f0b95f63b0018ba2043bab5a9d621936",
           "provider": "deepseek",
@@ -3626,7 +3783,7 @@
           "translated_at": "2026-10-06T00:56:36.371Z",
           "status": "translated"
         },
-        "activities[55].role": {
+        "activities[58].role": {
           "text": "Series D 参投",
           "source_hash": "b636fc29b68473bb47cbe6b906d501c0f7179b98e1550da39b2b1200a5ed7904",
           "provider": "deepseek",

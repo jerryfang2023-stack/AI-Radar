@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-09",
-    "currentDate": "2026-12-09",
-    "eventCount": 4714,
+    "latestDataDate": "2026-12-10",
+    "currentDate": "2026-12-10",
+    "eventCount": 4724,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -117,6 +117,7 @@
       "EV-be2f6bfcad93c42f",
       "EV-ceae771867a66bb5",
       "EV-c7b81290859057b0",
+      "EV-97dab93c3702ce42",
       "EV-f4da30e35343eda7",
       "EV-61efb6eb783a5d10",
       "EV-b8eb460540c33d68",
@@ -174,7 +175,7 @@
       "EN-30a63b26b06e096e"
     ],
     "firstSeen": "2026-01-26",
-    "lastSeen": "2026-12-02",
+    "lastSeen": "2026-12-10",
     "relationIds": [
       "REL2-40a53a0ef359ae41",
       "REL2-5f0d9f90c84e1075",
@@ -246,6 +247,7 @@
         "EV-c7b81290859057b0"
       ],
       "productsServices": [
+        "EV-97dab93c3702ce42",
         "EV-f4da30e35343eda7",
         "EV-61efb6eb783a5d10",
         "EV-b8eb460540c33d68",
@@ -289,6 +291,34 @@
       ]
     },
     "timeline": [
+      {
+        "id": "EV-97dab93c3702ce42",
+        "dataDate": "2026-12-10",
+        "date": "2026-12-04",
+        "eventType": "product_release",
+        "eventTypeLabel": "产品发布",
+        "eventGroup": "模型、产品与服务",
+        "status": "announced",
+        "statusLabel": "已公布",
+        "title": "AI 3D，等一个Seedance时刻",
+        "displayTags": [
+          {
+            "dimensionId": "technology",
+            "dimensionName": "技术",
+            "id": "tool_use",
+            "name": "工具调用",
+            "entityIds": [
+              "EN-32e83e92d45d71f6"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "entityIds": [
+          "EN-32e83e92d45d71f6",
+          "EN-9c8ae69b84f21a2e"
+        ]
+      },
       {
         "id": "EV-72b676aadec50714",
         "dataDate": "2026-12-02",
@@ -3494,8 +3524,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-technology-agentic_execution",
+        "TX-product_form-chip_accelerator",
         "TX-product_form-model",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
@@ -3534,7 +3564,7 @@
         "EN-e71558a14e7ed6ab"
       ],
       "firstSeen": "2026-01-28",
-      "lastSeen": "2026-12-09"
+      "lastSeen": "2026-12-10"
     },
     {
       "id": "EN-be1a3c9420d88ea5",
@@ -3689,6 +3719,7 @@
       "typeLabel": "技术",
       "valueId": "agentic_execution",
       "eventIds": [
+        "EV-1195205dd1ae16ad",
         "EV-f5c0a1346d9729ef",
         "EV-6d476564ac819066",
         "EV-7091b4e26b714bcd",
@@ -4017,6 +4048,7 @@
         "EV-8fcb52bb6ec980af",
         "EV-c0a65877001ed413",
         "EV-05a87b578967c83e",
+        "EV-d0ba59c15f68fd23",
         "EV-e120eaba7fc9e768",
         "EV-30f226e60b20de03",
         "EV-be28f5b571b80f7c",
@@ -4401,6 +4433,7 @@
         "EV-c17f5a364ed6a3ac"
       ],
       "entityIds": [
+        "EN-b92231fc15698337",
         "EN-5ab0e7c336683067",
         "EN-b6e1288527a6032c",
         "EN-8e77f6ecaeff678f",
@@ -4663,6 +4696,7 @@
         "EN-a08cc489f1c7c830",
         "EN-f4bec299df3f4f27",
         "EN-19e41212c0556603",
+        "EN-7d1507284a5757ca",
         "EN-71d5ac1c6c30f2b0",
         "EN-6f7ac1823da81d2e",
         "EN-5e668f42eb6cf15d",
@@ -4794,7 +4828,6 @@
         "EN-bc1fc5140040180e",
         "EN-f19600b9e18f7f27",
         "EN-27b78f50b2d3d969",
-        "EN-7d1507284a5757ca",
         "EN-8a96f1a807787797",
         "EN-3a13916345b60fad",
         "EN-28d79881d0386305",
@@ -5631,7 +5664,7 @@
         "HW-19692cd9428f2e0f"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-09"
+      "lastSeen": "2026-12-10"
     },
     {
       "id": "TX-use_case-content_creation",
