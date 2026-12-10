@@ -441,10 +441,57 @@
         }
       ],
       "completed_at": "2026-12-10T15:32:08.610Z"
+    },
+    {
+      "id": "release_gate",
+      "started_at": "2026-12-10T15:46:26.752Z",
+      "commands": [
+        {
+          "script": "agent-workflow/financing/read-model.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/assert-data-lake-v4.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/assert-funding-insights-v1.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/assert-investment-institutions-v1.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/assert-public-entity-profiles-v1.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/assert-public-evidence-boundary.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/assert-taxonomy-consistency-v4-1.mjs",
+          "exit": 0,
+          "error": null
+        },
+        {
+          "script": "agent-workflow/tools/frontstage-regression-gate.mjs",
+          "exit": 0,
+          "error": null
+        }
+      ],
+      "completed_at": "2026-12-10T15:47:46.531Z"
     }
   ],
   "source_base": "ad01facfc172a3f22294af07e95ea18d0e911893",
-  "code_merge": "a8cb47d0c342025f8b06604ddab89ab62e75fb84",
+  "code_merge": "332d535355c1682fdb4be323a5a686baa1dbf196",
   "original_candidates_preserved": 100,
   "total_candidates": 103,
   "no_recollection": true,
@@ -453,5 +500,15 @@
   "formal_financial_values_and_investor_roles_preserved": true,
   "formal_duplicate_investor_alias_deduplicated": true,
   "formal_unrelated_dictionary_evidence_excluded": true,
-  "canonical_entity_merge_approved": false
+  "canonical_entity_merge_approved": false,
+  "historical_evidence_refresh": "current_research_batch_only",
+  "review_original_readiness": {
+    "changed_subjects": 5,
+    "changed_events": 5,
+    "added_subjects": 4,
+    "added_events": 4,
+    "required_subjects": 9,
+    "missing": [],
+    "old_budget_and_hold_retained": true
+  }
 }
