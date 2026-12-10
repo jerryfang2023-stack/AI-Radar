@@ -252,8 +252,19 @@ function mergeFundingCardGroup(group, entityIndex, entityDecisions, companyIdent
   );
   const named = (items) => uniqueObjects(items, (item) => normalizedListKey(item?.name));
   base.company.founders = named(group.flatMap((card) => card.company?.founders || []));
-  base.financing.investors = named(group.flatMap((card) => card.financing?.investors || []));
-  base.financing.other_round_investors = named(
+  const namedInvestors = (items) => items.reduce((result, item) => {
+    const previous = result.find((entry) => (
+      normalizedListKey(entry.name) === normalizedListKey(item.name)
+    ));
+    if (!previous) result.push(structuredClone(item));
+    else previous.evidence_refs = uniqueObjects(
+      [...(previous.evidence_refs || []), ...(item.evidence_refs || [])],
+      (ref) => `${ref.source_id}|${ref.quote}`,
+    );
+    return result;
+  }, []);
+  base.financing.investors = namedInvestors(group.flatMap((card) => card.financing?.investors || []));
+  base.financing.other_round_investors = namedInvestors(
     group.flatMap((card) => card.financing?.other_round_investors || []),
   );
   base.financing.disclosures = uniqueObjects(group.map((card) => ({
