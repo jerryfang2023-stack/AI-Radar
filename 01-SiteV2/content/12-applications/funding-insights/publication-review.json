@@ -1,6 +1,6 @@
 {
   "version": "FINANCING-PUBLICATION-REVIEW-1",
-  "reviewed_at": "2026-12-07T02:47:04.757110+00:00",
+  "reviewed_at": "2026-12-11T16:50:27.372Z",
   "market_corrections": [
     {
       "event_id": "EV-65154e5eb49c218b",
@@ -1470,6 +1470,25 @@
       "reviewed_by": "Codex responsible original-source reviewer",
       "reviewed_at": "2026-12-10T16:10:30.459Z",
       "next_action": "no_recollection_for_publication; retain_unclosed_historical_disclosure; only_new_explicit_distinct_completed_round_evidence_can_change_admission",
+      "fact_approval": false
+    },
+    {
+      "event_id": "EV-f76b6b538d73590c",
+      "company_name": "World Mechanics legacy pronoun candidate",
+      "status": "pending",
+      "source_id": "FISRC-943c5e21e1fbae6d",
+      "source_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "source_content_hash": "7981f3e769201636bab94f4becd4124227686185c8346f69b89edf5fb6cef7e6",
+      "body_sha256": "7981f3e769201636bab94f4becd4124227686185c8346f69b89edf5fb6cef7e6",
+      "quote": "They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others.",
+      "quote_hash": "a2729754847a1c048b2e13e0da5e29c9908078cb4c30f898b9cdae01bee7fa24",
+      "reason": "Legacy candidate incorrectly binds the pronoun They to EN-151e58a831306903. This is the same Dec9 $30M pre-seed already admitted as EV-cf9db2fb3b102aad / FI-ed7479bf6142cb5f for verified World Mechanics EN-26cb2c8fc68d615a. Hold the erroneous candidate across later research snapshots; retain its originals, claims and research for provenance. Do not admit a second financing, replace the accepted card, or approve a canonical entity merge.",
+      "canonical_event_id": "EV-cf9db2fb3b102aad",
+      "canonical_funding_insight_id": "FI-ed7479bf6142cb5f",
+      "canonical_company_id": "EN-26cb2c8fc68d615a",
+      "reviewed_by": "Codex responsible original-source reviewer",
+      "reviewed_at": "2026-12-11T16:50:27.372Z",
+      "next_action": "retain_accepted_financing_and_original_audit; no_recollection; legacy_candidate_not_distinct_financing",
       "fact_approval": false
     }
   ],
