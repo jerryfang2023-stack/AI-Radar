@@ -5,7 +5,7 @@ const sha='a'.repeat(40),repository='owner/repo';
 const run={id:10,workflow_id:7,path:'.github/workflows/github-pages.yml',head_repository:{full_name:repository},head_branch:'main',event:'push',head_sha:sha,status:'completed',conclusion:'failure',run_attempt:1};
 const workflow=fs.readFileSync(new URL('../../../.github/workflows/github-pages.yml',import.meta.url),'utf8');
 const failure={workflow,jobs:[{conclusion:'failure',steps:[{name:'Build',conclusion:'success'},{name:'Deploy to GitHub Pages',conclusion:'failure'}]}],logs:'Current status: syncing_files\n##[error]Timeout reached, aborting!\n##[error]Timeout reached, aborting!'};
-function check({runs=[run],attempts={},result=failure,writeError=false,sourceEquivalent}={}){const receipts=[],writes=[];const output=recoverFailedPages({runs,attempts,sourceSha:sha,workflowId:7,repository,sourceEquivalent,readFailure:()=>result,record:r=>receipts.push(r),rerun:r=>{assert.equal(receipts.at(-1).status,'unknown');writes.push(r.id);if(writeError)throw Error('connection_lost');}});return {output,receipts,writes};}
+function check({runs=[run],attempts={},result=failure,writeError=false,sourceEquivalent,dispatch,sourceSha=sha}={}){const receipts=[],writes=[];const output=recoverFailedPages({runs,attempts,sourceSha,workflowId:7,repository,sourceEquivalent,dispatch:dispatch && (source=>{assert.equal(receipts.at(-1).status,'unknown');return dispatch(source);}),readFailure:()=>result,record:r=>receipts.push(r),rerun:r=>{assert.equal(receipts.at(-1).status,'unknown');writes.push(r.id);if(writeError)throw Error('connection_lost');}});return {output,receipts,writes};}
 test('observed Pages syncing timeout persists intent and reruns only the failed job',()=>{const r=check();assert.equal(r.output.status,'rerun_requested');assert.deepEqual(r.writes,[10]);assert.deepEqual(r.receipts.map(r=>r.status),['unknown','submitted']);});
 test('running and successful deployments never receive a retry',()=>{for(const patch of [{status:'in_progress',conclusion:null},{conclusion:'success'}])assert.equal(check({runs:[{...run,...patch}]}).writes.length,0);});
 test('workflow, repository, branch, event and exact source are bound before recovery',()=>{for(const patch of [{workflow_id:8},{path:'other.yml'},{head_repository:{full_name:'fork/repo'}},{head_branch:'other'},{event:'workflow_run'},{head_sha:'b'.repeat(40)}])assert.equal(check({runs:[{...run,...patch}]}).output.status,'not_needed');const dispatch={...run,event:'workflow_dispatch',head_sha:'b'.repeat(40),display_title:`Deploy Frontstage to GitHub Pages ${sha}`};assert.equal(check({runs:[dispatch]}).output.status,'rerun_requested');});
@@ -95,4 +95,51 @@ test('terminal color controls are data and cannot hide an additional failure',()
 test('OSC terminal metadata cannot conceal a raw GitHub error annotation',()=>{
  const logs=failure.logs+'\n\x1b]0;##[error]Forbidden\x07';
  assert.equal(check({result:{...failure,logs}}).output.status,'blocked');
+});
+
+
+const blankRun={...run,head_sha:oldSha,run_attempt:2};
+const blankName='github-pages-10-2';
+const blankFailure={
+ ...failure,
+ jobs:lookupFailure.jobs,
+ logs:'Artifact '+blankName+' has been successfully uploaded! Final size is 123 bytes. Artifact ID is 91\nCreated deployment for '+oldSha+', ID: '+oldSha+'\nCurrent status: \nCurrent status: \n##[error]Timeout reached, aborting!\n##[error]Timeout reached, aborting!',
+ artifacts:{artifacts:[{id:91,name:blankName,expired:false,size_in_bytes:123,workflow_run:{id:10,head_sha:oldSha}}]}
+};
+const syncAttempt={'10:1':{run_id:10,prior_attempt:1,source_sha:oldSha,status:'submitted',failure_kind:'syncing_files_timeout'}};
+test('a blank status after a known syncing timeout dispatches unchanged reviewed Pages inputs at a newer main source',()=>{
+ const dispatched=[];
+ const r=check({runs:[blankRun],attempts:syncAttempt,sourceEquivalent:samePages,result:blankFailure,dispatch:source=>dispatched.push(source)});
+ assert.equal(r.output.status,'rerun_requested');assert.deepEqual(r.writes,[]);assert.deepEqual(dispatched,[sha]);
+ assert.deepEqual(r.receipts.map(r=>r.status),['unknown','submitted']);
+ assert.equal(r.receipts[0].source_sha,oldSha);assert.equal(r.receipts[0].requested_source_sha,sha);
+ assert.equal(r.receipts[0].action,'workflow_dispatch');assert.equal(r.receipts[0].failure_kind,'empty_status_after_sync_timeout');
+});
+test('empty status alone cannot trigger a fresh deployment without prior fault, a new equivalent source or a bound artifact',()=>{
+ const valid=blankFailure.artifacts.artifacts[0];
+ for(const patch of [
+  {attempts:{}},{attempts:{'10:1':{...syncAttempt['10:1'],status:'unknown'}}},
+  {attempts:{'10:1':{...syncAttempt['10:1'],failure_kind:'other'}}},
+  {attempts:{'10:1':{...syncAttempt['10:1'],run_id:11}}},
+  {attempts:{'10:1':{...syncAttempt['10:1'],source_sha:sha}}},
+  {attempts:{'10:1':{...syncAttempt['10:1'],prior_attempt:0}}},
+  {sourceEquivalent:()=>false},{sourceSha:oldSha},
+  {result:{...blankFailure,artifacts:{artifacts:[]}}},
+  ...[{expired:true},{id:92},{workflow_run:null},{workflow_run:{id:10,head_sha:sha}}].map(a=>({result:{...blankFailure,artifacts:{artifacts:[{...valid,...a}]}}})),
+  {result:{...blankFailure,logs:blankFailure.logs+'\n##[error]Forbidden'}},
+  {result:{...blankFailure,logs:blankFailure.logs+'\nCurrent status: deployment_in_progress'}},
+  {result:{...blankFailure,logs:blankFailure.logs.replace('Created deployment for '+oldSha,'Created deployment for '+sha)}},
+  {result:{...blankFailure,jobs:failure.jobs}}
+ ]) {
+  let count=0;const r=check({runs:[blankRun],attempts:syncAttempt,sourceEquivalent:samePages,result:blankFailure,dispatch:()=>count++,...patch});
+  assert.equal(count,0);assert.equal(r.writes.length,0);
+ }
+});
+test('fresh equivalent dispatch shares retry limits and preserves intent on an unknown write response',()=>{
+ let calls=0;
+ const config={runs:[blankRun],attempts:syncAttempt,sourceEquivalent:samePages,result:blankFailure,dispatch:()=>{calls++;throw Error('connection_lost');}};
+ const r=check(config);assert.equal(calls,1);assert.equal(r.output.reason,'rerun_outcome_unconfirmed');assert.equal(r.receipts.at(-1).status,'unknown');
+ const attempts={...syncAttempt,'10:2':r.receipts.at(-1)};
+ assert.equal(check({...config,attempts}).output.reason,'rerun_outcome_unconfirmed');assert.equal(calls,1);
+ assert.equal(check({...config,runs:[{...blankRun,id:11}],attempts}).output.reason,'retry_limit');assert.equal(calls,1);
 });
