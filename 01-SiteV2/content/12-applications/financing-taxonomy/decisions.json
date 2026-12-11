@@ -43807,10 +43807,11 @@
       ],
       "evidence_indices": [
         0,
-        2
+        2,
+        3
       ],
-      "rationale": "World Mechanics 提供白盒工具帮助合作方调试、解释与验证模型内部行为，属模型评测与治理。",
-      "input_hash": "8680a215110669ac35531158bca41a460c327e126f660954aa8c2259fb3a9ff0",
+      "rationale": "World Mechanics 提供白盒模型调试、解释与验证工具，服务设计伙伴的模型评测治理，属开发与数据平台。",
+      "input_hash": "e21eb3370e94c6550160ba5922808e681dab830df5bee2ad1094d2f5e867bccd",
       "evidence_refs": [
         {
           "source_id": "FISRC-943c5e21e1fbae6d",
@@ -43819,11 +43820,15 @@
         {
           "source_id": "FISRC-943c5e21e1fbae6d",
           "quote": "World Mechanics is collaborating with companies in fields including security, healthcare and aerospace to develop “white-box tooling with our design partners to debug their models, better interpret their models, and overall verify their models based off internals, as well, to make sure that they’re behaving appropriately,”"
+        },
+        {
+          "source_id": "FISRC-943c5e21e1fbae6d",
+          "quote": "World Mechanics wants to apply it to AI that controls robots and other machines—that is, plumbing the structure of a physical AI model’s neural network to try and understand exactly what it is thinking."
         }
       ],
       "provider": "deepseek",
       "model": "deepseek-flash",
-      "generated_at": "2026-12-10T00:48:47.261Z"
+      "generated_at": "2026-12-10T17:23:06.764Z"
     },
     "EV-4f3bd24e98da5af9": {
       "id": "EV-4f3bd24e98da5af9",
@@ -43894,7 +43899,52 @@
       "provider": "deepseek",
       "model": "deepseek-flash",
       "generated_at": "2026-12-10T15:13:30.751Z"
+    },
+    "EV-2c494f7ee127e0ec": {
+      "id": "EV-2c494f7ee127e0ec",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "enterprise",
+      "subsector_id": "operations",
+      "product_form_id": "enterprise-software",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "rationale": "Conduct 面向企业 IT 团队，用 AI 理解并更新 SAP、Oracle 等企业系统与业务流程，属企业业务流程智能体。",
+      "input_hash": "1f8097702b0f66fe37d2dff1b6610190881044c61ba457ec9a7af8b5ad71fd85",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-af138dc567380055",
+          "quote": "Conduct, a startup founded by three former Palantir executives to help large enterprises use AI to understand and update their software, has raised $100 million in a new funding round led by Iconiq."
+        },
+        {
+          "source_id": "FISRC-468caad06e593278",
+          "quote": "Conduct enables IT teams to understand, implement, and evolve enterprise systems at high velocity."
+        },
+        {
+          "source_id": "FISRC-af138dc567380055",
+          "quote": "Conduct connects to a company’s existing software systems, such as SAP, Oracle, and Salesforce, and uses AI to analyze their code, configurations, and documentation to understand how the business operates."
+        },
+        {
+          "source_id": "FISRC-468caad06e593278",
+          "quote": "Conduct maps every business process from source truth, across custom code, objects, and configurations"
+        },
+        {
+          "source_id": "FISRC-468caad06e593278",
+          "quote": "Ensemble brings a step change in how enterprise IT delivers software, orchestrating the entire life cycle of a business requirement so your team can approve and ship a complete change."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-10T17:23:06.764Z"
     }
   },
-  "generated_at": "2026-12-10T15:13:30.752Z"
+  "generated_at": "2026-12-10T17:23:06.764Z"
 }

@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-10",
-    "currentDate": "2026-12-10",
-    "eventCount": 4724,
+    "latestDataDate": "2026-12-11",
+    "currentDate": "2026-12-11",
+    "eventCount": 4730,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,21 +61,21 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 17,
-    "historical_or_ambiguous_count": 3,
-    "portfolio_company_count": 15,
+    "current_round_count": 18,
+    "historical_or_ambiguous_count": 4,
+    "portfolio_company_count": 16,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2019-03",
-    "latest_disclosed_at": "2026-12-09",
+    "latest_disclosed_at": "2026-12-10",
     "role_counts": {
       "co_lead": 4,
-      "historical_or_ambiguous": 3,
+      "historical_or_ambiguous": 4,
       "lead": 5,
-      "participant": 8
+      "participant": 9
     },
     "round_codes": [
       "seed",
@@ -86,6 +86,11 @@
       "undisclosed"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-85ca6d6d291c070d",
+        "canonical_entity_id": "",
+        "name": "Conduct"
+      },
       {
         "entity_id": "EN-0caee180da9d0f3f",
         "canonical_entity_id": "",
@@ -163,6 +168,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-f0358e3d2aa0b069",
+        "funding_insight_id": "FI-7ea67dd25a55697b",
+        "event_ids": [
+          "EV-2c494f7ee127e0ec"
+        ],
+        "company_entity_id": "EN-85ca6d6d291c070d",
+        "company_canonical_entity_id": "",
+        "company_name": "Conduct",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "$100 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 100000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1 亿美元"
+        },
+        "announced_at": "2026-12-10",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-af138dc567380055",
+            "source_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+            "source_title": "Palantir 校友押注 AI 编程工具遗漏之处，估值达 13.5 亿美元",
+            "source_content_hash": "c25c191253daa96ee62259049aa428f894f96ac892f512f8d9061d1db043bd34",
+            "quote": "The round, which also saw participation from existing investors Index Ventures and Creandum",
+            "quote_hash": "194b9626e5aa96b895da41af3a62b4ce440f6f2022afc0ac5d159f498137a1e9"
+          }
+        ]
+      },
       {
         "activity_id": "IA-5932122cdfe94b91",
         "funding_insight_id": "FI-50fcb7c468d8b526",
@@ -880,6 +925,38 @@
         ]
       },
       {
+        "activity_id": "IA-4ab403ee8b45803c",
+        "funding_insight_id": "FI-7ea67dd25a55697b",
+        "event_ids": [
+          "EV-2c494f7ee127e0ec"
+        ],
+        "company_entity_id": "EN-85ca6d6d291c070d",
+        "company_canonical_entity_id": "",
+        "company_name": "Conduct",
+        "round": "历史轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "",
+        "amount_original": "",
+        "amount_normalized": null,
+        "announced_at": "",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "unknown",
+        "scope": "historical_or_ambiguous",
+        "role": "A轮联合领投",
+        "role_code": "historical_or_ambiguous",
+        "evidence": [
+          {
+            "source_id": "FISRC-af138dc567380055",
+            "source_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+            "source_title": "Palantir 校友押注 AI 编程工具遗漏之处，估值达 13.5 亿美元",
+            "source_content_hash": "c25c191253daa96ee62259049aa428f894f96ac892f512f8d9061d1db043bd34",
+            "quote": "comes less than six months after Conduct raised its $60 million Series A, co-led by Iconiq and Index Ventures",
+            "quote_hash": "e9df203c8d9662ff7afec5d7cfccf57821bfc8213e8f34460af1a6b4942aa57e"
+          }
+        ]
+      },
+      {
         "activity_id": "IA-377070b1425856c0",
         "funding_insight_id": "FI-4b143304af694a92",
         "event_ids": [
@@ -947,6 +1024,14 @@
       }
     ],
     "evidence": [
+      {
+        "source_id": "FISRC-af138dc567380055",
+        "source_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+        "source_title": "Palantir 校友押注 AI 编程工具遗漏之处，估值达 13.5 亿美元",
+        "source_content_hash": "c25c191253daa96ee62259049aa428f894f96ac892f512f8d9061d1db043bd34",
+        "quote": "The round, which also saw participation from existing investors Index Ventures and Creandum",
+        "quote_hash": "194b9626e5aa96b895da41af3a62b4ce440f6f2022afc0ac5d159f498137a1e9"
+      },
       {
         "source_id": "FISRC-f2944333fc3d4fb9",
         "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
@@ -1092,6 +1177,14 @@
         "quote_hash": "f4574c854afa550d6ec88c5347be0dedd2e744a96bc7c917a40751a2ab3208e4"
       },
       {
+        "source_id": "FISRC-af138dc567380055",
+        "source_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+        "source_title": "Palantir 校友押注 AI 编程工具遗漏之处，估值达 13.5 亿美元",
+        "source_content_hash": "c25c191253daa96ee62259049aa428f894f96ac892f512f8d9061d1db043bd34",
+        "quote": "comes less than six months after Conduct raised its $60 million Series A, co-led by Iconiq and Index Ventures",
+        "quote_hash": "e9df203c8d9662ff7afec5d7cfccf57821bfc8213e8f34460af1a6b4942aa57e"
+      },
+      {
         "source_id": "FISRC-6ffdf43efe75ccde",
         "source_url": "https://multiples.vc/private-comps/instinct",
         "source_title": "Instinct Valuation, Funding & Investors | Multiples",
@@ -1158,16 +1251,16 @@
           "source_id": "index_companies"
         },
         {
+          "description": "融资来源记录：Conduct · 轮次未披露 · 2026-12-10 · 本轮参投 · $100 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-af138dc567380055"
+        },
+        {
           "description": "融资来源记录：Valkai · B轮 · 2026-12-09 · 本轮领投 · 未披露。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-f2944333fc3d4fb9"
         },
         {
           "description": "融资来源记录：Flapping Airplanes · A轮 · 2026-10-21 · 本轮联合领投 · $1B。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-d40817bd8696706a"
-        },
-        {
-          "description": "融资来源记录：Opply · 轮次未披露 · 2026-10-21 · 本轮参投 · $7.5 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-2ca21eb263dc4078"
         }
       ],
       "contacts": [
@@ -1240,6 +1333,14 @@
           "quote_hash": "bc6cf3a73c5e4cb585af2fb2c8eff4b8e5d50acc30b9b2ab934de8377b9689cc"
         },
         {
+          "source_id": "FISRC-af138dc567380055",
+          "source_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+          "source_title": "Palantir 校友押注 AI 编程工具遗漏之处，估值达 13.5 亿美元",
+          "source_content_hash": "c25c191253daa96ee62259049aa428f894f96ac892f512f8d9061d1db043bd34",
+          "quote": "The round, which also saw participation from existing investors Index Ventures and Creandum",
+          "quote_hash": "194b9626e5aa96b895da41af3a62b4ce440f6f2022afc0ac5d159f498137a1e9"
+        },
+        {
           "source_id": "FISRC-f2944333fc3d4fb9",
           "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
           "source_title": "AI 药物发现初创公司 Valkai 在获得 Sequoia、Index、a16z 投资后估值达 $1.5B",
@@ -1254,14 +1355,6 @@
           "source_content_hash": "52d288f9f7f1c202",
           "quote": "On Wednesday, the company announced it had raised a $1 billion Series A round, co-led by Index and Lux, reportedly at a $6 billion valuation.",
           "quote_hash": "e9f4ade78d2bd52deefe7d8f7f01f3a12d47dc5c972c061b1d98bb9866273d5b"
-        },
-        {
-          "source_id": "FISRC-2ca21eb263dc4078",
-          "source_url": "https://tech.eu/2026/10/21/opply-raises-75m-to-expand-its-agentic-ai-platform-for-cpg-brands/",
-          "source_title": "Opply 融资 750 万美元，以扩展面向 CPG 品牌的 AI 智能体平台",
-          "source_content_hash": "1042c65e64d982798af4c5a549d07a4fc11da7ed18278045a4a2eab91c3a67f9",
-          "quote": "has raised $7.5 million in a funding round led by Chalfen Ventures, with participation from Index Ventures, Anthemis, Entrepreneurs First, In This Together and Ventures Together",
-          "quote_hash": "c3a01fae6fa83d7f992e1ba0dd47f8dcf4b8b3a4fd8e36e46fb5117bf0363e06"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -1272,7 +1365,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[18].role": {
+        "activities[20].role": {
           "text": "Series B 联合领投",
           "source_hash": "df85403fc7ccc1dfc164ef363e563fceb9055deb495ed979d8fbb70df3719147",
           "provider": "deepseek",

@@ -1,0 +1,166 @@
+{
+  "event_id": "EV-fd6e881a79cc0a10",
+  "company_name": "Blue Origin",
+  "status": "blocked",
+  "problems": [
+    "research_sources_insufficient"
+  ],
+  "source_resolution": {
+    "event_title": "蓝色起源完成首轮外部融资，募资100亿美元，亚马逊等参与投资",
+    "event_source_refs": [
+      "SA-09ecdc8287b0f038"
+    ],
+    "event_claim_refs": [
+      "CL-5cf052dae6085183",
+      "CL-e82851dd660d5cf2"
+    ],
+    "event_entities": [
+      {
+        "entity_id": "EN-0af1be88c0ee2136",
+        "canonical_name": "Blue Origin"
+      },
+      {
+        "entity_id": "EN-cbc62794911ff31b",
+        "canonical_name": "Amazon"
+      },
+      {
+        "entity_id": "EN-8d4321d936320802",
+        "canonical_name": "NVIDIA"
+      },
+      {
+        "entity_id": "EN-7d3194f79e645c42",
+        "canonical_name": "OpenAI"
+      },
+      {
+        "entity_id": "EN-e78bdebae031095b",
+        "canonical_name": "SpaceX"
+      }
+    ],
+    "event_metrics": [
+      "$10 billion",
+      "$140 billion",
+      "$86 billion"
+    ],
+    "accepted_funding_claims": [
+      {
+        "claim_id": "CL-5cf052dae6085183",
+        "raw_id": "RAW-9291761604b91128",
+        "subject": "Blue Origin",
+        "object": "$10B in its first outside funding round, with Amazon among the investors",
+        "source_quote_length": 167
+      },
+      {
+        "claim_id": "CL-e82851dd660d5cf2",
+        "raw_id": "RAW-9291761604b91128",
+        "subject": "Blue Origin",
+        "object": "$10B in its first outside funding round, with Amazon among the investors",
+        "source_quote_length": 77
+      }
+    ],
+    "intake_documents": [],
+    "source_quote_count": 2,
+    "resolved_company": "Blue Origin"
+  },
+  "queries": [
+    "\"Blue Origin\" 2026 funding round investors",
+    "\"Blue Origin\" $10 billion funding announcement",
+    "\"Blue Origin\" official product customers",
+    "\"Blue Origin\" \"why we invested\"",
+    "\"Blue Origin\" 2026 raises led by",
+    "\"Blue Origin\" founders headquarters product"
+  ],
+  "attempts": [
+    {
+      "provider": "anysearch",
+      "query": "\"Blue Origin\" 2026 funding round investors",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Blue Origin\" 2026 funding round investors",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"Blue Origin\" 2026 funding round investors",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Blue Origin\" 2026 funding round investors",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Blue Origin\" $10 billion funding announcement",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Blue Origin\" $10 billion funding announcement",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Blue Origin\" official product customers",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Blue Origin\" official product customers",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Blue Origin\" \"why we invested\"",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Blue Origin\" \"why we invested\"",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Blue Origin\" 2026 raises led by",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Blue Origin\" 2026 raises led by",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Blue Origin\" founders headquarters product",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Blue Origin\" founders headquarters product",
+      "status": "completed",
+      "count": 8
+    }
+  ]
+}

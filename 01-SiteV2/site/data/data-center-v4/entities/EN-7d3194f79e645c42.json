@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-10",
-    "currentDate": "2026-12-10",
-    "eventCount": 4724,
+    "latestDataDate": "2026-12-11",
+    "currentDate": "2026-12-11",
+    "eventCount": 4730,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,6 +63,7 @@
       "canonical"
     ],
     "eventIds": [
+      "EV-fd6e881a79cc0a10",
       "EV-7091b4e26b714bcd",
       "EV-49e6e8d023de18cf",
       "EV-9b814b870a214d12",
@@ -510,6 +511,7 @@
       "EV-02b19ffbe883ee2e",
       "EV-cf496e0f8a56ca97",
       "EV-00834dd71037c7cc",
+      "EV-abe1afeae8357070",
       "EV-5085da61040c388b",
       "EV-57717e60d7a07800",
       "EV-215a5f752b8afea5",
@@ -718,7 +720,7 @@
       "EN-b9db1ff13ae8496e"
     ],
     "firstSeen": "2022-10-01",
-    "lastSeen": "2026-12-10",
+    "lastSeen": "2026-12-11",
     "relationIds": [
       "REL2-59587a82f0b820bc",
       "REL2-39c721b66f466667",
@@ -785,6 +787,7 @@
     ],
     "groupedEventIds": {
       "fundingAcquisition": [
+        "EV-fd6e881a79cc0a10",
         "EV-9b814b870a214d12",
         "EV-49e6e8d023de18cf",
         "EV-5085da61040c388b",
@@ -1299,6 +1302,7 @@
         "EV-be69ef6fcae83890"
       ],
       "organizationPeople": [
+        "EV-abe1afeae8357070",
         "EV-aed61f7e2ca28c38",
         "EV-054a8623f9abdbb7",
         "EV-bce258f8f915ff5f",
@@ -1385,8 +1389,27 @@
     },
     "timeline": [
       {
+        "id": "EV-fd6e881a79cc0a10",
+        "dataDate": "2026-12-11",
+        "date": "2026-12-07",
+        "eventType": "funding",
+        "eventTypeLabel": "融资",
+        "eventGroup": "融资与并购",
+        "status": "pending_verification",
+        "statusLabel": "待核验",
+        "title": "蓝色起源完成首轮外部融资，募资100亿美元，亚马逊等参与投资",
+        "displayTags": [],
+        "entityIds": [
+          "EN-0af1be88c0ee2136",
+          "EN-cbc62794911ff31b",
+          "EN-8d4321d936320802",
+          "EN-7d3194f79e645c42",
+          "EN-e78bdebae031095b"
+        ]
+      },
+      {
         "id": "EV-9737ecd03fcffc17",
-        "dataDate": "2026-12-10",
+        "dataDate": "2026-12-11",
         "date": "2026-12-05",
         "eventType": "product_release",
         "eventTypeLabel": "产品发布",
@@ -1408,6 +1431,22 @@
           }
         ],
         "entityIds": [
+          "EN-7d3194f79e645c42"
+        ]
+      },
+      {
+        "id": "EV-abe1afeae8357070",
+        "dataDate": "2026-12-11",
+        "date": "2026-12-10",
+        "eventType": "organization_people",
+        "eventTypeLabel": "组织与人员",
+        "eventGroup": "组织、政策与法律",
+        "status": "announced",
+        "statusLabel": "已公布",
+        "title": "Anthropic CEO 达里奥 · 阿莫代伊当选《时代》2026 年度人物",
+        "displayTags": [],
+        "entityIds": [
+          "EN-c70eca6b0f88f44d",
           "EN-7d3194f79e645c42"
         ]
       },
@@ -18214,7 +18253,7 @@
         "EN-45b5216872656eb3"
       ],
       "firstSeen": "2026-03-12",
-      "lastSeen": "2026-12-10"
+      "lastSeen": "2026-12-11"
     },
     {
       "id": "EN-968e2d5b08687bf4",
@@ -18437,6 +18476,7 @@
       ],
       "eventIds": [
         "EV-a3a24523e3cec646",
+        "EV-fd6e881a79cc0a10",
         "EV-f999053d4df423a6",
         "EV-e16ea24e86235bcb",
         "EV-0a0d2b11832f0be5",
@@ -18855,7 +18895,7 @@
         "EN-171fa23d27b5894b"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-09"
+      "lastSeen": "2026-12-11"
     },
     {
       "id": "EN-7839fb10a8f14c70",
@@ -19336,6 +19376,7 @@
         "EV-8115dd18f2812a29",
         "EV-cf496e0f8a56ca97",
         "EV-8cb5b0ed18c7cdd8",
+        "EV-abe1afeae8357070",
         "EV-52c50ef8389115b6",
         "EV-01f2b125844de734",
         "EV-7a1e31407a718ba8",
@@ -19563,7 +19604,7 @@
         "EN-da20c5952dba19d8"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-12-10"
+      "lastSeen": "2026-12-11"
     },
     {
       "id": "EN-52fc33ae4d101a5d",
@@ -22914,7 +22955,7 @@
       ],
       "hardwareIds": [],
       "firstSeen": "2026-01-29",
-      "lastSeen": "2026-12-10"
+      "lastSeen": "2026-12-11"
     },
     {
       "id": "TX-product_form-model",

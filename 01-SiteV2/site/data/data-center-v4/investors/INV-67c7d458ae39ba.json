@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-10",
-    "currentDate": "2026-12-10",
-    "eventCount": 4724,
+    "latestDataDate": "2026-12-11",
+    "currentDate": "2026-12-11",
+    "eventCount": 4730,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -54,29 +54,29 @@
   },
   "institution": {
     "id": "INV-67c7d458ae39ba",
-    "name": "ICONIQ",
+    "name": "Iconiq",
     "aliases": [
-      "Iconiq"
+      "ICONIQ"
     ],
     "canonical_entity_id": null,
     "investor_kind": "unverified_investor",
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 13,
-    "historical_or_ambiguous_count": 2,
-    "portfolio_company_count": 10,
+    "current_round_count": 14,
+    "historical_or_ambiguous_count": 3,
+    "portfolio_company_count": 11,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2025-09-02",
-    "latest_disclosed_at": "2026-12-01",
+    "latest_disclosed_at": "2026-12-10",
     "role_counts": {
       "co_lead": 3,
-      "historical_or_ambiguous": 2,
-      "lead": 3,
+      "historical_or_ambiguous": 3,
+      "lead": 4,
       "participant": 7
     },
     "round_codes": [
@@ -94,6 +94,11 @@
         "entity_id": "EN-c70eca6b0f88f44d",
         "canonical_entity_id": "EN-c70eca6b0f88f44d",
         "name": "Anthropic"
+      },
+      {
+        "entity_id": "EN-85ca6d6d291c070d",
+        "canonical_entity_id": "",
+        "name": "Conduct"
       },
       {
         "entity_id": "EN-e853b4e183ed0870",
@@ -142,6 +147,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-edd3693bce3ff4b4",
+        "funding_insight_id": "FI-7ea67dd25a55697b",
+        "event_ids": [
+          "EV-2c494f7ee127e0ec"
+        ],
+        "company_entity_id": "EN-85ca6d6d291c070d",
+        "company_canonical_entity_id": "",
+        "company_name": "Conduct",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "$100 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 100000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1 亿美元"
+        },
+        "announced_at": "2026-12-10",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-af138dc567380055",
+            "source_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+            "source_title": "Palantir 校友押注 AI 编程工具遗漏之处，估值达 13.5 亿美元",
+            "source_content_hash": "c25c191253daa96ee62259049aa428f894f96ac892f512f8d9061d1db043bd34",
+            "quote": "has raised $100 million in a new funding round led by Iconiq",
+            "quote_hash": "defe1b88ccd2872f11f47ace239be8e5c0b55a65b22b50f70abf2a26cfddefe4"
+          }
+        ]
+      },
       {
         "activity_id": "IA-d1f1f05b7308486a",
         "funding_insight_id": "FI-4c7df36f8d49f0b3",
@@ -672,6 +717,38 @@
         ]
       },
       {
+        "activity_id": "IA-9daee420bc0f9584",
+        "funding_insight_id": "FI-7ea67dd25a55697b",
+        "event_ids": [
+          "EV-2c494f7ee127e0ec"
+        ],
+        "company_entity_id": "EN-85ca6d6d291c070d",
+        "company_canonical_entity_id": "",
+        "company_name": "Conduct",
+        "round": "历史轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "",
+        "amount_original": "",
+        "amount_normalized": null,
+        "announced_at": "",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "unknown",
+        "scope": "historical_or_ambiguous",
+        "role": "A轮联合领投",
+        "role_code": "historical_or_ambiguous",
+        "evidence": [
+          {
+            "source_id": "FISRC-af138dc567380055",
+            "source_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+            "source_title": "Palantir 校友押注 AI 编程工具遗漏之处，估值达 13.5 亿美元",
+            "source_content_hash": "c25c191253daa96ee62259049aa428f894f96ac892f512f8d9061d1db043bd34",
+            "quote": "comes less than six months after Conduct raised its $60 million Series A, co-led by Iconiq and Index Ventures",
+            "quote_hash": "e9df203c8d9662ff7afec5d7cfccf57821bfc8213e8f34460af1a6b4942aa57e"
+          }
+        ]
+      },
+      {
         "activity_id": "IA-97d8d0f28e21fc9b",
         "funding_insight_id": "FI-890ae16f28de5d25",
         "event_ids": [
@@ -737,6 +814,14 @@
       }
     ],
     "evidence": [
+      {
+        "source_id": "FISRC-af138dc567380055",
+        "source_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+        "source_title": "Palantir 校友押注 AI 编程工具遗漏之处，估值达 13.5 亿美元",
+        "source_content_hash": "c25c191253daa96ee62259049aa428f894f96ac892f512f8d9061d1db043bd34",
+        "quote": "has raised $100 million in a new funding round led by Iconiq",
+        "quote_hash": "defe1b88ccd2872f11f47ace239be8e5c0b55a65b22b50f70abf2a26cfddefe4"
+      },
       {
         "source_id": "FISRC-50596abe2bb7c8f1",
         "source_url": "https://www.prnewswire.com/news-releases/petual-raises-25m-series-a-led-by-iconiq-to-scale-automated-control-testing-for-internal-audit-302953591.html",
@@ -850,6 +935,14 @@
         "quote_hash": "dce639bc69cadea033e718af0a0afa1978ea9dbfacc2ce9e42b084fc7970c741"
       },
       {
+        "source_id": "FISRC-af138dc567380055",
+        "source_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+        "source_title": "Palantir 校友押注 AI 编程工具遗漏之处，估值达 13.5 亿美元",
+        "source_content_hash": "c25c191253daa96ee62259049aa428f894f96ac892f512f8d9061d1db043bd34",
+        "quote": "comes less than six months after Conduct raised its $60 million Series A, co-led by Iconiq and Index Ventures",
+        "quote_hash": "e9df203c8d9662ff7afec5d7cfccf57821bfc8213e8f34460af1a6b4942aa57e"
+      },
+      {
         "source_id": "FISRC-439c5c28066fa1c0",
         "source_url": "https://bydrug.pharmcube.com/news/detail/cb482eeed6e1b8e0348aa51009df0536",
         "source_title": "估值120亿美元！AI医疗公司完成2.5亿美元D轮融资 - ByDrug",
@@ -889,16 +982,16 @@
       "milestones": [],
       "track_record": [
         {
+          "description": "融资来源记录：Conduct · 轮次未披露 · 2026-12-10 · 本轮领投 · $100 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-af138dc567380055"
+        },
+        {
           "description": "融资来源记录：Petual · A轮 · 2026-12-01 · 本轮领投 · $25M。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-50596abe2bb7c8f1"
         },
         {
           "description": "融资来源记录：Nevis · B轮 · 2026-10-26 · 本轮参投 · €62 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-4ef85aec7ebdf94c"
-        },
-        {
-          "description": "融资来源记录：Legora · E轮 · 2026-10-21 · 本轮参投 · €489 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-c4c53e6f607010be"
         }
       ],
       "contacts": [
@@ -950,6 +1043,14 @@
           "quote_hash": "a40d2805746de3f25346e3dc8f0f99673e8c9b4115105340dc59b962f384217a"
         },
         {
+          "source_id": "FISRC-af138dc567380055",
+          "source_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+          "source_title": "Palantir 校友押注 AI 编程工具遗漏之处，估值达 13.5 亿美元",
+          "source_content_hash": "c25c191253daa96ee62259049aa428f894f96ac892f512f8d9061d1db043bd34",
+          "quote": "has raised $100 million in a new funding round led by Iconiq",
+          "quote_hash": "defe1b88ccd2872f11f47ace239be8e5c0b55a65b22b50f70abf2a26cfddefe4"
+        },
+        {
           "source_id": "FISRC-50596abe2bb7c8f1",
           "source_url": "https://www.prnewswire.com/news-releases/petual-raises-25m-series-a-led-by-iconiq-to-scale-automated-control-testing-for-internal-audit-302953591.html",
           "source_title": "Petual 完成由 ICONIQ 领投的 2500 万美元 A 轮融资，以扩展内部审计的自动化控制测试",
@@ -964,14 +1065,6 @@
           "source_content_hash": "2bfdad1be207360ad77f17aad44ebb6ebf54c996f208ea0b73ca4b87c9f2450e",
           "quote": "All existing investors, including Sequoia Capital, ICONIQ and Ribbit Capital, have also expanded their commitments in this new round.",
           "quote_hash": "69066058e95a369b8b1102f82098f764661d79dce57bf6349644cdfcc9878f46"
-        },
-        {
-          "source_id": "FISRC-c4c53e6f607010be",
-          "source_url": "https://legora.com/blog/series-e",
-          "source_title": "Legora raises $550 million Series E at $8.8 billion valuation to accelerate growth",
-          "source_content_hash": "f3c7efce8da1beb6",
-          "quote": "Every major existing investor, including Accel, Benchmark, Bessemer Venture Partners, General Catalyst, ICONIQ, Insight Venture Partners, Menlo Ventures, Redpoint Ventures, Salesforce Ventures, and Sands Capital, is also participating",
-          "quote_hash": "2f6d772d35f2702816ad0190c53952960cc76aa1765f93cd55d48d250b6d8080"
         }
       ],
       "coverage_status": "researched",
@@ -982,7 +1075,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[13].role": {
+        "activities[15].role": {
           "text": "Series D 参投",
           "source_hash": "b636fc29b68473bb47cbe6b906d501c0f7179b98e1550da39b2b1200a5ed7904",
           "provider": "deepseek",

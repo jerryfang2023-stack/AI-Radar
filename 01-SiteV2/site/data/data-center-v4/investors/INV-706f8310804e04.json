@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-10",
-    "currentDate": "2026-12-10",
-    "eventCount": 4724,
+    "latestDataDate": "2026-12-11",
+    "currentDate": "2026-12-11",
+    "eventCount": 4730,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,20 +61,20 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 4,
+    "current_round_count": 5,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 4,
+    "portfolio_company_count": 5,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2025-08-27",
-    "latest_disclosed_at": "2026-10-30",
+    "latest_disclosed_at": "2026-12-10",
     "role_counts": {
       "historical_or_ambiguous": 1,
       "lead": 2,
-      "participant": 2
+      "participant": 3
     },
     "round_codes": [
       "seed",
@@ -87,6 +87,11 @@
         "entity_id": "EN-f525659807ca78e6",
         "canonical_entity_id": "",
         "name": "Ares Intelligence"
+      },
+      {
+        "entity_id": "EN-85ca6d6d291c070d",
+        "canonical_entity_id": "",
+        "name": "Conduct"
       },
       {
         "entity_id": "EN-098a40b4499d7512",
@@ -105,6 +110,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-5cca82a0416ec71d",
+        "funding_insight_id": "FI-7ea67dd25a55697b",
+        "event_ids": [
+          "EV-2c494f7ee127e0ec"
+        ],
+        "company_entity_id": "EN-85ca6d6d291c070d",
+        "company_canonical_entity_id": "",
+        "company_name": "Conduct",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "$100 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 100000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1 亿美元"
+        },
+        "announced_at": "2026-12-10",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-af138dc567380055",
+            "source_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+            "source_title": "Palantir 校友押注 AI 编程工具遗漏之处，估值达 13.5 亿美元",
+            "source_content_hash": "c25c191253daa96ee62259049aa428f894f96ac892f512f8d9061d1db043bd34",
+            "quote": "The round, which also saw participation from existing investors Index Ventures and Creandum",
+            "quote_hash": "194b9626e5aa96b895da41af3a62b4ce440f6f2022afc0ac5d159f498137a1e9"
+          }
+        ]
+      },
       {
         "activity_id": "IA-0068a3cce3459b1c",
         "funding_insight_id": "FI-b56cf4252d156821",
@@ -316,6 +361,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-af138dc567380055",
+        "source_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+        "source_title": "Palantir 校友押注 AI 编程工具遗漏之处，估值达 13.5 亿美元",
+        "source_content_hash": "c25c191253daa96ee62259049aa428f894f96ac892f512f8d9061d1db043bd34",
+        "quote": "The round, which also saw participation from existing investors Index Ventures and Creandum",
+        "quote_hash": "194b9626e5aa96b895da41af3a62b4ce440f6f2022afc0ac5d159f498137a1e9"
+      },
+      {
         "source_id": "FISRC-136361268f61dfb3",
         "source_url": "https://www.eu-startups.com/2026/10/exclusive-londons-ares-intelligence-raises-e2-6-million-to-turn-employee-insights-into-ai-adoption-plans/",
         "source_title": "独家：伦敦Ares Intelligence融资290万欧元，将员工洞察转化为AI采用计划",
@@ -393,12 +446,12 @@
           "source_id": "PROFILE-A2-INV-706f8310804e04-2"
         },
         {
-          "description": "融资来源记录：Ares Intelligence · 轮次未披露 · 2026-10-30 · 本轮领投 · €2.9 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-136361268f61dfb3"
+          "description": "融资来源记录：Conduct · 轮次未披露 · 2026-12-10 · 本轮参投 · $100 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-af138dc567380055"
         },
         {
-          "description": "融资来源记录：Scarlet · B轮 · 2026-10-12 · 本轮参投 · $50 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-c2bc2be66fddfb8a"
+          "description": "融资来源记录：Ares Intelligence · 轮次未披露 · 2026-10-30 · 本轮领投 · €2.9 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-136361268f61dfb3"
         }
       ],
       "contacts": [],
@@ -420,6 +473,14 @@
           "quote_hash": "62e8c8f48af8972468084ab6413d9434e1546ab6ac570e51dfa2ee1779e5ac29"
         },
         {
+          "source_id": "FISRC-af138dc567380055",
+          "source_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+          "source_title": "Palantir 校友押注 AI 编程工具遗漏之处，估值达 13.5 亿美元",
+          "source_content_hash": "c25c191253daa96ee62259049aa428f894f96ac892f512f8d9061d1db043bd34",
+          "quote": "The round, which also saw participation from existing investors Index Ventures and Creandum",
+          "quote_hash": "194b9626e5aa96b895da41af3a62b4ce440f6f2022afc0ac5d159f498137a1e9"
+        },
+        {
           "source_id": "FISRC-136361268f61dfb3",
           "source_url": "https://www.eu-startups.com/2026/10/exclusive-londons-ares-intelligence-raises-e2-6-million-to-turn-employee-insights-into-ai-adoption-plans/",
           "source_title": "独家：伦敦Ares Intelligence融资290万欧元，将员工洞察转化为AI采用计划",
@@ -434,14 +495,6 @@
           "source_content_hash": "995b8daf18bbed0c",
           "quote": "Creandum and Lakestar led the round, with participation from angels connected to Google DeepMind.",
           "quote_hash": "6937f85ea2d8edbc5e5069b7968aaf967015c27db0471ef9a32f8303c16abdaf"
-        },
-        {
-          "source_id": "FISRC-c2bc2be66fddfb8a",
-          "source_url": "https://tech.eu/2026/10/12/scarlet-raises-50m-series-b-to-accelerate-ai-medical-device-certification/",
-          "source_title": "Scarlet 获 5000 万美元 B 轮融资，加速 AI 医疗器械认证",
-          "source_content_hash": "1a39706f1ea77931ddd5a6cad068b17677ae91b8d962963c1089e89bc30f943e",
-          "quote": "existing investors Atomico, Creandum, Kindred Capital, and Entrepreneurs First",
-          "quote_hash": "bffa9902152b3f60a0be14f69d34bb42c32a24166946e206eb46489415c01cf5"
         }
       ],
       "last_verified_at": "2026-10-04",

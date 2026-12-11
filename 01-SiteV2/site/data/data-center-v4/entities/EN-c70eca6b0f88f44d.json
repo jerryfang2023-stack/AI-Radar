@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-10",
-    "currentDate": "2026-12-10",
-    "eventCount": 4724,
+    "latestDataDate": "2026-12-11",
+    "currentDate": "2026-12-11",
+    "eventCount": 4730,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -431,6 +431,7 @@
       "EV-8115dd18f2812a29",
       "EV-cf496e0f8a56ca97",
       "EV-8cb5b0ed18c7cdd8",
+      "EV-abe1afeae8357070",
       "EV-52c50ef8389115b6",
       "EV-01f2b125844de734",
       "EV-7a1e31407a718ba8",
@@ -658,7 +659,7 @@
       "EN-da20c5952dba19d8"
     ],
     "firstSeen": "2025-09-04",
-    "lastSeen": "2026-12-10",
+    "lastSeen": "2026-12-11",
     "relationIds": [
       "REL2-6460871b6d621283",
       "REL2-02bdd133e9353ff7",
@@ -719,9 +720,9 @@
     ],
     "groupedEventIds": {
       "fundingAcquisition": [
-        "EV-cf9db2fb3b102aad",
         "EV-60b3c1dfc82b4869",
         "EV-52c50ef8389115b6",
+        "EV-cf9db2fb3b102aad",
         "EV-9f277593f8bbe7a0",
         "EV-d00516d3545d11de",
         "EV-97ede78f689bd26c",
@@ -1184,6 +1185,7 @@
         "EV-89bdda008227fb6b"
       ],
       "organizationPeople": [
+        "EV-abe1afeae8357070",
         "EV-0eea367f43810ec7",
         "EV-9ebb69d4965d1f23",
         "EV-054a8623f9abdbb7",
@@ -1260,6 +1262,53 @@
     },
     "timeline": [
       {
+        "id": "EV-60b3c1dfc82b4869",
+        "dataDate": "2026-12-11",
+        "date": "2026-12-04",
+        "eventType": "funding",
+        "eventTypeLabel": "融资",
+        "eventGroup": "融资与并购",
+        "status": "announced",
+        "statusLabel": "已公布",
+        "title": "深入解读 Ode 与 Anthropic 的 15 亿美元 AI 服务押注",
+        "displayTags": [],
+        "entityIds": [
+          "EN-87e5ad485acb89c1",
+          "EN-c70eca6b0f88f44d"
+        ]
+      },
+      {
+        "id": "EV-abe1afeae8357070",
+        "dataDate": "2026-12-11",
+        "date": "2026-12-10",
+        "eventType": "organization_people",
+        "eventTypeLabel": "组织与人员",
+        "eventGroup": "组织、政策与法律",
+        "status": "announced",
+        "statusLabel": "已公布",
+        "title": "Anthropic CEO 达里奥 · 阿莫代伊当选《时代》2026 年度人物",
+        "displayTags": [],
+        "entityIds": [
+          "EN-c70eca6b0f88f44d",
+          "EN-7d3194f79e645c42"
+        ]
+      },
+      {
+        "id": "EV-52c50ef8389115b6",
+        "dataDate": "2026-12-11",
+        "date": "2026-12-09",
+        "eventType": "ipo_listing",
+        "eventTypeLabel": "IPO 与上市",
+        "eventGroup": "融资与并购",
+        "status": "announced",
+        "statusLabel": "已公布",
+        "title": "与前沿实验室一道，这些是2026年融资翻倍以上的其他领先初创领域",
+        "displayTags": [],
+        "entityIds": [
+          "EN-c70eca6b0f88f44d"
+        ]
+      },
+      {
         "id": "EV-cf9db2fb3b102aad",
         "dataDate": "2026-12-10",
         "date": "2026-12-09",
@@ -1297,37 +1346,6 @@
           "EN-ed5eb9a37e2d8231",
           "EN-26cb2c8fc68d615a",
           "EN-ea3bd73e2b506e00",
-          "EN-c70eca6b0f88f44d"
-        ]
-      },
-      {
-        "id": "EV-60b3c1dfc82b4869",
-        "dataDate": "2026-12-10",
-        "date": "2026-12-04",
-        "eventType": "funding",
-        "eventTypeLabel": "融资",
-        "eventGroup": "融资与并购",
-        "status": "announced",
-        "statusLabel": "已公布",
-        "title": "深入解读 Ode 与 Anthropic 的 15 亿美元 AI 服务押注",
-        "displayTags": [],
-        "entityIds": [
-          "EN-87e5ad485acb89c1",
-          "EN-c70eca6b0f88f44d"
-        ]
-      },
-      {
-        "id": "EV-52c50ef8389115b6",
-        "dataDate": "2026-12-10",
-        "date": "2026-12-09",
-        "eventType": "ipo_listing",
-        "eventTypeLabel": "IPO 与上市",
-        "eventGroup": "融资与并购",
-        "status": "announced",
-        "statusLabel": "已公布",
-        "title": "与前沿实验室一道，这些是2026年融资翻倍以上的其他领先初创领域",
-        "displayTags": [],
-        "entityIds": [
           "EN-c70eca6b0f88f44d"
         ]
       },
@@ -15678,6 +15696,7 @@
       ],
       "eventIds": [
         "EV-a3a24523e3cec646",
+        "EV-fd6e881a79cc0a10",
         "EV-f999053d4df423a6",
         "EV-e16ea24e86235bcb",
         "EV-0a0d2b11832f0be5",
@@ -16096,7 +16115,7 @@
         "EN-171fa23d27b5894b"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-09"
+      "lastSeen": "2026-12-11"
     },
     {
       "id": "EN-7d3194f79e645c42",
@@ -16109,6 +16128,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-fd6e881a79cc0a10",
         "EV-7091b4e26b714bcd",
         "EV-49e6e8d023de18cf",
         "EV-9b814b870a214d12",
@@ -16556,6 +16576,7 @@
         "EV-02b19ffbe883ee2e",
         "EV-cf496e0f8a56ca97",
         "EV-00834dd71037c7cc",
+        "EV-abe1afeae8357070",
         "EV-5085da61040c388b",
         "EV-57717e60d7a07800",
         "EV-215a5f752b8afea5",
@@ -16764,7 +16785,7 @@
         "EN-b9db1ff13ae8496e"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-10"
+      "lastSeen": "2026-12-11"
     },
     {
       "id": "EN-729324072d368379",
@@ -19975,7 +19996,7 @@
       ],
       "hardwareIds": [],
       "firstSeen": "2026-01-29",
-      "lastSeen": "2026-12-10"
+      "lastSeen": "2026-12-11"
     },
     {
       "id": "TX-technology-embodied_ai",
