@@ -14,6 +14,7 @@ import {assertWorkspaceCapacity} from './storage-capacity.mjs';
 import {reconcileDispatchAttempts,dispatchRecoveryAllowed,completedReview,reviewRetryDue,nextReviewAttempt,distinctReviewCapacity} from './recovery-policy.mjs';
 import {failureRecovery,reviewFailure} from './failure-policy.mjs';
 import {recoverFailedPages} from './pages-recovery.mjs';
+import {pagesDeploymentInputs} from '../tools/lib/pages-deployment-inputs.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const repo = 'jerryfang2023-stack/AI-Radar';
@@ -209,9 +210,11 @@ async function cycle(args) {
       const pageRuns=ghJson(['api',`repos/${repo}/actions/workflows/${pagesWorkflow.id}/runs?branch=main&per_page=40`]).workflow_runs || [];
       const recovery=recoverFailedPages({runs:pageRuns,sourceSha:accepted,workflowId:pagesWorkflow.id,repository:repo,
         attempts:state.pages_recovery_attempts || {},
+        sourceEquivalent:(base,head)=>spawnSync('git',['merge-base','--is-ancestor',base,head],{cwd:root,windowsHide:true}).status===0
+          && spawnSync('git',['diff','--quiet',base,head,'--',...pagesDeploymentInputs],{cwd:root,windowsHide:true}).status===0,
         readFailure:run=>{
           const jobs=ghJson(['api',`repos/${repo}/actions/runs/${run.id}/jobs?filter=latest&per_page=100`]).jobs || [];
-          const logs=jobs.filter(job=>job.conclusion==='failure').map(job=>ghRead(['api',`repos/${repo}/actions/jobs/${job.id}/logs`])).join('\n');
+          const logs=jobs.filter(job=>job.conclusion==='failure').map(job=>ghRead(['api',`repos/${repo}/actions/jobs/${job.id}/logs`,'--allow-escape-sequences'])).join('\n');
           const artifacts=logs.includes('No artifacts named ')
             ? ghJson(['api',`repos/${repo}/actions/runs/${run.id}/artifacts?per_page=100`]) : null;
           write(path.join(directory,`pages-failure-${run.id}-${run.run_attempt}.json`),{source_sha:accepted,run_id:run.id,run_attempt:run.run_attempt,jobs,artifacts});

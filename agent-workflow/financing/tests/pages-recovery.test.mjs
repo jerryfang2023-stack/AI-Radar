@@ -5,7 +5,7 @@ const sha='a'.repeat(40),repository='owner/repo';
 const run={id:10,workflow_id:7,path:'.github/workflows/github-pages.yml',head_repository:{full_name:repository},head_branch:'main',event:'push',head_sha:sha,status:'completed',conclusion:'failure',run_attempt:1};
 const workflow=fs.readFileSync(new URL('../../../.github/workflows/github-pages.yml',import.meta.url),'utf8');
 const failure={workflow,jobs:[{conclusion:'failure',steps:[{name:'Build',conclusion:'success'},{name:'Deploy to GitHub Pages',conclusion:'failure'}]}],logs:'Current status: syncing_files\n##[error]Timeout reached, aborting!\n##[error]Timeout reached, aborting!'};
-function check({runs=[run],attempts={},result=failure,writeError=false}={}){const receipts=[],writes=[];const output=recoverFailedPages({runs,attempts,sourceSha:sha,workflowId:7,repository,readFailure:()=>result,record:r=>receipts.push(r),rerun:r=>{assert.equal(receipts.at(-1).status,'unknown');writes.push(r.id);if(writeError)throw Error('connection_lost');}});return {output,receipts,writes};}
+function check({runs=[run],attempts={},result=failure,writeError=false,sourceEquivalent}={}){const receipts=[],writes=[];const output=recoverFailedPages({runs,attempts,sourceSha:sha,workflowId:7,repository,sourceEquivalent,readFailure:()=>result,record:r=>receipts.push(r),rerun:r=>{assert.equal(receipts.at(-1).status,'unknown');writes.push(r.id);if(writeError)throw Error('connection_lost');}});return {output,receipts,writes};}
 test('observed Pages syncing timeout persists intent and reruns only the failed job',()=>{const r=check();assert.equal(r.output.status,'rerun_requested');assert.deepEqual(r.writes,[10]);assert.deepEqual(r.receipts.map(r=>r.status),['unknown','submitted']);});
 test('running and successful deployments never receive a retry',()=>{for(const patch of [{status:'in_progress',conclusion:null},{conclusion:'success'}])assert.equal(check({runs:[{...run,...patch}]}).writes.length,0);});
 test('workflow, repository, branch, event and exact source are bound before recovery',()=>{for(const patch of [{workflow_id:8},{path:'other.yml'},{head_repository:{full_name:'fork/repo'}},{head_branch:'other'},{event:'workflow_run'},{head_sha:'b'.repeat(40)}])assert.equal(check({runs:[{...run,...patch}]}).output.status,'not_needed');const dispatch={...run,event:'workflow_dispatch',head_sha:'b'.repeat(40),display_title:`Deploy Frontstage to GitHub Pages ${sha}`};assert.equal(check({runs:[dispatch]}).output.status,'rerun_requested');});
@@ -53,4 +53,46 @@ test('artifact lookup recovery obeys the same attempt limits and unknown-write p
   const r=check({...data,result:lookupFailure});assert.equal(r.output.status,'blocked');assert.equal(r.writes.length,0);
  }
  const lost=check({result:lookupFailure,writeError:true});assert.equal(lost.output.reason,'rerun_outcome_unconfirmed');assert.equal(lost.receipts.at(-1).status,'unknown');
+});
+
+const oldSha='b'.repeat(40),unrelatedSha='c'.repeat(40);
+const samePages=(base,head)=>base===oldSha && head===sha;
+test('backend-only main advancement recovers the original artifact without resetting its source identity',()=>{
+ const r=check({runs:[{...run,head_sha:oldSha}],sourceEquivalent:samePages});
+ assert.equal(r.output.status,'rerun_requested');
+ assert.equal(r.receipts[0].source_sha,oldSha);assert.equal(r.receipts[0].accepted_source_sha,sha);
+ assert.deepEqual(r.receipts.map(r=>r.status),['unknown','submitted']);
+});
+test('equivalent recovery requires proof and retains workflow, repository, branch and event guards',()=>{
+ const old={...run,head_sha:oldSha};
+ for(const sourceEquivalent of [undefined,()=>false,()=>Promise.resolve(true)])
+  assert.equal(check({runs:[old],sourceEquivalent}).writes.length,0);
+ for(const patch of [{workflow_id:8},{path:'other.yml'},{head_repository:{full_name:'fork/repo'}},{head_branch:'other'},{event:'workflow_run'}])
+  assert.equal(check({runs:[{...old,...patch}],sourceEquivalent:()=>true}).writes.length,0);
+});
+test('equivalent manual deployments bind both the declared source and workflow head',()=>{
+ const dispatch={...run,event:'workflow_dispatch',head_sha:sha,display_title:'Deploy Frontstage to GitHub Pages '+oldSha};
+ assert.equal(check({runs:[dispatch],sourceEquivalent:samePages}).output.status,'rerun_requested');
+ for(const patch of [{head_sha:unrelatedSha},{display_title:'Deploy an unrelated source'},{display_title:'Deploy Frontstage to GitHub Pages '+unrelatedSha}])
+  assert.equal(check({runs:[{...dispatch,...patch}],sourceEquivalent:samePages}).writes.length,0);
+});
+test('source-equivalent backend commits share recovery capacity and unknown-write protection',()=>{
+ const runs=[{...run,head_sha:oldSha}];
+ assert.equal(check({runs,sourceEquivalent:samePages,attempts:{one:{source_sha:oldSha},two:{source_sha:sha}}}).output.reason,'retry_limit');
+ assert.equal(check({runs,sourceEquivalent:samePages,attempts:{'10:1':{source_sha:oldSha,status:'unknown'}}}).output.reason,'rerun_outcome_unconfirmed');
+ assert.equal(check({runs:[{...runs[0],run_attempt:2,status:'queued',conclusion:null}],sourceEquivalent:samePages}).output.status,'waiting');
+ assert.equal(check({runs:[{...runs[0],run_attempt:3}],sourceEquivalent:samePages}).output.reason,'retry_limit');
+});
+test('input equivalence cannot approve data, build, permission or mixed deployment failures',()=>{
+ for(const result of [{...failure,logs:'##[error]Forbidden'},{...failure,logs:failure.logs+'\n##[error]Fact quality failed'},{...failure,jobs:[{conclusion:'failure',steps:[{name:'Build',conclusion:'failure'}]}]}])
+  assert.equal(check({runs:[{...run,head_sha:oldSha}],sourceEquivalent:samePages,result}).output.status,'blocked');
+});
+test('terminal color controls are data and cannot hide an additional failure',()=>{
+ assert.equal(check({result:{...failure,logs:'\x1b[32m'+failure.logs+'\x1b[0m'}}).output.status,'rerun_requested');
+ assert.equal(check({result:{...failure,logs:failure.logs+'\n\x1b[31m##[error]Forbidden\x1b[0m'}}).output.status,'blocked');
+});
+
+test('OSC terminal metadata cannot conceal a raw GitHub error annotation',()=>{
+ const logs=failure.logs+'\n\x1b]0;##[error]Forbidden\x07';
+ assert.equal(check({result:{...failure,logs}}).output.status,'blocked');
 });

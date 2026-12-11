@@ -1,3 +1,4 @@
+import {stripVTControlCharacters} from 'node:util';
 export function retrySafePagesArtifact(workflow) {
   const block=action=>workflow.match(new RegExp(`uses:\\s*actions/${action}@[^\\n]+\\n([\\s\\S]*?)(?=\\n\\s{6}-\\s|$)`,'u'))?.[1] || '';
   const upload=block('upload-artifact').match(/^\s+name:\s*(.+)$/mu)?.[1]?.trim();
@@ -22,12 +23,22 @@ function uploadedArtifactAvailable(run, logs, errors, artifacts) {
 }
 
 // Retry only observed deployment faults; data/build gates stay blocking.
-export function recoverFailedPages({runs,sourceSha,workflowId,repository,attempts={},readFailure,rerun,record}) {
+export function recoverFailedPages({runs,sourceSha,workflowId,repository,attempts={},sourceEquivalent,readFailure,rerun,record}) {
   if(!/^[a-f0-9]{40}$/u.test(sourceSha) || !Number.isSafeInteger(workflowId))throw Error('invalid_pages_recovery_identity');
+  const deploymentSource = run => run.event==='push' ? run.head_sha
+    : run.event==='workflow_dispatch' && typeof run.display_title==='string'
+      ? run.display_title.match(/^Deploy Frontstage to GitHub Pages ([a-f0-9]{40})$/u)?.[1] : null;
+  const equivalent = (base,head) => /^[a-f0-9]{40}$/u.test(base || '') && /^[a-f0-9]{40}$/u.test(head || '')
+    && (base===head || sourceEquivalent?.(base,head)===true);
+  const matchesSource = run => {
+    const candidate=deploymentSource(run);
+    if(candidate===sourceSha)return true;
+    // Backend-only main advancement requires proven ancestry and unchanged
+    // deployed inputs. The artifact keeps its original source and retry budget.
+    return equivalent(candidate,sourceSha) && equivalent(run.head_sha,sourceSha);
+  };
   const candidates=runs.filter(run=>run.workflow_id===workflowId && run.path==='.github/workflows/github-pages.yml'
-    && run.head_repository?.full_name===repository && run.head_branch==='main'
-    && ((run.event==='push' && run.head_sha===sourceSha)
-      || (run.event==='workflow_dispatch' && run.display_title===`Deploy Frontstage to GitHub Pages ${sourceSha}`)))
+    && run.head_repository?.full_name===repository && run.head_branch==='main' && matchesSource(run))
     .sort((a,b)=>b.id-a.id);
   const run=candidates[0];
   if(!run || run.conclusion==='success')return {status:'not_needed'};
@@ -35,17 +46,19 @@ export function recoverFailedPages({runs,sourceSha,workflowId,repository,attempt
   const blocked=reason=>({status:'blocked',reason,run_id:run.id});
   if(!Number.isSafeInteger(run.id)||!Number.isSafeInteger(run.run_attempt)||run.run_attempt<1)return blocked('invalid_run_identity');
   if(run.conclusion!=='failure')return blocked('deployment_not_successful');
+  const artifactSource=deploymentSource(run);
   const key=`${run.id}:${run.run_attempt}`;
   if(attempts[key])return blocked('rerun_outcome_unconfirmed');
-  if(run.run_attempt>=3 || Object.values(attempts).filter(a=>a.source_sha===sourceSha).length>=2)return blocked('retry_limit');
-  const {jobs,logs,workflow,artifacts}=readFailure(run);
+  if(run.run_attempt>=3 || Object.values(attempts).filter(a=>equivalent(a.source_sha,sourceSha)).length>=2)return blocked('retry_limit');
+  const {jobs,logs:rawLogs,workflow,artifacts}=readFailure(run);
+  const logs=stripVTControlCharacters(rawLogs);
   if(!retrySafePagesArtifact(workflow || ''))return blocked('workflow_not_retry_safe');
   const failed=jobs.filter(job=>job.conclusion==='failure');
   const deployOnly=failed.length>0 && failed.every(job=>{
     const failures=(job.steps||[]).filter(step=>step.conclusion==='failure');
     return failures.length===1 && failures[0].name==='Deploy to GitHub Pages';
   });
-  const errors=[...logs.matchAll(/##\[error\]([^\r\n]+)/gu)].map(m=>m[1].trim());
+  const errors=[...rawLogs.matchAll(/##\[error\]([^\r\n]+)/gu)].map(m=>stripVTControlCharacters(m[1]).trim());
   const syncingTimeout=logs.includes('Current status: syncing_files') && errors.length>0
     && errors.every(error=>error==='Timeout reached, aborting!');
   const uploaded=failed.every(job=>(job.steps||[]).some(step=>step.name==='Upload Frontstage artifact' && step.conclusion==='success'));
@@ -53,7 +66,7 @@ export function recoverFailedPages({runs,sourceSha,workflowId,repository,attempt
   if(!deployOnly || (!syncingTimeout && !artifact))return blocked('unrecognized_deployment_failure');
   // Persist intent before the write. A lost response never permits replay of
   // this run/attempt; later API observations can show the queued/new attempt.
-  let receipt={key,run_id:run.id,prior_attempt:run.run_attempt,source_sha:sourceSha,status:'unknown',requested_at:new Date().toISOString(),
+  let receipt={key,run_id:run.id,prior_attempt:run.run_attempt,source_sha:artifactSource,...(artifactSource!==sourceSha?{accepted_source_sha:sourceSha,source_equivalence:'pages_inputs'}:{}),status:'unknown',requested_at:new Date().toISOString(),
     failure_kind:artifact?'uploaded_artifact_lookup_unavailable':'syncing_files_timeout',
     ...(artifact?{artifact_id:artifact.id,artifact_name:artifact.name}:{})};
   record(receipt);
