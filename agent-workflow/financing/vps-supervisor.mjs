@@ -215,13 +215,14 @@ async function cycle(args) {
         readFailure:run=>{
           const jobs=ghJson(['api',`repos/${repo}/actions/runs/${run.id}/jobs?filter=latest&per_page=100`]).jobs || [];
           const logs=jobs.filter(job=>job.conclusion==='failure').map(job=>ghRead(['api',`repos/${repo}/actions/jobs/${job.id}/logs`,'--allow-escape-sequences'])).join('\n');
-          const artifacts=logs.includes('No artifacts named ')
+          const artifacts=/No artifacts named |Timeout reached, aborting!/u.test(logs)
             ? ghJson(['api',`repos/${repo}/actions/runs/${run.id}/artifacts?per_page=100`]) : null;
           write(path.join(directory,`pages-failure-${run.id}-${run.run_attempt}.json`),{source_sha:accepted,run_id:run.id,run_attempt:run.run_attempt,jobs,artifacts});
           fs.writeFileSync(path.join(directory,`pages-failure-${run.id}-${run.run_attempt}.log`),logs,{mode:0o600});
           return {jobs,logs,artifacts,workflow:command('git',['show',`${run.head_sha}:.github/workflows/github-pages.yml`])};
         },
         rerun:run=>gh(['run','rerun',String(run.id),'--failed','--repo',repo]),
+        dispatch:source=>gh(['workflow','run','github-pages.yml','--repo',repo,'--ref','main','-f',`source_sha=${source}`]),
         record:receipt=>save({pages_recovery_attempts:{...state.pages_recovery_attempts,[receipt.key]:receipt}})});
       if(recovery.status==='blocked')throw new Error(`pages_deployment_failed:${recovery.reason}:${recovery.run_id}`);
       if(recovery.status==='rerun_requested')return save({status:'awaiting_portal',reason:'pages_deployment_retry',error:null});
