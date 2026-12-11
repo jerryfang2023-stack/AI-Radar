@@ -47,3 +47,19 @@ test('a held financing candidate cannot reclassify earlier rounds of the same co
   assert.equal(inheritConfirmedCompanyMarkets([held, prior],
     { holds: [{ event_id: 'EV-held', status: 'resolved' }] })[1].market_scope.market_region, 'CN');
 });
+
+test('late research cannot republish the legacy World Mechanics pronoun candidate', () => {
+  const legacyResearch = JSON.parse(fs.readFileSync(new URL('../../../01-SiteV2/content/12-applications/funding-insights/2026-12-11.json', import.meta.url)));
+  const legacy = legacyResearch.cards.find(card => card.triggered_by_event_id === 'EV-f76b6b538d73590c');
+  assert.ok(legacy, 'retain the original research as provenance');
+  const hold = publicationHold(legacy, review);
+  assert.equal(hold?.canonical_event_id, 'EV-cf9db2fb3b102aad');
+  assert.equal(hold?.fact_approval, false, 'do not approve an entity merge');
+  const catalog = JSON.parse(fs.readFileSync(new URL('../../../01-SiteV2/site/data/financing-catalog-v1.json', import.meta.url)));
+  const sameDisclosure = catalog.event_cards.filter(card => card.company.name === 'World Mechanics'
+    && card.financing.announced_at === '2026-12-09' && card.financing.amount_normalized.value === 30_000_000);
+  assert.equal(sameDisclosure.length, 1);
+  assert.equal(sameDisclosure[0].triggered_by_event_id, hold.canonical_event_id);
+  assert.equal(sameDisclosure[0].company.application_entity_id || sameDisclosure[0].company.entity_id, 'EN-26cb2c8fc68d615a');
+  assert.ok(!catalog.cards.some(card => card.triggered_by_event_id === legacy.triggered_by_event_id));
+});
