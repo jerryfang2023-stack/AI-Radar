@@ -1,0 +1,140 @@
+{
+  "event_id": "EV-4e1cb181ff2e7d0a",
+  "company_name": "诺宇医药",
+  "status": "blocked",
+  "problems": [
+    "research_sources_insufficient"
+  ],
+  "source_resolution": {
+    "event_title": "诺宇医药完成近3亿元B轮及B+轮融资，加速核药核心管线商业化与AI药物研发",
+    "event_source_refs": [
+      "SA-ca6abc882fec83d7"
+    ],
+    "event_claim_refs": [
+      "CL-d35b3c8870ba6aff"
+    ],
+    "event_entities": [
+      {
+        "entity_id": "EN-ecfb189be9902d9e",
+        "canonical_name": "诺宇医药"
+      }
+    ],
+    "event_metrics": [
+      "3亿"
+    ],
+    "accepted_funding_claims": [
+      {
+        "claim_id": "CL-d35b3c8870ba6aff",
+        "raw_id": "RAW-7ef6024cd3040bd8",
+        "subject": "诺宇医药",
+        "object": "，加速核药核心管线商业化与AI药物研发",
+        "source_quote_length": 42
+      }
+    ],
+    "intake_documents": [],
+    "source_quote_count": 2,
+    "resolved_company": "诺宇医药"
+  },
+  "queries": [
+    "\"诺宇医药\" 2026 融资 投资方",
+    "\"诺宇医药\" 近3亿元 融资 领投 跟投",
+    "\"诺宇医药\" 官网 产品 服务",
+    "\"诺宇医药\" 投资机构 融资用途",
+    "\"诺宇医药\" 2026 本轮融资 公告",
+    "\"诺宇医药\" 客户 创始人 总部"
+  ],
+  "attempts": [
+    {
+      "provider": "anysearch",
+      "query": "\"诺宇医药\" 2026 融资 投资方",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "tavily",
+      "query": "\"诺宇医药\" 2026 融资 投资方",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"诺宇医药\" 2026 融资 投资方",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"诺宇医药\" 2026 融资 投资方",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"诺宇医药\" 近3亿元 融资 领投 跟投",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"诺宇医药\" 近3亿元 融资 领投 跟投",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"诺宇医药\" 官网 产品 服务",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"诺宇医药\" 官网 产品 服务",
+      "status": "completed",
+      "count": 7
+    },
+    {
+      "provider": "tavily",
+      "query": "\"诺宇医药\" 投资机构 融资用途",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"诺宇医药\" 投资机构 融资用途",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"诺宇医药\" 2026 本轮融资 公告",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"诺宇医药\" 2026 本轮融资 公告",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"诺宇医药\" 客户 创始人 总部",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"诺宇医药\" 客户 创始人 总部",
+      "status": "completed",
+      "count": 8
+    }
+  ]
+}

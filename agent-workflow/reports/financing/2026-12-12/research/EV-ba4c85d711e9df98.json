@@ -1,0 +1,154 @@
+{
+  "event_id": "EV-ba4c85d711e9df98",
+  "company_name": "俐玛精测",
+  "status": "blocked",
+  "problems": [
+    "research_sources_insufficient"
+  ],
+  "source_resolution": {
+    "event_title": "俐玛精测融资数亿元，AI硬件产业链资本集体入局",
+    "event_source_refs": [
+      "SA-d35005858dc96f72"
+    ],
+    "event_claim_refs": [
+      "CL-89e3d48521af9a0f",
+      "CL-4be208e1d60fce5f",
+      "CL-ece21c09f121f388"
+    ],
+    "event_entities": [
+      {
+        "entity_id": "EN-cbb7653b115158a7",
+        "canonical_name": "俐玛精测"
+      }
+    ],
+    "event_metrics": [],
+    "accepted_funding_claims": [
+      {
+        "claim_id": "CL-89e3d48521af9a0f",
+        "raw_id": "RAW-6d7a851cf878e6f4",
+        "subject": "俐玛精测",
+        "object": "数亿元，AI硬件产业链资本集体入局",
+        "source_quote_length": 58
+      },
+      {
+        "claim_id": "CL-4be208e1d60fce5f",
+        "raw_id": "RAW-6d7a851cf878e6f4",
+        "subject": "俐玛精测",
+        "object": "数亿元，AI硬件产业链资本集体入局",
+        "source_quote_length": 39
+      },
+      {
+        "claim_id": "CL-ece21c09f121f388",
+        "raw_id": "RAW-6d7a851cf878e6f4",
+        "subject": "俐玛精测",
+        "object": "数亿元，AI硬件产业链资本集体入局",
+        "source_quote_length": 20
+      }
+    ],
+    "intake_documents": [],
+    "source_quote_count": 2,
+    "resolved_company": "俐玛精测"
+  },
+  "queries": [
+    "\"俐玛精测\" 2026 融资 投资方",
+    "\"俐玛精测\" 数亿元 融资 领投 跟投",
+    "\"俐玛精测\" 官网 产品 服务",
+    "\"俐玛精测\" 投资机构 融资用途",
+    "\"俐玛精测\" 2026 本轮融资 公告",
+    "\"俐玛精测\" 客户 创始人 总部"
+  ],
+  "attempts": [
+    {
+      "provider": "anysearch",
+      "query": "\"俐玛精测\" 2026 融资 投资方",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "tavily",
+      "query": "\"俐玛精测\" 2026 融资 投资方",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"俐玛精测\" 2026 融资 投资方",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"俐玛精测\" 2026 融资 投资方",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"俐玛精测\" 数亿元 融资 领投 跟投",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"俐玛精测\" 数亿元 融资 领投 跟投",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"俐玛精测\" 官网 产品 服务",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"俐玛精测\" 官网 产品 服务",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"俐玛精测\" 投资机构 融资用途",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"俐玛精测\" 投资机构 融资用途",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"俐玛精测\" 2026 本轮融资 公告",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"俐玛精测\" 2026 本轮融资 公告",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"俐玛精测\" 客户 创始人 总部",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"俐玛精测\" 客户 创始人 总部",
+      "status": "completed",
+      "count": 7
+    }
+  ]
+}
