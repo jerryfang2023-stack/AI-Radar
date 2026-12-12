@@ -1,0 +1,132 @@
+{
+  "event_id": "EV-ef46f39323ef54a3",
+  "company_name": "驭算智能",
+  "status": "blocked",
+  "problems": [
+    "research_sources_insufficient"
+  ],
+  "source_resolution": {
+    "event_title": "驭算智能完成数千万元Pre-A轮融资，押注世界模型AI Infra",
+    "event_source_refs": [
+      "SA-d6d102a0fc624044"
+    ],
+    "event_claim_refs": [
+      "CL-6e76014e678ce7d6"
+    ],
+    "event_entities": [
+      {
+        "entity_id": "EN-221a99cf112512a2",
+        "canonical_name": "驭算智能"
+      }
+    ],
+    "event_metrics": [
+      "数千万元"
+    ],
+    "accepted_funding_claims": [
+      {
+        "claim_id": "CL-6e76014e678ce7d6",
+        "raw_id": "RAW-97d4a46ff0d5cd14",
+        "subject": "驭算智能",
+        "object": "，押注世界模型AI Infra",
+        "source_quote_length": 127
+      }
+    ],
+    "intake_documents": [],
+    "source_quote_count": 2,
+    "resolved_company": "驭算智能"
+  },
+  "queries": [
+    "\"驭算智能\" 2026 融资 投资方",
+    "\"驭算智能\" 数千万元 融资 领投 跟投",
+    "\"驭算智能\" 官网 产品 服务",
+    "\"驭算智能\" 2026 本轮融资 公告",
+    "\"驭算智能\" 客户 创始人 总部"
+  ],
+  "attempts": [
+    {
+      "provider": "anysearch",
+      "query": "\"驭算智能\" 2026 融资 投资方",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "tavily",
+      "query": "\"驭算智能\" 2026 融资 投资方",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"驭算智能\" 2026 融资 投资方",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"驭算智能\" 2026 融资 投资方",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"驭算智能\" 数千万元 融资 领投 跟投",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"驭算智能\" 数千万元 融资 领投 跟投",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"驭算智能\" 官网 产品 服务",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"驭算智能\" 官网 产品 服务",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "planner",
+      "query": "\"驭算智能\" 投资机构 融资用途",
+      "status": "skipped",
+      "reason": "accepted_originals_cover_gap"
+    },
+    {
+      "provider": "tavily",
+      "query": "\"驭算智能\" 2026 本轮融资 公告",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"驭算智能\" 2026 本轮融资 公告",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"驭算智能\" 客户 创始人 总部",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"驭算智能\" 客户 创始人 总部",
+      "status": "completed",
+      "count": 8
+    }
+  ]
+}

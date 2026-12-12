@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-11",
-    "currentDate": "2026-12-11",
-    "eventCount": 4730,
+    "latestDataDate": "2026-12-12",
+    "currentDate": "2026-12-12",
+    "eventCount": 4734,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -78,6 +78,7 @@
       "EV-7fb25ff3d853c314",
       "EV-20cdbe59ba2a1359",
       "EV-309ea4fc27a66485",
+      "EV-706bd95c90692397",
       "EV-f0544e9e6daf3a35"
     ],
     "entityIds": [
@@ -103,7 +104,7 @@
     ],
     "hardwareIds": [],
     "firstSeen": "2026-06-03",
-    "lastSeen": "2026-10-06"
+    "lastSeen": "2026-12-12"
   },
   "events": [
     {
@@ -2633,7 +2634,7 @@
           "name": "Claude",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "NVIDIA"
           ]
         }
       ],
@@ -2960,6 +2961,86 @@
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/industrial-software-leaders-secure-autonomous-ai-engineers-nemoclaw",
       "publisher": "NVIDIA Blog：Agentic AI（网页）"
+    },
+    {
+      "id": "EV-706bd95c90692397",
+      "dataDate": "2026-12-12",
+      "date": "2026-12-11",
+      "updatedDate": "2026-12-11",
+      "eventType": "organization_restructuring",
+      "eventTypeLabel": "组织重组",
+      "eventGroup": "组织、政策与法律",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "报道称英伟达 AI 商业模式大调整，从卖铲子转向收租金",
+      "originalTitle": "",
+      "subject": "英伟达",
+      "action": "organization_restructuring",
+      "object": "商业模式从出售芯片转向出租算力",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [
+          {
+            "dimensionId": "deployment_model",
+            "dimensionName": "部署形态",
+            "id": "cloud",
+            "name": "云端",
+            "entityIds": [
+              "EN-8d4321d936320802"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "deployment_model",
+          "dimensionName": "部署形态",
+          "id": "cloud",
+          "name": "云端",
+          "entityIds": [
+            "EN-8d4321d936320802"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "deployment_model",
+          "dimensionName": "部署形态",
+          "id": "cloud",
+          "name": "云端",
+          "entityIds": [
+            "EN-8d4321d936320802"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-8d4321d936320802"
+      ],
+      "entityNames": [
+        "NVIDIA"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.ithome.com/1/040/421.htm",
+      "publisher": "www.ithome.com"
     },
     {
       "id": "EV-f0544e9e6daf3a35",
@@ -3409,7 +3490,7 @@
         "EN-e71558a14e7ed6ab"
       ],
       "firstSeen": "2026-01-28",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-12"
     },
     {
       "id": "EN-c7d7af20b6ab853d",
@@ -3857,6 +3938,7 @@
         "EV-a4f052325d0ef230",
         "EV-cb3cb11ff13f6069",
         "EV-8115dd18f2812a29",
+        "EV-21c992ee54e4f8a9",
         "EV-01f2b125844de734",
         "EV-7a1e31407a718ba8",
         "EV-6b34d2e2a2aea1b9",
@@ -3969,7 +4051,7 @@
         "EN-bdfecbcd7dbf76d2"
       ],
       "firstSeen": "2025-10-09",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-12"
     },
     {
       "id": "EN-74be4cbf48e647b2",
@@ -4371,6 +4453,7 @@
         "EV-02b19ffbe883ee2e",
         "EV-8993e021ac17df4a",
         "EV-34929bdd016dc8d6",
+        "EV-706bd95c90692397",
         "EV-6b34d2e2a2aea1b9",
         "EV-9b4e5cabf5bb77dc",
         "EV-d4e72cbad81641c6",
@@ -4504,7 +4587,7 @@
         "EN-171fa23d27b5894b"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-12"
     },
     {
       "id": "EN-9fbf261b62c1d7c0",

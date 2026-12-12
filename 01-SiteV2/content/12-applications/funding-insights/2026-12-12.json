@@ -1,0 +1,590 @@
+{
+  "meta": {
+    "schema_version": "FUNDING-INSIGHT-V1.3",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-11T19:08:53.651Z",
+    "trigger": "accepted_financing_event_research",
+    "research_provider": "search-gateway+direct-original+deepseek",
+    "model": "deepseek-flash",
+    "human_review_required": false,
+    "auto_publish_gate": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1",
+    "counts": {
+      "funding_events": 11,
+      "auto_published": 0,
+      "blocked": 4,
+      "pending": 1,
+      "deduplicated": 6,
+      "deferred_for_evidence": 4
+    }
+  },
+  "cards": [],
+  "queue": [
+    {
+      "event_id": "EV-2c494f7ee127e0ec",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-11T19:08:53.356Z"
+    },
+    {
+      "event_id": "EV-f76b6b538d73590c",
+      "company_name": "",
+      "status": "pending",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": ""
+    },
+    {
+      "event_id": "EV-4f3bd24e98da5af9",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-11T19:08:53.356Z"
+    },
+    {
+      "event_id": "EV-512c6be25050f301",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-11T19:08:53.356Z"
+    },
+    {
+      "event_id": "EV-a3c09cf53cad32da",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-11T19:08:53.356Z"
+    },
+    {
+      "event_id": "EV-aed0fab261e78e21",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-11T19:08:53.356Z"
+    },
+    {
+      "event_id": "EV-16c693fd8ab7a617",
+      "company_name": "博辉合生",
+      "status": "blocked",
+      "problems": [
+        "research_sources_insufficient"
+      ],
+      "queries": [
+        "\"博辉合生\" 2026 融资 投资方",
+        "\"博辉合生\" 数千万元 融资 领投 跟投",
+        "\"博辉合生\" 官网 产品 服务",
+        "\"博辉合生\" 投资机构 融资用途",
+        "\"博辉合生\" 2026 本轮融资 公告",
+        "\"博辉合生\" 客户 创始人 总部"
+      ],
+      "attempts": [
+        {
+          "provider": "anysearch",
+          "query": "\"博辉合生\" 2026 融资 投资方",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "tavily",
+          "query": "\"博辉合生\" 2026 融资 投资方",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "exa",
+          "query": "\"博辉合生\" 2026 融资 投资方",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"博辉合生\" 2026 融资 投资方",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"博辉合生\" 数千万元 融资 领投 跟投",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"博辉合生\" 数千万元 融资 领投 跟投",
+          "status": "completed",
+          "count": 7
+        },
+        {
+          "provider": "tavily",
+          "query": "\"博辉合生\" 官网 产品 服务",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"博辉合生\" 官网 产品 服务",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"博辉合生\" 投资机构 融资用途",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"博辉合生\" 投资机构 融资用途",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"博辉合生\" 2026 本轮融资 公告",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"博辉合生\" 2026 本轮融资 公告",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"博辉合生\" 客户 创始人 总部",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"博辉合生\" 客户 创始人 总部",
+          "status": "completed",
+          "count": 1
+        }
+      ],
+      "updated_at": "2026-12-11T19:08:53.356Z",
+      "deferral": {
+        "version": "FINANCING-RESEARCH-DEFERRAL-1",
+        "event_id": "EV-16c693fd8ab7a617",
+        "status": "pending_verification",
+        "reason": "research_sources_insufficient",
+        "sources": [
+          {
+            "raw_id": "RAW-d68fbfa80e6f8c27",
+            "source_ref": "SA-cf9bc24d35c6abb3",
+            "content_hash": "0f2ab5731fceeebf5e25699a92985196d079f516d14048045f0e4cb6b976fbe4",
+            "source_url": "https://news.pedaily.cn/202612/572927.shtml"
+          }
+        ],
+        "input_hash": "e2be46f4d167fe62ef7e76601a7e4af0f7da9b548cbac840c46b2770262dd47e",
+        "next_action": "recover_existing_originals_and_complete_independent_research",
+        "fact_approval": false
+      }
+    },
+    {
+      "event_id": "EV-4e1cb181ff2e7d0a",
+      "company_name": "诺宇医药",
+      "status": "blocked",
+      "problems": [
+        "research_sources_insufficient"
+      ],
+      "queries": [
+        "\"诺宇医药\" 2026 融资 投资方",
+        "\"诺宇医药\" 近3亿元 融资 领投 跟投",
+        "\"诺宇医药\" 官网 产品 服务",
+        "\"诺宇医药\" 投资机构 融资用途",
+        "\"诺宇医药\" 2026 本轮融资 公告",
+        "\"诺宇医药\" 客户 创始人 总部"
+      ],
+      "attempts": [
+        {
+          "provider": "anysearch",
+          "query": "\"诺宇医药\" 2026 融资 投资方",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "tavily",
+          "query": "\"诺宇医药\" 2026 融资 投资方",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "exa",
+          "query": "\"诺宇医药\" 2026 融资 投资方",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"诺宇医药\" 2026 融资 投资方",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"诺宇医药\" 近3亿元 融资 领投 跟投",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"诺宇医药\" 近3亿元 融资 领投 跟投",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"诺宇医药\" 官网 产品 服务",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"诺宇医药\" 官网 产品 服务",
+          "status": "completed",
+          "count": 7
+        },
+        {
+          "provider": "tavily",
+          "query": "\"诺宇医药\" 投资机构 融资用途",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"诺宇医药\" 投资机构 融资用途",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"诺宇医药\" 2026 本轮融资 公告",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"诺宇医药\" 2026 本轮融资 公告",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"诺宇医药\" 客户 创始人 总部",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"诺宇医药\" 客户 创始人 总部",
+          "status": "completed",
+          "count": 8
+        }
+      ],
+      "updated_at": "2026-12-11T19:08:53.356Z",
+      "deferral": {
+        "version": "FINANCING-RESEARCH-DEFERRAL-1",
+        "event_id": "EV-4e1cb181ff2e7d0a",
+        "status": "pending_verification",
+        "reason": "research_sources_insufficient",
+        "sources": [
+          {
+            "raw_id": "RAW-7ef6024cd3040bd8",
+            "source_ref": "SA-ca6abc882fec83d7",
+            "content_hash": "1f108e09d0251f8474562e86c295f3839bf92c44cdce2406e7b5442be66fd70e",
+            "source_url": "https://news.pedaily.cn/202612/573019.shtml"
+          }
+        ],
+        "input_hash": "3ebde4a8421c185e025e631c659d51fc07cf3e89e5206bf56cfc100e2ea09a03",
+        "next_action": "recover_existing_originals_and_complete_independent_research",
+        "fact_approval": false
+      }
+    },
+    {
+      "event_id": "EV-ba4c85d711e9df98",
+      "company_name": "俐玛精测",
+      "status": "blocked",
+      "problems": [
+        "research_sources_insufficient"
+      ],
+      "queries": [
+        "\"俐玛精测\" 2026 融资 投资方",
+        "\"俐玛精测\" 数亿元 融资 领投 跟投",
+        "\"俐玛精测\" 官网 产品 服务",
+        "\"俐玛精测\" 投资机构 融资用途",
+        "\"俐玛精测\" 2026 本轮融资 公告",
+        "\"俐玛精测\" 客户 创始人 总部"
+      ],
+      "attempts": [
+        {
+          "provider": "anysearch",
+          "query": "\"俐玛精测\" 2026 融资 投资方",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "tavily",
+          "query": "\"俐玛精测\" 2026 融资 投资方",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "exa",
+          "query": "\"俐玛精测\" 2026 融资 投资方",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"俐玛精测\" 2026 融资 投资方",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"俐玛精测\" 数亿元 融资 领投 跟投",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"俐玛精测\" 数亿元 融资 领投 跟投",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"俐玛精测\" 官网 产品 服务",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"俐玛精测\" 官网 产品 服务",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"俐玛精测\" 投资机构 融资用途",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"俐玛精测\" 投资机构 融资用途",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"俐玛精测\" 2026 本轮融资 公告",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"俐玛精测\" 2026 本轮融资 公告",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"俐玛精测\" 客户 创始人 总部",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"俐玛精测\" 客户 创始人 总部",
+          "status": "completed",
+          "count": 7
+        }
+      ],
+      "updated_at": "2026-12-11T19:08:53.356Z",
+      "deferral": {
+        "version": "FINANCING-RESEARCH-DEFERRAL-1",
+        "event_id": "EV-ba4c85d711e9df98",
+        "status": "pending_verification",
+        "reason": "research_sources_insufficient",
+        "sources": [
+          {
+            "raw_id": "RAW-6d7a851cf878e6f4",
+            "source_ref": "SA-d35005858dc96f72",
+            "content_hash": "7d7de5d8f55f4b3e3d20765f094537f7858fa0cdaf8590c37b01adba865e42a5",
+            "source_url": "https://news.pedaily.cn/202612/573085.shtml"
+          }
+        ],
+        "input_hash": "c843cc0f3a1effd84b764e3b4fb832b1b3a4e0e182a30a547d23b3e5c8f2b6d0",
+        "next_action": "recover_existing_originals_and_complete_independent_research",
+        "fact_approval": false
+      }
+    },
+    {
+      "event_id": "EV-ef46f39323ef54a3",
+      "company_name": "驭算智能",
+      "status": "blocked",
+      "problems": [
+        "research_sources_insufficient"
+      ],
+      "queries": [
+        "\"驭算智能\" 2026 融资 投资方",
+        "\"驭算智能\" 数千万元 融资 领投 跟投",
+        "\"驭算智能\" 官网 产品 服务",
+        "\"驭算智能\" 2026 本轮融资 公告",
+        "\"驭算智能\" 客户 创始人 总部"
+      ],
+      "attempts": [
+        {
+          "provider": "anysearch",
+          "query": "\"驭算智能\" 2026 融资 投资方",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "tavily",
+          "query": "\"驭算智能\" 2026 融资 投资方",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "exa",
+          "query": "\"驭算智能\" 2026 融资 投资方",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"驭算智能\" 2026 融资 投资方",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"驭算智能\" 数千万元 融资 领投 跟投",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"驭算智能\" 数千万元 融资 领投 跟投",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"驭算智能\" 官网 产品 服务",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"驭算智能\" 官网 产品 服务",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "planner",
+          "query": "\"驭算智能\" 投资机构 融资用途",
+          "status": "skipped",
+          "reason": "accepted_originals_cover_gap"
+        },
+        {
+          "provider": "tavily",
+          "query": "\"驭算智能\" 2026 本轮融资 公告",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"驭算智能\" 2026 本轮融资 公告",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"驭算智能\" 客户 创始人 总部",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"驭算智能\" 客户 创始人 总部",
+          "status": "completed",
+          "count": 8
+        }
+      ],
+      "updated_at": "2026-12-11T19:08:53.356Z",
+      "deferral": {
+        "version": "FINANCING-RESEARCH-DEFERRAL-1",
+        "event_id": "EV-ef46f39323ef54a3",
+        "status": "pending_verification",
+        "reason": "research_sources_insufficient",
+        "sources": [
+          {
+            "raw_id": "RAW-97d4a46ff0d5cd14",
+            "source_ref": "SA-d6d102a0fc624044",
+            "content_hash": "4f90596f8774d800733c94534c4a9d68d746338e04ce94686d01f9142d194770",
+            "source_url": "https://news.pedaily.cn/202612/573131.shtml"
+          }
+        ],
+        "input_hash": "331d2aab75d4564779cea460758869551c7e7c70ec11860eb2af164105babaeb",
+        "next_action": "recover_existing_originals_and_complete_independent_research",
+        "fact_approval": false
+      }
+    },
+    {
+      "event_id": "EV-4bfd13f08a2dc975",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-11T19:08:53.356Z"
+    }
+  ]
+}
