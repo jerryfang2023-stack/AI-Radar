@@ -266,7 +266,7 @@ def main():
     if agent.valid_tool_names != {'read_evidence_file', 'find_evidence_files', 'submit_review_decision'}:
         raise RuntimeError('hermes_readonly_tool_contract_changed')
     original_rule = ('\nReview factual roles from explicit source evidence, not inferred sequencing: a prior Series A does not '
-                     'establish that a current unnamed round is Series B; no named current round remains undisclosed. '
+                     'establish that a current unnamed round is Series B; when the current round is not explicitly named, preserve its undisclosed label. '
                      'Apply credit-facility/loan/debt rules only to actual financing-form evidence. A missing separate financing-form '
                      'field does not itself prove that a disclosed seed round is debt or out of scope. Compare current proceeds, '
                      'valuation and cumulative fundraising in their actual structured fields, not merely the presence of a number. '
