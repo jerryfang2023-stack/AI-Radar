@@ -265,7 +265,16 @@ def main():
                     request_overrides={'extra_body': {'thinking': {'type': 'disabled'}}})
     if agent.valid_tool_names != {'read_evidence_file', 'find_evidence_files', 'submit_review_decision'}:
         raise RuntimeError('hermes_readonly_tool_contract_changed')
-    original_rule = ('\nRead context/publication-review-context.json required_originals: for every added or changed subject, '
+    original_rule = ('\nReview factual roles from explicit source evidence, not inferred sequencing: a prior Series A does not '
+                     'establish that a current unnamed round is Series B; when the current round is not explicitly named, preserve its undisclosed label. '
+                     'Apply credit-facility/loan/debt rules only to actual financing-form evidence. A missing separate financing-form '
+                     'field does not itself prove that a disclosed seed round is debt or out of scope. Compare current proceeds, '
+                     'valuation and cumulative fundraising in their actual structured fields, not merely the presence of a number. '
+                     'Use the exact base/head public delta: an unchanged published card is not a newly admitted event. '
+                     'Still inspect factual-layer changes and verify that pending/held candidates remain outside public cards. '
+                     'Not rereading an unchanged historical hold is not itself a new scope violation; a changed disposition or '
+                     'a concrete source-backed error affecting facts, public outputs or preservation still requires hold.\n'
+                     'Read context/publication-review-context.json required_originals: for every added or changed subject, '
                      'read at least one listed file from the evidence root, and read further originals needed to substantiate its financing and product claims. '
                      'Quotes in the delta packet alone are not original-file review. Do not reread identical event/subject packet fields unnecessarily. '
                      'For large catalogs use find_evidence_files with an exact file glob and read at match_locations.line; partial line reads or truncated/incomplete searches never prove absence. '
