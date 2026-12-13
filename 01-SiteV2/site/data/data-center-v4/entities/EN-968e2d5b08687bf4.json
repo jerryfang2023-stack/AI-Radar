@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-13",
-    "currentDate": "2026-12-13",
-    "eventCount": 4736,
+    "latestDataDate": "2026-12-14",
+    "currentDate": "2026-12-14",
+    "eventCount": 4738,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -87,6 +87,7 @@
       "EV-d5c00f302e1f808c",
       "EV-538adc98d1da8fda",
       "EV-d209a6acecba4285",
+      "EV-b78c07c55bd19d3c",
       "EV-defd9eb250a2b925",
       "EV-09172b686d2b49de",
       "EV-20e076804a3000b4",
@@ -130,7 +131,7 @@
       "EN-d84c1d1c315bc2f8"
     ],
     "firstSeen": "2026-01-28",
-    "lastSeen": "2026-12-05",
+    "lastSeen": "2026-12-14",
     "relationIds": [
       "REL2-39c721b66f466667",
       "REL2-15efabbf98ccde8f",
@@ -171,6 +172,7 @@
         "EV-d209a6acecba4285"
       ],
       "partnerships": [
+        "EV-b78c07c55bd19d3c",
         "EV-defd9eb250a2b925",
         "EV-09172b686d2b49de",
         "EV-20e076804a3000b4",
@@ -202,6 +204,33 @@
       ]
     },
     "timeline": [
+      {
+        "id": "EV-b78c07c55bd19d3c",
+        "dataDate": "2026-12-14",
+        "date": "2026-12-13",
+        "eventType": "partnership",
+        "eventTypeLabel": "合作",
+        "eventGroup": "商业合作",
+        "status": "announced",
+        "statusLabel": "已公布",
+        "title": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方合作关系有望扩展至股权层面",
+        "displayTags": [
+          {
+            "dimensionId": "product_form",
+            "dimensionName": "产品形态",
+            "id": "chip_accelerator",
+            "name": "芯片与加速器",
+            "entityIds": [
+              "EN-968e2d5b08687bf4"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "entityIds": [
+          "EN-968e2d5b08687bf4"
+        ]
+      },
       {
         "id": "EV-a0ff604aaef6ac99",
         "dataDate": "2026-12-05",
@@ -2612,7 +2641,7 @@
         "EN-b9db1ff13ae8496e"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-13"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "EN-c04bd5ebd10ab696",
@@ -3308,7 +3337,7 @@
         "EN-da20c5952dba19d8"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-12-13"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "EN-d84c1d1c315bc2f8",
@@ -4283,6 +4312,7 @@
         "EV-f84301feb2b7ae1e",
         "EV-33717672cb5e8004",
         "EV-9191a8bbd547a28e",
+        "EV-b78c07c55bd19d3c",
         "EV-92be9fa58b1ee19f",
         "EV-06526dd6cb2157f4",
         "EV-b334f46b11a68045",
@@ -4508,7 +4538,7 @@
         "HW-4c176e4c40871adc"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-09"
+      "lastSeen": "2026-12-14"
     },
     {
       "id": "TX-technology-on_device",
@@ -6039,6 +6069,66 @@
     }
   ],
   "hardwareCatalog": [
+    {
+      "id": "HWC-05dc9b418e4d2645",
+      "snapshotKey": "05dc9b418e4d2645",
+      "snapshotId": "HWS-3b4fb853bbfd6353",
+      "eventId": "EV-b78c07c55bd19d3c",
+      "eventIds": [
+        "EV-b78c07c55bd19d3c"
+      ],
+      "dataDate": "2026-12-14",
+      "date": "2026-12-14",
+      "title": "Samsung",
+      "subject": "Samsung",
+      "productNames": [],
+      "hardwareType": "semiconductor",
+      "factTypes": [
+        "oem_odm"
+      ],
+      "latestValues": {
+        "oem_odm": {
+          "metric_value": "",
+          "unit": "",
+          "fact_ref": "HWF-5b78aa9977b2c8cc"
+        }
+      },
+      "factCount": 1,
+      "snapshotCount": 1,
+      "changes": [],
+      "capacityFacts": [],
+      "supplyFacts": [
+        {
+          "data_date": "2026-12-14",
+          "hardware_fact_id": "HWF-5b78aa9977b2c8cc",
+          "fact_type": "oem_odm",
+          "observed_at": "2026-12-13",
+          "subject_entity_id": "EN-968e2d5b08687bf4",
+          "subject_name": "Samsung",
+          "product_entity_ids": [],
+          "product_names": [],
+          "component_type": "semiconductor",
+          "metric_value": "",
+          "unit": "",
+          "source_quote": "Rebellions 面向数据中心开发的 AI 芯片采用了三星电子的晶圆代工（Foundry）工艺，双方一直保持着合作关系。",
+          "event_refs": [
+            "EV-b78c07c55bd19d3c"
+          ],
+          "claim_ref": "CL-af0a09fa7285e150",
+          "source_refs": [
+            "SA-cfbad60a0bdec10c"
+          ],
+          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-14/hardware-facts.json"
+        }
+      ],
+      "specificationFacts": [],
+      "capexFacts": [],
+      "tags": [],
+      "sourceUrl": "https://www.ithome.com/1/041/175.htm",
+      "entityIds": [
+        "EN-968e2d5b08687bf4"
+      ]
+    },
     {
       "id": "HWC-e501ff4e5ef92abb",
       "snapshotKey": "e501ff4e5ef92abb",

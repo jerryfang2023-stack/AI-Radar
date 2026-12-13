@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-13",
-    "currentDate": "2026-12-13",
-    "eventCount": 4736,
+    "latestDataDate": "2026-12-14",
+    "currentDate": "2026-12-14",
+    "eventCount": 4738,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,30 +61,77 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "CN"
     ],
-    "china_market_activity_count": 1,
-    "china_market_company_count": 1,
+    "china_market_activity_count": 2,
+    "china_market_company_count": 2,
     "first_disclosed_at": "2026-09-08",
-    "latest_disclosed_at": "2026-09-08",
+    "latest_disclosed_at": "2026-12-11",
     "role_counts": {
+      "lead": 1,
       "participant": 1
     },
     "round_codes": [
-      "multi_round"
+      "multi_round",
+      "pre_series_a"
     ],
     "portfolio_companies": [
       {
         "entity_id": "EN-b733f8c3adeccf85",
         "canonical_entity_id": "",
         "name": "佳量脑科学"
+      },
+      {
+        "entity_id": "EN-221a99cf112512a2",
+        "canonical_entity_id": "",
+        "name": "驭算智能"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-9ec930cf4679594c",
+        "funding_insight_id": "FI-5efd78f9d6fdb9cd",
+        "event_ids": [
+          "EV-ef46f39323ef54a3"
+        ],
+        "company_entity_id": "EN-221a99cf112512a2",
+        "company_canonical_entity_id": "",
+        "company_name": "驭算智能",
+        "round": "Pre-A轮",
+        "round_code": "pre_series_a",
+        "round_original": "Pre-A轮",
+        "amount_original": "数千万元",
+        "amount_normalized": {
+          "currency": "CNY",
+          "value": null,
+          "min_value": 20000000,
+          "max_value": 90000000,
+          "unit": "base",
+          "status": "range",
+          "display_zh": "2000 万元–9000 万元"
+        },
+        "announced_at": "2026-12-11",
+        "market_region": "CN",
+        "china_market_match": true,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-763327155e0458be",
+            "source_url": "https://news.pedaily.cn/202612/573131.shtml",
+            "source_title": "驭算智能完成数千万元Pre-A轮融资，押注世界模型AI Infra",
+            "source_content_hash": "4f90596f8774d800733c94534c4a9d68d746338e04ce94686d01f9142d194770",
+            "quote": "本轮融资领投方赛智伯乐是国内深耕硬科技早期投资的代表性机构",
+            "quote_hash": "a7000ab1f0d116a622cbab1c2a2c073c4c7aadf83a3c08b91bdaecc0c0dcfa32"
+          }
+        ]
+      },
       {
         "activity_id": "IA-8efddff11df648b7",
         "funding_insight_id": "FI-e036bacc0917616c",
@@ -128,6 +175,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-763327155e0458be",
+        "source_url": "https://news.pedaily.cn/202612/573131.shtml",
+        "source_title": "驭算智能完成数千万元Pre-A轮融资，押注世界模型AI Infra",
+        "source_content_hash": "4f90596f8774d800733c94534c4a9d68d746338e04ce94686d01f9142d194770",
+        "quote": "本轮融资领投方赛智伯乐是国内深耕硬科技早期投资的代表性机构",
+        "quote_hash": "a7000ab1f0d116a622cbab1c2a2c073c4c7aadf83a3c08b91bdaecc0c0dcfa32"
+      },
+      {
         "source_id": "FISRC-0fc87012f374b083",
         "source_url": "https://www.qimingvc.com/cn/news/%E5%90%AF%E6%98%8E%E6%98%9F-%E4%BD%B3%E9%87%8F%E8%84%91%E7%A7%91%E5%AD%A6%E8%BF%9E%E7%BB%AD%E5%AE%8C%E6%88%90c%E8%BD%AE%E5%8F%8Ad%E8%BD%AE%E4%B8%A4%E8%BD%AE%E8%9E%8D%E8%B5%84%EF%BC%8C%E5%90%AF%E6%98%8E%E5%88%9B%E6%8A%95%E9%A2%86%E6%8A%95c%E8%BD%AE",
         "source_title": "启明星 | 佳量脑科学连续完成C轮及D轮两轮融资，启明创投领投C轮 | 启明创投",
@@ -154,6 +209,10 @@
       ],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：驭算智能 · Pre-A轮 · 2026-12-11 · 本轮领投 · 数千万元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-763327155e0458be"
+        },
         {
           "description": "融资来源记录：佳量脑科学 · 多轮融资 · 2026-09-08 · 本轮参投 · 数亿元人民币。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-0fc87012f374b083"
@@ -192,6 +251,14 @@
           "source_content_hash": "fe48d787533aaf7db915b17e4acac39b580a6aebcfa0c9a2b6361a81e1de24d7",
           "quote": "专注于科技创新和模式创新",
           "quote_hash": "820f40f48b37f4fb14ec7fd17f736814e4e2fd82677b086a8bfe703f9c9311a3"
+        },
+        {
+          "source_id": "FISRC-763327155e0458be",
+          "source_url": "https://news.pedaily.cn/202612/573131.shtml",
+          "source_title": "驭算智能完成数千万元Pre-A轮融资，押注世界模型AI Infra",
+          "source_content_hash": "4f90596f8774d800733c94534c4a9d68d746338e04ce94686d01f9142d194770",
+          "quote": "本轮融资领投方赛智伯乐是国内深耕硬科技早期投资的代表性机构",
+          "quote_hash": "a7000ab1f0d116a622cbab1c2a2c073c4c7aadf83a3c08b91bdaecc0c0dcfa32"
         },
         {
           "source_id": "FISRC-0fc87012f374b083",

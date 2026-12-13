@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-13",
-    "currentDate": "2026-12-13",
-    "eventCount": 4736,
+    "latestDataDate": "2026-12-14",
+    "currentDate": "2026-12-14",
+    "eventCount": 4738,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -3766,6 +3766,66 @@
     }
   ],
   "hardwareCatalog": [
+    {
+      "id": "HWC-05dc9b418e4d2645",
+      "snapshotKey": "05dc9b418e4d2645",
+      "snapshotId": "HWS-3b4fb853bbfd6353",
+      "eventId": "EV-b78c07c55bd19d3c",
+      "eventIds": [
+        "EV-b78c07c55bd19d3c"
+      ],
+      "dataDate": "2026-12-14",
+      "date": "2026-12-14",
+      "title": "Samsung",
+      "subject": "Samsung",
+      "productNames": [],
+      "hardwareType": "semiconductor",
+      "factTypes": [
+        "oem_odm"
+      ],
+      "latestValues": {
+        "oem_odm": {
+          "metric_value": "",
+          "unit": "",
+          "fact_ref": "HWF-5b78aa9977b2c8cc"
+        }
+      },
+      "factCount": 1,
+      "snapshotCount": 1,
+      "changes": [],
+      "capacityFacts": [],
+      "supplyFacts": [
+        {
+          "data_date": "2026-12-14",
+          "hardware_fact_id": "HWF-5b78aa9977b2c8cc",
+          "fact_type": "oem_odm",
+          "observed_at": "2026-12-13",
+          "subject_entity_id": "EN-968e2d5b08687bf4",
+          "subject_name": "Samsung",
+          "product_entity_ids": [],
+          "product_names": [],
+          "component_type": "semiconductor",
+          "metric_value": "",
+          "unit": "",
+          "source_quote": "Rebellions 面向数据中心开发的 AI 芯片采用了三星电子的晶圆代工（Foundry）工艺，双方一直保持着合作关系。",
+          "event_refs": [
+            "EV-b78c07c55bd19d3c"
+          ],
+          "claim_ref": "CL-af0a09fa7285e150",
+          "source_refs": [
+            "SA-cfbad60a0bdec10c"
+          ],
+          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-14/hardware-facts.json"
+        }
+      ],
+      "specificationFacts": [],
+      "capexFacts": [],
+      "tags": [],
+      "sourceUrl": "https://www.ithome.com/1/041/175.htm",
+      "entityIds": [
+        "EN-968e2d5b08687bf4"
+      ]
+    },
     {
       "id": "HWC-782ab2ce1688fca9",
       "snapshotKey": "782ab2ce1688fca9",
@@ -22434,27 +22494,27 @@
   ],
   "monitoringFunnel": [
     {
-      "data_date": "2026-12-13",
-      "funnel_id": "LF-6eb3278c23c01b60",
+      "data_date": "2026-12-14",
+      "funnel_id": "LF-2dc9f0e1fe34f7ae",
       "lens": "hardware",
-      "date": "2026-12-13",
+      "date": "2026-12-14",
       "monitoring_paths": [],
-      "raw_documents": 8,
-      "original_sources": 8,
-      "valid_claims": 4,
-      "observations": 0,
-      "canonical_events": 2,
+      "raw_documents": 9,
+      "original_sources": 9,
+      "valid_claims": 8,
+      "observations": 1,
+      "canonical_events": 3,
       "blocker_counts": {
         "event_not_ai_relevant": 5,
         "no_source_bounded_event": 1
       },
       "rates": {
         "original_source_rate": 1,
-        "valid_claim_rate": 0.5,
-        "observation_rate": 0,
-        "event_conversion_rate": 0.5
+        "valid_claim_rate": 0.8888888888888888,
+        "observation_rate": 0.125,
+        "event_conversion_rate": 0.375
       },
-      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-13/monitoring-funnel.json"
+      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-14/monitoring-funnel.json"
     }
   ]
 }

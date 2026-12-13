@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-13",
-    "currentDate": "2026-12-13",
-    "eventCount": 4736,
+    "latestDataDate": "2026-12-14",
+    "currentDate": "2026-12-14",
+    "eventCount": 4738,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -3766,6 +3766,66 @@
     }
   ],
   "hardwareCatalog": [
+    {
+      "id": "HWC-05dc9b418e4d2645",
+      "snapshotKey": "05dc9b418e4d2645",
+      "snapshotId": "HWS-3b4fb853bbfd6353",
+      "eventId": "EV-b78c07c55bd19d3c",
+      "eventIds": [
+        "EV-b78c07c55bd19d3c"
+      ],
+      "dataDate": "2026-12-14",
+      "date": "2026-12-14",
+      "title": "Samsung",
+      "subject": "Samsung",
+      "productNames": [],
+      "hardwareType": "semiconductor",
+      "factTypes": [
+        "oem_odm"
+      ],
+      "latestValues": {
+        "oem_odm": {
+          "metric_value": "",
+          "unit": "",
+          "fact_ref": "HWF-5b78aa9977b2c8cc"
+        }
+      },
+      "factCount": 1,
+      "snapshotCount": 1,
+      "changes": [],
+      "capacityFacts": [],
+      "supplyFacts": [
+        {
+          "data_date": "2026-12-14",
+          "hardware_fact_id": "HWF-5b78aa9977b2c8cc",
+          "fact_type": "oem_odm",
+          "observed_at": "2026-12-13",
+          "subject_entity_id": "EN-968e2d5b08687bf4",
+          "subject_name": "Samsung",
+          "product_entity_ids": [],
+          "product_names": [],
+          "component_type": "semiconductor",
+          "metric_value": "",
+          "unit": "",
+          "source_quote": "Rebellions 面向数据中心开发的 AI 芯片采用了三星电子的晶圆代工（Foundry）工艺，双方一直保持着合作关系。",
+          "event_refs": [
+            "EV-b78c07c55bd19d3c"
+          ],
+          "claim_ref": "CL-af0a09fa7285e150",
+          "source_refs": [
+            "SA-cfbad60a0bdec10c"
+          ],
+          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-14/hardware-facts.json"
+        }
+      ],
+      "specificationFacts": [],
+      "capexFacts": [],
+      "tags": [],
+      "sourceUrl": "https://www.ithome.com/1/041/175.htm",
+      "entityIds": [
+        "EN-968e2d5b08687bf4"
+      ]
+    },
     {
       "id": "HWC-782ab2ce1688fca9",
       "snapshotKey": "782ab2ce1688fca9",
@@ -22435,17 +22495,15 @@
   "events": [
     {
       "id": "EV-ef46f39323ef54a3",
-      "dataDate": "2026-12-13",
+      "dataDate": "2026-12-14",
       "date": "2026-12-11",
       "updatedDate": "2026-12-11",
       "eventType": "funding",
       "eventTypeLabel": "融资",
       "eventGroup": "融资与并购",
-      "status": "pending_verification",
-      "statusLabel": "待核验",
-      "publicationStatus": "pending_verification",
-      "reportedStatus": "completed",
-      "researchDeferral": "research_sources_insufficient",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
       "title": "驭算智能完成数千万元Pre-A轮融资，押注世界模型AI Infra",
       "originalTitle": "",
       "subject": "驭算智能",
@@ -22463,7 +22521,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-57460039f2cca26e"
+          "CL-f45cefd43e9be64c"
         ]
       },
       "missingFields": [],
@@ -22494,7 +22552,7 @@
     },
     {
       "id": "EV-2c494f7ee127e0ec",
-      "dataDate": "2026-12-13",
+      "dataDate": "2026-12-14",
       "date": "2026-12-10",
       "updatedDate": "2026-12-10",
       "eventType": "funding",
@@ -22541,7 +22599,7 @@
     },
     {
       "id": "EV-aa5c9da58e73fc3c",
-      "dataDate": "2026-12-13",
+      "dataDate": "2026-12-14",
       "date": "2026-12-10",
       "updatedDate": "2026-12-10",
       "eventType": "funding",
@@ -22565,7 +22623,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-d2acf94c8ca49716"
+          "CL-96c8d94ab4988ded"
         ]
       },
       "missingFields": [],
@@ -22596,17 +22654,15 @@
     },
     {
       "id": "EV-ba4c85d711e9df98",
-      "dataDate": "2026-12-13",
+      "dataDate": "2026-12-14",
       "date": "2026-12-10",
       "updatedDate": "2026-12-10",
       "eventType": "funding",
       "eventTypeLabel": "融资",
       "eventGroup": "融资与并购",
-      "status": "pending_verification",
-      "statusLabel": "待核验",
-      "publicationStatus": "pending_verification",
-      "reportedStatus": "completed",
-      "researchDeferral": "research_sources_insufficient",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
       "title": "俐玛精测融资数亿元，AI硬件产业链资本集体入局",
       "originalTitle": "",
       "subject": "俐玛精测",
@@ -22622,9 +22678,9 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-4e3ac59ea1933628",
-          "CL-8d4a47dbb079f121",
-          "CL-63f82c4ddb5dd1cb"
+          "CL-a7bbc6a32038d177",
+          "CL-bee704a60ce603e1",
+          "CL-b08332c71873072b"
         ]
       },
       "missingFields": [],
@@ -22775,17 +22831,15 @@
     },
     {
       "id": "EV-4e1cb181ff2e7d0a",
-      "dataDate": "2026-12-13",
+      "dataDate": "2026-12-14",
       "date": "2026-12-09",
       "updatedDate": "2026-12-09",
       "eventType": "funding",
       "eventTypeLabel": "融资",
       "eventGroup": "融资与并购",
-      "status": "pending_verification",
-      "statusLabel": "待核验",
-      "publicationStatus": "pending_verification",
-      "reportedStatus": "completed",
-      "researchDeferral": "research_sources_insufficient",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
       "title": "诺宇医药完成近3亿元B轮及B+轮融资，加速核药核心管线商业化与AI药物研发",
       "originalTitle": "",
       "subject": "诺宇医药",
@@ -22823,7 +22877,7 @@
     },
     {
       "id": "EV-4f3bd24e98da5af9",
-      "dataDate": "2026-12-13",
+      "dataDate": "2026-12-14",
       "date": "2026-12-09",
       "updatedDate": "2026-12-09",
       "eventType": "funding",
@@ -22870,7 +22924,7 @@
     },
     {
       "id": "EV-512c6be25050f301",
-      "dataDate": "2026-12-13",
+      "dataDate": "2026-12-14",
       "date": "2026-12-09",
       "updatedDate": "2026-12-09",
       "eventType": "funding",
@@ -23097,7 +23151,7 @@
     },
     {
       "id": "EV-f76b6b538d73590c",
-      "dataDate": "2026-12-13",
+      "dataDate": "2026-12-14",
       "date": "2026-12-09",
       "updatedDate": "2026-12-09",
       "eventType": "funding",
@@ -23145,17 +23199,15 @@
     },
     {
       "id": "EV-16c693fd8ab7a617",
-      "dataDate": "2026-12-13",
+      "dataDate": "2026-12-14",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
       "eventTypeLabel": "融资",
       "eventGroup": "融资与并购",
-      "status": "pending_verification",
-      "statusLabel": "待核验",
-      "publicationStatus": "pending_verification",
-      "reportedStatus": "completed",
-      "researchDeferral": "research_sources_insufficient",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
       "title": "博辉合生完成数千万元Pre-A轮融资，专注AI+合成生物",
       "originalTitle": "",
       "subject": "博辉合生",
@@ -23287,7 +23339,7 @@
     },
     {
       "id": "EV-4bfd13f08a2dc975",
-      "dataDate": "2026-12-13",
+      "dataDate": "2026-12-14",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -23302,8 +23354,7 @@
       "action": "Raise",
       "object": "$6.5M To Help AI Keep Up with Changes At Work",
       "metrics": [
-        "$6.5 million",
-        "$7.5M"
+        "$6.5 million"
       ],
       "locations": [],
       "missingFields": [],
@@ -23395,7 +23446,7 @@
     },
     {
       "id": "EV-a3c09cf53cad32da",
-      "dataDate": "2026-12-13",
+      "dataDate": "2026-12-14",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -23526,7 +23577,7 @@
     },
     {
       "id": "EV-aed0fab261e78e21",
-      "dataDate": "2026-12-13",
+      "dataDate": "2026-12-14",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -23574,7 +23625,7 @@
     },
     {
       "id": "EV-bdc4b8d4b3cf2a9b",
-      "dataDate": "2026-12-13",
+      "dataDate": "2026-12-14",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -23600,7 +23651,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-567aefee1d231d18"
+          "CL-0804e1a8cad73c28"
         ]
       },
       "missingFields": [],
@@ -23795,6 +23846,52 @@
       "products": [],
       "sourceUrl": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
       "publisher": "www.channelnewsasia.com"
+    },
+    {
+      "id": "EV-2ab722e69c171c07",
+      "dataDate": "2026-12-14",
+      "date": "2026-12-07",
+      "updatedDate": "2026-12-07",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "Lenskart 首轮融资投资 AI 客户互动初创公司 Comify",
+      "originalTitle": "Lenskart backs AI customer engagement startup Comify in maiden funding round",
+      "subject": "Lenskart backs AI customer engagement startup Comify in maiden",
+      "action": "funding round",
+      "object": "Lenskart backs AI customer engagement startup Comify in maiden funding round",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [
+        "object"
+      ],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-a0272738be36f0f4"
+      ],
+      "entityNames": [
+        "Lenskart"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://entrackr.com/snippets/lenskart-backs-ai-customer-engagement-startup-comify-in-maiden-funding-round-12874060",
+      "publisher": "entrackr.com"
     },
     {
       "id": "EV-2b40f6b798d7bbbc",
@@ -332240,6 +332337,91 @@
       "publisher": "fedscoop.com"
     },
     {
+      "id": "EV-b78c07c55bd19d3c",
+      "dataDate": "2026-12-14",
+      "date": "2026-12-13",
+      "updatedDate": "2026-12-13",
+      "eventType": "partnership",
+      "eventTypeLabel": "合作",
+      "eventGroup": "商业合作",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方合作关系有望扩展至股权层面",
+      "originalTitle": "",
+      "subject": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方",
+      "action": "合作",
+      "object": "关系有望扩展至股权层面",
+      "metrics": [
+        "3,000 亿",
+        "15.08 亿"
+      ],
+      "locations": [
+        "韩国"
+      ],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [
+          {
+            "dimensionId": "product_form",
+            "dimensionName": "产品形态",
+            "id": "chip_accelerator",
+            "name": "芯片与加速器",
+            "entityIds": [
+              "EN-968e2d5b08687bf4"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "chip_accelerator",
+          "name": "芯片与加速器",
+          "entityIds": [
+            "EN-968e2d5b08687bf4"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "chip_accelerator",
+          "name": "芯片与加速器",
+          "entityIds": [
+            "EN-968e2d5b08687bf4"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-968e2d5b08687bf4"
+      ],
+      "entityNames": [
+        "Samsung"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.ithome.com/1/041/175.htm",
+      "publisher": "www.ithome.com"
+    },
+    {
       "id": "EV-c5be1ca1072f5c60",
       "dataDate": "2026-12-08",
       "date": "2026-12-01",
@@ -494939,7 +495121,7 @@
     },
     {
       "id": "EV-bd8bd7ec198ab876",
-      "dataDate": "2026-12-13",
+      "dataDate": "2026-12-14",
       "date": "2026-12-12",
       "updatedDate": "2026-12-12",
       "eventType": "ipo_listing",
@@ -494985,7 +495167,7 @@
     },
     {
       "id": "EV-08dcdb357ca0afc3",
-      "dataDate": "2026-12-13",
+      "dataDate": "2026-12-14",
       "date": "2026-12-11",
       "updatedDate": "2026-12-11",
       "eventType": "organization_restructuring",
@@ -495065,7 +495247,7 @@
     },
     {
       "id": "EV-21c992ee54e4f8a9",
-      "dataDate": "2026-12-12",
+      "dataDate": "2026-12-14",
       "date": "2026-12-11",
       "updatedDate": "2026-12-11",
       "eventType": "ipo_listing",
@@ -495195,7 +495377,7 @@
     },
     {
       "id": "EV-b436a155728e5de7",
-      "dataDate": "2026-12-13",
+      "dataDate": "2026-12-14",
       "date": "2026-12-11",
       "updatedDate": "2026-12-11",
       "eventType": "policy_regulation",
@@ -495239,7 +495421,7 @@
     },
     {
       "id": "EV-abe1afeae8357070",
-      "dataDate": "2026-12-13",
+      "dataDate": "2026-12-14",
       "date": "2026-12-10",
       "updatedDate": "2026-12-10",
       "eventType": "organization_people",
@@ -495287,7 +495469,7 @@
     },
     {
       "id": "EV-52c50ef8389115b6",
-      "dataDate": "2026-12-13",
+      "dataDate": "2026-12-14",
       "date": "2026-12-09",
       "updatedDate": "2026-12-09",
       "eventType": "ipo_listing",
