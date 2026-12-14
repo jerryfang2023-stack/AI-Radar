@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-13",
-    "currentDate": "2026-12-13",
-    "eventCount": 4736,
+    "latestDataDate": "2026-12-14",
+    "currentDate": "2026-12-14",
+    "eventCount": 4738,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,19 +61,19 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 3,
+    "current_round_count": 4,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 3,
+    "portfolio_company_count": 4,
     "market_regions": [
       "CN"
     ],
-    "china_market_activity_count": 3,
-    "china_market_company_count": 3,
+    "china_market_activity_count": 4,
+    "china_market_company_count": 4,
     "first_disclosed_at": "2026-01-12",
-    "latest_disclosed_at": "2026-07-02",
+    "latest_disclosed_at": "2026-12-09",
     "role_counts": {
       "historical_or_ambiguous": 1,
-      "participant": 3
+      "participant": 4
     },
     "round_codes": [
       "multi_round",
@@ -87,6 +87,11 @@
         "name": "灵初智能"
       },
       {
+        "entity_id": "EN-ecfb189be9902d9e",
+        "canonical_entity_id": "",
+        "name": "诺宇医药"
+      },
+      {
         "entity_id": "EN-60d2cc785c19e818",
         "canonical_entity_id": "EN-60d2cc785c19e818",
         "name": "三启万物"
@@ -98,6 +103,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-e31b391b9d35b338",
+        "funding_insight_id": "FI-2e0ea1241c04c00a",
+        "event_ids": [
+          "EV-4e1cb181ff2e7d0a"
+        ],
+        "company_entity_id": "EN-ecfb189be9902d9e",
+        "company_canonical_entity_id": "",
+        "company_name": "诺宇医药",
+        "round": "多轮融资",
+        "round_code": "multi_round",
+        "round_original": "多轮融资",
+        "amount_original": "近3亿元",
+        "amount_normalized": {
+          "currency": "CNY",
+          "value": 300000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "approximate",
+          "display_zh": "约 3 亿元"
+        },
+        "announced_at": "2026-12-09",
+        "market_region": "CN",
+        "china_market_match": true,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-299d7355ec6b9e76",
+            "source_url": "https://news.pedaily.cn/202612/573019.shtml",
+            "source_title": "诺宇医药完成近3亿元B轮及B+轮融资，加速核药核心管线商业化与AI药物研发",
+            "source_content_hash": "1f108e09d0251f8474562e86c295f3839bf92c44cdce2406e7b5442be66fd70e",
+            "quote": "本轮融资由锡创投及国联金投和合基金、江苏省战新基金、无锡新区投控集团、三正健康等新股东投资，老股东兴华鼎立等持续加码。",
+            "quote_hash": "b79a9f0da2ccd0479921ccb72ce0d721402f88fd0b20e0cead0e86a8d6562d96"
+          }
+        ]
+      },
       {
         "activity_id": "IA-325950ec653ee32d",
         "funding_insight_id": "FI-b1494fe383b9e92d",
@@ -256,6 +301,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-299d7355ec6b9e76",
+        "source_url": "https://news.pedaily.cn/202612/573019.shtml",
+        "source_title": "诺宇医药完成近3亿元B轮及B+轮融资，加速核药核心管线商业化与AI药物研发",
+        "source_content_hash": "1f108e09d0251f8474562e86c295f3839bf92c44cdce2406e7b5442be66fd70e",
+        "quote": "本轮融资由锡创投及国联金投和合基金、江苏省战新基金、无锡新区投控集团、三正健康等新股东投资，老股东兴华鼎立等持续加码。",
+        "quote_hash": "b79a9f0da2ccd0479921ccb72ce0d721402f88fd0b20e0cead0e86a8d6562d96"
+      },
+      {
         "source_id": "FISRC-a4dbd49c64cb5834",
         "source_url": "https://news.pedaily.cn/202607/565779.shtml",
         "source_title": "VAST完成超10亿元A3轮融资， 聚焦3D大模型及世界模型的算法及应用研究",
@@ -352,16 +405,16 @@
           "source_id": "wuxi_track"
         },
         {
+          "description": "融资来源记录：诺宇医药 · 多轮融资 · 2026-12-09 · 本轮参投 · 近3亿元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-299d7355ec6b9e76"
+        },
+        {
           "description": "融资来源记录：三启万物 · 战略融资 · 2026-07-02 · 本轮参投 · 10亿人民币。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-a4dbd49c64cb5834"
         },
         {
           "description": "融资来源记录：灵初智能 · 多轮融资 · 2026-03-10 · 本轮参投 · 20亿元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-10c7fcf01fad4e2f"
-        },
-        {
-          "description": "融资来源记录：自变量机器人 · A++轮 · 2026-01-12 · 本轮参投 · 10亿元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-449b969616ed1e95"
         }
       ],
       "contacts": [
@@ -427,6 +480,14 @@
           "quote_hash": "3b057b5d53cb1a4ac08cc7d6d726587c5f5a5c503567173c3a5072811c170285"
         },
         {
+          "source_id": "FISRC-299d7355ec6b9e76",
+          "source_url": "https://news.pedaily.cn/202612/573019.shtml",
+          "source_title": "诺宇医药完成近3亿元B轮及B+轮融资，加速核药核心管线商业化与AI药物研发",
+          "source_content_hash": "1f108e09d0251f8474562e86c295f3839bf92c44cdce2406e7b5442be66fd70e",
+          "quote": "本轮融资由锡创投及国联金投和合基金、江苏省战新基金、无锡新区投控集团、三正健康等新股东投资，老股东兴华鼎立等持续加码。",
+          "quote_hash": "b79a9f0da2ccd0479921ccb72ce0d721402f88fd0b20e0cead0e86a8d6562d96"
+        },
+        {
           "source_id": "FISRC-a4dbd49c64cb5834",
           "source_url": "https://news.pedaily.cn/202607/565779.shtml",
           "source_title": "VAST完成超10亿元A3轮融资， 聚焦3D大模型及世界模型的算法及应用研究",
@@ -441,14 +502,6 @@
           "source_content_hash": "20f81c1ca1ce317a8829a288b011283ff55820a5b683df55a4b9078e8f2ce857",
           "quote": "Pre-A轮由 上海国资徐汇资本等 基金领投， 梁溪科创产业二期母基金（博华资本管理）、锡创投等地方国资 ，及 普丰资本、钛铭资本等 市场化基金跟投，多家老股东实现超额跟投。",
           "quote_hash": "95375f30e297229a1ad0438fbc221ee39f1b8ccfa3bd723fe1b08c75fe9bdf74"
-        },
-        {
-          "source_id": "FISRC-449b969616ed1e95",
-          "source_url": "https://www.36kr.com/p/3636080421586182",
-          "source_title": "具身智能开年最大融资，字节红杉领投10亿-36氪",
-          "source_content_hash": "abef77aff9b6b68f",
-          "quote": "这轮融资由字节跳动、红杉中国领投，北京信息产业发展基金、深创投、南山战新投、锡创投等顶级机构与多元地方平台联合参与。",
-          "quote_hash": "2e2b6fbe0aae04e97855fa8f931a0f401d0a69c53851e388313a7896ddefb23e"
         }
       ],
       "last_verified_at": "2026-09-26",

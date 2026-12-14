@@ -43944,7 +43944,148 @@
       "provider": "deepseek",
       "model": "deepseek-flash",
       "generated_at": "2026-12-10T17:23:06.764Z"
+    },
+    "EV-ef46f39323ef54a3": {
+      "id": "EV-ef46f39323ef54a3",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "compute",
+      "subsector_id": "compute-cloud",
+      "product_form_id": "compute",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "rationale": "公司以珠玑智能云等产品提供算力网络与推理优化服务，属AI云与算力服务。",
+      "input_hash": "11de5865884148bdf1352bf07681aace9de501a43c98b60fd184459a0ba94f2c",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-763327155e0458be",
+          "quote": "上海国创驭算人工智能科技有限公司（以下简称\"驭算智能\"）是深耕先进计算网络核心技术的新一代 AI 基础设施服务商，由长三角国家技术创新中心立项，在鹏城国家实验室指导下参与全国一体化算力网建设。"
+        },
+        {
+          "source_id": "FISRC-763327155e0458be",
+          "quote": "驭算智能以珠玑智能云为核心，构建\"平台+插件\"架构，实现算、网、存、调四要素统一管理"
+        },
+        {
+          "source_id": "FISRC-763327155e0458be",
+          "quote": "已经以珠玑智能云、元玑大模型推理服务平台（Token 工厂）、璇玑世界模型运行优化引擎（WSF）三款产品，构建面向世界模型的 AI 基础设施能力体系"
+        },
+        {
+          "source_id": "FISRC-763327155e0458be",
+          "quote": "为海外知名APP的图片生成模型进行优化，等待时间从约 108 秒缩短至约 28 秒；面向头部开源视频生成模型，生成时间从约 545 秒缩短至 29.3 秒，加速约 19 余倍"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-13T17:10:16.095Z"
+    },
+    "EV-ba4c85d711e9df98": {
+      "id": "EV-ba4c85d711e9df98",
+      "scope": "excluded",
+      "exclusion_reason": "not_ai_business",
+      "sector_id": "",
+      "subsector_id": "",
+      "product_form_id": "",
+      "customer_ids": [],
+      "evidence_indices": [
+        0,
+        3,
+        5
+      ],
+      "rationale": "主营X射线与三维CT工业检测设备及服务，证据未体现AI为核心业务。",
+      "input_hash": "63861b460b1b954bab5f5b35c624323019316b02d9d92e76c3b9d6769a3194dd",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-dff25de1c434f943",
+          "quote": "俐玛精密测量技术（苏州）有限公司（下称“俐玛精测”）是工业质量解决方案一站式提供商。"
+        },
+        {
+          "source_id": "FISRC-e5f5688ea0058922",
+          "quote": "一是智能三维CT测量设备，二是X-ray平面检测设备。"
+        },
+        {
+          "source_id": "FISRC-e5f5688ea0058922",
+          "quote": "另外，公司还提供在线检测系统、检测服务、设备租赁和数字化检测解决方案。"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-13T17:10:16.095Z"
+    },
+    "EV-16c693fd8ab7a617": {
+      "id": "EV-16c693fd8ab7a617",
+      "scope": "excluded",
+      "exclusion_reason": "not_ai_business",
+      "sector_id": "",
+      "subsector_id": "",
+      "product_form_id": "",
+      "customer_ids": [],
+      "evidence_indices": [
+        1,
+        2,
+        3
+      ],
+      "rationale": "主营生物基色素与酶制剂产业化，AI仅为研发手段而非交付产品。",
+      "input_hash": "f9289e6ef6fab7096a2e55d8b5fedceb640c4d2ffb2fd7a86725e49f5d1d0cb2",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-de3a82d851dc865f",
+          "quote": "博辉合生成立于2025年，总部位于浙江省杭州市萧山区，是一家专注于生物基材料研发与生物色素产业化的创新型企业。"
+        },
+        {
+          "source_id": "FISRC-7df1cbb9d3539b8f",
+          "quote": "“博蓝” 是生物蓝色素，面向纺织染整中的靛蓝染色需求，可作为传统化学合成靛蓝的生物基替代方案；“博红”“博黄” 分别覆盖红色系与黄色系需求，既可单独使用，也可用于拼色配色，适配棉、麻、牛仔等面料的染色工艺；“博黑” 是生物合成黑色素，可用于彩妆等着色用途。"
+        },
+        {
+          "source_id": "FISRC-7df1cbb9d3539b8f",
+          "quote": "在酶制剂板块，公司以生物酶制剂为主，产品通过微生物发酵方式制备，围绕纺织湿加工的前处理、染色及后整理环节进行布局，覆盖退浆、精练、抛光整理、染后净洗等多道工序用酶。"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-13T17:10:16.095Z"
+    },
+    "EV-4e1cb181ff2e7d0a": {
+      "id": "EV-4e1cb181ff2e7d0a",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "industry",
+      "subsector_id": "life-sciences",
+      "product_form_id": "",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        2,
+        6
+      ],
+      "rationale": "主营创新核药研发与临床管线，AI核药平台服务于药物研发。",
+      "input_hash": "c7e332eef43a8942ad63a3f5e3513beef40318444321e640d059985659e3adee",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-299d7355ec6b9e76",
+          "quote": "无锡诺宇医药科技股份有限公司（以下简称“诺宇医药”）是一家处于临床试验后期阶段的创新核药企业"
+        },
+        {
+          "source_id": "FISRC-299d7355ec6b9e76",
+          "quote": "迭代肾癌管线68Ga-NYM096为中国首 个获FDA突破性疗法和快速通道双认定的原研核药"
+        },
+        {
+          "source_id": "FISRC-299d7355ec6b9e76",
+          "quote": "公司将继续投入并打造面向临床转化的 AI 核药研发平台，以配体、连接子及核素适配的协同优化为核心，融合药物研发、实验评价能力，构建“AI设计—实验验证—数据回流—模型优化”的干湿闭环"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-13T17:10:16.095Z"
     }
   },
-  "generated_at": "2026-12-10T17:23:06.764Z"
+  "generated_at": "2026-12-13T17:10:16.096Z"
 }
