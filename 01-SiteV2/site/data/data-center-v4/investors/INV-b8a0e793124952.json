@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-14",
-    "currentDate": "2026-12-14",
-    "eventCount": 4738,
+    "latestDataDate": "2026-12-15",
+    "currentDate": "2026-12-15",
+    "eventCount": 4743,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -56,6 +56,7 @@
     "id": "INV-b8a0e793124952",
     "name": "Andreessen Horowitz",
     "aliases": [
+      "Andreessen Horowitz(a16z)",
       "a16z",
       "Andreessen Horowitz (A16z)",
       "Andreessen Horowitz (a16z)"
@@ -65,9 +66,9 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 54,
+    "current_round_count": 56,
     "historical_or_ambiguous_count": 11,
-    "portfolio_company_count": 49,
+    "portfolio_company_count": 51,
     "market_regions": [
       "CN",
       "GLOBAL"
@@ -75,11 +76,11 @@
     "china_market_activity_count": 1,
     "china_market_company_count": 1,
     "first_disclosed_at": "2023-04-27",
-    "latest_disclosed_at": "2026-12-09",
+    "latest_disclosed_at": "2026-12-12",
     "role_counts": {
       "co_lead": 5,
       "historical_or_ambiguous": 11,
-      "lead": 26,
+      "lead": 28,
       "participant": 23
     },
     "round_codes": [
@@ -161,6 +162,16 @@
         "entity_id": "EN-4968d0cf3b24d26d",
         "canonical_entity_id": "",
         "name": "Exa"
+      },
+      {
+        "entity_id": "EN-adf49e6e4131629c",
+        "canonical_entity_id": "",
+        "name": "Formal"
+      },
+      {
+        "entity_id": "EN-d2e21ce756f1c7bc",
+        "canonical_entity_id": "",
+        "name": "Formal"
       },
       {
         "entity_id": "EN-b92231fc15698337",
@@ -344,6 +355,86 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-d98d9ea1eb708f56",
+        "funding_insight_id": "FI-faee183939cd16ce",
+        "event_ids": [
+          "EV-b2b8c5a03d358e0c"
+        ],
+        "company_entity_id": "EN-adf49e6e4131629c",
+        "company_canonical_entity_id": "",
+        "company_name": "Formal",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount_original": "3500万美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 35000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "3500 万美元"
+        },
+        "announced_at": "2026-12-12",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-495ce58e936c44ae",
+            "source_url": "https://cn.tradingview.com/news/panews:04b7b2072e3f9:0/",
+            "source_title": "AI网络安全初创公司Formal完成3500万美元A轮融资，a16z领投，YC等参投",
+            "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+            "quote": "由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投",
+            "quote_hash": "1653aae5e3409d1b7bbcd0ab1c3cccad97b55a1273c544bf871e3aca8d65d6e7"
+          }
+        ]
+      },
+      {
+        "activity_id": "IA-19166c182d80d4b4",
+        "funding_insight_id": "FI-c6f0ea4db2fc686c",
+        "event_ids": [
+          "EV-0b95d5b767740edb"
+        ],
+        "company_entity_id": "EN-d2e21ce756f1c7bc",
+        "company_canonical_entity_id": "",
+        "company_name": "Formal",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount_original": "3500万美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 35000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "3500 万美元"
+        },
+        "announced_at": "2026-12-09",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-9ac85b26a1399bd5",
+            "source_url": "https://www.sohu.com/a/1112119893_121423427",
+            "source_title": "AI安全创企Formal获3500万美元A轮融资",
+            "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+            "quote": "由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投",
+            "quote_hash": "62bae3db7425389aace48f9c2caf609a29328b0fadb45be4a54fb1bce0a9d4d8"
+          }
+        ]
+      },
       {
         "activity_id": "IA-c1c2af5a045ba6d2",
         "funding_insight_id": "FI-50fcb7c468d8b526",
@@ -2963,6 +3054,22 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-495ce58e936c44ae",
+        "source_url": "https://cn.tradingview.com/news/panews:04b7b2072e3f9:0/",
+        "source_title": "AI网络安全初创公司Formal完成3500万美元A轮融资，a16z领投，YC等参投",
+        "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+        "quote": "由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投",
+        "quote_hash": "1653aae5e3409d1b7bbcd0ab1c3cccad97b55a1273c544bf871e3aca8d65d6e7"
+      },
+      {
+        "source_id": "FISRC-9ac85b26a1399bd5",
+        "source_url": "https://www.sohu.com/a/1112119893_121423427",
+        "source_title": "AI安全创企Formal获3500万美元A轮融资",
+        "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+        "quote": "由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投",
+        "quote_hash": "62bae3db7425389aace48f9c2caf609a29328b0fadb45be4a54fb1bce0a9d4d8"
+      },
+      {
         "source_id": "FISRC-f2944333fc3d4fb9",
         "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
         "source_title": "AI 药物发现初创公司 Valkai 在获得 Sequoia、Index、a16z 投资后估值达 $1.5B",
@@ -3620,12 +3727,16 @@
           "source_id": "a16z_about"
         },
         {
-          "description": "融资来源记录：Valkai · B轮 · 2026-12-09 · 本轮参投 · 未披露。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-f2944333fc3d4fb9"
+          "description": "融资来源记录：Formal · A轮 · 2026-12-12 · 本轮领投 · 3500万美元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-495ce58e936c44ae"
         },
         {
-          "description": "融资来源记录：World Mechanics · 预种子轮 · 2026-12-09 · 本轮领投 · $30 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-943c5e21e1fbae6d"
+          "description": "融资来源记录：Formal · A轮 · 2026-12-09 · 本轮领投 · 3500万美元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-9ac85b26a1399bd5"
+        },
+        {
+          "description": "融资来源记录：Valkai · B轮 · 2026-12-09 · 本轮参投 · 未披露。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-f2944333fc3d4fb9"
         }
       ],
       "contacts": [
@@ -3733,28 +3844,28 @@
           "quote_hash": "e99e0a75d100056586e1a241fc521ff6d9da626d9a7fcf9ab6dd36440c63b9bb"
         },
         {
+          "source_id": "FISRC-495ce58e936c44ae",
+          "source_url": "https://cn.tradingview.com/news/panews:04b7b2072e3f9:0/",
+          "source_title": "AI网络安全初创公司Formal完成3500万美元A轮融资，a16z领投，YC等参投",
+          "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+          "quote": "由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投",
+          "quote_hash": "1653aae5e3409d1b7bbcd0ab1c3cccad97b55a1273c544bf871e3aca8d65d6e7"
+        },
+        {
+          "source_id": "FISRC-9ac85b26a1399bd5",
+          "source_url": "https://www.sohu.com/a/1112119893_121423427",
+          "source_title": "AI安全创企Formal获3500万美元A轮融资",
+          "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+          "quote": "由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投",
+          "quote_hash": "62bae3db7425389aace48f9c2caf609a29328b0fadb45be4a54fb1bce0a9d4d8"
+        },
+        {
           "source_id": "FISRC-f2944333fc3d4fb9",
           "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
           "source_title": "AI 药物发现初创公司 Valkai 在获得 Sequoia、Index、a16z 投资后估值达 $1.5B",
           "source_content_hash": "62b165c81bb8cff4c195725b686ab0a38fc21e2ead9c2f5c763e02c58d5d74be",
           "quote": "what makes Valkai notable is the big-name funds backing it: Sequoia Capital, Andreessen Horowitz and Index Ventures.",
           "quote_hash": "53ed8bc9d3e81a39967703c62aff227ced5a0413b4194a494c9f7149435ec700"
-        },
-        {
-          "source_id": "FISRC-943c5e21e1fbae6d",
-          "source_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-          "source_title": "World Mechanics 以 3000 万美元启动，深入探究驱动机器人的 AI",
-          "source_content_hash": "7981f3e769201636bab94f4becd4124227686185c8346f69b89edf5fb6cef7e6",
-          "quote": "They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others.",
-          "quote_hash": "a2729754847a1c048b2e13e0da5e29c9908078cb4c30f898b9cdae01bee7fa24"
-        },
-        {
-          "source_id": "FISRC-e24afbe4e1be0dc6",
-          "source_url": "https://a16z.com/announcement/investing-in-world-mechanics/",
-          "source_title": "Investing in World Mechanics",
-          "source_content_hash": "82908992b89a8fcc",
-          "quote": "That’s why we’re excited to lead World Mechanics’ $30 million pre-seed round.",
-          "quote_hash": "297acdc8e8a07fc1c9f12baac1a5954bc9d676e518b3bc202b3cf53500120a84"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -3765,7 +3876,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[54].role": {
+        "activities[56].role": {
           "text": "Seed / Series A 参投（2024年9月）",
           "source_hash": "c3411402f1e86d2923c68d0e84abce44f0b95f63b0018ba2043bab5a9d621936",
           "provider": "deepseek",
@@ -3773,7 +3884,7 @@
           "translated_at": "2026-10-06T00:56:36.371Z",
           "status": "translated"
         },
-        "activities[57].role": {
+        "activities[59].role": {
           "text": "Series D 参投",
           "source_hash": "b636fc29b68473bb47cbe6b906d501c0f7179b98e1550da39b2b1200a5ed7904",
           "provider": "deepseek",

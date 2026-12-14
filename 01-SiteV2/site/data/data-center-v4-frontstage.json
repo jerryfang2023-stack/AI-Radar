@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-14",
-    "currentDate": "2026-12-14",
-    "eventCount": 4738,
+    "latestDataDate": "2026-12-15",
+    "currentDate": "2026-12-15",
+    "eventCount": 4743,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -156,8 +156,113 @@
   },
   "events": [
     {
+      "id": "EV-b2b8c5a03d358e0c",
+      "dataDate": "2026-12-15",
+      "date": "2026-12-12",
+      "updatedDate": "2026-12-12",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "AI网络安全初创公司Formal完成3500万美元A轮融资，a16z领投，YC等参投",
+      "originalTitle": "",
+      "subject": "AI网络安全初创公司Formal",
+      "action": "完成3500万美元A轮融资",
+      "object": "，a16z领投，YC等参投",
+      "metrics": [
+        "3500万",
+        "4000万"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [
+          {
+            "dimensionId": "use_case",
+            "dimensionName": "应用场景",
+            "id": "security_operations",
+            "name": "安全运营",
+            "entityIds": [
+              "EN-adf49e6e4131629c"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "security_operations",
+          "name": "安全运营",
+          "entityIds": [
+            "EN-adf49e6e4131629c"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "security_operations",
+          "name": "安全运营",
+          "entityIds": [
+            "EN-adf49e6e4131629c"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-adf49e6e4131629c"
+      ],
+      "entityNames": [
+        "AI网络安全初创公司Formal"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-defc8cd87a7a3ef5",
+          "subject": "AI网络安全初创公司Formal",
+          "object": "，a16z领投，YC等参投",
+          "quote": "AI网络安全初创公司Formal完成3500万美元A轮融资，a16z领投，YC等参投"
+        },
+        {
+          "id": "CL-65db5949fb7ee099",
+          "subject": "AI网络安全初创公司Formal",
+          "object": "，a16z领投，YC等参投",
+          "quote": "PANews 12月12日消息，据TechCrunch报道，AI网络安全初创公司Formal宣布完成3500万美元A轮融资，由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投，公司累计融资额约4000万美元。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-faa0fbe10fa88331",
+          "publisher": "cn.tradingview.com",
+          "url": "https://cn.tradingview.com/news/panews:04b7b2072e3f9:0/"
+        }
+      ],
+      "sourceUrl": "https://cn.tradingview.com/news/panews:04b7b2072e3f9:0/",
+      "publisher": "cn.tradingview.com",
+      "sourceExcerpt": "AI网络安全初创公司Formal完成3500万美元A轮融资，a16z领投，YC等参投"
+    },
+    {
       "id": "EV-ef46f39323ef54a3",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-11",
       "updatedDate": "2026-12-11",
       "eventType": "funding",
@@ -183,7 +288,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-f45cefd43e9be64c"
+          "CL-18332a1ce45200c3"
         ]
       },
       "missingFields": [],
@@ -211,7 +316,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-f45cefd43e9be64c",
+          "id": "CL-18332a1ce45200c3",
           "subject": "驭算智能",
           "object": "，押注世界模型AI Infra",
           "quote": "投资界（ID：pedaily2012）12月11日消息，驭算智能宣布完成数千万元Pre-A轮融资，本轮融资获得风险投资、产业资本与政府资金等多方支持，所募资金将全部用于世界模型AI Infra 方向的研发及市场投入，覆盖世界模型运行优化核心技术、异构算力调度、模型与芯片适配等方向。"
@@ -230,7 +335,7 @@
     },
     {
       "id": "EV-2c494f7ee127e0ec",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-10",
       "updatedDate": "2026-12-10",
       "eventType": "funding",
@@ -243,7 +348,7 @@
       "originalTitle": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
       "subject": "Conduct",
       "action": "funding",
-      "object": "$100 million funding round led by Iconiq",
+      "object": "$100 million funding round led by Iconiq at a $1.35 billion valuation",
       "metrics": [
         "$100 million",
         "$1.35 billion"
@@ -274,32 +379,26 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-bfdf3834e5dfa400",
+          "id": "CL-a9384496b1d8180e",
           "subject": "Conduct",
-          "object": "$100 million funding round led by Iconiq",
-          "quote": "Conduct, a startup founded by three former Palantir executives to help large enterprises use AI to understand and update their software, has raised $100 million in a new funding round led by Iconiq."
-        },
-        {
-          "id": "CL-783979bfcaae6d8d",
-          "subject": "Conduct",
-          "object": "$1.35 billion valuation",
-          "quote": "The round values the company at $1.35 billion after the investment."
+          "object": "$100 million funding round led by Iconiq at a $1.35 billion valuation",
+          "quote": "Conduct, a startup founded by three former Palantir executives to help large enterprises use AI to understand and update their software, has raised $100 million in a new funding round led by Iconiq. The round values the company at $1.35 billion after the investment."
         }
       ],
       "sources": [
         {
-          "id": "SA-884474da33218840",
+          "id": "SA-c936c34402be3332",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
         }
       ],
       "sourceUrl": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
       "publisher": "techcrunch.com",
-      "sourceExcerpt": "Conduct, a startup founded by three former Palantir executives to help large enterprises use AI to understand and update their software, has raised $100 million in a new funding round led by Iconiq."
+      "sourceExcerpt": "Conduct, a startup founded by three former Palantir executives to help large enterprises use AI to understand and update their software, has raised $100 million in a new funding round led by Iconiq. The round values the company at $1.35 billion after the investment."
     },
     {
       "id": "EV-aa5c9da58e73fc3c",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-10",
       "updatedDate": "2026-12-10",
       "eventType": "funding",
@@ -323,7 +422,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-96c8d94ab4988ded"
+          "CL-fefbf2022245e0e6"
         ]
       },
       "missingFields": [],
@@ -351,7 +450,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-96c8d94ab4988ded",
+          "id": "CL-fefbf2022245e0e6",
           "subject": "LongCore AI",
           "object": "，加速AI芯片设计平台研发与商业化",
           "quote": "投资界（ID：pedaily2012）12月10日消息，LongCore AI宣布完成天使轮融资，本轮投资由梅花创投领投。"
@@ -370,7 +469,7 @@
     },
     {
       "id": "EV-ba4c85d711e9df98",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-10",
       "updatedDate": "2026-12-10",
       "eventType": "funding",
@@ -394,9 +493,9 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-a7bbc6a32038d177",
-          "CL-bee704a60ce603e1",
-          "CL-b08332c71873072b"
+          "CL-12139ecf0dc8187d",
+          "CL-87758b3caca16cbc",
+          "CL-7046a875146a1deb"
         ]
       },
       "missingFields": [],
@@ -424,19 +523,19 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-a7bbc6a32038d177",
+          "id": "CL-12139ecf0dc8187d",
           "subject": "俐玛精测",
           "object": "数亿元，AI硬件产业链资本集体入局",
           "quote": "投资界（ID：pedaily2012）12月10日消息，俐玛精测已于近日完成新一轮股权变更，对应规模数亿的融资正式完成工商登记。"
         },
         {
-          "id": "CL-bee704a60ce603e1",
+          "id": "CL-87758b3caca16cbc",
           "subject": "俐玛精测",
           "object": "数亿元，AI硬件产业链资本集体入局",
           "quote": "本次俐玛精测的融资，意味着国产高端制造的国产替代，正在向更细分、更上游的纵深领域推进。"
         },
         {
-          "id": "CL-b08332c71873072b",
+          "id": "CL-7046a875146a1deb",
           "subject": "俐玛精测",
           "object": "数亿元，AI硬件产业链资本集体入局",
           "quote": "沈小平投资界融资国产替代工业CT俐玛精测"
@@ -452,6 +551,219 @@
       "sourceUrl": "https://news.pedaily.cn/202612/573085.shtml",
       "publisher": "news.pedaily.cn",
       "sourceExcerpt": "投资界（ID：pedaily2012）12月10日消息，俐玛精测已于近日完成新一轮股权变更，对应规模数亿的融资正式完成工商登记。"
+    },
+    {
+      "id": "EV-e2819759f45780b8",
+      "dataDate": "2026-12-15",
+      "date": "2026-12-10",
+      "updatedDate": "2026-12-10",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "AI通话基础设施公司AgentPhone获450万美元种子轮融资",
+      "originalTitle": "",
+      "subject": "AI通话基础设施公司AgentPhone获450万美元种子轮",
+      "action": "融资",
+      "object": "AI通话基础设施公司AgentPhone获450万美元种子轮融资",
+      "metrics": [
+        "450万"
+      ],
+      "locations": [],
+      "missingFields": [
+        "object"
+      ],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-35a5b1a4f0adbc2e"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-35a5b1a4f0adbc2e"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-35a5b1a4f0adbc2e"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-35a5b1a4f0adbc2e"
+      ],
+      "entityNames": [
+        "AI通话基础设施公司AgentPhone获450万美元种子轮"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-ff2f7d7b83e7b0f6",
+          "subject": "AI通话基础设施公司AgentPhone获450万美元种子轮",
+          "object": "AI通话基础设施公司AgentPhone获450万美元种子轮融资",
+          "quote": "AI通话基础设施公司AgentPhone获450万美元种子轮融资"
+        },
+        {
+          "id": "CL-083e9e948abbe7be",
+          "subject": "AI通话基础设施公司AgentPhone获450万美元种子轮",
+          "object": "IT时代网12月10日消息，AI智能体通话基础设施公司AgentPhone宣布获得450万美元种子轮融资。",
+          "quote": "IT时代网12月10日消息，AI智能体通话基础设施公司AgentPhone宣布获得450万美元种子轮融资。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-5e06a98020c6b3e0",
+          "publisher": "www.sohu.com",
+          "url": "https://www.sohu.com/a/1112668957_121423427"
+        }
+      ],
+      "sourceUrl": "https://www.sohu.com/a/1112668957_121423427",
+      "publisher": "www.sohu.com",
+      "sourceExcerpt": "AI通话基础设施公司AgentPhone获450万美元种子轮融资"
+    },
+    {
+      "id": "EV-0b95d5b767740edb",
+      "dataDate": "2026-12-15",
+      "date": "2026-12-09",
+      "updatedDate": "2026-12-09",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "AI安全创企Formal获3500万美元A轮融资",
+      "originalTitle": "",
+      "subject": "AI安全创企Formal获3500万美元A轮",
+      "action": "融资",
+      "object": "AI安全创企Formal获3500万美元A轮融资",
+      "metrics": [
+        "3500万",
+        "4000万"
+      ],
+      "locations": [],
+      "missingFields": [
+        "object"
+      ],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [
+          {
+            "dimensionId": "use_case",
+            "dimensionName": "应用场景",
+            "id": "security_operations",
+            "name": "安全运营",
+            "entityIds": [
+              "EN-d2e21ce756f1c7bc"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "security_operations",
+          "name": "安全运营",
+          "entityIds": [
+            "EN-d2e21ce756f1c7bc"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "security_operations",
+          "name": "安全运营",
+          "entityIds": [
+            "EN-d2e21ce756f1c7bc"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-d2e21ce756f1c7bc"
+      ],
+      "entityNames": [
+        "AI安全创企Formal获3500万美元A轮"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-a52cdd66a18938c7",
+          "subject": "AI安全创企Formal获3500万美元A轮",
+          "object": "AI安全创企Formal获3500万美元A轮融资",
+          "quote": "AI安全创企Formal获3500万美元A轮融资"
+        },
+        {
+          "id": "CL-03351438b0558014",
+          "subject": "AI安全创企Formal获3500万美元A轮",
+          "object": "IT时代网12月9日消息，网络安全创企Formal宣布完成3500万美元A轮融资，由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投，公司累计融资约4000万美元。",
+          "quote": "IT时代网12月9日消息，网络安全创企Formal宣布完成3500万美元A轮融资，由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投，公司累计融资约4000万美元。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-873a0ba8e4722e23",
+          "publisher": "www.sohu.com",
+          "url": "https://www.sohu.com/a/1112119893_121423427"
+        }
+      ],
+      "sourceUrl": "https://www.sohu.com/a/1112119893_121423427",
+      "publisher": "www.sohu.com",
+      "sourceExcerpt": "AI安全创企Formal获3500万美元A轮融资"
     },
     {
       "id": "EV-1195205dd1ae16ad",
@@ -620,7 +932,7 @@
     },
     {
       "id": "EV-4e1cb181ff2e7d0a",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-09",
       "updatedDate": "2026-12-09",
       "eventType": "funding",
@@ -663,7 +975,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-69a869db825bd7fc",
+          "id": "CL-b569876ed657adae",
           "subject": "诺宇医药",
           "object": "，加速核药核心管线商业化与AI药物研发",
           "quote": "投资界（ID：pedaily2012）12月9日消息，诺宇医药宣布完成近3亿元B轮及B+轮融资。"
@@ -682,7 +994,7 @@
     },
     {
       "id": "EV-4f3bd24e98da5af9",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-09",
       "updatedDate": "2026-12-09",
       "eventType": "funding",
@@ -695,7 +1007,7 @@
       "originalTitle": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
       "subject": "Valkai",
       "action": "funding",
-      "object": "Series B funding round valuing company at $1.5 billion",
+      "object": "Series B funding round valuing the company at $1.5 billion",
       "metrics": [
         "$1.5 billion",
         "$250 million"
@@ -726,13 +1038,13 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-f8fa2a714ac26adb",
+          "id": "CL-342906d1ca6f5a8a",
           "subject": "Valkai",
-          "object": "Series B funding round valuing company at $1.5 billion",
+          "object": "Series B funding round valuing the company at $1.5 billion",
           "quote": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B funding round on Wednesday that values the nearly two-year-old company at $1.5 billion, TechCrunch has confirmed."
         },
         {
-          "id": "CL-e03eeeb51483b1c1",
+          "id": "CL-be88e6feb56c9d5e",
           "subject": "Valkai",
           "object": "more than $250 million raised",
           "quote": "While the company didn’t reveal the amount it raised in this round, it says it’s now raised more than $250 million."
@@ -740,7 +1052,7 @@
       ],
       "sources": [
         {
-          "id": "SA-dbca14409427cd05",
+          "id": "SA-e93881d931034963",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
         }
@@ -751,7 +1063,7 @@
     },
     {
       "id": "EV-512c6be25050f301",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-09",
       "updatedDate": "2026-12-09",
       "eventType": "funding",
@@ -794,15 +1106,15 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-52def3f19c66dfa1",
+          "id": "CL-02ffa416dffad29e",
           "subject": "AgentPhone",
-          "object": "$4.5 million seed funding",
+          "object": "$4.5 million in seed funding",
           "quote": "Now the company is announcing that it’s raised $4.5 million in seed funding to expand its business."
         }
       ],
       "sources": [
         {
-          "id": "SA-41ca685ebec60ed4",
+          "id": "SA-57d306aa8187b21b",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
         }
@@ -1037,7 +1349,7 @@
     },
     {
       "id": "EV-f76b6b538d73590c",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-09",
       "updatedDate": "2026-12-09",
       "eventType": "funding",
@@ -1082,13 +1394,13 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-55cae8848dd6fc7f",
+          "id": "CL-2d21426c0a1f3bd3",
           "subject": "World Mechanics",
           "object": "$30 million pre-seed round led by a16z with participation from Radical Ventures, Laude Ventures, and others",
           "quote": "They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others."
         },
         {
-          "id": "CL-0200ad0a7463b570",
+          "id": "CL-26de1e49f4efb141",
           "subject": "World Mechanics",
           "object": "$30 million pre-seed round led by a16z with participation from Radical Ventures, Laude Ventures, and others",
           "quote": "They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others."
@@ -1096,12 +1408,12 @@
       ],
       "sources": [
         {
-          "id": "SA-6aa91fced830d414",
+          "id": "SA-6f7026e440c1a8ef",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
         },
         {
-          "id": "SA-dd5863ca49f041fc",
+          "id": "SA-106971f2bb24c86b",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
         }
@@ -1112,7 +1424,7 @@
     },
     {
       "id": "EV-16c693fd8ab7a617",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -1155,7 +1467,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-463df2008df79ad3",
+          "id": "CL-e2a6d6d07809ee27",
           "subject": "博辉合生",
           "object": "，专注AI+合成生物",
           "quote": "投资界（ID：pedaily2012）12月8日消息，博辉合生完成数千万元Pre-A轮融资。"
@@ -1300,7 +1612,7 @@
     },
     {
       "id": "EV-4bfd13f08a2dc975",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -1347,7 +1659,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-7db704872a3ddcf2",
+          "id": "CL-bc2ed4f6ea4b4666",
           "subject": "Exclusive: Ex-Meta Engineers",
           "object": "$6.5M To Help AI Keep Up with Changes At Work",
           "quote": "ContextPath, a London-based startup founded by two former Meta engineers who helped build WhatsApp Business Messaging, has raised $6.5 million in its first outside funding round, it tells Crunchbase News exclusively."
@@ -1355,7 +1667,7 @@
       ],
       "sources": [
         {
-          "id": "SA-1d4f2a83a26ef1a1",
+          "id": "SA-5bb9bbf8037a8c9f",
           "publisher": "news.crunchbase.com",
           "url": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/"
         }
@@ -1439,7 +1751,7 @@
     },
     {
       "id": "EV-a3c09cf53cad32da",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -1482,15 +1794,15 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-86a91338c6466537",
+          "id": "CL-2862e76f027e72ac",
           "subject": "Concept",
-          "object": "$18 million in seed funding",
+          "object": "$18 million seed funding",
           "quote": "It emerged from stealth on Tuesday with $18 million in seed funding."
         }
       ],
       "sources": [
         {
-          "id": "SA-9713aefa0cacd7de",
+          "id": "SA-a342f741f5594b71",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
         }
@@ -1602,7 +1914,7 @@
     },
     {
       "id": "EV-aed0fab261e78e21",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -1647,7 +1959,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-e4de7af60211dd8c",
+          "id": "CL-f0901aed517fa42b",
           "subject": "Grubhub co-founder’s AI-native food-ordering startup Bites",
           "object": "$6M",
           "quote": "Bites, an AI-native food ordering platform, has raised $6 million in a seed funding round led by Google Ventures to fuel its national expansion, even as the company says it doesn’t actually need the capital to grow."
@@ -1655,7 +1967,7 @@
       ],
       "sources": [
         {
-          "id": "SA-a4c54eff5ba945dd",
+          "id": "SA-fb9f73f366114ae9",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
         }
@@ -1666,7 +1978,7 @@
     },
     {
       "id": "EV-bdc4b8d4b3cf2a9b",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -1692,7 +2004,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-0804e1a8cad73c28"
+          "CL-e3614460b74de3c5"
         ]
       },
       "missingFields": [],
@@ -1720,7 +2032,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-0804e1a8cad73c28",
+          "id": "CL-e3614460b74de3c5",
           "subject": "首发| 莫界科技",
           "object": "10亿：造出最轻有显AI眼镜",
           "quote": "投资界获悉，有显AI眼镜核心光学技术提供商莫界科技相继完成A轮、B轮融资，总金额达10亿元。"
@@ -362927,7 +363239,7 @@
     },
     {
       "id": "EV-b78c07c55bd19d3c",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-13",
       "updatedDate": "2026-12-13",
       "eventType": "partnership",
@@ -363009,25 +363321,25 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-514d43c910127086",
+          "id": "CL-1abfa79f051e2b09",
           "subject": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方",
           "object": "关系有望扩展至股权层面",
           "quote": "三星电子此前已与 Rebellions 在半导体生产领域展开合作。"
         },
         {
-          "id": "CL-af0a09fa7285e150",
+          "id": "CL-5ec2e36da08955f9",
           "subject": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方",
           "object": "关系有望扩展至股权层面",
           "quote": "Rebellions 面向数据中心开发的 AI 芯片采用了三星电子的晶圆代工（Foundry）工艺，双方一直保持着合作关系。"
         },
         {
-          "id": "CL-162e018cb09d6c4d",
+          "id": "CL-21abf33325b7eacc",
           "subject": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方",
           "object": "关系有望扩展至股权层面",
           "quote": "如果此次投资顺利完成，三星电子与 Rebellions 的合作关系有望进一步扩展至股权层面。"
         },
         {
-          "id": "CL-918f95ec094e0fc6",
+          "id": "CL-a6192a7e82e3368a",
           "subject": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方",
           "object": "关系有望扩展至股权层面",
           "quote": "IT之家 12 月 13 日消息，据韩媒 ChosunBiz 今天报道，三星电子正考虑向韩国 AI 芯片设计企业 Rebellions 投资约 3,000 亿韩元（IT之家注：现汇率约合 15.08 亿元人民币），以获取该公司的股权。"
@@ -384300,6 +384612,173 @@
       "sourceUrl": "https://markets.ft.com/data/announce/detail?dockey=1330-1001130978en-33HTR88M4N3TCG5HLKBIGEHTEH",
       "publisher": "markets.ft.com",
       "sourceExcerpt": "Stellantis and Mistral AI Expand Their Collaboration to Accelerate Enterprise-Wide AI Adoption"
+    },
+    {
+      "id": "EV-f5d5ad148d74395a",
+      "dataDate": "2026-12-15",
+      "date": "2026-12-11",
+      "updatedDate": "2026-12-11",
+      "eventType": "service_change",
+      "eventTypeLabel": "服务变更",
+      "eventGroup": "模型、产品与服务",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "报道称英伟达 AI 商业模式大调整，从卖铲子转向收租金",
+      "originalTitle": "",
+      "subject": "英伟达",
+      "action": "service_change",
+      "object": "商业模式（从直接出售芯片改为出租算力）",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [
+          {
+            "dimensionId": "deployment_model",
+            "dimensionName": "部署形态",
+            "id": "cloud",
+            "name": "云端",
+            "entityIds": [
+              "EN-8d4321d936320802"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "deployment_model",
+          "dimensionName": "部署形态",
+          "id": "cloud",
+          "name": "云端",
+          "entityIds": [
+            "EN-8d4321d936320802"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "deployment_model",
+          "dimensionName": "部署形态",
+          "id": "cloud",
+          "name": "云端",
+          "entityIds": [
+            "EN-8d4321d936320802"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-8d4321d936320802"
+      ],
+      "entityNames": [
+        "NVIDIA"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-c5e50cb912289f32",
+          "subject": "英伟达",
+          "object": "商业模式（从直接出售芯片改为出租算力）",
+          "quote": "英伟达计划调整商业模式，不再向“区域云服务商”直接出售芯片，改为出租算力，意味着从“卖铲子”转向“收租金”。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-24899ea0ce8cc7fa",
+          "publisher": "www.ithome.com",
+          "url": "https://www.ithome.com/1/040/421.htm"
+        }
+      ],
+      "sourceUrl": "https://www.ithome.com/1/040/421.htm",
+      "publisher": "www.ithome.com",
+      "sourceExcerpt": "英伟达计划调整商业模式，不再向“区域云服务商”直接出售芯片，改为出租算力，意味着从“卖铲子”转向“收租金”。"
+    },
+    {
+      "id": "EV-35e786edcb3d5621",
+      "dataDate": "2026-12-15",
+      "date": "2026-12-08",
+      "updatedDate": "2026-12-08",
+      "eventType": "model_release",
+      "eventTypeLabel": "模型发布",
+      "eventGroup": "模型、产品与服务",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "资本重点聚焦，AI制药如何重塑创新药产业？",
+      "originalTitle": "",
+      "subject": "盐酸伊司特韦片",
+      "action": "model_release",
+      "object": "国内AI辅助研发原创药正式获批上市",
+      "metrics": [],
+      "locations": [],
+      "marketScope": {
+        "market_region": "CN",
+        "china_market_match": true,
+        "china_market_basis": [
+          "event_market"
+        ],
+        "source_registry_ids": [],
+        "claim_refs": [
+          "CL-58bedee855cb472c"
+        ]
+      },
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-81e7f2a5ae833563"
+      ],
+      "entityNames": [
+        "盐酸伊司特韦片"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-58bedee855cb472c",
+          "subject": "盐酸伊司特韦片",
+          "object": "国内AI辅助研发原创药正式获批上市",
+          "quote": "国内AI辅助研发原创药盐酸伊司特韦片正式获批上市"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-d0e5c5d97e04118c",
+          "publisher": "finance.sina.cn",
+          "url": "https://finance.sina.cn/2026-12-08/detail-inkcmkmi3087711.d.html?vt=4&wm=2290?p$p&cid=76568&node_id=76568"
+        }
+      ],
+      "sourceUrl": "https://finance.sina.cn/2026-12-08/detail-inkcmkmi3087711.d.html?vt=4&wm=2290?p$p&cid=76568&node_id=76568",
+      "publisher": "finance.sina.cn",
+      "sourceExcerpt": "国内AI辅助研发原创药盐酸伊司特韦片正式获批上市"
     },
     {
       "id": "EV-77e060005938aaf5",
@@ -577878,7 +578357,7 @@
     },
     {
       "id": "EV-bd8bd7ec198ab876",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-12",
       "updatedDate": "2026-12-12",
       "eventType": "ipo_listing",
@@ -577921,19 +578400,19 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-f7d0407bfeef4d19",
+          "id": "CL-459271d0f72d197d",
           "subject": "又一 AI 巨无霸冲刺上市：OpenAI 最快明年初敲钟，有望刷新人类史上",
           "object": "纪录",
           "quote": "IT之家 12 月 12 日消息，科技媒体 Business Insider 今天（12 月 12 日）发布博文，报道称 OpenAI 正在加速推进上市进程，乐观预估可在 2027 年上半年完成上市，并有可能刷新人类 IPO 上市纪录。"
         },
         {
-          "id": "CL-9b2db1cb5f6042f7",
+          "id": "CL-adedaeb0cc1c7b5c",
           "subject": "又一 AI 巨无霸冲刺上市：OpenAI 最快明年初敲钟，有望刷新人类史上",
           "object": "纪录",
           "quote": "知情人士透露，OpenAI 公司已私下向 IPO 行业人士表示，对 2027 年上半年完成上市持乐观态度，并力争最早在 2027 年初做好上市准备。"
         },
         {
-          "id": "CL-3abfa4bfee8483ca",
+          "id": "CL-71f8934ab07bd9cf",
           "subject": "又一 AI 巨无霸冲刺上市：OpenAI 最快明年初敲钟，有望刷新人类史上",
           "object": "纪录",
           "quote": "借助 IPO，公司也有望接入体量更大的公开资本市场，为算力采购与业务扩张补充资金弹药。"
@@ -578228,7 +578707,7 @@
     },
     {
       "id": "EV-b436a155728e5de7",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-11",
       "updatedDate": "2026-12-11",
       "eventType": "policy_regulation",
@@ -578269,10 +578748,16 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-9290241ef9f5e533",
+          "id": "CL-73ad90be3d2d5cd2",
           "subject": "Anthropic",
           "object": "catastrophic risk rating for automated AI research raised from \"low\" to \"uncertain\"",
-          "quote": "the company has raised its catastrophic risk rating for automated AI research from \"low\" to \"uncertain.\""
+          "quote": "As a result, the company has raised its catastrophic risk rating for automated AI research from \"low\" to \"uncertain.\""
+        },
+        {
+          "id": "CL-7e697b28fd8ec05a",
+          "subject": "Anthropic",
+          "object": "14-day waiting period before researchers can use new flagship models for capability research",
+          "quote": "The company is also testing a 14-day waiting period before researchers can use new flagship models for capability research."
         }
       ],
       "sources": [
@@ -578284,11 +578769,11 @@
       ],
       "sourceUrl": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
       "publisher": "the-decoder.com",
-      "sourceExcerpt": "the company has raised its catastrophic risk rating for automated AI research from \"low\" to \"uncertain.\""
+      "sourceExcerpt": "As a result, the company has raised its catastrophic risk rating for automated AI research from \"low\" to \"uncertain.\""
     },
     {
       "id": "EV-abe1afeae8357070",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-10",
       "updatedDate": "2026-12-10",
       "eventType": "organization_people",
@@ -578322,27 +578807,19 @@
       "classifications": [],
       "displayTags": [],
       "entityIds": [
-        "EN-c70eca6b0f88f44d",
-        "EN-7d3194f79e645c42"
+        "EN-c70eca6b0f88f44d"
       ],
       "entityNames": [
-        "Anthropic",
-        "OpenAI"
+        "Anthropic"
       ],
       "productName": "",
       "products": [],
       "claims": [
         {
-          "id": "CL-a6eace3b324a2de9",
+          "id": "CL-7cf0851d1f979e72",
           "subject": "达里奥·阿莫代伊",
           "object": "《时代》2026年度人物",
-          "quote": "美国《时代》杂志（TIME）公布了 2026 年度人物，Anthropic 联合创始人兼 CEO 达里奥 · 阿莫代伊（Dario Amodei）当选。"
-        },
-        {
-          "id": "CL-e98d4e994f1ab5ee",
-          "subject": "达里奥·阿莫代伊与丹妮拉·阿莫代伊等人",
-          "object": "Anthropic",
-          "quote": "他与妹妹丹妮拉 · 阿莫代伊（Daniela Amodei）等人离开 OpenAI，于 2021 年共同创立 Anthropic"
+          "quote": "当地时间 12 月 10 日，美国《时代》杂志（TIME）公布了 2026 年度人物，Anthropic 联合创始人兼 CEO 达里奥 · 阿莫代伊（Dario Amodei）当选。"
         }
       ],
       "sources": [
@@ -578354,11 +578831,11 @@
       ],
       "sourceUrl": "https://www.ithome.com/1/040/150.htm",
       "publisher": "www.ithome.com",
-      "sourceExcerpt": "美国《时代》杂志（TIME）公布了 2026 年度人物，Anthropic 联合创始人兼 CEO 达里奥 · 阿莫代伊（Dario Amodei）当选。"
+      "sourceExcerpt": "当地时间 12 月 10 日，美国《时代》杂志（TIME）公布了 2026 年度人物，Anthropic 联合创始人兼 CEO 达里奥 · 阿莫代伊（Dario Amodei）当选。"
     },
     {
       "id": "EV-52c50ef8389115b6",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-09",
       "updatedDate": "2026-12-09",
       "eventType": "ipo_listing",
@@ -578401,7 +578878,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-ce43724ab188bdfb",
+          "id": "CL-6e7fef61c40cfefd",
           "subject": "Anthropic",
           "object": "public listing raising more than $100 billion",
           "quote": "The industry also notched the largest IPO on record when Anthropic last month went public, raising more than $100 billion in the process."
@@ -578409,7 +578886,7 @@
       ],
       "sources": [
         {
-          "id": "SA-07650a925f90d77c",
+          "id": "SA-3d8c84ff3a6ec1a8",
           "publisher": "news.crunchbase.com",
           "url": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/"
         }
@@ -638372,8 +638849,8 @@
       "sourceType": "organization_candidate",
       "aliases": [],
       "tags": [
-        "智能体",
         "安全运营",
+        "智能体",
         "具身智能",
         "模型",
         "芯片与加速器"
@@ -638908,7 +639385,7 @@
         "EV-8654cc0faeb02d14"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relatedEntityIds": [
         "EN-4d748ebd71af03a7",
         "EN-240389f4b730bad4",
@@ -639250,8 +639727,8 @@
         "Arcade.dev"
       ],
       "tags": [
-        "智能体",
         "安全运营",
+        "智能体",
         "基础设施与算力",
         "企业用户",
         "开发者"
@@ -640440,8 +640917,8 @@
         "谷歌"
       ],
       "tags": [
-        "智能体",
         "安全运营",
+        "智能体",
         "具身智能",
         "模型",
         "医疗与生命科学"
@@ -640779,7 +641256,7 @@
         "EV-ecfc552af7344d65"
       ],
       "firstSeen": "2025-10-09",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relatedEntityIds": [
         "EN-4d748ebd71af03a7",
         "EN-307557d99a7eb726",
@@ -640925,8 +641402,8 @@
         "谷歌DeepMind"
       ],
       "tags": [
-        "智能体",
         "安全运营",
+        "智能体",
         "具身智能",
         "模型",
         "芯片与加速器"
@@ -641178,8 +641655,8 @@
       "sourceType": "organization_candidate",
       "aliases": [],
       "tags": [
-        "智能体",
         "安全运营",
+        "智能体",
         "模型",
         "软件开发",
         "金融服务"
@@ -641884,7 +642361,7 @@
         "EV-8fcecabca2e92b40"
       ],
       "firstSeen": "2026-01-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relatedEntityIds": [
         "EN-af54bb0c9a39eb30",
         "EN-62503b0d3dcfd096",
@@ -641933,8 +642410,8 @@
         "微软"
       ],
       "tags": [
-        "智能体",
         "安全运营",
+        "智能体",
         "模型",
         "制造业",
         "企业用户"
@@ -642508,8 +642985,8 @@
         "英伟达"
       ],
       "tags": [
-        "智能体",
         "安全运营",
+        "智能体",
         "具身智能",
         "模型",
         "芯片与加速器"
@@ -642673,6 +643150,7 @@
         "EV-436bf00fedf6288d",
         "EV-4faa2bcf2e42e60c",
         "EV-58c1cc3749294649",
+        "EV-f5d5ad148d74395a",
         "EV-6d4311291e4a0956",
         "EV-20063f151f5c9892",
         "EV-6f6d5ec3dab0651c",
@@ -642852,7 +643330,7 @@
         "EV-0b49d637d7c07ce0"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relatedEntityIds": [
         "EN-240389f4b730bad4",
         "EN-9fbf261b62c1d7c0",
@@ -642961,8 +643439,8 @@
       "sourceType": "organization_candidate",
       "aliases": [],
       "tags": [
-        "智能体",
         "安全运营",
+        "智能体",
         "模型",
         "芯片与加速器",
         "医疗与生命科学"
@@ -643418,7 +643896,6 @@
         "EV-00834dd71037c7cc",
         "EV-bd8bd7ec198ab876",
         "EV-21c992ee54e4f8a9",
-        "EV-abe1afeae8357070",
         "EV-5085da61040c388b",
         "EV-57717e60d7a07800",
         "EV-215a5f752b8afea5",
@@ -643558,7 +644035,7 @@
         "EV-e8e47f4bb528e107"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relatedEntityIds": [
         "EN-3a7bd3e2360a3d29",
         "EN-968e2d5b08687bf4",
@@ -644287,8 +644764,8 @@
         "MCP AI"
       ],
       "tags": [
-        "智能体",
         "安全运营",
+        "智能体",
         "餐饮与酒店",
         "医疗与生命科学",
         "金融服务"
@@ -644310,8 +644787,8 @@
       "sourceType": "organization_candidate",
       "aliases": [],
       "tags": [
-        "智能体",
-        "安全运营"
+        "安全运营",
+        "智能体"
       ],
       "eventIds": [
         "EV-1492451202cc5928",
@@ -644493,7 +644970,7 @@
         "EV-5271985bba70f3d1"
       ],
       "firstSeen": "2026-01-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relatedEntityIds": [
         "EN-7d3194f79e645c42",
         "EN-c04bd5ebd10ab696",
@@ -681558,6 +682035,7 @@
       "id": "INV-b8a0e793124952",
       "name": "Andreessen Horowitz",
       "aliases": [
+        "Andreessen Horowitz(a16z)",
         "a16z",
         "Andreessen Horowitz (A16z)",
         "Andreessen Horowitz (a16z)"
@@ -681567,9 +682045,9 @@
       "investor_kind_label": "投资机构",
       "classification_confidence": "evidence_bounded",
       "collection_status": "evidence_backed",
-      "current_round_count": 54,
+      "current_round_count": 56,
       "historical_or_ambiguous_count": 11,
-      "portfolio_company_count": 49,
+      "portfolio_company_count": 51,
       "market_regions": [
         "CN",
         "GLOBAL"
@@ -681577,11 +682055,11 @@
       "china_market_activity_count": 1,
       "china_market_company_count": 1,
       "first_disclosed_at": "2023-04-27",
-      "latest_disclosed_at": "2026-12-09",
+      "latest_disclosed_at": "2026-12-12",
       "role_counts": {
         "co_lead": 5,
         "historical_or_ambiguous": 11,
-        "lead": 26,
+        "lead": 28,
         "participant": 23
       },
       "round_codes": [
@@ -681655,12 +682133,16 @@
             "source_id": "a16z_about"
           },
           {
-            "description": "融资来源记录：Valkai · B轮 · 2026-12-09 · 本轮参投 · 未披露。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-f2944333fc3d4fb9"
+            "description": "融资来源记录：Formal · A轮 · 2026-12-12 · 本轮领投 · 3500万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-495ce58e936c44ae"
           },
           {
-            "description": "融资来源记录：World Mechanics · 预种子轮 · 2026-12-09 · 本轮领投 · $30 million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-943c5e21e1fbae6d"
+            "description": "融资来源记录：Formal · A轮 · 2026-12-09 · 本轮领投 · 3500万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-9ac85b26a1399bd5"
+          },
+          {
+            "description": "融资来源记录：Valkai · B轮 · 2026-12-09 · 本轮参投 · 未披露。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-f2944333fc3d4fb9"
           }
         ],
         "contacts": [
@@ -681768,28 +682250,28 @@
             "quote_hash": "e99e0a75d100056586e1a241fc521ff6d9da626d9a7fcf9ab6dd36440c63b9bb"
           },
           {
+            "source_id": "FISRC-495ce58e936c44ae",
+            "source_url": "https://cn.tradingview.com/news/panews:04b7b2072e3f9:0/",
+            "source_title": "AI网络安全初创公司Formal完成3500万美元A轮融资，a16z领投，YC等参投",
+            "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+            "quote": "由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投",
+            "quote_hash": "1653aae5e3409d1b7bbcd0ab1c3cccad97b55a1273c544bf871e3aca8d65d6e7"
+          },
+          {
+            "source_id": "FISRC-9ac85b26a1399bd5",
+            "source_url": "https://www.sohu.com/a/1112119893_121423427",
+            "source_title": "AI安全创企Formal获3500万美元A轮融资",
+            "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+            "quote": "由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投",
+            "quote_hash": "62bae3db7425389aace48f9c2caf609a29328b0fadb45be4a54fb1bce0a9d4d8"
+          },
+          {
             "source_id": "FISRC-f2944333fc3d4fb9",
             "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
             "source_title": "AI 药物发现初创公司 Valkai 在获得 Sequoia、Index、a16z 投资后估值达 $1.5B",
             "source_content_hash": "62b165c81bb8cff4c195725b686ab0a38fc21e2ead9c2f5c763e02c58d5d74be",
             "quote": "what makes Valkai notable is the big-name funds backing it: Sequoia Capital, Andreessen Horowitz and Index Ventures.",
             "quote_hash": "53ed8bc9d3e81a39967703c62aff227ced5a0413b4194a494c9f7149435ec700"
-          },
-          {
-            "source_id": "FISRC-943c5e21e1fbae6d",
-            "source_url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-            "source_title": "World Mechanics 以 3000 万美元启动，深入探究驱动机器人的 AI",
-            "source_content_hash": "7981f3e769201636bab94f4becd4124227686185c8346f69b89edf5fb6cef7e6",
-            "quote": "They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others.",
-            "quote_hash": "a2729754847a1c048b2e13e0da5e29c9908078cb4c30f898b9cdae01bee7fa24"
-          },
-          {
-            "source_id": "FISRC-e24afbe4e1be0dc6",
-            "source_url": "https://a16z.com/announcement/investing-in-world-mechanics/",
-            "source_title": "Investing in World Mechanics",
-            "source_content_hash": "82908992b89a8fcc",
-            "quote": "That’s why we’re excited to lead World Mechanics’ $30 million pre-seed round.",
-            "quote_hash": "297acdc8e8a07fc1c9f12baac1a5954bc9d676e518b3bc202b3cf53500120a84"
           }
         ],
         "last_verified_at": "2026-09-25",
@@ -681798,7 +682280,7 @@
         "coverage_status": "researched",
         "coverage_note": "本档案包含官网、本人公开资料或一手披露核验内容；详细来源和原文摘录见下方。"
       },
-      "activity_count": 65,
+      "activity_count": 67,
       "portfolio_companies": [
         {
           "entity_id": "EN-572e31f55b6ac1b1",
@@ -681863,6 +682345,66 @@
       ],
       "latest_activities": [
         {
+          "activity_id": "IA-d98d9ea1eb708f56",
+          "funding_insight_id": "FI-faee183939cd16ce",
+          "event_ids": [
+            "EV-b2b8c5a03d358e0c"
+          ],
+          "company_entity_id": "EN-adf49e6e4131629c",
+          "company_canonical_entity_id": "",
+          "company_name": "Formal",
+          "round": "A轮",
+          "round_code": "series_a",
+          "round_original": "A轮",
+          "amount_original": "3500万美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 35000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "3500 万美元"
+          },
+          "announced_at": "2026-12-12",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮领投",
+          "role_code": "lead"
+        },
+        {
+          "activity_id": "IA-19166c182d80d4b4",
+          "funding_insight_id": "FI-c6f0ea4db2fc686c",
+          "event_ids": [
+            "EV-0b95d5b767740edb"
+          ],
+          "company_entity_id": "EN-d2e21ce756f1c7bc",
+          "company_canonical_entity_id": "",
+          "company_name": "Formal",
+          "round": "A轮",
+          "round_code": "series_a",
+          "round_original": "A轮",
+          "amount_original": "3500万美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 35000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "3500 万美元"
+          },
+          "announced_at": "2026-12-09",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮领投",
+          "role_code": "lead"
+        },
+        {
           "activity_id": "IA-c1c2af5a045ba6d2",
           "funding_insight_id": "FI-50fcb7c468d8b526",
           "event_ids": [
@@ -681891,66 +682433,6 @@
           "scope": "current_round",
           "role": "本轮参投",
           "role_code": "participant"
-        },
-        {
-          "activity_id": "IA-756387dc7bdb7f8f",
-          "funding_insight_id": "FI-0fd145dd5e1b9885",
-          "event_ids": [
-            "EV-f76b6b538d73590c"
-          ],
-          "company_entity_id": "EN-151e58a831306903",
-          "company_canonical_entity_id": "",
-          "company_name": "World Mechanics",
-          "round": "预种子轮",
-          "round_code": "pre_seed",
-          "round_original": "预种子轮",
-          "amount_original": "$30 million",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 30000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "3000 万美元"
-          },
-          "announced_at": "2026-12-09",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮领投",
-          "role_code": "lead"
-        },
-        {
-          "activity_id": "IA-00281fd980e67eaa",
-          "funding_insight_id": "FI-ed7479bf6142cb5f",
-          "event_ids": [
-            "EV-cf9db2fb3b102aad"
-          ],
-          "company_entity_id": "EN-26cb2c8fc68d615a",
-          "company_canonical_entity_id": "",
-          "company_name": "World Mechanics",
-          "round": "预种子轮",
-          "round_code": "pre_seed",
-          "round_original": "预种子轮",
-          "amount_original": "$30 million",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 30000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "3000 万美元"
-          },
-          "announced_at": "2026-12-09",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮领投",
-          "role_code": "lead"
         }
       ],
       "translations": {
@@ -681994,20 +682476,20 @@
       "investor_kind_label": "投资机构",
       "classification_confidence": "evidence_bounded",
       "collection_status": "evidence_backed",
-      "current_round_count": 46,
+      "current_round_count": 48,
       "historical_or_ambiguous_count": 11,
-      "portfolio_company_count": 45,
+      "portfolio_company_count": 47,
       "market_regions": [
         "GLOBAL"
       ],
       "china_market_activity_count": 0,
       "china_market_company_count": 0,
       "first_disclosed_at": "2016-03",
-      "latest_disclosed_at": "2026-12-09",
+      "latest_disclosed_at": "2026-12-12",
       "role_counts": {
         "historical_or_ambiguous": 11,
         "lead": 4,
-        "participant": 42
+        "participant": 44
       },
       "round_codes": [
         "multi_round",
@@ -682059,16 +682541,16 @@
             "source_id": "yc_press"
           },
           {
+            "description": "融资来源记录：Formal · A轮 · 2026-12-12 · 本轮参投 · 3500万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-495ce58e936c44ae"
+          },
+          {
             "description": "融资来源记录：AgentPhone · 种子轮 · 2026-12-09 · 本轮参投 · $4.5 million。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-1d6d97387a99dea4"
           },
           {
-            "description": "融资来源记录：Formal · A轮 · 2026-12-08 · 本轮参投 · $35 million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-996b8597496bdd44"
-          },
-          {
-            "description": "融资来源记录：LiteLLM（Berrie AI Incorporated） · 轮次未披露 · 2026-12-08 · 本轮参投 · $24.7M。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-0592ab34c3969048"
+            "description": "融资来源记录：Formal · A轮 · 2026-12-09 · 本轮参投 · 3500万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-9ac85b26a1399bd5"
           }
         ],
         "contacts": [
@@ -682112,6 +682594,14 @@
             "quote_hash": "4ed4875e0047c94acb0efae75ec6e5f47b2b446f507a0d444211c08edd926a82"
           },
           {
+            "source_id": "FISRC-495ce58e936c44ae",
+            "source_url": "https://cn.tradingview.com/news/panews:04b7b2072e3f9:0/",
+            "source_title": "AI网络安全初创公司Formal完成3500万美元A轮融资，a16z领投，YC等参投",
+            "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+            "quote": "由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投",
+            "quote_hash": "1653aae5e3409d1b7bbcd0ab1c3cccad97b55a1273c544bf871e3aca8d65d6e7"
+          },
+          {
             "source_id": "FISRC-1d6d97387a99dea4",
             "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
             "source_title": "AgentPhone 融资 450 万美元，为 AI 智能体提供专属电话号码",
@@ -682120,20 +682610,12 @@
             "quote_hash": "daa22cb8d53180da6799e6f9ebab7f529d756f11fb8b8ad9ed71d50ee404a5df"
           },
           {
-            "source_id": "FISRC-996b8597496bdd44",
-            "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
-            "source_title": "Formal 完成由 a16z 领投的 3500 万美元 A 轮融资，以保障 AI 智能体对企业数据的访问安全",
-            "source_content_hash": "93cb1effcfd6538284a08e67eda0e31282ee148937466d58903d9239125d846d",
-            "quote": "Formal today announced a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital.",
-            "quote_hash": "809f84c96c1701402181f1f89330a64b2bc67077f40c1bb683f57208504d9941"
-          },
-          {
-            "source_id": "FISRC-0592ab34c3969048",
-            "source_url": "https://www.prnewswire.com/news-releases/litellm-raises-24-7m-led-by-kleiner-perkins-to-become-the-control-layer-for-enterprise-ai-302960566.html",
-            "source_title": "LiteLLM 获 Kleiner Perkins 领投 2470 万美元融资，成为企业 AI 的控制层",
-            "source_content_hash": "77e834b52ccb81df0a39975706e1910c418883d7bfe3cae6fab3f97e68560263",
-            "quote": "Other participating investors include First Harmonic, Y Combinator, Gravity Fund and Pioneer Fund.",
-            "quote_hash": "eec05dca9e5d02a0290f52dab7f0607f035425f2d986cf66852177f747753ac6"
+            "source_id": "FISRC-9ac85b26a1399bd5",
+            "source_url": "https://www.sohu.com/a/1112119893_121423427",
+            "source_title": "AI安全创企Formal获3500万美元A轮融资",
+            "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+            "quote": "由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投",
+            "quote_hash": "62bae3db7425389aace48f9c2caf609a29328b0fadb45be4a54fb1bce0a9d4d8"
           }
         ],
         "last_verified_at": "2026-09-25",
@@ -682142,7 +682624,7 @@
         "coverage_status": "researched",
         "coverage_note": "本档案包含官网、本人公开资料或一手披露核验内容；详细来源和原文摘录见下方。"
       },
-      "activity_count": 57,
+      "activity_count": 59,
       "portfolio_companies": [
         {
           "entity_id": "EN-95fb1fa9a88b393c",
@@ -682195,17 +682677,47 @@
           "name": "Flai"
         },
         {
-          "entity_id": "EN-b92231fc15698337",
+          "entity_id": "EN-adf49e6e4131629c",
           "canonical_entity_id": "",
           "name": "Formal"
         },
         {
-          "entity_id": "EN-21b747de22dbb757",
+          "entity_id": "EN-d2e21ce756f1c7bc",
           "canonical_entity_id": "",
-          "name": "Garage"
+          "name": "Formal"
         }
       ],
       "latest_activities": [
+        {
+          "activity_id": "IA-79747ec7c30ee0f6",
+          "funding_insight_id": "FI-faee183939cd16ce",
+          "event_ids": [
+            "EV-b2b8c5a03d358e0c"
+          ],
+          "company_entity_id": "EN-adf49e6e4131629c",
+          "company_canonical_entity_id": "",
+          "company_name": "Formal",
+          "round": "A轮",
+          "round_code": "series_a",
+          "round_original": "A轮",
+          "amount_original": "3500万美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 35000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "3500 万美元"
+          },
+          "announced_at": "2026-12-12",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        },
         {
           "activity_id": "IA-6796320c7be8c3b8",
           "funding_insight_id": "FI-f4ac534070abc198",
@@ -682237,19 +682749,18 @@
           "role_code": "participant"
         },
         {
-          "activity_id": "IA-206716bbf52e5fe8",
-          "funding_insight_id": "FI-1de8ea2824e5a96b",
+          "activity_id": "IA-7931c8dcd8dd5c48",
+          "funding_insight_id": "FI-c6f0ea4db2fc686c",
           "event_ids": [
-            "EV-1195205dd1ae16ad",
-            "EV-348c7f80ca41f62e"
+            "EV-0b95d5b767740edb"
           ],
-          "company_entity_id": "EN-b92231fc15698337",
+          "company_entity_id": "EN-d2e21ce756f1c7bc",
           "company_canonical_entity_id": "",
           "company_name": "Formal",
           "round": "A轮",
           "round_code": "series_a",
           "round_original": "A轮",
-          "amount_original": "$35 million",
+          "amount_original": "3500万美元",
           "amount_normalized": {
             "currency": "USD",
             "value": 35000000,
@@ -682259,40 +682770,10 @@
             "status": "exact",
             "display_zh": "3500 万美元"
           },
-          "announced_at": "2026-12-08",
+          "announced_at": "2026-12-09",
           "market_region": "GLOBAL",
           "china_market_match": false,
           "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant"
-        },
-        {
-          "activity_id": "IA-52ad0ca849d3c29d",
-          "funding_insight_id": "FI-0d9e80134b1469a6",
-          "event_ids": [
-            "EV-18d4155f504180ba"
-          ],
-          "company_entity_id": "EN-dcc8d7506b63db23",
-          "company_canonical_entity_id": "",
-          "company_name": "LiteLLM（Berrie AI Incorporated）",
-          "round": "轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "轮次未披露",
-          "amount_original": "$24.7M",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 24700000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "2470 万美元"
-          },
-          "announced_at": "2026-12-08",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "partially_disclosed",
           "scope": "current_round",
           "role": "本轮参投",
           "role_code": "participant"
@@ -686928,6 +687409,304 @@
       }
     },
     {
+      "id": "INV-5f293d18e41f5e",
+      "name": "Thrive Capital",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 16,
+      "historical_or_ambiguous_count": 2,
+      "portfolio_company_count": 15,
+      "market_regions": [
+        "CN",
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 1,
+      "china_market_company_count": 1,
+      "first_disclosed_at": "2023-06-28",
+      "latest_disclosed_at": "2026-12-12",
+      "role_counts": {
+        "co_lead": 3,
+        "historical_or_ambiguous": 2,
+        "lead": 3,
+        "participant": 10
+      },
+      "round_codes": [
+        "seed",
+        "series_a",
+        "series_b",
+        "series_c",
+        "series_d",
+        "series_f",
+        "undisclosed"
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "summary": "Thrive Capital 官网介绍其投资并创建互联网、软件及技术赋能型企业，官方联系页列出纽约办公室及通用联系邮箱。其公开页面未在本次核验范围内披露可比较的基金业绩或完整组合指标。",
+        "facts": [
+          {
+            "field": "investment_focus",
+            "label": "官方业务描述",
+            "value": "投资并创建互联网、软件和技术赋能型企业。",
+            "source_id": "thrive_info"
+          },
+          {
+            "field": "headquarters",
+            "label": "官方联系页地点",
+            "value": "New York, New York。",
+            "source_id": "thrive_contact"
+          }
+        ],
+        "milestones": [],
+        "current_roles": [],
+        "career": [],
+        "education": [],
+        "experience_summary": "官网公开内容支持其为科技领域投资机构，并提供一般联络渠道；未从第三方报道推断未披露的基金规模、个人履历或回报表现。",
+        "track_record": [
+          {
+            "description": "融资来源记录：Formal · A轮 · 2026-12-12 · 本轮参投 · 3500万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-495ce58e936c44ae"
+          },
+          {
+            "description": "融资来源记录：Formal · A轮 · 2026-12-09 · 本轮参投 · 3500万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-9ac85b26a1399bd5"
+          },
+          {
+            "description": "融资来源记录：Formal · A轮 · 2026-12-08 · 本轮参投 · $35 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-996b8597496bdd44"
+          }
+        ],
+        "contacts": [
+          {
+            "kind": "email",
+            "label": "一般联络邮箱",
+            "value": "info@thrivecap.com",
+            "url": "https://www.thrivecap.com/contact",
+            "source_id": "thrive_contact"
+          },
+          {
+            "kind": "email",
+            "label": "媒体与评论联络",
+            "value": "pr@thrivecap.com",
+            "url": "https://www.thrivecap.com/contact",
+            "source_id": "thrive_contact"
+          },
+          {
+            "kind": "website",
+            "label": "官方网站",
+            "value": "thrivecap.com",
+            "url": "https://www.thrivecap.com/info",
+            "source_id": "thrive_info"
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "thrive_info",
+            "source_url": "https://www.thrivecap.com/info",
+            "source_title": "Thrive Capital - Info",
+            "source_content_hash": "f539412765f87a7c88555a9a776771a2757327697821b31f01323089f1abdfdd",
+            "quote": "Thrive Capital builds and invests in internet, software, and technology-enabled companies.",
+            "quote_hash": "c01132b389067d72c5e1d69ac68fedeed5f9b81bd3e848012e1982d9d3a797df"
+          },
+          {
+            "source_id": "thrive_contact",
+            "source_url": "https://www.thrivecap.com/contact",
+            "source_title": "Thrive Capital - Contact",
+            "source_content_hash": "113890d3680a02e95f3144d7bdf6a3e2822b611aa7469ab25c538e2d18a3b2e2",
+            "quote": "General correspondence: info@thrivecap.com. New York, New York.",
+            "quote_hash": "bf8f75c2a6fb056494a728ec92284b1773f900b34abf39f6e24f5a9f07235291"
+          },
+          {
+            "source_id": "FISRC-495ce58e936c44ae",
+            "source_url": "https://cn.tradingview.com/news/panews:04b7b2072e3f9:0/",
+            "source_title": "AI网络安全初创公司Formal完成3500万美元A轮融资，a16z领投，YC等参投",
+            "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+            "quote": "由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投",
+            "quote_hash": "1653aae5e3409d1b7bbcd0ab1c3cccad97b55a1273c544bf871e3aca8d65d6e7"
+          },
+          {
+            "source_id": "FISRC-9ac85b26a1399bd5",
+            "source_url": "https://www.sohu.com/a/1112119893_121423427",
+            "source_title": "AI安全创企Formal获3500万美元A轮融资",
+            "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+            "quote": "由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投",
+            "quote_hash": "62bae3db7425389aace48f9c2caf609a29328b0fadb45be4a54fb1bce0a9d4d8"
+          },
+          {
+            "source_id": "FISRC-996b8597496bdd44",
+            "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+            "source_title": "Formal 完成由 a16z 领投的 3500 万美元 A 轮融资，以保障 AI 智能体对企业数据的访问安全",
+            "source_content_hash": "93cb1effcfd6538284a08e67eda0e31282ee148937466d58903d9239125d846d",
+            "quote": "Formal today announced a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital.",
+            "quote_hash": "809f84c96c1701402181f1f89330a64b2bc67077f40c1bb683f57208504d9941"
+          }
+        ],
+        "last_verified_at": "2026-09-26",
+        "identity_status": "verified",
+        "coverage_status": "researched",
+        "coverage_note": "本档案包含官网、本人公开资料或一手披露核验内容；详细来源和原文摘录见下方。"
+      },
+      "activity_count": 18,
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-77a82bb9aafc81d9",
+          "canonical_entity_id": "",
+          "name": "Ellis AI"
+        },
+        {
+          "entity_id": "EN-adf49e6e4131629c",
+          "canonical_entity_id": "",
+          "name": "Formal"
+        },
+        {
+          "entity_id": "EN-d2e21ce756f1c7bc",
+          "canonical_entity_id": "",
+          "name": "Formal"
+        },
+        {
+          "entity_id": "EN-b92231fc15698337",
+          "canonical_entity_id": "",
+          "name": "Formal"
+        },
+        {
+          "entity_id": "EN-8da5eafb322ee86e",
+          "canonical_entity_id": "",
+          "name": "Fractile"
+        },
+        {
+          "entity_id": "EN-79c0b01d7258dd9a",
+          "canonical_entity_id": "",
+          "name": "Isomorphic Labs"
+        },
+        {
+          "entity_id": "EN-f1c097b0522496da",
+          "canonical_entity_id": "",
+          "name": "Isomorphic Labs"
+        },
+        {
+          "entity_id": "EN-a2039b2db07c1ad6",
+          "canonical_entity_id": "",
+          "name": "Isomorphic Labs"
+        },
+        {
+          "entity_id": "EN-37799d436602eaf1",
+          "canonical_entity_id": "",
+          "name": "Isomorphic Labs"
+        },
+        {
+          "entity_id": "EN-37f52323f7361ee9",
+          "canonical_entity_id": "",
+          "name": "Isomorphic Labs"
+        },
+        {
+          "entity_id": "EN-e960687a2eca9de3",
+          "canonical_entity_id": "",
+          "name": "Mesh Optical Technologies"
+        },
+        {
+          "entity_id": "EN-7d3194f79e645c42",
+          "canonical_entity_id": "EN-7d3194f79e645c42",
+          "name": "OpenAI"
+        }
+      ],
+      "latest_activities": [
+        {
+          "activity_id": "IA-bc31120310a63e04",
+          "funding_insight_id": "FI-faee183939cd16ce",
+          "event_ids": [
+            "EV-b2b8c5a03d358e0c"
+          ],
+          "company_entity_id": "EN-adf49e6e4131629c",
+          "company_canonical_entity_id": "",
+          "company_name": "Formal",
+          "round": "A轮",
+          "round_code": "series_a",
+          "round_original": "A轮",
+          "amount_original": "3500万美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 35000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "3500 万美元"
+          },
+          "announced_at": "2026-12-12",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        },
+        {
+          "activity_id": "IA-7e1a6cd34b9f32c8",
+          "funding_insight_id": "FI-c6f0ea4db2fc686c",
+          "event_ids": [
+            "EV-0b95d5b767740edb"
+          ],
+          "company_entity_id": "EN-d2e21ce756f1c7bc",
+          "company_canonical_entity_id": "",
+          "company_name": "Formal",
+          "round": "A轮",
+          "round_code": "series_a",
+          "round_original": "A轮",
+          "amount_original": "3500万美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 35000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "3500 万美元"
+          },
+          "announced_at": "2026-12-09",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        },
+        {
+          "activity_id": "IA-dd3ca0be5d796ce7",
+          "funding_insight_id": "FI-1de8ea2824e5a96b",
+          "event_ids": [
+            "EV-1195205dd1ae16ad",
+            "EV-348c7f80ca41f62e"
+          ],
+          "company_entity_id": "EN-b92231fc15698337",
+          "company_canonical_entity_id": "",
+          "company_name": "Formal",
+          "round": "A轮",
+          "round_code": "series_a",
+          "round_original": "A轮",
+          "amount_original": "$35 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 35000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "3500 万美元"
+          },
+          "announced_at": "2026-12-08",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        }
+      ]
+    },
+    {
       "id": "INV-67c7d458ae39ba",
       "name": "Iconiq",
       "aliases": [
@@ -687256,304 +688035,6 @@
           }
         }
       }
-    },
-    {
-      "id": "INV-5f293d18e41f5e",
-      "name": "Thrive Capital",
-      "aliases": [],
-      "canonical_entity_id": null,
-      "investor_kind": "investment_institution",
-      "investor_kind_label": "投资机构",
-      "classification_confidence": "evidence_bounded",
-      "collection_status": "evidence_backed",
-      "current_round_count": 14,
-      "historical_or_ambiguous_count": 2,
-      "portfolio_company_count": 13,
-      "market_regions": [
-        "CN",
-        "GLOBAL"
-      ],
-      "china_market_activity_count": 1,
-      "china_market_company_count": 1,
-      "first_disclosed_at": "2023-06-28",
-      "latest_disclosed_at": "2026-12-08",
-      "role_counts": {
-        "co_lead": 3,
-        "historical_or_ambiguous": 2,
-        "lead": 3,
-        "participant": 8
-      },
-      "round_codes": [
-        "seed",
-        "series_a",
-        "series_b",
-        "series_c",
-        "series_d",
-        "series_f",
-        "undisclosed"
-      ],
-      "public_profile": {
-        "profile_type": "organization",
-        "summary": "Thrive Capital 官网介绍其投资并创建互联网、软件及技术赋能型企业，官方联系页列出纽约办公室及通用联系邮箱。其公开页面未在本次核验范围内披露可比较的基金业绩或完整组合指标。",
-        "facts": [
-          {
-            "field": "investment_focus",
-            "label": "官方业务描述",
-            "value": "投资并创建互联网、软件和技术赋能型企业。",
-            "source_id": "thrive_info"
-          },
-          {
-            "field": "headquarters",
-            "label": "官方联系页地点",
-            "value": "New York, New York。",
-            "source_id": "thrive_contact"
-          }
-        ],
-        "milestones": [],
-        "current_roles": [],
-        "career": [],
-        "education": [],
-        "experience_summary": "官网公开内容支持其为科技领域投资机构，并提供一般联络渠道；未从第三方报道推断未披露的基金规模、个人履历或回报表现。",
-        "track_record": [
-          {
-            "description": "融资来源记录：Formal · A轮 · 2026-12-08 · 本轮参投 · $35 million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-996b8597496bdd44"
-          },
-          {
-            "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-27 · 本轮参投 · 50亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-2cce17f778912ab3"
-          },
-          {
-            "description": "融资来源记录：Isomorphic Labs · C轮 · 2026-11-23 · 本轮参投 · 50亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-69368d0d67198c92"
-          }
-        ],
-        "contacts": [
-          {
-            "kind": "email",
-            "label": "一般联络邮箱",
-            "value": "info@thrivecap.com",
-            "url": "https://www.thrivecap.com/contact",
-            "source_id": "thrive_contact"
-          },
-          {
-            "kind": "email",
-            "label": "媒体与评论联络",
-            "value": "pr@thrivecap.com",
-            "url": "https://www.thrivecap.com/contact",
-            "source_id": "thrive_contact"
-          },
-          {
-            "kind": "website",
-            "label": "官方网站",
-            "value": "thrivecap.com",
-            "url": "https://www.thrivecap.com/info",
-            "source_id": "thrive_info"
-          }
-        ],
-        "sources": [
-          {
-            "source_id": "thrive_info",
-            "source_url": "https://www.thrivecap.com/info",
-            "source_title": "Thrive Capital - Info",
-            "source_content_hash": "f539412765f87a7c88555a9a776771a2757327697821b31f01323089f1abdfdd",
-            "quote": "Thrive Capital builds and invests in internet, software, and technology-enabled companies.",
-            "quote_hash": "c01132b389067d72c5e1d69ac68fedeed5f9b81bd3e848012e1982d9d3a797df"
-          },
-          {
-            "source_id": "thrive_contact",
-            "source_url": "https://www.thrivecap.com/contact",
-            "source_title": "Thrive Capital - Contact",
-            "source_content_hash": "113890d3680a02e95f3144d7bdf6a3e2822b611aa7469ab25c538e2d18a3b2e2",
-            "quote": "General correspondence: info@thrivecap.com. New York, New York.",
-            "quote_hash": "bf8f75c2a6fb056494a728ec92284b1773f900b34abf39f6e24f5a9f07235291"
-          },
-          {
-            "source_id": "FISRC-996b8597496bdd44",
-            "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
-            "source_title": "Formal 完成由 a16z 领投的 3500 万美元 A 轮融资，以保障 AI 智能体对企业数据的访问安全",
-            "source_content_hash": "93cb1effcfd6538284a08e67eda0e31282ee148937466d58903d9239125d846d",
-            "quote": "Formal today announced a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital.",
-            "quote_hash": "809f84c96c1701402181f1f89330a64b2bc67077f40c1bb683f57208504d9941"
-          },
-          {
-            "source_id": "FISRC-2cce17f778912ab3",
-            "source_url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
-            "source_title": "Isomorphic Labs announces Series C investment round - Isomorphic Labs",
-            "source_content_hash": "3e7f17016bb74b55",
-            "quote": "The round also included participation from all existing investors: Thrive Capital, MGX, GV, CapitalG, Temasek and the UK Sovereign AI Fund.",
-            "quote_hash": "a587973c243d6d58ec236df056a681899ec1eb72cf439cc0d260403a233abde3"
-          },
-          {
-            "source_id": "FISRC-69368d0d67198c92",
-            "source_url": "https://m.sohu.com/a/1104649692_532789?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-            "source_title": "333亿！全球AI制药最大单笔融资诞生",
-            "source_content_hash": "f1f638563ba34067",
-            "quote": "本轮由Greenoaks与红杉资本联合领投，a16z作为新进投资方参与，Alphabet持续大额加注，Thrive Capital、MGX、GV、CapitalG、淡马锡、英国主权AI基金等老股东全部跟投。",
-            "quote_hash": "38473016ecb0d0d75159d1e2d1ce697b2a83701b83a8e3db9d9ca5db585503c4"
-          }
-        ],
-        "last_verified_at": "2026-09-26",
-        "identity_status": "verified",
-        "coverage_status": "researched",
-        "coverage_note": "本档案包含官网、本人公开资料或一手披露核验内容；详细来源和原文摘录见下方。"
-      },
-      "activity_count": 16,
-      "portfolio_companies": [
-        {
-          "entity_id": "EN-77a82bb9aafc81d9",
-          "canonical_entity_id": "",
-          "name": "Ellis AI"
-        },
-        {
-          "entity_id": "EN-b92231fc15698337",
-          "canonical_entity_id": "",
-          "name": "Formal"
-        },
-        {
-          "entity_id": "EN-8da5eafb322ee86e",
-          "canonical_entity_id": "",
-          "name": "Fractile"
-        },
-        {
-          "entity_id": "EN-79c0b01d7258dd9a",
-          "canonical_entity_id": "",
-          "name": "Isomorphic Labs"
-        },
-        {
-          "entity_id": "EN-f1c097b0522496da",
-          "canonical_entity_id": "",
-          "name": "Isomorphic Labs"
-        },
-        {
-          "entity_id": "EN-a2039b2db07c1ad6",
-          "canonical_entity_id": "",
-          "name": "Isomorphic Labs"
-        },
-        {
-          "entity_id": "EN-37799d436602eaf1",
-          "canonical_entity_id": "",
-          "name": "Isomorphic Labs"
-        },
-        {
-          "entity_id": "EN-37f52323f7361ee9",
-          "canonical_entity_id": "",
-          "name": "Isomorphic Labs"
-        },
-        {
-          "entity_id": "EN-e960687a2eca9de3",
-          "canonical_entity_id": "",
-          "name": "Mesh Optical Technologies"
-        },
-        {
-          "entity_id": "EN-7d3194f79e645c42",
-          "canonical_entity_id": "EN-7d3194f79e645c42",
-          "name": "OpenAI"
-        },
-        {
-          "entity_id": "EN-7dd72aa62b8b3cc2",
-          "canonical_entity_id": "",
-          "name": "OpenEvidence"
-        },
-        {
-          "entity_id": "EN-4bd78d9884b2d958",
-          "canonical_entity_id": "EN-4bd78d9884b2d958",
-          "name": "Parabola"
-        }
-      ],
-      "latest_activities": [
-        {
-          "activity_id": "IA-dd3ca0be5d796ce7",
-          "funding_insight_id": "FI-1de8ea2824e5a96b",
-          "event_ids": [
-            "EV-1195205dd1ae16ad",
-            "EV-348c7f80ca41f62e"
-          ],
-          "company_entity_id": "EN-b92231fc15698337",
-          "company_canonical_entity_id": "",
-          "company_name": "Formal",
-          "round": "A轮",
-          "round_code": "series_a",
-          "round_original": "A轮",
-          "amount_original": "$35 million",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 35000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "3500 万美元"
-          },
-          "announced_at": "2026-12-08",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant"
-        },
-        {
-          "activity_id": "IA-d38672420628e2aa",
-          "funding_insight_id": "FI-c469fc56ed0f868c",
-          "event_ids": [
-            "EV-37033773022d2d39"
-          ],
-          "company_entity_id": "EN-79c0b01d7258dd9a",
-          "company_canonical_entity_id": "",
-          "company_name": "Isomorphic Labs",
-          "round": "C轮",
-          "round_code": "series_c",
-          "round_original": "C轮",
-          "amount_original": "50亿美元",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 5000000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "50 亿美元"
-          },
-          "announced_at": "2026-11-27",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant"
-        },
-        {
-          "activity_id": "IA-d547ad8e0f95fcef",
-          "funding_insight_id": "FI-d81e7294e3c1af01",
-          "event_ids": [
-            "EV-d8cbf20053f2afe5"
-          ],
-          "company_entity_id": "EN-f1c097b0522496da",
-          "company_canonical_entity_id": "",
-          "company_name": "Isomorphic Labs",
-          "round": "C轮",
-          "round_code": "series_c",
-          "round_original": "C轮",
-          "amount_original": "50亿美元",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 5000000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "50 亿美元"
-          },
-          "announced_at": "2026-11-23",
-          "market_region": "CN",
-          "china_market_match": true,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant"
-        }
-      ]
     },
     {
       "id": "INV-b78500cd12b6ee",
@@ -713317,6 +713798,289 @@
           "role_code": "participant"
         }
       ]
+    },
+    {
+      "id": "INV-5fd1e89ae33bfe",
+      "name": "Definition Capital",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 5,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 5,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-05-27",
+      "latest_disclosed_at": "2026-12-12",
+      "role_counts": {
+        "participant": 5
+      },
+      "round_codes": [
+        "series_a",
+        "series_d",
+        "undisclosed"
+      ],
+      "public_profile": {
+        "summary": "Definition Capital 的2026年Form ADV将其法定名称列为 DEFINITION CAPITAL MANAGEMENT LLC、主要业务名称列为 DEFINITION CAPITAL，CRD编号为321942；该档案仅记录登记文件、官网公开联系方式和名称映射。",
+        "facts": [
+          {
+            "field": "legal_and_business_names",
+            "label": "法定名称及主要业务名称",
+            "value": "法定名称：DEFINITION CAPITAL MANAGEMENT LLC；Form ADV 所列主要业务名称：DEFINITION CAPITAL。",
+            "source_id": "PROFILE-INV-5fd1e89ae33bfe-2"
+          },
+          {
+            "field": "crd_number",
+            "label": "CRD编号",
+            "value": "321942。",
+            "source_id": "PROFILE-INV-5fd1e89ae33bfe-1"
+          }
+        ],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Formal · A轮 · 2026-12-12 · 本轮参投 · 3500万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-495ce58e936c44ae"
+          },
+          {
+            "description": "融资来源记录：Formal · A轮 · 2026-12-09 · 本轮参投 · 3500万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-9ac85b26a1399bd5"
+          },
+          {
+            "description": "融资来源记录：Formal · A轮 · 2026-12-08 · 本轮参投 · $35 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-996b8597496bdd44"
+          }
+        ],
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "researched",
+        "coverage_note": "以SEC投资顾问公开披露系统中的Form ADV核验法定名称和编号；不引入第三方对投资策略或资产规模的估算。",
+        "current_roles": [],
+        "career": [],
+        "education": [],
+        "experience_summary": "",
+        "contacts": [
+          {
+            "kind": "website",
+            "label": "官网",
+            "value": "Definition Capital",
+            "url": "https://www.definitioncap.com/",
+            "source_id": "PROFILE-INV-5fd1e89ae33bfe-3"
+          },
+          {
+            "kind": "email",
+            "label": "公开联系邮箱",
+            "value": "info@definitioncap.com",
+            "source_id": "PROFILE-INV-5fd1e89ae33bfe-3"
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "PROFILE-INV-5fd1e89ae33bfe-1",
+            "source_url": "https://reports.adviserinfo.sec.gov/reports/ADV/321942/PDF/321942.pdf",
+            "source_title": "Form ADV — DEFINITION CAPITAL MANAGEMENT LLC, CRD 321942",
+            "source_content_hash": "cbc61e717116971c22515c1aca67ba149aeb8a5a055cd1a8207faa0952d7b62d",
+            "quote": "Primary Business Name:DEFINITION CAPITAL CRD Number: 321942",
+            "quote_hash": "40422f8abfd2af37e44080f18e7dd341dfdb79faa976772274d89cfe79e7e401"
+          },
+          {
+            "source_id": "PROFILE-INV-5fd1e89ae33bfe-2",
+            "source_url": "https://reports.adviserinfo.sec.gov/reports/ADV/321942/PDF/321942.pdf",
+            "source_title": "Form ADV — DEFINITION CAPITAL MANAGEMENT LLC, CRD 321942",
+            "source_content_hash": "cbc61e717116971c22515c1aca67ba149aeb8a5a055cd1a8207faa0952d7b62d",
+            "quote": "A. Your full legal name (if you are a sole proprietor, your last, first, and middle names): DEFINITION CAPITAL MANAGEMENT LLC B. (1) Name under which you primarily conduct your advisory business, if different from Item 1.A. DEFINITION CAPITAL",
+            "quote_hash": "ea5c4cbf84d173eb67552ed3cbc14fd0940e5deb8b7492ad388eb6a4ea79a1c4"
+          },
+          {
+            "source_id": "PROFILE-INV-5fd1e89ae33bfe-3",
+            "source_url": "https://www.definitioncap.com/",
+            "source_title": "Definition",
+            "source_content_hash": "67a88e99b45e4a8ca83346654b6e1464765258be7ca2e7544a41e3ce20e508cf",
+            "quote": "Contact: info@definitioncap.com",
+            "quote_hash": "f0999a605aeb4f5cd5ce3bbbabf77804856e768d65e1f8eae25a2f9ee9df761c"
+          },
+          {
+            "source_id": "PROFILE-INV-5fd1e89ae33bfe-4",
+            "source_url": "https://jobs.definitioncap.com/cookie-policy",
+            "source_title": "Cookies policy | Definition Job Board",
+            "source_content_hash": "420a93461e7a19e3eacabd6c85e0cfab0330b2e36fbfe34717cd9f52ed770d8b",
+            "quote": "This job board is owned by Definition Capital Management LLC",
+            "quote_hash": "a9e8c9a4aaa6f7b57f6bdd772b17416732247fd951dad9eb53ecee448bbaf006"
+          },
+          {
+            "source_id": "FISRC-495ce58e936c44ae",
+            "source_url": "https://cn.tradingview.com/news/panews:04b7b2072e3f9:0/",
+            "source_title": "AI网络安全初创公司Formal完成3500万美元A轮融资，a16z领投，YC等参投",
+            "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+            "quote": "由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投",
+            "quote_hash": "1653aae5e3409d1b7bbcd0ab1c3cccad97b55a1273c544bf871e3aca8d65d6e7"
+          },
+          {
+            "source_id": "FISRC-9ac85b26a1399bd5",
+            "source_url": "https://www.sohu.com/a/1112119893_121423427",
+            "source_title": "AI安全创企Formal获3500万美元A轮融资",
+            "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+            "quote": "由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投",
+            "quote_hash": "62bae3db7425389aace48f9c2caf609a29328b0fadb45be4a54fb1bce0a9d4d8"
+          },
+          {
+            "source_id": "FISRC-996b8597496bdd44",
+            "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
+            "source_title": "Formal 完成由 a16z 领投的 3500 万美元 A 轮融资，以保障 AI 智能体对企业数据的访问安全",
+            "source_content_hash": "93cb1effcfd6538284a08e67eda0e31282ee148937466d58903d9239125d846d",
+            "quote": "Formal today announced a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital.",
+            "quote_hash": "809f84c96c1701402181f1f89330a64b2bc67077f40c1bb683f57208504d9941"
+          }
+        ],
+        "last_verified_at": "2026-10-03"
+      },
+      "activity_count": 5,
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-ac32f27ba7a1346f",
+          "canonical_entity_id": "",
+          "name": "Cognition"
+        },
+        {
+          "entity_id": "EN-adf49e6e4131629c",
+          "canonical_entity_id": "",
+          "name": "Formal"
+        },
+        {
+          "entity_id": "EN-d2e21ce756f1c7bc",
+          "canonical_entity_id": "",
+          "name": "Formal"
+        },
+        {
+          "entity_id": "EN-b92231fc15698337",
+          "canonical_entity_id": "",
+          "name": "Formal"
+        },
+        {
+          "entity_id": "EN-f7d9f5a90479d632",
+          "canonical_entity_id": "",
+          "name": "Ramp"
+        }
+      ],
+      "latest_activities": [
+        {
+          "activity_id": "IA-7f9b4158f02fc6b9",
+          "funding_insight_id": "FI-faee183939cd16ce",
+          "event_ids": [
+            "EV-b2b8c5a03d358e0c"
+          ],
+          "company_entity_id": "EN-adf49e6e4131629c",
+          "company_canonical_entity_id": "",
+          "company_name": "Formal",
+          "round": "A轮",
+          "round_code": "series_a",
+          "round_original": "A轮",
+          "amount_original": "3500万美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 35000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "3500 万美元"
+          },
+          "announced_at": "2026-12-12",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        },
+        {
+          "activity_id": "IA-cd425d2011412804",
+          "funding_insight_id": "FI-c6f0ea4db2fc686c",
+          "event_ids": [
+            "EV-0b95d5b767740edb"
+          ],
+          "company_entity_id": "EN-d2e21ce756f1c7bc",
+          "company_canonical_entity_id": "",
+          "company_name": "Formal",
+          "round": "A轮",
+          "round_code": "series_a",
+          "round_original": "A轮",
+          "amount_original": "3500万美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 35000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "3500 万美元"
+          },
+          "announced_at": "2026-12-09",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        },
+        {
+          "activity_id": "IA-49d8e2e7b302f52e",
+          "funding_insight_id": "FI-1de8ea2824e5a96b",
+          "event_ids": [
+            "EV-1195205dd1ae16ad",
+            "EV-348c7f80ca41f62e"
+          ],
+          "company_entity_id": "EN-b92231fc15698337",
+          "company_canonical_entity_id": "",
+          "company_name": "Formal",
+          "round": "A轮",
+          "round_code": "series_a",
+          "round_original": "A轮",
+          "amount_original": "$35 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 35000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "3500 万美元"
+          },
+          "announced_at": "2026-12-08",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        }
+      ],
+      "translations": {
+        "zh-CN": {
+          "public_profile.summary": {
+            "text": "Definition Capital 的2026年Form ADV将其法定名称列为 DEFINITION CAPITAL MANAGEMENT LLC、主要业务名称列为 DEFINITION CAPITAL，CRD编号为321942；该档案仅记录登记文件、官网公开联系方式和名称映射。",
+            "source_hash": "1ec40325db9dbb7f1855ebc3bfca6c6363d505975ae2d5f0e53703f4915787a5",
+            "provider": "deepseek",
+            "model": "deepseek-flash",
+            "translated_at": "2026-10-04T00:34:36.331Z",
+            "status": "translated"
+          },
+          "public_profile.facts[1].label": {
+            "text": "CRD编号",
+            "source_hash": "a0bf734a30f2faaabd5c74a52d8b607a5767d361e48e2b32cbe43abd552a1f17",
+            "provider": "deepseek",
+            "model": "deepseek-flash",
+            "translated_at": "2026-10-04T00:34:36.331Z",
+            "status": "translated"
+          }
+        }
+      }
     },
     {
       "id": "INV-706f8310804e04",
@@ -745048,279 +745812,6 @@
             "provider": "deepseek",
             "model": "deepseek-v4-flash",
             "translated_at": "2026-10-05T05:14:09.905Z",
-            "status": "translated"
-          }
-        }
-      }
-    },
-    {
-      "id": "INV-5fd1e89ae33bfe",
-      "name": "Definition Capital",
-      "aliases": [],
-      "canonical_entity_id": null,
-      "investor_kind": "investment_institution",
-      "investor_kind_label": "投资机构",
-      "classification_confidence": "evidence_bounded",
-      "collection_status": "evidence_backed",
-      "current_round_count": 3,
-      "historical_or_ambiguous_count": 0,
-      "portfolio_company_count": 3,
-      "market_regions": [
-        "GLOBAL"
-      ],
-      "china_market_activity_count": 0,
-      "china_market_company_count": 0,
-      "first_disclosed_at": "2026-05-27",
-      "latest_disclosed_at": "2026-12-08",
-      "role_counts": {
-        "participant": 3
-      },
-      "round_codes": [
-        "series_a",
-        "series_d",
-        "undisclosed"
-      ],
-      "public_profile": {
-        "summary": "Definition Capital 的2026年Form ADV将其法定名称列为 DEFINITION CAPITAL MANAGEMENT LLC、主要业务名称列为 DEFINITION CAPITAL，CRD编号为321942；该档案仅记录登记文件、官网公开联系方式和名称映射。",
-        "facts": [
-          {
-            "field": "legal_and_business_names",
-            "label": "法定名称及主要业务名称",
-            "value": "法定名称：DEFINITION CAPITAL MANAGEMENT LLC；Form ADV 所列主要业务名称：DEFINITION CAPITAL。",
-            "source_id": "PROFILE-INV-5fd1e89ae33bfe-2"
-          },
-          {
-            "field": "crd_number",
-            "label": "CRD编号",
-            "value": "321942。",
-            "source_id": "PROFILE-INV-5fd1e89ae33bfe-1"
-          }
-        ],
-        "milestones": [],
-        "track_record": [
-          {
-            "description": "融资来源记录：Formal · A轮 · 2026-12-08 · 本轮参投 · $35 million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-996b8597496bdd44"
-          },
-          {
-            "description": "融资来源记录：Ramp · 轮次未披露 · 2026-10-15 · 本轮参投 · $1.85 billion。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-f581afce52cf5bef"
-          },
-          {
-            "description": "融资来源记录：Cognition · D轮 · 2026-05-27 · 既有投资方，本轮参投 · 超过 10 亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-a7bbb48af7503bf0"
-          }
-        ],
-        "profile_type": "organization",
-        "identity_status": "verified",
-        "coverage_status": "researched",
-        "coverage_note": "以SEC投资顾问公开披露系统中的Form ADV核验法定名称和编号；不引入第三方对投资策略或资产规模的估算。",
-        "current_roles": [],
-        "career": [],
-        "education": [],
-        "experience_summary": "",
-        "contacts": [
-          {
-            "kind": "website",
-            "label": "官网",
-            "value": "Definition Capital",
-            "url": "https://www.definitioncap.com/",
-            "source_id": "PROFILE-INV-5fd1e89ae33bfe-3"
-          },
-          {
-            "kind": "email",
-            "label": "公开联系邮箱",
-            "value": "info@definitioncap.com",
-            "source_id": "PROFILE-INV-5fd1e89ae33bfe-3"
-          }
-        ],
-        "sources": [
-          {
-            "source_id": "PROFILE-INV-5fd1e89ae33bfe-1",
-            "source_url": "https://reports.adviserinfo.sec.gov/reports/ADV/321942/PDF/321942.pdf",
-            "source_title": "Form ADV — DEFINITION CAPITAL MANAGEMENT LLC, CRD 321942",
-            "source_content_hash": "cbc61e717116971c22515c1aca67ba149aeb8a5a055cd1a8207faa0952d7b62d",
-            "quote": "Primary Business Name:DEFINITION CAPITAL CRD Number: 321942",
-            "quote_hash": "40422f8abfd2af37e44080f18e7dd341dfdb79faa976772274d89cfe79e7e401"
-          },
-          {
-            "source_id": "PROFILE-INV-5fd1e89ae33bfe-2",
-            "source_url": "https://reports.adviserinfo.sec.gov/reports/ADV/321942/PDF/321942.pdf",
-            "source_title": "Form ADV — DEFINITION CAPITAL MANAGEMENT LLC, CRD 321942",
-            "source_content_hash": "cbc61e717116971c22515c1aca67ba149aeb8a5a055cd1a8207faa0952d7b62d",
-            "quote": "A. Your full legal name (if you are a sole proprietor, your last, first, and middle names): DEFINITION CAPITAL MANAGEMENT LLC B. (1) Name under which you primarily conduct your advisory business, if different from Item 1.A. DEFINITION CAPITAL",
-            "quote_hash": "ea5c4cbf84d173eb67552ed3cbc14fd0940e5deb8b7492ad388eb6a4ea79a1c4"
-          },
-          {
-            "source_id": "PROFILE-INV-5fd1e89ae33bfe-3",
-            "source_url": "https://www.definitioncap.com/",
-            "source_title": "Definition",
-            "source_content_hash": "67a88e99b45e4a8ca83346654b6e1464765258be7ca2e7544a41e3ce20e508cf",
-            "quote": "Contact: info@definitioncap.com",
-            "quote_hash": "f0999a605aeb4f5cd5ce3bbbabf77804856e768d65e1f8eae25a2f9ee9df761c"
-          },
-          {
-            "source_id": "PROFILE-INV-5fd1e89ae33bfe-4",
-            "source_url": "https://jobs.definitioncap.com/cookie-policy",
-            "source_title": "Cookies policy | Definition Job Board",
-            "source_content_hash": "420a93461e7a19e3eacabd6c85e0cfab0330b2e36fbfe34717cd9f52ed770d8b",
-            "quote": "This job board is owned by Definition Capital Management LLC",
-            "quote_hash": "a9e8c9a4aaa6f7b57f6bdd772b17416732247fd951dad9eb53ecee448bbaf006"
-          },
-          {
-            "source_id": "FISRC-996b8597496bdd44",
-            "source_url": "https://www.prnewswire.com/news-releases/formal-raises-35-million-series-a-led-by-a16z-to-secure-ai-agents-access-to-enterprise-data-302960681.html",
-            "source_title": "Formal 完成由 a16z 领投的 3500 万美元 A 轮融资，以保障 AI 智能体对企业数据的访问安全",
-            "source_content_hash": "93cb1effcfd6538284a08e67eda0e31282ee148937466d58903d9239125d846d",
-            "quote": "Formal today announced a $35 million Series A funding round led by Andreessen Horowitz (a16z), with participation from Thrive Capital, Y Combinator and Definition Capital.",
-            "quote_hash": "809f84c96c1701402181f1f89330a64b2bc67077f40c1bb683f57208504d9941"
-          },
-          {
-            "source_id": "FISRC-f581afce52cf5bef",
-            "source_url": "https://techcrunch.com/2026/10/15/ramp-reaches-60b-valuation-as-it-pushes-deeper-into-ai/",
-            "source_title": "Ramp估值达600亿美元，深入布局AI",
-            "source_content_hash": "61976b793d3a1971357eaeee08901098f4e7dfaa71e53b3e434bfe9d31aeb80e",
-            "quote": "Other investors in the round include Capital International, Fidelity Management & Research Company, T. Rowe Price, D1 Capital Partners, Greenoaks, ICONIQ, GIC, 8VC, 1789 Capital, Alpha Wave Global, Ontario Teachers’ Pension Plan, Coatue, D.E. Shaw, Definition Capital, FirstMark, General Catalyst, Generation Investment Management, Glade Brook Capital Partners, Khosla Ventures, Lightspeed Venture Partners, Pinegrove Opportunity Partners, Soma Capital, and Stripes.",
-            "quote_hash": "b68105429220d6a5637ef68eab183ae87bacc1514a0160e45ce40e87c7f47248"
-          },
-          {
-            "source_id": "FISRC-a7bbb48af7503bf0",
-            "source_url": "https://cognition.com/blog/series-d",
-            "source_title": "More Devins in More Places | Cognition",
-            "source_content_hash": "f64d20b5549e1b58",
-            "quote": "with support from existing investors including Founders Fund, Elad Gil, Alpha Wave, Definition Capital, Positive Sum, Avenir, Vitruvian, Bain Capital Ventures, Conversion Capital, 137 Ventures, Soma Capital, and Omri Casspi.",
-            "quote_hash": "e9c743427fb33e7babf1a1a5320728a23990e3e296f42978145c06f2b151a224"
-          }
-        ],
-        "last_verified_at": "2026-10-03"
-      },
-      "activity_count": 3,
-      "portfolio_companies": [
-        {
-          "entity_id": "EN-ac32f27ba7a1346f",
-          "canonical_entity_id": "",
-          "name": "Cognition"
-        },
-        {
-          "entity_id": "EN-b92231fc15698337",
-          "canonical_entity_id": "",
-          "name": "Formal"
-        },
-        {
-          "entity_id": "EN-f7d9f5a90479d632",
-          "canonical_entity_id": "",
-          "name": "Ramp"
-        }
-      ],
-      "latest_activities": [
-        {
-          "activity_id": "IA-49d8e2e7b302f52e",
-          "funding_insight_id": "FI-1de8ea2824e5a96b",
-          "event_ids": [
-            "EV-1195205dd1ae16ad",
-            "EV-348c7f80ca41f62e"
-          ],
-          "company_entity_id": "EN-b92231fc15698337",
-          "company_canonical_entity_id": "",
-          "company_name": "Formal",
-          "round": "A轮",
-          "round_code": "series_a",
-          "round_original": "A轮",
-          "amount_original": "$35 million",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 35000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "3500 万美元"
-          },
-          "announced_at": "2026-12-08",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant"
-        },
-        {
-          "activity_id": "IA-4393ad630ab38a2a",
-          "funding_insight_id": "FI-49e5e02e3f1e2d52",
-          "event_ids": [
-            "EV-cc272c08ca12639d"
-          ],
-          "company_entity_id": "EN-f7d9f5a90479d632",
-          "company_canonical_entity_id": "",
-          "company_name": "Ramp",
-          "round": "轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "新一轮融资",
-          "amount_original": "$1.85 billion",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 1850000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "18.5 亿美元"
-          },
-          "announced_at": "2026-10-15",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "partially_disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant"
-        },
-        {
-          "activity_id": "IA-ebf536f6725a8f4f",
-          "funding_insight_id": "FI-5faa0336090509de",
-          "event_ids": [
-            "EV-5762fe51987bc5ff"
-          ],
-          "company_entity_id": "EN-ac32f27ba7a1346f",
-          "company_canonical_entity_id": "",
-          "company_name": "Cognition",
-          "round": "D轮",
-          "round_code": "series_d",
-          "round_original": "Series D",
-          "amount_original": "超过 10 亿美元",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 1000000000,
-            "min_value": 1000000000,
-            "max_value": null,
-            "unit": "base",
-            "status": "lower_bound",
-            "display_zh": "超过 10 亿美元"
-          },
-          "announced_at": "2026-05-27",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "既有投资方，本轮参投",
-          "role_code": "participant"
-        }
-      ],
-      "translations": {
-        "zh-CN": {
-          "public_profile.summary": {
-            "text": "Definition Capital 的2026年Form ADV将其法定名称列为 DEFINITION CAPITAL MANAGEMENT LLC、主要业务名称列为 DEFINITION CAPITAL，CRD编号为321942；该档案仅记录登记文件、官网公开联系方式和名称映射。",
-            "source_hash": "1ec40325db9dbb7f1855ebc3bfca6c6363d505975ae2d5f0e53703f4915787a5",
-            "provider": "deepseek",
-            "model": "deepseek-flash",
-            "translated_at": "2026-10-04T00:34:36.331Z",
-            "status": "translated"
-          },
-          "public_profile.facts[1].label": {
-            "text": "CRD编号",
-            "source_hash": "a0bf734a30f2faaabd5c74a52d8b607a5767d361e48e2b32cbe43abd552a1f17",
-            "provider": "deepseek",
-            "model": "deepseek-flash",
-            "translated_at": "2026-10-04T00:34:36.331Z",
             "status": "translated"
           }
         }
@@ -1264208,6 +1264699,8 @@
       "typeLabel": "应用场景",
       "valueId": "security_operations",
       "eventIds": [
+        "EV-b2b8c5a03d358e0c",
+        "EV-0b95d5b767740edb",
         "EV-1195205dd1ae16ad",
         "EV-af93d6771dbf473c",
         "EV-fa34f7342de666dd",
@@ -1264345,6 +1264838,8 @@
         "EV-dbda21182e61923b"
       ],
       "entityIds": [
+        "EN-adf49e6e4131629c",
+        "EN-d2e21ce756f1c7bc",
         "EN-b92231fc15698337",
         "EN-bbfb7ac3e7bb9771",
         "EN-63482586c768cea7",
@@ -1264438,7 +1264933,7 @@
       ],
       "hardwareIds": [],
       "firstSeen": "2026-01-29",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2026-12-15"
     },
     {
       "id": "TX-deployment_model-on_premise",
@@ -1274892,7 +1275387,7 @@
         "HW-4c176e4c40871adc"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-14"
+      "lastSeen": "2026-12-15"
     },
     {
       "id": "TX-ai_market_category-industry_applications",
@@ -1275908,6 +1276403,7 @@
         "EV-be76a1e5ed2b6cf5",
         "EV-4fba2b2f1ac10a79",
         "EV-b4b5d141dac164c2",
+        "EV-f5d5ad148d74395a",
         "EV-492e63783b3fda76",
         "EV-82f5cd84bf05d11e",
         "EV-6ceebcab1b417cc6",
@@ -1275931,6 +1276427,7 @@
         "EN-8f5ef31ed5125786",
         "EN-ea3bd73e2b506e00",
         "EN-c7d7af20b6ab853d",
+        "EN-8d4321d936320802",
         "EN-fc67129ea8fe8366",
         "EN-6fcba5d96a4fadfd",
         "EN-897dae632aeac9d0",
@@ -1275939,7 +1276436,6 @@
         "EN-2613d360c34cdc8c",
         "EN-842fcb5e60989a03",
         "EN-6f4e2e93ad6de7f1",
-        "EN-8d4321d936320802",
         "EN-9fbf261b62c1d7c0"
       ],
       "fdeIds": [
@@ -1275947,7 +1276443,7 @@
       ],
       "hardwareIds": [],
       "firstSeen": "2026-06-03",
-      "lastSeen": "2026-12-14"
+      "lastSeen": "2026-12-15"
     },
     {
       "id": "TX-technology-long_context",
@@ -1276703,6 +1277199,7 @@
       "typeLabel": "技术",
       "valueId": "agentic_execution",
       "eventIds": [
+        "EV-e2819759f45780b8",
         "EV-1195205dd1ae16ad",
         "EV-f5c0a1346d9729ef",
         "EV-6d476564ac819066",
@@ -1277417,6 +1277914,7 @@
         "EV-c17f5a364ed6a3ac"
       ],
       "entityIds": [
+        "EN-35a5b1a4f0adbc2e",
         "EN-b92231fc15698337",
         "EN-5ab0e7c336683067",
         "EN-b6e1288527a6032c",
@@ -1294211,7 +1294709,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1294227,7 +1294725,7 @@
       "timeline": [
         {
           "id": "EV-16c693fd8ab7a617",
-          "dataDate": "2026-12-14",
+          "dataDate": "2026-12-15",
           "date": "2026-12-08",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1308119,8 +1308617,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
-        "TX-use_case-security_operations"
+        "TX-use_case-security_operations",
+        "TX-technology-agentic_execution"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-07-29",
@@ -1333877,7 +1334375,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1333893,7 +1334391,7 @@
       "timeline": [
         {
           "id": "EV-ba4c85d711e9df98",
-          "dataDate": "2026-12-14",
+          "dataDate": "2026-12-15",
           "date": "2026-12-10",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1345168,7 +1345666,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1345184,7 +1345682,7 @@
       "timeline": [
         {
           "id": "EV-4e1cb181ff2e7d0a",
-          "dataDate": "2026-12-14",
+          "dataDate": "2026-12-15",
           "date": "2026-12-09",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1365145,7 +1365643,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1365161,7 +1365659,7 @@
       "timeline": [
         {
           "id": "EV-bdc4b8d4b3cf2a9b",
-          "dataDate": "2026-12-14",
+          "dataDate": "2026-12-15",
           "date": "2026-12-08",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1396955,6 +1397453,55 @@
       "viewpoints": []
     },
     {
+      "id": "EN-81e7f2a5ae833563",
+      "name": "盐酸伊司特韦片",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-35e786edcb3d5621"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-15",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [
+          "EV-35e786edcb3d5621"
+        ],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-35e786edcb3d5621",
+          "dataDate": "2026-12-15",
+          "date": "2026-12-08",
+          "eventType": "model_release",
+          "eventTypeLabel": "模型发布",
+          "eventGroup": "模型、产品与服务",
+          "status": "announced",
+          "statusLabel": "已公布",
+          "title": "资本重点聚焦，AI制药如何重塑创新药产业？",
+          "displayTags": [],
+          "entityIds": [
+            "EN-81e7f2a5ae833563"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
       "id": "EN-a4d050c44b8a1d19",
       "name": "演语科技（Evoken）",
       "entityType": "organization_candidate",
@@ -1402465,7 +1403012,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1402481,7 +1403028,7 @@
       "timeline": [
         {
           "id": "EV-bd8bd7ec198ab876",
-          "dataDate": "2026-12-14",
+          "dataDate": "2026-12-15",
           "date": "2026-12-12",
           "eventType": "ipo_listing",
           "eventTypeLabel": "IPO 与上市",
@@ -1403165,7 +1403712,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-11",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1403181,7 +1403728,7 @@
       "timeline": [
         {
           "id": "EV-ef46f39323ef54a3",
-          "dataDate": "2026-12-14",
+          "dataDate": "2026-12-15",
           "date": "2026-12-11",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1427130,7 +1427677,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1427146,7 +1427693,7 @@
       "timeline": [
         {
           "id": "EV-512c6be25050f301",
-          "dataDate": "2026-12-14",
+          "dataDate": "2026-12-15",
           "date": "2026-12-09",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1436643,6 +1437190,69 @@
       "viewpoints": []
     },
     {
+      "id": "EN-d2e21ce756f1c7bc",
+      "name": "AI安全创企Formal获3500万美元A轮",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-0b95d5b767740edb"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-use_case-security_operations"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-15",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-0b95d5b767740edb"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-0b95d5b767740edb",
+          "dataDate": "2026-12-15",
+          "date": "2026-12-09",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "completed",
+          "statusLabel": "已完成",
+          "title": "AI安全创企Formal获3500万美元A轮融资",
+          "displayTags": [
+            {
+              "dimensionId": "use_case",
+              "dimensionName": "应用场景",
+              "id": "security_operations",
+              "name": "安全运营",
+              "entityIds": [
+                "EN-d2e21ce756f1c7bc"
+              ],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            }
+          ],
+          "entityIds": [
+            "EN-d2e21ce756f1c7bc"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
       "id": "EN-f8abb4aab4da7486",
       "name": "AI安全公司Hadrian",
       "entityType": "organization_candidate",
@@ -1438798,6 +1439408,69 @@
       "viewpoints": []
     },
     {
+      "id": "EN-35a5b1a4f0adbc2e",
+      "name": "AI通话基础设施公司AgentPhone获450万美元种子轮",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-e2819759f45780b8"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-technology-agentic_execution"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-15",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-e2819759f45780b8"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-e2819759f45780b8",
+          "dataDate": "2026-12-15",
+          "date": "2026-12-10",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "completed",
+          "statusLabel": "已完成",
+          "title": "AI通话基础设施公司AgentPhone获450万美元种子轮融资",
+          "displayTags": [
+            {
+              "dimensionId": "technology",
+              "dimensionName": "技术",
+              "id": "agentic_execution",
+              "name": "智能体",
+              "entityIds": [
+                "EN-35a5b1a4f0adbc2e"
+              ],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            }
+          ],
+          "entityIds": [
+            "EN-35a5b1a4f0adbc2e"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
       "id": "EN-d2b040b283644f13",
       "name": "AI投资越烧越大 表外",
       "entityType": "organization_candidate",
@@ -1439124,6 +1439797,69 @@
             "EN-78e778b471fd74fd",
             "EN-749c080b0853e3a2",
             "EN-d30e5ffc0ba9150b"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
+      "id": "EN-adf49e6e4131629c",
+      "name": "AI网络安全初创公司Formal",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-b2b8c5a03d358e0c"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-use_case-security_operations"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-12",
+      "lastSeen": "2026-12-15",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-b2b8c5a03d358e0c"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-b2b8c5a03d358e0c",
+          "dataDate": "2026-12-15",
+          "date": "2026-12-12",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "completed",
+          "statusLabel": "已完成",
+          "title": "AI网络安全初创公司Formal完成3500万美元A轮融资，a16z领投，YC等参投",
+          "displayTags": [
+            {
+              "dimensionId": "use_case",
+              "dimensionName": "应用场景",
+              "id": "security_operations",
+              "name": "安全运营",
+              "entityIds": [
+                "EN-adf49e6e4131629c"
+              ],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            }
+          ],
+          "entityIds": [
+            "EN-adf49e6e4131629c"
           ]
         }
       ],
@@ -1440442,8 +1441178,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
+        "TX-technology-agentic_execution",
         "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
@@ -1453508,8 +1454244,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
+        "TX-technology-agentic_execution",
         "TX-technology-embodied_ai",
         "TX-product_form-model",
         "TX-product_form-chip_accelerator",
@@ -1453575,7 +1454311,7 @@
         "EN-da20c5952dba19d8"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relationIds": [
         "REL2-6460871b6d621283",
         "REL2-02bdd133e9353ff7",
@@ -1454180,7 +1454916,7 @@
       "timeline": [
         {
           "id": "EV-b436a155728e5de7",
-          "dataDate": "2026-12-14",
+          "dataDate": "2026-12-15",
           "date": "2026-12-11",
           "eventType": "policy_regulation",
           "eventTypeLabel": "政策监管",
@@ -1454195,7 +1454931,7 @@
         },
         {
           "id": "EV-abe1afeae8357070",
-          "dataDate": "2026-12-14",
+          "dataDate": "2026-12-15",
           "date": "2026-12-10",
           "eventType": "organization_people",
           "eventTypeLabel": "组织与人员",
@@ -1454205,13 +1454941,12 @@
           "title": "Anthropic CEO 达里奥 · 阿莫代伊当选《时代》2026 年度人物",
           "displayTags": [],
           "entityIds": [
-            "EN-c70eca6b0f88f44d",
-            "EN-7d3194f79e645c42"
+            "EN-c70eca6b0f88f44d"
           ]
         },
         {
           "id": "EV-52c50ef8389115b6",
-          "dataDate": "2026-12-14",
+          "dataDate": "2026-12-15",
           "date": "2026-12-09",
           "eventType": "ipo_listing",
           "eventTypeLabel": "IPO 与上市",
@@ -1475267,8 +1476002,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
+        "TX-technology-agentic_execution",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
         "TX-target_user-developer",
@@ -1476843,8 +1477578,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
+        "TX-technology-agentic_execution",
         "TX-product_form-model",
         "TX-target_user-public_sector_user"
       ],
@@ -1486047,8 +1486782,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
+        "TX-technology-agentic_execution",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
         "TX-target_user-developer",
@@ -1488442,7 +1489177,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1488458,7 +1489193,7 @@
       "timeline": [
         {
           "id": "EV-aed0fab261e78e21",
-          "dataDate": "2026-12-14",
+          "dataDate": "2026-12-15",
           "date": "2026-12-08",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1510430,7 +1511165,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1510446,7 +1511181,7 @@
       "timeline": [
         {
           "id": "EV-a3c09cf53cad32da",
-          "dataDate": "2026-12-14",
+          "dataDate": "2026-12-15",
           "date": "2026-12-08",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1510531,7 +1511266,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1510547,7 +1511282,7 @@
       "timeline": [
         {
           "id": "EV-2c494f7ee127e0ec",
-          "dataDate": "2026-12-14",
+          "dataDate": "2026-12-15",
           "date": "2026-12-10",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1510783,7 +1511518,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1510799,7 +1511534,7 @@
       "timeline": [
         {
           "id": "EV-4bfd13f08a2dc975",
-          "dataDate": "2026-12-14",
+          "dataDate": "2026-12-15",
           "date": "2026-12-08",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1513272,8 +1514007,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
+        "TX-technology-agentic_execution",
         "TX-product_form-model"
       ],
       "relatedEntityIds": [],
@@ -1515337,8 +1516072,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
-        "TX-use_case-security_operations"
+        "TX-use_case-security_operations",
+        "TX-technology-agentic_execution"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-10-06",
@@ -1535388,7 +1536123,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1535404,7 +1536139,7 @@
       "timeline": [
         {
           "id": "EV-4bfd13f08a2dc975",
-          "dataDate": "2026-12-14",
+          "dataDate": "2026-12-15",
           "date": "2026-12-08",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1542353,8 +1543088,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
-        "TX-use_case-security_operations"
+        "TX-use_case-security_operations",
+        "TX-technology-agentic_execution"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-08",
@@ -1544533,8 +1545268,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
-        "TX-use_case-security_operations"
+        "TX-use_case-security_operations",
+        "TX-technology-agentic_execution"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-10-05",
@@ -1552850,8 +1553585,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
-        "TX-use_case-security_operations"
+        "TX-use_case-security_operations",
+        "TX-technology-agentic_execution"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-06-08",
@@ -1556298,8 +1557033,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
+        "TX-technology-agentic_execution",
         "TX-technology-embodied_ai",
         "TX-product_form-model",
         "TX-industry-healthcare_life_sciences",
@@ -1556358,7 +1557093,7 @@
         "EN-bdfecbcd7dbf76d2"
       ],
       "firstSeen": "2025-10-09",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relationIds": [
         "REL2-047306f993a722b4",
         "REL2-c0c6b4cd2b1abacd",
@@ -1556745,7 +1557480,7 @@
       "timeline": [
         {
           "id": "EV-aed0fab261e78e21",
-          "dataDate": "2026-12-14",
+          "dataDate": "2026-12-15",
           "date": "2026-12-08",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1567485,8 +1568220,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
+        "TX-technology-agentic_execution",
         "TX-technology-embodied_ai",
         "TX-product_form-model",
         "TX-product_form-chip_accelerator",
@@ -1587283,8 +1588018,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
+        "TX-technology-agentic_execution",
         "TX-product_form-model",
         "TX-use_case-software_development",
         "TX-industry-financial_services",
@@ -1616313,7 +1617048,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-10",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1616329,7 +1617064,7 @@
       "timeline": [
         {
           "id": "EV-aa5c9da58e73fc3c",
-          "dataDate": "2026-12-14",
+          "dataDate": "2026-12-15",
           "date": "2026-12-10",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1619639,8 +1620374,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
-        "TX-use_case-security_operations"
+        "TX-use_case-security_operations",
+        "TX-technology-agentic_execution"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-07-27",
@@ -1625736,7 +1626471,7 @@
         "EN-e71558a14e7ed6ab"
       ],
       "firstSeen": "2026-01-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relationIds": [
         "REL2-85833837dc3e3f02",
         "REL2-ef7c3e949f2087f3",
@@ -1625916,7 +1626651,7 @@
       "timeline": [
         {
           "id": "EV-4bfd13f08a2dc975",
-          "dataDate": "2026-12-14",
+          "dataDate": "2026-12-15",
           "date": "2026-12-08",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1632739,8 +1633474,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
+        "TX-technology-agentic_execution",
         "TX-product_form-model",
         "TX-industry-manufacturing",
         "TX-target_user-business_user",
@@ -1653699,8 +1654434,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
+        "TX-technology-agentic_execution",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
         "TX-product_form-security_software",
@@ -1653841,8 +1654576,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
+        "TX-technology-agentic_execution",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
         "TX-product_form-security_software",
@@ -1660731,6 +1661466,7 @@
         "EV-436bf00fedf6288d",
         "EV-4faa2bcf2e42e60c",
         "EV-58c1cc3749294649",
+        "EV-f5d5ad148d74395a",
         "EV-6d4311291e4a0956",
         "EV-20063f151f5c9892",
         "EV-6f6d5ec3dab0651c",
@@ -1660911,8 +1661647,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
+        "TX-technology-agentic_execution",
         "TX-technology-embodied_ai",
         "TX-product_form-model",
         "TX-product_form-chip_accelerator",
@@ -1660995,7 +1661731,7 @@
         "EN-171fa23d27b5894b"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relationIds": [
         "REL2-4d903d795699d1b0",
         "REL2-ee25fecc7314abd4",
@@ -1661223,6 +1661959,7 @@
           "EV-58c1cc3749294649"
         ],
         "productsServices": [
+          "EV-f5d5ad148d74395a",
           "EV-6d4311291e4a0956",
           "EV-20063f151f5c9892",
           "EV-f4da30e35343eda7",
@@ -1661389,6 +1662126,33 @@
         ]
       },
       "timeline": [
+        {
+          "id": "EV-f5d5ad148d74395a",
+          "dataDate": "2026-12-15",
+          "date": "2026-12-11",
+          "eventType": "service_change",
+          "eventTypeLabel": "服务变更",
+          "eventGroup": "模型、产品与服务",
+          "status": "announced",
+          "statusLabel": "已公布",
+          "title": "报道称英伟达 AI 商业模式大调整，从卖铲子转向收租金",
+          "displayTags": [
+            {
+              "dimensionId": "deployment_model",
+              "dimensionName": "部署形态",
+              "id": "cloud",
+              "name": "云端",
+              "entityIds": [
+                "EN-8d4321d936320802"
+              ],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            }
+          ],
+          "entityIds": [
+            "EN-8d4321d936320802"
+          ]
+        },
         {
           "id": "EV-08dcdb357ca0afc3",
           "dataDate": "2026-12-14",
@@ -1678159,7 +1678923,6 @@
         "EV-00834dd71037c7cc",
         "EV-bd8bd7ec198ab876",
         "EV-21c992ee54e4f8a9",
-        "EV-abe1afeae8357070",
         "EV-5085da61040c388b",
         "EV-57717e60d7a07800",
         "EV-215a5f752b8afea5",
@@ -1678300,8 +1679063,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
+        "TX-technology-agentic_execution",
         "TX-product_form-model",
         "TX-product_form-chip_accelerator",
         "TX-industry-healthcare_life_sciences",
@@ -1678368,7 +1679131,7 @@
         "EN-b9db1ff13ae8496e"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relationIds": [
         "REL2-59587a82f0b820bc",
         "REL2-39c721b66f466667",
@@ -1678952,7 +1679715,6 @@
           "EV-be69ef6fcae83890"
         ],
         "organizationPeople": [
-          "EV-abe1afeae8357070",
           "EV-aed61f7e2ca28c38",
           "EV-054a8623f9abdbb7",
           "EV-bce258f8f915ff5f",
@@ -1679040,7 +1679802,7 @@
       "timeline": [
         {
           "id": "EV-bd8bd7ec198ab876",
-          "dataDate": "2026-12-14",
+          "dataDate": "2026-12-15",
           "date": "2026-12-12",
           "eventType": "ipo_listing",
           "eventTypeLabel": "IPO 与上市",
@@ -1679070,22 +1679832,6 @@
             "EN-7d3194f79e645c42",
             "EN-047364b9be67f665",
             "EN-bbdefa2950f49882"
-          ]
-        },
-        {
-          "id": "EV-abe1afeae8357070",
-          "dataDate": "2026-12-14",
-          "date": "2026-12-10",
-          "eventType": "organization_people",
-          "eventTypeLabel": "组织与人员",
-          "eventGroup": "组织、政策与法律",
-          "status": "announced",
-          "statusLabel": "已公布",
-          "title": "Anthropic CEO 达里奥 · 阿莫代伊当选《时代》2026 年度人物",
-          "displayTags": [],
-          "entityIds": [
-            "EN-c70eca6b0f88f44d",
-            "EN-7d3194f79e645c42"
           ]
         },
         {
@@ -1718292,8 +1719038,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
+        "TX-technology-agentic_execution",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
         "TX-target_user-business_user",
@@ -1722655,8 +1723401,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
+        "TX-technology-agentic_execution",
         "TX-product_form-security_software"
       ],
       "relatedEntityIds": [],
@@ -1730803,8 +1731549,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
+        "TX-technology-agentic_execution",
         "TX-deployment_model-hybrid"
       ],
       "relatedEntityIds": [],
@@ -1731231,8 +1731977,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
+        "TX-technology-agentic_execution",
         "TX-industry-food_hospitality",
         "TX-industry-healthcare_life_sciences",
         "TX-industry-financial_services",
@@ -1733029,8 +1733775,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
-        "TX-use_case-security_operations"
+        "TX-use_case-security_operations",
+        "TX-technology-agentic_execution"
       ],
       "relatedEntityIds": [
         "EN-d5b8915a8c232010",
@@ -1735890,7 +1736636,7 @@
         "EN-d84c1d1c315bc2f8"
       ],
       "firstSeen": "2026-01-28",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relationIds": [
         "REL2-39c721b66f466667",
         "REL2-15efabbf98ccde8f",
@@ -1735965,7 +1736711,7 @@
       "timeline": [
         {
           "id": "EV-b78c07c55bd19d3c",
-          "dataDate": "2026-12-14",
+          "dataDate": "2026-12-15",
           "date": "2026-12-13",
           "eventType": "partnership",
           "eventTypeLabel": "合作",
@@ -1769362,7 +1770108,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1769378,7 +1770124,7 @@
       "timeline": [
         {
           "id": "EV-f76b6b538d73590c",
-          "dataDate": "2026-12-14",
+          "dataDate": "2026-12-15",
           "date": "2026-12-09",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1774721,8 +1775467,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
+        "TX-technology-agentic_execution",
         "TX-industry-food_hospitality",
         "TX-industry-healthcare_life_sciences",
         "TX-use_case-software_development",
@@ -1781249,7 +1781995,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1781265,7 +1782011,7 @@
       "timeline": [
         {
           "id": "EV-4f3bd24e98da5af9",
-          "dataDate": "2026-12-14",
+          "dataDate": "2026-12-15",
           "date": "2026-12-09",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1789318,8 +1790064,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
+        "TX-technology-agentic_execution",
         "TX-industry-financial_services",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
@@ -1791564,7 +1792310,7 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-14",
+      "lastSeen": "2026-12-15",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1791581,7 +1792327,7 @@
       "timeline": [
         {
           "id": "EV-f76b6b538d73590c",
-          "dataDate": "2026-12-14",
+          "dataDate": "2026-12-15",
           "date": "2026-12-09",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1808949,7 +1809695,7 @@
     "coverage": {
       "startDate": "2017-09-07",
       "endDate": "2027-09-30",
-      "distinctDataDays": 199,
+      "distinctDataDays": 200,
       "dataBatchesByMonth": {
         "2026-05": 8,
         "2026-06": 30,
@@ -1808958,12 +1809704,12 @@
         "2026-09": 26,
         "2026-10": 31,
         "2026-11": 28,
-        "2026-12": 14
+        "2026-12": 15
       }
     },
     "counts": {
-      "entities": 4484,
-      "organizations": 3242,
+      "entities": 4488,
+      "organizations": 3246,
       "products": 1020,
       "people": 222,
       "taxonomyNodes": 113,
@@ -1824154,13 +1824900,13 @@
     {
       "id": "HWC-05dc9b418e4d2645",
       "snapshotKey": "05dc9b418e4d2645",
-      "snapshotId": "HWS-3b4fb853bbfd6353",
+      "snapshotId": "HWS-70dcfe49b3eb82f5",
       "eventId": "EV-b78c07c55bd19d3c",
       "eventIds": [
         "EV-b78c07c55bd19d3c"
       ],
-      "dataDate": "2026-12-14",
-      "date": "2026-12-14",
+      "dataDate": "2026-12-15",
+      "date": "2026-12-15",
       "title": "Samsung",
       "subject": "Samsung",
       "productNames": [],
@@ -1824172,17 +1824918,27 @@
         "oem_odm": {
           "metric_value": "",
           "unit": "",
-          "fact_ref": "HWF-5b78aa9977b2c8cc"
+          "fact_ref": "HWF-7a48572250e5bd48"
         }
       },
       "factCount": 1,
-      "snapshotCount": 1,
-      "changes": [],
+      "snapshotCount": 2,
+      "changes": [
+        {
+          "date": "2026-12-15",
+          "previousDate": "2026-12-14",
+          "snapshotId": "HWS-70dcfe49b3eb82f5",
+          "previousSnapshotId": "HWS-3b4fb853bbfd6353",
+          "changedFacts": [
+            "oem_odm"
+          ]
+        }
+      ],
       "capacityFacts": [],
       "supplyFacts": [
         {
-          "data_date": "2026-12-14",
-          "hardware_fact_id": "HWF-5b78aa9977b2c8cc",
+          "data_date": "2026-12-15",
+          "hardware_fact_id": "HWF-7a48572250e5bd48",
           "fact_type": "oem_odm",
           "observed_at": "2026-12-13",
           "subject_entity_id": "EN-968e2d5b08687bf4",
@@ -1824196,11 +1824952,11 @@
           "event_refs": [
             "EV-b78c07c55bd19d3c"
           ],
-          "claim_ref": "CL-af0a09fa7285e150",
+          "claim_ref": "CL-5ec2e36da08955f9",
           "source_refs": [
             "SA-cfbad60a0bdec10c"
           ],
-          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-14/hardware-facts.json"
+          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-15/hardware-facts.json"
         }
       ],
       "specificationFacts": [],
@@ -1842879,10 +1843635,10 @@
   ],
   "monitoringFunnel": [
     {
-      "data_date": "2026-12-14",
-      "funnel_id": "LF-1670b75ca11087e1",
+      "data_date": "2026-12-15",
+      "funnel_id": "LF-bfd3d1ab9a207dad",
       "lens": "fde",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "monitoring_paths": [],
       "raw_documents": 0,
       "original_sources": 0,
@@ -1842896,30 +1843652,31 @@
         "observation_rate": 1,
         "event_conversion_rate": 1
       },
-      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-14/monitoring-funnel.json"
+      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-15/monitoring-funnel.json"
     },
     {
-      "data_date": "2026-12-14",
-      "funnel_id": "LF-2dc9f0e1fe34f7ae",
+      "data_date": "2026-12-15",
+      "funnel_id": "LF-4e2e5cf9a3ccd8f4",
       "lens": "hardware",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "monitoring_paths": [],
-      "raw_documents": 9,
-      "original_sources": 9,
+      "raw_documents": 11,
+      "original_sources": 11,
       "valid_claims": 8,
       "observations": 1,
       "canonical_events": 3,
       "blocker_counts": {
-        "event_not_ai_relevant": 5,
-        "no_source_bounded_event": 1
+        "no_source_bounded_event": 2,
+        "multiple_funding_recipients_require_separate_sources": 1,
+        "event_not_ai_relevant": 5
       },
       "rates": {
         "original_source_rate": 1,
-        "valid_claim_rate": 0.8888888888888888,
+        "valid_claim_rate": 0.7272727272727273,
         "observation_rate": 0.125,
         "event_conversion_rate": 0.375
       },
-      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-14/monitoring-funnel.json"
+      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-15/monitoring-funnel.json"
     }
   ],
   "community": [

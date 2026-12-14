@@ -2,9 +2,9 @@
   "meta": {
     "schema_version": "FUNDING-INSIGHT-ENTITY-REVIEW-V1.0",
     "funding_insight_version": "FUNDING-INSIGHT-V1.3",
-    "candidate_count": 3450,
-    "product_candidates": 1926,
-    "person_candidates": 1524,
+    "candidate_count": 3453,
+    "product_candidates": 1928,
+    "person_candidates": 1525,
     "china_market_candidates": 789,
     "china_market_product_candidates": 627,
     "china_market_person_candidates": 162,
@@ -24899,15 +24899,18 @@
       "status": "pending_canonical_review",
       "reason": "canonical_exact_match_missing",
       "company_entity_ids": [
+        "EN-adf49e6e4131629c",
         "EN-b92231fc15698337"
       ],
       "funding_insight_ids": [
         "FI-4b8d4002d10e397f",
+        "FI-a1ccb8df20f10bc7",
         "FI-cea09cabf4561756"
       ],
       "source_event_ids": [
         "EV-1195205dd1ae16ad",
-        "EV-348c7f80ca41f62e"
+        "EV-348c7f80ca41f62e",
+        "EV-b2b8c5a03d358e0c"
       ],
       "evidence_refs": [
         {
@@ -24915,6 +24918,12 @@
           "quote": "said Mokhtar Bacha, founder and CEO of Formal",
           "source_content_hash": "93cb1effcfd6538284a08e67eda0e31282ee148937466d58903d9239125d846d",
           "quote_hash": "37aafa704fb8bf566e2f56a98c8d1967ad57e9efc763bed261c794e2495a830d"
+        },
+        {
+          "source_id": "FISRC-495ce58e936c44ae",
+          "quote": "Formal成立于2023年，由Mokhtar Bacha创立",
+          "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+          "quote_hash": "ab99446eb9d0cf286ae5e4a1718e1ae973b17c67b4963f8cb50d65e87ab13f29"
         }
       ],
       "market_regions": [
@@ -41620,6 +41629,34 @@
         "CN"
       ],
       "china_market_match": true
+    },
+    {
+      "candidate_id": "FIER-faefba721a691446",
+      "candidate_kind": "person",
+      "research_name": "巴赫",
+      "status": "pending_canonical_review",
+      "reason": "canonical_exact_match_missing",
+      "company_entity_ids": [
+        "EN-d2e21ce756f1c7bc"
+      ],
+      "funding_insight_ids": [
+        "FI-9afdb1f6169324d5"
+      ],
+      "source_event_ids": [
+        "EV-0b95d5b767740edb"
+      ],
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-9ac85b26a1399bd5",
+          "quote": "公司创始人巴赫是自学出身的法国开发者",
+          "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+          "quote_hash": "6fbd0b52b89339a398d3fe51ea72e31b1604b0e9a9a0ca1571c6bc61d6bb3cc5"
+        }
+      ],
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_match": false
     },
     {
       "candidate_id": "FIER-2e232578b2567759",
@@ -66163,6 +66200,40 @@
           "quote": "Formal's platform combines the Formal Endpoint, an egress-proxy that monitors connections from employee devices and cloud environments, Formal Connector, a reverse-proxy that protects sensitive systems and Formal Control Plane, a central platform for managing security policies.",
           "source_content_hash": "93cb1effcfd6538284a08e67eda0e31282ee148937466d58903d9239125d846d",
           "quote_hash": "6f88b114aff3f21fd265b46e43d76b28bc2485b97de1225bad8df473892af7ed"
+        }
+      ],
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_match": false
+    },
+    {
+      "candidate_id": "FIER-07e1359b9fc90070",
+      "candidate_kind": "product",
+      "research_name": "Formal智能体权限安全系统",
+      "status": "pending_canonical_review",
+      "reason": "canonical_exact_match_missing",
+      "company_entity_ids": [
+        "EN-d2e21ce756f1c7bc"
+      ],
+      "funding_insight_ids": [
+        "FI-9afdb1f6169324d5"
+      ],
+      "source_event_ids": [
+        "EV-0b95d5b767740edb"
+      ],
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-9ac85b26a1399bd5",
+          "quote": "将认证策略集中到一套系统中动态执行，规定智能体可以访问哪些系统、执行哪些操作、向哪里发送数据，即使底层应用授予了更宽的权限也能收住",
+          "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+          "quote_hash": "7c46dd9931361400934fbb125eef589e37a911008d0a90246f60556857ab094d"
+        },
+        {
+          "source_id": "FISRC-9ac85b26a1399bd5",
+          "quote": "产品还支持智能体检视流量、发现异常后自动生成安全策略，形成自愈能力",
+          "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+          "quote_hash": "90938868c2e812f922390f7b9d0248f0f3105467310b4ffecdd429d76112cb64"
         }
       ],
       "market_regions": [
@@ -105326,6 +105397,40 @@
           "quote": "Oak instead is building an AI-native platform designed around continuous risk assessment, automation and comprehensive visibility that's capable of managing human users, machine identities, service accounts and AI agents through a unified approach.",
           "source_content_hash": "53ffa7f9b1f42ac0",
           "quote_hash": "f40ad7fbe61ba20f114c4ff395785a893d6593744e0fba5a07fe0d13d8e1e920"
+        }
+      ],
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_match": false
+    },
+    {
+      "candidate_id": "FIER-e67daddf0eb0ad92",
+      "candidate_kind": "product",
+      "research_name": "网络层访问控制技术",
+      "status": "pending_canonical_review",
+      "reason": "canonical_exact_match_missing",
+      "company_entity_ids": [
+        "EN-adf49e6e4131629c"
+      ],
+      "funding_insight_ids": [
+        "FI-a1ccb8df20f10bc7"
+      ],
+      "source_event_ids": [
+        "EV-b2b8c5a03d358e0c"
+      ],
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-495ce58e936c44ae",
+          "quote": "主要通过网络层访问控制技术，限制AI智能体、人类用户及攻击者对系统的访问权限和操作范围。",
+          "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+          "quote_hash": "5ea6335b2585a7c9f39d0c970c59f477cfbeedbf583c977e6b8d6c55db027e86"
+        },
+        {
+          "source_id": "FISRC-495ce58e936c44ae",
+          "quote": "其技术可在智能体与目标系统之间部署可编程代理，根据策略实时控制智能体能够访问的系统、执行的操作及数据传输方向。",
+          "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+          "quote_hash": "db436b1c376459c8e3fd0911d64383581f14968d94b3c711f134b96985d39838"
         }
       ],
       "market_regions": [

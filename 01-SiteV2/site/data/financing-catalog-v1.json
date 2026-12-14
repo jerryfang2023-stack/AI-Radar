@@ -5,17 +5,17 @@
     "site_version": "SITE-V4.6.1-research-retirement",
     "column_version": "FUNDING-INSIGHT-V1.5.0-china-market",
     "taxonomy_version": "AI-FUNDING-TAGS-1.0",
-    "latest_date": "2026-12-14",
-    "last_checked_date": "2026-12-14",
-    "latest_financing_date": "2026-12-11",
-    "generated_at": "2026-12-13T17:07:39.277Z",
-    "card_count": 806,
+    "latest_date": "2026-12-15",
+    "last_checked_date": "2026-12-15",
+    "latest_financing_date": "2026-12-12",
+    "generated_at": "2026-12-14T18:27:39.819Z",
+    "card_count": 808,
     "china_market_card_count": 171,
     "duplicate_rounds_removed": 32,
     "automatic_publication": true,
     "translation_registry": {
       "schema_version": "PUBLIC-ZH-TRANSLATION-V1.0",
-      "generated_at": "2026-12-13T17:09:00.011Z"
+      "generated_at": "2026-12-14T18:28:46.196Z"
     },
     "market_category_framework": {
       "name": "观澜 AI 融资分类",
@@ -35,7 +35,7 @@
         }
       ]
     },
-    "event_count": 860,
+    "event_count": 862,
     "aggregation_strategy": "reviewed_funding_subject",
     "scope": "all_ai_financing_except_embodied_and_robotics",
     "excluded_count": 112,
@@ -739,6 +739,737 @@
     ]
   },
   "cards": [
+    {
+      "schema_version": "FUNDING-INSIGHT-V1.3",
+      "funding_insight_id": "FI-faee183939cd16ce",
+      "triggered_by_event_id": "EV-b2b8c5a03d358e0c",
+      "as_of_date": "2026-12-15",
+      "company": {
+        "entity_id": "EN-adf49e6e4131629c",
+        "name": "Formal",
+        "full_name": "Formal",
+        "website": "",
+        "summary": "Formal是一家成立于2023年的AI网络安全初创公司，通过网络层访问控制技术限制AI智能体、人类用户及攻击者对系统的访问权限和操作范围。",
+        "headquarters": "",
+        "founders": [
+          {
+            "name": "Mokhtar Bacha",
+            "role": "创始人",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-495ce58e936c44ae",
+                "quote": "Formal成立于2023年，由Mokhtar Bacha创立",
+                "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+                "quote_hash": "ab99446eb9d0cf286ae5e4a1718e1ae973b17c67b4963f8cb50d65e87ab13f29"
+              }
+            ],
+            "entity_id": null
+          }
+        ],
+        "team_size": {
+          "value": "",
+          "observed_at": "",
+          "evidence_refs": []
+        },
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-495ce58e936c44ae",
+            "quote": "Formal成立于2023年，由Mokhtar Bacha创立，主要通过网络层访问控制技术，限制AI智能体、人类用户及攻击者对系统的访问权限和操作范围。",
+            "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+            "quote_hash": "9c67339f4fc2baa85f21b989f426c36c6b93cfc788d70c8cd188700879b8888e"
+          },
+          {
+            "source_id": "FISRC-55ddfa8d8e25a8bf",
+            "quote": "AI 网络安全初创公司 Formal 宣布完成 3500 万美元 A 轮融资",
+            "source_content_hash": "865459382614632e",
+            "quote_hash": "18760d624ca9bc7e219c89f086e99b2d97f3151359a30ef0f10827c55dddfccf"
+          }
+        ],
+        "application_entity_id": "EN-adf49e6e4131629c",
+        "canonical_entity_consistent": false
+      },
+      "financing": {
+        "round": "A轮",
+        "amount": "3500万美元",
+        "total_raised": "约4000万美元",
+        "announced_at": "2026-12-12",
+        "investor_disclosure_status": "disclosed",
+        "investors": [
+          {
+            "name": "Andreessen Horowitz（a16z）",
+            "role": "本轮领投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-495ce58e936c44ae",
+                "quote": "由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投",
+                "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+                "quote_hash": "1653aae5e3409d1b7bbcd0ab1c3cccad97b55a1273c544bf871e3aca8d65d6e7"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-b8a0e793124952"
+          },
+          {
+            "name": "Thrive Capital",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-495ce58e936c44ae",
+                "quote": "由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投",
+                "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+                "quote_hash": "1653aae5e3409d1b7bbcd0ab1c3cccad97b55a1273c544bf871e3aca8d65d6e7"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-5f293d18e41f5e"
+          },
+          {
+            "name": "Y Combinator",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-495ce58e936c44ae",
+                "quote": "由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投",
+                "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+                "quote_hash": "1653aae5e3409d1b7bbcd0ab1c3cccad97b55a1273c544bf871e3aca8d65d6e7"
+              }
+            ],
+            "entity_id": "EN-275b0f4a4023d91c",
+            "institution_id": "INV-7a5c599caeb7de"
+          },
+          {
+            "name": "Definition Capital",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-495ce58e936c44ae",
+                "quote": "由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投",
+                "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+                "quote_hash": "1653aae5e3409d1b7bbcd0ab1c3cccad97b55a1273c544bf871e3aca8d65d6e7"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-5fd1e89ae33bfe"
+          }
+        ],
+        "other_round_investors": [],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-495ce58e936c44ae",
+            "quote": "AI网络安全初创公司Formal完成3500万美元A轮融资，a16z领投，YC等参投",
+            "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+            "quote_hash": "067108bc27a58a10ed1f10fe79daf6782bb7e9c55d3899567ebbc1c8229597ac"
+          },
+          {
+            "source_id": "FISRC-495ce58e936c44ae",
+            "quote": "AI网络安全初创公司Formal宣布完成3500万美元A轮融资，由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投，公司累计融资额约4000万美元。",
+            "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+            "quote_hash": "a77ed858ebac17df7296ba49a9fec0ece43c6965064d032d7189a9a92cf721f1"
+          },
+          {
+            "source_id": "FISRC-55ddfa8d8e25a8bf",
+            "quote": "公司累计融资额约 4000 万美元",
+            "source_content_hash": "865459382614632e",
+            "quote_hash": "dedfb79c8f2bd92408b93831f19ebb26a64b8ed5434dc0abb55ab2dabac6d4ac"
+          }
+        ],
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount_original": "3500万美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 35000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "3500 万美元"
+        },
+        "total_raised_original": "约4000万美元",
+        "total_raised_normalized": {
+          "currency": "USD",
+          "value": 40000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "approximate",
+          "display_zh": "约 4000 万美元"
+        },
+        "risk_markers": [],
+        "disclosures": [
+          {
+            "event_id": "EV-b2b8c5a03d358e0c",
+            "round_original": "A轮",
+            "amount": "3500万美元",
+            "announced_at": "2026-12-12",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-495ce58e936c44ae",
+                "quote": "AI网络安全初创公司Formal完成3500万美元A轮融资，a16z领投，YC等参投",
+                "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+                "quote_hash": "067108bc27a58a10ed1f10fe79daf6782bb7e9c55d3899567ebbc1c8229597ac"
+              },
+              {
+                "source_id": "FISRC-495ce58e936c44ae",
+                "quote": "AI网络安全初创公司Formal宣布完成3500万美元A轮融资，由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投，公司累计融资额约4000万美元。",
+                "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+                "quote_hash": "a77ed858ebac17df7296ba49a9fec0ece43c6965064d032d7189a9a92cf721f1"
+              },
+              {
+                "source_id": "FISRC-55ddfa8d8e25a8bf",
+                "quote": "公司累计融资额约 4000 万美元",
+                "source_content_hash": "865459382614632e",
+                "quote_hash": "dedfb79c8f2bd92408b93831f19ebb26a64b8ed5434dc0abb55ab2dabac6d4ac"
+              }
+            ]
+          }
+        ],
+        "disclosure_status": "disclosed",
+        "cumulative_amount": {
+          "original": "约4000万美元",
+          "normalized": {
+            "currency": "USD",
+            "value": 40000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "approximate",
+            "display_zh": "约 4000 万美元"
+          },
+          "basis": "source_disclosed",
+          "known_round_totals": [
+            {
+              "currency": "USD",
+              "value": 35000000,
+              "min_value": null,
+              "max_value": null,
+              "unit": "base",
+              "round_count": 1,
+              "status": "exact",
+              "display_zh": "3500 万美元"
+            }
+          ],
+          "historical_round_count": 1
+        },
+        "current_source_ids": [
+          "FISRC-495ce58e936c44ae",
+          "FISRC-55ddfa8d8e25a8bf"
+        ]
+      },
+      "products": [
+        {
+          "name": "网络层访问控制技术",
+          "description": "在智能体与目标系统之间部署可编程代理，根据策略实时控制智能体能够访问的系统、执行的操作及数据传输方向，限制AI智能体、人类用户及攻击者的访问权限和操作范围。",
+          "target_customers": "使用AI智能体的企业客户",
+          "features": [
+            "在智能体与目标系统之间部署可编程代理",
+            "根据策略实时控制智能体能够访问的系统",
+            "控制智能体执行的操作及数据传输方向",
+            "限制AI智能体、人类用户及攻击者的访问权限和操作范围"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-495ce58e936c44ae",
+              "quote": "主要通过网络层访问控制技术，限制AI智能体、人类用户及攻击者对系统的访问权限和操作范围。",
+              "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+              "quote_hash": "5ea6335b2585a7c9f39d0c970c59f477cfbeedbf583c977e6b8d6c55db027e86"
+            },
+            {
+              "source_id": "FISRC-495ce58e936c44ae",
+              "quote": "其技术可在智能体与目标系统之间部署可编程代理，根据策略实时控制智能体能够访问的系统、执行的操作及数据传输方向。",
+              "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+              "quote_hash": "db436b1c376459c8e3fd0911d64383581f14968d94b3c711f134b96985d39838"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "customers": [
+        {
+          "name": "Cursor",
+          "industry": "",
+          "use_case": "",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-495ce58e936c44ae",
+              "quote": "公司称，其客户包括Cursor、Notion、Decagon、Lovable、Granola、Asana和Mercury。",
+              "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+              "quote_hash": "ad76e62c7dc3262be10849c390a18d4174f6cf9324d0dfc71cbff4c32da0a078"
+            }
+          ],
+          "entity_id": null
+        },
+        {
+          "name": "Notion",
+          "industry": "",
+          "use_case": "",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-495ce58e936c44ae",
+              "quote": "公司称，其客户包括Cursor、Notion、Decagon、Lovable、Granola、Asana和Mercury。",
+              "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+              "quote_hash": "ad76e62c7dc3262be10849c390a18d4174f6cf9324d0dfc71cbff4c32da0a078"
+            }
+          ],
+          "entity_id": null
+        },
+        {
+          "name": "Decagon",
+          "industry": "",
+          "use_case": "",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-495ce58e936c44ae",
+              "quote": "公司称，其客户包括Cursor、Notion、Decagon、Lovable、Granola、Asana和Mercury。",
+              "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+              "quote_hash": "ad76e62c7dc3262be10849c390a18d4174f6cf9324d0dfc71cbff4c32da0a078"
+            }
+          ],
+          "entity_id": null
+        },
+        {
+          "name": "Lovable",
+          "industry": "",
+          "use_case": "",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-495ce58e936c44ae",
+              "quote": "公司称，其客户包括Cursor、Notion、Decagon、Lovable、Granola、Asana和Mercury。",
+              "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+              "quote_hash": "ad76e62c7dc3262be10849c390a18d4174f6cf9324d0dfc71cbff4c32da0a078"
+            }
+          ],
+          "entity_id": null
+        },
+        {
+          "name": "Asana",
+          "industry": "",
+          "use_case": "",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-495ce58e936c44ae",
+              "quote": "公司称，其客户包括Cursor、Notion、Decagon、Lovable、Granola、Asana和Mercury。",
+              "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+              "quote_hash": "ad76e62c7dc3262be10849c390a18d4174f6cf9324d0dfc71cbff4c32da0a078"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "comparisons": [],
+      "metrics": [
+        {
+          "label": "本轮融资金额",
+          "value": "3500万美元",
+          "observed_at": "2026-12-12",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-495ce58e936c44ae",
+              "quote": "AI网络安全初创公司Formal宣布完成3500万美元A轮融资",
+              "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+              "quote_hash": "e9362cc16e294b303321f1340be5c528388b30903ab4a112ceb08387c3b01c10"
+            }
+          ]
+        },
+        {
+          "label": "累计融资额",
+          "value": "约4000万美元",
+          "observed_at": "2026-12-12",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-495ce58e936c44ae",
+              "quote": "公司累计融资额约4000万美元",
+              "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+              "quote_hash": "2c5dc0bee3563a85951228fa5360b56ab5ee7e1cb520a5f0d97179bc4cea9d29"
+            }
+          ]
+        },
+        {
+          "label": "成立年份",
+          "value": "2023年",
+          "observed_at": "2026-12-12",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-495ce58e936c44ae",
+              "quote": "Formal成立于2023年",
+              "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+              "quote_hash": "d6792852c17bd11a4806a6a97db355a6f3ddb55f287420d9628b16f527d50828"
+            }
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "speaker": "Formal",
+          "quote": "公司称，其客户包括Cursor、Notion、Decagon、Lovable、Granola、Asana和Mercury。",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-495ce58e936c44ae",
+              "quote": "公司称，其客户包括Cursor、Notion、Decagon、Lovable、Granola、Asana和Mercury。",
+              "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+              "quote_hash": "ad76e62c7dc3262be10849c390a18d4174f6cf9324d0dfc71cbff4c32da0a078"
+            }
+          ]
+        }
+      ],
+      "analysis": {
+        "investment_rationale": [],
+        "capital_judgment": "本轮3500万美元A轮融资由a16z领投，Thrive Capital、Y Combinator和Definition Capital参投，累计融资额约4000万美元。资本押注的核心变量是Formal能否将网络层访问控制技术转化为企业客户对AI智能体访问权限与操作范围的持续管控需求。来源已验证的信号包括：公司成立于2023年、已披露Cursor、Notion、Decagon、Lovable、Granola、Asana和Mercury等客户，以及本轮资金将用于扩充团队并在纽约设立首个正式办公室。证据边界在于：来源未披露收入、合同金额、客户付费规模、技术性能指标或市场份额，也未提供投资方公开投资理由，因此无法据此判断商业化深度或竞争壁垒。",
+        "validated_signals": [
+          "公司成立于2023年，由Mokhtar Bacha创立",
+          "公司称其客户包括Cursor、Notion、Decagon、Lovable、Granola、Asana和Mercury",
+          "本轮融资将用于扩充团队，并在纽约设立首个正式办公室"
+        ],
+        "risks": [
+          "来源未披露收入、合同金额或客户付费规模，客户名单不能等同于已验证的商业化收入",
+          "来源未提供技术性能指标、部署规模或市场份额，访问控制技术的实际效果与竞争壁垒仍待验证",
+          "来源未披露投资方公开投资理由，资本判断仅能基于融资与客户披露事实"
+        ],
+        "sector": "模型与智能体安全",
+        "investment_thesis": {
+          "statement": "本轮3500万美元A轮融资由a16z领投，Thrive Capital、Y Combinator和Definition Capital参投，累计融资额约4000万美元。资本押注的核心变量是Formal能否将网络层访问控制技术转化为企业客户对AI智能体访问权限与操作范围的持续管控需求。来源已验证的信号包括：公司成立于2023年、已披露Cursor、Notion、Decagon、Lovable、Granola、Asana和Mercury等客户，以及本轮资金将用于扩充团队并在纽约设立首个正式办公室。证据边界在于：来源未披露收入、合同金额、客户付费规模、技术性能指标或市场份额，也未提供投资方公开投资理由，因此无法据此判断商业化深度或竞争壁垒。",
+          "evidence_signals": [
+            "公司成立于2023年，由Mokhtar Bacha创立",
+            "公司称其客户包括Cursor、Notion、Decagon、Lovable、Granola、Asana和Mercury",
+            "本轮融资将用于扩充团队，并在纽约设立首个正式办公室"
+          ],
+          "risks": [
+            "来源未披露收入、合同金额或客户付费规模，客户名单不能等同于已验证的商业化收入",
+            "来源未提供技术性能指标、部署规模或市场份额，访问控制技术的实际效果与竞争壁垒仍待验证",
+            "来源未披露投资方公开投资理由，资本判断仅能基于融资与客户披露事实"
+          ],
+          "institutional_rationale_status": "not_disclosed"
+        }
+      },
+      "entity_links": [
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "网络层访问控制技术",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "founded_by",
+          "target_kind": "person",
+          "research_name": "Mokhtar Bacha",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Andreessen Horowitz（a16z）",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Thrive Capital",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Y Combinator",
+          "canonical_entity_id": "EN-275b0f4a4023d91c",
+          "canonical_name": "Y Combinator"
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Definition Capital",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "public_customer_case",
+          "target_kind": "organization",
+          "research_name": "Cursor",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "public_customer_case",
+          "target_kind": "organization",
+          "research_name": "Notion",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "public_customer_case",
+          "target_kind": "organization",
+          "research_name": "Decagon",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "public_customer_case",
+          "target_kind": "organization",
+          "research_name": "Lovable",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "public_customer_case",
+          "target_kind": "organization",
+          "research_name": "Asana",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        }
+      ],
+      "funding_history": [
+        {
+          "event_id": "EV-b2b8c5a03d358e0c",
+          "date": "2026-12-12",
+          "title": "AI网络安全初创公司Formal完成3500万美元A轮融资，a16z领投，YC等参投",
+          "amount": "3500万美元",
+          "source_refs": [
+            "SA-faa0fbe10fa88331"
+          ]
+        }
+      ],
+      "research_sources": [
+        {
+          "source_id": "FISRC-495ce58e936c44ae",
+          "source_url": "https://cn.tradingview.com/news/panews:04b7b2072e3f9:0/",
+          "title": "AI网络安全初创公司Formal完成3500万美元A轮融资，a16z领投，YC等参投",
+          "publisher": "cn.tradingview.com",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2026-12-14T18:02:25.555Z",
+          "content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+          "source_artifact_id": "SA-faa0fbe10fa88331",
+          "raw_id": "RAW-dc05689308ad2825",
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-55ddfa8d8e25a8bf",
+          "source_url": "https://www.chaincatcher.com/article/2312482",
+          "title": "AI 网络安全初创公司 Formal 完成 3500 万美元 A 轮融资，a16z 领投",
+          "publisher": "chaincatcher.com",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-12-14T18:27:27.943Z",
+          "content_hash": "865459382614632e",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "current_round"
+        }
+      ],
+      "model_provenance": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "attempts": 1,
+        "prompt_version": "FUNDING-INSIGHT-DEEPSEEK-V1.8",
+        "generated_at": "2026-12-14T18:27:36.730Z"
+      },
+      "auto_publish_gate": {
+        "passed": true,
+        "problems": [],
+        "gate_version": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1"
+      },
+      "publication_status": "auto_published",
+      "published_at": "2026-12-14T18:27:36.730Z",
+      "customer_research": {
+        "status": "verified_customers_found",
+        "verified_customer_count": 5,
+        "searched_source_count": 2
+      },
+      "entity_link_coverage": {
+        "products": {
+          "linked": 0,
+          "total": 1,
+          "unresolved_names": [
+            "网络层访问控制技术"
+          ]
+        },
+        "founders": {
+          "linked": 0,
+          "total": 1,
+          "unresolved_names": [
+            "Mokhtar Bacha"
+          ]
+        }
+      },
+      "source_event_ids": [
+        "EV-b2b8c5a03d358e0c"
+      ],
+      "aggregation": {
+        "key": "EN-adf49e6e4131629c|series_a|USD:exact:35000000:::|2026-12-12",
+        "event_count": 1,
+        "strategy": "reviewed_funding_subject",
+        "subject_id": "EN-adf49e6e4131629c",
+        "source_card_count": 1
+      },
+      "historical_rounds": [
+        {
+          "funding_insight_id": "FI-faee183939cd16ce",
+          "event_ids": [
+            "EV-b2b8c5a03d358e0c"
+          ],
+          "round": "A轮",
+          "round_code": "series_a",
+          "round_original": "A轮",
+          "amount_original": "3500万美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 35000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "3500 万美元"
+          },
+          "announced_at": "2026-12-12",
+          "disclosure_status": "disclosed",
+          "is_summary": false,
+          "counts_toward_known_total": true,
+          "is_current": true,
+          "investors": [
+            {
+              "name": "Andreessen Horowitz（a16z）",
+              "role": "本轮领投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-495ce58e936c44ae",
+                  "quote": "由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投",
+                  "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+                  "quote_hash": "1653aae5e3409d1b7bbcd0ab1c3cccad97b55a1273c544bf871e3aca8d65d6e7"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-b8a0e793124952"
+            },
+            {
+              "name": "Thrive Capital",
+              "role": "本轮参投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-495ce58e936c44ae",
+                  "quote": "由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投",
+                  "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+                  "quote_hash": "1653aae5e3409d1b7bbcd0ab1c3cccad97b55a1273c544bf871e3aca8d65d6e7"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-5f293d18e41f5e"
+            },
+            {
+              "name": "Y Combinator",
+              "role": "本轮参投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-495ce58e936c44ae",
+                  "quote": "由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投",
+                  "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+                  "quote_hash": "1653aae5e3409d1b7bbcd0ab1c3cccad97b55a1273c544bf871e3aca8d65d6e7"
+                }
+              ],
+              "entity_id": "EN-275b0f4a4023d91c",
+              "institution_id": "INV-7a5c599caeb7de"
+            },
+            {
+              "name": "Definition Capital",
+              "role": "本轮参投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-495ce58e936c44ae",
+                  "quote": "由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投",
+                  "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+                  "quote_hash": "1653aae5e3409d1b7bbcd0ab1c3cccad97b55a1273c544bf871e3aca8d65d6e7"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-5fd1e89ae33bfe"
+            }
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-495ce58e936c44ae",
+              "quote": "AI网络安全初创公司Formal完成3500万美元A轮融资，a16z领投，YC等参投",
+              "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+              "quote_hash": "067108bc27a58a10ed1f10fe79daf6782bb7e9c55d3899567ebbc1c8229597ac"
+            },
+            {
+              "source_id": "FISRC-495ce58e936c44ae",
+              "quote": "AI网络安全初创公司Formal宣布完成3500万美元A轮融资，由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投，公司累计融资额约4000万美元。",
+              "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+              "quote_hash": "a77ed858ebac17df7296ba49a9fec0ece43c6965064d032d7189a9a92cf721f1"
+            },
+            {
+              "source_id": "FISRC-55ddfa8d8e25a8bf",
+              "quote": "公司累计融资额约 4000 万美元",
+              "source_content_hash": "865459382614632e",
+              "quote_hash": "dedfb79c8f2bd92408b93831f19ebb26a64b8ed5434dc0abb55ab2dabac6d4ac"
+            }
+          ]
+        }
+      ],
+      "market_scope": {
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "china_market_basis": [],
+        "source_registry_ids": []
+      },
+      "product_form": null,
+      "market_category": {
+        "id": "developer-data",
+        "name": "AI 开发与数据",
+        "dimension": "financing_sector"
+      },
+      "market_subcategory": {
+        "id": "ai-security",
+        "name": "模型与智能体安全",
+        "dimension": "financing_subsector"
+      },
+      "market_application": null,
+      "links": {
+        "company": "",
+        "relation_map": "",
+        "funding_event": "data-center.html?view=events&detail=event&id=EV-b2b8c5a03d358e0c"
+      },
+      "financing_tags": {
+        "version": "AI-FUNDING-TAGS-1.0",
+        "scope": "included",
+        "status": "classified",
+        "sector": {
+          "id": "developer-data",
+          "name": "AI 开发与数据"
+        },
+        "subsector": {
+          "id": "ai-security",
+          "name": "模型与智能体安全"
+        },
+        "product_form": null,
+        "customers": [
+          {
+            "id": "business",
+            "name": "企业"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-495ce58e936c44ae",
+            "quote": "Formal成立于2023年，由Mokhtar Bacha创立，主要通过网络层访问控制技术，限制AI智能体、人类用户及攻击者对系统的访问权限和操作范围。"
+          },
+          {
+            "source_id": "FISRC-55ddfa8d8e25a8bf",
+            "quote": "AI 网络安全初创公司 Formal 宣布完成 3500 万美元 A 轮融资"
+          },
+          {
+            "source_id": "FISRC-495ce58e936c44ae",
+            "quote": "其技术可在智能体与目标系统之间部署可编程代理，根据策略实时控制智能体能够访问的系统、执行的操作及数据传输方向。"
+          }
+        ],
+        "rationale": "公司以网络层访问控制限制AI智能体权限，属AI安全赛道。"
+      },
+      "source_card_ids": [
+        "FI-faee183939cd16ce"
+      ]
+    },
     {
       "schema_version": "FUNDING-INSIGHT-V1.3",
       "funding_insight_id": "FI-5efd78f9d6fdb9cd",
@@ -4129,6 +4860,718 @@
       },
       "source_card_ids": [
         "FI-50fcb7c468d8b526"
+      ]
+    },
+    {
+      "schema_version": "FUNDING-INSIGHT-V1.3",
+      "funding_insight_id": "FI-c6f0ea4db2fc686c",
+      "triggered_by_event_id": "EV-0b95d5b767740edb",
+      "as_of_date": "2026-12-15",
+      "company": {
+        "entity_id": "EN-d2e21ce756f1c7bc",
+        "name": "Formal",
+        "full_name": "Formal",
+        "website": "",
+        "summary": "Formal成立于2023年，专注AI智能体带来的安全风险，将最小权限原则落到智能体场景，通过集中认证策略动态执行，规定智能体可访问的系统、可执行的操作及数据发送方向。",
+        "headquarters": "",
+        "founders": [
+          {
+            "name": "巴赫",
+            "role": "创始人",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-9ac85b26a1399bd5",
+                "quote": "公司创始人巴赫是自学出身的法国开发者",
+                "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+                "quote_hash": "6fbd0b52b89339a398d3fe51ea72e31b1604b0e9a9a0ca1571c6bc61d6bb3cc5"
+              }
+            ],
+            "entity_id": null
+          }
+        ],
+        "team_size": {
+          "value": "",
+          "observed_at": "",
+          "evidence_refs": []
+        },
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-9ac85b26a1399bd5",
+            "quote": "Formal成立于2023年，专注AI智能体带来的安全风险",
+            "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+            "quote_hash": "037c75bd5d96d99135ede2a4c614a5d14d70d50a0d165cf8d342afa1946f43cf"
+          },
+          {
+            "source_id": "FISRC-e8d1bb350e0363b8",
+            "quote": "Formal成立于2023年，专注AI智能体带来的安全风险",
+            "source_content_hash": "0903b0fdee2cde33",
+            "quote_hash": "037c75bd5d96d99135ede2a4c614a5d14d70d50a0d165cf8d342afa1946f43cf"
+          }
+        ],
+        "application_entity_id": "EN-d2e21ce756f1c7bc",
+        "canonical_entity_consistent": false
+      },
+      "financing": {
+        "round": "A轮",
+        "amount": "3500万美元",
+        "total_raised": "约4000万美元",
+        "announced_at": "2026-12-09",
+        "investor_disclosure_status": "disclosed",
+        "investors": [
+          {
+            "name": "Andreessen Horowitz",
+            "role": "本轮领投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-9ac85b26a1399bd5",
+                "quote": "由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投",
+                "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+                "quote_hash": "62bae3db7425389aace48f9c2caf609a29328b0fadb45be4a54fb1bce0a9d4d8"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-b8a0e793124952"
+          },
+          {
+            "name": "Thrive Capital",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-9ac85b26a1399bd5",
+                "quote": "由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投",
+                "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+                "quote_hash": "62bae3db7425389aace48f9c2caf609a29328b0fadb45be4a54fb1bce0a9d4d8"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-5f293d18e41f5e"
+          },
+          {
+            "name": "Y Combinator",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-9ac85b26a1399bd5",
+                "quote": "由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投",
+                "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+                "quote_hash": "62bae3db7425389aace48f9c2caf609a29328b0fadb45be4a54fb1bce0a9d4d8"
+              }
+            ],
+            "entity_id": "EN-275b0f4a4023d91c",
+            "institution_id": "INV-7a5c599caeb7de"
+          },
+          {
+            "name": "Definition Capital",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-9ac85b26a1399bd5",
+                "quote": "由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投",
+                "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+                "quote_hash": "62bae3db7425389aace48f9c2caf609a29328b0fadb45be4a54fb1bce0a9d4d8"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-5fd1e89ae33bfe"
+          }
+        ],
+        "other_round_investors": [],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-9ac85b26a1399bd5",
+            "quote": "AI安全创企Formal获3500万美元A轮融资",
+            "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+            "quote_hash": "23d41e186da5b6334306a6af9c9c04a841d53fef6f6f6eac7f9d830c196011eb"
+          },
+          {
+            "source_id": "FISRC-9ac85b26a1399bd5",
+            "quote": "网络安全创企Formal宣布完成3500万美元A轮融资，由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投，公司累计融资约4000万美元",
+            "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+            "quote_hash": "d9d6859e566b3d56739dc0d4a2ae408a56ea5acfa53788b27248ada8cbf4b4f2"
+          },
+          {
+            "source_id": "FISRC-e8d1bb350e0363b8",
+            "quote": "网络安全创企Formal宣布完成3500万美元A轮融资，由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投，公司累计融资约4000万美元",
+            "source_content_hash": "0903b0fdee2cde33",
+            "quote_hash": "d9d6859e566b3d56739dc0d4a2ae408a56ea5acfa53788b27248ada8cbf4b4f2"
+          }
+        ],
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount_original": "3500万美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 35000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "3500 万美元"
+        },
+        "total_raised_original": "约4000万美元",
+        "total_raised_normalized": {
+          "currency": "USD",
+          "value": 40000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "approximate",
+          "display_zh": "约 4000 万美元"
+        },
+        "risk_markers": [],
+        "disclosures": [
+          {
+            "event_id": "EV-0b95d5b767740edb",
+            "round_original": "A轮",
+            "amount": "3500万美元",
+            "announced_at": "2026-12-09",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-9ac85b26a1399bd5",
+                "quote": "AI安全创企Formal获3500万美元A轮融资",
+                "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+                "quote_hash": "23d41e186da5b6334306a6af9c9c04a841d53fef6f6f6eac7f9d830c196011eb"
+              },
+              {
+                "source_id": "FISRC-9ac85b26a1399bd5",
+                "quote": "网络安全创企Formal宣布完成3500万美元A轮融资，由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投，公司累计融资约4000万美元",
+                "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+                "quote_hash": "d9d6859e566b3d56739dc0d4a2ae408a56ea5acfa53788b27248ada8cbf4b4f2"
+              },
+              {
+                "source_id": "FISRC-e8d1bb350e0363b8",
+                "quote": "网络安全创企Formal宣布完成3500万美元A轮融资，由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投，公司累计融资约4000万美元",
+                "source_content_hash": "0903b0fdee2cde33",
+                "quote_hash": "d9d6859e566b3d56739dc0d4a2ae408a56ea5acfa53788b27248ada8cbf4b4f2"
+              }
+            ]
+          }
+        ],
+        "disclosure_status": "disclosed",
+        "cumulative_amount": {
+          "original": "约4000万美元",
+          "normalized": {
+            "currency": "USD",
+            "value": 40000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "approximate",
+            "display_zh": "约 4000 万美元"
+          },
+          "basis": "source_disclosed",
+          "known_round_totals": [
+            {
+              "currency": "USD",
+              "value": 35000000,
+              "min_value": null,
+              "max_value": null,
+              "unit": "base",
+              "round_count": 1,
+              "status": "exact",
+              "display_zh": "3500 万美元"
+            }
+          ],
+          "historical_round_count": 1
+        },
+        "current_source_ids": [
+          "FISRC-9ac85b26a1399bd5",
+          "FISRC-e8d1bb350e0363b8"
+        ]
+      },
+      "products": [
+        {
+          "name": "Formal智能体权限安全系统",
+          "description": "将认证策略集中到一套系统中动态执行，规定智能体可以访问哪些系统、执行哪些操作、向哪里发送数据，即使底层应用授予了更宽的权限也能收住。",
+          "target_customers": "使用AI智能体的科技公司",
+          "features": [
+            "集中认证策略并动态执行",
+            "限制智能体可访问系统、可执行操作与数据发送方向",
+            "智能体检视流量",
+            "发现异常后自动生成安全策略，形成自愈能力"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-9ac85b26a1399bd5",
+              "quote": "将认证策略集中到一套系统中动态执行，规定智能体可以访问哪些系统、执行哪些操作、向哪里发送数据，即使底层应用授予了更宽的权限也能收住",
+              "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+              "quote_hash": "7c46dd9931361400934fbb125eef589e37a911008d0a90246f60556857ab094d"
+            },
+            {
+              "source_id": "FISRC-9ac85b26a1399bd5",
+              "quote": "产品还支持智能体检视流量、发现异常后自动生成安全策略，形成自愈能力",
+              "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+              "quote_hash": "90938868c2e812f922390f7b9d0248f0f3105467310b4ffecdd429d76112cb64"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "customers": [
+        {
+          "name": "Cursor",
+          "industry": "科技",
+          "use_case": "",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-9ac85b26a1399bd5",
+              "quote": "Formal的客户已包括Cursor、Notion、Asana、Mercury等多家科技公司",
+              "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+              "quote_hash": "96b55761652cd2cba3762775cea0f585e4ea6be8d2bf509dcfc9da152690b543"
+            }
+          ],
+          "entity_id": null
+        },
+        {
+          "name": "Notion",
+          "industry": "科技",
+          "use_case": "",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-9ac85b26a1399bd5",
+              "quote": "Formal的客户已包括Cursor、Notion、Asana、Mercury等多家科技公司",
+              "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+              "quote_hash": "96b55761652cd2cba3762775cea0f585e4ea6be8d2bf509dcfc9da152690b543"
+            }
+          ],
+          "entity_id": null
+        },
+        {
+          "name": "Asana",
+          "industry": "科技",
+          "use_case": "",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-9ac85b26a1399bd5",
+              "quote": "Formal的客户已包括Cursor、Notion、Asana、Mercury等多家科技公司",
+              "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+              "quote_hash": "96b55761652cd2cba3762775cea0f585e4ea6be8d2bf509dcfc9da152690b543"
+            }
+          ],
+          "entity_id": null
+        },
+        {
+          "name": "Mercury",
+          "industry": "科技",
+          "use_case": "",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-9ac85b26a1399bd5",
+              "quote": "Formal的客户已包括Cursor、Notion、Asana、Mercury等多家科技公司",
+              "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+              "quote_hash": "96b55761652cd2cba3762775cea0f585e4ea6be8d2bf509dcfc9da152690b543"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "comparisons": [],
+      "metrics": [
+        {
+          "label": "A轮融资金额",
+          "value": "3500万美元",
+          "observed_at": "2026-12-09",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-9ac85b26a1399bd5",
+              "quote": "网络安全创企Formal宣布完成3500万美元A轮融资",
+              "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+              "quote_hash": "2f8b81a71b1d3df1343b3136cd79a99139f4ef5ca2606b0ddc92fcf34e003f76"
+            }
+          ]
+        },
+        {
+          "label": "累计融资额",
+          "value": "约4000万美元",
+          "observed_at": "2026-12-09",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-9ac85b26a1399bd5",
+              "quote": "公司累计融资约4000万美元",
+              "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+              "quote_hash": "f962ee0d5f3a6fb76430f9c8bbf13fba2456841f74769265e12ee7320aa85e59"
+            }
+          ]
+        },
+        {
+          "label": "成立年份",
+          "value": "2023年",
+          "observed_at": "2026-12-09",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-9ac85b26a1399bd5",
+              "quote": "Formal成立于2023年",
+              "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+              "quote_hash": "d6792852c17bd11a4806a6a97db355a6f3ddb55f287420d9628b16f527d50828"
+            }
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "speaker": "巴赫",
+          "quote": "最小权限原则提出至今已有五十年，但权限过多的问题始终没有解决，智能体会继承这些过宽权限，还能以极快速度执行大量操作，AI让这个老问题变成了大麻烦。",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-9ac85b26a1399bd5",
+              "quote": "最小权限原则提出至今已有五十年，但权限过多的问题始终没有解决，智能体会继承这些过宽权限，还能以极快速度执行大量操作，AI让这个老问题变成了大麻烦。",
+              "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+              "quote_hash": "9b1ce5ae991ddb48202ab0ad7f70abfc4bf88143bdd426430fcaa8f52b09bb98"
+            }
+          ]
+        }
+      ],
+      "analysis": {
+        "investment_rationale": [],
+        "capital_judgment": "本轮3500万美元A轮融资由Andreessen Horowitz领投，资本押注的核心变量是AI智能体权限治理能否成为企业部署智能体时的必要安全层。来源已验证的信号包括：Formal成立于2023年、累计融资约4000万美元，产品已支持集中认证策略动态执行与异常后自动生成安全策略，客户已包括Cursor、Notion、Asana、Mercury等科技公司。证据边界在于：来源未披露收入、合同金额、客户付费规模或估值，也未披露投资方公开投资理由，因此无法判断商业化深度与估值依据。",
+        "validated_signals": [
+          "Formal宣布完成3500万美元A轮融资，累计融资约4000万美元",
+          "产品将认证策略集中到一套系统中动态执行，限制智能体可访问系统、可执行操作与数据发送方向",
+          "产品支持智能体检视流量、发现异常后自动生成安全策略",
+          "客户已包括Cursor、Notion、Asana、Mercury等多家科技公司"
+        ],
+        "risks": [
+          "来源未披露收入、合同金额或客户付费规模，客户名单不能等同于已验证的商业化收入",
+          "来源未披露估值及投资方公开投资理由，资本判断缺少估值与机构原话支撑",
+          "智能体权限安全赛道竞争格局与Formal的市场份额在来源中无披露"
+        ],
+        "sector": "模型与智能体安全",
+        "investment_thesis": {
+          "statement": "本轮3500万美元A轮融资由Andreessen Horowitz领投，资本押注的核心变量是AI智能体权限治理能否成为企业部署智能体时的必要安全层。来源已验证的信号包括：Formal成立于2023年、累计融资约4000万美元，产品已支持集中认证策略动态执行与异常后自动生成安全策略，客户已包括Cursor、Notion、Asana、Mercury等科技公司。证据边界在于：来源未披露收入、合同金额、客户付费规模或估值，也未披露投资方公开投资理由，因此无法判断商业化深度与估值依据。",
+          "evidence_signals": [
+            "Formal宣布完成3500万美元A轮融资，累计融资约4000万美元",
+            "产品将认证策略集中到一套系统中动态执行，限制智能体可访问系统、可执行操作与数据发送方向",
+            "产品支持智能体检视流量、发现异常后自动生成安全策略",
+            "客户已包括Cursor、Notion、Asana、Mercury等多家科技公司"
+          ],
+          "risks": [
+            "来源未披露收入、合同金额或客户付费规模，客户名单不能等同于已验证的商业化收入",
+            "来源未披露估值及投资方公开投资理由，资本判断缺少估值与机构原话支撑",
+            "智能体权限安全赛道竞争格局与Formal的市场份额在来源中无披露"
+          ],
+          "institutional_rationale_status": "not_disclosed"
+        }
+      },
+      "entity_links": [
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "Formal智能体权限安全系统",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "founded_by",
+          "target_kind": "person",
+          "research_name": "巴赫",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Andreessen Horowitz",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Thrive Capital",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Y Combinator",
+          "canonical_entity_id": "EN-275b0f4a4023d91c",
+          "canonical_name": "Y Combinator"
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Definition Capital",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "public_customer_case",
+          "target_kind": "organization",
+          "research_name": "Cursor",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "public_customer_case",
+          "target_kind": "organization",
+          "research_name": "Notion",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "public_customer_case",
+          "target_kind": "organization",
+          "research_name": "Asana",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "public_customer_case",
+          "target_kind": "organization",
+          "research_name": "Mercury",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        }
+      ],
+      "funding_history": [
+        {
+          "event_id": "EV-0b95d5b767740edb",
+          "date": "2026-12-09",
+          "title": "AI安全创企Formal获3500万美元A轮融资",
+          "amount": "3500万美元",
+          "source_refs": [
+            "SA-873a0ba8e4722e23"
+          ]
+        }
+      ],
+      "research_sources": [
+        {
+          "source_id": "FISRC-9ac85b26a1399bd5",
+          "source_url": "https://www.sohu.com/a/1112119893_121423427",
+          "title": "AI安全创企Formal获3500万美元A轮融资",
+          "publisher": "www.sohu.com",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2026-12-14T18:02:24.057Z",
+          "content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+          "source_artifact_id": "SA-873a0ba8e4722e23",
+          "raw_id": "RAW-3effa25c46a18801",
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-e8d1bb350e0363b8",
+          "source_url": "https://www.itsdw.cn/news/59301.html",
+          "title": "AI安全创企Formal获3500万美元A轮融资",
+          "publisher": "itsdw.cn",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-12-14T18:27:21.577Z",
+          "content_hash": "0903b0fdee2cde33",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "current_round"
+        }
+      ],
+      "model_provenance": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "attempts": 1,
+        "prompt_version": "FUNDING-INSIGHT-DEEPSEEK-V1.8",
+        "generated_at": "2026-12-14T18:27:39.486Z"
+      },
+      "auto_publish_gate": {
+        "passed": true,
+        "problems": [],
+        "gate_version": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1"
+      },
+      "publication_status": "auto_published",
+      "published_at": "2026-12-14T18:27:39.486Z",
+      "customer_research": {
+        "status": "verified_customers_found",
+        "verified_customer_count": 4,
+        "searched_source_count": 2
+      },
+      "entity_link_coverage": {
+        "products": {
+          "linked": 0,
+          "total": 1,
+          "unresolved_names": [
+            "Formal智能体权限安全系统"
+          ]
+        },
+        "founders": {
+          "linked": 0,
+          "total": 1,
+          "unresolved_names": [
+            "巴赫"
+          ]
+        }
+      },
+      "source_event_ids": [
+        "EV-0b95d5b767740edb"
+      ],
+      "aggregation": {
+        "key": "EN-d2e21ce756f1c7bc|series_a|USD:exact:35000000:::|2026-12-09",
+        "event_count": 1,
+        "strategy": "reviewed_funding_subject",
+        "subject_id": "EN-d2e21ce756f1c7bc",
+        "source_card_count": 1
+      },
+      "historical_rounds": [
+        {
+          "funding_insight_id": "FI-c6f0ea4db2fc686c",
+          "event_ids": [
+            "EV-0b95d5b767740edb"
+          ],
+          "round": "A轮",
+          "round_code": "series_a",
+          "round_original": "A轮",
+          "amount_original": "3500万美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 35000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "3500 万美元"
+          },
+          "announced_at": "2026-12-09",
+          "disclosure_status": "disclosed",
+          "is_summary": false,
+          "counts_toward_known_total": true,
+          "is_current": true,
+          "investors": [
+            {
+              "name": "Andreessen Horowitz",
+              "role": "本轮领投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-9ac85b26a1399bd5",
+                  "quote": "由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投",
+                  "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+                  "quote_hash": "62bae3db7425389aace48f9c2caf609a29328b0fadb45be4a54fb1bce0a9d4d8"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-b8a0e793124952"
+            },
+            {
+              "name": "Thrive Capital",
+              "role": "本轮参投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-9ac85b26a1399bd5",
+                  "quote": "由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投",
+                  "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+                  "quote_hash": "62bae3db7425389aace48f9c2caf609a29328b0fadb45be4a54fb1bce0a9d4d8"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-5f293d18e41f5e"
+            },
+            {
+              "name": "Y Combinator",
+              "role": "本轮参投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-9ac85b26a1399bd5",
+                  "quote": "由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投",
+                  "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+                  "quote_hash": "62bae3db7425389aace48f9c2caf609a29328b0fadb45be4a54fb1bce0a9d4d8"
+                }
+              ],
+              "entity_id": "EN-275b0f4a4023d91c",
+              "institution_id": "INV-7a5c599caeb7de"
+            },
+            {
+              "name": "Definition Capital",
+              "role": "本轮参投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-9ac85b26a1399bd5",
+                  "quote": "由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投",
+                  "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+                  "quote_hash": "62bae3db7425389aace48f9c2caf609a29328b0fadb45be4a54fb1bce0a9d4d8"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-5fd1e89ae33bfe"
+            }
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-9ac85b26a1399bd5",
+              "quote": "AI安全创企Formal获3500万美元A轮融资",
+              "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+              "quote_hash": "23d41e186da5b6334306a6af9c9c04a841d53fef6f6f6eac7f9d830c196011eb"
+            },
+            {
+              "source_id": "FISRC-9ac85b26a1399bd5",
+              "quote": "网络安全创企Formal宣布完成3500万美元A轮融资，由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投，公司累计融资约4000万美元",
+              "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+              "quote_hash": "d9d6859e566b3d56739dc0d4a2ae408a56ea5acfa53788b27248ada8cbf4b4f2"
+            },
+            {
+              "source_id": "FISRC-e8d1bb350e0363b8",
+              "quote": "网络安全创企Formal宣布完成3500万美元A轮融资，由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投，公司累计融资约4000万美元",
+              "source_content_hash": "0903b0fdee2cde33",
+              "quote_hash": "d9d6859e566b3d56739dc0d4a2ae408a56ea5acfa53788b27248ada8cbf4b4f2"
+            }
+          ]
+        }
+      ],
+      "market_scope": {
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "china_market_basis": [],
+        "source_registry_ids": []
+      },
+      "product_form": null,
+      "market_category": {
+        "id": "developer-data",
+        "name": "AI 开发与数据",
+        "dimension": "financing_sector"
+      },
+      "market_subcategory": {
+        "id": "ai-security",
+        "name": "模型与智能体安全",
+        "dimension": "financing_subsector"
+      },
+      "market_application": null,
+      "links": {
+        "company": "",
+        "relation_map": "",
+        "funding_event": "data-center.html?view=events&detail=event&id=EV-0b95d5b767740edb"
+      },
+      "financing_tags": {
+        "version": "AI-FUNDING-TAGS-1.0",
+        "scope": "included",
+        "status": "classified",
+        "sector": {
+          "id": "developer-data",
+          "name": "AI 开发与数据"
+        },
+        "subsector": {
+          "id": "ai-security",
+          "name": "模型与智能体安全"
+        },
+        "product_form": null,
+        "customers": [
+          {
+            "id": "business",
+            "name": "企业"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-9ac85b26a1399bd5",
+            "quote": "Formal成立于2023年，专注AI智能体带来的安全风险"
+          },
+          {
+            "source_id": "FISRC-9ac85b26a1399bd5",
+            "quote": "将认证策略集中到一套系统中动态执行，规定智能体可以访问哪些系统、执行哪些操作、向哪里发送数据，即使底层应用授予了更宽的权限也能收住"
+          },
+          {
+            "source_id": "FISRC-9ac85b26a1399bd5",
+            "quote": "产品还支持智能体检视流量、发现异常后自动生成安全策略，形成自愈能力"
+          }
+        ],
+        "rationale": "公司专注AI智能体权限与访问安全，属模型与智能体安全赛道。"
+      },
+      "source_card_ids": [
+        "FI-c6f0ea4db2fc686c"
       ]
     },
     {
@@ -752881,6 +754324,225 @@
   ],
   "event_cards": [
     {
+      "funding_insight_id": "FI-faee183939cd16ce",
+      "triggered_by_event_id": "EV-b2b8c5a03d358e0c",
+      "source_event_ids": [
+        "EV-b2b8c5a03d358e0c"
+      ],
+      "subject_card_id": "FI-faee183939cd16ce",
+      "as_of_date": "2026-12-15",
+      "market_scope": {
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "china_market_basis": [],
+        "source_registry_ids": []
+      },
+      "company": {
+        "entity_id": "EN-adf49e6e4131629c",
+        "application_entity_id": "EN-adf49e6e4131629c",
+        "name": "Formal",
+        "full_name": "Formal",
+        "summary": "Formal是一家成立于2023年的AI网络安全初创公司，通过网络层访问控制技术限制AI智能体、人类用户及攻击者对系统的访问权限和操作范围。",
+        "website": "",
+        "headquarters": "",
+        "founders": [
+          {
+            "name": "Mokhtar Bacha",
+            "role": "创始人",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-495ce58e936c44ae",
+                "quote": "Formal成立于2023年，由Mokhtar Bacha创立",
+                "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+                "quote_hash": "ab99446eb9d0cf286ae5e4a1718e1ae973b17c67b4963f8cb50d65e87ab13f29"
+              }
+            ],
+            "entity_id": null
+          }
+        ]
+      },
+      "financing": {
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount": "3500万美元",
+        "amount_original": "3500万美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 35000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "3500 万美元"
+        },
+        "announced_at": "2026-12-12",
+        "disclosure_status": "disclosed",
+        "investor_disclosure_status": "disclosed",
+        "investors": [
+          {
+            "name": "Andreessen Horowitz（a16z）",
+            "role": "本轮领投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-495ce58e936c44ae",
+                "quote": "由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投",
+                "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+                "quote_hash": "1653aae5e3409d1b7bbcd0ab1c3cccad97b55a1273c544bf871e3aca8d65d6e7"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-b8a0e793124952"
+          },
+          {
+            "name": "Thrive Capital",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-495ce58e936c44ae",
+                "quote": "由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投",
+                "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+                "quote_hash": "1653aae5e3409d1b7bbcd0ab1c3cccad97b55a1273c544bf871e3aca8d65d6e7"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-5f293d18e41f5e"
+          },
+          {
+            "name": "Y Combinator",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-495ce58e936c44ae",
+                "quote": "由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投",
+                "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+                "quote_hash": "1653aae5e3409d1b7bbcd0ab1c3cccad97b55a1273c544bf871e3aca8d65d6e7"
+              }
+            ],
+            "entity_id": "EN-275b0f4a4023d91c",
+            "institution_id": "INV-7a5c599caeb7de"
+          },
+          {
+            "name": "Definition Capital",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-495ce58e936c44ae",
+                "quote": "由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投",
+                "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+                "quote_hash": "1653aae5e3409d1b7bbcd0ab1c3cccad97b55a1273c544bf871e3aca8d65d6e7"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-5fd1e89ae33bfe"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-495ce58e936c44ae",
+            "quote": "AI网络安全初创公司Formal完成3500万美元A轮融资，a16z领投，YC等参投",
+            "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+            "quote_hash": "067108bc27a58a10ed1f10fe79daf6782bb7e9c55d3899567ebbc1c8229597ac"
+          },
+          {
+            "source_id": "FISRC-495ce58e936c44ae",
+            "quote": "AI网络安全初创公司Formal宣布完成3500万美元A轮融资，由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投，公司累计融资额约4000万美元。",
+            "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+            "quote_hash": "a77ed858ebac17df7296ba49a9fec0ece43c6965064d032d7189a9a92cf721f1"
+          },
+          {
+            "source_id": "FISRC-55ddfa8d8e25a8bf",
+            "quote": "公司累计融资额约 4000 万美元",
+            "source_content_hash": "865459382614632e",
+            "quote_hash": "dedfb79c8f2bd92408b93831f19ebb26a64b8ed5434dc0abb55ab2dabac6d4ac"
+          }
+        ],
+        "current_source_ids": [
+          "FISRC-495ce58e936c44ae",
+          "FISRC-55ddfa8d8e25a8bf"
+        ]
+      },
+      "research_sources": [
+        {
+          "source_id": "FISRC-495ce58e936c44ae",
+          "source_url": "https://cn.tradingview.com/news/panews:04b7b2072e3f9:0/",
+          "title": "AI网络安全初创公司Formal完成3500万美元A轮融资，a16z领投，YC等参投",
+          "publisher": "cn.tradingview.com",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2026-12-14T18:02:25.555Z",
+          "content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
+          "source_artifact_id": "SA-faa0fbe10fa88331",
+          "raw_id": "RAW-dc05689308ad2825",
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-55ddfa8d8e25a8bf",
+          "source_url": "https://www.chaincatcher.com/article/2312482",
+          "title": "AI 网络安全初创公司 Formal 完成 3500 万美元 A 轮融资，a16z 领投",
+          "publisher": "chaincatcher.com",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-12-14T18:27:27.943Z",
+          "content_hash": "865459382614632e",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "current_round"
+        }
+      ],
+      "financing_tags": {
+        "version": "AI-FUNDING-TAGS-1.0",
+        "scope": "included",
+        "status": "classified",
+        "sector": {
+          "id": "developer-data",
+          "name": "AI 开发与数据"
+        },
+        "subsector": {
+          "id": "ai-security",
+          "name": "模型与智能体安全"
+        },
+        "product_form": null,
+        "customers": [
+          {
+            "id": "business",
+            "name": "企业"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-495ce58e936c44ae",
+            "quote": "Formal成立于2023年，由Mokhtar Bacha创立，主要通过网络层访问控制技术，限制AI智能体、人类用户及攻击者对系统的访问权限和操作范围。"
+          },
+          {
+            "source_id": "FISRC-55ddfa8d8e25a8bf",
+            "quote": "AI 网络安全初创公司 Formal 宣布完成 3500 万美元 A 轮融资"
+          },
+          {
+            "source_id": "FISRC-495ce58e936c44ae",
+            "quote": "其技术可在智能体与目标系统之间部署可编程代理，根据策略实时控制智能体能够访问的系统、执行的操作及数据传输方向。"
+          }
+        ],
+        "rationale": "公司以网络层访问控制限制AI智能体权限，属AI安全赛道。"
+      },
+      "market_category": {
+        "id": "developer-data",
+        "name": "AI 开发与数据",
+        "dimension": "financing_sector"
+      },
+      "market_subcategory": {
+        "id": "ai-security",
+        "name": "模型与智能体安全",
+        "dimension": "financing_subsector"
+      },
+      "product_form": null,
+      "products": [
+        {
+          "name": "网络层访问控制技术"
+        }
+      ]
+    },
+    {
       "funding_insight_id": "FI-5efd78f9d6fdb9cd",
       "triggered_by_event_id": "EV-ef46f39323ef54a3",
       "source_event_ids": [
@@ -753824,6 +755486,225 @@
         },
         {
           "name": "临床试验与监管文档辅助"
+        }
+      ]
+    },
+    {
+      "funding_insight_id": "FI-c6f0ea4db2fc686c",
+      "triggered_by_event_id": "EV-0b95d5b767740edb",
+      "source_event_ids": [
+        "EV-0b95d5b767740edb"
+      ],
+      "subject_card_id": "FI-c6f0ea4db2fc686c",
+      "as_of_date": "2026-12-15",
+      "market_scope": {
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "china_market_basis": [],
+        "source_registry_ids": []
+      },
+      "company": {
+        "entity_id": "EN-d2e21ce756f1c7bc",
+        "application_entity_id": "EN-d2e21ce756f1c7bc",
+        "name": "Formal",
+        "full_name": "Formal",
+        "summary": "Formal成立于2023年，专注AI智能体带来的安全风险，将最小权限原则落到智能体场景，通过集中认证策略动态执行，规定智能体可访问的系统、可执行的操作及数据发送方向。",
+        "website": "",
+        "headquarters": "",
+        "founders": [
+          {
+            "name": "巴赫",
+            "role": "创始人",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-9ac85b26a1399bd5",
+                "quote": "公司创始人巴赫是自学出身的法国开发者",
+                "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+                "quote_hash": "6fbd0b52b89339a398d3fe51ea72e31b1604b0e9a9a0ca1571c6bc61d6bb3cc5"
+              }
+            ],
+            "entity_id": null
+          }
+        ]
+      },
+      "financing": {
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount": "3500万美元",
+        "amount_original": "3500万美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 35000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "3500 万美元"
+        },
+        "announced_at": "2026-12-09",
+        "disclosure_status": "disclosed",
+        "investor_disclosure_status": "disclosed",
+        "investors": [
+          {
+            "name": "Andreessen Horowitz",
+            "role": "本轮领投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-9ac85b26a1399bd5",
+                "quote": "由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投",
+                "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+                "quote_hash": "62bae3db7425389aace48f9c2caf609a29328b0fadb45be4a54fb1bce0a9d4d8"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-b8a0e793124952"
+          },
+          {
+            "name": "Thrive Capital",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-9ac85b26a1399bd5",
+                "quote": "由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投",
+                "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+                "quote_hash": "62bae3db7425389aace48f9c2caf609a29328b0fadb45be4a54fb1bce0a9d4d8"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-5f293d18e41f5e"
+          },
+          {
+            "name": "Y Combinator",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-9ac85b26a1399bd5",
+                "quote": "由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投",
+                "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+                "quote_hash": "62bae3db7425389aace48f9c2caf609a29328b0fadb45be4a54fb1bce0a9d4d8"
+              }
+            ],
+            "entity_id": "EN-275b0f4a4023d91c",
+            "institution_id": "INV-7a5c599caeb7de"
+          },
+          {
+            "name": "Definition Capital",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-9ac85b26a1399bd5",
+                "quote": "由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投",
+                "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+                "quote_hash": "62bae3db7425389aace48f9c2caf609a29328b0fadb45be4a54fb1bce0a9d4d8"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-5fd1e89ae33bfe"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-9ac85b26a1399bd5",
+            "quote": "AI安全创企Formal获3500万美元A轮融资",
+            "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+            "quote_hash": "23d41e186da5b6334306a6af9c9c04a841d53fef6f6f6eac7f9d830c196011eb"
+          },
+          {
+            "source_id": "FISRC-9ac85b26a1399bd5",
+            "quote": "网络安全创企Formal宣布完成3500万美元A轮融资，由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投，公司累计融资约4000万美元",
+            "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+            "quote_hash": "d9d6859e566b3d56739dc0d4a2ae408a56ea5acfa53788b27248ada8cbf4b4f2"
+          },
+          {
+            "source_id": "FISRC-e8d1bb350e0363b8",
+            "quote": "网络安全创企Formal宣布完成3500万美元A轮融资，由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投，公司累计融资约4000万美元",
+            "source_content_hash": "0903b0fdee2cde33",
+            "quote_hash": "d9d6859e566b3d56739dc0d4a2ae408a56ea5acfa53788b27248ada8cbf4b4f2"
+          }
+        ],
+        "current_source_ids": [
+          "FISRC-9ac85b26a1399bd5",
+          "FISRC-e8d1bb350e0363b8"
+        ]
+      },
+      "research_sources": [
+        {
+          "source_id": "FISRC-9ac85b26a1399bd5",
+          "source_url": "https://www.sohu.com/a/1112119893_121423427",
+          "title": "AI安全创企Formal获3500万美元A轮融资",
+          "publisher": "www.sohu.com",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2026-12-14T18:02:24.057Z",
+          "content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
+          "source_artifact_id": "SA-873a0ba8e4722e23",
+          "raw_id": "RAW-3effa25c46a18801",
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-e8d1bb350e0363b8",
+          "source_url": "https://www.itsdw.cn/news/59301.html",
+          "title": "AI安全创企Formal获3500万美元A轮融资",
+          "publisher": "itsdw.cn",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2026-12-14T18:27:21.577Z",
+          "content_hash": "0903b0fdee2cde33",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "current_round"
+        }
+      ],
+      "financing_tags": {
+        "version": "AI-FUNDING-TAGS-1.0",
+        "scope": "included",
+        "status": "classified",
+        "sector": {
+          "id": "developer-data",
+          "name": "AI 开发与数据"
+        },
+        "subsector": {
+          "id": "ai-security",
+          "name": "模型与智能体安全"
+        },
+        "product_form": null,
+        "customers": [
+          {
+            "id": "business",
+            "name": "企业"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-9ac85b26a1399bd5",
+            "quote": "Formal成立于2023年，专注AI智能体带来的安全风险"
+          },
+          {
+            "source_id": "FISRC-9ac85b26a1399bd5",
+            "quote": "将认证策略集中到一套系统中动态执行，规定智能体可以访问哪些系统、执行哪些操作、向哪里发送数据，即使底层应用授予了更宽的权限也能收住"
+          },
+          {
+            "source_id": "FISRC-9ac85b26a1399bd5",
+            "quote": "产品还支持智能体检视流量、发现异常后自动生成安全策略，形成自愈能力"
+          }
+        ],
+        "rationale": "公司专注AI智能体权限与访问安全，属模型与智能体安全赛道。"
+      },
+      "market_category": {
+        "id": "developer-data",
+        "name": "AI 开发与数据",
+        "dimension": "financing_sector"
+      },
+      "market_subcategory": {
+        "id": "ai-security",
+        "name": "模型与智能体安全",
+        "dimension": "financing_subsector"
+      },
+      "product_form": null,
+      "products": [
+        {
+          "name": "Formal智能体权限安全系统"
         }
       ]
     },
