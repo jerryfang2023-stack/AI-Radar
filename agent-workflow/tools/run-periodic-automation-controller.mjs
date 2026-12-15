@@ -10,7 +10,7 @@ const args = new Map(process.argv.slice(2).map((arg) => {
   const [key, ...rest] = arg.replace(/^--/u, "").split("=");
   return [key, rest.join("=") || "true"];
 }));
-const phase = args.get("phase") || "weekly-report";
+const phase = args.get("phase") || "weekly-health";
 const date = args.get("date") || shanghaiDate();
 const dryRun = args.get("dry-run") === "true";
 const worker = args.get("worker") === "true";
@@ -232,6 +232,14 @@ function writeControllerReport(result) {
 
 function main() {
   if (!new Set(["weekly-report", "weekly-health", "monthly"]).has(phase)) throw new Error(`Unsupported phase: ${phase}`);
+  if (["weekly-report", "monthly"].includes(phase)) {
+    console.error(JSON.stringify({
+      ok: false, status: "paused_legacy_multisignal_report", phase, date, generated: false,
+      reason: "Legacy multi-signal content requires paused evidence domains; funding reports need their own financing-only contract.",
+    }));
+    process.exitCode = 2;
+    return;
+  }
   if (phase === "monthly" && !force && date !== firstBusinessDay(date)) {
     const result = { ok: true, status: "not_first_business_day", actions: [], window: monthlyWindow(date) };
     console.log(JSON.stringify(result, null, 2));
@@ -248,9 +256,9 @@ function main() {
     console.log(JSON.stringify(result, null, 2));
     return;
   }
-  const result = worker
-    ? workerRun(phase === "weekly-report" ? "weekly" : "monthly")
-    : phase === "weekly-health" ? weeklyHealth() : isolatedReportRun(phase === "weekly-report" ? "weekly" : "monthly");
+  const result = phase === "weekly-health"
+    ? weeklyHealth()
+    : worker ? workerRun(phase === "weekly-report" ? "weekly" : "monthly") : isolatedReportRun(phase === "weekly-report" ? "weekly" : "monthly");
   const report = writeControllerReport(result);
   const diagnostics = result.ok
     ? []

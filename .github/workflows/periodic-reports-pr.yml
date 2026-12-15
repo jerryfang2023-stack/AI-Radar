@@ -2,23 +2,21 @@ name: WaveSight Periodic Reports PR
 
 on:
   schedule:
-    - cron: "30 2 * * 1"   # Monday 10:30 Asia/Shanghai: weekly report
     - cron: "0 10 * * 0"   # Sunday 18:00 Asia/Shanghai: weekly health
-    - cron: "0 6 * * 1-5" # 14:00 Asia/Shanghai: monthly first-weekday guard
   workflow_dispatch:
     inputs:
       phase:
-        description: "weekly-report, weekly-health, or monthly"
+        description: "Operations health only; legacy multi-signal content is paused"
         required: true
-        default: weekly-report
+        default: weekly-health
         type: choice
-        options: [weekly-report, weekly-health, monthly]
+        options: [weekly-health]
       date:
         description: "Asia/Shanghai anchor date (YYYY-MM-DD); empty means today"
         required: false
         type: string
       force:
-        description: "Bypass the monthly first-business-day guard"
+        description: "Reserved compatibility flag; cannot resume paused content"
         required: false
         default: false
         type: boolean
@@ -37,9 +35,6 @@ jobs:
     timeout-minutes: 45
     env:
       TZ: Asia/Shanghai
-      DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
-      DEEPSEEK_FLASH_MODEL: deepseek-flash
-      DEEPSEEK_PRO_MODEL: deepseek-flash
       GH_TOKEN: ${{ secrets.GH_PR_TOKEN || github.token }}
     steps:
       - uses: actions/checkout@v6
@@ -63,9 +58,7 @@ jobs:
             force="${{ github.event.inputs.force }}"
           else
             case "${{ github.event.schedule }}" in
-              "30 2 * * 1") phase="weekly-report" ;;
               "0 10 * * 0") phase="weekly-health" ;;
-              "0 6 * * 1-5") phase="monthly" ;;
               *) echo "Unsupported schedule" >&2; exit 2 ;;
             esac
             run_date=""
@@ -77,17 +70,11 @@ jobs:
           echo "RUN_DATE=$run_date" >> "$GITHUB_ENV"
           echo "FORCE=$force" >> "$GITHUB_ENV"
 
-      - name: Require DeepSeek for report phases
-        if: env.PHASE != 'weekly-health'
-        shell: bash
-        run: test -n "$DEEPSEEK_API_KEY"
-
-      - name: Generate, gate, and render
+      - name: Generate operations health
         shell: bash
         run: |
           set -euo pipefail
           args=("--phase=$PHASE" "--date=$RUN_DATE")
-          if [ "$PHASE" != "weekly-health" ]; then args+=("--worker=true"); fi
           if [ "$FORCE" = "true" ]; then args+=("--force=true"); fi
           node agent-workflow/tools/run-periodic-automation-controller.mjs "${args[@]}"
 
@@ -98,7 +85,7 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add agent-workflow/reports agent-workflow/product/opportunity-direction-card-candidates.json 01-SiteV2/content/12-applications/industry-reports 01-SiteV2/site/weekly-ai-business-change-radar*.html 01-SiteV2/site/monthly-business-structure-*.html 01-SiteV2/site/data/opportunity-evidence-v2.json agent-workflow/inbox/production-incidents || true
+          git add agent-workflow/reports agent-workflow/inbox/production-incidents
           if git diff --cached --quiet; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
@@ -118,7 +105,7 @@ jobs:
           branch="${{ steps.commit.outputs.branch }}"
           pr_number="$(gh pr list --base main --head "$branch" --state open --json number --jq '.[0].number // empty')"
           if [ -z "$pr_number" ]; then
-            gh pr create --base main --head "$branch" --title "Periodic ${PHASE} ${RUN_DATE}" --body "DeepSeek-generated report content passed its gate. Weekly runs also persist evidence-gated Direction Card candidates for later human review; candidates are not auto-published. Pages were rendered deterministically and V4 facts were not modified."
+            gh pr create --base main --head "$branch" --title "Periodic ${PHASE} ${RUN_DATE}" --body "Weekly operational health only. Legacy multi-signal content and opportunity-card generation remain paused; existing published reports and V4 facts are unchanged."
             pr_number="$(gh pr list --base main --head "$branch" --state open --json number --jq '.[0].number')"
           fi
           if ! gh pr merge "$pr_number" --squash --auto --delete-branch; then
