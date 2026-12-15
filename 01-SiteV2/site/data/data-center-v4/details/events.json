@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-14",
-    "currentDate": "2026-12-14",
-    "eventCount": 4738,
+    "latestDataDate": "2026-12-15",
+    "currentDate": "2026-12-15",
+    "eventCount": 4743,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -54,8 +54,113 @@
   },
   "events": [
     {
+      "id": "EV-b2b8c5a03d358e0c",
+      "dataDate": "2026-12-15",
+      "date": "2026-12-12",
+      "updatedDate": "2026-12-12",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "AI网络安全初创公司Formal完成3500万美元A轮融资，a16z领投，YC等参投",
+      "originalTitle": "",
+      "subject": "AI网络安全初创公司Formal",
+      "action": "完成3500万美元A轮融资",
+      "object": "，a16z领投，YC等参投",
+      "metrics": [
+        "3500万",
+        "4000万"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [
+          {
+            "dimensionId": "use_case",
+            "dimensionName": "应用场景",
+            "id": "security_operations",
+            "name": "安全运营",
+            "entityIds": [
+              "EN-adf49e6e4131629c"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "security_operations",
+          "name": "安全运营",
+          "entityIds": [
+            "EN-adf49e6e4131629c"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "security_operations",
+          "name": "安全运营",
+          "entityIds": [
+            "EN-adf49e6e4131629c"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-adf49e6e4131629c"
+      ],
+      "entityNames": [
+        "AI网络安全初创公司Formal"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-defc8cd87a7a3ef5",
+          "subject": "AI网络安全初创公司Formal",
+          "object": "，a16z领投，YC等参投",
+          "quote": "AI网络安全初创公司Formal完成3500万美元A轮融资，a16z领投，YC等参投"
+        },
+        {
+          "id": "CL-65db5949fb7ee099",
+          "subject": "AI网络安全初创公司Formal",
+          "object": "，a16z领投，YC等参投",
+          "quote": "PANews 12月12日消息，据TechCrunch报道，AI网络安全初创公司Formal宣布完成3500万美元A轮融资，由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投，公司累计融资额约4000万美元。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-faa0fbe10fa88331",
+          "publisher": "cn.tradingview.com",
+          "url": "https://cn.tradingview.com/news/panews:04b7b2072e3f9:0/"
+        }
+      ],
+      "sourceUrl": "https://cn.tradingview.com/news/panews:04b7b2072e3f9:0/",
+      "publisher": "cn.tradingview.com",
+      "sourceExcerpt": "AI网络安全初创公司Formal完成3500万美元A轮融资，a16z领投，YC等参投"
+    },
+    {
       "id": "EV-ef46f39323ef54a3",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-11",
       "updatedDate": "2026-12-11",
       "eventType": "funding",
@@ -81,7 +186,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-f45cefd43e9be64c"
+          "CL-18332a1ce45200c3"
         ]
       },
       "missingFields": [],
@@ -109,7 +214,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-f45cefd43e9be64c",
+          "id": "CL-18332a1ce45200c3",
           "subject": "驭算智能",
           "object": "，押注世界模型AI Infra",
           "quote": "投资界（ID：pedaily2012）12月11日消息，驭算智能宣布完成数千万元Pre-A轮融资，本轮融资获得风险投资、产业资本与政府资金等多方支持，所募资金将全部用于世界模型AI Infra 方向的研发及市场投入，覆盖世界模型运行优化核心技术、异构算力调度、模型与芯片适配等方向。"
@@ -128,7 +233,7 @@
     },
     {
       "id": "EV-2c494f7ee127e0ec",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-10",
       "updatedDate": "2026-12-10",
       "eventType": "funding",
@@ -141,7 +246,7 @@
       "originalTitle": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
       "subject": "Conduct",
       "action": "funding",
-      "object": "$100 million funding round led by Iconiq",
+      "object": "$100 million funding round led by Iconiq at a $1.35 billion valuation",
       "metrics": [
         "$100 million",
         "$1.35 billion"
@@ -172,32 +277,26 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-bfdf3834e5dfa400",
+          "id": "CL-a9384496b1d8180e",
           "subject": "Conduct",
-          "object": "$100 million funding round led by Iconiq",
-          "quote": "Conduct, a startup founded by three former Palantir executives to help large enterprises use AI to understand and update their software, has raised $100 million in a new funding round led by Iconiq."
-        },
-        {
-          "id": "CL-783979bfcaae6d8d",
-          "subject": "Conduct",
-          "object": "$1.35 billion valuation",
-          "quote": "The round values the company at $1.35 billion after the investment."
+          "object": "$100 million funding round led by Iconiq at a $1.35 billion valuation",
+          "quote": "Conduct, a startup founded by three former Palantir executives to help large enterprises use AI to understand and update their software, has raised $100 million in a new funding round led by Iconiq. The round values the company at $1.35 billion after the investment."
         }
       ],
       "sources": [
         {
-          "id": "SA-884474da33218840",
+          "id": "SA-c936c34402be3332",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/"
         }
       ],
       "sourceUrl": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
       "publisher": "techcrunch.com",
-      "sourceExcerpt": "Conduct, a startup founded by three former Palantir executives to help large enterprises use AI to understand and update their software, has raised $100 million in a new funding round led by Iconiq."
+      "sourceExcerpt": "Conduct, a startup founded by three former Palantir executives to help large enterprises use AI to understand and update their software, has raised $100 million in a new funding round led by Iconiq. The round values the company at $1.35 billion after the investment."
     },
     {
       "id": "EV-aa5c9da58e73fc3c",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-10",
       "updatedDate": "2026-12-10",
       "eventType": "funding",
@@ -221,7 +320,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-96c8d94ab4988ded"
+          "CL-fefbf2022245e0e6"
         ]
       },
       "missingFields": [],
@@ -249,7 +348,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-96c8d94ab4988ded",
+          "id": "CL-fefbf2022245e0e6",
           "subject": "LongCore AI",
           "object": "，加速AI芯片设计平台研发与商业化",
           "quote": "投资界（ID：pedaily2012）12月10日消息，LongCore AI宣布完成天使轮融资，本轮投资由梅花创投领投。"
@@ -268,7 +367,7 @@
     },
     {
       "id": "EV-ba4c85d711e9df98",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-10",
       "updatedDate": "2026-12-10",
       "eventType": "funding",
@@ -292,9 +391,9 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-a7bbc6a32038d177",
-          "CL-bee704a60ce603e1",
-          "CL-b08332c71873072b"
+          "CL-12139ecf0dc8187d",
+          "CL-87758b3caca16cbc",
+          "CL-7046a875146a1deb"
         ]
       },
       "missingFields": [],
@@ -322,19 +421,19 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-a7bbc6a32038d177",
+          "id": "CL-12139ecf0dc8187d",
           "subject": "俐玛精测",
           "object": "数亿元，AI硬件产业链资本集体入局",
           "quote": "投资界（ID：pedaily2012）12月10日消息，俐玛精测已于近日完成新一轮股权变更，对应规模数亿的融资正式完成工商登记。"
         },
         {
-          "id": "CL-bee704a60ce603e1",
+          "id": "CL-87758b3caca16cbc",
           "subject": "俐玛精测",
           "object": "数亿元，AI硬件产业链资本集体入局",
           "quote": "本次俐玛精测的融资，意味着国产高端制造的国产替代，正在向更细分、更上游的纵深领域推进。"
         },
         {
-          "id": "CL-b08332c71873072b",
+          "id": "CL-7046a875146a1deb",
           "subject": "俐玛精测",
           "object": "数亿元，AI硬件产业链资本集体入局",
           "quote": "沈小平投资界融资国产替代工业CT俐玛精测"
@@ -350,6 +449,219 @@
       "sourceUrl": "https://news.pedaily.cn/202612/573085.shtml",
       "publisher": "news.pedaily.cn",
       "sourceExcerpt": "投资界（ID：pedaily2012）12月10日消息，俐玛精测已于近日完成新一轮股权变更，对应规模数亿的融资正式完成工商登记。"
+    },
+    {
+      "id": "EV-e2819759f45780b8",
+      "dataDate": "2026-12-15",
+      "date": "2026-12-10",
+      "updatedDate": "2026-12-10",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "AI通话基础设施公司AgentPhone获450万美元种子轮融资",
+      "originalTitle": "",
+      "subject": "AI通话基础设施公司AgentPhone获450万美元种子轮",
+      "action": "融资",
+      "object": "AI通话基础设施公司AgentPhone获450万美元种子轮融资",
+      "metrics": [
+        "450万"
+      ],
+      "locations": [],
+      "missingFields": [
+        "object"
+      ],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-35a5b1a4f0adbc2e"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-35a5b1a4f0adbc2e"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-35a5b1a4f0adbc2e"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-35a5b1a4f0adbc2e"
+      ],
+      "entityNames": [
+        "AI通话基础设施公司AgentPhone获450万美元种子轮"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-ff2f7d7b83e7b0f6",
+          "subject": "AI通话基础设施公司AgentPhone获450万美元种子轮",
+          "object": "AI通话基础设施公司AgentPhone获450万美元种子轮融资",
+          "quote": "AI通话基础设施公司AgentPhone获450万美元种子轮融资"
+        },
+        {
+          "id": "CL-083e9e948abbe7be",
+          "subject": "AI通话基础设施公司AgentPhone获450万美元种子轮",
+          "object": "IT时代网12月10日消息，AI智能体通话基础设施公司AgentPhone宣布获得450万美元种子轮融资。",
+          "quote": "IT时代网12月10日消息，AI智能体通话基础设施公司AgentPhone宣布获得450万美元种子轮融资。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-5e06a98020c6b3e0",
+          "publisher": "www.sohu.com",
+          "url": "https://www.sohu.com/a/1112668957_121423427"
+        }
+      ],
+      "sourceUrl": "https://www.sohu.com/a/1112668957_121423427",
+      "publisher": "www.sohu.com",
+      "sourceExcerpt": "AI通话基础设施公司AgentPhone获450万美元种子轮融资"
+    },
+    {
+      "id": "EV-0b95d5b767740edb",
+      "dataDate": "2026-12-15",
+      "date": "2026-12-09",
+      "updatedDate": "2026-12-09",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "AI安全创企Formal获3500万美元A轮融资",
+      "originalTitle": "",
+      "subject": "AI安全创企Formal获3500万美元A轮",
+      "action": "融资",
+      "object": "AI安全创企Formal获3500万美元A轮融资",
+      "metrics": [
+        "3500万",
+        "4000万"
+      ],
+      "locations": [],
+      "missingFields": [
+        "object"
+      ],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [
+          {
+            "dimensionId": "use_case",
+            "dimensionName": "应用场景",
+            "id": "security_operations",
+            "name": "安全运营",
+            "entityIds": [
+              "EN-d2e21ce756f1c7bc"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "security_operations",
+          "name": "安全运营",
+          "entityIds": [
+            "EN-d2e21ce756f1c7bc"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "security_operations",
+          "name": "安全运营",
+          "entityIds": [
+            "EN-d2e21ce756f1c7bc"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-d2e21ce756f1c7bc"
+      ],
+      "entityNames": [
+        "AI安全创企Formal获3500万美元A轮"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-a52cdd66a18938c7",
+          "subject": "AI安全创企Formal获3500万美元A轮",
+          "object": "AI安全创企Formal获3500万美元A轮融资",
+          "quote": "AI安全创企Formal获3500万美元A轮融资"
+        },
+        {
+          "id": "CL-03351438b0558014",
+          "subject": "AI安全创企Formal获3500万美元A轮",
+          "object": "IT时代网12月9日消息，网络安全创企Formal宣布完成3500万美元A轮融资，由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投，公司累计融资约4000万美元。",
+          "quote": "IT时代网12月9日消息，网络安全创企Formal宣布完成3500万美元A轮融资，由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投，公司累计融资约4000万美元。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-873a0ba8e4722e23",
+          "publisher": "www.sohu.com",
+          "url": "https://www.sohu.com/a/1112119893_121423427"
+        }
+      ],
+      "sourceUrl": "https://www.sohu.com/a/1112119893_121423427",
+      "publisher": "www.sohu.com",
+      "sourceExcerpt": "AI安全创企Formal获3500万美元A轮融资"
     },
     {
       "id": "EV-1195205dd1ae16ad",
@@ -518,7 +830,7 @@
     },
     {
       "id": "EV-4e1cb181ff2e7d0a",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-09",
       "updatedDate": "2026-12-09",
       "eventType": "funding",
@@ -561,7 +873,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-69a869db825bd7fc",
+          "id": "CL-b569876ed657adae",
           "subject": "诺宇医药",
           "object": "，加速核药核心管线商业化与AI药物研发",
           "quote": "投资界（ID：pedaily2012）12月9日消息，诺宇医药宣布完成近3亿元B轮及B+轮融资。"
@@ -580,7 +892,7 @@
     },
     {
       "id": "EV-4f3bd24e98da5af9",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-09",
       "updatedDate": "2026-12-09",
       "eventType": "funding",
@@ -593,7 +905,7 @@
       "originalTitle": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
       "subject": "Valkai",
       "action": "funding",
-      "object": "Series B funding round valuing company at $1.5 billion",
+      "object": "Series B funding round valuing the company at $1.5 billion",
       "metrics": [
         "$1.5 billion",
         "$250 million"
@@ -624,13 +936,13 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-f8fa2a714ac26adb",
+          "id": "CL-342906d1ca6f5a8a",
           "subject": "Valkai",
-          "object": "Series B funding round valuing company at $1.5 billion",
+          "object": "Series B funding round valuing the company at $1.5 billion",
           "quote": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B funding round on Wednesday that values the nearly two-year-old company at $1.5 billion, TechCrunch has confirmed."
         },
         {
-          "id": "CL-e03eeeb51483b1c1",
+          "id": "CL-be88e6feb56c9d5e",
           "subject": "Valkai",
           "object": "more than $250 million raised",
           "quote": "While the company didn’t reveal the amount it raised in this round, it says it’s now raised more than $250 million."
@@ -638,7 +950,7 @@
       ],
       "sources": [
         {
-          "id": "SA-dbca14409427cd05",
+          "id": "SA-e93881d931034963",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
         }
@@ -649,7 +961,7 @@
     },
     {
       "id": "EV-512c6be25050f301",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-09",
       "updatedDate": "2026-12-09",
       "eventType": "funding",
@@ -692,15 +1004,15 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-52def3f19c66dfa1",
+          "id": "CL-02ffa416dffad29e",
           "subject": "AgentPhone",
-          "object": "$4.5 million seed funding",
+          "object": "$4.5 million in seed funding",
           "quote": "Now the company is announcing that it’s raised $4.5 million in seed funding to expand its business."
         }
       ],
       "sources": [
         {
-          "id": "SA-41ca685ebec60ed4",
+          "id": "SA-57d306aa8187b21b",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
         }
@@ -935,7 +1247,7 @@
     },
     {
       "id": "EV-f76b6b538d73590c",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-09",
       "updatedDate": "2026-12-09",
       "eventType": "funding",
@@ -980,13 +1292,13 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-55cae8848dd6fc7f",
+          "id": "CL-2d21426c0a1f3bd3",
           "subject": "World Mechanics",
           "object": "$30 million pre-seed round led by a16z with participation from Radical Ventures, Laude Ventures, and others",
           "quote": "They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others."
         },
         {
-          "id": "CL-0200ad0a7463b570",
+          "id": "CL-26de1e49f4efb141",
           "subject": "World Mechanics",
           "object": "$30 million pre-seed round led by a16z with participation from Radical Ventures, Laude Ventures, and others",
           "quote": "They raised a $30 million “pre-seed” round led by a16z, with participation from Radical Ventures, Laude Ventures, and others."
@@ -994,12 +1306,12 @@
       ],
       "sources": [
         {
-          "id": "SA-6aa91fced830d414",
+          "id": "SA-6f7026e440c1a8ef",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
         },
         {
-          "id": "SA-dd5863ca49f041fc",
+          "id": "SA-106971f2bb24c86b",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
         }
@@ -1010,7 +1322,7 @@
     },
     {
       "id": "EV-16c693fd8ab7a617",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -1053,7 +1365,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-463df2008df79ad3",
+          "id": "CL-e2a6d6d07809ee27",
           "subject": "博辉合生",
           "object": "，专注AI+合成生物",
           "quote": "投资界（ID：pedaily2012）12月8日消息，博辉合生完成数千万元Pre-A轮融资。"
@@ -1198,7 +1510,7 @@
     },
     {
       "id": "EV-4bfd13f08a2dc975",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -1245,7 +1557,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-7db704872a3ddcf2",
+          "id": "CL-bc2ed4f6ea4b4666",
           "subject": "Exclusive: Ex-Meta Engineers",
           "object": "$6.5M To Help AI Keep Up with Changes At Work",
           "quote": "ContextPath, a London-based startup founded by two former Meta engineers who helped build WhatsApp Business Messaging, has raised $6.5 million in its first outside funding round, it tells Crunchbase News exclusively."
@@ -1253,7 +1565,7 @@
       ],
       "sources": [
         {
-          "id": "SA-1d4f2a83a26ef1a1",
+          "id": "SA-5bb9bbf8037a8c9f",
           "publisher": "news.crunchbase.com",
           "url": "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/"
         }
@@ -1337,7 +1649,7 @@
     },
     {
       "id": "EV-a3c09cf53cad32da",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -1380,15 +1692,15 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-86a91338c6466537",
+          "id": "CL-2862e76f027e72ac",
           "subject": "Concept",
-          "object": "$18 million in seed funding",
+          "object": "$18 million seed funding",
           "quote": "It emerged from stealth on Tuesday with $18 million in seed funding."
         }
       ],
       "sources": [
         {
-          "id": "SA-9713aefa0cacd7de",
+          "id": "SA-a342f741f5594b71",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/"
         }
@@ -1500,7 +1812,7 @@
     },
     {
       "id": "EV-aed0fab261e78e21",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -1545,7 +1857,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-e4de7af60211dd8c",
+          "id": "CL-f0901aed517fa42b",
           "subject": "Grubhub co-founder’s AI-native food-ordering startup Bites",
           "object": "$6M",
           "quote": "Bites, an AI-native food ordering platform, has raised $6 million in a seed funding round led by Google Ventures to fuel its national expansion, even as the company says it doesn’t actually need the capital to grow."
@@ -1553,7 +1865,7 @@
       ],
       "sources": [
         {
-          "id": "SA-a4c54eff5ba945dd",
+          "id": "SA-fb9f73f366114ae9",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/"
         }
@@ -1564,7 +1876,7 @@
     },
     {
       "id": "EV-bdc4b8d4b3cf2a9b",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-08",
       "updatedDate": "2026-12-08",
       "eventType": "funding",
@@ -1590,7 +1902,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-0804e1a8cad73c28"
+          "CL-e3614460b74de3c5"
         ]
       },
       "missingFields": [],
@@ -1618,7 +1930,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-0804e1a8cad73c28",
+          "id": "CL-e3614460b74de3c5",
           "subject": "首发| 莫界科技",
           "object": "10亿：造出最轻有显AI眼镜",
           "quote": "投资界获悉，有显AI眼镜核心光学技术提供商莫界科技相继完成A轮、B轮融资，总金额达10亿元。"
@@ -362825,7 +363137,7 @@
     },
     {
       "id": "EV-b78c07c55bd19d3c",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-13",
       "updatedDate": "2026-12-13",
       "eventType": "partnership",
@@ -362907,25 +363219,25 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-514d43c910127086",
+          "id": "CL-1abfa79f051e2b09",
           "subject": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方",
           "object": "关系有望扩展至股权层面",
           "quote": "三星电子此前已与 Rebellions 在半导体生产领域展开合作。"
         },
         {
-          "id": "CL-af0a09fa7285e150",
+          "id": "CL-5ec2e36da08955f9",
           "subject": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方",
           "object": "关系有望扩展至股权层面",
           "quote": "Rebellions 面向数据中心开发的 AI 芯片采用了三星电子的晶圆代工（Foundry）工艺，双方一直保持着合作关系。"
         },
         {
-          "id": "CL-162e018cb09d6c4d",
+          "id": "CL-21abf33325b7eacc",
           "subject": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方",
           "object": "关系有望扩展至股权层面",
           "quote": "如果此次投资顺利完成，三星电子与 Rebellions 的合作关系有望进一步扩展至股权层面。"
         },
         {
-          "id": "CL-918f95ec094e0fc6",
+          "id": "CL-a6192a7e82e3368a",
           "subject": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方",
           "object": "关系有望扩展至股权层面",
           "quote": "IT之家 12 月 13 日消息，据韩媒 ChosunBiz 今天报道，三星电子正考虑向韩国 AI 芯片设计企业 Rebellions 投资约 3,000 亿韩元（IT之家注：现汇率约合 15.08 亿元人民币），以获取该公司的股权。"
@@ -384198,6 +384510,173 @@
       "sourceUrl": "https://markets.ft.com/data/announce/detail?dockey=1330-1001130978en-33HTR88M4N3TCG5HLKBIGEHTEH",
       "publisher": "markets.ft.com",
       "sourceExcerpt": "Stellantis and Mistral AI Expand Their Collaboration to Accelerate Enterprise-Wide AI Adoption"
+    },
+    {
+      "id": "EV-f5d5ad148d74395a",
+      "dataDate": "2026-12-15",
+      "date": "2026-12-11",
+      "updatedDate": "2026-12-11",
+      "eventType": "service_change",
+      "eventTypeLabel": "服务变更",
+      "eventGroup": "模型、产品与服务",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "报道称英伟达 AI 商业模式大调整，从卖铲子转向收租金",
+      "originalTitle": "",
+      "subject": "英伟达",
+      "action": "service_change",
+      "object": "商业模式（从直接出售芯片改为出租算力）",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [
+          {
+            "dimensionId": "deployment_model",
+            "dimensionName": "部署形态",
+            "id": "cloud",
+            "name": "云端",
+            "entityIds": [
+              "EN-8d4321d936320802"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "deployment_model",
+          "dimensionName": "部署形态",
+          "id": "cloud",
+          "name": "云端",
+          "entityIds": [
+            "EN-8d4321d936320802"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "deployment_model",
+          "dimensionName": "部署形态",
+          "id": "cloud",
+          "name": "云端",
+          "entityIds": [
+            "EN-8d4321d936320802"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-8d4321d936320802"
+      ],
+      "entityNames": [
+        "NVIDIA"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-c5e50cb912289f32",
+          "subject": "英伟达",
+          "object": "商业模式（从直接出售芯片改为出租算力）",
+          "quote": "英伟达计划调整商业模式，不再向“区域云服务商”直接出售芯片，改为出租算力，意味着从“卖铲子”转向“收租金”。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-24899ea0ce8cc7fa",
+          "publisher": "www.ithome.com",
+          "url": "https://www.ithome.com/1/040/421.htm"
+        }
+      ],
+      "sourceUrl": "https://www.ithome.com/1/040/421.htm",
+      "publisher": "www.ithome.com",
+      "sourceExcerpt": "英伟达计划调整商业模式，不再向“区域云服务商”直接出售芯片，改为出租算力，意味着从“卖铲子”转向“收租金”。"
+    },
+    {
+      "id": "EV-35e786edcb3d5621",
+      "dataDate": "2026-12-15",
+      "date": "2026-12-08",
+      "updatedDate": "2026-12-08",
+      "eventType": "model_release",
+      "eventTypeLabel": "模型发布",
+      "eventGroup": "模型、产品与服务",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "资本重点聚焦，AI制药如何重塑创新药产业？",
+      "originalTitle": "",
+      "subject": "盐酸伊司特韦片",
+      "action": "model_release",
+      "object": "国内AI辅助研发原创药正式获批上市",
+      "metrics": [],
+      "locations": [],
+      "marketScope": {
+        "market_region": "CN",
+        "china_market_match": true,
+        "china_market_basis": [
+          "event_market"
+        ],
+        "source_registry_ids": [],
+        "claim_refs": [
+          "CL-58bedee855cb472c"
+        ]
+      },
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-81e7f2a5ae833563"
+      ],
+      "entityNames": [
+        "盐酸伊司特韦片"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-58bedee855cb472c",
+          "subject": "盐酸伊司特韦片",
+          "object": "国内AI辅助研发原创药正式获批上市",
+          "quote": "国内AI辅助研发原创药盐酸伊司特韦片正式获批上市"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-d0e5c5d97e04118c",
+          "publisher": "finance.sina.cn",
+          "url": "https://finance.sina.cn/2026-12-08/detail-inkcmkmi3087711.d.html?vt=4&wm=2290?p$p&cid=76568&node_id=76568"
+        }
+      ],
+      "sourceUrl": "https://finance.sina.cn/2026-12-08/detail-inkcmkmi3087711.d.html?vt=4&wm=2290?p$p&cid=76568&node_id=76568",
+      "publisher": "finance.sina.cn",
+      "sourceExcerpt": "国内AI辅助研发原创药盐酸伊司特韦片正式获批上市"
     },
     {
       "id": "EV-77e060005938aaf5",
@@ -577776,7 +578255,7 @@
     },
     {
       "id": "EV-bd8bd7ec198ab876",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-12",
       "updatedDate": "2026-12-12",
       "eventType": "ipo_listing",
@@ -577819,19 +578298,19 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-f7d0407bfeef4d19",
+          "id": "CL-459271d0f72d197d",
           "subject": "又一 AI 巨无霸冲刺上市：OpenAI 最快明年初敲钟，有望刷新人类史上",
           "object": "纪录",
           "quote": "IT之家 12 月 12 日消息，科技媒体 Business Insider 今天（12 月 12 日）发布博文，报道称 OpenAI 正在加速推进上市进程，乐观预估可在 2027 年上半年完成上市，并有可能刷新人类 IPO 上市纪录。"
         },
         {
-          "id": "CL-9b2db1cb5f6042f7",
+          "id": "CL-adedaeb0cc1c7b5c",
           "subject": "又一 AI 巨无霸冲刺上市：OpenAI 最快明年初敲钟，有望刷新人类史上",
           "object": "纪录",
           "quote": "知情人士透露，OpenAI 公司已私下向 IPO 行业人士表示，对 2027 年上半年完成上市持乐观态度，并力争最早在 2027 年初做好上市准备。"
         },
         {
-          "id": "CL-3abfa4bfee8483ca",
+          "id": "CL-71f8934ab07bd9cf",
           "subject": "又一 AI 巨无霸冲刺上市：OpenAI 最快明年初敲钟，有望刷新人类史上",
           "object": "纪录",
           "quote": "借助 IPO，公司也有望接入体量更大的公开资本市场，为算力采购与业务扩张补充资金弹药。"
@@ -578126,7 +578605,7 @@
     },
     {
       "id": "EV-b436a155728e5de7",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-11",
       "updatedDate": "2026-12-11",
       "eventType": "policy_regulation",
@@ -578167,10 +578646,16 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-9290241ef9f5e533",
+          "id": "CL-73ad90be3d2d5cd2",
           "subject": "Anthropic",
           "object": "catastrophic risk rating for automated AI research raised from \"low\" to \"uncertain\"",
-          "quote": "the company has raised its catastrophic risk rating for automated AI research from \"low\" to \"uncertain.\""
+          "quote": "As a result, the company has raised its catastrophic risk rating for automated AI research from \"low\" to \"uncertain.\""
+        },
+        {
+          "id": "CL-7e697b28fd8ec05a",
+          "subject": "Anthropic",
+          "object": "14-day waiting period before researchers can use new flagship models for capability research",
+          "quote": "The company is also testing a 14-day waiting period before researchers can use new flagship models for capability research."
         }
       ],
       "sources": [
@@ -578182,11 +578667,11 @@
       ],
       "sourceUrl": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
       "publisher": "the-decoder.com",
-      "sourceExcerpt": "the company has raised its catastrophic risk rating for automated AI research from \"low\" to \"uncertain.\""
+      "sourceExcerpt": "As a result, the company has raised its catastrophic risk rating for automated AI research from \"low\" to \"uncertain.\""
     },
     {
       "id": "EV-abe1afeae8357070",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-10",
       "updatedDate": "2026-12-10",
       "eventType": "organization_people",
@@ -578220,27 +578705,19 @@
       "classifications": [],
       "displayTags": [],
       "entityIds": [
-        "EN-c70eca6b0f88f44d",
-        "EN-7d3194f79e645c42"
+        "EN-c70eca6b0f88f44d"
       ],
       "entityNames": [
-        "Anthropic",
-        "OpenAI"
+        "Anthropic"
       ],
       "productName": "",
       "products": [],
       "claims": [
         {
-          "id": "CL-a6eace3b324a2de9",
+          "id": "CL-7cf0851d1f979e72",
           "subject": "达里奥·阿莫代伊",
           "object": "《时代》2026年度人物",
-          "quote": "美国《时代》杂志（TIME）公布了 2026 年度人物，Anthropic 联合创始人兼 CEO 达里奥 · 阿莫代伊（Dario Amodei）当选。"
-        },
-        {
-          "id": "CL-e98d4e994f1ab5ee",
-          "subject": "达里奥·阿莫代伊与丹妮拉·阿莫代伊等人",
-          "object": "Anthropic",
-          "quote": "他与妹妹丹妮拉 · 阿莫代伊（Daniela Amodei）等人离开 OpenAI，于 2021 年共同创立 Anthropic"
+          "quote": "当地时间 12 月 10 日，美国《时代》杂志（TIME）公布了 2026 年度人物，Anthropic 联合创始人兼 CEO 达里奥 · 阿莫代伊（Dario Amodei）当选。"
         }
       ],
       "sources": [
@@ -578252,11 +578729,11 @@
       ],
       "sourceUrl": "https://www.ithome.com/1/040/150.htm",
       "publisher": "www.ithome.com",
-      "sourceExcerpt": "美国《时代》杂志（TIME）公布了 2026 年度人物，Anthropic 联合创始人兼 CEO 达里奥 · 阿莫代伊（Dario Amodei）当选。"
+      "sourceExcerpt": "当地时间 12 月 10 日，美国《时代》杂志（TIME）公布了 2026 年度人物，Anthropic 联合创始人兼 CEO 达里奥 · 阿莫代伊（Dario Amodei）当选。"
     },
     {
       "id": "EV-52c50ef8389115b6",
-      "dataDate": "2026-12-14",
+      "dataDate": "2026-12-15",
       "date": "2026-12-09",
       "updatedDate": "2026-12-09",
       "eventType": "ipo_listing",
@@ -578299,7 +578776,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-ce43724ab188bdfb",
+          "id": "CL-6e7fef61c40cfefd",
           "subject": "Anthropic",
           "object": "public listing raising more than $100 billion",
           "quote": "The industry also notched the largest IPO on record when Anthropic last month went public, raising more than $100 billion in the process."
@@ -578307,7 +578784,7 @@
       ],
       "sources": [
         {
-          "id": "SA-07650a925f90d77c",
+          "id": "SA-3d8c84ff3a6ec1a8",
           "publisher": "news.crunchbase.com",
           "url": "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/"
         }
