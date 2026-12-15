@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-15",
-    "currentDate": "2026-12-15",
-    "eventCount": 4743,
+    "latestDataDate": "2026-12-16",
+    "currentDate": "2026-12-16",
+    "eventCount": 4752,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,22 +61,71 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 0,
+    "current_round_count": 1,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 0,
+    "portfolio_company_count": 1,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
-    "first_disclosed_at": "",
-    "latest_disclosed_at": "",
+    "first_disclosed_at": "2026-12-15",
+    "latest_disclosed_at": "2026-12-15",
     "role_counts": {
-      "historical_or_ambiguous": 1
+      "historical_or_ambiguous": 1,
+      "lead": 1
     },
-    "round_codes": [],
-    "portfolio_companies": [],
+    "round_codes": [
+      "series_f"
+    ],
+    "portfolio_companies": [
+      {
+        "entity_id": "EN-fbbf9190319c524f",
+        "canonical_entity_id": "",
+        "name": "Halter"
+      }
+    ],
     "activities": [
+      {
+        "activity_id": "IA-972ba26a79c01ca0",
+        "funding_insight_id": "FI-e1c13e6a465b8b71",
+        "event_ids": [
+          "EV-2022d76bd5b439c2"
+        ],
+        "company_entity_id": "EN-fbbf9190319c524f",
+        "company_canonical_entity_id": "",
+        "company_name": "Halter",
+        "round": "F轮",
+        "round_code": "series_f",
+        "round_original": "F轮",
+        "amount_original": "$255 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 255000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "2.55 亿美元"
+        },
+        "announced_at": "2026-12-15",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-acded1b25edca251",
+            "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+            "source_title": "Halter 为 AI 驱动牛项圈融资 $255M，创下今年最大农业科技交易",
+            "source_content_hash": "0d54807f28ae2614e538f00e03bf80b8a356d8430161bffb6f46a7f996a95200",
+            "quote": "The latest round was led by Blackbird alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures.",
+            "quote_hash": "673640437c0e56656e1bfc133d26f63f4872d0dcd4bcd27ce8636b0243b3fbc2"
+          }
+        ]
+      },
       {
         "activity_id": "IA-b05c3fd98f188836",
         "funding_insight_id": "FI-98d2d19d61cd28fc",
@@ -112,6 +161,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-acded1b25edca251",
+        "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+        "source_title": "Halter 为 AI 驱动牛项圈融资 $255M，创下今年最大农业科技交易",
+        "source_content_hash": "0d54807f28ae2614e538f00e03bf80b8a356d8430161bffb6f46a7f996a95200",
+        "quote": "The latest round was led by Blackbird alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures.",
+        "quote_hash": "673640437c0e56656e1bfc133d26f63f4872d0dcd4bcd27ce8636b0243b3fbc2"
+      },
+      {
         "source_id": "FISRC-18835ddb21edf088",
         "source_url": "https://www.baseten.co/blog/announcing-our-series-g/",
         "source_title": "Announcing our Series G",
@@ -125,10 +182,14 @@
       "identity_status": "pending_verification",
       "coverage_status": "identity_unverified",
       "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
-      "summary": "Blackbird 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 来源未披露日期；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+      "summary": "Blackbird 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-12-15；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
       "facts": [],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：Halter · F轮 · 2026-12-15 · 本轮领投 · $255 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-acded1b25edca251"
+        },
         {
           "description": "融资来源记录：Baseten · 历史轮次未披露 · Series G 参投（官方博客披露）。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-18835ddb21edf088"
@@ -136,6 +197,14 @@
       ],
       "contacts": [],
       "sources": [
+        {
+          "source_id": "FISRC-acded1b25edca251",
+          "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+          "source_title": "Halter 为 AI 驱动牛项圈融资 $255M，创下今年最大农业科技交易",
+          "source_content_hash": "0d54807f28ae2614e538f00e03bf80b8a356d8430161bffb6f46a7f996a95200",
+          "quote": "The latest round was led by Blackbird alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures.",
+          "quote_hash": "673640437c0e56656e1bfc133d26f63f4872d0dcd4bcd27ce8636b0243b3fbc2"
+        },
         {
           "source_id": "FISRC-18835ddb21edf088",
           "source_url": "https://www.baseten.co/blog/announcing-our-series-g/",

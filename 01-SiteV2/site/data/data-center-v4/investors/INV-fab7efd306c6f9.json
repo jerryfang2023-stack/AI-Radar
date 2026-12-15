@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-15",
-    "currentDate": "2026-12-15",
-    "eventCount": 4743,
+    "latestDataDate": "2026-12-16",
+    "currentDate": "2026-12-16",
+    "eventCount": 4752,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,20 +61,20 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 12,
+    "current_round_count": 13,
     "historical_or_ambiguous_count": 3,
-    "portfolio_company_count": 9,
+    "portfolio_company_count": 10,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-02-12",
-    "latest_disclosed_at": "2026-12-03",
+    "latest_disclosed_at": "2026-12-15",
     "role_counts": {
       "co_lead": 6,
       "historical_or_ambiguous": 3,
-      "participant": 6
+      "participant": 7
     },
     "round_codes": [
       "series_a",
@@ -113,6 +113,11 @@
         "name": "Fractile"
       },
       {
+        "entity_id": "EN-fbbf9190319c524f",
+        "canonical_entity_id": "",
+        "name": "Halter"
+      },
+      {
         "entity_id": "EN-d58999507a10460c",
         "canonical_entity_id": "",
         "name": "Nominal"
@@ -134,6 +139,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-b6c49c5e0c52b1bf",
+        "funding_insight_id": "FI-e1c13e6a465b8b71",
+        "event_ids": [
+          "EV-2022d76bd5b439c2"
+        ],
+        "company_entity_id": "EN-fbbf9190319c524f",
+        "company_canonical_entity_id": "",
+        "company_name": "Halter",
+        "round": "F轮",
+        "round_code": "series_f",
+        "round_original": "F轮",
+        "amount_original": "$255 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 255000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "2.55 亿美元"
+        },
+        "announced_at": "2026-12-15",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-acded1b25edca251",
+            "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+            "source_title": "Halter 为 AI 驱动牛项圈融资 $255M，创下今年最大农业科技交易",
+            "source_content_hash": "0d54807f28ae2614e538f00e03bf80b8a356d8430161bffb6f46a7f996a95200",
+            "quote": "The latest round was led by Blackbird alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures.",
+            "quote_hash": "673640437c0e56656e1bfc133d26f63f4872d0dcd4bcd27ce8636b0243b3fbc2"
+          }
+        ]
+      },
       {
         "activity_id": "IA-adaf65be5ceedb2e",
         "funding_insight_id": "FI-50126be9764a3b14",
@@ -732,6 +777,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-acded1b25edca251",
+        "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+        "source_title": "Halter 为 AI 驱动牛项圈融资 $255M，创下今年最大农业科技交易",
+        "source_content_hash": "0d54807f28ae2614e538f00e03bf80b8a356d8430161bffb6f46a7f996a95200",
+        "quote": "The latest round was led by Blackbird alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures.",
+        "quote_hash": "673640437c0e56656e1bfc133d26f63f4872d0dcd4bcd27ce8636b0243b3fbc2"
+      },
+      {
         "source_id": "FISRC-a6bb055665e8d9c0",
         "source_url": "https://www.36kr.com/p/4097479373980929",
         "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
@@ -898,6 +951,10 @@
           "source_id": "founders_home"
         },
         {
+          "description": "融资来源记录：Halter · F轮 · 2026-12-15 · 本轮参投 · $255 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-acded1b25edca251"
+        },
+        {
           "description": "融资来源记录：Cognition · 轮次未披露 · 2026-12-03 · 本轮联合领投 · 超30亿美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-a6bb055665e8d9c0"
         },
@@ -948,6 +1005,14 @@
           "quote_hash": "e7928b1d51fe1210b92e5c255535528ac724363f322f6c31135b6bb89547dd05"
         },
         {
+          "source_id": "FISRC-acded1b25edca251",
+          "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+          "source_title": "Halter 为 AI 驱动牛项圈融资 $255M，创下今年最大农业科技交易",
+          "source_content_hash": "0d54807f28ae2614e538f00e03bf80b8a356d8430161bffb6f46a7f996a95200",
+          "quote": "The latest round was led by Blackbird alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures.",
+          "quote_hash": "673640437c0e56656e1bfc133d26f63f4872d0dcd4bcd27ce8636b0243b3fbc2"
+        },
+        {
           "source_id": "FISRC-a6bb055665e8d9c0",
           "source_url": "https://www.36kr.com/p/4097479373980929",
           "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
@@ -962,14 +1027,6 @@
           "source_content_hash": "32d649c86ac99f21c27a99164d168c5e9a811c44a16748775b1042a7ee5df4e5",
           "quote": "its latest round led by Thrive Capital, Founders Fund, Lightspeed Venture Partners, and Redpoint",
           "quote_hash": "69677c9cff11085d84c536d1d997465dcc1993802f7000b442656da6b4011cf8"
-        },
-        {
-          "source_id": "FISRC-59233bfbeb9628bf",
-          "source_url": "https://dealroom.co/news/171711-fractile-raises-720m-series-c-at-6-5b-to-challenge-nvidia-on-ai-chips/",
-          "source_title": "Fractile raises $720M at a $7B valuation as Britain backs its bid to take on Nvidia in AI inference chips",
-          "source_content_hash": "97c1f5cc5dda1d68",
-          "quote": "Thrive Capital, Founders Fund, Lightspeed and Redpoint co-led the round.",
-          "quote_hash": "ea6bb384a47cf21cbbbf5c4cf629c2d466cddb2aeb73964f923340e31bba8081"
         }
       ],
       "last_verified_at": "2026-09-25",

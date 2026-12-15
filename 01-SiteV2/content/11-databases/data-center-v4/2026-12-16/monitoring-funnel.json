@@ -1,0 +1,47 @@
+[
+  {
+    "funnel_id": "LF-c13c416e91623ccd",
+    "lens": "fde",
+    "date": "2026-12-16",
+    "monitoring_paths": [],
+    "raw_documents": 1,
+    "original_sources": 1,
+    "valid_claims": 0,
+    "observations": 0,
+    "canonical_events": 0,
+    "blocker_counts": {
+      "event_not_ai_relevant": 1
+    },
+    "rates": {
+      "original_source_rate": 1,
+      "valid_claim_rate": 0,
+      "observation_rate": 1,
+      "event_conversion_rate": 1
+    }
+  },
+  {
+    "funnel_id": "LF-dfc5fb7f7102ba1f",
+    "lens": "hardware",
+    "date": "2026-12-16",
+    "monitoring_paths": [],
+    "raw_documents": 17,
+    "original_sources": 17,
+    "valid_claims": 9,
+    "observations": 1,
+    "canonical_events": 4,
+    "blocker_counts": {
+      "multiple_funding_recipients_require_separate_sources": 1,
+      "no_source_bounded_event": 1,
+      "event_not_ai_relevant": 8,
+      "historical_funding_reference_requires_original_date": 1,
+      "opinion_without_source_bounded_event": 1,
+      "no_source_bounded_claim": 1
+    },
+    "rates": {
+      "original_source_rate": 1,
+      "valid_claim_rate": 0.5294117647058824,
+      "observation_rate": 0.1111111111111111,
+      "event_conversion_rate": 0.4444444444444444
+    }
+  }
+]

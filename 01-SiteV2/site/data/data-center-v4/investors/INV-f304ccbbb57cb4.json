@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-15",
-    "currentDate": "2026-12-15",
-    "eventCount": 4743,
+    "latestDataDate": "2026-12-16",
+    "currentDate": "2026-12-16",
+    "eventCount": 4752,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,20 +61,21 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2025-10-31",
-    "latest_disclosed_at": "2025-10-31",
+    "latest_disclosed_at": "2026-12-15",
     "role_counts": {
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
+      "multi_round",
       "seed"
     ],
     "portfolio_companies": [
@@ -82,9 +83,54 @@
         "entity_id": "EN-f30ad7677baf7ea2",
         "canonical_entity_id": "",
         "name": "Adam"
+      },
+      {
+        "entity_id": "EN-ba3479fdc144669a",
+        "canonical_entity_id": "",
+        "name": "Freebuff"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-c1a87e2d2fa47fa7",
+        "funding_insight_id": "FI-ee4747d80eb4b4a4",
+        "event_ids": [
+          "EV-f7fbab13c9e36bbd"
+        ],
+        "company_entity_id": "EN-ba3479fdc144669a",
+        "company_canonical_entity_id": "",
+        "company_name": "Freebuff",
+        "round": "多轮融资",
+        "round_code": "multi_round",
+        "round_original": "A轮（含此前种子轮，合计1500万美元）",
+        "amount_original": "$15 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 15000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1500 万美元"
+        },
+        "announced_at": "2026-12-15",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-559033fd67d59f36",
+            "source_url": "https://dealroom.co/news/182094-freebuff-raises-13-3m-to-fund-free-ai-tools-with-ads/",
+            "source_title": "Freebuff raises $13.3M to fund free AI tools with ads",
+            "source_content_hash": "be881ec3ec0a3b8c",
+            "quote": "Standard Capital led the round, with Y Combinator, Vercel, and Pioneer participating.",
+            "quote_hash": "b10e23c7d666360d8ea81b0c3f5b28d1d10b4af035c054659d480a7e1f8f87f5"
+          }
+        ]
+      },
       {
         "activity_id": "IA-a911c1da83ed2c7b",
         "funding_insight_id": "FI-488e2ec37c8e7bc2",
@@ -128,6 +174,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-559033fd67d59f36",
+        "source_url": "https://dealroom.co/news/182094-freebuff-raises-13-3m-to-fund-free-ai-tools-with-ads/",
+        "source_title": "Freebuff raises $13.3M to fund free AI tools with ads",
+        "source_content_hash": "be881ec3ec0a3b8c",
+        "quote": "Standard Capital led the round, with Y Combinator, Vercel, and Pioneer participating.",
+        "quote_hash": "b10e23c7d666360d8ea81b0c3f5b28d1d10b4af035c054659d480a7e1f8f87f5"
+      },
+      {
         "source_id": "FISRC-1e12e93a65d54b9a",
         "source_url": "https://techcrunch.com/2025/10/31/yc-alum-adam-raises-4-1m-to-turn-viral-text-to-3d-tool-into-ai-copilot/",
         "source_title": "YC 校友 Adam 获 410 万美元融资，将爆款文本转 3D 工具打造成 AI 智能体",
@@ -141,10 +195,14 @@
       "identity_status": "pending_verification",
       "coverage_status": "identity_unverified",
       "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
-      "summary": "Pioneer 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2025-10-31；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+      "summary": "Pioneer 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-12-15；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
       "facts": [],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：Freebuff · 多轮融资 · 2026-12-15 · 本轮参投 · $15 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-559033fd67d59f36"
+        },
         {
           "description": "融资来源记录：Adam · 种子轮 · 2025-10-31 · 本轮参投 · $4.1 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-1e12e93a65d54b9a"
@@ -152,6 +210,14 @@
       ],
       "contacts": [],
       "sources": [
+        {
+          "source_id": "FISRC-559033fd67d59f36",
+          "source_url": "https://dealroom.co/news/182094-freebuff-raises-13-3m-to-fund-free-ai-tools-with-ads/",
+          "source_title": "Freebuff raises $13.3M to fund free AI tools with ads",
+          "source_content_hash": "be881ec3ec0a3b8c",
+          "quote": "Standard Capital led the round, with Y Combinator, Vercel, and Pioneer participating.",
+          "quote_hash": "b10e23c7d666360d8ea81b0c3f5b28d1d10b4af035c054659d480a7e1f8f87f5"
+        },
         {
           "source_id": "FISRC-1e12e93a65d54b9a",
           "source_url": "https://techcrunch.com/2025/10/31/yc-alum-adam-raises-4-1m-to-turn-viral-text-to-3d-tool-into-ai-copilot/",

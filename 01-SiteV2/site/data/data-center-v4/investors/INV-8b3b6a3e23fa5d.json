@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-15",
-    "currentDate": "2026-12-15",
-    "eventCount": 4743,
+    "latestDataDate": "2026-12-16",
+    "currentDate": "2026-12-16",
+    "eventCount": 4752,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,19 +61,19 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 2,
+    "current_round_count": 3,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 2,
+    "portfolio_company_count": 3,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-10-06",
-    "latest_disclosed_at": "2026-10-14",
+    "latest_disclosed_at": "2026-12-15",
     "role_counts": {
       "lead": 1,
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
       "seed",
@@ -86,12 +86,57 @@
         "name": "Ambio"
       },
       {
+        "entity_id": "EN-2dd76df8169f8b67",
+        "canonical_entity_id": "",
+        "name": "assemblean"
+      },
+      {
         "entity_id": "EN-8744077cb9056031",
         "canonical_entity_id": "",
         "name": "Procuros"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-0700ac1fdaf676d7",
+        "funding_insight_id": "FI-0239e76997ee66eb",
+        "event_ids": [
+          "EV-4ccc7f94d3006bfe"
+        ],
+        "company_entity_id": "EN-2dd76df8169f8b67",
+        "company_canonical_entity_id": "",
+        "company_name": "assemblean",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount_original": "€17.5 million",
+        "amount_normalized": {
+          "currency": "EUR",
+          "value": 17500000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1750 万欧元"
+        },
+        "announced_at": "2026-12-15",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-39825e4288b35d92",
+            "source_url": "https://tech.eu/2026/12/15/bmw-i-ventures-and-move-capital-back-assemblean-in-eur175m-series-a/",
+            "source_title": "BMW i Ventures 与 Move Capital 共同领投 assemblean 的 €17.5M A 轮融资",
+            "source_content_hash": "07684bf85d74e29daed7abbf7831fb78e834946bf2bd41a66ccf6c42e6b6b743",
+            "quote": "The round also saw participation from existing investor b2venture, which backed the company in its seed round",
+            "quote_hash": "0efb8c7e11bc99349bc1a9fdf64afed0cedfb7699514018aa17a5d2ba38f7398"
+          }
+        ]
+      },
       {
         "activity_id": "IA-9e5b395f5f7d4aa3",
         "funding_insight_id": "FI-9bbd3589e2948f2c",
@@ -176,6 +221,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-39825e4288b35d92",
+        "source_url": "https://tech.eu/2026/12/15/bmw-i-ventures-and-move-capital-back-assemblean-in-eur175m-series-a/",
+        "source_title": "BMW i Ventures 与 Move Capital 共同领投 assemblean 的 €17.5M A 轮融资",
+        "source_content_hash": "07684bf85d74e29daed7abbf7831fb78e834946bf2bd41a66ccf6c42e6b6b743",
+        "quote": "The round also saw participation from existing investor b2venture, which backed the company in its seed round",
+        "quote_hash": "0efb8c7e11bc99349bc1a9fdf64afed0cedfb7699514018aa17a5d2ba38f7398"
+      },
+      {
         "source_id": "FISRC-3ffe20a27f770579",
         "source_url": "https://www.eu-startups.com/2026/10/helsinkis-ambio-raises-e5-1-million-to-scale-its-ai-powered-recycled-plastics-procurement-platform/",
         "source_title": "赫尔辛基的Ambio融资510万欧元，以扩展其AI驱动的再生塑料采购平台",
@@ -197,10 +250,14 @@
       "identity_status": "verified",
       "coverage_status": "activity_only",
       "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
-      "summary": "b2venture 当前按“投资组织”收录。最新融资披露记录日期为 2026-10-14；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+      "summary": "b2venture 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-15；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
       "facts": [],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：assemblean · A轮 · 2026-12-15 · 本轮参投 · €17.5 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-39825e4288b35d92"
+        },
         {
           "description": "融资来源记录：Ambio · 种子轮 · 2026-10-14 · 本轮领投 · €5.1 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-3ffe20a27f770579"
@@ -212,6 +269,14 @@
       ],
       "contacts": [],
       "sources": [
+        {
+          "source_id": "FISRC-39825e4288b35d92",
+          "source_url": "https://tech.eu/2026/12/15/bmw-i-ventures-and-move-capital-back-assemblean-in-eur175m-series-a/",
+          "source_title": "BMW i Ventures 与 Move Capital 共同领投 assemblean 的 €17.5M A 轮融资",
+          "source_content_hash": "07684bf85d74e29daed7abbf7831fb78e834946bf2bd41a66ccf6c42e6b6b743",
+          "quote": "The round also saw participation from existing investor b2venture, which backed the company in its seed round",
+          "quote_hash": "0efb8c7e11bc99349bc1a9fdf64afed0cedfb7699514018aa17a5d2ba38f7398"
+        },
         {
           "source_id": "FISRC-3ffe20a27f770579",
           "source_url": "https://www.eu-startups.com/2026/10/helsinkis-ambio-raises-e5-1-million-to-scale-its-ai-powered-recycled-plastics-procurement-platform/",

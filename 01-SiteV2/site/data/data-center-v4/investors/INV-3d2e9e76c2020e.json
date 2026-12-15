@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-15",
-    "currentDate": "2026-12-15",
-    "eventCount": 4743,
+    "latestDataDate": "2026-12-16",
+    "currentDate": "2026-12-16",
+    "eventCount": 4752,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,24 +61,30 @@
     "investor_kind_label": "企业投资方",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 3,
+    "current_round_count": 4,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 3,
+    "portfolio_company_count": 4,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-05-20",
-    "latest_disclosed_at": "2026-10-01",
+    "latest_disclosed_at": "2026-12-15",
     "role_counts": {
-      "participant": 3
+      "participant": 4
     },
     "round_codes": [
+      "multi_round",
       "other",
       "seed"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-ba3479fdc144669a",
+        "canonical_entity_id": "",
+        "name": "Freebuff"
+      },
       {
         "entity_id": "EN-c0b0109d9439de57",
         "canonical_entity_id": "",
@@ -96,6 +102,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-853ea098080b3f91",
+        "funding_insight_id": "FI-ee4747d80eb4b4a4",
+        "event_ids": [
+          "EV-f7fbab13c9e36bbd"
+        ],
+        "company_entity_id": "EN-ba3479fdc144669a",
+        "company_canonical_entity_id": "",
+        "company_name": "Freebuff",
+        "round": "多轮融资",
+        "round_code": "multi_round",
+        "round_original": "A轮（含此前种子轮，合计1500万美元）",
+        "amount_original": "$15 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 15000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1500 万美元"
+        },
+        "announced_at": "2026-12-15",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-fdd72eaec46d6b4c",
+            "source_url": "https://freebuff.com/blog/we-raised-15m-to-keep-ai-free",
+            "source_title": "We raised $15M to make AI free for everyone",
+            "source_content_hash": "0ae226e592456075",
+            "quote": "Today we're announcing that Freebuff has raised $15 million, including a $13.3 million Series A led by Standard Capital, with Y Combinator and Vercel.",
+            "quote_hash": "d01463a7652929e6c9b86c082893f09b800689666366c0c5e38b4e7cbdbb393c"
+          }
+        ]
+      },
       {
         "activity_id": "IA-7031d6a6455ec279",
         "funding_insight_id": "FI-05c9bf808699d9dc",
@@ -219,6 +265,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-fdd72eaec46d6b4c",
+        "source_url": "https://freebuff.com/blog/we-raised-15m-to-keep-ai-free",
+        "source_title": "We raised $15M to make AI free for everyone",
+        "source_content_hash": "0ae226e592456075",
+        "quote": "Today we're announcing that Freebuff has raised $15 million, including a $13.3 million Series A led by Standard Capital, with Y Combinator and Vercel.",
+        "quote_hash": "d01463a7652929e6c9b86c082893f09b800689666366c0c5e38b4e7cbdbb393c"
+      },
+      {
         "source_id": "FISRC-199e9ff185705c78",
         "source_url": "https://techcrunch.com/2026/10/01/photon-held-a-funeral-for-mobile-apps-now-it-has-4-5m-to-help-replace-them-with-agents/",
         "source_title": "Photon 为移动应用举办了一场葬礼。现在它获得 450 万美元，用于以 AI 智能体取代移动应用。",
@@ -270,16 +324,16 @@
           "source_id": "vercel-accelerator-previous-cohort-2026"
         },
         {
+          "description": "融资来源记录：Freebuff · 多轮融资 · 2026-12-15 · 本轮参投 · $15 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-fdd72eaec46d6b4c"
+        },
+        {
           "description": "融资来源记录：Photon · 种子轮 · 2026-10-01 · 本轮参投 · $4.5 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-199e9ff185705c78"
         },
         {
           "description": "融资来源记录：GitHub · 其他融资 · 2026-08-13 · 本轮参投 · $500,000。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-08365977cd80206b"
-        },
-        {
-          "description": "融资来源记录：NanoCo · 种子轮 · 2026-05-20 · 本轮参投 · $12 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-056bd835d7bc912e"
         }
       ],
       "contacts": [],
@@ -313,6 +367,14 @@
           "quote_hash": "b19dcecbe360e3abf9b2155c100df608e4074ecc0b5752806c23eae2ba1005ba"
         },
         {
+          "source_id": "FISRC-fdd72eaec46d6b4c",
+          "source_url": "https://freebuff.com/blog/we-raised-15m-to-keep-ai-free",
+          "source_title": "We raised $15M to make AI free for everyone",
+          "source_content_hash": "0ae226e592456075",
+          "quote": "Today we're announcing that Freebuff has raised $15 million, including a $13.3 million Series A led by Standard Capital, with Y Combinator and Vercel.",
+          "quote_hash": "d01463a7652929e6c9b86c082893f09b800689666366c0c5e38b4e7cbdbb393c"
+        },
+        {
           "source_id": "FISRC-199e9ff185705c78",
           "source_url": "https://techcrunch.com/2026/10/01/photon-held-a-funeral-for-mobile-apps-now-it-has-4-5m-to-help-replace-them-with-agents/",
           "source_title": "Photon 为移动应用举办了一场葬礼。现在它获得 450 万美元，用于以 AI 智能体取代移动应用。",
@@ -327,14 +389,6 @@
           "source_content_hash": "269f33be0068a71b",
           "quote": "Funding Partners: Alfred P. Sloan Foundation, American Express, Chainguard, Datadog, Herodevs, Kraken, Mayfield, Microsoft, Shopify, Stripe, Superbloom, Vercel, Zerodha, 1Password",
           "quote_hash": "57a3b10ecc8879baca9d411eb7712d020a1e7be6e0eca203be9e70272fc56400"
-        },
-        {
-          "source_id": "FISRC-056bd835d7bc912e",
-          "source_url": "https://techcrunch.com/2026/05/20/nanoclaw-creator-turns-down-20m-buyout-offer-raises-12m-seed-instead",
-          "source_title": "NanoClaw 创始人拒绝 2000 万美元收购要约，转而完成 1200 万美元种子轮融资",
-          "source_content_hash": "43a06c7b097056dbcfcc0be744210b8fa02f0be69b16f886ed7437d32eba1205",
-          "quote": "The funding was led by Valley Capital Partners and saw participation from Docker, Vercel, Monday.com, Slow Ventures, and angels like Clem Delangue, CEO of Hugging Face.",
-          "quote_hash": "f19e506b82b1b918bdb7a06e640aa11deb246464c8b9f67fd17f635e8affe2d6"
         }
       ],
       "last_verified_at": "2026-10-03"

@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-15",
-    "currentDate": "2026-12-15",
-    "eventCount": 4743,
+    "latestDataDate": "2026-12-16",
+    "currentDate": "2026-12-16",
+    "eventCount": 4752,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,19 +61,19 @@
     "investor_kind_label": "个人投资者",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 2,
+    "current_round_count": 3,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 2,
+    "portfolio_company_count": 3,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-03-10",
-    "latest_disclosed_at": "2026-08-10",
+    "latest_disclosed_at": "2026-12-14",
     "role_counts": {
       "other_current_round": 1,
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
       "seed"
@@ -88,9 +88,54 @@
         "entity_id": "EN-fe301d1f025971a1",
         "canonical_entity_id": "",
         "name": "Discovered Materials"
+      },
+      {
+        "entity_id": "EN-bc13b3dc6e5fd06b",
+        "canonical_entity_id": "",
+        "name": "Kara"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-d18a0205d5ba01ee",
+        "funding_insight_id": "FI-5d7101c25def789a",
+        "event_ids": [
+          "EV-3e9def825682ea4e"
+        ],
+        "company_entity_id": "EN-bc13b3dc6e5fd06b",
+        "company_canonical_entity_id": "",
+        "company_name": "Kara",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$8.2 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 8200000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "820 万美元"
+        },
+        "announced_at": "2026-12-14",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-b614dacc701a2053",
+            "source_url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+            "source_title": "Kara 融资 $8.2M，用实验室培育钻石为 AI 芯片降温",
+            "source_content_hash": "2b2f94996af174a2083559829ffc82d14dbc0be3fcbced5d137942472cfe8668",
+            "quote": "with backing from angels Paul Graham, Matt Bellamy, and Jason Miller",
+            "quote_hash": "d601e87a80d6a998adcb5b3f1cc4985046948ae888dd06e0ca731afd08edee5d"
+          }
+        ]
+      },
       {
         "activity_id": "IA-5a0ad295ce85857b",
         "funding_insight_id": "FI-5d8eab3e612ca748",
@@ -174,6 +219,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-b614dacc701a2053",
+        "source_url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+        "source_title": "Kara 融资 $8.2M，用实验室培育钻石为 AI 芯片降温",
+        "source_content_hash": "2b2f94996af174a2083559829ffc82d14dbc0be3fcbced5d137942472cfe8668",
+        "quote": "with backing from angels Paul Graham, Matt Bellamy, and Jason Miller",
+        "quote_hash": "d601e87a80d6a998adcb5b3f1cc4985046948ae888dd06e0ca731afd08edee5d"
+      },
+      {
         "source_id": "FISRC-c3267e56ad969be2",
         "source_url": "https://techcrunch.com/2026/08/10/discovered-materials-is-playing-ai-whack-a-mole-to-hunt-cooler-chips/",
         "source_title": "Discovered Materials 正玩 AI 打地鼠游戏，寻找更凉爽的芯片",
@@ -249,6 +302,10 @@
           "source_id": "paul_bio"
         },
         {
+          "description": "融资来源记录：Kara · 种子轮 · 2026-12-14 · 本轮参投 · $8.2 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-b614dacc701a2053"
+        },
+        {
           "description": "融资来源记录：Discovered Materials · 种子轮 · 2026-08-10 · 本轮参投 · $9 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-c3267e56ad969be2"
         },
@@ -266,6 +323,14 @@
           "source_content_hash": "463c209a1a7373c34f934bf38f44c6f63ae5d68d6af2e38ff21c09cc2ab92517",
           "quote": "Paul Graham is a programmer, writer, and investor. In 1995, he and Robert Morris started Viaweb, the first software as a service company. Viaweb was acquired by Yahoo in 1998, where it became Yahoo Store. In 2005 he and Jessica Livingston, Robert Morris, and Trevor Blackwell started Y Combinator. He has an AB from Cornell and a PhD in Computer Science from Harvard.",
           "quote_hash": "19e21ab31ce570bcdc8b81fae4de6f0aaa9ec58eaca2ab4d511d48af97d5291e"
+        },
+        {
+          "source_id": "FISRC-b614dacc701a2053",
+          "source_url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+          "source_title": "Kara 融资 $8.2M，用实验室培育钻石为 AI 芯片降温",
+          "source_content_hash": "2b2f94996af174a2083559829ffc82d14dbc0be3fcbced5d137942472cfe8668",
+          "quote": "with backing from angels Paul Graham, Matt Bellamy, and Jason Miller",
+          "quote_hash": "d601e87a80d6a998adcb5b3f1cc4985046948ae888dd06e0ca731afd08edee5d"
         },
         {
           "source_id": "FISRC-c3267e56ad969be2",

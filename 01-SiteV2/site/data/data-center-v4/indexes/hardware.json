@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-15",
-    "currentDate": "2026-12-15",
-    "eventCount": 4743,
+    "latestDataDate": "2026-12-16",
+    "currentDate": "2026-12-16",
+    "eventCount": 4752,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -3769,13 +3769,13 @@
     {
       "id": "HWC-05dc9b418e4d2645",
       "snapshotKey": "05dc9b418e4d2645",
-      "snapshotId": "HWS-70dcfe49b3eb82f5",
+      "snapshotId": "HWS-ecfc69ac9342ef54",
       "eventId": "EV-b78c07c55bd19d3c",
       "eventIds": [
         "EV-b78c07c55bd19d3c"
       ],
-      "dataDate": "2026-12-15",
-      "date": "2026-12-15",
+      "dataDate": "2026-12-16",
+      "date": "2026-12-16",
       "title": "Samsung",
       "subject": "Samsung",
       "productNames": [],
@@ -3787,12 +3787,21 @@
         "oem_odm": {
           "metric_value": "",
           "unit": "",
-          "fact_ref": "HWF-7a48572250e5bd48"
+          "fact_ref": "HWF-5f42fc9e3561f529"
         }
       },
       "factCount": 1,
-      "snapshotCount": 2,
+      "snapshotCount": 3,
       "changes": [
+        {
+          "date": "2026-12-16",
+          "previousDate": "2026-12-15",
+          "snapshotId": "HWS-ecfc69ac9342ef54",
+          "previousSnapshotId": "HWS-70dcfe49b3eb82f5",
+          "changedFacts": [
+            "oem_odm"
+          ]
+        },
         {
           "date": "2026-12-15",
           "previousDate": "2026-12-14",
@@ -3806,8 +3815,8 @@
       "capacityFacts": [],
       "supplyFacts": [
         {
-          "data_date": "2026-12-15",
-          "hardware_fact_id": "HWF-7a48572250e5bd48",
+          "data_date": "2026-12-16",
+          "hardware_fact_id": "HWF-5f42fc9e3561f529",
           "fact_type": "oem_odm",
           "observed_at": "2026-12-13",
           "subject_entity_id": "EN-968e2d5b08687bf4",
@@ -3821,11 +3830,11 @@
           "event_refs": [
             "EV-b78c07c55bd19d3c"
           ],
-          "claim_ref": "CL-5ec2e36da08955f9",
+          "claim_ref": "CL-d8205882a6050618",
           "source_refs": [
             "SA-cfbad60a0bdec10c"
           ],
-          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-15/hardware-facts.json"
+          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-16/hardware-facts.json"
         }
       ],
       "specificationFacts": [],
@@ -22504,28 +22513,31 @@
   ],
   "monitoringFunnel": [
     {
-      "data_date": "2026-12-15",
-      "funnel_id": "LF-4e2e5cf9a3ccd8f4",
+      "data_date": "2026-12-16",
+      "funnel_id": "LF-dfc5fb7f7102ba1f",
       "lens": "hardware",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "monitoring_paths": [],
-      "raw_documents": 11,
-      "original_sources": 11,
-      "valid_claims": 8,
+      "raw_documents": 17,
+      "original_sources": 17,
+      "valid_claims": 9,
       "observations": 1,
-      "canonical_events": 3,
+      "canonical_events": 4,
       "blocker_counts": {
-        "no_source_bounded_event": 2,
         "multiple_funding_recipients_require_separate_sources": 1,
-        "event_not_ai_relevant": 5
+        "no_source_bounded_event": 1,
+        "event_not_ai_relevant": 8,
+        "historical_funding_reference_requires_original_date": 1,
+        "opinion_without_source_bounded_event": 1,
+        "no_source_bounded_claim": 1
       },
       "rates": {
         "original_source_rate": 1,
-        "valid_claim_rate": 0.7272727272727273,
-        "observation_rate": 0.125,
-        "event_conversion_rate": 0.375
+        "valid_claim_rate": 0.5294117647058824,
+        "observation_rate": 0.1111111111111111,
+        "event_conversion_rate": 0.4444444444444444
       },
-      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-15/monitoring-funnel.json"
+      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-16/monitoring-funnel.json"
     }
   ]
 }
