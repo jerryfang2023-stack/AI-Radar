@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-15",
-    "currentDate": "2026-12-15",
-    "eventCount": 4743,
+    "latestDataDate": "2026-12-16",
+    "currentDate": "2026-12-16",
+    "eventCount": 4752,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -64,20 +64,20 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 48,
-    "historical_or_ambiguous_count": 11,
-    "portfolio_company_count": 47,
+    "current_round_count": 50,
+    "historical_or_ambiguous_count": 12,
+    "portfolio_company_count": 49,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2016-03",
-    "latest_disclosed_at": "2026-12-12",
+    "latest_disclosed_at": "2026-12-15",
     "role_counts": {
-      "historical_or_ambiguous": 11,
+      "historical_or_ambiguous": 12,
       "lead": 4,
-      "participant": 44
+      "participant": 46
     },
     "round_codes": [
       "multi_round",
@@ -159,6 +159,11 @@
         "name": "Formal"
       },
       {
+        "entity_id": "EN-ba3479fdc144669a",
+        "canonical_entity_id": "",
+        "name": "Freebuff"
+      },
+      {
         "entity_id": "EN-21b747de22dbb757",
         "canonical_entity_id": "",
         "name": "Garage"
@@ -192,6 +197,11 @@
         "entity_id": "EN-f346eaca864441f9",
         "canonical_entity_id": "",
         "name": "JustAI"
+      },
+      {
+        "entity_id": "EN-bc13b3dc6e5fd06b",
+        "canonical_entity_id": "",
+        "name": "Kara"
       },
       {
         "entity_id": "EN-57feacd12af9d043",
@@ -330,6 +340,86 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-a3c6326d557f052c",
+        "funding_insight_id": "FI-ee4747d80eb4b4a4",
+        "event_ids": [
+          "EV-f7fbab13c9e36bbd"
+        ],
+        "company_entity_id": "EN-ba3479fdc144669a",
+        "company_canonical_entity_id": "",
+        "company_name": "Freebuff",
+        "round": "多轮融资",
+        "round_code": "multi_round",
+        "round_original": "A轮（含此前种子轮，合计1500万美元）",
+        "amount_original": "$15 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 15000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1500 万美元"
+        },
+        "announced_at": "2026-12-15",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-fdd72eaec46d6b4c",
+            "source_url": "https://freebuff.com/blog/we-raised-15m-to-keep-ai-free",
+            "source_title": "We raised $15M to make AI free for everyone",
+            "source_content_hash": "0ae226e592456075",
+            "quote": "Today we're announcing that Freebuff has raised $15 million, including a $13.3 million Series A led by Standard Capital, with Y Combinator and Vercel.",
+            "quote_hash": "d01463a7652929e6c9b86c082893f09b800689666366c0c5e38b4e7cbdbb393c"
+          }
+        ]
+      },
+      {
+        "activity_id": "IA-9f55662c505da4d3",
+        "funding_insight_id": "FI-5d7101c25def789a",
+        "event_ids": [
+          "EV-3e9def825682ea4e"
+        ],
+        "company_entity_id": "EN-bc13b3dc6e5fd06b",
+        "company_canonical_entity_id": "",
+        "company_name": "Kara",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$8.2 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 8200000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "820 万美元"
+        },
+        "announced_at": "2026-12-14",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-6ee6a8b34eb7c96a",
+            "source_url": "https://www.bwdisrupt.com/article/y-combinator-backed-kara-raises-8-2-mn-to-develop-diamond-chips-638367",
+            "source_title": "Y Combinator-Backed Kara Raises $8.2 Mn To Develop Diamond Chips - BW Disrupt",
+            "source_content_hash": "620956e0106b3d21",
+            "quote": "raised USD 8.2 million in a seed funding round led by Initialized Capital, with participation from Y Combinator",
+            "quote_hash": "b41694584915d5237d2516df71b77bfebbbb9584b7b7d8c07c3f0d693dd4adc0"
+          }
+        ]
+      },
       {
         "activity_id": "IA-79747ec7c30ee0f6",
         "funding_insight_id": "FI-faee183939cd16ce",
@@ -2444,6 +2534,38 @@
         ]
       },
       {
+        "activity_id": "IA-c734f754b95cf12b",
+        "funding_insight_id": "FI-5d7101c25def789a",
+        "event_ids": [
+          "EV-3e9def825682ea4e"
+        ],
+        "company_entity_id": "EN-bc13b3dc6e5fd06b",
+        "company_canonical_entity_id": "",
+        "company_name": "Kara",
+        "round": "历史轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "",
+        "amount_original": "",
+        "amount_normalized": null,
+        "announced_at": "",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "unknown",
+        "scope": "historical_or_ambiguous",
+        "role": "加速器轮投资方",
+        "role_code": "historical_or_ambiguous",
+        "evidence": [
+          {
+            "source_id": "FISRC-08fe0ca5ced93a84",
+            "source_url": "https://www.caplight.com/company/karalabs",
+            "source_title": "Kara Labs Company Research | Caplight",
+            "source_content_hash": "9e3701f0b93af2f5",
+            "quote": "Accelerator, Jun 1, 2026, $500,000",
+            "quote_hash": "de7feb1518bfb1f2bcf8fa73daaf62cf383a560535554ef60536a238f7875812"
+          }
+        ]
+      },
+      {
         "activity_id": "IA-310aef2b31f672ef",
         "funding_insight_id": "FI-b875723282f11479",
         "event_ids": [
@@ -2637,6 +2759,22 @@
       }
     ],
     "evidence": [
+      {
+        "source_id": "FISRC-fdd72eaec46d6b4c",
+        "source_url": "https://freebuff.com/blog/we-raised-15m-to-keep-ai-free",
+        "source_title": "We raised $15M to make AI free for everyone",
+        "source_content_hash": "0ae226e592456075",
+        "quote": "Today we're announcing that Freebuff has raised $15 million, including a $13.3 million Series A led by Standard Capital, with Y Combinator and Vercel.",
+        "quote_hash": "d01463a7652929e6c9b86c082893f09b800689666366c0c5e38b4e7cbdbb393c"
+      },
+      {
+        "source_id": "FISRC-6ee6a8b34eb7c96a",
+        "source_url": "https://www.bwdisrupt.com/article/y-combinator-backed-kara-raises-8-2-mn-to-develop-diamond-chips-638367",
+        "source_title": "Y Combinator-Backed Kara Raises $8.2 Mn To Develop Diamond Chips - BW Disrupt",
+        "source_content_hash": "620956e0106b3d21",
+        "quote": "raised USD 8.2 million in a seed funding round led by Initialized Capital, with participation from Y Combinator",
+        "quote_hash": "b41694584915d5237d2516df71b77bfebbbb9584b7b7d8c07c3f0d693dd4adc0"
+      },
       {
         "source_id": "FISRC-495ce58e936c44ae",
         "source_url": "https://cn.tradingview.com/news/panews:04b7b2072e3f9:0/",
@@ -3094,6 +3232,14 @@
         "quote_hash": "35ec8bf18ee09527e3273be7273a2dcc21d41ab2a2b16400a6280e073174f7da"
       },
       {
+        "source_id": "FISRC-08fe0ca5ced93a84",
+        "source_url": "https://www.caplight.com/company/karalabs",
+        "source_title": "Kara Labs Company Research | Caplight",
+        "source_content_hash": "9e3701f0b93af2f5",
+        "quote": "Accelerator, Jun 1, 2026, $500,000",
+        "quote_hash": "de7feb1518bfb1f2bcf8fa73daaf62cf383a560535554ef60536a238f7875812"
+      },
+      {
         "source_id": "FISRC-7e527e219a6701a1",
         "source_url": "https://sacra.com/c/legora/",
         "source_title": "Legora revenue, valuation & funding",
@@ -3179,16 +3325,16 @@
           "source_id": "yc_press"
         },
         {
+          "description": "融资来源记录：Freebuff · 多轮融资 · 2026-12-15 · 本轮参投 · $15 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-fdd72eaec46d6b4c"
+        },
+        {
+          "description": "融资来源记录：Kara · 种子轮 · 2026-12-14 · 本轮参投 · $8.2 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-6ee6a8b34eb7c96a"
+        },
+        {
           "description": "融资来源记录：Formal · A轮 · 2026-12-12 · 本轮参投 · 3500万美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-495ce58e936c44ae"
-        },
-        {
-          "description": "融资来源记录：AgentPhone · 种子轮 · 2026-12-09 · 本轮参投 · $4.5 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-1d6d97387a99dea4"
-        },
-        {
-          "description": "融资来源记录：Formal · A轮 · 2026-12-09 · 本轮参投 · 3500万美元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-9ac85b26a1399bd5"
         }
       ],
       "contacts": [
@@ -3232,28 +3378,28 @@
           "quote_hash": "4ed4875e0047c94acb0efae75ec6e5f47b2b446f507a0d444211c08edd926a82"
         },
         {
+          "source_id": "FISRC-fdd72eaec46d6b4c",
+          "source_url": "https://freebuff.com/blog/we-raised-15m-to-keep-ai-free",
+          "source_title": "We raised $15M to make AI free for everyone",
+          "source_content_hash": "0ae226e592456075",
+          "quote": "Today we're announcing that Freebuff has raised $15 million, including a $13.3 million Series A led by Standard Capital, with Y Combinator and Vercel.",
+          "quote_hash": "d01463a7652929e6c9b86c082893f09b800689666366c0c5e38b4e7cbdbb393c"
+        },
+        {
+          "source_id": "FISRC-6ee6a8b34eb7c96a",
+          "source_url": "https://www.bwdisrupt.com/article/y-combinator-backed-kara-raises-8-2-mn-to-develop-diamond-chips-638367",
+          "source_title": "Y Combinator-Backed Kara Raises $8.2 Mn To Develop Diamond Chips - BW Disrupt",
+          "source_content_hash": "620956e0106b3d21",
+          "quote": "raised USD 8.2 million in a seed funding round led by Initialized Capital, with participation from Y Combinator",
+          "quote_hash": "b41694584915d5237d2516df71b77bfebbbb9584b7b7d8c07c3f0d693dd4adc0"
+        },
+        {
           "source_id": "FISRC-495ce58e936c44ae",
           "source_url": "https://cn.tradingview.com/news/panews:04b7b2072e3f9:0/",
           "source_title": "AI网络安全初创公司Formal完成3500万美元A轮融资，a16z领投，YC等参投",
           "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
           "quote": "由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投",
           "quote_hash": "1653aae5e3409d1b7bbcd0ab1c3cccad97b55a1273c544bf871e3aca8d65d6e7"
-        },
-        {
-          "source_id": "FISRC-1d6d97387a99dea4",
-          "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-          "source_title": "AgentPhone 融资 450 万美元，为 AI 智能体提供专属电话号码",
-          "source_content_hash": "cc35c9741287fab1a9ddd063d1f9b60b5d4b7531685bce87fb8a1c3f3779408b",
-          "quote": "Investors in the startup include Robinhood Ventures, Swift Ventures, YC, Pioneer Fund, and Rebel Fund.",
-          "quote_hash": "daa22cb8d53180da6799e6f9ebab7f529d756f11fb8b8ad9ed71d50ee404a5df"
-        },
-        {
-          "source_id": "FISRC-9ac85b26a1399bd5",
-          "source_url": "https://www.sohu.com/a/1112119893_121423427",
-          "source_title": "AI安全创企Formal获3500万美元A轮融资",
-          "source_content_hash": "b08c1f20fc7be9a9a9ebb3735105bbc2fae739f69002533c84b5f743e60892a5",
-          "quote": "由Andreessen Horowitz领投，Thrive Capital、Y Combinator与Definition Capital参投",
-          "quote_hash": "62bae3db7425389aace48f9c2caf609a29328b0fadb45be4a54fb1bce0a9d4d8"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -3264,7 +3410,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[51].role": {
+        "activities[53].role": {
           "text": "Series C 参投",
           "source_hash": "40d04e04356cbd3cf6d4e583f8da1f4327d1e6750db0b1f0d3397000376f8f4d",
           "provider": "deepseek",

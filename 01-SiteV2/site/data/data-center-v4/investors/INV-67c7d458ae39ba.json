@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-15",
-    "currentDate": "2026-12-15",
-    "eventCount": 4743,
+    "latestDataDate": "2026-12-16",
+    "currentDate": "2026-12-16",
+    "eventCount": 4752,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -54,30 +54,30 @@
   },
   "institution": {
     "id": "INV-67c7d458ae39ba",
-    "name": "Iconiq",
+    "name": "ICONIQ",
     "aliases": [
-      "ICONIQ"
+      "Iconiq"
     ],
     "canonical_entity_id": null,
     "investor_kind": "unverified_investor",
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 14,
+    "current_round_count": 15,
     "historical_or_ambiguous_count": 3,
-    "portfolio_company_count": 11,
+    "portfolio_company_count": 12,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2025-09-02",
-    "latest_disclosed_at": "2026-12-10",
+    "latest_disclosed_at": "2026-12-15",
     "role_counts": {
       "co_lead": 3,
       "historical_or_ambiguous": 3,
       "lead": 4,
-      "participant": 7
+      "participant": 8
     },
     "round_codes": [
       "series_a",
@@ -109,6 +109,11 @@
         "entity_id": "EN-5ee1e4de588a016a",
         "canonical_entity_id": "",
         "name": "Enveda"
+      },
+      {
+        "entity_id": "EN-fbbf9190319c524f",
+        "canonical_entity_id": "",
+        "name": "Halter"
       },
       {
         "entity_id": "EN-22dc02488a037639",
@@ -147,6 +152,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-d7c5490928beae4c",
+        "funding_insight_id": "FI-e1c13e6a465b8b71",
+        "event_ids": [
+          "EV-2022d76bd5b439c2"
+        ],
+        "company_entity_id": "EN-fbbf9190319c524f",
+        "company_canonical_entity_id": "",
+        "company_name": "Halter",
+        "round": "F轮",
+        "round_code": "series_f",
+        "round_original": "F轮",
+        "amount_original": "$255 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 255000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "2.55 亿美元"
+        },
+        "announced_at": "2026-12-15",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-acded1b25edca251",
+            "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+            "source_title": "Halter 为 AI 驱动牛项圈融资 $255M，创下今年最大农业科技交易",
+            "source_content_hash": "0d54807f28ae2614e538f00e03bf80b8a356d8430161bffb6f46a7f996a95200",
+            "quote": "The latest round was led by Blackbird alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures.",
+            "quote_hash": "673640437c0e56656e1bfc133d26f63f4872d0dcd4bcd27ce8636b0243b3fbc2"
+          }
+        ]
+      },
       {
         "activity_id": "IA-edd3693bce3ff4b4",
         "funding_insight_id": "FI-7ea67dd25a55697b",
@@ -815,6 +860,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-acded1b25edca251",
+        "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+        "source_title": "Halter 为 AI 驱动牛项圈融资 $255M，创下今年最大农业科技交易",
+        "source_content_hash": "0d54807f28ae2614e538f00e03bf80b8a356d8430161bffb6f46a7f996a95200",
+        "quote": "The latest round was led by Blackbird alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures.",
+        "quote_hash": "673640437c0e56656e1bfc133d26f63f4872d0dcd4bcd27ce8636b0243b3fbc2"
+      },
+      {
         "source_id": "FISRC-af138dc567380055",
         "source_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
         "source_title": "Palantir 校友押注 AI 编程工具遗漏之处，估值达 13.5 亿美元",
@@ -982,16 +1035,16 @@
       "milestones": [],
       "track_record": [
         {
+          "description": "融资来源记录：Halter · F轮 · 2026-12-15 · 本轮参投 · $255 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-acded1b25edca251"
+        },
+        {
           "description": "融资来源记录：Conduct · 轮次未披露 · 2026-12-10 · 本轮领投 · $100 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-af138dc567380055"
         },
         {
           "description": "融资来源记录：Petual · A轮 · 2026-12-01 · 本轮领投 · $25M。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-50596abe2bb7c8f1"
-        },
-        {
-          "description": "融资来源记录：Nevis · B轮 · 2026-10-26 · 本轮参投 · €62 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-4ef85aec7ebdf94c"
         }
       ],
       "contacts": [
@@ -1043,6 +1096,14 @@
           "quote_hash": "a40d2805746de3f25346e3dc8f0f99673e8c9b4115105340dc59b962f384217a"
         },
         {
+          "source_id": "FISRC-acded1b25edca251",
+          "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
+          "source_title": "Halter 为 AI 驱动牛项圈融资 $255M，创下今年最大农业科技交易",
+          "source_content_hash": "0d54807f28ae2614e538f00e03bf80b8a356d8430161bffb6f46a7f996a95200",
+          "quote": "The latest round was led by Blackbird alongside new investors ICONIQ and DST Global, with participation from Skip Capital, BOND, Founders Fund and Icehouse Ventures.",
+          "quote_hash": "673640437c0e56656e1bfc133d26f63f4872d0dcd4bcd27ce8636b0243b3fbc2"
+        },
+        {
           "source_id": "FISRC-af138dc567380055",
           "source_url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
           "source_title": "Palantir 校友押注 AI 编程工具遗漏之处，估值达 13.5 亿美元",
@@ -1057,14 +1118,6 @@
           "source_content_hash": "150a2bc7dfe907ccb2a2aa1c107700a2046b039cd15bd7647e1563a6f1011fab",
           "quote": "today announced a $25M Series A led by ICONIQ, with participation from existing investors Andreessen Horowitz, First Round Capital, and Cowboy Ventures",
           "quote_hash": "70bdd5c491394c4344d0f724e789dd446ccc8336d39645463189ef0a7546c3b9"
-        },
-        {
-          "source_id": "FISRC-4ef85aec7ebdf94c",
-          "source_url": "https://www.eu-startups.com/2026/10/wealthtech-startup-nevis-secures-e62-million-to-automate-financial-advisory-workflows-with-ai/",
-          "source_title": "财富科技初创公司Nevis获得6200万欧元，用于通过AI自动化金融咨询工作流程",
-          "source_content_hash": "2bfdad1be207360ad77f17aad44ebb6ebf54c996f208ea0b73ca4b87c9f2450e",
-          "quote": "All existing investors, including Sequoia Capital, ICONIQ and Ribbit Capital, have also expanded their commitments in this new round.",
-          "quote_hash": "69066058e95a369b8b1102f82098f764661d79dce57bf6349644cdfcc9878f46"
         }
       ],
       "coverage_status": "researched",
@@ -1075,7 +1128,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[15].role": {
+        "activities[16].role": {
           "text": "Series D 参投",
           "source_hash": "b636fc29b68473bb47cbe6b906d501c0f7179b98e1550da39b2b1200a5ed7904",
           "provider": "deepseek",

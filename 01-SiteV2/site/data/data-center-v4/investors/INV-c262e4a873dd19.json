@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-15",
-    "currentDate": "2026-12-15",
-    "eventCount": 4743,
+    "latestDataDate": "2026-12-16",
+    "currentDate": "2026-12-16",
+    "eventCount": 4752,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,17 +61,18 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 2,
+    "current_round_count": 3,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 2,
+    "portfolio_company_count": 3,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-04-30",
-    "latest_disclosed_at": "2026-09-30",
+    "latest_disclosed_at": "2026-12-15",
     "role_counts": {
+      "co_lead": 1,
       "participant": 2
     },
     "round_codes": [
@@ -79,6 +80,11 @@
       "series_a"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-2dd76df8169f8b67",
+        "canonical_entity_id": "",
+        "name": "assemblean"
+      },
       {
         "entity_id": "EN-ce31f92c521b7b08",
         "canonical_entity_id": "EN-ce31f92c521b7b08",
@@ -91,6 +97,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-7f9b0901f6dcba2f",
+        "funding_insight_id": "FI-0239e76997ee66eb",
+        "event_ids": [
+          "EV-4ccc7f94d3006bfe"
+        ],
+        "company_entity_id": "EN-2dd76df8169f8b67",
+        "company_canonical_entity_id": "",
+        "company_name": "assemblean",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount_original": "€17.5 million",
+        "amount_normalized": {
+          "currency": "EUR",
+          "value": 17500000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "1750 万欧元"
+        },
+        "announced_at": "2026-12-15",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮联合领投",
+        "role_code": "co_lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-39825e4288b35d92",
+            "source_url": "https://tech.eu/2026/12/15/bmw-i-ventures-and-move-capital-back-assemblean-in-eur175m-series-a/",
+            "source_title": "BMW i Ventures 与 Move Capital 共同领投 assemblean 的 €17.5M A 轮融资",
+            "source_content_hash": "07684bf85d74e29daed7abbf7831fb78e834946bf2bd41a66ccf6c42e6b6b743",
+            "quote": "co-led by BMW i Ventures, the venture capital arm of BMW Group, and Move Capital",
+            "quote_hash": "e7fb328933eab134a2aeac26314c555fec32626cf72504ff1c9ea11f0fa24143"
+          }
+        ]
+      },
       {
         "activity_id": "IA-11cc950b8d6d0148",
         "funding_insight_id": "FI-21345da91c7c8f2d",
@@ -176,6 +222,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-39825e4288b35d92",
+        "source_url": "https://tech.eu/2026/12/15/bmw-i-ventures-and-move-capital-back-assemblean-in-eur175m-series-a/",
+        "source_title": "BMW i Ventures 与 Move Capital 共同领投 assemblean 的 €17.5M A 轮融资",
+        "source_content_hash": "07684bf85d74e29daed7abbf7831fb78e834946bf2bd41a66ccf6c42e6b6b743",
+        "quote": "co-led by BMW i Ventures, the venture capital arm of BMW Group, and Move Capital",
+        "quote_hash": "e7fb328933eab134a2aeac26314c555fec32626cf72504ff1c9ea11f0fa24143"
+      },
+      {
         "source_id": "FISRC-2600408f2e0d32d7",
         "source_url": "https://www.geekwire.com/2026/kanu-ai-emerges-from-stealth-with-11-7m-to-turn-employee-workflows-into-custom-software/",
         "source_title": "Kanu AI 结束隐身模式，获 1170 万美元，将员工工作流转化为定制软件",
@@ -247,6 +301,10 @@
           "source_id": "FISRC-2abdb8003508dda6"
         },
         {
+          "description": "融资来源记录：assemblean · A轮 · 2026-12-15 · 本轮联合领投 · €17.5 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-39825e4288b35d92"
+        },
+        {
           "description": "融资来源记录：Kanu AI · 种子轮 · 2026-09-30 · 本轮参投 · $11.7 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-2600408f2e0d32d7"
         }
@@ -312,6 +370,14 @@
           "source_content_hash": "7b38f6d68d7f8881",
           "quote": "with participation from BMW i Ventures, Kickstart Ventures, Panache Ventures, and Wavemaker Ventures",
           "quote_hash": "67475342fca91e990ca60a5eb148915b5c54fe115e0c9d854fc7f35de22212e8"
+        },
+        {
+          "source_id": "FISRC-39825e4288b35d92",
+          "source_url": "https://tech.eu/2026/12/15/bmw-i-ventures-and-move-capital-back-assemblean-in-eur175m-series-a/",
+          "source_title": "BMW i Ventures 与 Move Capital 共同领投 assemblean 的 €17.5M A 轮融资",
+          "source_content_hash": "07684bf85d74e29daed7abbf7831fb78e834946bf2bd41a66ccf6c42e6b6b743",
+          "quote": "co-led by BMW i Ventures, the venture capital arm of BMW Group, and Move Capital",
+          "quote_hash": "e7fb328933eab134a2aeac26314c555fec32626cf72504ff1c9ea11f0fa24143"
         },
         {
           "source_id": "FISRC-2600408f2e0d32d7",
