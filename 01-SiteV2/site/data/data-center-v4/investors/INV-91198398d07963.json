@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-16",
-    "currentDate": "2026-12-16",
-    "eventCount": 4752,
+    "latestDataDate": "2026-12-17",
+    "currentDate": "2026-12-17",
+    "eventCount": 4760,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,20 +61,20 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 8,
+    "current_round_count": 9,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 8,
+    "portfolio_company_count": 9,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-02-05",
-    "latest_disclosed_at": "2026-12-08",
+    "latest_disclosed_at": "2026-12-15",
     "role_counts": {
       "historical_or_ambiguous": 1,
       "lead": 5,
-      "participant": 3
+      "participant": 4
     },
     "round_codes": [
       "other",
@@ -89,6 +89,11 @@
         "entity_id": "EN-1b636bc7ad667158",
         "canonical_entity_id": "",
         "name": "ChipAgents"
+      },
+      {
+        "entity_id": "EN-8aaed48317ac7062",
+        "canonical_entity_id": "",
+        "name": "Goodfire"
       },
       {
         "entity_id": "EN-641a309108850fc9",
@@ -127,6 +132,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-9feae788c04b5145",
+        "funding_insight_id": "FI-96aa3643a4fe396b",
+        "event_ids": [
+          "EV-79910c6af085d23f"
+        ],
+        "company_entity_id": "EN-8aaed48317ac7062",
+        "company_canonical_entity_id": "",
+        "company_name": "Goodfire",
+        "round": "C轮",
+        "round_code": "series_c",
+        "round_original": "C轮",
+        "amount_original": "$200M",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 200000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "2 亿美元"
+        },
+        "announced_at": "2026-12-15",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-56235044d28f3cb5",
+            "source_url": "https://www.goodfire.com/blog/our-series-c",
+            "source_title": "We raised $200M to solve interpretability",
+            "source_content_hash": "66da1bb9ab6578d5",
+            "quote": "Joining NEA and returning investor Juniper Ventures in the round are new investors Battery Ventures, Sound Ventures, and Zanbato, alongside returning investors B Capital, South Park Commons, Lightspeed Venture Partners, Menlo Ventures, DFJ Growth, Salesforce Ventures, Wing Venture Capital, Work-Bench, and others.",
+            "quote_hash": "bda2f322d1672f97191d13b9a12506f83bbc37f57fcc88b39f6411896ac3dba2"
+          }
+        ]
+      },
       {
         "activity_id": "IA-227b6031c7766356",
         "funding_insight_id": "FI-16575bebef8426ce",
@@ -491,6 +536,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-56235044d28f3cb5",
+        "source_url": "https://www.goodfire.com/blog/our-series-c",
+        "source_title": "We raised $200M to solve interpretability",
+        "source_content_hash": "66da1bb9ab6578d5",
+        "quote": "Joining NEA and returning investor Juniper Ventures in the round are new investors Battery Ventures, Sound Ventures, and Zanbato, alongside returning investors B Capital, South Park Commons, Lightspeed Venture Partners, Menlo Ventures, DFJ Growth, Salesforce Ventures, Wing Venture Capital, Work-Bench, and others.",
+        "quote_hash": "bda2f322d1672f97191d13b9a12506f83bbc37f57fcc88b39f6411896ac3dba2"
+      },
+      {
         "source_id": "FISRC-61c8a46820129ced",
         "source_url": "https://www.tokenpost.com/news/technology/71101",
         "source_title": "Inco AI 融资 4500 万美元，用 AI 智能体优化推理",
@@ -619,16 +672,16 @@
           "source_id": "bcapital_home"
         },
         {
+          "description": "融资来源记录：Goodfire · C轮 · 2026-12-15 · 本轮参投 · $200M。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-56235044d28f3cb5"
+        },
+        {
           "description": "融资来源记录：Inco AI · 种子轮 · 2026-12-08 · 本轮领投 · $45 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-61c8a46820129ced"
         },
         {
           "description": "融资来源记录：Labelbox · E轮 · 2026-10-14 · 本轮参投 · more than $100 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-31a53dcde47855a0"
-        },
-        {
-          "description": "融资来源记录：Sonilo · 其他融资 · 2026-10-14 · 本轮领投 · $11 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-fa27e646262b9440"
         }
       ],
       "contacts": [
@@ -666,6 +719,14 @@
           "quote_hash": "5a44a49f589dddc7f986598627306800a43e0491082d1a7b737f0a0036bc2f08"
         },
         {
+          "source_id": "FISRC-56235044d28f3cb5",
+          "source_url": "https://www.goodfire.com/blog/our-series-c",
+          "source_title": "We raised $200M to solve interpretability",
+          "source_content_hash": "66da1bb9ab6578d5",
+          "quote": "Joining NEA and returning investor Juniper Ventures in the round are new investors Battery Ventures, Sound Ventures, and Zanbato, alongside returning investors B Capital, South Park Commons, Lightspeed Venture Partners, Menlo Ventures, DFJ Growth, Salesforce Ventures, Wing Venture Capital, Work-Bench, and others.",
+          "quote_hash": "bda2f322d1672f97191d13b9a12506f83bbc37f57fcc88b39f6411896ac3dba2"
+        },
+        {
           "source_id": "FISRC-61c8a46820129ced",
           "source_url": "https://www.tokenpost.com/news/technology/71101",
           "source_title": "Inco AI 融资 4500 万美元，用 AI 智能体优化推理",
@@ -680,14 +741,6 @@
           "source_content_hash": "abf71b7341e1d71729971470dba1a61c3c2dbc1ba13ef692e8af679cbf922914",
           "quote": "The round was led by Infinitum Partners, with participation from Wipro Ventures, Andreessen Horowitz (a16z), B Capital, Tau Ventures, Snowpoint Ventures, and others.",
           "quote_hash": "7f634d6cd46ae09cfcb1945e2af656e027bb19047744780e7d20d1088d334973"
-        },
-        {
-          "source_id": "FISRC-fa27e646262b9440",
-          "source_url": "https://www.prnewswire.com/news-releases/sonilo-raises-11m-to-build-the-ai-native-audio-stack-for-video-302908461.html",
-          "source_title": "Sonilo 融资 1100 万美元，为视频构建 AI 原生音频栈",
-          "source_content_hash": "1d93f371b2cc8122882f00c3311bf6a27b443818f8bb2adbf3719bb2dc278400",
-          "quote": "an $11 million funding round led by B Capital, with participation from Redpoint",
-          "quote_hash": "f3ead6b535cc5a338e962324b6a7c728f82cf55c246190d44f2f0ab6d94c1d46"
         }
       ],
       "last_verified_at": "2026-09-25",

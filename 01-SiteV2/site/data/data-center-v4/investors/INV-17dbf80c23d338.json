@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-16",
-    "currentDate": "2026-12-16",
-    "eventCount": 4752,
+    "latestDataDate": "2026-12-17",
+    "currentDate": "2026-12-17",
+    "eventCount": 4760,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,22 +61,71 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 0,
+    "current_round_count": 1,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 0,
+    "portfolio_company_count": 1,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
-    "first_disclosed_at": "",
-    "latest_disclosed_at": "",
+    "first_disclosed_at": "2026-12-16",
+    "latest_disclosed_at": "2026-12-16",
     "role_counts": {
-      "historical_or_ambiguous": 1
+      "historical_or_ambiguous": 1,
+      "participant": 1
     },
-    "round_codes": [],
-    "portfolio_companies": [],
+    "round_codes": [
+      "undisclosed"
+    ],
+    "portfolio_companies": [
+      {
+        "entity_id": "EN-f7d9f5a90479d632",
+        "canonical_entity_id": "",
+        "name": "Ramp"
+      }
+    ],
     "activities": [
+      {
+        "activity_id": "IA-2400fc8c46fcd13e",
+        "funding_insight_id": "FI-73dc4df6f1498a4b",
+        "event_ids": [
+          "EV-18691c4b2f39eee3"
+        ],
+        "company_entity_id": "EN-f7d9f5a90479d632",
+        "company_canonical_entity_id": "",
+        "company_name": "Ramp",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "$3 billion",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 3000000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "30 亿美元"
+        },
+        "announced_at": "2026-12-16",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-048e33c8a719338e",
+            "source_url": "https://www.gic.com.sg/newsroom/all/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done/",
+            "source_title": "Ramp raises $3 billion at $78 billion valuation to help businesses save more money and get more done | GIC Newsroom",
+            "source_content_hash": "4383081f19073d11",
+            "quote": "with additional participation from Capital Research Global Investors, Capital International Investors, Alpha Wave Global, ICONIQ, GS Alternatives, Avenir Growth, D1 Capital Partners, 8VC, Franklin Templeton, Morgan Stanley Investment Management, Ontario Teachers' Pension Plan, Fidelity Management & Research, GIC, funds and accounts managed by BlackRock, D. E. Shaw Ventures, and other new and existing investors",
+            "quote_hash": "95978db4f157ed09ed27e03c87520acd944e4e3dee8081a6c018c652562ac439"
+          }
+        ]
+      },
       {
         "activity_id": "IA-80227af0b144369e",
         "funding_insight_id": "FI-72df07926e3369ef",
@@ -113,6 +162,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-048e33c8a719338e",
+        "source_url": "https://www.gic.com.sg/newsroom/all/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done/",
+        "source_title": "Ramp raises $3 billion at $78 billion valuation to help businesses save more money and get more done | GIC Newsroom",
+        "source_content_hash": "4383081f19073d11",
+        "quote": "with additional participation from Capital Research Global Investors, Capital International Investors, Alpha Wave Global, ICONIQ, GS Alternatives, Avenir Growth, D1 Capital Partners, 8VC, Franklin Templeton, Morgan Stanley Investment Management, Ontario Teachers' Pension Plan, Fidelity Management & Research, GIC, funds and accounts managed by BlackRock, D. E. Shaw Ventures, and other new and existing investors",
+        "quote_hash": "95978db4f157ed09ed27e03c87520acd944e4e3dee8081a6c018c652562ac439"
+      },
+      {
         "source_id": "FISRC-4afc17abd0ce2781",
         "source_url": "https://sacra.com/c/crusoe/",
         "source_title": "Crusoe revenue, valuation & funding | Sacra",
@@ -144,6 +201,10 @@
       "milestones": [],
       "track_record": [
         {
+          "description": "融资来源记录：Ramp · 轮次未披露 · 2026-12-16 · 本轮参投 · $3 billion。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-048e33c8a719338e"
+        },
+        {
           "description": "融资来源记录：Crusoe · 历史轮次未披露 · Series E 参投方。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-4afc17abd0ce2781"
         }
@@ -171,6 +232,14 @@
           "quote_hash": "b35916d28cec4e369e474f9ae3a328b38cc95092640540e8fa0d597cb35bf042"
         },
         {
+          "source_id": "FISRC-048e33c8a719338e",
+          "source_url": "https://www.gic.com.sg/newsroom/all/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done/",
+          "source_title": "Ramp raises $3 billion at $78 billion valuation to help businesses save more money and get more done | GIC Newsroom",
+          "source_content_hash": "4383081f19073d11",
+          "quote": "with additional participation from Capital Research Global Investors, Capital International Investors, Alpha Wave Global, ICONIQ, GS Alternatives, Avenir Growth, D1 Capital Partners, 8VC, Franklin Templeton, Morgan Stanley Investment Management, Ontario Teachers' Pension Plan, Fidelity Management & Research, GIC, funds and accounts managed by BlackRock, D. E. Shaw Ventures, and other new and existing investors",
+          "quote_hash": "95978db4f157ed09ed27e03c87520acd944e4e3dee8081a6c018c652562ac439"
+        },
+        {
           "source_id": "FISRC-4afc17abd0ce2781",
           "source_url": "https://sacra.com/c/crusoe/",
           "source_title": "Crusoe revenue, valuation & funding | Sacra",
@@ -183,7 +252,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[0].role": {
+        "activities[1].role": {
           "text": "Series E 参投方",
           "source_hash": "4c5721848f6406bd6f2e84ed29d011b6af208116ac9cea44324fd35d85384690",
           "provider": "deepseek",

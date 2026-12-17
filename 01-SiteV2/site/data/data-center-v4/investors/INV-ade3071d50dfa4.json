@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-16",
-    "currentDate": "2026-12-16",
-    "eventCount": 4752,
+    "latestDataDate": "2026-12-17",
+    "currentDate": "2026-12-17",
+    "eventCount": 4760,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,20 +61,20 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 12,
+    "current_round_count": 13,
     "historical_or_ambiguous_count": 7,
-    "portfolio_company_count": 12,
+    "portfolio_company_count": 13,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2023-08-24",
-    "latest_disclosed_at": "2026-11-09",
+    "latest_disclosed_at": "2026-12-15",
     "role_counts": {
       "historical_or_ambiguous": 7,
       "lead": 3,
-      "participant": 9
+      "participant": 10
     },
     "round_codes": [
       "seed",
@@ -105,6 +105,11 @@
         "entity_id": "FICO-2b3dac6c72b05a6e",
         "canonical_entity_id": "",
         "name": "Centralize"
+      },
+      {
+        "entity_id": "EN-8aaed48317ac7062",
+        "canonical_entity_id": "",
+        "name": "Goodfire"
       },
       {
         "entity_id": "EN-245f1e177c5169cb",
@@ -148,6 +153,54 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-728485fead5146d2",
+        "funding_insight_id": "FI-96aa3643a4fe396b",
+        "event_ids": [
+          "EV-79910c6af085d23f"
+        ],
+        "company_entity_id": "EN-8aaed48317ac7062",
+        "company_canonical_entity_id": "",
+        "company_name": "Goodfire",
+        "round": "C轮",
+        "round_code": "series_c",
+        "round_original": "C轮",
+        "amount_original": "$200M",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 200000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "2 亿美元"
+        },
+        "announced_at": "2026-12-15",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-56235044d28f3cb5",
+            "source_url": "https://www.goodfire.com/blog/our-series-c",
+            "source_title": "We raised $200M to solve interpretability",
+            "source_content_hash": "66da1bb9ab6578d5",
+            "quote": "Joining NEA and returning investor Juniper Ventures in the round are new investors Battery Ventures, Sound Ventures, and Zanbato, alongside returning investors B Capital, South Park Commons, Lightspeed Venture Partners, Menlo Ventures, DFJ Growth, Salesforce Ventures, Wing Venture Capital, Work-Bench, and others.",
+            "quote_hash": "bda2f322d1672f97191d13b9a12506f83bbc37f57fcc88b39f6411896ac3dba2"
+          },
+          {
+            "source_id": "FISRC-7a5a2168b037c8d2",
+            "source_url": "https://www.linkedin.com/posts/salesforce-ventures_goodfire-just-raised-a-200m-series-c-activity-7538719496014905344-ytrP",
+            "source_title": "Goodfire just raised a $200M Series C, & we're proud to back this team again 🤝\nModels are getting more capable, and the labs building them are publishing more about how hard it is to verify what… | Salesforce Ventures",
+            "source_content_hash": "01ced84f65687586",
+            "quote": "Goodfire just raised a $200M Series C, & we're proud to back this team again",
+            "quote_hash": "8f2a3bf7fb0788645ef5adeddcceaf773a5dc0532908170760622346b3e953d6"
+          }
+        ]
+      },
       {
         "activity_id": "IA-040e42ce9f5b3e41",
         "funding_insight_id": "FI-94eaf09d128c6f03",
@@ -860,6 +913,22 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-56235044d28f3cb5",
+        "source_url": "https://www.goodfire.com/blog/our-series-c",
+        "source_title": "We raised $200M to solve interpretability",
+        "source_content_hash": "66da1bb9ab6578d5",
+        "quote": "Joining NEA and returning investor Juniper Ventures in the round are new investors Battery Ventures, Sound Ventures, and Zanbato, alongside returning investors B Capital, South Park Commons, Lightspeed Venture Partners, Menlo Ventures, DFJ Growth, Salesforce Ventures, Wing Venture Capital, Work-Bench, and others.",
+        "quote_hash": "bda2f322d1672f97191d13b9a12506f83bbc37f57fcc88b39f6411896ac3dba2"
+      },
+      {
+        "source_id": "FISRC-7a5a2168b037c8d2",
+        "source_url": "https://www.linkedin.com/posts/salesforce-ventures_goodfire-just-raised-a-200m-series-c-activity-7538719496014905344-ytrP",
+        "source_title": "Goodfire just raised a $200M Series C, & we're proud to back this team again 🤝\nModels are getting more capable, and the labs building them are publishing more about how hard it is to verify what… | Salesforce Ventures",
+        "source_content_hash": "01ced84f65687586",
+        "quote": "Goodfire just raised a $200M Series C, & we're proud to back this team again",
+        "quote_hash": "8f2a3bf7fb0788645ef5adeddcceaf773a5dc0532908170760622346b3e953d6"
+      },
+      {
         "source_id": "FISRC-3491226e16a1391a",
         "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398456/0/en/nominal-raises-240m-at-a-3b-valuation-to-build-the-intelligence-platform-for-hardware-engineering.html",
         "source_title": "Nominal Raises $240M at a $3B Valuation to Build the Intelligence Platform for Hardware Engineering",
@@ -1054,16 +1123,12 @@
           "source_id": "sfv_about"
         },
         {
+          "description": "融资来源记录：Goodfire · C轮 · 2026-12-15 · 本轮参投 · $200M。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-56235044d28f3cb5"
+        },
+        {
           "description": "融资来源记录：Nominal · C轮 · 2026-11-09 · 本轮参投 · $240 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-3491226e16a1391a"
-        },
-        {
-          "description": "融资来源记录：Legora · E轮 · 2026-10-21 · 本轮参投 · €489 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-c4c53e6f607010be"
-        },
-        {
-          "description": "融资来源记录：Arena · B轮 · 2026-10-08 · 本轮参投 · $200 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-99134731fc9bfd4f"
         }
       ],
       "contacts": [
@@ -1100,28 +1165,28 @@
           "quote_hash": "08611ac76442a67a54131bc51f1ad1766b357f061c44472ec475bf4ed905e839"
         },
         {
+          "source_id": "FISRC-56235044d28f3cb5",
+          "source_url": "https://www.goodfire.com/blog/our-series-c",
+          "source_title": "We raised $200M to solve interpretability",
+          "source_content_hash": "66da1bb9ab6578d5",
+          "quote": "Joining NEA and returning investor Juniper Ventures in the round are new investors Battery Ventures, Sound Ventures, and Zanbato, alongside returning investors B Capital, South Park Commons, Lightspeed Venture Partners, Menlo Ventures, DFJ Growth, Salesforce Ventures, Wing Venture Capital, Work-Bench, and others.",
+          "quote_hash": "bda2f322d1672f97191d13b9a12506f83bbc37f57fcc88b39f6411896ac3dba2"
+        },
+        {
+          "source_id": "FISRC-7a5a2168b037c8d2",
+          "source_url": "https://www.linkedin.com/posts/salesforce-ventures_goodfire-just-raised-a-200m-series-c-activity-7538719496014905344-ytrP",
+          "source_title": "Goodfire just raised a $200M Series C, & we're proud to back this team again 🤝\nModels are getting more capable, and the labs building them are publishing more about how hard it is to verify what… | Salesforce Ventures",
+          "source_content_hash": "01ced84f65687586",
+          "quote": "Goodfire just raised a $200M Series C, & we're proud to back this team again",
+          "quote_hash": "8f2a3bf7fb0788645ef5adeddcceaf773a5dc0532908170760622346b3e953d6"
+        },
+        {
           "source_id": "FISRC-3491226e16a1391a",
           "source_url": "https://www.globenewswire.com/news-release/2026/11/09/3398456/0/en/nominal-raises-240m-at-a-3b-valuation-to-build-the-intelligence-platform-for-hardware-engineering.html",
           "source_title": "Nominal Raises $240M at a $3B Valuation to Build the Intelligence Platform for Hardware Engineering",
           "source_content_hash": "661a69b2d4192044",
           "quote": "Other major investors include Lux Capital, Sequoia, General Catalyst, Founders Fund, Avenir, Salesforce Ventures, M13, Lockheed Martin Ventures, Red Glass Ventures, PSP Growth, and Deployment Capital.",
           "quote_hash": "1842d3b44f66bd838961f42a21921aa1e8703bf5bbe896228e91787e10d8a96a"
-        },
-        {
-          "source_id": "FISRC-c4c53e6f607010be",
-          "source_url": "https://legora.com/blog/series-e",
-          "source_title": "Legora raises $550 million Series E at $8.8 billion valuation to accelerate growth",
-          "source_content_hash": "f3c7efce8da1beb6",
-          "quote": "Every major existing investor, including Accel, Benchmark, Bessemer Venture Partners, General Catalyst, ICONIQ, Insight Venture Partners, Menlo Ventures, Redpoint Ventures, Salesforce Ventures, and Sands Capital, is also participating",
-          "quote_hash": "2f6d772d35f2702816ad0190c53952960cc76aa1765f93cd55d48d250b6d8080"
-        },
-        {
-          "source_id": "FISRC-99134731fc9bfd4f",
-          "source_url": "https://techcrunch.com/2026/10/08/popular-ai-leaderboard-arena-nearly-doubles-valuation-to-3-1b-valuation-in-10-months/",
-          "source_title": "热门 AI 排行榜 Arena 在 10 个月内估值几乎翻倍至 $3.1B",
-          "source_content_hash": "10f47ea163bf49128a9693df697e285e22ba44f1456e2a61601ee8bc4db18632",
-          "quote": "The round was led by Lightspeed Venture Partners and Khosla Ventures, with Salesforce Ventures, 01 Advisors, Dell Technologies Capital, Endeavor Catalyst, a16z, Felicis, and others joining in.",
-          "quote_hash": "a74b3d1411234aa07fe88ea7b200ae64481666dac9426591d6fb0a9f541a829c"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -1132,7 +1197,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[14].role": {
+        "activities[15].role": {
           "text": "Series E 参投方",
           "source_hash": "4c5721848f6406bd6f2e84ed29d011b6af208116ac9cea44324fd35d85384690",
           "provider": "deepseek",
@@ -1140,7 +1205,7 @@
           "translated_at": "2026-09-18T02:49:06.821Z",
           "status": "translated"
         },
-        "activities[17].role": {
+        "activities[18].role": {
           "text": "Series F 新投资方",
           "source_hash": "06bf97aae7660f5f34f8621d4771e13e9ff74176637f7aaad508093ddffa8289",
           "provider": "deepseek",

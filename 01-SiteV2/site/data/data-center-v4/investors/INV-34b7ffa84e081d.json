@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-16",
-    "currentDate": "2026-12-16",
-    "eventCount": 4752,
+    "latestDataDate": "2026-12-17",
+    "currentDate": "2026-12-17",
+    "eventCount": 4760,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -62,7 +62,7 @@
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
     "current_round_count": 1,
-    "historical_or_ambiguous_count": 0,
+    "historical_or_ambiguous_count": 1,
     "portfolio_company_count": 1,
     "market_regions": [
       "GLOBAL"
@@ -72,6 +72,7 @@
     "first_disclosed_at": "2026-12-01",
     "latest_disclosed_at": "2026-12-01",
     "role_counts": {
+      "historical_or_ambiguous": 1,
       "participant": 1
     },
     "round_codes": [
@@ -124,6 +125,38 @@
             "quote_hash": "70bdd5c491394c4344d0f724e789dd446ccc8336d39645463189ef0a7546c3b9"
           }
         ]
+      },
+      {
+        "activity_id": "IA-03a2eeb11ef06112",
+        "funding_insight_id": "FI-db0048223378fa2c",
+        "event_ids": [
+          "EV-0cdaa0e9a945e45b"
+        ],
+        "company_entity_id": "EN-c17176920d1ebf7a",
+        "company_canonical_entity_id": "",
+        "company_name": "Fullcast",
+        "round": "历史轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "",
+        "amount_original": "",
+        "amount_normalized": null,
+        "announced_at": "",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "unknown",
+        "scope": "historical_or_ambiguous",
+        "role": "2018年种子轮投资方",
+        "role_code": "historical_or_ambiguous",
+        "evidence": [
+          {
+            "source_id": "FISRC-094f5296c6ca1fbd",
+            "source_url": "https://www.caplight.com/company/atrium-2",
+            "source_title": "Fullcast Company Research | Caplight",
+            "source_content_hash": "068e482d56cdba73",
+            "quote": "2018SeedJun 13$3.5MNot disclosedCowboy Ventures (lead), Harrison Metal+2 more",
+            "quote_hash": "c9bdd4c172317bf91d2ac1745c3fa7a849696b7fc7c36f9841997687cbfae1d1"
+          }
+        ]
       }
     ],
     "evidence": [
@@ -134,6 +167,14 @@
         "source_content_hash": "150a2bc7dfe907ccb2a2aa1c107700a2046b039cd15bd7647e1563a6f1011fab",
         "quote": "today announced a $25M Series A led by ICONIQ, with participation from existing investors Andreessen Horowitz, First Round Capital, and Cowboy Ventures",
         "quote_hash": "70bdd5c491394c4344d0f724e789dd446ccc8336d39645463189ef0a7546c3b9"
+      },
+      {
+        "source_id": "FISRC-094f5296c6ca1fbd",
+        "source_url": "https://www.caplight.com/company/atrium-2",
+        "source_title": "Fullcast Company Research | Caplight",
+        "source_content_hash": "068e482d56cdba73",
+        "quote": "2018SeedJun 13$3.5MNot disclosedCowboy Ventures (lead), Harrison Metal+2 more",
+        "quote_hash": "c9bdd4c172317bf91d2ac1745c3fa7a849696b7fc7c36f9841997687cbfae1d1"
       }
     ],
     "public_profile": {
@@ -148,6 +189,10 @@
         {
           "description": "融资来源记录：Petual · A轮 · 2026-12-01 · 本轮参投 · $25M。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-50596abe2bb7c8f1"
+        },
+        {
+          "description": "融资来源记录：Fullcast · 历史轮次未披露 · 2018年种子轮投资方。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-094f5296c6ca1fbd"
         }
       ],
       "contacts": [],
@@ -159,6 +204,14 @@
           "source_content_hash": "150a2bc7dfe907ccb2a2aa1c107700a2046b039cd15bd7647e1563a6f1011fab",
           "quote": "today announced a $25M Series A led by ICONIQ, with participation from existing investors Andreessen Horowitz, First Round Capital, and Cowboy Ventures",
           "quote_hash": "70bdd5c491394c4344d0f724e789dd446ccc8336d39645463189ef0a7546c3b9"
+        },
+        {
+          "source_id": "FISRC-094f5296c6ca1fbd",
+          "source_url": "https://www.caplight.com/company/atrium-2",
+          "source_title": "Fullcast Company Research | Caplight",
+          "source_content_hash": "068e482d56cdba73",
+          "quote": "2018SeedJun 13$3.5MNot disclosedCowboy Ventures (lead), Harrison Metal+2 more",
+          "quote_hash": "c9bdd4c172317bf91d2ac1745c3fa7a849696b7fc7c36f9841997687cbfae1d1"
         }
       ],
       "last_verified_at": "2026-10-06"

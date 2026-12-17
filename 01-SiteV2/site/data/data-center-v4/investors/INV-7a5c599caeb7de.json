@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-16",
-    "currentDate": "2026-12-16",
-    "eventCount": 4752,
+    "latestDataDate": "2026-12-17",
+    "currentDate": "2026-12-17",
+    "eventCount": 4760,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -64,9 +64,9 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 50,
+    "current_round_count": 51,
     "historical_or_ambiguous_count": 12,
-    "portfolio_company_count": 49,
+    "portfolio_company_count": 50,
     "market_regions": [
       "GLOBAL"
     ],
@@ -77,7 +77,7 @@
     "role_counts": {
       "historical_or_ambiguous": 12,
       "lead": 4,
-      "participant": 46
+      "participant": 47
     },
     "round_codes": [
       "multi_round",
@@ -102,6 +102,11 @@
         "entity_id": "EN-befc92b3a019d04c",
         "canonical_entity_id": "",
         "name": "AgentMail"
+      },
+      {
+        "entity_id": "FICO-e1f6745c5c62c898",
+        "canonical_entity_id": "",
+        "name": "AgentPhone"
       },
       {
         "entity_id": "EN-e1f6745c5c62c898",
@@ -457,6 +462,54 @@
             "source_content_hash": "de37d0d1c01d08dcff8fc88ac764508f4ba0913d9a7ee9161e705f5773a79bc1",
             "quote": "由Andreessen Horowitz（a16z）领投，Thrive Capital、Y Combinator和Definition Capital参投",
             "quote_hash": "1653aae5e3409d1b7bbcd0ab1c3cccad97b55a1273c544bf871e3aca8d65d6e7"
+          }
+        ]
+      },
+      {
+        "activity_id": "IA-b9ddbc6f250ef4a6",
+        "funding_insight_id": "FI-2d6b532a7b4d0901",
+        "event_ids": [
+          "EV-e2819759f45780b8"
+        ],
+        "company_entity_id": "FICO-e1f6745c5c62c898",
+        "company_canonical_entity_id": "",
+        "company_name": "AgentPhone",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "450万美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 4500000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "450 万美元"
+        },
+        "announced_at": "2026-12-10",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-c71d1ac0de74e022",
+            "source_url": "https://agentphone.ai/blog/seed-round",
+            "source_title": "We Raised $4.5M to Give Every AI Agent Its Own Phone Number",
+            "source_content_hash": "a9c97d0e26960d43",
+            "quote": "backed by Y Combinator, Robinhood Ventures, Swift Ventures, Pioneer Fund, Rebel Fund, and angels including Paul Copplestone (CEO, Supabase) and Ivan Burazin (CEO, Daytona).",
+            "quote_hash": "b8ba83eb86e4a670748dcf607afae034c94b047e49476528c704748c596dbae0"
+          },
+          {
+            "source_id": "FISRC-1d6d97387a99dea4",
+            "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+            "source_title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+            "source_content_hash": "76b5db02daa60ba5",
+            "quote": "Investors in the startup include Robinhood Ventures, Swift Ventures, YC, Pioneer Fund, and Rebel Fund.",
+            "quote_hash": "daa22cb8d53180da6799e6f9ebab7f529d756f11fb8b8ad9ed71d50ee404a5df"
           }
         ]
       },
@@ -2784,6 +2837,14 @@
         "quote_hash": "1653aae5e3409d1b7bbcd0ab1c3cccad97b55a1273c544bf871e3aca8d65d6e7"
       },
       {
+        "source_id": "FISRC-c71d1ac0de74e022",
+        "source_url": "https://agentphone.ai/blog/seed-round",
+        "source_title": "We Raised $4.5M to Give Every AI Agent Its Own Phone Number",
+        "source_content_hash": "a9c97d0e26960d43",
+        "quote": "backed by Y Combinator, Robinhood Ventures, Swift Ventures, Pioneer Fund, Rebel Fund, and angels including Paul Copplestone (CEO, Supabase) and Ivan Burazin (CEO, Daytona).",
+        "quote_hash": "b8ba83eb86e4a670748dcf607afae034c94b047e49476528c704748c596dbae0"
+      },
+      {
         "source_id": "FISRC-1d6d97387a99dea4",
         "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
         "source_title": "AgentPhone 融资 450 万美元，为 AI 智能体提供专属电话号码",
@@ -3410,7 +3471,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[53].role": {
+        "activities[54].role": {
           "text": "Series C 参投",
           "source_hash": "40d04e04356cbd3cf6d4e583f8da1f4327d1e6750db0b1f0d3397000376f8f4d",
           "provider": "deepseek",

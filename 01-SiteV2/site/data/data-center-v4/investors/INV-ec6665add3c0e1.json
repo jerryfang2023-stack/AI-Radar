@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-16",
-    "currentDate": "2026-12-16",
-    "eventCount": 4752,
+    "latestDataDate": "2026-12-17",
+    "currentDate": "2026-12-17",
+    "eventCount": 4760,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,23 +61,29 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-02-05",
-    "latest_disclosed_at": "2026-02-05",
+    "latest_disclosed_at": "2026-12-15",
     "role_counts": {
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
-      "series_b"
+      "series_b",
+      "series_c"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-8aaed48317ac7062",
+        "canonical_entity_id": "",
+        "name": "Goodfire"
+      },
       {
         "entity_id": "EN-641a309108850fc9",
         "canonical_entity_id": "",
@@ -85,6 +91,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-a173071461002420",
+        "funding_insight_id": "FI-96aa3643a4fe396b",
+        "event_ids": [
+          "EV-79910c6af085d23f"
+        ],
+        "company_entity_id": "EN-8aaed48317ac7062",
+        "company_canonical_entity_id": "",
+        "company_name": "Goodfire",
+        "round": "C轮",
+        "round_code": "series_c",
+        "round_original": "C轮",
+        "amount_original": "$200M",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 200000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "2 亿美元"
+        },
+        "announced_at": "2026-12-15",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-56235044d28f3cb5",
+            "source_url": "https://www.goodfire.com/blog/our-series-c",
+            "source_title": "We raised $200M to solve interpretability",
+            "source_content_hash": "66da1bb9ab6578d5",
+            "quote": "This round was led by NEA, with participation from Juniper Ventures as well as other new and returning investors.",
+            "quote_hash": "91e26ddfcce3312cc5b317b551ef3ad876014a1d7722b662b6a111d7ac541eb8"
+          }
+        ]
+      },
       {
         "activity_id": "IA-bc1fb1ba841f0cae",
         "funding_insight_id": "FI-79b4dd0f0ff58a17",
@@ -128,6 +174,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-56235044d28f3cb5",
+        "source_url": "https://www.goodfire.com/blog/our-series-c",
+        "source_title": "We raised $200M to solve interpretability",
+        "source_content_hash": "66da1bb9ab6578d5",
+        "quote": "This round was led by NEA, with participation from Juniper Ventures as well as other new and returning investors.",
+        "quote_hash": "91e26ddfcce3312cc5b317b551ef3ad876014a1d7722b662b6a111d7ac541eb8"
+      },
+      {
         "source_id": "FISRC-f0d4056113fd3650",
         "source_url": "https://theaiinsider.tech/2026/02/11/ai-lab-goodfire-raises-150m-at-1-25b-valuation-to-design-models-with-interpretability/",
         "source_title": "AI Lab Goodfire Raises $150M at $1.25B Valuation to Design Models with Interpretability",
@@ -168,6 +222,10 @@
         {
           "description": "Goodfire 官方公告将 Juniper Ventures 列为其 1.5 亿美元 B 轮既有投资者；公告未披露单独出资额或具体基金载体。",
           "source_id": "b35-juniper-goodfire"
+        },
+        {
+          "description": "融资来源记录：Goodfire · C轮 · 2026-12-15 · 本轮参投 · $200M。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-56235044d28f3cb5"
         },
         {
           "description": "融资来源记录：Goodfire AI · B轮 · 2026-02-05 · 既有投资方，本轮参投 · $150M。这是本库收录的披露案例，不代表完整投资组合。",
@@ -211,6 +269,14 @@
           "source_content_hash": "29d32bd0929268ce467622e862d3d8e085ced650380ded73a104e96819f950d5",
           "quote": "announced a $150 million Series B funding round at a $1.25 billion valuation. The round was led by B Capital, with participation from existing investors Juniper Ventures",
           "quote_hash": "cfd18067e50d7b460186e27b7329c5f756798e1133d844c413f07a66f8ae6b2a"
+        },
+        {
+          "source_id": "FISRC-56235044d28f3cb5",
+          "source_url": "https://www.goodfire.com/blog/our-series-c",
+          "source_title": "We raised $200M to solve interpretability",
+          "source_content_hash": "66da1bb9ab6578d5",
+          "quote": "This round was led by NEA, with participation from Juniper Ventures as well as other new and returning investors.",
+          "quote_hash": "91e26ddfcce3312cc5b317b551ef3ad876014a1d7722b662b6a111d7ac541eb8"
         },
         {
           "source_id": "FISRC-f0d4056113fd3650",

@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-16",
-    "currentDate": "2026-12-16",
-    "eventCount": 4752,
+    "latestDataDate": "2026-12-17",
+    "currentDate": "2026-12-17",
+    "eventCount": 4760,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,25 +61,30 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 2,
+    "current_round_count": 3,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 2,
+    "portfolio_company_count": 3,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-12-08",
-    "latest_disclosed_at": "2026-12-09",
+    "latest_disclosed_at": "2026-12-10",
     "role_counts": {
       "historical_or_ambiguous": 1,
-      "participant": 2
+      "participant": 3
     },
     "round_codes": [
       "seed",
       "undisclosed"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "FICO-e1f6745c5c62c898",
+        "canonical_entity_id": "",
+        "name": "AgentPhone"
+      },
       {
         "entity_id": "EN-e1f6745c5c62c898",
         "canonical_entity_id": "",
@@ -92,6 +97,54 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-d205a6c1fb42e992",
+        "funding_insight_id": "FI-2d6b532a7b4d0901",
+        "event_ids": [
+          "EV-e2819759f45780b8"
+        ],
+        "company_entity_id": "FICO-e1f6745c5c62c898",
+        "company_canonical_entity_id": "",
+        "company_name": "AgentPhone",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "450万美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 4500000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "450 万美元"
+        },
+        "announced_at": "2026-12-10",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-c71d1ac0de74e022",
+            "source_url": "https://agentphone.ai/blog/seed-round",
+            "source_title": "We Raised $4.5M to Give Every AI Agent Its Own Phone Number",
+            "source_content_hash": "a9c97d0e26960d43",
+            "quote": "backed by Y Combinator, Robinhood Ventures, Swift Ventures, Pioneer Fund, Rebel Fund, and angels including Paul Copplestone (CEO, Supabase) and Ivan Burazin (CEO, Daytona).",
+            "quote_hash": "b8ba83eb86e4a670748dcf607afae034c94b047e49476528c704748c596dbae0"
+          },
+          {
+            "source_id": "FISRC-1d6d97387a99dea4",
+            "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+            "source_title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+            "source_content_hash": "76b5db02daa60ba5",
+            "quote": "Investors in the startup include Robinhood Ventures, Swift Ventures, YC, Pioneer Fund, and Rebel Fund.",
+            "quote_hash": "daa22cb8d53180da6799e6f9ebab7f529d756f11fb8b8ad9ed71d50ee404a5df"
+          }
+        ]
+      },
       {
         "activity_id": "IA-dc08b7379793d6a6",
         "funding_insight_id": "FI-f4ac534070abc198",
@@ -207,6 +260,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-c71d1ac0de74e022",
+        "source_url": "https://agentphone.ai/blog/seed-round",
+        "source_title": "We Raised $4.5M to Give Every AI Agent Its Own Phone Number",
+        "source_content_hash": "a9c97d0e26960d43",
+        "quote": "backed by Y Combinator, Robinhood Ventures, Swift Ventures, Pioneer Fund, Rebel Fund, and angels including Paul Copplestone (CEO, Supabase) and Ivan Burazin (CEO, Daytona).",
+        "quote_hash": "b8ba83eb86e4a670748dcf607afae034c94b047e49476528c704748c596dbae0"
+      },
+      {
         "source_id": "FISRC-1d6d97387a99dea4",
         "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
         "source_title": "AgentPhone 融资 450 万美元，为 AI 智能体提供专属电话号码",
@@ -236,30 +297,38 @@
       "identity_status": "verified",
       "coverage_status": "activity_only",
       "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
-      "summary": "Pioneer Fund 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-09；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+      "summary": "Pioneer Fund 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-10；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
       "facts": [],
       "milestones": [],
       "track_record": [
         {
-          "description": "融资来源记录：AgentPhone · 种子轮 · 2026-12-09 · 本轮参投 · $4.5 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "description": "融资来源记录：AgentPhone · 种子轮 · 2026-12-10 · 本轮参投 · 450万美元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-c71d1ac0de74e022"
+        },
+        {
+          "description": "融资来源记录：AgentPhone · 种子轮 · 2026-12-10 · 本轮参投 · 450万美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-1d6d97387a99dea4"
         },
         {
           "description": "融资来源记录：LiteLLM（Berrie AI Incorporated） · 轮次未披露 · 2026-12-08 · 本轮参投 · $24.7M。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-0592ab34c3969048"
-        },
-        {
-          "description": "融资来源记录：LiteLLM（Berrie AI Incorporated） · 历史轮次未披露 · 种子轮投资方。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-680847ed4a8f4ff6"
         }
       ],
       "contacts": [],
       "sources": [
         {
+          "source_id": "FISRC-c71d1ac0de74e022",
+          "source_url": "https://agentphone.ai/blog/seed-round",
+          "source_title": "We Raised $4.5M to Give Every AI Agent Its Own Phone Number",
+          "source_content_hash": "a9c97d0e26960d43",
+          "quote": "backed by Y Combinator, Robinhood Ventures, Swift Ventures, Pioneer Fund, Rebel Fund, and angels including Paul Copplestone (CEO, Supabase) and Ivan Burazin (CEO, Daytona).",
+          "quote_hash": "b8ba83eb86e4a670748dcf607afae034c94b047e49476528c704748c596dbae0"
+        },
+        {
           "source_id": "FISRC-1d6d97387a99dea4",
           "source_url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-          "source_title": "AgentPhone 融资 450 万美元，为 AI 智能体提供专属电话号码",
-          "source_content_hash": "cc35c9741287fab1a9ddd063d1f9b60b5d4b7531685bce87fb8a1c3f3779408b",
+          "source_title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+          "source_content_hash": "76b5db02daa60ba5",
           "quote": "Investors in the startup include Robinhood Ventures, Swift Ventures, YC, Pioneer Fund, and Rebel Fund.",
           "quote_hash": "daa22cb8d53180da6799e6f9ebab7f529d756f11fb8b8ad9ed71d50ee404a5df"
         },
@@ -270,14 +339,6 @@
           "source_content_hash": "77e834b52ccb81df0a39975706e1910c418883d7bfe3cae6fab3f97e68560263",
           "quote": "Other participating investors include First Harmonic, Y Combinator, Gravity Fund and Pioneer Fund.",
           "quote_hash": "eec05dca9e5d02a0290f52dab7f0607f035425f2d986cf66852177f747753ac6"
-        },
-        {
-          "source_id": "FISRC-680847ed4a8f4ff6",
-          "source_url": "https://www.litellm.ai/about",
-          "source_title": "About LiteLLM | The Open-Source AI Gateway",
-          "source_content_hash": "836b5caad3b78490",
-          "quote": "The company got a $1.6M seed round from Y Combinator, Gravity Fund and Pioneer Fund.",
-          "quote_hash": "bf4e1ac036fb58d656eec27d8688f766a3949d2d430efdb5f6eb1fa80abc5fc3"
         }
       ],
       "last_verified_at": "2026-10-06"

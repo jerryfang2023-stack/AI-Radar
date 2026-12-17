@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-16",
-    "currentDate": "2026-12-16",
-    "eventCount": 4752,
+    "latestDataDate": "2026-12-17",
+    "currentDate": "2026-12-17",
+    "eventCount": 4760,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,7 +61,7 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 9,
+    "current_round_count": 10,
     "historical_or_ambiguous_count": 4,
     "portfolio_company_count": 6,
     "market_regions": [
@@ -70,12 +70,12 @@
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-02-12",
-    "latest_disclosed_at": "2026-11-13",
+    "latest_disclosed_at": "2026-12-16",
     "role_counts": {
       "co_lead": 1,
       "historical_or_ambiguous": 4,
       "lead": 5,
-      "participant": 3
+      "participant": 4
     },
     "round_codes": [
       "series_c",
@@ -118,6 +118,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-3ca54986e6712373",
+        "funding_insight_id": "FI-73dc4df6f1498a4b",
+        "event_ids": [
+          "EV-18691c4b2f39eee3"
+        ],
+        "company_entity_id": "EN-f7d9f5a90479d632",
+        "company_canonical_entity_id": "",
+        "company_name": "Ramp",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "$3 billion",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 3000000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "30 亿美元"
+        },
+        "announced_at": "2026-12-16",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-048e33c8a719338e",
+            "source_url": "https://www.gic.com.sg/newsroom/all/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done/",
+            "source_title": "Ramp raises $3 billion at $78 billion valuation to help businesses save more money and get more done | GIC Newsroom",
+            "source_content_hash": "4383081f19073d11",
+            "quote": "with additional participation from Capital Research Global Investors, Capital International Investors, Alpha Wave Global, ICONIQ, GS Alternatives, Avenir Growth, D1 Capital Partners, 8VC, Franklin Templeton, Morgan Stanley Investment Management, Ontario Teachers' Pension Plan, Fidelity Management & Research, GIC, funds and accounts managed by BlackRock, D. E. Shaw Ventures, and other new and existing investors",
+            "quote_hash": "95978db4f157ed09ed27e03c87520acd944e4e3dee8081a6c018c652562ac439"
+          }
+        ]
+      },
       {
         "activity_id": "IA-d0818f2f6851f197",
         "funding_insight_id": "FI-f2518c11e9cf385e",
@@ -618,6 +658,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-048e33c8a719338e",
+        "source_url": "https://www.gic.com.sg/newsroom/all/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done/",
+        "source_title": "Ramp raises $3 billion at $78 billion valuation to help businesses save more money and get more done | GIC Newsroom",
+        "source_content_hash": "4383081f19073d11",
+        "quote": "with additional participation from Capital Research Global Investors, Capital International Investors, Alpha Wave Global, ICONIQ, GS Alternatives, Avenir Growth, D1 Capital Partners, 8VC, Franklin Templeton, Morgan Stanley Investment Management, Ontario Teachers' Pension Plan, Fidelity Management & Research, GIC, funds and accounts managed by BlackRock, D. E. Shaw Ventures, and other new and existing investors",
+        "quote_hash": "95978db4f157ed09ed27e03c87520acd944e4e3dee8081a6c018c652562ac439"
+      },
+      {
         "source_id": "FISRC-b96c8f1ce3eaba55",
         "source_url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
         "source_title": "AI 智能体初创公司 LangChain 估值达 $3B",
@@ -783,16 +831,16 @@
           "source_id": "gic_tech_official"
         },
         {
+          "description": "融资来源记录：Ramp · 轮次未披露 · 2026-12-16 · 本轮参投 · $3 billion。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-048e33c8a719338e"
+        },
+        {
           "description": "融资来源记录：LangChain · C轮 · 2026-11-13 · 本轮参投 · $300 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-b96c8f1ce3eaba55"
         },
         {
           "description": "融资来源记录：Ramp · 轮次未披露 · 2026-10-15 · 本轮参投 · $1.85 billion。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-f581afce52cf5bef"
-        },
-        {
-          "description": "融资来源记录：Supabase · 轮次未披露 · 2026-10-02 · 本轮领投 · $150 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-06b7dbbc3fab6c09"
         }
       ],
       "contacts": [
@@ -836,6 +884,14 @@
           "quote_hash": "81c23bdd2b3c8328757d2a64f09211a9d4586a1a477ea1fa1822428323a53bf8"
         },
         {
+          "source_id": "FISRC-048e33c8a719338e",
+          "source_url": "https://www.gic.com.sg/newsroom/all/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done/",
+          "source_title": "Ramp raises $3 billion at $78 billion valuation to help businesses save more money and get more done | GIC Newsroom",
+          "source_content_hash": "4383081f19073d11",
+          "quote": "with additional participation from Capital Research Global Investors, Capital International Investors, Alpha Wave Global, ICONIQ, GS Alternatives, Avenir Growth, D1 Capital Partners, 8VC, Franklin Templeton, Morgan Stanley Investment Management, Ontario Teachers' Pension Plan, Fidelity Management & Research, GIC, funds and accounts managed by BlackRock, D. E. Shaw Ventures, and other new and existing investors",
+          "quote_hash": "95978db4f157ed09ed27e03c87520acd944e4e3dee8081a6c018c652562ac439"
+        },
+        {
           "source_id": "FISRC-b96c8f1ce3eaba55",
           "source_url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
           "source_title": "AI 智能体初创公司 LangChain 估值达 $3B",
@@ -850,14 +906,6 @@
           "source_content_hash": "61976b793d3a1971357eaeee08901098f4e7dfaa71e53b3e434bfe9d31aeb80e",
           "quote": "Other investors in the round include Capital International, Fidelity Management & Research Company, T. Rowe Price, D1 Capital Partners, Greenoaks, ICONIQ, GIC, 8VC, 1789 Capital, Alpha Wave Global, Ontario Teachers’ Pension Plan, Coatue, D.E. Shaw, Definition Capital, FirstMark, General Catalyst, Generation Investment Management, Glade Brook Capital Partners, Khosla Ventures, Lightspeed Venture Partners, Pinegrove Opportunity Partners, Soma Capital, and Stripes.",
           "quote_hash": "b68105429220d6a5637ef68eab183ae87bacc1514a0160e45ce40e87c7f47248"
-        },
-        {
-          "source_id": "FISRC-06b7dbbc3fab6c09",
-          "source_url": "https://www.prnewswire.com/news-releases/supabase-announces-150m-in-new-funding-and-turso-acquisition-302896752.html",
-          "source_title": "Supabase 宣布获得 1.5 亿美元新融资并收购 Turso",
-          "source_content_hash": "15b4fc697a8917ac6a6fd81eb2fab30c97274ac06ffa37275cc8080eadd5fd4f",
-          "quote": "today announced $150 million in new funding led by GIC",
-          "quote_hash": "727ff81063c40ae5dff3ec8e506e960661eccec18196d83cfcc90d7934b1c1d9"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -865,7 +913,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[10].role": {
+        "activities[11].role": {
           "text": "Series F 领投",
           "source_hash": "c5845c2f40553b55d43810ad51bc7b1e3d60ffb7e511ae395a869003c56c1dfb",
           "provider": "deepseek",

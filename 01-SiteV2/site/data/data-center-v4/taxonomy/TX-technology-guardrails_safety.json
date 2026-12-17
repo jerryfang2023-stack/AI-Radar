@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-16",
-    "currentDate": "2026-12-16",
-    "eventCount": 4752,
+    "latestDataDate": "2026-12-17",
+    "currentDate": "2026-12-17",
+    "eventCount": 4760,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -59,6 +59,7 @@
     "typeLabel": "技术",
     "valueId": "guardrails_safety",
     "eventIds": [
+      "EV-79910c6af085d23f",
       "EV-ee40b65cc5f85c36",
       "EV-729a0261934b73d9",
       "EV-d1e2a7c6d314612c",
@@ -97,9 +98,89 @@
     ],
     "hardwareIds": [],
     "firstSeen": "2026-06-11",
-    "lastSeen": "2026-11-14"
+    "lastSeen": "2026-12-17"
   },
   "events": [
+    {
+      "id": "EV-79910c6af085d23f",
+      "dataDate": "2026-12-17",
+      "date": "2026-12-15",
+      "updatedDate": "2026-12-15",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "OpenAI 安全审计方之一 Goodfire 以 $2.1B 估值融资 $200M",
+      "originalTitle": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
+      "subject": "Goodfire, one of OpenAI&#8217;s safety auditors,",
+      "action": "raises",
+      "object": "$200M at $2.1B valuation",
+      "metrics": [
+        "$200M",
+        "$2.1B",
+        "$200 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "guardrails_safety",
+          "name": "安全护栏",
+          "entityIds": [],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "guardrails_safety",
+          "name": "安全护栏",
+          "entityIds": [],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "guardrails_safety",
+          "name": "安全护栏",
+          "entityIds": [],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-8aaed48317ac7062",
+        "EN-7d3194f79e645c42"
+      ],
+      "entityNames": [
+        "Goodfire",
+        "OpenAI"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "publisher": "techcrunch.com"
+    },
     {
       "id": "EV-ee40b65cc5f85c36",
       "dataDate": "2026-09-22",
@@ -2584,8 +2665,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
-        "TX-technology-guardrails_safety"
+        "TX-technology-guardrails_safety",
+        "TX-use_case-security_operations"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-07-12",
@@ -3133,6 +3214,7 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
+        "TX-technology-guardrails_safety",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
@@ -3166,7 +3248,6 @@
         "TX-use_case-customer_support",
         "TX-technology-computer_use",
         "TX-technology-model_context_protocol",
-        "TX-technology-guardrails_safety",
         "TX-technology-human_in_loop",
         "TX-technology-tool_use",
         "TX-technology-distillation"
@@ -3199,7 +3280,7 @@
         "EN-da20c5952dba19d8"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-17"
     },
     {
       "id": "EN-373ac021a2c0bb2c",
@@ -3232,11 +3313,11 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-guardrails_safety",
         "TX-technology-agentic_execution",
         "TX-product_form-compute_cloud_service",
         "TX-industry-manufacturing",
-        "TX-target_user-business_user",
-        "TX-technology-guardrails_safety"
+        "TX-target_user-business_user"
       ],
       "relatedEntityIds": [
         "EN-f4bec299df3f4f27",
@@ -3256,6 +3337,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-79910c6af085d23f",
         "EV-fd6e881a79cc0a10",
         "EV-7091b4e26b714bcd",
         "EV-49e6e8d023de18cf",
@@ -3847,6 +3929,7 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
+        "TX-technology-guardrails_safety",
         "TX-technology-code_generation",
         "TX-product_form-end_user_application",
         "TX-use_case-software_development",
@@ -3881,7 +3964,6 @@
         "TX-use_case-customer_support",
         "TX-technology-computer_use",
         "TX-technology-reasoning",
-        "TX-technology-guardrails_safety",
         "TX-technology-image_generation",
         "TX-technology-inference_optimization",
         "TX-technology-tool_use"
@@ -3914,7 +3996,7 @@
         "EN-b9db1ff13ae8496e"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-17"
     },
     {
       "id": "EN-efa98ef1e586ac73",
@@ -3986,11 +4068,11 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-guardrails_safety",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
         "TX-technology-agentic_execution",
-        "TX-product_form-chip_accelerator",
-        "TX-technology-guardrails_safety"
+        "TX-product_form-chip_accelerator"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-06-17",
@@ -4011,8 +4093,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-physical_automation",
-        "TX-technology-guardrails_safety"
+        "TX-technology-guardrails_safety",
+        "TX-use_case-physical_automation"
       ],
       "relatedEntityIds": [
         "EN-8d4321d936320802"

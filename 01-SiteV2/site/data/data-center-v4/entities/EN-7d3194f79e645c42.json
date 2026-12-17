@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-16",
-    "currentDate": "2026-12-16",
-    "eventCount": 4752,
+    "latestDataDate": "2026-12-17",
+    "currentDate": "2026-12-17",
+    "eventCount": 4760,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,6 +63,7 @@
       "canonical"
     ],
     "eventIds": [
+      "EV-79910c6af085d23f",
       "EV-fd6e881a79cc0a10",
       "EV-7091b4e26b714bcd",
       "EV-49e6e8d023de18cf",
@@ -654,6 +655,7 @@
     "viewpointIds": [],
     "classificationRefs": [
       "TX-industry-healthcare_life_sciences",
+      "TX-technology-guardrails_safety",
       "TX-technology-code_generation",
       "TX-product_form-end_user_application",
       "TX-use_case-software_development",
@@ -688,7 +690,6 @@
       "TX-use_case-customer_support",
       "TX-technology-computer_use",
       "TX-technology-reasoning",
-      "TX-technology-guardrails_safety",
       "TX-technology-image_generation",
       "TX-technology-inference_optimization",
       "TX-technology-tool_use"
@@ -721,7 +722,7 @@
       "EN-b9db1ff13ae8496e"
     ],
     "firstSeen": "2022-10-01",
-    "lastSeen": "2026-12-16",
+    "lastSeen": "2026-12-17",
     "relationIds": [
       "REL2-59587a82f0b820bc",
       "REL2-39c721b66f466667",
@@ -788,6 +789,7 @@
     ],
     "groupedEventIds": {
       "fundingAcquisition": [
+        "EV-79910c6af085d23f",
         "EV-bd8bd7ec198ab876",
         "EV-21c992ee54e4f8a9",
         "EV-fd6e881a79cc0a10",
@@ -1391,8 +1393,34 @@
     },
     "timeline": [
       {
+        "id": "EV-79910c6af085d23f",
+        "dataDate": "2026-12-17",
+        "date": "2026-12-15",
+        "eventType": "funding",
+        "eventTypeLabel": "融资",
+        "eventGroup": "融资与并购",
+        "status": "completed",
+        "statusLabel": "已完成",
+        "title": "OpenAI 安全审计方之一 Goodfire 以 $2.1B 估值融资 $200M",
+        "displayTags": [
+          {
+            "dimensionId": "technology",
+            "dimensionName": "技术",
+            "id": "guardrails_safety",
+            "name": "安全护栏",
+            "entityIds": [],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "entityIds": [
+          "EN-8aaed48317ac7062",
+          "EN-7d3194f79e645c42"
+        ]
+      },
+      {
         "id": "EV-bd8bd7ec198ab876",
-        "dataDate": "2026-12-16",
+        "dataDate": "2026-12-17",
         "date": "2026-12-12",
         "eventType": "ipo_listing",
         "eventTypeLabel": "IPO 与上市",
@@ -18354,7 +18382,7 @@
         "EN-d84c1d1c315bc2f8"
       ],
       "firstSeen": "2026-01-28",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-17"
     },
     {
       "id": "EN-d1ad14d4ad57d207",
@@ -18654,6 +18682,7 @@
         "EV-436bf00fedf6288d",
         "EV-4faa2bcf2e42e60c",
         "EV-58c1cc3749294649",
+        "EV-0951eb8e5326b6ac",
         "EV-1863e6ad8fb08f5a",
         "EV-f5d5ad148d74395a",
         "EV-6d4311291e4a0956",
@@ -18920,7 +18949,7 @@
         "EN-171fa23d27b5894b"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-17"
     },
     {
       "id": "EN-7839fb10a8f14c70",
@@ -19564,6 +19593,7 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
+        "TX-technology-guardrails_safety",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
@@ -19597,7 +19627,6 @@
         "TX-use_case-customer_support",
         "TX-technology-computer_use",
         "TX-technology-model_context_protocol",
-        "TX-technology-guardrails_safety",
         "TX-technology-human_in_loop",
         "TX-technology-tool_use",
         "TX-technology-distillation"
@@ -19630,7 +19659,7 @@
         "EN-da20c5952dba19d8"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-17"
     },
     {
       "id": "EN-52fc33ae4d101a5d",
@@ -20017,11 +20046,11 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-guardrails_safety",
         "TX-technology-agentic_execution",
         "TX-product_form-compute_cloud_service",
         "TX-industry-manufacturing",
-        "TX-target_user-business_user",
-        "TX-technology-guardrails_safety"
+        "TX-target_user-business_user"
       ],
       "relatedEntityIds": [
         "EN-f4bec299df3f4f27",
@@ -21815,6 +21844,54 @@
       "lastSeen": "2026-12-16"
     },
     {
+      "id": "TX-technology-guardrails_safety",
+      "name": "安全护栏",
+      "nodeType": "technology",
+      "typeLabel": "技术",
+      "valueId": "guardrails_safety",
+      "eventIds": [
+        "EV-79910c6af085d23f",
+        "EV-ee40b65cc5f85c36",
+        "EV-729a0261934b73d9",
+        "EV-d1e2a7c6d314612c",
+        "EV-b240fb11e65b018e",
+        "EV-fe63a869fe4cee45",
+        "EV-49577d438cb6624b",
+        "EV-92634b09de96ca83",
+        "EV-39d56d5cef4cea80",
+        "EV-db304937ceac95d2",
+        "EV-5ec22cf9a1fb59d4",
+        "EV-3b7b9040dd2c2a89",
+        "EV-cf176636839e45be",
+        "EV-9c0552732b34f278",
+        "EV-3ff2a155035d01e7",
+        "EV-66338f5fb682617e",
+        "EV-e197177f2547fff3",
+        "EV-fece8aa7a115c364",
+        "EV-917966af8545a380"
+      ],
+      "entityIds": [
+        "EN-ddadc7e89f7cd629",
+        "EN-c70eca6b0f88f44d",
+        "EN-373ac021a2c0bb2c",
+        "EN-7d3194f79e645c42",
+        "EN-920510199770f4d6",
+        "EN-efa98ef1e586ac73",
+        "EN-ae31f30d39374a8b",
+        "EN-c857d09db23e6822",
+        "EN-4e7e886400fe6a83",
+        "EN-396f3f190a868b19"
+      ],
+      "fdeIds": [
+        "FDE-5ca4d6b1a0aff93c",
+        "FDE-0ee0fe3baa3f1364",
+        "FDE-8cc818b0e819b217"
+      ],
+      "hardwareIds": [],
+      "firstSeen": "2026-06-11",
+      "lastSeen": "2026-12-17"
+    },
+    {
       "id": "TX-technology-code_generation",
       "name": "代码生成",
       "nodeType": "technology",
@@ -21944,7 +22021,7 @@
         "HW-b1302168a9ab18e8"
       ],
       "firstSeen": "2026-03-30",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-17"
     },
     {
       "id": "TX-product_form-end_user_application",
@@ -22197,7 +22274,7 @@
         "HW-c5a22adcc66136ed"
       ],
       "firstSeen": "2019-03-11",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-17"
     },
     {
       "id": "TX-use_case-software_development",
@@ -22475,7 +22552,7 @@
         "HW-033a5b73cdc3f4be"
       ],
       "firstSeen": "2023-04-27",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-17"
     },
     {
       "id": "TX-use_case-security_operations",
@@ -24992,7 +25069,7 @@
         "HW-4c176e4c40871adc"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-17"
     },
     {
       "id": "TX-industry-financial_services",
@@ -29986,53 +30063,6 @@
       ],
       "firstSeen": "2026-06-01",
       "lastSeen": "2026-09-16"
-    },
-    {
-      "id": "TX-technology-guardrails_safety",
-      "name": "安全护栏",
-      "nodeType": "technology",
-      "typeLabel": "技术",
-      "valueId": "guardrails_safety",
-      "eventIds": [
-        "EV-ee40b65cc5f85c36",
-        "EV-729a0261934b73d9",
-        "EV-d1e2a7c6d314612c",
-        "EV-b240fb11e65b018e",
-        "EV-fe63a869fe4cee45",
-        "EV-49577d438cb6624b",
-        "EV-92634b09de96ca83",
-        "EV-39d56d5cef4cea80",
-        "EV-db304937ceac95d2",
-        "EV-5ec22cf9a1fb59d4",
-        "EV-3b7b9040dd2c2a89",
-        "EV-cf176636839e45be",
-        "EV-9c0552732b34f278",
-        "EV-3ff2a155035d01e7",
-        "EV-66338f5fb682617e",
-        "EV-e197177f2547fff3",
-        "EV-fece8aa7a115c364",
-        "EV-917966af8545a380"
-      ],
-      "entityIds": [
-        "EN-ddadc7e89f7cd629",
-        "EN-c70eca6b0f88f44d",
-        "EN-373ac021a2c0bb2c",
-        "EN-7d3194f79e645c42",
-        "EN-920510199770f4d6",
-        "EN-efa98ef1e586ac73",
-        "EN-ae31f30d39374a8b",
-        "EN-c857d09db23e6822",
-        "EN-4e7e886400fe6a83",
-        "EN-396f3f190a868b19"
-      ],
-      "fdeIds": [
-        "FDE-5ca4d6b1a0aff93c",
-        "FDE-0ee0fe3baa3f1364",
-        "FDE-8cc818b0e819b217"
-      ],
-      "hardwareIds": [],
-      "firstSeen": "2026-06-11",
-      "lastSeen": "2026-11-14"
     },
     {
       "id": "TX-technology-image_generation",
