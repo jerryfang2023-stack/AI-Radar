@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-16",
-    "currentDate": "2026-12-16",
-    "eventCount": 4752,
+    "latestDataDate": "2026-12-17",
+    "currentDate": "2026-12-17",
+    "eventCount": 4760,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,7 +63,7 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 15,
+    "current_round_count": 16,
     "historical_or_ambiguous_count": 3,
     "portfolio_company_count": 12,
     "market_regions": [
@@ -72,12 +72,12 @@
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2025-09-02",
-    "latest_disclosed_at": "2026-12-15",
+    "latest_disclosed_at": "2026-12-16",
     "role_counts": {
       "co_lead": 3,
       "historical_or_ambiguous": 3,
       "lead": 4,
-      "participant": 8
+      "participant": 9
     },
     "round_codes": [
       "series_a",
@@ -152,6 +152,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-4774eaa852fc8d41",
+        "funding_insight_id": "FI-73dc4df6f1498a4b",
+        "event_ids": [
+          "EV-18691c4b2f39eee3"
+        ],
+        "company_entity_id": "EN-f7d9f5a90479d632",
+        "company_canonical_entity_id": "",
+        "company_name": "Ramp",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "$3 billion",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 3000000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "30 亿美元"
+        },
+        "announced_at": "2026-12-16",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-048e33c8a719338e",
+            "source_url": "https://www.gic.com.sg/newsroom/all/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done/",
+            "source_title": "Ramp raises $3 billion at $78 billion valuation to help businesses save more money and get more done | GIC Newsroom",
+            "source_content_hash": "4383081f19073d11",
+            "quote": "with additional participation from Capital Research Global Investors, Capital International Investors, Alpha Wave Global, ICONIQ, GS Alternatives, Avenir Growth, D1 Capital Partners, 8VC, Franklin Templeton, Morgan Stanley Investment Management, Ontario Teachers' Pension Plan, Fidelity Management & Research, GIC, funds and accounts managed by BlackRock, D. E. Shaw Ventures, and other new and existing investors",
+            "quote_hash": "95978db4f157ed09ed27e03c87520acd944e4e3dee8081a6c018c652562ac439"
+          }
+        ]
+      },
       {
         "activity_id": "IA-d7c5490928beae4c",
         "funding_insight_id": "FI-e1c13e6a465b8b71",
@@ -860,6 +900,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-048e33c8a719338e",
+        "source_url": "https://www.gic.com.sg/newsroom/all/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done/",
+        "source_title": "Ramp raises $3 billion at $78 billion valuation to help businesses save more money and get more done | GIC Newsroom",
+        "source_content_hash": "4383081f19073d11",
+        "quote": "with additional participation from Capital Research Global Investors, Capital International Investors, Alpha Wave Global, ICONIQ, GS Alternatives, Avenir Growth, D1 Capital Partners, 8VC, Franklin Templeton, Morgan Stanley Investment Management, Ontario Teachers' Pension Plan, Fidelity Management & Research, GIC, funds and accounts managed by BlackRock, D. E. Shaw Ventures, and other new and existing investors",
+        "quote_hash": "95978db4f157ed09ed27e03c87520acd944e4e3dee8081a6c018c652562ac439"
+      },
+      {
         "source_id": "FISRC-acded1b25edca251",
         "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
         "source_title": "Halter 为 AI 驱动牛项圈融资 $255M，创下今年最大农业科技交易",
@@ -1035,16 +1083,16 @@
       "milestones": [],
       "track_record": [
         {
+          "description": "融资来源记录：Ramp · 轮次未披露 · 2026-12-16 · 本轮参投 · $3 billion。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-048e33c8a719338e"
+        },
+        {
           "description": "融资来源记录：Halter · F轮 · 2026-12-15 · 本轮参投 · $255 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-acded1b25edca251"
         },
         {
           "description": "融资来源记录：Conduct · 轮次未披露 · 2026-12-10 · 本轮领投 · $100 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-af138dc567380055"
-        },
-        {
-          "description": "融资来源记录：Petual · A轮 · 2026-12-01 · 本轮领投 · $25M。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-50596abe2bb7c8f1"
         }
       ],
       "contacts": [
@@ -1096,6 +1144,14 @@
           "quote_hash": "a40d2805746de3f25346e3dc8f0f99673e8c9b4115105340dc59b962f384217a"
         },
         {
+          "source_id": "FISRC-048e33c8a719338e",
+          "source_url": "https://www.gic.com.sg/newsroom/all/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done/",
+          "source_title": "Ramp raises $3 billion at $78 billion valuation to help businesses save more money and get more done | GIC Newsroom",
+          "source_content_hash": "4383081f19073d11",
+          "quote": "with additional participation from Capital Research Global Investors, Capital International Investors, Alpha Wave Global, ICONIQ, GS Alternatives, Avenir Growth, D1 Capital Partners, 8VC, Franklin Templeton, Morgan Stanley Investment Management, Ontario Teachers' Pension Plan, Fidelity Management & Research, GIC, funds and accounts managed by BlackRock, D. E. Shaw Ventures, and other new and existing investors",
+          "quote_hash": "95978db4f157ed09ed27e03c87520acd944e4e3dee8081a6c018c652562ac439"
+        },
+        {
           "source_id": "FISRC-acded1b25edca251",
           "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
           "source_title": "Halter 为 AI 驱动牛项圈融资 $255M，创下今年最大农业科技交易",
@@ -1110,14 +1166,6 @@
           "source_content_hash": "c25c191253daa96ee62259049aa428f894f96ac892f512f8d9061d1db043bd34",
           "quote": "has raised $100 million in a new funding round led by Iconiq",
           "quote_hash": "defe1b88ccd2872f11f47ace239be8e5c0b55a65b22b50f70abf2a26cfddefe4"
-        },
-        {
-          "source_id": "FISRC-50596abe2bb7c8f1",
-          "source_url": "https://www.prnewswire.com/news-releases/petual-raises-25m-series-a-led-by-iconiq-to-scale-automated-control-testing-for-internal-audit-302953591.html",
-          "source_title": "Petual 完成由 ICONIQ 领投的 2500 万美元 A 轮融资，以扩展内部审计的自动化控制测试",
-          "source_content_hash": "150a2bc7dfe907ccb2a2aa1c107700a2046b039cd15bd7647e1563a6f1011fab",
-          "quote": "today announced a $25M Series A led by ICONIQ, with participation from existing investors Andreessen Horowitz, First Round Capital, and Cowboy Ventures",
-          "quote_hash": "70bdd5c491394c4344d0f724e789dd446ccc8336d39645463189ef0a7546c3b9"
         }
       ],
       "coverage_status": "researched",
@@ -1128,7 +1176,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[16].role": {
+        "activities[17].role": {
           "text": "Series D 参投",
           "source_hash": "b636fc29b68473bb47cbe6b906d501c0f7179b98e1550da39b2b1200a5ed7904",
           "provider": "deepseek",

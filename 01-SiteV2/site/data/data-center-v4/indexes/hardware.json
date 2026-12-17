@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-16",
-    "currentDate": "2026-12-16",
-    "eventCount": 4752,
+    "latestDataDate": "2026-12-17",
+    "currentDate": "2026-12-17",
+    "eventCount": 4760,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -3769,13 +3769,13 @@
     {
       "id": "HWC-05dc9b418e4d2645",
       "snapshotKey": "05dc9b418e4d2645",
-      "snapshotId": "HWS-ecfc69ac9342ef54",
+      "snapshotId": "HWS-29d9cd900e911a6e",
       "eventId": "EV-b78c07c55bd19d3c",
       "eventIds": [
         "EV-b78c07c55bd19d3c"
       ],
-      "dataDate": "2026-12-16",
-      "date": "2026-12-16",
+      "dataDate": "2026-12-17",
+      "date": "2026-12-17",
       "title": "Samsung",
       "subject": "Samsung",
       "productNames": [],
@@ -3787,12 +3787,21 @@
         "oem_odm": {
           "metric_value": "",
           "unit": "",
-          "fact_ref": "HWF-5f42fc9e3561f529"
+          "fact_ref": "HWF-70d1d61d5792bc9a"
         }
       },
       "factCount": 1,
-      "snapshotCount": 3,
+      "snapshotCount": 4,
       "changes": [
+        {
+          "date": "2026-12-17",
+          "previousDate": "2026-12-16",
+          "snapshotId": "HWS-29d9cd900e911a6e",
+          "previousSnapshotId": "HWS-ecfc69ac9342ef54",
+          "changedFacts": [
+            "oem_odm"
+          ]
+        },
         {
           "date": "2026-12-16",
           "previousDate": "2026-12-15",
@@ -3815,8 +3824,8 @@
       "capacityFacts": [],
       "supplyFacts": [
         {
-          "data_date": "2026-12-16",
-          "hardware_fact_id": "HWF-5f42fc9e3561f529",
+          "data_date": "2026-12-17",
+          "hardware_fact_id": "HWF-70d1d61d5792bc9a",
           "fact_type": "oem_odm",
           "observed_at": "2026-12-13",
           "subject_entity_id": "EN-968e2d5b08687bf4",
@@ -3830,11 +3839,11 @@
           "event_refs": [
             "EV-b78c07c55bd19d3c"
           ],
-          "claim_ref": "CL-d8205882a6050618",
+          "claim_ref": "CL-194026851183925b",
           "source_refs": [
             "SA-cfbad60a0bdec10c"
           ],
-          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-16/hardware-facts.json"
+          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-17/hardware-facts.json"
         }
       ],
       "specificationFacts": [],
@@ -22513,31 +22522,29 @@
   ],
   "monitoringFunnel": [
     {
-      "data_date": "2026-12-16",
-      "funnel_id": "LF-dfc5fb7f7102ba1f",
+      "data_date": "2026-12-17",
+      "funnel_id": "LF-cd360eebfcce7d09",
       "lens": "hardware",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "monitoring_paths": [],
-      "raw_documents": 17,
-      "original_sources": 17,
+      "raw_documents": 14,
+      "original_sources": 14,
       "valid_claims": 9,
       "observations": 1,
       "canonical_events": 4,
       "blocker_counts": {
-        "multiple_funding_recipients_require_separate_sources": 1,
-        "no_source_bounded_event": 1,
-        "event_not_ai_relevant": 8,
-        "historical_funding_reference_requires_original_date": 1,
         "opinion_without_source_bounded_event": 1,
-        "no_source_bounded_claim": 1
+        "multiple_funding_recipients_require_separate_sources": 1,
+        "event_not_ai_relevant": 6,
+        "no_source_bounded_event": 2
       },
       "rates": {
         "original_source_rate": 1,
-        "valid_claim_rate": 0.5294117647058824,
+        "valid_claim_rate": 0.6428571428571429,
         "observation_rate": 0.1111111111111111,
         "event_conversion_rate": 0.4444444444444444
       },
-      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-16/monitoring-funnel.json"
+      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-17/monitoring-funnel.json"
     }
   ]
 }

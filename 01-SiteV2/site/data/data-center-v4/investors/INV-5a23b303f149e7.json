@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-16",
-    "currentDate": "2026-12-16",
-    "eventCount": 4752,
+    "latestDataDate": "2026-12-17",
+    "currentDate": "2026-12-17",
+    "eventCount": 4760,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,26 +61,27 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 6,
+    "current_round_count": 7,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 6,
+    "portfolio_company_count": 7,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-09-15",
-    "latest_disclosed_at": "2026-12-03",
+    "latest_disclosed_at": "2026-12-15",
     "role_counts": {
       "co_lead": 1,
       "historical_or_ambiguous": 1,
       "lead": 1,
-      "participant": 4
+      "participant": 5
     },
     "round_codes": [
       "pre_seed",
       "seed",
       "series_b",
+      "series_c",
       "series_d",
       "series_g"
     ],
@@ -101,6 +102,11 @@
         "name": "Charta Health"
       },
       {
+        "entity_id": "EN-8aaed48317ac7062",
+        "canonical_entity_id": "",
+        "name": "Goodfire"
+      },
+      {
         "entity_id": "EN-aa53b89e82f5c91b",
         "canonical_entity_id": "",
         "name": "Maxinsights"
@@ -117,6 +123,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-c7cfdcd1fc4b8ea4",
+        "funding_insight_id": "FI-96aa3643a4fe396b",
+        "event_ids": [
+          "EV-79910c6af085d23f"
+        ],
+        "company_entity_id": "EN-8aaed48317ac7062",
+        "company_canonical_entity_id": "",
+        "company_name": "Goodfire",
+        "round": "C轮",
+        "round_code": "series_c",
+        "round_original": "C轮",
+        "amount_original": "$200M",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 200000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "2 亿美元"
+        },
+        "announced_at": "2026-12-15",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-56235044d28f3cb5",
+            "source_url": "https://www.goodfire.com/blog/our-series-c",
+            "source_title": "We raised $200M to solve interpretability",
+            "source_content_hash": "66da1bb9ab6578d5",
+            "quote": "Joining NEA and returning investor Juniper Ventures in the round are new investors Battery Ventures, Sound Ventures, and Zanbato, alongside returning investors B Capital, South Park Commons, Lightspeed Venture Partners, Menlo Ventures, DFJ Growth, Salesforce Ventures, Wing Venture Capital, Work-Bench, and others.",
+            "quote_hash": "bda2f322d1672f97191d13b9a12506f83bbc37f57fcc88b39f6411896ac3dba2"
+          }
+        ]
+      },
       {
         "activity_id": "IA-34d8acee35ab86c6",
         "funding_insight_id": "FI-98d2d19d61cd28fc",
@@ -392,6 +438,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-56235044d28f3cb5",
+        "source_url": "https://www.goodfire.com/blog/our-series-c",
+        "source_title": "We raised $200M to solve interpretability",
+        "source_content_hash": "66da1bb9ab6578d5",
+        "quote": "Joining NEA and returning investor Juniper Ventures in the round are new investors Battery Ventures, Sound Ventures, and Zanbato, alongside returning investors B Capital, South Park Commons, Lightspeed Venture Partners, Menlo Ventures, DFJ Growth, Salesforce Ventures, Wing Venture Capital, Work-Bench, and others.",
+        "quote_hash": "bda2f322d1672f97191d13b9a12506f83bbc37f57fcc88b39f6411896ac3dba2"
+      },
+      {
         "source_id": "FISRC-d6cdfddf3df8b6d6",
         "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
         "source_title": "推理初创公司 Baseten 以 300 亿美元估值完成 30 亿美元融资",
@@ -481,16 +535,16 @@
           "source_id": "FISRC-bed55d4f5e02a374"
         },
         {
+          "description": "融资来源记录：Goodfire · C轮 · 2026-12-15 · 本轮参投 · $200M。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-56235044d28f3cb5"
+        },
+        {
           "description": "融资来源记录：Baseten · G轮 · 2026-12-03 · 本轮参投 · $3B。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-d6cdfddf3df8b6d6"
         },
         {
           "description": "融资来源记录：Bharat Semi · 种子轮 · 2026-11-15 · 本轮领投 · $24 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-04196bef9b67627d"
-        },
-        {
-          "description": "融资来源记录：Charta Health · B轮 · 2026-11-10 · 本轮参投 · $55 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-e5678cb427ad6e69"
         }
       ],
       "contacts": [],
@@ -536,6 +590,14 @@
           "quote_hash": "3b5515abce21495e875b3cb4b4a497b985fcf2e7d739596715f52289eb74b393"
         },
         {
+          "source_id": "FISRC-56235044d28f3cb5",
+          "source_url": "https://www.goodfire.com/blog/our-series-c",
+          "source_title": "We raised $200M to solve interpretability",
+          "source_content_hash": "66da1bb9ab6578d5",
+          "quote": "Joining NEA and returning investor Juniper Ventures in the round are new investors Battery Ventures, Sound Ventures, and Zanbato, alongside returning investors B Capital, South Park Commons, Lightspeed Venture Partners, Menlo Ventures, DFJ Growth, Salesforce Ventures, Wing Venture Capital, Work-Bench, and others.",
+          "quote_hash": "bda2f322d1672f97191d13b9a12506f83bbc37f57fcc88b39f6411896ac3dba2"
+        },
+        {
           "source_id": "FISRC-d6cdfddf3df8b6d6",
           "source_url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
           "source_title": "推理初创公司 Baseten 以 300 亿美元估值完成 30 亿美元融资",
@@ -550,14 +612,6 @@
           "source_content_hash": "fe0a09d8d397e3457da5415e30df981daa38a0f335e5a20368e2eceb95fe3c2b",
           "quote": "The all-equity seed round was led by Info Edge Group, South Park Commons, and Indus Bridge Ventures, with participation from Valour Capital, Micromax, Gaingels, and individual investors.",
           "quote_hash": "4c892a67e120b6a25de2b98b84751ce0cc3264445645bf28443e005692a09154"
-        },
-        {
-          "source_id": "FISRC-e5678cb427ad6e69",
-          "source_url": "https://www.prnewswire.com/news-releases/charta-health-raises-55-million-series-b-to-establish-a-shared-standard-of-accuracy-in-healthcare-billing-302934401.html",
-          "source_title": "Charta Health 完成 5500 万美元 B 轮融资，旨在建立医疗账单准确性的共享标准",
-          "source_content_hash": "745052fe5fb1b81cc50c9c8709f4d34889d365592744683070a0e85a65cf7f3d",
-          "quote": "Existing investors Madrona, Bain Capital Ventures, and South Park Commons also participated, alongside QuantumLight.",
-          "quote_hash": "5ae9bf3feaac941e73806185ccc31d1968dd05322dcc1a502ccb60c4fd53d831"
         }
       ],
       "last_verified_at": "2026-10-04",

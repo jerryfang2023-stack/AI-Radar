@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-16",
-    "currentDate": "2026-12-16",
-    "eventCount": 4752,
+    "latestDataDate": "2026-12-17",
+    "currentDate": "2026-12-17",
+    "eventCount": 4760,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,7 +61,7 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 14,
+    "current_round_count": 15,
     "historical_or_ambiguous_count": 5,
     "portfolio_company_count": 14,
     "market_regions": [
@@ -70,11 +70,11 @@
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-03-19",
-    "latest_disclosed_at": "2026-12-01",
+    "latest_disclosed_at": "2026-12-16",
     "role_counts": {
       "historical_or_ambiguous": 5,
       "lead": 4,
-      "participant": 10
+      "participant": 11
     },
     "round_codes": [
       "multi_round",
@@ -159,6 +159,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-aa5f2344c05c7400",
+        "funding_insight_id": "FI-73dc4df6f1498a4b",
+        "event_ids": [
+          "EV-18691c4b2f39eee3"
+        ],
+        "company_entity_id": "EN-f7d9f5a90479d632",
+        "company_canonical_entity_id": "",
+        "company_name": "Ramp",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "$3 billion",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 3000000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "30 亿美元"
+        },
+        "announced_at": "2026-12-16",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-048e33c8a719338e",
+            "source_url": "https://www.gic.com.sg/newsroom/all/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done/",
+            "source_title": "Ramp raises $3 billion at $78 billion valuation to help businesses save more money and get more done | GIC Newsroom",
+            "source_content_hash": "4383081f19073d11",
+            "quote": "with additional participation from Capital Research Global Investors, Capital International Investors, Alpha Wave Global, ICONIQ, GS Alternatives, Avenir Growth, D1 Capital Partners, 8VC, Franklin Templeton, Morgan Stanley Investment Management, Ontario Teachers' Pension Plan, Fidelity Management & Research, GIC, funds and accounts managed by BlackRock, D. E. Shaw Ventures, and other new and existing investors",
+            "quote_hash": "95978db4f157ed09ed27e03c87520acd944e4e3dee8081a6c018c652562ac439"
+          }
+        ]
+      },
       {
         "activity_id": "IA-74634d9af202ad7c",
         "funding_insight_id": "FI-aa089468e53f5127",
@@ -887,6 +927,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-048e33c8a719338e",
+        "source_url": "https://www.gic.com.sg/newsroom/all/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done/",
+        "source_title": "Ramp raises $3 billion at $78 billion valuation to help businesses save more money and get more done | GIC Newsroom",
+        "source_content_hash": "4383081f19073d11",
+        "quote": "with additional participation from Capital Research Global Investors, Capital International Investors, Alpha Wave Global, ICONIQ, GS Alternatives, Avenir Growth, D1 Capital Partners, 8VC, Franklin Templeton, Morgan Stanley Investment Management, Ontario Teachers' Pension Plan, Fidelity Management & Research, GIC, funds and accounts managed by BlackRock, D. E. Shaw Ventures, and other new and existing investors",
+        "quote_hash": "95978db4f157ed09ed27e03c87520acd944e4e3dee8081a6c018c652562ac439"
+      },
+      {
         "source_id": "FISRC-61a92528b97405b6",
         "source_url": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution",
         "source_title": "Augment 融资 1 亿美元，以在货运与分销领域扩展 AI 智能体",
@@ -1069,16 +1117,16 @@
           "source_id": "8vc_home"
         },
         {
+          "description": "融资来源记录：Ramp · 轮次未披露 · 2026-12-16 · 本轮参投 · $3 billion。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-048e33c8a719338e"
+        },
+        {
           "description": "融资来源记录：Augment · B轮 · 2026-12-01 · 本轮参投 · $100 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-61a92528b97405b6"
         },
         {
           "description": "融资来源记录：Ramp · 轮次未披露 · 2026-10-15 · 本轮参投 · $1.85 billion。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-f581afce52cf5bef"
-        },
-        {
-          "description": "融资来源记录：Gallatin AI, Inc. · A轮 · 2026-10-08 · 本轮领投 · $50 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-59f7c516e6b9a439"
         }
       ],
       "contacts": [
@@ -1107,6 +1155,14 @@
           "quote_hash": "a31ee06d5e18ff38f682f7a36645d1791229e2a75c161746a7b8a3919ba675af"
         },
         {
+          "source_id": "FISRC-048e33c8a719338e",
+          "source_url": "https://www.gic.com.sg/newsroom/all/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done/",
+          "source_title": "Ramp raises $3 billion at $78 billion valuation to help businesses save more money and get more done | GIC Newsroom",
+          "source_content_hash": "4383081f19073d11",
+          "quote": "with additional participation from Capital Research Global Investors, Capital International Investors, Alpha Wave Global, ICONIQ, GS Alternatives, Avenir Growth, D1 Capital Partners, 8VC, Franklin Templeton, Morgan Stanley Investment Management, Ontario Teachers' Pension Plan, Fidelity Management & Research, GIC, funds and accounts managed by BlackRock, D. E. Shaw Ventures, and other new and existing investors",
+          "quote_hash": "95978db4f157ed09ed27e03c87520acd944e4e3dee8081a6c018c652562ac439"
+        },
+        {
           "source_id": "FISRC-61a92528b97405b6",
           "source_url": "https://www.freightwaves.com/news/augment-raises-100-million-to-expand-ai-agents-across-freight-and-distribution",
           "source_title": "Augment 融资 1 亿美元，以在货运与分销领域扩展 AI 智能体",
@@ -1121,14 +1177,6 @@
           "source_content_hash": "61976b793d3a1971357eaeee08901098f4e7dfaa71e53b3e434bfe9d31aeb80e",
           "quote": "Other investors in the round include Capital International, Fidelity Management & Research Company, T. Rowe Price, D1 Capital Partners, Greenoaks, ICONIQ, GIC, 8VC, 1789 Capital, Alpha Wave Global, Ontario Teachers’ Pension Plan, Coatue, D.E. Shaw, Definition Capital, FirstMark, General Catalyst, Generation Investment Management, Glade Brook Capital Partners, Khosla Ventures, Lightspeed Venture Partners, Pinegrove Opportunity Partners, Soma Capital, and Stripes.",
           "quote_hash": "b68105429220d6a5637ef68eab183ae87bacc1514a0160e45ce40e87c7f47248"
-        },
-        {
-          "source_id": "FISRC-59f7c516e6b9a439",
-          "source_url": "https://af.net/realtime/gallatin-ai-raises-50-million-to-build-military-logistics-software/",
-          "source_title": "Gallatin AI Raises $50 Million to Build Military Logistics Software | AIFOD | AI FOR DEVELOPING COUNTRIES FORUM",
-          "source_content_hash": "651c00f195d5a571",
-          "quote": "The funding round was led by 8VC and Silent Ventures.",
-          "quote_hash": "ea400e5dc937a4153c5ee0161cadfe3fe606b4c1e37e988cb020749301d07c78"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -1139,7 +1187,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[14].role": {
+        "activities[15].role": {
           "text": "Series A跟投",
           "source_hash": "5a480a36be9fd468ee1c374e7271a64b47b5150288e0e4d416841f58966bed32",
           "provider": "deepseek",

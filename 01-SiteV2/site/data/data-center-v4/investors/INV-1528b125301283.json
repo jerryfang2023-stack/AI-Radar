@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-16",
-    "currentDate": "2026-12-16",
-    "eventCount": 4752,
+    "latestDataDate": "2026-12-17",
+    "currentDate": "2026-12-17",
+    "eventCount": 4760,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,21 +63,21 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 38,
+    "current_round_count": 40,
     "historical_or_ambiguous_count": 9,
-    "portfolio_company_count": 34,
+    "portfolio_company_count": 36,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2025-03-03",
-    "latest_disclosed_at": "2026-12-03",
+    "latest_disclosed_at": "2026-12-15",
     "role_counts": {
       "co_lead": 4,
       "historical_or_ambiguous": 9,
       "lead": 13,
-      "participant": 21
+      "participant": 23
     },
     "round_codes": [
       "multi_round",
@@ -164,6 +164,11 @@
         "name": "Fractile"
       },
       {
+        "entity_id": "EN-8aaed48317ac7062",
+        "canonical_entity_id": "",
+        "name": "Goodfire"
+      },
+      {
         "entity_id": "EN-2be663431f007250",
         "canonical_entity_id": "",
         "name": "Harmony"
@@ -202,6 +207,11 @@
         "entity_id": "EN-47afad612b1f9cc8",
         "canonical_entity_id": "",
         "name": "Ocean"
+      },
+      {
+        "entity_id": "FICO-58791fe70fad8138",
+        "canonical_entity_id": "",
+        "name": "Oolka"
       },
       {
         "entity_id": "EN-068dbf31f93c05a9",
@@ -265,6 +275,86 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-639d028debe28474",
+        "funding_insight_id": "FI-96aa3643a4fe396b",
+        "event_ids": [
+          "EV-79910c6af085d23f"
+        ],
+        "company_entity_id": "EN-8aaed48317ac7062",
+        "company_canonical_entity_id": "",
+        "company_name": "Goodfire",
+        "round": "C轮",
+        "round_code": "series_c",
+        "round_original": "C轮",
+        "amount_original": "$200M",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 200000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "2 亿美元"
+        },
+        "announced_at": "2026-12-15",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-56235044d28f3cb5",
+            "source_url": "https://www.goodfire.com/blog/our-series-c",
+            "source_title": "We raised $200M to solve interpretability",
+            "source_content_hash": "66da1bb9ab6578d5",
+            "quote": "Joining NEA and returning investor Juniper Ventures in the round are new investors Battery Ventures, Sound Ventures, and Zanbato, alongside returning investors B Capital, South Park Commons, Lightspeed Venture Partners, Menlo Ventures, DFJ Growth, Salesforce Ventures, Wing Venture Capital, Work-Bench, and others.",
+            "quote_hash": "bda2f322d1672f97191d13b9a12506f83bbc37f57fcc88b39f6411896ac3dba2"
+          }
+        ]
+      },
+      {
+        "activity_id": "IA-bd0915c9c3c8e7ab",
+        "funding_insight_id": "FI-730f7cc1e2c58708",
+        "event_ids": [
+          "EV-8f1cf9b97299bd3a"
+        ],
+        "company_entity_id": "FICO-58791fe70fad8138",
+        "company_canonical_entity_id": "",
+        "company_name": "Oolka",
+        "round": "B轮",
+        "round_code": "series_b",
+        "round_original": "B轮",
+        "amount_original": "4500万美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 45000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "4500 万美元"
+        },
+        "announced_at": "2026-12-10",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-7a2745a4a2a52053",
+            "source_url": "https://af.net/zh/realtime/bessemer-leads-45m-series-b-in-indian-fintech-startup-oolka-to-scale-ai-agent-dhruva/",
+            "source_title": "Bessemer领投印度金融科技创企Oolka 4500万美元B轮融资",
+            "source_content_hash": "2c957ba6fa13bdc86160d21519f288512719e7c4ca4d2168ce7b29fb48827d84",
+            "quote": "由Bessemer Venture Partners领投，Prosus Ventures以及现有股东Accel、Lightspeed和Z47参投",
+            "quote_hash": "ec12bee99a80dc6989541c85ce72f48a2c08e8cb6b717fc92c9d004ab6aaebc6"
+          }
+        ]
+      },
       {
         "activity_id": "IA-b34b8604a0f2a5c5",
         "funding_insight_id": "FI-50126be9764a3b14",
@@ -2115,6 +2205,22 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-56235044d28f3cb5",
+        "source_url": "https://www.goodfire.com/blog/our-series-c",
+        "source_title": "We raised $200M to solve interpretability",
+        "source_content_hash": "66da1bb9ab6578d5",
+        "quote": "Joining NEA and returning investor Juniper Ventures in the round are new investors Battery Ventures, Sound Ventures, and Zanbato, alongside returning investors B Capital, South Park Commons, Lightspeed Venture Partners, Menlo Ventures, DFJ Growth, Salesforce Ventures, Wing Venture Capital, Work-Bench, and others.",
+        "quote_hash": "bda2f322d1672f97191d13b9a12506f83bbc37f57fcc88b39f6411896ac3dba2"
+      },
+      {
+        "source_id": "FISRC-7a2745a4a2a52053",
+        "source_url": "https://af.net/zh/realtime/bessemer-leads-45m-series-b-in-indian-fintech-startup-oolka-to-scale-ai-agent-dhruva/",
+        "source_title": "Bessemer领投印度金融科技创企Oolka 4500万美元B轮融资",
+        "source_content_hash": "2c957ba6fa13bdc86160d21519f288512719e7c4ca4d2168ce7b29fb48827d84",
+        "quote": "由Bessemer Venture Partners领投，Prosus Ventures以及现有股东Accel、Lightspeed和Z47参投",
+        "quote_hash": "ec12bee99a80dc6989541c85ce72f48a2c08e8cb6b717fc92c9d004ab6aaebc6"
+      },
+      {
         "source_id": "FISRC-a6bb055665e8d9c0",
         "source_url": "https://www.36kr.com/p/4097479373980929",
         "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
@@ -2557,16 +2663,16 @@
           "source_id": "lightspeed_us"
         },
         {
+          "description": "融资来源记录：Goodfire · C轮 · 2026-12-15 · 本轮参投 · $200M。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-56235044d28f3cb5"
+        },
+        {
+          "description": "融资来源记录：Oolka · B轮 · 2026-12-10 · 本轮参投 · 4500万美元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-7a2745a4a2a52053"
+        },
+        {
           "description": "融资来源记录：Cognition · 轮次未披露 · 2026-12-03 · 本轮联合领投 · 超30亿美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-a6bb055665e8d9c0"
-        },
-        {
-          "description": "融资来源记录：Discovery Loop · 种子轮 · 2026-12-02 · 本轮参投 · $1.2 billion。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-101567cac501078c"
-        },
-        {
-          "description": "融资来源记录：Eon · 轮次未披露 · 2026-12-01 · 本轮参投 · $250 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-e6d1531b4070463b"
         }
       ],
       "contacts": [
@@ -2617,28 +2723,28 @@
           "quote_hash": "d2bbae37840bb25a103173bf141ecae89a192e7fedcd89323366cf9032983442"
         },
         {
+          "source_id": "FISRC-56235044d28f3cb5",
+          "source_url": "https://www.goodfire.com/blog/our-series-c",
+          "source_title": "We raised $200M to solve interpretability",
+          "source_content_hash": "66da1bb9ab6578d5",
+          "quote": "Joining NEA and returning investor Juniper Ventures in the round are new investors Battery Ventures, Sound Ventures, and Zanbato, alongside returning investors B Capital, South Park Commons, Lightspeed Venture Partners, Menlo Ventures, DFJ Growth, Salesforce Ventures, Wing Venture Capital, Work-Bench, and others.",
+          "quote_hash": "bda2f322d1672f97191d13b9a12506f83bbc37f57fcc88b39f6411896ac3dba2"
+        },
+        {
+          "source_id": "FISRC-7a2745a4a2a52053",
+          "source_url": "https://af.net/zh/realtime/bessemer-leads-45m-series-b-in-indian-fintech-startup-oolka-to-scale-ai-agent-dhruva/",
+          "source_title": "Bessemer领投印度金融科技创企Oolka 4500万美元B轮融资",
+          "source_content_hash": "2c957ba6fa13bdc86160d21519f288512719e7c4ca4d2168ce7b29fb48827d84",
+          "quote": "由Bessemer Venture Partners领投，Prosus Ventures以及现有股东Accel、Lightspeed和Z47参投",
+          "quote_hash": "ec12bee99a80dc6989541c85ce72f48a2c08e8cb6b717fc92c9d004ab6aaebc6"
+        },
+        {
           "source_id": "FISRC-a6bb055665e8d9c0",
           "source_url": "https://www.36kr.com/p/4097479373980929",
           "source_title": "再融200亿，全球最贵AI编程独角兽诞生，三华人创业，超越Cursor-36氪",
           "source_content_hash": "0513f9062784fd97a634b8a5feaccc401d31af264f436262843060b7d1cd5ebd",
           "quote": "本轮融资由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir共同领投。",
           "quote_hash": "fc83c2b988804b9a25e2f13098fcddecbe5c34dcb3ecb2a559c7cce42d458d15"
-        },
-        {
-          "source_id": "FISRC-101567cac501078c",
-          "source_url": "https://www.reuters.com/5f374b32b07b/technology/ex-google-chief-scientist-jeff-deans-ai-startup-discovery-loop-raises-12-billion-2026-12-02/",
-          "source_title": "前谷歌首席科学家Jeff Dean的AI初创公司Discovery Loop完成12亿美元种子轮融资",
-          "source_content_hash": "c8bd55bd9d0e921788330c721d0471a98a130b486b43a99e3d5373c44275db0c",
-          "quote": "Lightspeed, Kleiner ​Perkins, Doerr Capital and Alphabet (GOOGL.O), opens new tab ​also participated",
-          "quote_hash": "8361918482a4f95e7009d37fce1e86283eb3af6a1e851dba0efb39363465abc1"
-        },
-        {
-          "source_id": "FISRC-e6d1531b4070463b",
-          "source_url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
-          "source_title": "AI 数据初创公司 Eon 以 70 亿美元估值完成 2.5 亿美元融资",
-          "source_content_hash": "41c339fe4934a5ee8a53044f215534602f764da11182cd3a586f2eeb1a9defcb",
-          "quote": "Sequoia Capital, Lightspeed Venture Partners, Greenoaks, Elad Gil, among other existing investors also participated.",
-          "quote_hash": "21979e038316d6d06bd9ffab144dbf39004df07edf378e96ec0cbd4ce0881398"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -2649,7 +2755,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[37].role": {
+        "activities[39].role": {
           "text": "Series B 参投（2025年4月）",
           "source_hash": "4170bf75c97ec9f7cd65f42d8ca30a3c3546dd4ade04c117870543b20203c333",
           "provider": "deepseek",
@@ -2657,7 +2763,7 @@
           "translated_at": "2026-10-06T00:56:36.371Z",
           "status": "translated"
         },
-        "activities[41].role": {
+        "activities[43].role": {
           "text": "Series D 参投",
           "source_hash": "b636fc29b68473bb47cbe6b906d501c0f7179b98e1550da39b2b1200a5ed7904",
           "provider": "deepseek",

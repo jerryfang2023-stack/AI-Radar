@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-16",
-    "currentDate": "2026-12-16",
-    "eventCount": 4752,
+    "latestDataDate": "2026-12-17",
+    "currentDate": "2026-12-17",
+    "eventCount": 4760,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -62,7 +62,7 @@
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
     "current_round_count": 1,
-    "historical_or_ambiguous_count": 1,
+    "historical_or_ambiguous_count": 2,
     "portfolio_company_count": 1,
     "market_regions": [
       "GLOBAL"
@@ -72,7 +72,7 @@
     "first_disclosed_at": "2026-10-15",
     "latest_disclosed_at": "2026-10-15",
     "role_counts": {
-      "historical_or_ambiguous": 1,
+      "historical_or_ambiguous": 2,
       "participant": 1
     },
     "round_codes": [
@@ -127,6 +127,38 @@
         ]
       },
       {
+        "activity_id": "IA-98d787eb5d2fb523",
+        "funding_insight_id": "FI-db0048223378fa2c",
+        "event_ids": [
+          "EV-0cdaa0e9a945e45b"
+        ],
+        "company_entity_id": "EN-c17176920d1ebf7a",
+        "company_canonical_entity_id": "",
+        "company_name": "Fullcast",
+        "round": "历史轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "",
+        "amount_original": "",
+        "amount_normalized": null,
+        "announced_at": "",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "unknown",
+        "scope": "historical_or_ambiguous",
+        "role": "2024年种子轮投资方",
+        "role_code": "historical_or_ambiguous",
+        "evidence": [
+          {
+            "source_id": "FISRC-094f5296c6ca1fbd",
+            "source_url": "https://www.caplight.com/company/atrium-2",
+            "source_title": "Fullcast Company Research | Caplight",
+            "source_content_hash": "068e482d56cdba73",
+            "quote": "2024SeedJan 10$34.0MNot disclosedFirsthandVC, Companyon Ventures+5 more",
+            "quote_hash": "761172f881c40f5e11109bacc22a62eb1fadc97514503206871abde390c55066"
+          }
+        ]
+      },
+      {
         "activity_id": "IA-bcf8ab33f6009341",
         "funding_insight_id": "FI-c22ff1ce73d25632",
         "event_ids": [
@@ -169,6 +201,14 @@
         "quote_hash": "22b571a2e4d9f55f1a337bd3a5e43d3e72d23afe785beff7ecc9ac53e61c88ce"
       },
       {
+        "source_id": "FISRC-094f5296c6ca1fbd",
+        "source_url": "https://www.caplight.com/company/atrium-2",
+        "source_title": "Fullcast Company Research | Caplight",
+        "source_content_hash": "068e482d56cdba73",
+        "quote": "2024SeedJan 10$34.0MNot disclosedFirsthandVC, Companyon Ventures+5 more",
+        "quote_hash": "761172f881c40f5e11109bacc22a62eb1fadc97514503206871abde390c55066"
+      },
+      {
         "source_id": "FISRC-2f89ef5d810e6cc5",
         "source_url": "https://north.cloud/blog/north-cloud-series-a",
         "source_title": "North.Cloud raises $5M Series A to build the future of intelligent cloud finance",
@@ -179,7 +219,7 @@
     ],
     "translations": {
       "zh-CN": {
-        "activities[1].role": {
+        "activities[2].role": {
           "text": "Series A 领投",
           "source_hash": "9dc315c2d030c9a91d0875c615446b332950b1124b561ac00b2f3978572ccf24",
           "provider": "deepseek",
@@ -203,6 +243,10 @@
           "source_id": "FISRC-d44602a17801a99d"
         },
         {
+          "description": "融资来源记录：Fullcast · 历史轮次未披露 · 2024年种子轮投资方。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-094f5296c6ca1fbd"
+        },
+        {
           "description": "融资来源记录：North.cloud · 历史轮次未披露 · Series A 领投。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-2f89ef5d810e6cc5"
         }
@@ -216,6 +260,14 @@
           "source_content_hash": "1cd50eb9dd50f4d5d0618d28986ba1cb1b7b48f131e77dc028ca7e63a8a2f582",
           "quote": "with participation from Litquidity Ventures, Companyon Ventures, Alpaca, Uncommon Denominator, Gaingels, and Mana Ventures",
           "quote_hash": "22b571a2e4d9f55f1a337bd3a5e43d3e72d23afe785beff7ecc9ac53e61c88ce"
+        },
+        {
+          "source_id": "FISRC-094f5296c6ca1fbd",
+          "source_url": "https://www.caplight.com/company/atrium-2",
+          "source_title": "Fullcast Company Research | Caplight",
+          "source_content_hash": "068e482d56cdba73",
+          "quote": "2024SeedJan 10$34.0MNot disclosedFirsthandVC, Companyon Ventures+5 more",
+          "quote_hash": "761172f881c40f5e11109bacc22a62eb1fadc97514503206871abde390c55066"
         },
         {
           "source_id": "FISRC-2f89ef5d810e6cc5",

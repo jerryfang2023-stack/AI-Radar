@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-16",
-    "currentDate": "2026-12-16",
-    "eventCount": 4752,
+    "latestDataDate": "2026-12-17",
+    "currentDate": "2026-12-17",
+    "eventCount": 4760,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,7 +61,7 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 13,
+    "current_round_count": 14,
     "historical_or_ambiguous_count": 3,
     "portfolio_company_count": 10,
     "market_regions": [
@@ -70,9 +70,9 @@
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-02-12",
-    "latest_disclosed_at": "2026-12-15",
+    "latest_disclosed_at": "2026-12-16",
     "role_counts": {
-      "co_lead": 6,
+      "co_lead": 7,
       "historical_or_ambiguous": 3,
       "participant": 7
     },
@@ -139,6 +139,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-732a7acc8f902a2d",
+        "funding_insight_id": "FI-73dc4df6f1498a4b",
+        "event_ids": [
+          "EV-18691c4b2f39eee3"
+        ],
+        "company_entity_id": "EN-f7d9f5a90479d632",
+        "company_canonical_entity_id": "",
+        "company_name": "Ramp",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "$3 billion",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 3000000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "30 亿美元"
+        },
+        "announced_at": "2026-12-16",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮联合领投",
+        "role_code": "co_lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-048e33c8a719338e",
+            "source_url": "https://www.gic.com.sg/newsroom/all/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done/",
+            "source_title": "Ramp raises $3 billion at $78 billion valuation to help businesses save more money and get more done | GIC Newsroom",
+            "source_content_hash": "4383081f19073d11",
+            "quote": "The round was co-led by Thrive Capital, Founders Fund, and TPG",
+            "quote_hash": "e9d434004c1311ec70e124e54d018fbcece3e4c455e1974859d8516c65088814"
+          }
+        ]
+      },
       {
         "activity_id": "IA-b6c49c5e0c52b1bf",
         "funding_insight_id": "FI-e1c13e6a465b8b71",
@@ -777,6 +817,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-048e33c8a719338e",
+        "source_url": "https://www.gic.com.sg/newsroom/all/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done/",
+        "source_title": "Ramp raises $3 billion at $78 billion valuation to help businesses save more money and get more done | GIC Newsroom",
+        "source_content_hash": "4383081f19073d11",
+        "quote": "The round was co-led by Thrive Capital, Founders Fund, and TPG",
+        "quote_hash": "e9d434004c1311ec70e124e54d018fbcece3e4c455e1974859d8516c65088814"
+      },
+      {
         "source_id": "FISRC-acded1b25edca251",
         "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
         "source_title": "Halter 为 AI 驱动牛项圈融资 $255M，创下今年最大农业科技交易",
@@ -951,16 +999,16 @@
           "source_id": "founders_home"
         },
         {
+          "description": "融资来源记录：Ramp · 轮次未披露 · 2026-12-16 · 本轮联合领投 · $3 billion。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-048e33c8a719338e"
+        },
+        {
           "description": "融资来源记录：Halter · F轮 · 2026-12-15 · 本轮参投 · $255 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-acded1b25edca251"
         },
         {
           "description": "融资来源记录：Cognition · 轮次未披露 · 2026-12-03 · 本轮联合领投 · 超30亿美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-a6bb055665e8d9c0"
-        },
-        {
-          "description": "融资来源记录：Fractile · C轮 · 2026-11-11 · 本轮联合领投 · $720 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-038f46a4355e8569"
         }
       ],
       "contacts": [
@@ -1005,6 +1053,14 @@
           "quote_hash": "e7928b1d51fe1210b92e5c255535528ac724363f322f6c31135b6bb89547dd05"
         },
         {
+          "source_id": "FISRC-048e33c8a719338e",
+          "source_url": "https://www.gic.com.sg/newsroom/all/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done/",
+          "source_title": "Ramp raises $3 billion at $78 billion valuation to help businesses save more money and get more done | GIC Newsroom",
+          "source_content_hash": "4383081f19073d11",
+          "quote": "The round was co-led by Thrive Capital, Founders Fund, and TPG",
+          "quote_hash": "e9d434004c1311ec70e124e54d018fbcece3e4c455e1974859d8516c65088814"
+        },
+        {
           "source_id": "FISRC-acded1b25edca251",
           "source_url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/",
           "source_title": "Halter 为 AI 驱动牛项圈融资 $255M，创下今年最大农业科技交易",
@@ -1019,14 +1075,6 @@
           "source_content_hash": "0513f9062784fd97a634b8a5feaccc401d31af264f436262843060b7d1cd5ebd",
           "quote": "本轮融资由Founders Fund、General Catalyst、Lightspeed、Khosla Ventures和Avenir共同领投。",
           "quote_hash": "fc83c2b988804b9a25e2f13098fcddecbe5c34dcb3ecb2a559c7cce42d458d15"
-        },
-        {
-          "source_id": "FISRC-038f46a4355e8569",
-          "source_url": "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips",
-          "source_title": "英国 Fractile 完成 7.2 亿美元融资，在 AI 芯片竞赛中占据优势",
-          "source_content_hash": "32d649c86ac99f21c27a99164d168c5e9a811c44a16748775b1042a7ee5df4e5",
-          "quote": "its latest round led by Thrive Capital, Founders Fund, Lightspeed Venture Partners, and Redpoint",
-          "quote_hash": "69677c9cff11085d84c536d1d997465dcc1993802f7000b442656da6b4011cf8"
         }
       ],
       "last_verified_at": "2026-09-25",

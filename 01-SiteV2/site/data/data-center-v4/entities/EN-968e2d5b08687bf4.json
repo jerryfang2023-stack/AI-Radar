@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-16",
-    "currentDate": "2026-12-16",
-    "eventCount": 4752,
+    "latestDataDate": "2026-12-17",
+    "currentDate": "2026-12-17",
+    "eventCount": 4760,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -131,7 +131,7 @@
       "EN-d84c1d1c315bc2f8"
     ],
     "firstSeen": "2026-01-28",
-    "lastSeen": "2026-12-16",
+    "lastSeen": "2026-12-17",
     "relationIds": [
       "REL2-39c721b66f466667",
       "REL2-15efabbf98ccde8f",
@@ -206,7 +206,7 @@
     "timeline": [
       {
         "id": "EV-b78c07c55bd19d3c",
-        "dataDate": "2026-12-16",
+        "dataDate": "2026-12-17",
         "date": "2026-12-13",
         "eventType": "partnership",
         "eventTypeLabel": "合作",
@@ -1982,6 +1982,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-79910c6af085d23f",
         "EV-fd6e881a79cc0a10",
         "EV-7091b4e26b714bcd",
         "EV-49e6e8d023de18cf",
@@ -2573,6 +2574,7 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
+        "TX-technology-guardrails_safety",
         "TX-technology-code_generation",
         "TX-product_form-end_user_application",
         "TX-use_case-software_development",
@@ -2607,7 +2609,6 @@
         "TX-use_case-customer_support",
         "TX-technology-computer_use",
         "TX-technology-reasoning",
-        "TX-technology-guardrails_safety",
         "TX-technology-image_generation",
         "TX-technology-inference_optimization",
         "TX-technology-tool_use"
@@ -2640,7 +2641,7 @@
         "EN-b9db1ff13ae8496e"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-17"
     },
     {
       "id": "EN-c04bd5ebd10ab696",
@@ -3270,6 +3271,7 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
+        "TX-technology-guardrails_safety",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
@@ -3303,7 +3305,6 @@
         "TX-use_case-customer_support",
         "TX-technology-computer_use",
         "TX-technology-model_context_protocol",
-        "TX-technology-guardrails_safety",
         "TX-technology-human_in_loop",
         "TX-technology-tool_use",
         "TX-technology-distillation"
@@ -3336,7 +3337,7 @@
         "EN-da20c5952dba19d8"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-17"
     },
     {
       "id": "EN-d84c1d1c315bc2f8",
@@ -4537,7 +4538,7 @@
         "HW-4c176e4c40871adc"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-16"
+      "lastSeen": "2026-12-17"
     },
     {
       "id": "TX-technology-on_device",
@@ -6071,13 +6072,13 @@
     {
       "id": "HWC-05dc9b418e4d2645",
       "snapshotKey": "05dc9b418e4d2645",
-      "snapshotId": "HWS-ecfc69ac9342ef54",
+      "snapshotId": "HWS-29d9cd900e911a6e",
       "eventId": "EV-b78c07c55bd19d3c",
       "eventIds": [
         "EV-b78c07c55bd19d3c"
       ],
-      "dataDate": "2026-12-16",
-      "date": "2026-12-16",
+      "dataDate": "2026-12-17",
+      "date": "2026-12-17",
       "title": "Samsung",
       "subject": "Samsung",
       "productNames": [],
@@ -6089,12 +6090,21 @@
         "oem_odm": {
           "metric_value": "",
           "unit": "",
-          "fact_ref": "HWF-5f42fc9e3561f529"
+          "fact_ref": "HWF-70d1d61d5792bc9a"
         }
       },
       "factCount": 1,
-      "snapshotCount": 3,
+      "snapshotCount": 4,
       "changes": [
+        {
+          "date": "2026-12-17",
+          "previousDate": "2026-12-16",
+          "snapshotId": "HWS-29d9cd900e911a6e",
+          "previousSnapshotId": "HWS-ecfc69ac9342ef54",
+          "changedFacts": [
+            "oem_odm"
+          ]
+        },
         {
           "date": "2026-12-16",
           "previousDate": "2026-12-15",
@@ -6117,8 +6127,8 @@
       "capacityFacts": [],
       "supplyFacts": [
         {
-          "data_date": "2026-12-16",
-          "hardware_fact_id": "HWF-5f42fc9e3561f529",
+          "data_date": "2026-12-17",
+          "hardware_fact_id": "HWF-70d1d61d5792bc9a",
           "fact_type": "oem_odm",
           "observed_at": "2026-12-13",
           "subject_entity_id": "EN-968e2d5b08687bf4",
@@ -6132,11 +6142,11 @@
           "event_refs": [
             "EV-b78c07c55bd19d3c"
           ],
-          "claim_ref": "CL-d8205882a6050618",
+          "claim_ref": "CL-194026851183925b",
           "source_refs": [
             "SA-cfbad60a0bdec10c"
           ],
-          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-16/hardware-facts.json"
+          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-17/hardware-facts.json"
         }
       ],
       "specificationFacts": [],

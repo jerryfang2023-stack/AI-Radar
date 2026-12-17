@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-16",
-    "currentDate": "2026-12-16",
-    "eventCount": 4752,
+    "latestDataDate": "2026-12-17",
+    "currentDate": "2026-12-17",
+    "eventCount": 4760,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,20 +63,20 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 10,
+    "current_round_count": 11,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 9,
+    "portfolio_company_count": 10,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2022-04-12",
-    "latest_disclosed_at": "2026-12-07",
+    "latest_disclosed_at": "2026-12-15",
     "role_counts": {
       "co_lead": 2,
       "historical_or_ambiguous": 1,
-      "lead": 3,
+      "lead": 4,
       "participant": 5
     },
     "round_codes": [
@@ -109,6 +109,11 @@
         "name": "Factory"
       },
       {
+        "entity_id": "EN-8aaed48317ac7062",
+        "canonical_entity_id": "",
+        "name": "Goodfire"
+      },
+      {
         "entity_id": "EN-6036cca70e21ac3a",
         "canonical_entity_id": "",
         "name": "Noeri"
@@ -135,6 +140,54 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-cea85d73e35fa19e",
+        "funding_insight_id": "FI-96aa3643a4fe396b",
+        "event_ids": [
+          "EV-79910c6af085d23f"
+        ],
+        "company_entity_id": "EN-8aaed48317ac7062",
+        "company_canonical_entity_id": "",
+        "company_name": "Goodfire",
+        "round": "C轮",
+        "round_code": "series_c",
+        "round_original": "C轮",
+        "amount_original": "$200M",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 200000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "2 亿美元"
+        },
+        "announced_at": "2026-12-15",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-806193fe1593be87",
+            "source_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+            "source_title": "OpenAI 安全审计方之一 Goodfire 以 $2.1B 估值融资 $200M",
+            "source_content_hash": "03ac729696fe4b01a4f56a91efc80e029469c0594185c41a1a71d11bbf9a03ff",
+            "quote": "The round was led by NEA.",
+            "quote_hash": "b71af8fecfa419d3b561872194cbbfa9fe173fc5b41d81a8acff4f66ee4d4de1"
+          },
+          {
+            "source_id": "FISRC-56235044d28f3cb5",
+            "source_url": "https://www.goodfire.com/blog/our-series-c",
+            "source_title": "We raised $200M to solve interpretability",
+            "source_content_hash": "66da1bb9ab6578d5",
+            "quote": "This round was led by NEA, with participation from Juniper Ventures as well as other new and returning investors.",
+            "quote_hash": "91e26ddfcce3312cc5b317b551ef3ad876014a1d7722b662b6a111d7ac541eb8"
+          }
+        ]
+      },
       {
         "activity_id": "IA-795107d64f1798d4",
         "funding_insight_id": "FI-471134cb23e8ff05",
@@ -586,6 +639,22 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-806193fe1593be87",
+        "source_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+        "source_title": "OpenAI 安全审计方之一 Goodfire 以 $2.1B 估值融资 $200M",
+        "source_content_hash": "03ac729696fe4b01a4f56a91efc80e029469c0594185c41a1a71d11bbf9a03ff",
+        "quote": "The round was led by NEA.",
+        "quote_hash": "b71af8fecfa419d3b561872194cbbfa9fe173fc5b41d81a8acff4f66ee4d4de1"
+      },
+      {
+        "source_id": "FISRC-56235044d28f3cb5",
+        "source_url": "https://www.goodfire.com/blog/our-series-c",
+        "source_title": "We raised $200M to solve interpretability",
+        "source_content_hash": "66da1bb9ab6578d5",
+        "quote": "This round was led by NEA, with participation from Juniper Ventures as well as other new and returning investors.",
+        "quote_hash": "91e26ddfcce3312cc5b317b551ef3ad876014a1d7722b662b6a111d7ac541eb8"
+      },
+      {
         "source_id": "FISRC-88bc6571e1c92680",
         "source_url": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
         "source_title": "AI 数据初创公司 Datology 以 10 亿美元估值融资 1 亿美元",
@@ -743,16 +812,12 @@
           "source_id": "nea_about"
         },
         {
+          "description": "融资来源记录：Goodfire · C轮 · 2026-12-15 · 本轮领投 · $200M。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-806193fe1593be87"
+        },
+        {
           "description": "融资来源记录：DatologyAI · B轮 · 2026-12-07 · 本轮联合领投 · $100 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-88bc6571e1c92680"
-        },
-        {
-          "description": "融资来源记录：Corma · A轮 · 2026-11-16 · 本轮领投 · $125 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-24baf68da2c147d6"
-        },
-        {
-          "description": "融资来源记录：Noeri · 轮次未披露 · 2026-11-16 · 本轮参投 · $110 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-ea7b0f44d05b19b1"
         }
       ],
       "contacts": [
@@ -827,28 +892,28 @@
           "quote_hash": "b657f17ea54811c9e0d34913681f9e271da506b4610184ed87b3242622786271"
         },
         {
+          "source_id": "FISRC-806193fe1593be87",
+          "source_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "source_title": "OpenAI 安全审计方之一 Goodfire 以 $2.1B 估值融资 $200M",
+          "source_content_hash": "03ac729696fe4b01a4f56a91efc80e029469c0594185c41a1a71d11bbf9a03ff",
+          "quote": "The round was led by NEA.",
+          "quote_hash": "b71af8fecfa419d3b561872194cbbfa9fe173fc5b41d81a8acff4f66ee4d4de1"
+        },
+        {
+          "source_id": "FISRC-56235044d28f3cb5",
+          "source_url": "https://www.goodfire.com/blog/our-series-c",
+          "source_title": "We raised $200M to solve interpretability",
+          "source_content_hash": "66da1bb9ab6578d5",
+          "quote": "This round was led by NEA, with participation from Juniper Ventures as well as other new and returning investors.",
+          "quote_hash": "91e26ddfcce3312cc5b317b551ef3ad876014a1d7722b662b6a111d7ac541eb8"
+        },
+        {
           "source_id": "FISRC-88bc6571e1c92680",
           "source_url": "https://www.channelnewsasia.com/business/ai-data-startup-datology-raises-100-million-1-billion-valuation-6615691",
           "source_title": "AI 数据初创公司 Datology 以 10 亿美元估值融资 1 亿美元",
           "source_content_hash": "65bbfcf1b686e2f6a07e29c1fabf2262e3be072f71bf3ae1ccf7629422e950f3",
           "quote": "Bain Capital Ventures and New Enterprise Associates co-led the Series B round.",
           "quote_hash": "8222e8d192382230b698b7f9e517916ae3ce9fab6f53fe182740385fbf506bfc"
-        },
-        {
-          "source_id": "FISRC-24baf68da2c147d6",
-          "source_url": "https://techcrunch.com/2026/11/16/cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months/",
-          "source_title": "网络安全 AI 初创公司 Corma 约 3 个月内估值达 $1B",
-          "source_content_hash": "3528120c072564505d4f49ec4976d8b041972f75c1675308747974fc6d799406",
-          "quote": "has raised a $125 million Series A round at a $1 billion valuation led by NEA",
-          "quote_hash": "78d4dc7c9af5c75d5cdc66fa6d7b783749fabee21e3cc7509dc4ea3472e088f0"
-        },
-        {
-          "source_id": "FISRC-ea7b0f44d05b19b1",
-          "source_url": "https://www.geekwire.com/2026/former-uw-ai-researchers-yejin-choi-and-carlos-guestrin-raise-110m-for-ai-startup-noeri/",
-          "source_title": "前华盛顿大学AI研究员Yejin Choi与Carlos Guestrin为AI初创公司Noeri融资1.1亿美元",
-          "source_content_hash": "29e10db17f2da1980446cbe8ece4fa842305c02feaabceaf6788d1805843b34d",
-          "quote": "Menlo Ventures led the round, with participation from Seattle-based Madrona, Kindred Ventures, Wing Venture Capital and NEA.",
-          "quote_hash": "9555545b6fa225a52eabadfa7ffb693fdb90f5586c15fa9fbe87893e329591be"
         }
       ],
       "last_verified_at": "2026-09-25",
@@ -857,7 +922,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[10].role": {
+        "activities[11].role": {
           "text": "Series C 参投",
           "source_hash": "40d04e04356cbd3cf6d4e583f8da1f4327d1e6750db0b1f0d3397000376f8f4d",
           "provider": "deepseek",
