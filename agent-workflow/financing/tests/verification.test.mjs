@@ -419,3 +419,50 @@ test('cached financing approval retains queued originals until final current-gat
   await verifyPending({...options,capture:forbidden,search:forbidden});
   assert.deepEqual(read(queuePath(options)).entries[url],queued);
 });
+
+for (const prepared of [false,true]) test('accepted source keeps same-body responsible review and round once: prepared='+prepared,async t=>{
+ const options=fixture(t);
+ await collect({reviewSearch:async()=>[],...options,gateway:{search:async()=>[{url,title:'AI company raises funding'}]},feed:async()=>({complete:true,items:[],discovered_count:0,pages:1,failures:[]}),supplements:[],capture});
+ const receipt=read(path.join(options.directory,'collection.json')).captures[url],hash=receipt.content_hash;
+ write(queuePath(options),{entries:{[url]:due({content_hash:hash})}});
+ if(prepared) await verifyPending({...options,capture:forbidden,search:forbidden});
+ const binding={source_url:url,content_hash:hash,reviewed_by:'responsible fact reviewer',reviewed_at:date,reason:'borrower identity remains pending',fact_approval:false};
+ const reviewed=due({content_hash:hash,source_binding:binding,source_identity_reviewed:false,rounds:1,last_fact_review_hash:hash,fact_review_completed:true,review_stage:'fact_conflict_review',next_action:'retain the borrower identity review'});
+ write(queuePath(options),{entries:{[url]:reviewed}});
+ const result=await verifyPending({...options,capture:forbidden,search:forbidden});
+ assert.deepEqual(result.entries[url].source_binding,binding);
+ assert.equal(result.entries[url].last_fact_review_hash,hash);
+ assert.equal(result.entries[url].rounds,1);
+ assert.equal(finishVerification(options).counts.verified,0);
+ assert.deepEqual(read(queuePath(options)).entries[url].source_binding,binding);
+ assert.equal(read(queuePath(options)).entries[url].rounds,1);
+ await verifyPending({...options,capture:forbidden,search:forbidden});
+ assert.equal(finishVerification(options).counts.verified,0);
+ assert.equal(read(queuePath(options)).entries[url].rounds,1);
+});
+test('accepted source cannot reuse a responsible binding for another body hash',async t=>{
+ const options=fixture(t);
+ await collect({reviewSearch:async()=>[],...options,gateway:{search:async()=>[{url,title:'AI company raises funding'}]},feed:async()=>({complete:true,items:[],discovered_count:0,pages:1,failures:[]}),supplements:[],capture});
+ const hash=read(path.join(options.directory,'collection.json')).captures[url].content_hash;
+ write(queuePath(options),{entries:{[url]:due({content_hash:hash,source_identity_reviewed:true,source_binding:{source_url:url,content_hash:'f'.repeat(64),reviewed_by:'older reviewer'},last_fact_review_hash:'f'.repeat(64),fact_review_completed:true})}});
+ const result=await verifyPending({...options,capture:forbidden,search:forbidden});
+ assert.equal(result.entries[url].source_binding,undefined);
+ assert.notEqual(result.entries[url].source_identity_reviewed,true);
+ assert.equal(finishVerification(options).counts.verified,0);
+});
+
+test('accepted capture invalidates a prepared reconciliation for another body hash',async t=>{
+ const options=fixture(t);
+ await collect({reviewSearch:async()=>[],...options,gateway:{search:async()=>[{url,title:'AI company raises funding'}]},feed:async()=>({complete:true,items:[],discovered_count:0,pages:1,failures:[]}),supplements:[],capture});
+ const hash=read(path.join(options.directory,'collection.json')).captures[url].content_hash,oldHash='e'.repeat(64);
+ write(queuePath(options),{entries:{[url]:due({content_hash:hash})}});
+ const stale=await verifyPending({...options,capture:forbidden,search:forbidden});
+ Object.assign(stale.entries[url],{content_hash:oldHash,source_binding:{source_url:url,content_hash:oldHash,reviewed_by:'older reviewer'},source_identity_reviewed:true,last_fact_review_hash:oldHash});
+ write(path.join(options.directory,'verification.json'),stale);
+ write(queuePath(options),{entries:{[url]:due({content_hash:hash})}});
+ const result=await verifyPending({...options,capture:forbidden,search:forbidden});
+ assert.equal(result.entries[url].content_hash,hash);
+ assert.equal(result.entries[url].source_binding,undefined);
+ assert.notEqual(result.entries[url].source_identity_reviewed,true);
+ assert.equal(finishVerification(options).counts.verified,0);
+});

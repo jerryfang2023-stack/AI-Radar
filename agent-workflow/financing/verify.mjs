@@ -127,11 +127,28 @@ export async function verifyPending({ root, directory, backupRoot, date, capture
     // A current collection disposition must reconcile an existing queue item,
     // even when its next retry is not due. Accepted originals still need gates.
     if (queued && ['excluded','accepted'].includes(receipt.status)) {
-      if (state.entries[url]?.collection_reconciled && (!currentReview || state.entries[url].review_hash === digest(currentReview))) return;
+      // Reusing an accepted capture must retain a later responsible review
+      // of this exact body. This restores evidence, never financing approval.
+      const sameReviewedBody = receipt.status === 'accepted' && queued.content_hash === receipt.content_hash
+        && queued.source_binding?.content_hash === receipt.content_hash
+        && queued.source_binding?.source_url === url && queued.source_binding?.reviewed_by;
+      const retainedReview = sameReviewedBody ? Object.fromEntries([
+        'source_binding','source_identity_reviewed','last_fact_review_hash','fact_review_completed',
+        'review_stage','rounds','next_due_date','next_action','owner',
+      ].filter(key=>queued[key]!==undefined).map(key=>[key,queued[key]])) : {};
+      if (state.entries[url]?.collection_reconciled && state.entries[url].content_hash === receipt.content_hash
+        && (!currentReview || state.entries[url].review_hash === digest(currentReview))) {
+        if (sameReviewedBody) {
+          Object.assign(state.entries[url],retainedReview);
+          if (state.entries[url].followup) Object.assign(state.entries[url].followup,retainedReview);
+          write(file,state);
+        }
+        return;
+      }
       processed.add(url);
       const rawIds = receipt.status === 'accepted' ? (readSourceIntake(root,date)?.payload.raw_documents || [])
         .filter(raw => raw.source_url === url && raw.content_hash === receipt.content_hash && collection.raw_ids.includes(raw.raw_id)).map(raw => raw.raw_id) : [];
-      state.entries[url] = {source_url:url, origin_date:queued.origin_date, rounds:queued.rounds || 0,
+      state.entries[url] = {...retainedReview,source_url:url, origin_date:queued.origin_date, rounds:queued.rounds || 0,
         stop_after_date:queued.stop_after_date, title:queued.title || '', checks:pendingChecks(),
         status:receipt.status === 'excluded' ? 'excluded' : rawIds.length ? 'awaiting_fact_review' : 'pending',
         reason:receipt.status === 'excluded' ? `current_collection:${receipt.reason}` : rawIds.length ? 'existing_fact_research_and_taxonomy_gates_required' : 'accepted_source_missing_restore_intake',
