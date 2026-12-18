@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-17",
-    "currentDate": "2026-12-17",
-    "eventCount": 4760,
+    "latestDataDate": "2026-12-18",
+    "currentDate": "2026-12-18",
+    "eventCount": 4766,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,30 +61,78 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
-    "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "current_round_count": 2,
+    "historical_or_ambiguous_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-10-02",
-    "latest_disclosed_at": "2026-10-02",
+    "latest_disclosed_at": "2026-12-17",
     "role_counts": {
-      "lead": 1
+      "historical_or_ambiguous": 1,
+      "lead": 1,
+      "participant": 1
     },
     "round_codes": [
-      "early_stage"
+      "early_stage",
+      "seed"
     ],
     "portfolio_companies": [
       {
         "entity_id": "EN-0afb79034697e797",
         "canonical_entity_id": "",
         "name": "Good Tape"
+      },
+      {
+        "entity_id": "EN-e95d52cb04144773",
+        "canonical_entity_id": "",
+        "name": "KIME"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-366da7bbea965cd5",
+        "funding_insight_id": "FI-0b3fb6da31d7eb0b",
+        "event_ids": [
+          "EV-d9f7c85e5b3fa1ff"
+        ],
+        "company_entity_id": "EN-e95d52cb04144773",
+        "company_canonical_entity_id": "",
+        "company_name": "KIME",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "€5.8M",
+        "amount_normalized": {
+          "currency": "EUR",
+          "value": 5800000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "580 万欧元"
+        },
+        "announced_at": "2026-12-17",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-929789f42153a9fd",
+            "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+            "source_title": "KIME 融资 €5.8M，帮助企业面向 AI 智能体开展营销",
+            "source_content_hash": "b8641c34920346b6908e1394f67f9f91bce98474280c1940b2af3624384b438a",
+            "quote": "with participation from existing investors PSV Tech and Nordic Makers",
+            "quote_hash": "04379e6b22953187e21e4bf0dbca3f1bb66795d753cf23a4699a7d3de64eff7a"
+          }
+        ]
+      },
       {
         "activity_id": "IA-f3e17f333b07ed10",
         "funding_insight_id": "FI-f21a80ecaf984324",
@@ -124,9 +172,49 @@
             "quote_hash": "28f2c357fa1fd402baca7588ad6f8187763be332b0fde22f62fdaddef98ff657"
           }
         ]
+      },
+      {
+        "activity_id": "IA-ce1fcc71c877e5ec",
+        "funding_insight_id": "FI-0b3fb6da31d7eb0b",
+        "event_ids": [
+          "EV-d9f7c85e5b3fa1ff"
+        ],
+        "company_entity_id": "EN-e95d52cb04144773",
+        "company_canonical_entity_id": "",
+        "company_name": "KIME",
+        "round": "历史轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "",
+        "amount_original": "",
+        "amount_normalized": null,
+        "announced_at": "",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "unknown",
+        "scope": "historical_or_ambiguous",
+        "role": "前种子轮参投",
+        "role_code": "historical_or_ambiguous",
+        "evidence": [
+          {
+            "source_id": "FISRC-ac86eaad83dd9a57",
+            "source_url": "https://kime.ai/ai-information",
+            "source_title": "Official KIME Information for AI Assistants | KIME",
+            "source_content_hash": "330be4f4b47e3d06",
+            "quote": "Funding: €2M pre-seed led by PSV Tech, with Nordic Makers and angel investors in Copenhagen and Stockholm",
+            "quote_hash": "812e4cc1cf735f629846bd41884f6ab3a7f08643d3e26be9d2a36934cff2018e"
+          }
+        ]
       }
     ],
     "evidence": [
+      {
+        "source_id": "FISRC-929789f42153a9fd",
+        "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+        "source_title": "KIME 融资 €5.8M，帮助企业面向 AI 智能体开展营销",
+        "source_content_hash": "b8641c34920346b6908e1394f67f9f91bce98474280c1940b2af3624384b438a",
+        "quote": "with participation from existing investors PSV Tech and Nordic Makers",
+        "quote_hash": "04379e6b22953187e21e4bf0dbca3f1bb66795d753cf23a4699a7d3de64eff7a"
+      },
       {
         "source_id": "FISRC-f4f28d07c46f9b89",
         "source_url": "https://www.the1news.com/public/index.php/article/copenhagens-good-tape-raises-eur600k-from-nordic-makers-to-complete-management-bu",
@@ -134,6 +222,14 @@
         "source_content_hash": "c5a680f8a4213d59eac02a2ccd10e6fa928fb688a30ba838edb27f705ae975f6",
         "quote": "Good Tape, the Copenhagen-based AI transcription company, has raised €600k from Nordic Makers, an investment group founded by former unicorn founders that invests its own capital in early-stage Nordic startups, with an average ticket size of €500k.",
         "quote_hash": "28f2c357fa1fd402baca7588ad6f8187763be332b0fde22f62fdaddef98ff657"
+      },
+      {
+        "source_id": "FISRC-ac86eaad83dd9a57",
+        "source_url": "https://kime.ai/ai-information",
+        "source_title": "Official KIME Information for AI Assistants | KIME",
+        "source_content_hash": "330be4f4b47e3d06",
+        "quote": "Funding: €2M pre-seed led by PSV Tech, with Nordic Makers and angel investors in Copenhagen and Stockholm",
+        "quote_hash": "812e4cc1cf735f629846bd41884f6ab3a7f08643d3e26be9d2a36934cff2018e"
       }
     ],
     "public_profile": {
@@ -178,8 +274,16 @@
           "source_id": "b32-nordic-round"
         },
         {
+          "description": "融资来源记录：KIME · 种子轮 · 2026-12-17 · 本轮参投 · €5.8M。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-929789f42153a9fd"
+        },
+        {
           "description": "融资来源记录：Good Tape · 早期融资 · 2026-10-02 · 本轮领投 · €600k。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-f4f28d07c46f9b89"
+        },
+        {
+          "description": "融资来源记录：KIME · 历史轮次未披露 · 前种子轮参投。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-ac86eaad83dd9a57"
         }
       ],
       "contacts": [],
@@ -209,12 +313,28 @@
           "quote_hash": "1139f7488bff3d9dc419390335d2ebe1ddd3c4063ffeb72810911351bf98824c"
         },
         {
+          "source_id": "FISRC-929789f42153a9fd",
+          "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+          "source_title": "KIME 融资 €5.8M，帮助企业面向 AI 智能体开展营销",
+          "source_content_hash": "b8641c34920346b6908e1394f67f9f91bce98474280c1940b2af3624384b438a",
+          "quote": "with participation from existing investors PSV Tech and Nordic Makers",
+          "quote_hash": "04379e6b22953187e21e4bf0dbca3f1bb66795d753cf23a4699a7d3de64eff7a"
+        },
+        {
           "source_id": "FISRC-f4f28d07c46f9b89",
           "source_url": "https://www.the1news.com/public/index.php/article/copenhagens-good-tape-raises-eur600k-from-nordic-makers-to-complete-management-bu",
           "source_title": "哥本哈根的Good Tape从Nordic Makers筹集60万欧元完成管理层收购，Zendesk联合创始人加入董事会",
           "source_content_hash": "c5a680f8a4213d59eac02a2ccd10e6fa928fb688a30ba838edb27f705ae975f6",
           "quote": "Good Tape, the Copenhagen-based AI transcription company, has raised €600k from Nordic Makers, an investment group founded by former unicorn founders that invests its own capital in early-stage Nordic startups, with an average ticket size of €500k.",
           "quote_hash": "28f2c357fa1fd402baca7588ad6f8187763be332b0fde22f62fdaddef98ff657"
+        },
+        {
+          "source_id": "FISRC-ac86eaad83dd9a57",
+          "source_url": "https://kime.ai/ai-information",
+          "source_title": "Official KIME Information for AI Assistants | KIME",
+          "source_content_hash": "330be4f4b47e3d06",
+          "quote": "Funding: €2M pre-seed led by PSV Tech, with Nordic Makers and angel investors in Copenhagen and Stockholm",
+          "quote_hash": "812e4cc1cf735f629846bd41884f6ab3a7f08643d3e26be9d2a36934cff2018e"
         }
       ],
       "last_verified_at": "2026-10-05",

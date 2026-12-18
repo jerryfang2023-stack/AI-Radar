@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-17",
-    "currentDate": "2026-12-17",
-    "eventCount": 4760,
+    "latestDataDate": "2026-12-18",
+    "currentDate": "2026-12-18",
+    "eventCount": 4766,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,22 +61,71 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 0,
+    "current_round_count": 1,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 0,
+    "portfolio_company_count": 1,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
-    "first_disclosed_at": "",
-    "latest_disclosed_at": "",
+    "first_disclosed_at": "2026-12-16",
+    "latest_disclosed_at": "2026-12-16",
     "role_counts": {
-      "historical_or_ambiguous": 1
+      "historical_or_ambiguous": 1,
+      "participant": 1
     },
-    "round_codes": [],
-    "portfolio_companies": [],
+    "round_codes": [
+      "pre_seed"
+    ],
+    "portfolio_companies": [
+      {
+        "entity_id": "EN-fe028ead99374d73",
+        "canonical_entity_id": "",
+        "name": "MemStera"
+      }
+    ],
     "activities": [
+      {
+        "activity_id": "IA-3815b1fc902b82be",
+        "funding_insight_id": "FI-26ed21eabc2b1937",
+        "event_ids": [
+          "EV-7da8b76aaeae04a6"
+        ],
+        "company_entity_id": "EN-fe028ead99374d73",
+        "company_canonical_entity_id": "",
+        "company_name": "MemStera",
+        "round": "预种子轮",
+        "round_code": "pre_seed",
+        "round_original": "Pre-Seed",
+        "amount_original": "€2.5 million",
+        "amount_normalized": {
+          "currency": "EUR",
+          "value": 2500000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "250 万欧元"
+        },
+        "announced_at": "2026-12-16",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-dab5e931e939169a",
+            "source_url": "https://tech.eu/2026/12/16/memstera-raises-eur25m-to-tackle-ais-memory-bottleneck-with-photonic-memory/",
+            "source_title": "MemStera 融资 €2.5M，以光子存储器解决 AI 的内存瓶颈",
+            "source_content_hash": "8cc2ff0ee52c10025d8d75dcdb0919bb1a75581bc81ef8f0ce042fa0421d6aef",
+            "quote": "with participation from PhotonVentures, PhotonDelta and Oost NL",
+            "quote_hash": "96029d3031f28e9f45eb06ebbaa9233a7de60d6d5bebd8c81816f70a9d689b5b"
+          }
+        ]
+      },
       {
         "activity_id": "IA-4e3d9461aa80dd3d",
         "funding_insight_id": "FI-3739ea3ae10f0817",
@@ -112,6 +161,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-dab5e931e939169a",
+        "source_url": "https://tech.eu/2026/12/16/memstera-raises-eur25m-to-tackle-ais-memory-bottleneck-with-photonic-memory/",
+        "source_title": "MemStera 融资 €2.5M，以光子存储器解决 AI 的内存瓶颈",
+        "source_content_hash": "8cc2ff0ee52c10025d8d75dcdb0919bb1a75581bc81ef8f0ce042fa0421d6aef",
+        "quote": "with participation from PhotonVentures, PhotonDelta and Oost NL",
+        "quote_hash": "96029d3031f28e9f45eb06ebbaa9233a7de60d6d5bebd8c81816f70a9d689b5b"
+      },
+      {
         "source_id": "FISRC-c8b02c9c1904bf16",
         "source_url": "https://www.linkedin.com/posts/josepozophotonics_breaking-new-name-and-fast-phase-of-growth-activity-7379090830923575296-98Cv",
         "source_title": "BREAKING: NEW NAME AND FAST PHASE OF GROWTH FOR EINDHOVEN-BASED Photon Bridge. At the ECOC Exhibition 2025, I have just had the opportunity to sit down with the team at Photon Bridge (formerly… | Jose Pozo",
@@ -125,10 +182,14 @@
       "identity_status": "pending_verification",
       "coverage_status": "identity_unverified",
       "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
-      "summary": "PhotonDelta 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 来源未披露日期；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+      "summary": "PhotonDelta 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-12-16；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
       "facts": [],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：MemStera · 预种子轮 · 2026-12-16 · 本轮参投 · €2.5 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-dab5e931e939169a"
+        },
         {
           "description": "融资来源记录：Photon Bridge · 历史轮次未披露 · 种子轮投资方（据Jose Pozo帖文）。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-c8b02c9c1904bf16"
@@ -136,6 +197,14 @@
       ],
       "contacts": [],
       "sources": [
+        {
+          "source_id": "FISRC-dab5e931e939169a",
+          "source_url": "https://tech.eu/2026/12/16/memstera-raises-eur25m-to-tackle-ais-memory-bottleneck-with-photonic-memory/",
+          "source_title": "MemStera 融资 €2.5M，以光子存储器解决 AI 的内存瓶颈",
+          "source_content_hash": "8cc2ff0ee52c10025d8d75dcdb0919bb1a75581bc81ef8f0ce042fa0421d6aef",
+          "quote": "with participation from PhotonVentures, PhotonDelta and Oost NL",
+          "quote_hash": "96029d3031f28e9f45eb06ebbaa9233a7de60d6d5bebd8c81816f70a9d689b5b"
+        },
         {
           "source_id": "FISRC-c8b02c9c1904bf16",
           "source_url": "https://www.linkedin.com/posts/josepozophotonics_breaking-new-name-and-fast-phase-of-growth-activity-7379090830923575296-98Cv",

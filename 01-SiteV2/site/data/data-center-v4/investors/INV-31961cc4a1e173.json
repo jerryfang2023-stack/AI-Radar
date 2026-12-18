@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-17",
-    "currentDate": "2026-12-17",
-    "eventCount": 4760,
+    "latestDataDate": "2026-12-18",
+    "currentDate": "2026-12-18",
+    "eventCount": 4766,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,23 +61,30 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 2,
-    "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 2,
+    "current_round_count": 3,
+    "historical_or_ambiguous_count": 1,
+    "portfolio_company_count": 3,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-10-15",
-    "latest_disclosed_at": "2026-10-15",
+    "latest_disclosed_at": "2026-12-17",
     "role_counts": {
-      "participant": 2
+      "historical_or_ambiguous": 1,
+      "participant": 3
     },
     "round_codes": [
-      "pre_seed"
+      "pre_seed",
+      "seed"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-e95d52cb04144773",
+        "canonical_entity_id": "",
+        "name": "KIME"
+      },
       {
         "entity_id": "EN-26e35b6423a9c420",
         "canonical_entity_id": "",
@@ -90,6 +97,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-0a7ee243e8452bbb",
+        "funding_insight_id": "FI-0b3fb6da31d7eb0b",
+        "event_ids": [
+          "EV-d9f7c85e5b3fa1ff"
+        ],
+        "company_entity_id": "EN-e95d52cb04144773",
+        "company_canonical_entity_id": "",
+        "company_name": "KIME",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "€5.8M",
+        "amount_normalized": {
+          "currency": "EUR",
+          "value": 5800000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "580 万欧元"
+        },
+        "announced_at": "2026-12-17",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-929789f42153a9fd",
+            "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+            "source_title": "KIME 融资 €5.8M，帮助企业面向 AI 智能体开展营销",
+            "source_content_hash": "b8641c34920346b6908e1394f67f9f91bce98474280c1940b2af3624384b438a",
+            "quote": "with participation from existing investors PSV Tech and Nordic Makers",
+            "quote_hash": "04379e6b22953187e21e4bf0dbca3f1bb66795d753cf23a4699a7d3de64eff7a"
+          }
+        ]
+      },
       {
         "activity_id": "IA-095686d48afb5848",
         "funding_insight_id": "FI-e9444b6af8d7b14d",
@@ -169,9 +216,49 @@
             "quote_hash": "54093e60b4c63af9f503ee1aef5b791cfd7058d1b08eb8ef9495cd04e22faa88"
           }
         ]
+      },
+      {
+        "activity_id": "IA-69382d1773377c1f",
+        "funding_insight_id": "FI-0b3fb6da31d7eb0b",
+        "event_ids": [
+          "EV-d9f7c85e5b3fa1ff"
+        ],
+        "company_entity_id": "EN-e95d52cb04144773",
+        "company_canonical_entity_id": "",
+        "company_name": "KIME",
+        "round": "历史轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "",
+        "amount_original": "",
+        "amount_normalized": null,
+        "announced_at": "",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "unknown",
+        "scope": "historical_or_ambiguous",
+        "role": "前种子轮领投",
+        "role_code": "historical_or_ambiguous",
+        "evidence": [
+          {
+            "source_id": "FISRC-ac86eaad83dd9a57",
+            "source_url": "https://kime.ai/ai-information",
+            "source_title": "Official KIME Information for AI Assistants | KIME",
+            "source_content_hash": "330be4f4b47e3d06",
+            "quote": "Funding: €2M pre-seed led by PSV Tech, with Nordic Makers and angel investors in Copenhagen and Stockholm",
+            "quote_hash": "812e4cc1cf735f629846bd41884f6ab3a7f08643d3e26be9d2a36934cff2018e"
+          }
+        ]
       }
     ],
     "evidence": [
+      {
+        "source_id": "FISRC-929789f42153a9fd",
+        "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+        "source_title": "KIME 融资 €5.8M，帮助企业面向 AI 智能体开展营销",
+        "source_content_hash": "b8641c34920346b6908e1394f67f9f91bce98474280c1940b2af3624384b438a",
+        "quote": "with participation from existing investors PSV Tech and Nordic Makers",
+        "quote_hash": "04379e6b22953187e21e4bf0dbca3f1bb66795d753cf23a4699a7d3de64eff7a"
+      },
       {
         "source_id": "FISRC-cb72aaeb2be8d4ae",
         "source_url": "https://www.eu-startups.com/2026/10/oslo-based-ai-native-engineering-firm-solvera-raises-e5-62-million-pre-seed-after-july-2026-launch/",
@@ -187,6 +274,14 @@
         "source_content_hash": "e9625fe0ba6820269680860eddac1c4a579668541cd9174731bad54b362711d8",
         "quote": "The round was led by Seedcamp, with participation from Construct Venture, Inception Fund, Momentum, Obos Ventures, PSV Tech, Sondo, and The Nordic Web Ventures, alongside angel investors including Spacemaker founders Anders Kvåle and Håvard Haukeland.",
         "quote_hash": "54093e60b4c63af9f503ee1aef5b791cfd7058d1b08eb8ef9495cd04e22faa88"
+      },
+      {
+        "source_id": "FISRC-ac86eaad83dd9a57",
+        "source_url": "https://kime.ai/ai-information",
+        "source_title": "Official KIME Information for AI Assistants | KIME",
+        "source_content_hash": "330be4f4b47e3d06",
+        "quote": "Funding: €2M pre-seed led by PSV Tech, with Nordic Makers and angel investors in Copenhagen and Stockholm",
+        "quote_hash": "812e4cc1cf735f629846bd41884f6ab3a7f08643d3e26be9d2a36934cff2018e"
       }
     ],
     "public_profile": {
@@ -194,10 +289,14 @@
       "identity_status": "pending_verification",
       "coverage_status": "identity_unverified",
       "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
-      "summary": "PSV Tech 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-10-15；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+      "summary": "PSV Tech 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-12-17；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
       "facts": [],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：KIME · 种子轮 · 2026-12-17 · 本轮参投 · €5.8M。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-929789f42153a9fd"
+        },
         {
           "description": "融资来源记录：Solvera · 预种子轮 · 2026-10-15 · 本轮参投 · €5.62 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-cb72aaeb2be8d4ae"
@@ -209,6 +308,14 @@
       ],
       "contacts": [],
       "sources": [
+        {
+          "source_id": "FISRC-929789f42153a9fd",
+          "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+          "source_title": "KIME 融资 €5.8M，帮助企业面向 AI 智能体开展营销",
+          "source_content_hash": "b8641c34920346b6908e1394f67f9f91bce98474280c1940b2af3624384b438a",
+          "quote": "with participation from existing investors PSV Tech and Nordic Makers",
+          "quote_hash": "04379e6b22953187e21e4bf0dbca3f1bb66795d753cf23a4699a7d3de64eff7a"
+        },
         {
           "source_id": "FISRC-cb72aaeb2be8d4ae",
           "source_url": "https://www.eu-startups.com/2026/10/oslo-based-ai-native-engineering-firm-solvera-raises-e5-62-million-pre-seed-after-july-2026-launch/",

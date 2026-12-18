@@ -1,11 +1,11 @@
 {
   "meta": {
     "schema_version": "INVESTMENT-INSTITUTION-V1.0",
-    "generated_at": "2026-12-17T03:25:50.207Z",
+    "generated_at": "2026-12-18T00:51:32.253Z",
     "source_contract": "FUNDING-INSIGHT-V1.3",
-    "institution_count": 3908,
-    "evidence_backed_count": 3908,
-    "current_round_activity_count": 5387,
+    "institution_count": 3913,
+    "evidence_backed_count": 3913,
+    "current_round_activity_count": 5396,
     "individual_investor_count": 222,
     "boundary": "融资应用证据投影，不自动写入 Data Center V4 规范实体或 RELATION-V2.1"
   },
@@ -149635,6 +149635,290 @@
       }
     },
     {
+      "id": "INV-31961cc4a1e173",
+      "name": "PSV Tech",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 3,
+      "historical_or_ambiguous_count": 1,
+      "portfolio_company_count": 3,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-10-15",
+      "latest_disclosed_at": "2026-12-17",
+      "role_counts": {
+        "historical_or_ambiguous": 1,
+        "participant": 3
+      },
+      "round_codes": [
+        "pre_seed",
+        "seed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-e95d52cb04144773",
+          "canonical_entity_id": "",
+          "name": "KIME"
+        },
+        {
+          "entity_id": "EN-26e35b6423a9c420",
+          "canonical_entity_id": "",
+          "name": "Solvera"
+        },
+        {
+          "entity_id": "EN-6272c1931f96e1a7",
+          "canonical_entity_id": "",
+          "name": "Solvera"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-0a7ee243e8452bbb",
+          "funding_insight_id": "FI-0b3fb6da31d7eb0b",
+          "event_ids": [
+            "EV-d9f7c85e5b3fa1ff"
+          ],
+          "company_entity_id": "EN-e95d52cb04144773",
+          "company_canonical_entity_id": "",
+          "company_name": "KIME",
+          "round": "种子轮",
+          "round_code": "seed",
+          "round_original": "种子轮",
+          "amount_original": "€5.8M",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 5800000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "580 万欧元"
+          },
+          "announced_at": "2026-12-17",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-929789f42153a9fd",
+              "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+              "source_title": "KIME 融资 €5.8M，帮助企业面向 AI 智能体开展营销",
+              "source_content_hash": "b8641c34920346b6908e1394f67f9f91bce98474280c1940b2af3624384b438a",
+              "quote": "with participation from existing investors PSV Tech and Nordic Makers",
+              "quote_hash": "04379e6b22953187e21e4bf0dbca3f1bb66795d753cf23a4699a7d3de64eff7a"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-095686d48afb5848",
+          "funding_insight_id": "FI-e9444b6af8d7b14d",
+          "event_ids": [
+            "EV-6f076ff496f7652e"
+          ],
+          "company_entity_id": "EN-26e35b6423a9c420",
+          "company_canonical_entity_id": "",
+          "company_name": "Solvera",
+          "round": "预种子轮",
+          "round_code": "pre_seed",
+          "round_original": "预种子轮",
+          "amount_original": "€5.62 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 5620000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "562 万欧元"
+          },
+          "announced_at": "2026-10-15",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-cb72aaeb2be8d4ae",
+              "source_url": "https://www.eu-startups.com/2026/10/oslo-based-ai-native-engineering-firm-solvera-raises-e5-62-million-pre-seed-after-july-2026-launch/",
+              "source_title": "奥斯陆 AI 原生工程公司 Solvera 在 2026 年 7 月成立后完成 562 万欧元 pre-Seed 轮融资",
+              "source_content_hash": "42416a1b210c0a2b36635c440cb3296b6317d3e9cc83426dcf19b4feab0279a4",
+              "quote": "The round was led by Seedcamp, with participation from Construct Venture, Inception Fund, Momentum, Obos Ventures, PSV Tech, Sondo, and The Nordic Web Ventures",
+              "quote_hash": "1051394e86c7f6047f44988bf049ad2633b024d2d4a7897cbd68e15440f11e52"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-5387551e6104f99a",
+          "funding_insight_id": "FI-e8917ea053bc2f16",
+          "event_ids": [
+            "EV-3a09e2f76f792423"
+          ],
+          "company_entity_id": "EN-6272c1931f96e1a7",
+          "company_canonical_entity_id": "",
+          "company_name": "Solvera",
+          "round": "预种子轮",
+          "round_code": "pre_seed",
+          "round_original": "预种子轮",
+          "amount_original": "$6.3 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 6300000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "630 万美元"
+          },
+          "announced_at": "2026-10-15",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-536d9e1eb424a584",
+              "source_url": "https://tech.eu/2026/10/15/solvera-raises-63m-to-scale-the-ai-native-engineering-firm/",
+              "source_title": "Solvera 融资 630 万美元，以扩展 AI 原生工程公司",
+              "source_content_hash": "e9625fe0ba6820269680860eddac1c4a579668541cd9174731bad54b362711d8",
+              "quote": "The round was led by Seedcamp, with participation from Construct Venture, Inception Fund, Momentum, Obos Ventures, PSV Tech, Sondo, and The Nordic Web Ventures, alongside angel investors including Spacemaker founders Anders Kvåle and Håvard Haukeland.",
+              "quote_hash": "54093e60b4c63af9f503ee1aef5b791cfd7058d1b08eb8ef9495cd04e22faa88"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-69382d1773377c1f",
+          "funding_insight_id": "FI-0b3fb6da31d7eb0b",
+          "event_ids": [
+            "EV-d9f7c85e5b3fa1ff"
+          ],
+          "company_entity_id": "EN-e95d52cb04144773",
+          "company_canonical_entity_id": "",
+          "company_name": "KIME",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "前种子轮领投",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-ac86eaad83dd9a57",
+              "source_url": "https://kime.ai/ai-information",
+              "source_title": "Official KIME Information for AI Assistants | KIME",
+              "source_content_hash": "330be4f4b47e3d06",
+              "quote": "Funding: €2M pre-seed led by PSV Tech, with Nordic Makers and angel investors in Copenhagen and Stockholm",
+              "quote_hash": "812e4cc1cf735f629846bd41884f6ab3a7f08643d3e26be9d2a36934cff2018e"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-929789f42153a9fd",
+          "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+          "source_title": "KIME 融资 €5.8M，帮助企业面向 AI 智能体开展营销",
+          "source_content_hash": "b8641c34920346b6908e1394f67f9f91bce98474280c1940b2af3624384b438a",
+          "quote": "with participation from existing investors PSV Tech and Nordic Makers",
+          "quote_hash": "04379e6b22953187e21e4bf0dbca3f1bb66795d753cf23a4699a7d3de64eff7a"
+        },
+        {
+          "source_id": "FISRC-cb72aaeb2be8d4ae",
+          "source_url": "https://www.eu-startups.com/2026/10/oslo-based-ai-native-engineering-firm-solvera-raises-e5-62-million-pre-seed-after-july-2026-launch/",
+          "source_title": "奥斯陆 AI 原生工程公司 Solvera 在 2026 年 7 月成立后完成 562 万欧元 pre-Seed 轮融资",
+          "source_content_hash": "42416a1b210c0a2b36635c440cb3296b6317d3e9cc83426dcf19b4feab0279a4",
+          "quote": "The round was led by Seedcamp, with participation from Construct Venture, Inception Fund, Momentum, Obos Ventures, PSV Tech, Sondo, and The Nordic Web Ventures",
+          "quote_hash": "1051394e86c7f6047f44988bf049ad2633b024d2d4a7897cbd68e15440f11e52"
+        },
+        {
+          "source_id": "FISRC-536d9e1eb424a584",
+          "source_url": "https://tech.eu/2026/10/15/solvera-raises-63m-to-scale-the-ai-native-engineering-firm/",
+          "source_title": "Solvera 融资 630 万美元，以扩展 AI 原生工程公司",
+          "source_content_hash": "e9625fe0ba6820269680860eddac1c4a579668541cd9174731bad54b362711d8",
+          "quote": "The round was led by Seedcamp, with participation from Construct Venture, Inception Fund, Momentum, Obos Ventures, PSV Tech, Sondo, and The Nordic Web Ventures, alongside angel investors including Spacemaker founders Anders Kvåle and Håvard Haukeland.",
+          "quote_hash": "54093e60b4c63af9f503ee1aef5b791cfd7058d1b08eb8ef9495cd04e22faa88"
+        },
+        {
+          "source_id": "FISRC-ac86eaad83dd9a57",
+          "source_url": "https://kime.ai/ai-information",
+          "source_title": "Official KIME Information for AI Assistants | KIME",
+          "source_content_hash": "330be4f4b47e3d06",
+          "quote": "Funding: €2M pre-seed led by PSV Tech, with Nordic Makers and angel investors in Copenhagen and Stockholm",
+          "quote_hash": "812e4cc1cf735f629846bd41884f6ab3a7f08643d3e26be9d2a36934cff2018e"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "PSV Tech 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-12-17；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：KIME · 种子轮 · 2026-12-17 · 本轮参投 · €5.8M。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-929789f42153a9fd"
+          },
+          {
+            "description": "融资来源记录：Solvera · 预种子轮 · 2026-10-15 · 本轮参投 · €5.62 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-cb72aaeb2be8d4ae"
+          },
+          {
+            "description": "融资来源记录：Solvera · 预种子轮 · 2026-10-15 · 本轮参投 · $6.3 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-536d9e1eb424a584"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-929789f42153a9fd",
+            "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+            "source_title": "KIME 融资 €5.8M，帮助企业面向 AI 智能体开展营销",
+            "source_content_hash": "b8641c34920346b6908e1394f67f9f91bce98474280c1940b2af3624384b438a",
+            "quote": "with participation from existing investors PSV Tech and Nordic Makers",
+            "quote_hash": "04379e6b22953187e21e4bf0dbca3f1bb66795d753cf23a4699a7d3de64eff7a"
+          },
+          {
+            "source_id": "FISRC-cb72aaeb2be8d4ae",
+            "source_url": "https://www.eu-startups.com/2026/10/oslo-based-ai-native-engineering-firm-solvera-raises-e5-62-million-pre-seed-after-july-2026-launch/",
+            "source_title": "奥斯陆 AI 原生工程公司 Solvera 在 2026 年 7 月成立后完成 562 万欧元 pre-Seed 轮融资",
+            "source_content_hash": "42416a1b210c0a2b36635c440cb3296b6317d3e9cc83426dcf19b4feab0279a4",
+            "quote": "The round was led by Seedcamp, with participation from Construct Venture, Inception Fund, Momentum, Obos Ventures, PSV Tech, Sondo, and The Nordic Web Ventures",
+            "quote_hash": "1051394e86c7f6047f44988bf049ad2633b024d2d4a7897cbd68e15440f11e52"
+          },
+          {
+            "source_id": "FISRC-536d9e1eb424a584",
+            "source_url": "https://tech.eu/2026/10/15/solvera-raises-63m-to-scale-the-ai-native-engineering-firm/",
+            "source_title": "Solvera 融资 630 万美元，以扩展 AI 原生工程公司",
+            "source_content_hash": "e9625fe0ba6820269680860eddac1c4a579668541cd9174731bad54b362711d8",
+            "quote": "The round was led by Seedcamp, with participation from Construct Venture, Inception Fund, Momentum, Obos Ventures, PSV Tech, Sondo, and The Nordic Web Ventures, alongside angel investors including Spacemaker founders Anders Kvåle and Håvard Haukeland.",
+            "quote_hash": "54093e60b4c63af9f503ee1aef5b791cfd7058d1b08eb8ef9495cd04e22faa88"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
       "id": "INV-d78ac57accd6bd",
       "name": "Alpha Wave Global",
       "aliases": [],
@@ -199345,6 +199629,562 @@
       }
     },
     {
+      "id": "INV-e6d28cdcf20093",
+      "name": "Nordic Makers",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 2,
+      "historical_or_ambiguous_count": 1,
+      "portfolio_company_count": 2,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-10-02",
+      "latest_disclosed_at": "2026-12-17",
+      "role_counts": {
+        "historical_or_ambiguous": 1,
+        "lead": 1,
+        "participant": 1
+      },
+      "round_codes": [
+        "early_stage",
+        "seed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-0afb79034697e797",
+          "canonical_entity_id": "",
+          "name": "Good Tape"
+        },
+        {
+          "entity_id": "EN-e95d52cb04144773",
+          "canonical_entity_id": "",
+          "name": "KIME"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-366da7bbea965cd5",
+          "funding_insight_id": "FI-0b3fb6da31d7eb0b",
+          "event_ids": [
+            "EV-d9f7c85e5b3fa1ff"
+          ],
+          "company_entity_id": "EN-e95d52cb04144773",
+          "company_canonical_entity_id": "",
+          "company_name": "KIME",
+          "round": "种子轮",
+          "round_code": "seed",
+          "round_original": "种子轮",
+          "amount_original": "€5.8M",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 5800000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "580 万欧元"
+          },
+          "announced_at": "2026-12-17",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-929789f42153a9fd",
+              "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+              "source_title": "KIME 融资 €5.8M，帮助企业面向 AI 智能体开展营销",
+              "source_content_hash": "b8641c34920346b6908e1394f67f9f91bce98474280c1940b2af3624384b438a",
+              "quote": "with participation from existing investors PSV Tech and Nordic Makers",
+              "quote_hash": "04379e6b22953187e21e4bf0dbca3f1bb66795d753cf23a4699a7d3de64eff7a"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-f3e17f333b07ed10",
+          "funding_insight_id": "FI-f21a80ecaf984324",
+          "event_ids": [
+            "EV-c680e02a02703c11"
+          ],
+          "company_entity_id": "EN-0afb79034697e797",
+          "company_canonical_entity_id": "",
+          "company_name": "Good Tape",
+          "round": "早期融资",
+          "round_code": "early_stage",
+          "round_original": "早期融资",
+          "amount_original": "€600k",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 600000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "60 万欧元"
+          },
+          "announced_at": "2026-10-02",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮领投",
+          "role_code": "lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-f4f28d07c46f9b89",
+              "source_url": "https://www.the1news.com/public/index.php/article/copenhagens-good-tape-raises-eur600k-from-nordic-makers-to-complete-management-bu",
+              "source_title": "哥本哈根的Good Tape从Nordic Makers筹集60万欧元完成管理层收购，Zendesk联合创始人加入董事会",
+              "source_content_hash": "c5a680f8a4213d59eac02a2ccd10e6fa928fb688a30ba838edb27f705ae975f6",
+              "quote": "Good Tape, the Copenhagen-based AI transcription company, has raised €600k from Nordic Makers, an investment group founded by former unicorn founders that invests its own capital in early-stage Nordic startups, with an average ticket size of €500k.",
+              "quote_hash": "28f2c357fa1fd402baca7588ad6f8187763be332b0fde22f62fdaddef98ff657"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-ce1fcc71c877e5ec",
+          "funding_insight_id": "FI-0b3fb6da31d7eb0b",
+          "event_ids": [
+            "EV-d9f7c85e5b3fa1ff"
+          ],
+          "company_entity_id": "EN-e95d52cb04144773",
+          "company_canonical_entity_id": "",
+          "company_name": "KIME",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "前种子轮参投",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-ac86eaad83dd9a57",
+              "source_url": "https://kime.ai/ai-information",
+              "source_title": "Official KIME Information for AI Assistants | KIME",
+              "source_content_hash": "330be4f4b47e3d06",
+              "quote": "Funding: €2M pre-seed led by PSV Tech, with Nordic Makers and angel investors in Copenhagen and Stockholm",
+              "quote_hash": "812e4cc1cf735f629846bd41884f6ab3a7f08643d3e26be9d2a36934cff2018e"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-929789f42153a9fd",
+          "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+          "source_title": "KIME 融资 €5.8M，帮助企业面向 AI 智能体开展营销",
+          "source_content_hash": "b8641c34920346b6908e1394f67f9f91bce98474280c1940b2af3624384b438a",
+          "quote": "with participation from existing investors PSV Tech and Nordic Makers",
+          "quote_hash": "04379e6b22953187e21e4bf0dbca3f1bb66795d753cf23a4699a7d3de64eff7a"
+        },
+        {
+          "source_id": "FISRC-f4f28d07c46f9b89",
+          "source_url": "https://www.the1news.com/public/index.php/article/copenhagens-good-tape-raises-eur600k-from-nordic-makers-to-complete-management-bu",
+          "source_title": "哥本哈根的Good Tape从Nordic Makers筹集60万欧元完成管理层收购，Zendesk联合创始人加入董事会",
+          "source_content_hash": "c5a680f8a4213d59eac02a2ccd10e6fa928fb688a30ba838edb27f705ae975f6",
+          "quote": "Good Tape, the Copenhagen-based AI transcription company, has raised €600k from Nordic Makers, an investment group founded by former unicorn founders that invests its own capital in early-stage Nordic startups, with an average ticket size of €500k.",
+          "quote_hash": "28f2c357fa1fd402baca7588ad6f8187763be332b0fde22f62fdaddef98ff657"
+        },
+        {
+          "source_id": "FISRC-ac86eaad83dd9a57",
+          "source_url": "https://kime.ai/ai-information",
+          "source_title": "Official KIME Information for AI Assistants | KIME",
+          "source_content_hash": "330be4f4b47e3d06",
+          "quote": "Funding: €2M pre-seed led by PSV Tech, with Nordic Makers and angel investors in Copenhagen and Stockholm",
+          "quote_hash": "812e4cc1cf735f629846bd41884f6ab3a7f08643d3e26be9d2a36934cff2018e"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "researched",
+        "coverage_note": "投资策略为官网自述；Good Tape 为公开融资案例，不代表完整投资组合。",
+        "summary": "Nordic Makers 官网称其由有创业经历的投资人组成并使用自有资金投资；其公开策略为向北欧 B2B 软件种子前及种子轮项目投资约 €500K–€1M。",
+        "facts": [
+          {
+            "field": "investment_approach",
+            "label": "投资方式",
+            "value": "官网称由创业者以自有资金投资",
+            "source_id": "b32-nordic-about"
+          },
+          {
+            "field": "investment_stage",
+            "label": "投资阶段",
+            "value": [
+              "Pre-seed",
+              "Seed"
+            ],
+            "source_id": "b32-nordic-about"
+          },
+          {
+            "field": "investment_geography_and_sector",
+            "label": "地域与领域",
+            "value": "北欧 B2B 软件",
+            "source_id": "b32-nordic-about"
+          },
+          {
+            "field": "typical_ticket",
+            "label": "官网披露的单笔投资区间",
+            "value": "€500K–€1M",
+            "source_id": "b32-nordic-about"
+          }
+        ],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "The1news 报道 Nordic Makers 向 Good Tape 投资 €600K 完成管理层收购；并称 Alexander Aghassipour 代表 Nordic Makers 领投。",
+            "source_id": "b32-nordic-round"
+          },
+          {
+            "description": "融资来源记录：KIME · 种子轮 · 2026-12-17 · 本轮参投 · €5.8M。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-929789f42153a9fd"
+          },
+          {
+            "description": "融资来源记录：Good Tape · 早期融资 · 2026-10-02 · 本轮领投 · €600k。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-f4f28d07c46f9b89"
+          },
+          {
+            "description": "融资来源记录：KIME · 历史轮次未披露 · 前种子轮参投。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-ac86eaad83dd9a57"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "b32-nordic-about",
+            "source_url": "https://www.nordicmakers.vc/",
+            "source_title": "Nordic Makers | Investing in Nordic Startups",
+            "source_content_hash": "9f275a6feefdef467cbe706b590771338c531de89615738f3e152f9c7096f8e2",
+            "quote": "We are not venture capitalists. We are entrepreneurs who have built 🦄🦄🦄 and now invest our own money.",
+            "quote_hash": "daeb19fa556b15d08fff9c3734a59225b7aaf39a22eb9394a0d81b6c18896a64"
+          },
+          {
+            "source_id": "b32-nordic-ticket",
+            "source_url": "https://www.nordicmakers.vc/",
+            "source_title": "Nordic Makers | Investing in Nordic Startups",
+            "source_content_hash": "9f275a6feefdef467cbe706b590771338c531de89615738f3e152f9c7096f8e2",
+            "quote": "We invest €500K to €1M in Nordic B2B software companies in pre-seed/seed stage.",
+            "quote_hash": "9c84f94c32a806f7ed079c6b56eaf0807a3f8b96d0b528ba0bf74a26a4f78651"
+          },
+          {
+            "source_id": "b32-nordic-round",
+            "source_url": "https://www.the1news.com/public/index.php/article/copenhagens-good-tape-raises-eur600k-from-nordic-makers-to-complete-management-bu",
+            "source_title": "Copenhagen&#039;s Good Tape raises €600k from Nordic Makers to complete management buy-out, Zendesk co-founder joins board",
+            "source_content_hash": "3fd4b87bd319990f6b5bc27a36b1295a8eee1d13bd455295a3dfd68678d51fa6",
+            "quote": "Good Tape, the Copenhagen-based AI transcription company, has raised €600k from Nordic Makers,",
+            "quote_hash": "1139f7488bff3d9dc419390335d2ebe1ddd3c4063ffeb72810911351bf98824c"
+          },
+          {
+            "source_id": "FISRC-929789f42153a9fd",
+            "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+            "source_title": "KIME 融资 €5.8M，帮助企业面向 AI 智能体开展营销",
+            "source_content_hash": "b8641c34920346b6908e1394f67f9f91bce98474280c1940b2af3624384b438a",
+            "quote": "with participation from existing investors PSV Tech and Nordic Makers",
+            "quote_hash": "04379e6b22953187e21e4bf0dbca3f1bb66795d753cf23a4699a7d3de64eff7a"
+          },
+          {
+            "source_id": "FISRC-f4f28d07c46f9b89",
+            "source_url": "https://www.the1news.com/public/index.php/article/copenhagens-good-tape-raises-eur600k-from-nordic-makers-to-complete-management-bu",
+            "source_title": "哥本哈根的Good Tape从Nordic Makers筹集60万欧元完成管理层收购，Zendesk联合创始人加入董事会",
+            "source_content_hash": "c5a680f8a4213d59eac02a2ccd10e6fa928fb688a30ba838edb27f705ae975f6",
+            "quote": "Good Tape, the Copenhagen-based AI transcription company, has raised €600k from Nordic Makers, an investment group founded by former unicorn founders that invests its own capital in early-stage Nordic startups, with an average ticket size of €500k.",
+            "quote_hash": "28f2c357fa1fd402baca7588ad6f8187763be332b0fde22f62fdaddef98ff657"
+          },
+          {
+            "source_id": "FISRC-ac86eaad83dd9a57",
+            "source_url": "https://kime.ai/ai-information",
+            "source_title": "Official KIME Information for AI Assistants | KIME",
+            "source_content_hash": "330be4f4b47e3d06",
+            "quote": "Funding: €2M pre-seed led by PSV Tech, with Nordic Makers and angel investors in Copenhagen and Stockholm",
+            "quote_hash": "812e4cc1cf735f629846bd41884f6ab3a7f08643d3e26be9d2a36934cff2018e"
+          }
+        ],
+        "last_verified_at": "2026-10-05",
+        "current_roles": [],
+        "career": [],
+        "education": [],
+        "experience_summary": ""
+      }
+    },
+    {
+      "id": "INV-1409f784cb829b",
+      "name": "Riccardo Zacconi",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 2,
+      "historical_or_ambiguous_count": 1,
+      "portfolio_company_count": 2,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-06-23",
+      "latest_disclosed_at": "2026-12-17",
+      "role_counts": {
+        "historical_or_ambiguous": 1,
+        "participant": 2
+      },
+      "round_codes": [
+        "pre_seed",
+        "seed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-7739ab95840a9771",
+          "canonical_entity_id": "",
+          "name": "Fika Jobs"
+        },
+        {
+          "entity_id": "EN-e95d52cb04144773",
+          "canonical_entity_id": "",
+          "name": "KIME"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-f3372e556f82573d",
+          "funding_insight_id": "FI-0b3fb6da31d7eb0b",
+          "event_ids": [
+            "EV-d9f7c85e5b3fa1ff"
+          ],
+          "company_entity_id": "EN-e95d52cb04144773",
+          "company_canonical_entity_id": "",
+          "company_name": "KIME",
+          "round": "种子轮",
+          "round_code": "seed",
+          "round_original": "种子轮",
+          "amount_original": "€5.8M",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 5800000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "580 万欧元"
+          },
+          "announced_at": "2026-12-17",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-929789f42153a9fd",
+              "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+              "source_title": "KIME 融资 €5.8M，帮助企业面向 AI 智能体开展营销",
+              "source_content_hash": "b8641c34920346b6908e1394f67f9f91bce98474280c1940b2af3624384b438a",
+              "quote": "as well as a group of European angel investors that include Riccardo Zacconi, founder of King",
+              "quote_hash": "da974564b266d444e7ed76ee1911156f15461e4cf2da1a37b9be2f3038cbaeaa"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-061c5ce7ccdc661a",
+          "funding_insight_id": "FI-d3860d0e25fdc9de",
+          "event_ids": [
+            "EV-acd351e09a0f0ec3"
+          ],
+          "company_entity_id": "EN-7739ab95840a9771",
+          "company_canonical_entity_id": "",
+          "company_name": "Fika Jobs",
+          "round": "预种子轮",
+          "round_code": "pre_seed",
+          "round_original": "pre-seed",
+          "amount_original": "$4 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 4000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "400 万美元"
+          },
+          "announced_at": "2026-06-23",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-5228f73ab8dc8458",
+              "source_url": "https://techcrunch.com/2026/06/23/fika-jobs-raises-4m-to-build-a-video-first-hiring-platform-where-ai-agents-interview-candidates",
+              "source_title": "Fika Jobs 融资 400 万美元，打造视频优先招聘平台，由 AI 智能体面试候选人",
+              "source_content_hash": "7be1badf9ed5c01086fc6545fdef59c2a8fb2cedbb848fb9ec3e53cece53e559",
+              "quote": "The round was led by Luminar Ventures, with participation from Alliance VC and King co-founders Sebastian Knutsson and Riccardo Zacconi",
+              "quote_hash": "95e9e6c90dca9ce4709247d5b84ca596f0bc265c26c8bf9e155bc4813c3c1b9b"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-3232d8794ac80406",
+          "funding_insight_id": "FI-2e950814f9b8e7c4",
+          "event_ids": [
+            "EV-303422b99649f7c1"
+          ],
+          "company_entity_id": "EN-27b79c20fe655299",
+          "company_canonical_entity_id": "",
+          "company_name": "Barbican SAS, operating as Netsec",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "既有投资方",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-193d32011c8f49a3",
+              "source_url": "https://cdn-website.partechpartners.com/news/netsec-raises-more-than-10m-to-grow-its-ai-native-solution-for-cybersecurity-and-it",
+              "source_title": "NETSEC 融资超 1000 万美元，以扩展其面向网络安全和 IT 的 AI 原生解决方案",
+              "source_content_hash": "16595269d4ed5b3e5deb201d259913dbc005ea968b6998567e27ac4a4e5ff88c",
+              "quote": "Netsec's investor base also includes Riccardo Zacconi, Kima Ventures, Ithaca Investments, Vento, Vito Lomele, Everywhere Ventures, and a group of angel investors from the cybersecurity and technology sectors.",
+              "quote_hash": "4b43f463904dccba1ec39e46a024f2936fb8cdeb10871b808a3c206ea0036c3b"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-929789f42153a9fd",
+          "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+          "source_title": "KIME 融资 €5.8M，帮助企业面向 AI 智能体开展营销",
+          "source_content_hash": "b8641c34920346b6908e1394f67f9f91bce98474280c1940b2af3624384b438a",
+          "quote": "as well as a group of European angel investors that include Riccardo Zacconi, founder of King",
+          "quote_hash": "da974564b266d444e7ed76ee1911156f15461e4cf2da1a37b9be2f3038cbaeaa"
+        },
+        {
+          "source_id": "FISRC-5228f73ab8dc8458",
+          "source_url": "https://techcrunch.com/2026/06/23/fika-jobs-raises-4m-to-build-a-video-first-hiring-platform-where-ai-agents-interview-candidates",
+          "source_title": "Fika Jobs 融资 400 万美元，打造视频优先招聘平台，由 AI 智能体面试候选人",
+          "source_content_hash": "7be1badf9ed5c01086fc6545fdef59c2a8fb2cedbb848fb9ec3e53cece53e559",
+          "quote": "The round was led by Luminar Ventures, with participation from Alliance VC and King co-founders Sebastian Knutsson and Riccardo Zacconi",
+          "quote_hash": "95e9e6c90dca9ce4709247d5b84ca596f0bc265c26c8bf9e155bc4813c3c1b9b"
+        },
+        {
+          "source_id": "FISRC-193d32011c8f49a3",
+          "source_url": "https://cdn-website.partechpartners.com/news/netsec-raises-more-than-10m-to-grow-its-ai-native-solution-for-cybersecurity-and-it",
+          "source_title": "NETSEC 融资超 1000 万美元，以扩展其面向网络安全和 IT 的 AI 原生解决方案",
+          "source_content_hash": "16595269d4ed5b3e5deb201d259913dbc005ea968b6998567e27ac4a4e5ff88c",
+          "quote": "Netsec's investor base also includes Riccardo Zacconi, Kima Ventures, Ithaca Investments, Vento, Vito Lomele, Everywhere Ventures, and a group of angel investors from the cybersecurity and technology sectors.",
+          "quote_hash": "4b43f463904dccba1ec39e46a024f2936fb8cdeb10871b808a3c206ea0036c3b"
+        }
+      ],
+      "public_profile": {
+        "summary": "SEC 文件及 Activision Blizzard 的收购公告确认 Riccardo Zacconi 曾任 King Digital Entertainment 联合创始人及 CEO。已核验材料没有确认其当前职务或可归属的个人投资组合。",
+        "facts": [
+          {
+            "field": "historical_identity",
+            "label": "SEC 文件披露的历史身份",
+            "value": "King Digital Entertainment 的 F-1 文件以 CEO 与联合创始人身份标注 Riccardo Zacconi。",
+            "source_id": "PROFILE-1409f784cb829b-1"
+          },
+          {
+            "field": "historical_role_at_acquisition",
+            "label": "收购公告披露的历史职务",
+            "value": "Activision Blizzard 2016 年完成收购公告时，Riccardo Zacconi 仍被列为 King CEO。",
+            "source_id": "PROFILE-S-INV-1409f784cb829b-2"
+          }
+        ],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：KIME · 种子轮 · 2026-12-17 · 本轮参投 · €5.8M。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-929789f42153a9fd"
+          },
+          {
+            "description": "融资来源记录：Fika Jobs · 预种子轮 · 2026-06-23 · 本轮参投 · $4 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-5228f73ab8dc8458"
+          },
+          {
+            "description": "融资来源记录：Barbican SAS, operating as Netsec · 历史轮次未披露 · 既有投资方。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-193d32011c8f49a3"
+          }
+        ],
+        "profile_type": "person",
+        "identity_status": "verified",
+        "coverage_status": "researched",
+        "coverage_note": "本档案仅记录官方文件能够确认的历史身份。King CEO 身份来自 2014 年 SEC 文件和 2016 年收购公告；没有据此推断现职或投资活动。",
+        "current_roles": [],
+        "career": [],
+        "education": [],
+        "experience_summary": "",
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "PROFILE-1409f784cb829b-1",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1580732/000119312514094529/d564433df1a.htm",
+            "source_title": "Amendment No. 1 to Form F-1",
+            "source_content_hash": "e6c5df82dcb6402e8dbd9ecc4a889c849f52e4d24eef533b88e53c6db717449f",
+            "quote": "A MESSAGE FROM KING CEO AND CO-FOUNDER, RICCARDO ZACCONI",
+            "quote_hash": "ad3839027bf71f227ad971034c744e94276832782571704c53d1c9c72e98bc26"
+          },
+          {
+            "source_id": "PROFILE-S-INV-1409f784cb829b-2",
+            "source_url": "https://investor.activision.com/node/22586",
+            "source_title": "Activision Blizzard | Activision Blizzard completes King Acquisition",
+            "source_content_hash": "d2f9bb498488274511a07125920bb7090a505ff9f304727348422ad012267cf5",
+            "quote": "Riccardo Zacconi, Chief Executive Officer of King, said",
+            "quote_hash": "0254000e8531bebb66dd915476742df73dbef9082cc253b0501fcf9d055f3944"
+          },
+          {
+            "source_id": "FISRC-929789f42153a9fd",
+            "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+            "source_title": "KIME 融资 €5.8M，帮助企业面向 AI 智能体开展营销",
+            "source_content_hash": "b8641c34920346b6908e1394f67f9f91bce98474280c1940b2af3624384b438a",
+            "quote": "as well as a group of European angel investors that include Riccardo Zacconi, founder of King",
+            "quote_hash": "da974564b266d444e7ed76ee1911156f15461e4cf2da1a37b9be2f3038cbaeaa"
+          },
+          {
+            "source_id": "FISRC-5228f73ab8dc8458",
+            "source_url": "https://techcrunch.com/2026/06/23/fika-jobs-raises-4m-to-build-a-video-first-hiring-platform-where-ai-agents-interview-candidates",
+            "source_title": "Fika Jobs 融资 400 万美元，打造视频优先招聘平台，由 AI 智能体面试候选人",
+            "source_content_hash": "7be1badf9ed5c01086fc6545fdef59c2a8fb2cedbb848fb9ec3e53cece53e559",
+            "quote": "The round was led by Luminar Ventures, with participation from Alliance VC and King co-founders Sebastian Knutsson and Riccardo Zacconi",
+            "quote_hash": "95e9e6c90dca9ce4709247d5b84ca596f0bc265c26c8bf9e155bc4813c3c1b9b"
+          },
+          {
+            "source_id": "FISRC-193d32011c8f49a3",
+            "source_url": "https://cdn-website.partechpartners.com/news/netsec-raises-more-than-10m-to-grow-its-ai-native-solution-for-cybersecurity-and-it",
+            "source_title": "NETSEC 融资超 1000 万美元，以扩展其面向网络安全和 IT 的 AI 原生解决方案",
+            "source_content_hash": "16595269d4ed5b3e5deb201d259913dbc005ea968b6998567e27ac4a4e5ff88c",
+            "quote": "Netsec's investor base also includes Riccardo Zacconi, Kima Ventures, Ithaca Investments, Vento, Vito Lomele, Everywhere Ventures, and a group of angel investors from the cybersecurity and technology sectors.",
+            "quote_hash": "4b43f463904dccba1ec39e46a024f2936fb8cdeb10871b808a3c206ea0036c3b"
+          }
+        ],
+        "last_verified_at": "2026-10-04"
+      }
+    },
+    {
       "id": "INV-5add952afdfd36",
       "name": "Avenir Growth",
       "aliases": [],
@@ -237094,183 +237934,6 @@
             "quote_hash": "ee883417a031275a2e636abc8aaf716d3876a4f1261c447d94e96fb0ce68441f"
           }
         ]
-      }
-    },
-    {
-      "id": "INV-31961cc4a1e173",
-      "name": "PSV Tech",
-      "aliases": [],
-      "canonical_entity_id": null,
-      "investor_kind": "unverified_investor",
-      "investor_kind_label": "投资方（类型待核验）",
-      "classification_confidence": "unverified",
-      "collection_status": "evidence_backed",
-      "current_round_count": 2,
-      "historical_or_ambiguous_count": 0,
-      "portfolio_company_count": 2,
-      "market_regions": [
-        "GLOBAL"
-      ],
-      "china_market_activity_count": 0,
-      "china_market_company_count": 0,
-      "first_disclosed_at": "2026-10-15",
-      "latest_disclosed_at": "2026-10-15",
-      "role_counts": {
-        "participant": 2
-      },
-      "round_codes": [
-        "pre_seed"
-      ],
-      "portfolio_companies": [
-        {
-          "entity_id": "EN-26e35b6423a9c420",
-          "canonical_entity_id": "",
-          "name": "Solvera"
-        },
-        {
-          "entity_id": "EN-6272c1931f96e1a7",
-          "canonical_entity_id": "",
-          "name": "Solvera"
-        }
-      ],
-      "activities": [
-        {
-          "activity_id": "IA-095686d48afb5848",
-          "funding_insight_id": "FI-e9444b6af8d7b14d",
-          "event_ids": [
-            "EV-6f076ff496f7652e"
-          ],
-          "company_entity_id": "EN-26e35b6423a9c420",
-          "company_canonical_entity_id": "",
-          "company_name": "Solvera",
-          "round": "预种子轮",
-          "round_code": "pre_seed",
-          "round_original": "预种子轮",
-          "amount_original": "€5.62 million",
-          "amount_normalized": {
-            "currency": "EUR",
-            "value": 5620000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "562 万欧元"
-          },
-          "announced_at": "2026-10-15",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant",
-          "evidence": [
-            {
-              "source_id": "FISRC-cb72aaeb2be8d4ae",
-              "source_url": "https://www.eu-startups.com/2026/10/oslo-based-ai-native-engineering-firm-solvera-raises-e5-62-million-pre-seed-after-july-2026-launch/",
-              "source_title": "奥斯陆 AI 原生工程公司 Solvera 在 2026 年 7 月成立后完成 562 万欧元 pre-Seed 轮融资",
-              "source_content_hash": "42416a1b210c0a2b36635c440cb3296b6317d3e9cc83426dcf19b4feab0279a4",
-              "quote": "The round was led by Seedcamp, with participation from Construct Venture, Inception Fund, Momentum, Obos Ventures, PSV Tech, Sondo, and The Nordic Web Ventures",
-              "quote_hash": "1051394e86c7f6047f44988bf049ad2633b024d2d4a7897cbd68e15440f11e52"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-5387551e6104f99a",
-          "funding_insight_id": "FI-e8917ea053bc2f16",
-          "event_ids": [
-            "EV-3a09e2f76f792423"
-          ],
-          "company_entity_id": "EN-6272c1931f96e1a7",
-          "company_canonical_entity_id": "",
-          "company_name": "Solvera",
-          "round": "预种子轮",
-          "round_code": "pre_seed",
-          "round_original": "预种子轮",
-          "amount_original": "$6.3 million",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 6300000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "630 万美元"
-          },
-          "announced_at": "2026-10-15",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant",
-          "evidence": [
-            {
-              "source_id": "FISRC-536d9e1eb424a584",
-              "source_url": "https://tech.eu/2026/10/15/solvera-raises-63m-to-scale-the-ai-native-engineering-firm/",
-              "source_title": "Solvera 融资 630 万美元，以扩展 AI 原生工程公司",
-              "source_content_hash": "e9625fe0ba6820269680860eddac1c4a579668541cd9174731bad54b362711d8",
-              "quote": "The round was led by Seedcamp, with participation from Construct Venture, Inception Fund, Momentum, Obos Ventures, PSV Tech, Sondo, and The Nordic Web Ventures, alongside angel investors including Spacemaker founders Anders Kvåle and Håvard Haukeland.",
-              "quote_hash": "54093e60b4c63af9f503ee1aef5b791cfd7058d1b08eb8ef9495cd04e22faa88"
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "source_id": "FISRC-cb72aaeb2be8d4ae",
-          "source_url": "https://www.eu-startups.com/2026/10/oslo-based-ai-native-engineering-firm-solvera-raises-e5-62-million-pre-seed-after-july-2026-launch/",
-          "source_title": "奥斯陆 AI 原生工程公司 Solvera 在 2026 年 7 月成立后完成 562 万欧元 pre-Seed 轮融资",
-          "source_content_hash": "42416a1b210c0a2b36635c440cb3296b6317d3e9cc83426dcf19b4feab0279a4",
-          "quote": "The round was led by Seedcamp, with participation from Construct Venture, Inception Fund, Momentum, Obos Ventures, PSV Tech, Sondo, and The Nordic Web Ventures",
-          "quote_hash": "1051394e86c7f6047f44988bf049ad2633b024d2d4a7897cbd68e15440f11e52"
-        },
-        {
-          "source_id": "FISRC-536d9e1eb424a584",
-          "source_url": "https://tech.eu/2026/10/15/solvera-raises-63m-to-scale-the-ai-native-engineering-firm/",
-          "source_title": "Solvera 融资 630 万美元，以扩展 AI 原生工程公司",
-          "source_content_hash": "e9625fe0ba6820269680860eddac1c4a579668541cd9174731bad54b362711d8",
-          "quote": "The round was led by Seedcamp, with participation from Construct Venture, Inception Fund, Momentum, Obos Ventures, PSV Tech, Sondo, and The Nordic Web Ventures, alongside angel investors including Spacemaker founders Anders Kvåle and Håvard Haukeland.",
-          "quote_hash": "54093e60b4c63af9f503ee1aef5b791cfd7058d1b08eb8ef9495cd04e22faa88"
-        }
-      ],
-      "public_profile": {
-        "profile_type": "unverified",
-        "identity_status": "pending_verification",
-        "coverage_status": "identity_unverified",
-        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
-        "summary": "PSV Tech 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-10-15；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
-        "facts": [],
-        "milestones": [],
-        "track_record": [
-          {
-            "description": "融资来源记录：Solvera · 预种子轮 · 2026-10-15 · 本轮参投 · €5.62 million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-cb72aaeb2be8d4ae"
-          },
-          {
-            "description": "融资来源记录：Solvera · 预种子轮 · 2026-10-15 · 本轮参投 · $6.3 million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-536d9e1eb424a584"
-          }
-        ],
-        "contacts": [],
-        "sources": [
-          {
-            "source_id": "FISRC-cb72aaeb2be8d4ae",
-            "source_url": "https://www.eu-startups.com/2026/10/oslo-based-ai-native-engineering-firm-solvera-raises-e5-62-million-pre-seed-after-july-2026-launch/",
-            "source_title": "奥斯陆 AI 原生工程公司 Solvera 在 2026 年 7 月成立后完成 562 万欧元 pre-Seed 轮融资",
-            "source_content_hash": "42416a1b210c0a2b36635c440cb3296b6317d3e9cc83426dcf19b4feab0279a4",
-            "quote": "The round was led by Seedcamp, with participation from Construct Venture, Inception Fund, Momentum, Obos Ventures, PSV Tech, Sondo, and The Nordic Web Ventures",
-            "quote_hash": "1051394e86c7f6047f44988bf049ad2633b024d2d4a7897cbd68e15440f11e52"
-          },
-          {
-            "source_id": "FISRC-536d9e1eb424a584",
-            "source_url": "https://tech.eu/2026/10/15/solvera-raises-63m-to-scale-the-ai-native-engineering-firm/",
-            "source_title": "Solvera 融资 630 万美元，以扩展 AI 原生工程公司",
-            "source_content_hash": "e9625fe0ba6820269680860eddac1c4a579668541cd9174731bad54b362711d8",
-            "quote": "The round was led by Seedcamp, with participation from Construct Venture, Inception Fund, Momentum, Obos Ventures, PSV Tech, Sondo, and The Nordic Web Ventures, alongside angel investors including Spacemaker founders Anders Kvåle and Håvard Haukeland.",
-            "quote_hash": "54093e60b4c63af9f503ee1aef5b791cfd7058d1b08eb8ef9495cd04e22faa88"
-          }
-        ],
-        "last_verified_at": "2026-10-06"
       }
     },
     {
@@ -306488,6 +307151,283 @@
       }
     },
     {
+      "id": "INV-23f52e31968475",
+      "name": "HGT Invest",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 1,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-17",
+      "latest_disclosed_at": "2026-12-17",
+      "role_counts": {
+        "historical_or_ambiguous": 1,
+        "lead": 1
+      },
+      "round_codes": [
+        "follow_on"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-8b5d3ac8dc893cad",
+          "canonical_entity_id": "",
+          "name": "OAASIS"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-03f5e1c0c8fb0165",
+          "funding_insight_id": "FI-ecce92532ff465c6",
+          "event_ids": [
+            "EV-882e977b5fc25abc"
+          ],
+          "company_entity_id": "EN-8b5d3ac8dc893cad",
+          "company_canonical_entity_id": "",
+          "company_name": "OAASIS",
+          "round": "后续发行",
+          "round_code": "follow_on",
+          "round_original": "后续发行",
+          "amount_original": "€4.5 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 4500000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "450 万欧元"
+          },
+          "announced_at": "2026-12-17",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮领投",
+          "role_code": "lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-4d032da3bbe5df8f",
+              "source_url": "https://dealroom.co/news/182772-oaasis-raises-4-5m-to-scale-ai-supply-chain-planning-across-europe-and-u/",
+              "source_title": "OAASIS raises €4.5M to scale AI supply chain planning across Europe and US",
+              "source_content_hash": "05b716ea934f0518",
+              "quote": "has raised €4.5 million in follow-on funding led by HGT Invest",
+              "quote_hash": "dd1e2e434f92662fa149e23548bc237ace161da1cfac8d03e76b2f93482371e4"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-58f21f383c1d8a53",
+          "funding_insight_id": "FI-ecce92532ff465c6",
+          "event_ids": [
+            "EV-882e977b5fc25abc"
+          ],
+          "company_entity_id": "EN-8b5d3ac8dc893cad",
+          "company_canonical_entity_id": "",
+          "company_name": "OAASIS",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "此前 €2.9 million 轮次投资方",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-bbf7e2e2574d6d11",
+              "source_url": "https://tech.eu/2026/12/17/oaasis-raises-eur45m-to-scale-ai-native-supply-chain-planning/",
+              "source_title": "OAASIS 融资 €4.5M，以扩展 AI 原生供应链规划",
+              "source_content_hash": "5a03e0c767b14eb9a078fa29faa59143fe723bf66f7d32dc790c15096dbcdae2",
+              "quote": "HGT Invest also participated in the company's previous €2.9 million funding round",
+              "quote_hash": "648eebb82ccba180ae1e5f99a469adc0cd7796e5602c54ed968f59ca23480b0d"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-4d032da3bbe5df8f",
+          "source_url": "https://dealroom.co/news/182772-oaasis-raises-4-5m-to-scale-ai-supply-chain-planning-across-europe-and-u/",
+          "source_title": "OAASIS raises €4.5M to scale AI supply chain planning across Europe and US",
+          "source_content_hash": "05b716ea934f0518",
+          "quote": "has raised €4.5 million in follow-on funding led by HGT Invest",
+          "quote_hash": "dd1e2e434f92662fa149e23548bc237ace161da1cfac8d03e76b2f93482371e4"
+        },
+        {
+          "source_id": "FISRC-bbf7e2e2574d6d11",
+          "source_url": "https://tech.eu/2026/12/17/oaasis-raises-eur45m-to-scale-ai-native-supply-chain-planning/",
+          "source_title": "OAASIS 融资 €4.5M，以扩展 AI 原生供应链规划",
+          "source_content_hash": "5a03e0c767b14eb9a078fa29faa59143fe723bf66f7d32dc790c15096dbcdae2",
+          "quote": "HGT Invest also participated in the company's previous €2.9 million funding round",
+          "quote_hash": "648eebb82ccba180ae1e5f99a469adc0cd7796e5602c54ed968f59ca23480b0d"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "HGT Invest 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-17；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：OAASIS · 后续发行 · 2026-12-17 · 本轮领投 · €4.5 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-4d032da3bbe5df8f"
+          },
+          {
+            "description": "融资来源记录：OAASIS · 历史轮次未披露 · 此前 €2.9 million 轮次投资方。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-bbf7e2e2574d6d11"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-4d032da3bbe5df8f",
+            "source_url": "https://dealroom.co/news/182772-oaasis-raises-4-5m-to-scale-ai-supply-chain-planning-across-europe-and-u/",
+            "source_title": "OAASIS raises €4.5M to scale AI supply chain planning across Europe and US",
+            "source_content_hash": "05b716ea934f0518",
+            "quote": "has raised €4.5 million in follow-on funding led by HGT Invest",
+            "quote_hash": "dd1e2e434f92662fa149e23548bc237ace161da1cfac8d03e76b2f93482371e4"
+          },
+          {
+            "source_id": "FISRC-bbf7e2e2574d6d11",
+            "source_url": "https://tech.eu/2026/12/17/oaasis-raises-eur45m-to-scale-ai-native-supply-chain-planning/",
+            "source_title": "OAASIS 融资 €4.5M，以扩展 AI 原生供应链规划",
+            "source_content_hash": "5a03e0c767b14eb9a078fa29faa59143fe723bf66f7d32dc790c15096dbcdae2",
+            "quote": "HGT Invest also participated in the company's previous €2.9 million funding round",
+            "quote_hash": "648eebb82ccba180ae1e5f99a469adc0cd7796e5602c54ed968f59ca23480b0d"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-62885b7b497899",
+      "name": "Seed Capital",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-17",
+      "latest_disclosed_at": "2026-12-17",
+      "role_counts": {
+        "lead": 1
+      },
+      "round_codes": [
+        "seed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-e95d52cb04144773",
+          "canonical_entity_id": "",
+          "name": "KIME"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-9f52d9aced9a79dc",
+          "funding_insight_id": "FI-0b3fb6da31d7eb0b",
+          "event_ids": [
+            "EV-d9f7c85e5b3fa1ff"
+          ],
+          "company_entity_id": "EN-e95d52cb04144773",
+          "company_canonical_entity_id": "",
+          "company_name": "KIME",
+          "round": "种子轮",
+          "round_code": "seed",
+          "round_original": "种子轮",
+          "amount_original": "€5.8M",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 5800000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "580 万欧元"
+          },
+          "announced_at": "2026-12-17",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮领投",
+          "role_code": "lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-929789f42153a9fd",
+              "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+              "source_title": "KIME 融资 €5.8M，帮助企业面向 AI 智能体开展营销",
+              "source_content_hash": "b8641c34920346b6908e1394f67f9f91bce98474280c1940b2af3624384b438a",
+              "quote": "Agentic operating system KIME has raised €5.8M in seed funding, led by Seed Capital",
+              "quote_hash": "cddb343ceecf6786600cd8ad71a8918e93339d9ef6ab27d59d9577682860f40b"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-929789f42153a9fd",
+          "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+          "source_title": "KIME 融资 €5.8M，帮助企业面向 AI 智能体开展营销",
+          "source_content_hash": "b8641c34920346b6908e1394f67f9f91bce98474280c1940b2af3624384b438a",
+          "quote": "Agentic operating system KIME has raised €5.8M in seed funding, led by Seed Capital",
+          "quote_hash": "cddb343ceecf6786600cd8ad71a8918e93339d9ef6ab27d59d9577682860f40b"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "Seed Capital 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-17；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：KIME · 种子轮 · 2026-12-17 · 本轮领投 · €5.8M。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-929789f42153a9fd"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-929789f42153a9fd",
+            "source_url": "https://tech.eu/2026/12/17/kime-raises-eur58m-to-help-companies-market-to-ai-agents/",
+            "source_title": "KIME 融资 €5.8M，帮助企业面向 AI 智能体开展营销",
+            "source_content_hash": "b8641c34920346b6908e1394f67f9f91bce98474280c1940b2af3624384b438a",
+            "quote": "Agentic operating system KIME has raised €5.8M in seed funding, led by Seed Capital",
+            "quote_hash": "cddb343ceecf6786600cd8ad71a8918e93339d9ef6ab27d59d9577682860f40b"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
       "id": "INV-4ab744acaa9c9c",
       "name": "Capital International Investors",
       "aliases": [],
@@ -307241,6 +308181,507 @@
             "source_content_hash": "4383081f19073d11",
             "quote": "with additional participation from Capital Research Global Investors, Capital International Investors, Alpha Wave Global, ICONIQ, GS Alternatives, Avenir Growth, D1 Capital Partners, 8VC, Franklin Templeton, Morgan Stanley Investment Management, Ontario Teachers' Pension Plan, Fidelity Management & Research, GIC, funds and accounts managed by BlackRock, D. E. Shaw Ventures, and other new and existing investors",
             "quote_hash": "95978db4f157ed09ed27e03c87520acd944e4e3dee8081a6c018c652562ac439"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-7142bd95def8eb",
+      "name": "Oost NL",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-16",
+      "latest_disclosed_at": "2026-12-16",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "pre_seed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-fe028ead99374d73",
+          "canonical_entity_id": "",
+          "name": "MemStera"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-5da8fabf6615d89f",
+          "funding_insight_id": "FI-26ed21eabc2b1937",
+          "event_ids": [
+            "EV-7da8b76aaeae04a6"
+          ],
+          "company_entity_id": "EN-fe028ead99374d73",
+          "company_canonical_entity_id": "",
+          "company_name": "MemStera",
+          "round": "预种子轮",
+          "round_code": "pre_seed",
+          "round_original": "Pre-Seed",
+          "amount_original": "€2.5 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 2500000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "250 万欧元"
+          },
+          "announced_at": "2026-12-16",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-dab5e931e939169a",
+              "source_url": "https://tech.eu/2026/12/16/memstera-raises-eur25m-to-tackle-ais-memory-bottleneck-with-photonic-memory/",
+              "source_title": "MemStera 融资 €2.5M，以光子存储器解决 AI 的内存瓶颈",
+              "source_content_hash": "8cc2ff0ee52c10025d8d75dcdb0919bb1a75581bc81ef8f0ce042fa0421d6aef",
+              "quote": "with participation from PhotonVentures, PhotonDelta and Oost NL, which invested through the Innovation and Energy Fund Gelderland (IEG), a fund of the Province of Gelderland.",
+              "quote_hash": "8c1431df0bf77ed4b0d849b47f06defc50c8a12cd1e99c62c7fd7c5aab1a697f"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-dab5e931e939169a",
+          "source_url": "https://tech.eu/2026/12/16/memstera-raises-eur25m-to-tackle-ais-memory-bottleneck-with-photonic-memory/",
+          "source_title": "MemStera 融资 €2.5M，以光子存储器解决 AI 的内存瓶颈",
+          "source_content_hash": "8cc2ff0ee52c10025d8d75dcdb0919bb1a75581bc81ef8f0ce042fa0421d6aef",
+          "quote": "with participation from PhotonVentures, PhotonDelta and Oost NL, which invested through the Innovation and Energy Fund Gelderland (IEG), a fund of the Province of Gelderland.",
+          "quote_hash": "8c1431df0bf77ed4b0d849b47f06defc50c8a12cd1e99c62c7fd7c5aab1a697f"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "Oost NL 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-12-16；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：MemStera · 预种子轮 · 2026-12-16 · 本轮参投 · €2.5 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-dab5e931e939169a"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-dab5e931e939169a",
+            "source_url": "https://tech.eu/2026/12/16/memstera-raises-eur25m-to-tackle-ais-memory-bottleneck-with-photonic-memory/",
+            "source_title": "MemStera 融资 €2.5M，以光子存储器解决 AI 的内存瓶颈",
+            "source_content_hash": "8cc2ff0ee52c10025d8d75dcdb0919bb1a75581bc81ef8f0ce042fa0421d6aef",
+            "quote": "with participation from PhotonVentures, PhotonDelta and Oost NL, which invested through the Innovation and Energy Fund Gelderland (IEG), a fund of the Province of Gelderland.",
+            "quote_hash": "8c1431df0bf77ed4b0d849b47f06defc50c8a12cd1e99c62c7fd7c5aab1a697f"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-18de4d26eb2912",
+      "name": "PhotonDelta",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 1,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-16",
+      "latest_disclosed_at": "2026-12-16",
+      "role_counts": {
+        "historical_or_ambiguous": 1,
+        "participant": 1
+      },
+      "round_codes": [
+        "pre_seed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-fe028ead99374d73",
+          "canonical_entity_id": "",
+          "name": "MemStera"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-3815b1fc902b82be",
+          "funding_insight_id": "FI-26ed21eabc2b1937",
+          "event_ids": [
+            "EV-7da8b76aaeae04a6"
+          ],
+          "company_entity_id": "EN-fe028ead99374d73",
+          "company_canonical_entity_id": "",
+          "company_name": "MemStera",
+          "round": "预种子轮",
+          "round_code": "pre_seed",
+          "round_original": "Pre-Seed",
+          "amount_original": "€2.5 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 2500000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "250 万欧元"
+          },
+          "announced_at": "2026-12-16",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-dab5e931e939169a",
+              "source_url": "https://tech.eu/2026/12/16/memstera-raises-eur25m-to-tackle-ais-memory-bottleneck-with-photonic-memory/",
+              "source_title": "MemStera 融资 €2.5M，以光子存储器解决 AI 的内存瓶颈",
+              "source_content_hash": "8cc2ff0ee52c10025d8d75dcdb0919bb1a75581bc81ef8f0ce042fa0421d6aef",
+              "quote": "with participation from PhotonVentures, PhotonDelta and Oost NL",
+              "quote_hash": "96029d3031f28e9f45eb06ebbaa9233a7de60d6d5bebd8c81816f70a9d689b5b"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-4e3d9461aa80dd3d",
+          "funding_insight_id": "FI-3739ea3ae10f0817",
+          "event_ids": [
+            "EV-fd1294db2784991c"
+          ],
+          "company_entity_id": "EN-0e5db06740d51f41",
+          "company_canonical_entity_id": "",
+          "company_name": "Photon Bridge",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "种子轮投资方（据Jose Pozo帖文）",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-c8b02c9c1904bf16",
+              "source_url": "https://www.linkedin.com/posts/josepozophotonics_breaking-new-name-and-fast-phase-of-growth-activity-7379090830923575296-98Cv",
+              "source_title": "BREAKING: NEW NAME AND FAST PHASE OF GROWTH FOR EINDHOVEN-BASED Photon Bridge. At the ECOC Exhibition 2025, I have just had the opportunity to sit down with the team at Photon Bridge (formerly… | Jose Pozo",
+              "source_content_hash": "4942d58336957d74",
+              "quote": "With €4.75M in seed funding (Innovation Industries, Faber, Brabantse Ontwikkelings Maatschappij (BOM) = Brabant Development Agency & PhotonDelta)",
+              "quote_hash": "5fe3127fd3944dcb9e0c160672b7b83f7aa0f0ca603bfe5055a6d01ad651e05f"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-dab5e931e939169a",
+          "source_url": "https://tech.eu/2026/12/16/memstera-raises-eur25m-to-tackle-ais-memory-bottleneck-with-photonic-memory/",
+          "source_title": "MemStera 融资 €2.5M，以光子存储器解决 AI 的内存瓶颈",
+          "source_content_hash": "8cc2ff0ee52c10025d8d75dcdb0919bb1a75581bc81ef8f0ce042fa0421d6aef",
+          "quote": "with participation from PhotonVentures, PhotonDelta and Oost NL",
+          "quote_hash": "96029d3031f28e9f45eb06ebbaa9233a7de60d6d5bebd8c81816f70a9d689b5b"
+        },
+        {
+          "source_id": "FISRC-c8b02c9c1904bf16",
+          "source_url": "https://www.linkedin.com/posts/josepozophotonics_breaking-new-name-and-fast-phase-of-growth-activity-7379090830923575296-98Cv",
+          "source_title": "BREAKING: NEW NAME AND FAST PHASE OF GROWTH FOR EINDHOVEN-BASED Photon Bridge. At the ECOC Exhibition 2025, I have just had the opportunity to sit down with the team at Photon Bridge (formerly… | Jose Pozo",
+          "source_content_hash": "4942d58336957d74",
+          "quote": "With €4.75M in seed funding (Innovation Industries, Faber, Brabantse Ontwikkelings Maatschappij (BOM) = Brabant Development Agency & PhotonDelta)",
+          "quote_hash": "5fe3127fd3944dcb9e0c160672b7b83f7aa0f0ca603bfe5055a6d01ad651e05f"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "PhotonDelta 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-12-16；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：MemStera · 预种子轮 · 2026-12-16 · 本轮参投 · €2.5 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-dab5e931e939169a"
+          },
+          {
+            "description": "融资来源记录：Photon Bridge · 历史轮次未披露 · 种子轮投资方（据Jose Pozo帖文）。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-c8b02c9c1904bf16"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-dab5e931e939169a",
+            "source_url": "https://tech.eu/2026/12/16/memstera-raises-eur25m-to-tackle-ais-memory-bottleneck-with-photonic-memory/",
+            "source_title": "MemStera 融资 €2.5M，以光子存储器解决 AI 的内存瓶颈",
+            "source_content_hash": "8cc2ff0ee52c10025d8d75dcdb0919bb1a75581bc81ef8f0ce042fa0421d6aef",
+            "quote": "with participation from PhotonVentures, PhotonDelta and Oost NL",
+            "quote_hash": "96029d3031f28e9f45eb06ebbaa9233a7de60d6d5bebd8c81816f70a9d689b5b"
+          },
+          {
+            "source_id": "FISRC-c8b02c9c1904bf16",
+            "source_url": "https://www.linkedin.com/posts/josepozophotonics_breaking-new-name-and-fast-phase-of-growth-activity-7379090830923575296-98Cv",
+            "source_title": "BREAKING: NEW NAME AND FAST PHASE OF GROWTH FOR EINDHOVEN-BASED Photon Bridge. At the ECOC Exhibition 2025, I have just had the opportunity to sit down with the team at Photon Bridge (formerly… | Jose Pozo",
+            "source_content_hash": "4942d58336957d74",
+            "quote": "With €4.75M in seed funding (Innovation Industries, Faber, Brabantse Ontwikkelings Maatschappij (BOM) = Brabant Development Agency & PhotonDelta)",
+            "quote_hash": "5fe3127fd3944dcb9e0c160672b7b83f7aa0f0ca603bfe5055a6d01ad651e05f"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-4f83892fbcf5f7",
+      "name": "PhotonVentures",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-16",
+      "latest_disclosed_at": "2026-12-16",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "pre_seed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-fe028ead99374d73",
+          "canonical_entity_id": "",
+          "name": "MemStera"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-b372cd0f89489744",
+          "funding_insight_id": "FI-26ed21eabc2b1937",
+          "event_ids": [
+            "EV-7da8b76aaeae04a6"
+          ],
+          "company_entity_id": "EN-fe028ead99374d73",
+          "company_canonical_entity_id": "",
+          "company_name": "MemStera",
+          "round": "预种子轮",
+          "round_code": "pre_seed",
+          "round_original": "Pre-Seed",
+          "amount_original": "€2.5 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 2500000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "250 万欧元"
+          },
+          "announced_at": "2026-12-16",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-dab5e931e939169a",
+              "source_url": "https://tech.eu/2026/12/16/memstera-raises-eur25m-to-tackle-ais-memory-bottleneck-with-photonic-memory/",
+              "source_title": "MemStera 融资 €2.5M，以光子存储器解决 AI 的内存瓶颈",
+              "source_content_hash": "8cc2ff0ee52c10025d8d75dcdb0919bb1a75581bc81ef8f0ce042fa0421d6aef",
+              "quote": "with participation from PhotonVentures, PhotonDelta and Oost NL",
+              "quote_hash": "96029d3031f28e9f45eb06ebbaa9233a7de60d6d5bebd8c81816f70a9d689b5b"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-dab5e931e939169a",
+          "source_url": "https://tech.eu/2026/12/16/memstera-raises-eur25m-to-tackle-ais-memory-bottleneck-with-photonic-memory/",
+          "source_title": "MemStera 融资 €2.5M，以光子存储器解决 AI 的内存瓶颈",
+          "source_content_hash": "8cc2ff0ee52c10025d8d75dcdb0919bb1a75581bc81ef8f0ce042fa0421d6aef",
+          "quote": "with participation from PhotonVentures, PhotonDelta and Oost NL",
+          "quote_hash": "96029d3031f28e9f45eb06ebbaa9233a7de60d6d5bebd8c81816f70a9d689b5b"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "PhotonVentures 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-16；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：MemStera · 预种子轮 · 2026-12-16 · 本轮参投 · €2.5 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-dab5e931e939169a"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-dab5e931e939169a",
+            "source_url": "https://tech.eu/2026/12/16/memstera-raises-eur25m-to-tackle-ais-memory-bottleneck-with-photonic-memory/",
+            "source_title": "MemStera 融资 €2.5M，以光子存储器解决 AI 的内存瓶颈",
+            "source_content_hash": "8cc2ff0ee52c10025d8d75dcdb0919bb1a75581bc81ef8f0ce042fa0421d6aef",
+            "quote": "with participation from PhotonVentures, PhotonDelta and Oost NL",
+            "quote_hash": "96029d3031f28e9f45eb06ebbaa9233a7de60d6d5bebd8c81816f70a9d689b5b"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-3c5035b9eb181e",
+      "name": "Positron Ventures",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-16",
+      "latest_disclosed_at": "2026-12-16",
+      "role_counts": {
+        "lead": 1
+      },
+      "round_codes": [
+        "pre_seed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-fe028ead99374d73",
+          "canonical_entity_id": "",
+          "name": "MemStera"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-3288b3cf286a443d",
+          "funding_insight_id": "FI-26ed21eabc2b1937",
+          "event_ids": [
+            "EV-7da8b76aaeae04a6"
+          ],
+          "company_entity_id": "EN-fe028ead99374d73",
+          "company_canonical_entity_id": "",
+          "company_name": "MemStera",
+          "round": "预种子轮",
+          "round_code": "pre_seed",
+          "round_original": "Pre-Seed",
+          "amount_original": "€2.5 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 2500000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "250 万欧元"
+          },
+          "announced_at": "2026-12-16",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮领投",
+          "role_code": "lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-dab5e931e939169a",
+              "source_url": "https://tech.eu/2026/12/16/memstera-raises-eur25m-to-tackle-ais-memory-bottleneck-with-photonic-memory/",
+              "source_title": "MemStera 融资 €2.5M，以光子存储器解决 AI 的内存瓶颈",
+              "source_content_hash": "8cc2ff0ee52c10025d8d75dcdb0919bb1a75581bc81ef8f0ce042fa0421d6aef",
+              "quote": "The round was led by Positron Ventures",
+              "quote_hash": "3de3b4ed9c2c980bbc941b9069332bafb5185ca709ac12d1dab7b22d3262cdaf"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-dab5e931e939169a",
+          "source_url": "https://tech.eu/2026/12/16/memstera-raises-eur25m-to-tackle-ais-memory-bottleneck-with-photonic-memory/",
+          "source_title": "MemStera 融资 €2.5M，以光子存储器解决 AI 的内存瓶颈",
+          "source_content_hash": "8cc2ff0ee52c10025d8d75dcdb0919bb1a75581bc81ef8f0ce042fa0421d6aef",
+          "quote": "The round was led by Positron Ventures",
+          "quote_hash": "3de3b4ed9c2c980bbc941b9069332bafb5185ca709ac12d1dab7b22d3262cdaf"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "Positron Ventures 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-16；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：MemStera · 预种子轮 · 2026-12-16 · 本轮领投 · €2.5 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-dab5e931e939169a"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-dab5e931e939169a",
+            "source_url": "https://tech.eu/2026/12/16/memstera-raises-eur25m-to-tackle-ais-memory-bottleneck-with-photonic-memory/",
+            "source_title": "MemStera 融资 €2.5M，以光子存储器解决 AI 的内存瓶颈",
+            "source_content_hash": "8cc2ff0ee52c10025d8d75dcdb0919bb1a75581bc81ef8f0ce042fa0421d6aef",
+            "quote": "The round was led by Positron Ventures",
+            "quote_hash": "3de3b4ed9c2c980bbc941b9069332bafb5185ca709ac12d1dab7b22d3262cdaf"
           }
         ],
         "last_verified_at": "2026-10-06"
@@ -399600,178 +401041,6 @@
           }
         ],
         "last_verified_at": "2026-10-04"
-      }
-    },
-    {
-      "id": "INV-e6d28cdcf20093",
-      "name": "Nordic Makers",
-      "aliases": [],
-      "canonical_entity_id": null,
-      "investor_kind": "unverified_investor",
-      "investor_kind_label": "投资方（类型待核验）",
-      "classification_confidence": "unverified",
-      "collection_status": "evidence_backed",
-      "current_round_count": 1,
-      "historical_or_ambiguous_count": 0,
-      "portfolio_company_count": 1,
-      "market_regions": [
-        "GLOBAL"
-      ],
-      "china_market_activity_count": 0,
-      "china_market_company_count": 0,
-      "first_disclosed_at": "2026-10-02",
-      "latest_disclosed_at": "2026-10-02",
-      "role_counts": {
-        "lead": 1
-      },
-      "round_codes": [
-        "early_stage"
-      ],
-      "portfolio_companies": [
-        {
-          "entity_id": "EN-0afb79034697e797",
-          "canonical_entity_id": "",
-          "name": "Good Tape"
-        }
-      ],
-      "activities": [
-        {
-          "activity_id": "IA-f3e17f333b07ed10",
-          "funding_insight_id": "FI-f21a80ecaf984324",
-          "event_ids": [
-            "EV-c680e02a02703c11"
-          ],
-          "company_entity_id": "EN-0afb79034697e797",
-          "company_canonical_entity_id": "",
-          "company_name": "Good Tape",
-          "round": "早期融资",
-          "round_code": "early_stage",
-          "round_original": "早期融资",
-          "amount_original": "€600k",
-          "amount_normalized": {
-            "currency": "EUR",
-            "value": 600000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "60 万欧元"
-          },
-          "announced_at": "2026-10-02",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮领投",
-          "role_code": "lead",
-          "evidence": [
-            {
-              "source_id": "FISRC-f4f28d07c46f9b89",
-              "source_url": "https://www.the1news.com/public/index.php/article/copenhagens-good-tape-raises-eur600k-from-nordic-makers-to-complete-management-bu",
-              "source_title": "哥本哈根的Good Tape从Nordic Makers筹集60万欧元完成管理层收购，Zendesk联合创始人加入董事会",
-              "source_content_hash": "c5a680f8a4213d59eac02a2ccd10e6fa928fb688a30ba838edb27f705ae975f6",
-              "quote": "Good Tape, the Copenhagen-based AI transcription company, has raised €600k from Nordic Makers, an investment group founded by former unicorn founders that invests its own capital in early-stage Nordic startups, with an average ticket size of €500k.",
-              "quote_hash": "28f2c357fa1fd402baca7588ad6f8187763be332b0fde22f62fdaddef98ff657"
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "source_id": "FISRC-f4f28d07c46f9b89",
-          "source_url": "https://www.the1news.com/public/index.php/article/copenhagens-good-tape-raises-eur600k-from-nordic-makers-to-complete-management-bu",
-          "source_title": "哥本哈根的Good Tape从Nordic Makers筹集60万欧元完成管理层收购，Zendesk联合创始人加入董事会",
-          "source_content_hash": "c5a680f8a4213d59eac02a2ccd10e6fa928fb688a30ba838edb27f705ae975f6",
-          "quote": "Good Tape, the Copenhagen-based AI transcription company, has raised €600k from Nordic Makers, an investment group founded by former unicorn founders that invests its own capital in early-stage Nordic startups, with an average ticket size of €500k.",
-          "quote_hash": "28f2c357fa1fd402baca7588ad6f8187763be332b0fde22f62fdaddef98ff657"
-        }
-      ],
-      "public_profile": {
-        "profile_type": "organization",
-        "identity_status": "verified",
-        "coverage_status": "researched",
-        "coverage_note": "投资策略为官网自述；Good Tape 为公开融资案例，不代表完整投资组合。",
-        "summary": "Nordic Makers 官网称其由有创业经历的投资人组成并使用自有资金投资；其公开策略为向北欧 B2B 软件种子前及种子轮项目投资约 €500K–€1M。",
-        "facts": [
-          {
-            "field": "investment_approach",
-            "label": "投资方式",
-            "value": "官网称由创业者以自有资金投资",
-            "source_id": "b32-nordic-about"
-          },
-          {
-            "field": "investment_stage",
-            "label": "投资阶段",
-            "value": [
-              "Pre-seed",
-              "Seed"
-            ],
-            "source_id": "b32-nordic-about"
-          },
-          {
-            "field": "investment_geography_and_sector",
-            "label": "地域与领域",
-            "value": "北欧 B2B 软件",
-            "source_id": "b32-nordic-about"
-          },
-          {
-            "field": "typical_ticket",
-            "label": "官网披露的单笔投资区间",
-            "value": "€500K–€1M",
-            "source_id": "b32-nordic-about"
-          }
-        ],
-        "milestones": [],
-        "track_record": [
-          {
-            "description": "The1news 报道 Nordic Makers 向 Good Tape 投资 €600K 完成管理层收购；并称 Alexander Aghassipour 代表 Nordic Makers 领投。",
-            "source_id": "b32-nordic-round"
-          },
-          {
-            "description": "融资来源记录：Good Tape · 早期融资 · 2026-10-02 · 本轮领投 · €600k。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-f4f28d07c46f9b89"
-          }
-        ],
-        "contacts": [],
-        "sources": [
-          {
-            "source_id": "b32-nordic-about",
-            "source_url": "https://www.nordicmakers.vc/",
-            "source_title": "Nordic Makers | Investing in Nordic Startups",
-            "source_content_hash": "9f275a6feefdef467cbe706b590771338c531de89615738f3e152f9c7096f8e2",
-            "quote": "We are not venture capitalists. We are entrepreneurs who have built 🦄🦄🦄 and now invest our own money.",
-            "quote_hash": "daeb19fa556b15d08fff9c3734a59225b7aaf39a22eb9394a0d81b6c18896a64"
-          },
-          {
-            "source_id": "b32-nordic-ticket",
-            "source_url": "https://www.nordicmakers.vc/",
-            "source_title": "Nordic Makers | Investing in Nordic Startups",
-            "source_content_hash": "9f275a6feefdef467cbe706b590771338c531de89615738f3e152f9c7096f8e2",
-            "quote": "We invest €500K to €1M in Nordic B2B software companies in pre-seed/seed stage.",
-            "quote_hash": "9c84f94c32a806f7ed079c6b56eaf0807a3f8b96d0b528ba0bf74a26a4f78651"
-          },
-          {
-            "source_id": "b32-nordic-round",
-            "source_url": "https://www.the1news.com/public/index.php/article/copenhagens-good-tape-raises-eur600k-from-nordic-makers-to-complete-management-bu",
-            "source_title": "Copenhagen&#039;s Good Tape raises €600k from Nordic Makers to complete management buy-out, Zendesk co-founder joins board",
-            "source_content_hash": "3fd4b87bd319990f6b5bc27a36b1295a8eee1d13bd455295a3dfd68678d51fa6",
-            "quote": "Good Tape, the Copenhagen-based AI transcription company, has raised €600k from Nordic Makers,",
-            "quote_hash": "1139f7488bff3d9dc419390335d2ebe1ddd3c4063ffeb72810911351bf98824c"
-          },
-          {
-            "source_id": "FISRC-f4f28d07c46f9b89",
-            "source_url": "https://www.the1news.com/public/index.php/article/copenhagens-good-tape-raises-eur600k-from-nordic-makers-to-complete-management-bu",
-            "source_title": "哥本哈根的Good Tape从Nordic Makers筹集60万欧元完成管理层收购，Zendesk联合创始人加入董事会",
-            "source_content_hash": "c5a680f8a4213d59eac02a2ccd10e6fa928fb688a30ba838edb27f705ae975f6",
-            "quote": "Good Tape, the Copenhagen-based AI transcription company, has raised €600k from Nordic Makers, an investment group founded by former unicorn founders that invests its own capital in early-stage Nordic startups, with an average ticket size of €500k.",
-            "quote_hash": "28f2c357fa1fd402baca7588ad6f8187763be332b0fde22f62fdaddef98ff657"
-          }
-        ],
-        "last_verified_at": "2026-10-05",
-        "current_roles": [],
-        "career": [],
-        "education": [],
-        "experience_summary": ""
       }
     },
     {
@@ -537991,204 +539260,6 @@
         "identity_status": "verified",
         "coverage_status": "researched",
         "coverage_note": "基于机构官网或机构本人公开资料核验；机构自述业绩和规模已注明口径。"
-      }
-    },
-    {
-      "id": "INV-1409f784cb829b",
-      "name": "Riccardo Zacconi",
-      "aliases": [],
-      "canonical_entity_id": null,
-      "investor_kind": "unverified_investor",
-      "investor_kind_label": "投资方（类型待核验）",
-      "classification_confidence": "unverified",
-      "collection_status": "evidence_backed",
-      "current_round_count": 1,
-      "historical_or_ambiguous_count": 1,
-      "portfolio_company_count": 1,
-      "market_regions": [
-        "GLOBAL"
-      ],
-      "china_market_activity_count": 0,
-      "china_market_company_count": 0,
-      "first_disclosed_at": "2026-06-23",
-      "latest_disclosed_at": "2026-06-23",
-      "role_counts": {
-        "historical_or_ambiguous": 1,
-        "participant": 1
-      },
-      "round_codes": [
-        "pre_seed"
-      ],
-      "portfolio_companies": [
-        {
-          "entity_id": "EN-7739ab95840a9771",
-          "canonical_entity_id": "",
-          "name": "Fika Jobs"
-        }
-      ],
-      "activities": [
-        {
-          "activity_id": "IA-061c5ce7ccdc661a",
-          "funding_insight_id": "FI-d3860d0e25fdc9de",
-          "event_ids": [
-            "EV-acd351e09a0f0ec3"
-          ],
-          "company_entity_id": "EN-7739ab95840a9771",
-          "company_canonical_entity_id": "",
-          "company_name": "Fika Jobs",
-          "round": "预种子轮",
-          "round_code": "pre_seed",
-          "round_original": "pre-seed",
-          "amount_original": "$4 million",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 4000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "400 万美元"
-          },
-          "announced_at": "2026-06-23",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant",
-          "evidence": [
-            {
-              "source_id": "FISRC-5228f73ab8dc8458",
-              "source_url": "https://techcrunch.com/2026/06/23/fika-jobs-raises-4m-to-build-a-video-first-hiring-platform-where-ai-agents-interview-candidates",
-              "source_title": "Fika Jobs 融资 400 万美元，打造视频优先招聘平台，由 AI 智能体面试候选人",
-              "source_content_hash": "7be1badf9ed5c01086fc6545fdef59c2a8fb2cedbb848fb9ec3e53cece53e559",
-              "quote": "The round was led by Luminar Ventures, with participation from Alliance VC and King co-founders Sebastian Knutsson and Riccardo Zacconi",
-              "quote_hash": "95e9e6c90dca9ce4709247d5b84ca596f0bc265c26c8bf9e155bc4813c3c1b9b"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-3232d8794ac80406",
-          "funding_insight_id": "FI-2e950814f9b8e7c4",
-          "event_ids": [
-            "EV-303422b99649f7c1"
-          ],
-          "company_entity_id": "EN-27b79c20fe655299",
-          "company_canonical_entity_id": "",
-          "company_name": "Barbican SAS, operating as Netsec",
-          "round": "历史轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "",
-          "amount_original": "",
-          "amount_normalized": null,
-          "announced_at": "",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "unknown",
-          "scope": "historical_or_ambiguous",
-          "role": "既有投资方",
-          "role_code": "historical_or_ambiguous",
-          "evidence": [
-            {
-              "source_id": "FISRC-193d32011c8f49a3",
-              "source_url": "https://cdn-website.partechpartners.com/news/netsec-raises-more-than-10m-to-grow-its-ai-native-solution-for-cybersecurity-and-it",
-              "source_title": "NETSEC 融资超 1000 万美元，以扩展其面向网络安全和 IT 的 AI 原生解决方案",
-              "source_content_hash": "16595269d4ed5b3e5deb201d259913dbc005ea968b6998567e27ac4a4e5ff88c",
-              "quote": "Netsec's investor base also includes Riccardo Zacconi, Kima Ventures, Ithaca Investments, Vento, Vito Lomele, Everywhere Ventures, and a group of angel investors from the cybersecurity and technology sectors.",
-              "quote_hash": "4b43f463904dccba1ec39e46a024f2936fb8cdeb10871b808a3c206ea0036c3b"
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "source_id": "FISRC-5228f73ab8dc8458",
-          "source_url": "https://techcrunch.com/2026/06/23/fika-jobs-raises-4m-to-build-a-video-first-hiring-platform-where-ai-agents-interview-candidates",
-          "source_title": "Fika Jobs 融资 400 万美元，打造视频优先招聘平台，由 AI 智能体面试候选人",
-          "source_content_hash": "7be1badf9ed5c01086fc6545fdef59c2a8fb2cedbb848fb9ec3e53cece53e559",
-          "quote": "The round was led by Luminar Ventures, with participation from Alliance VC and King co-founders Sebastian Knutsson and Riccardo Zacconi",
-          "quote_hash": "95e9e6c90dca9ce4709247d5b84ca596f0bc265c26c8bf9e155bc4813c3c1b9b"
-        },
-        {
-          "source_id": "FISRC-193d32011c8f49a3",
-          "source_url": "https://cdn-website.partechpartners.com/news/netsec-raises-more-than-10m-to-grow-its-ai-native-solution-for-cybersecurity-and-it",
-          "source_title": "NETSEC 融资超 1000 万美元，以扩展其面向网络安全和 IT 的 AI 原生解决方案",
-          "source_content_hash": "16595269d4ed5b3e5deb201d259913dbc005ea968b6998567e27ac4a4e5ff88c",
-          "quote": "Netsec's investor base also includes Riccardo Zacconi, Kima Ventures, Ithaca Investments, Vento, Vito Lomele, Everywhere Ventures, and a group of angel investors from the cybersecurity and technology sectors.",
-          "quote_hash": "4b43f463904dccba1ec39e46a024f2936fb8cdeb10871b808a3c206ea0036c3b"
-        }
-      ],
-      "public_profile": {
-        "summary": "SEC 文件及 Activision Blizzard 的收购公告确认 Riccardo Zacconi 曾任 King Digital Entertainment 联合创始人及 CEO。已核验材料没有确认其当前职务或可归属的个人投资组合。",
-        "facts": [
-          {
-            "field": "historical_identity",
-            "label": "SEC 文件披露的历史身份",
-            "value": "King Digital Entertainment 的 F-1 文件以 CEO 与联合创始人身份标注 Riccardo Zacconi。",
-            "source_id": "PROFILE-1409f784cb829b-1"
-          },
-          {
-            "field": "historical_role_at_acquisition",
-            "label": "收购公告披露的历史职务",
-            "value": "Activision Blizzard 2016 年完成收购公告时，Riccardo Zacconi 仍被列为 King CEO。",
-            "source_id": "PROFILE-S-INV-1409f784cb829b-2"
-          }
-        ],
-        "milestones": [],
-        "track_record": [
-          {
-            "description": "融资来源记录：Fika Jobs · 预种子轮 · 2026-06-23 · 本轮参投 · $4 million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-5228f73ab8dc8458"
-          },
-          {
-            "description": "融资来源记录：Barbican SAS, operating as Netsec · 历史轮次未披露 · 既有投资方。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-193d32011c8f49a3"
-          }
-        ],
-        "profile_type": "person",
-        "identity_status": "verified",
-        "coverage_status": "researched",
-        "coverage_note": "本档案仅记录官方文件能够确认的历史身份。King CEO 身份来自 2014 年 SEC 文件和 2016 年收购公告；没有据此推断现职或投资活动。",
-        "current_roles": [],
-        "career": [],
-        "education": [],
-        "experience_summary": "",
-        "contacts": [],
-        "sources": [
-          {
-            "source_id": "PROFILE-1409f784cb829b-1",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/1580732/000119312514094529/d564433df1a.htm",
-            "source_title": "Amendment No. 1 to Form F-1",
-            "source_content_hash": "e6c5df82dcb6402e8dbd9ecc4a889c849f52e4d24eef533b88e53c6db717449f",
-            "quote": "A MESSAGE FROM KING CEO AND CO-FOUNDER, RICCARDO ZACCONI",
-            "quote_hash": "ad3839027bf71f227ad971034c744e94276832782571704c53d1c9c72e98bc26"
-          },
-          {
-            "source_id": "PROFILE-S-INV-1409f784cb829b-2",
-            "source_url": "https://investor.activision.com/node/22586",
-            "source_title": "Activision Blizzard | Activision Blizzard completes King Acquisition",
-            "source_content_hash": "d2f9bb498488274511a07125920bb7090a505ff9f304727348422ad012267cf5",
-            "quote": "Riccardo Zacconi, Chief Executive Officer of King, said",
-            "quote_hash": "0254000e8531bebb66dd915476742df73dbef9082cc253b0501fcf9d055f3944"
-          },
-          {
-            "source_id": "FISRC-5228f73ab8dc8458",
-            "source_url": "https://techcrunch.com/2026/06/23/fika-jobs-raises-4m-to-build-a-video-first-hiring-platform-where-ai-agents-interview-candidates",
-            "source_title": "Fika Jobs 融资 400 万美元，打造视频优先招聘平台，由 AI 智能体面试候选人",
-            "source_content_hash": "7be1badf9ed5c01086fc6545fdef59c2a8fb2cedbb848fb9ec3e53cece53e559",
-            "quote": "The round was led by Luminar Ventures, with participation from Alliance VC and King co-founders Sebastian Knutsson and Riccardo Zacconi",
-            "quote_hash": "95e9e6c90dca9ce4709247d5b84ca596f0bc265c26c8bf9e155bc4813c3c1b9b"
-          },
-          {
-            "source_id": "FISRC-193d32011c8f49a3",
-            "source_url": "https://cdn-website.partechpartners.com/news/netsec-raises-more-than-10m-to-grow-its-ai-native-solution-for-cybersecurity-and-it",
-            "source_title": "NETSEC 融资超 1000 万美元，以扩展其面向网络安全和 IT 的 AI 原生解决方案",
-            "source_content_hash": "16595269d4ed5b3e5deb201d259913dbc005ea968b6998567e27ac4a4e5ff88c",
-            "quote": "Netsec's investor base also includes Riccardo Zacconi, Kima Ventures, Ithaca Investments, Vento, Vito Lomele, Everywhere Ventures, and a group of angel investors from the cybersecurity and technology sectors.",
-            "quote_hash": "4b43f463904dccba1ec39e46a024f2936fb8cdeb10871b808a3c206ea0036c3b"
-          }
-        ],
-        "last_verified_at": "2026-10-04"
       }
     },
     {
@@ -740943,102 +742014,6 @@
           }
         ],
         "last_verified_at": "2026-10-03"
-      }
-    },
-    {
-      "id": "INV-18de4d26eb2912",
-      "name": "PhotonDelta",
-      "aliases": [],
-      "canonical_entity_id": null,
-      "investor_kind": "unverified_investor",
-      "investor_kind_label": "投资方（类型待核验）",
-      "classification_confidence": "unverified",
-      "collection_status": "evidence_backed",
-      "current_round_count": 0,
-      "historical_or_ambiguous_count": 1,
-      "portfolio_company_count": 0,
-      "market_regions": [
-        "GLOBAL"
-      ],
-      "china_market_activity_count": 0,
-      "china_market_company_count": 0,
-      "first_disclosed_at": "",
-      "latest_disclosed_at": "",
-      "role_counts": {
-        "historical_or_ambiguous": 1
-      },
-      "round_codes": [],
-      "portfolio_companies": [],
-      "activities": [
-        {
-          "activity_id": "IA-4e3d9461aa80dd3d",
-          "funding_insight_id": "FI-3739ea3ae10f0817",
-          "event_ids": [
-            "EV-fd1294db2784991c"
-          ],
-          "company_entity_id": "EN-0e5db06740d51f41",
-          "company_canonical_entity_id": "",
-          "company_name": "Photon Bridge",
-          "round": "历史轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "",
-          "amount_original": "",
-          "amount_normalized": null,
-          "announced_at": "",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "unknown",
-          "scope": "historical_or_ambiguous",
-          "role": "种子轮投资方（据Jose Pozo帖文）",
-          "role_code": "historical_or_ambiguous",
-          "evidence": [
-            {
-              "source_id": "FISRC-c8b02c9c1904bf16",
-              "source_url": "https://www.linkedin.com/posts/josepozophotonics_breaking-new-name-and-fast-phase-of-growth-activity-7379090830923575296-98Cv",
-              "source_title": "BREAKING: NEW NAME AND FAST PHASE OF GROWTH FOR EINDHOVEN-BASED Photon Bridge. At the ECOC Exhibition 2025, I have just had the opportunity to sit down with the team at Photon Bridge (formerly… | Jose Pozo",
-              "source_content_hash": "4942d58336957d74",
-              "quote": "With €4.75M in seed funding (Innovation Industries, Faber, Brabantse Ontwikkelings Maatschappij (BOM) = Brabant Development Agency & PhotonDelta)",
-              "quote_hash": "5fe3127fd3944dcb9e0c160672b7b83f7aa0f0ca603bfe5055a6d01ad651e05f"
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "source_id": "FISRC-c8b02c9c1904bf16",
-          "source_url": "https://www.linkedin.com/posts/josepozophotonics_breaking-new-name-and-fast-phase-of-growth-activity-7379090830923575296-98Cv",
-          "source_title": "BREAKING: NEW NAME AND FAST PHASE OF GROWTH FOR EINDHOVEN-BASED Photon Bridge. At the ECOC Exhibition 2025, I have just had the opportunity to sit down with the team at Photon Bridge (formerly… | Jose Pozo",
-          "source_content_hash": "4942d58336957d74",
-          "quote": "With €4.75M in seed funding (Innovation Industries, Faber, Brabantse Ontwikkelings Maatschappij (BOM) = Brabant Development Agency & PhotonDelta)",
-          "quote_hash": "5fe3127fd3944dcb9e0c160672b7b83f7aa0f0ca603bfe5055a6d01ad651e05f"
-        }
-      ],
-      "public_profile": {
-        "profile_type": "unverified",
-        "identity_status": "pending_verification",
-        "coverage_status": "identity_unverified",
-        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
-        "summary": "PhotonDelta 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 来源未披露日期；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
-        "facts": [],
-        "milestones": [],
-        "track_record": [
-          {
-            "description": "融资来源记录：Photon Bridge · 历史轮次未披露 · 种子轮投资方（据Jose Pozo帖文）。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-c8b02c9c1904bf16"
-          }
-        ],
-        "contacts": [],
-        "sources": [
-          {
-            "source_id": "FISRC-c8b02c9c1904bf16",
-            "source_url": "https://www.linkedin.com/posts/josepozophotonics_breaking-new-name-and-fast-phase-of-growth-activity-7379090830923575296-98Cv",
-            "source_title": "BREAKING: NEW NAME AND FAST PHASE OF GROWTH FOR EINDHOVEN-BASED Photon Bridge. At the ECOC Exhibition 2025, I have just had the opportunity to sit down with the team at Photon Bridge (formerly… | Jose Pozo",
-            "source_content_hash": "4942d58336957d74",
-            "quote": "With €4.75M in seed funding (Innovation Industries, Faber, Brabantse Ontwikkelings Maatschappij (BOM) = Brabant Development Agency & PhotonDelta)",
-            "quote_hash": "5fe3127fd3944dcb9e0c160672b7b83f7aa0f0ca603bfe5055a6d01ad651e05f"
-          }
-        ],
-        "last_verified_at": "2026-10-06"
       }
     },
     {
