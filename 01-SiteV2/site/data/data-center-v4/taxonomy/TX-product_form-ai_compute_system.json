@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-17",
-    "currentDate": "2026-12-17",
-    "eventCount": 4760,
+    "latestDataDate": "2026-12-18",
+    "currentDate": "2026-12-18",
+    "eventCount": 4766,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -80,6 +80,7 @@
       "EV-b9a1cba0b59a5354",
       "EV-ebdc37429f89b55a",
       "EV-234ad54940674bf6",
+      "EV-49c72c4c1bbd1aee",
       "EV-09172b686d2b49de",
       "EV-ad8e1754463695fd",
       "EV-5b16886442234f81",
@@ -115,6 +116,7 @@
       "EN-c9e92f0b88c6456b",
       "EN-54dfb14dcddad637",
       "EN-772c171be4bf6551",
+      "EN-6c7575a43005188a",
       "EN-240389f4b730bad4",
       "EN-bb144c85d7f4652d",
       "EN-c07d4b946fe20ecf",
@@ -148,7 +150,7 @@
       "HW-9a39a7f449362f96"
     ],
     "firstSeen": "2026-03-11",
-    "lastSeen": "2026-11-30"
+    "lastSeen": "2026-12-18"
   },
   "events": [
     {
@@ -6201,6 +6203,93 @@
       "publisher": "NVIDIA Technical Blog（开发者技术博客 · RSS）"
     },
     {
+      "id": "EV-49c72c4c1bbd1aee",
+      "dataDate": "2026-12-18",
+      "date": "2026-12-17",
+      "updatedDate": "2026-12-17",
+      "eventType": "partnership",
+      "eventTypeLabel": "合作",
+      "eventGroup": "商业合作",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "美光 6 亿美元牵手 Wolfspeed，联合开发 300mm 碳化硅方案",
+      "originalTitle": "",
+      "subject": "美光",
+      "action": "partnership",
+      "object": "Wolfspeed",
+      "metrics": [
+        "6 亿",
+        "40.27 亿",
+        "2 亿",
+        "13.42 亿"
+      ],
+      "locations": [
+        "美国"
+      ],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [
+          {
+            "dimensionId": "product_form",
+            "dimensionName": "产品形态",
+            "id": "ai_compute_system",
+            "name": "AI 计算系统",
+            "entityIds": [
+              "EN-6c7575a43005188a"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "ai_compute_system",
+          "name": "AI 计算系统",
+          "entityIds": [
+            "EN-6c7575a43005188a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "ai_compute_system",
+          "name": "AI 计算系统",
+          "entityIds": [
+            "EN-6c7575a43005188a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-6c7575a43005188a"
+      ],
+      "entityNames": [
+        "美光"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.ithome.com/1/043/768.htm",
+      "publisher": "www.ithome.com"
+    },
+    {
       "id": "EV-09172b686d2b49de",
       "dataDate": "2026-09-16",
       "date": "2026-09-16",
@@ -8478,11 +8567,11 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
-        "TX-technology-agentic_execution",
         "TX-technology-embodied_ai",
         "TX-product_form-model",
         "TX-product_form-chip_accelerator",
@@ -8562,7 +8651,7 @@
         "EN-171fa23d27b5894b"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-17"
+      "lastSeen": "2026-12-18"
     },
     {
       "id": "EN-0995103010d39563",
@@ -8968,12 +9057,12 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-product_form-end_user_application",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
-        "TX-technology-agentic_execution",
         "TX-technology-embodied_ai",
         "TX-product_form-model",
         "TX-industry-financial_services",
@@ -9203,8 +9292,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-industry-healthcare_life_sciences",
         "TX-technology-agentic_execution",
+        "TX-industry-healthcare_life_sciences",
         "TX-industry-financial_services",
         "TX-industry-telecommunications",
         "TX-product_form-ai_compute_system"
@@ -9260,6 +9349,30 @@
       "lastSeen": "2026-07-24"
     },
     {
+      "id": "EN-6c7575a43005188a",
+      "name": "美光",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-49c72c4c1bbd1aee",
+        "EV-a16be3cb9dad7cfe",
+        "EV-2c7d13d234147817"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-industry-manufacturing",
+        "TX-product_form-ai_compute_system"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-06-22",
+      "lastSeen": "2026-12-18"
+    },
+    {
       "id": "EN-240389f4b730bad4",
       "name": "AMD",
       "entityType": "organization_candidate",
@@ -9309,8 +9422,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-software_development",
         "TX-technology-agentic_execution",
+        "TX-use_case-software_development",
         "TX-technology-embodied_ai",
         "TX-product_form-chip_accelerator",
         "TX-product_form-enterprise_software_platform",
