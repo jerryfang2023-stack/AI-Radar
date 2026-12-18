@@ -15,7 +15,7 @@
     "automatic_publication": true,
     "translation_registry": {
       "schema_version": "PUBLIC-ZH-TRANSLATION-V1.0",
-      "generated_at": "2026-12-18T00:52:31.810Z"
+      "generated_at": "2026-12-18T03:40:51.814Z"
     },
     "market_category_framework": {
       "name": "CB Insights AI 100 2026",
@@ -422,7 +422,7 @@
       "financing": {
         "round": "种子轮",
         "amount": "€5.8M",
-        "total_raised": "约€7.8M",
+        "total_raised": "",
         "announced_at": "2026-12-17",
         "investor_disclosure_status": "disclosed",
         "investors": [
@@ -437,7 +437,8 @@
                 "quote_hash": "cddb343ceecf6786600cd8ad71a8918e93339d9ef6ab27d59d9577682860f40b"
               }
             ],
-            "entity_id": null
+            "entity_id": null,
+            "institution_id": "INV-62885b7b497899"
           },
           {
             "name": "PSV Tech",
@@ -518,12 +519,6 @@
             "quote": "Agentic operating system KIME has raised €5.8M in seed funding, led by Seed Capital, with participation from existing investors PSV Tech and Nordic Makers, as well as a group of European angel investors that include Riccardo Zacconi, founder of King.",
             "source_content_hash": "b8641c34920346b6908e1394f67f9f91bce98474280c1940b2af3624384b438a",
             "quote_hash": "bf39604c4debada961e09af290c606b994fb5844796721fa3c749804d2583e55"
-          },
-          {
-            "source_id": "FISRC-a20b6579ce070e63",
-            "quote": "KIME raised a €2 million pre-seed in January, bringing total funding to about €7.8 million.",
-            "source_content_hash": "5896efe9e2e93d9b",
-            "quote_hash": "5cb1323ae78651c71a7a4f01fc8190e7e88ca23be78529dce46a8981147d242b"
           }
         ],
         "round_code": "seed",
@@ -538,15 +533,15 @@
           "status": "exact",
           "display_zh": "580 万欧元"
         },
-        "total_raised_original": "约€7.8M",
+        "total_raised_original": "",
         "total_raised_normalized": {
-          "currency": "EUR",
-          "value": 7800000,
+          "currency": "",
+          "value": null,
           "min_value": null,
           "max_value": null,
           "unit": "base",
-          "status": "approximate",
-          "display_zh": "约 780 万欧元"
+          "status": "undisclosed",
+          "display_zh": ""
         },
         "risk_markers": [],
         "disclosures": [
@@ -561,29 +556,23 @@
                 "quote": "Agentic operating system KIME has raised €5.8M in seed funding, led by Seed Capital, with participation from existing investors PSV Tech and Nordic Makers, as well as a group of European angel investors that include Riccardo Zacconi, founder of King.",
                 "source_content_hash": "b8641c34920346b6908e1394f67f9f91bce98474280c1940b2af3624384b438a",
                 "quote_hash": "bf39604c4debada961e09af290c606b994fb5844796721fa3c749804d2583e55"
-              },
-              {
-                "source_id": "FISRC-a20b6579ce070e63",
-                "quote": "KIME raised a €2 million pre-seed in January, bringing total funding to about €7.8 million.",
-                "source_content_hash": "5896efe9e2e93d9b",
-                "quote_hash": "5cb1323ae78651c71a7a4f01fc8190e7e88ca23be78529dce46a8981147d242b"
               }
             ]
           }
         ],
         "disclosure_status": "disclosed",
         "cumulative_amount": {
-          "original": "约€7.8M",
+          "original": "",
           "normalized": {
-            "currency": "EUR",
-            "value": 7800000,
+            "currency": "",
+            "value": null,
             "min_value": null,
             "max_value": null,
             "unit": "base",
-            "status": "approximate",
-            "display_zh": "约 780 万欧元"
+            "status": "undisclosed",
+            "display_zh": ""
           },
-          "basis": "source_disclosed",
+          "basis": "known_rounds_only",
           "known_round_totals": [
             {
               "currency": "EUR",
@@ -599,8 +588,7 @@
           "historical_round_count": 1
         },
         "current_source_ids": [
-          "FISRC-929789f42153a9fd",
-          "FISRC-a20b6579ce070e63"
+          "FISRC-929789f42153a9fd"
         ]
       },
       "products": [
@@ -766,19 +754,6 @@
               "quote": "Agentic operating system KIME has raised €5.8M in seed funding",
               "source_content_hash": "b8641c34920346b6908e1394f67f9f91bce98474280c1940b2af3624384b438a",
               "quote_hash": "fc5583c1c3d3894a8105380aad440c4c43d5e74ae7075bd74fcc1421ab0df488"
-            }
-          ]
-        },
-        {
-          "label": "累计融资额",
-          "value": "约€7.8M",
-          "observed_at": "2026-12-17",
-          "evidence_refs": [
-            {
-              "source_id": "FISRC-a20b6579ce070e63",
-              "quote": "KIME raised a €2 million pre-seed in January, bringing total funding to about €7.8 million.",
-              "source_content_hash": "5896efe9e2e93d9b",
-              "quote_hash": "5cb1323ae78651c71a7a4f01fc8190e7e88ca23be78529dce46a8981147d242b"
             }
           ]
         },
@@ -1084,7 +1059,7 @@
           "content_hash": "5896efe9e2e93d9b",
           "source_artifact_id": null,
           "raw_id": null,
-          "purpose": "current_round"
+          "purpose": "unverified"
         },
         {
           "source_id": "FISRC-ac86eaad83dd9a57",
@@ -1298,7 +1273,8 @@
                 "quote_hash": "dd1e2e434f92662fa149e23548bc237ace161da1cfac8d03e76b2f93482371e4"
               }
             ],
-            "entity_id": null
+            "entity_id": null,
+            "institution_id": "INV-23f52e31968475"
           }
         ],
         "other_round_investors": [
@@ -1313,7 +1289,8 @@
                 "quote_hash": "648eebb82ccba180ae1e5f99a469adc0cd7796e5602c54ed968f59ca23480b0d"
               }
             ],
-            "entity_id": null
+            "entity_id": null,
+            "institution_id": "INV-23f52e31968475"
           }
         ],
         "evidence_refs": [
@@ -1963,7 +1940,8 @@
                 "quote_hash": "3de3b4ed9c2c980bbc941b9069332bafb5185ca709ac12d1dab7b22d3262cdaf"
               }
             ],
-            "entity_id": null
+            "entity_id": null,
+            "institution_id": "INV-3c5035b9eb181e"
           },
           {
             "name": "PhotonVentures",
@@ -1976,7 +1954,8 @@
                 "quote_hash": "96029d3031f28e9f45eb06ebbaa9233a7de60d6d5bebd8c81816f70a9d689b5b"
               }
             ],
-            "entity_id": null
+            "entity_id": null,
+            "institution_id": "INV-4f83892fbcf5f7"
           },
           {
             "name": "PhotonDelta",
@@ -2003,7 +1982,8 @@
                 "quote_hash": "8c1431df0bf77ed4b0d849b47f06defc50c8a12cd1e99c62c7fd7c5aab1a697f"
               }
             ],
-            "entity_id": null
+            "entity_id": null,
+            "institution_id": "INV-7142bd95def8eb"
           }
         ],
         "other_round_investors": [],
