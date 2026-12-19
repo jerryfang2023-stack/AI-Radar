@@ -44650,7 +44650,111 @@
       "provider": "deepseek",
       "model": "deepseek-flash",
       "generated_at": "2026-12-18T00:53:30.371Z"
+    },
+    "EV-0c8d5726199948d5": {
+      "id": "EV-0c8d5726199948d5",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "compute",
+      "subsector_id": "compute-infrastructure",
+      "product_form_id": "",
+      "customer_ids": [],
+      "evidence_indices": [
+        2,
+        3,
+        4
+      ],
+      "rationale": "核心产品通过逐任务能耗追踪与芯片功耗调节帮助数据中心提升算力能效，属算力基础设施。",
+      "input_hash": "1358d16acea0caa1582819c45f8a9709d5cc9ba8e30bf72bbca499d8383be9a2",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-8e3857c57ec36f38",
+          "quote": "The startup’s core technology, Neuralwatt Optimize, tracks the energy required for each AI task and adjusts chip power every tenth of a second."
+        },
+        {
+          "source_id": "FISRC-8e3857c57ec36f38",
+          "quote": "Neuralwatt Deploy helps data center operators run more computing on the power they already have."
+        },
+        {
+          "source_id": "FISRC-8e3857c57ec36f38",
+          "quote": "Neuralwatt Cloud runs AI models for developers and bills each request based on energy consumed rather than the industry’s standard per-token pricing."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-19T00:56:42.317Z"
+    },
+    "EV-d43a70de8b5538ef": {
+      "id": "EV-d43a70de8b5538ef",
+      "scope": "excluded",
+      "exclusion_reason": "embodied_robotics",
+      "sector_id": "",
+      "subsector_id": "",
+      "product_form_id": "",
+      "customer_ids": [],
+      "evidence_indices": [
+        0,
+        2,
+        3,
+        8,
+        9
+      ],
+      "rationale": "主营为面向实体自动化的物理AI平台，旗舰产品是商用机器人咖啡师并自研机器人硬件与灵巧手，属具身机器人排除范围。",
+      "input_hash": "5a22a7c4c550715e87b40db823b4701880c39116e46eeaaf56db36aa0c277200",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-9a715c03cbf14f9c",
+          "quote": "Artly, a full-stack physical AI company building the infrastructure for real-world automation"
+        },
+        {
+          "source_id": "FISRC-9a715c03cbf14f9c",
+          "quote": "Barista Bot – The Flagship Product: Artly's commercial robotic barista demonstrates the capabilities of its physical AI platform in live operating environments."
+        },
+        {
+          "source_id": "FISRC-9a715c03cbf14f9c",
+          "quote": "Combining robotics, computer vision, and AI-trained skills, Barista Bot replicates the techniques of professional baristas to prepare specialty coffee and other beverages."
+        },
+        {
+          "source_id": "FISRC-9a715c03cbf14f9c",
+          "quote": "Artly Robotics – The Hardware Layer: Artly designs and builds proprietary robotics components and custom hardware for applications where off-the-shelf solutions are insufficient."
+        },
+        {
+          "source_id": "FISRC-9a715c03cbf14f9c",
+          "quote": "A key development is the company's proprietary 20-degree-of-freedom dexterous hand, featuring an integrated camera and sensing rig designed to capture detailed environmental information and enable more precise robotic manipulation."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-19T00:56:42.317Z"
+    },
+    "EV-ab69f5fc96eaf403": {
+      "id": "EV-ab69f5fc96eaf403",
+      "scope": "excluded",
+      "exclusion_reason": "not_ai_business",
+      "sector_id": "",
+      "subsector_id": "",
+      "product_form_id": "",
+      "customer_ids": [],
+      "evidence_indices": [
+        0,
+        1
+      ],
+      "rationale": "业务是以芯片资产为担保的债务融资与芯片租赁，属金融融资活动而非AI产品。",
+      "input_hash": "86a28211541348e40b6de479cb41c3fab2e5616de7c2fab3a227c5c5b223d2dc",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-0a7f2ff45b4dd701",
+          "quote": "依托AI算力浪潮，以芯片资产为担保的债务融资规模已经突破2000亿美元。"
+        },
+        {
+          "source_id": "FISRC-7bd8548c64f9f5b1",
+          "quote": "这类大型交易的模式是：举债采购芯片，再将芯片租赁给AI企业。"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-19T00:56:42.317Z"
     }
   },
-  "generated_at": "2026-12-18T00:53:30.371Z"
+  "generated_at": "2026-12-19T00:56:42.317Z"
 }

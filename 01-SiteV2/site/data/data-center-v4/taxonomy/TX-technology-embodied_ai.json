@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-18",
-    "currentDate": "2026-12-18",
-    "eventCount": 4766,
+    "latestDataDate": "2026-12-19",
+    "currentDate": "2026-12-19",
+    "eventCount": 4773,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -59,6 +59,7 @@
     "typeLabel": "技术",
     "valueId": "embodied_ai",
     "eventIds": [
+      "EV-d43a70de8b5538ef",
       "EV-cf9db2fb3b102aad",
       "EV-44adce54a016b8bc",
       "EV-22c9456f8de77c07",
@@ -205,6 +206,7 @@
       "EV-08f736f61f2b46f3"
     ],
     "entityIds": [
+      "EN-1374b6a164fbdd56",
       "EN-26cb2c8fc68d615a",
       "EN-b1a392a5c748031b",
       "EN-da817ac6c30d7f3c",
@@ -343,9 +345,93 @@
       "HW-1450585d9cd5879f"
     ],
     "firstSeen": "2026-01-12",
-    "lastSeen": "2026-12-10"
+    "lastSeen": "2026-12-19"
   },
   "events": [
+    {
+      "id": "EV-d43a70de8b5538ef",
+      "dataDate": "2026-12-19",
+      "date": "2026-12-17",
+      "updatedDate": "2026-12-17",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "Artly 完成 880 万美元融资，总投资额达 2300 万美元",
+      "originalTitle": "Artly Closes $8.8 Million Funding Round, Bringing Total Investment to $23 Million",
+      "subject": "Artly",
+      "action": "Closes",
+      "object": "$8.8 Million Funding Round, Bringing Total Investment to $23 Million",
+      "metrics": [
+        "$8.8 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-1374b6a164fbdd56"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-1374b6a164fbdd56"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-1374b6a164fbdd56"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-3151a8f227c0e11f",
+        "EN-1374b6a164fbdd56"
+      ],
+      "entityNames": [
+        "SEATTLE",
+        "Artly"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.prnewswire.com/news-releases/artly-closes-8-8-million-funding-round-bringing-total-investment-to-23-million-302970249.html",
+      "publisher": "www.prnewswire.com"
+    },
     {
       "id": "EV-cf9db2fb3b102aad",
       "dataDate": "2026-12-10",
@@ -24244,7 +24330,9 @@
         {
           "name": "MHS",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "sourceUrl": "https://ithome.com/0/995/514.htm",
@@ -28592,6 +28680,27 @@
   ],
   "entities": [
     {
+      "id": "EN-1374b6a164fbdd56",
+      "name": "Artly",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-d43a70de8b5538ef"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-technology-embodied_ai"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-19"
+    },
+    {
       "id": "EN-26cb2c8fc68d615a",
       "name": "World Mechanics",
       "entityType": "organization_candidate",
@@ -28695,8 +28804,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
-        "TX-technology-embodied_ai"
+        "TX-technology-embodied_ai",
+        "TX-technology-agentic_execution"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-01",
@@ -29031,9 +29140,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-use_case-software_development",
-        "TX-technology-embodied_ai",
         "TX-product_form-chip_accelerator",
         "TX-product_form-enterprise_software_platform",
         "TX-use_case-physical_automation",
@@ -29807,9 +29916,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
-        "TX-technology-embodied_ai",
         "TX-industry-media_entertainment",
         "TX-technology-multimodal"
       ],
@@ -30039,8 +30148,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-industry-healthcare_life_sciences",
         "TX-technology-embodied_ai",
+        "TX-industry-healthcare_life_sciences",
         "TX-use_case-physical_automation",
         "TX-target_user-business_user",
         "TX-product_form-robotic_system",
@@ -30578,13 +30687,13 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-product_form-end_user_application",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
-        "TX-technology-embodied_ai",
         "TX-product_form-model",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
@@ -30921,8 +31030,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-industry-healthcare_life_sciences",
         "TX-technology-embodied_ai",
+        "TX-industry-healthcare_life_sciences",
         "TX-use_case-research_discovery",
         "TX-use_case-physical_automation",
         "TX-industry-manufacturing",
@@ -31569,12 +31678,12 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
-        "TX-technology-embodied_ai",
         "TX-product_form-model",
         "TX-product_form-chip_accelerator",
         "TX-industry-food_hospitality",
@@ -32179,6 +32288,7 @@
         "EV-8115dd18f2812a29",
         "EV-cf496e0f8a56ca97",
         "EV-8cb5b0ed18c7cdd8",
+        "EV-99b409c5b30682e4",
         "EV-b436a155728e5de7",
         "EV-abe1afeae8357070",
         "EV-52c50ef8389115b6",
@@ -32341,12 +32451,12 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-guardrails_safety",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
-        "TX-technology-embodied_ai",
         "TX-product_form-model",
         "TX-product_form-chip_accelerator",
         "TX-product_form-compute_cloud_service",
@@ -32408,7 +32518,7 @@
         "EN-da20c5952dba19d8"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-12-18"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "EN-e3ce9cc5efa9354c",
@@ -32429,9 +32539,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-product_form-end_user_application",
-        "TX-technology-embodied_ai",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
         "TX-use_case-physical_automation"
@@ -32617,11 +32727,11 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
-        "TX-technology-embodied_ai",
         "TX-product_form-model",
         "TX-product_form-chip_accelerator",
         "TX-product_form-enterprise_software_platform",
@@ -32705,8 +32815,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
-        "TX-technology-embodied_ai"
+        "TX-technology-embodied_ai",
+        "TX-technology-agentic_execution"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-07-18",
@@ -32979,9 +33089,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-use_case-software_development",
-        "TX-technology-embodied_ai",
         "TX-product_form-model",
         "TX-use_case-research_discovery",
         "TX-technology-on_device",

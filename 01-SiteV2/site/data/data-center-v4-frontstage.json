@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-18",
-    "currentDate": "2026-12-18",
-    "eventCount": 4766,
+    "latestDataDate": "2026-12-19",
+    "currentDate": "2026-12-19",
+    "eventCount": 4773,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -156,8 +156,153 @@
   },
   "events": [
     {
+      "id": "EV-9d31454beaf579d2",
+      "dataDate": "2026-12-19",
+      "date": "2026-12-18",
+      "updatedDate": "2026-12-18",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "completed",
+      "researchDeferral": "research_sources_insufficient",
+      "title": "辅易航宣布完成近亿元B轮融资，深耕AI智能感知",
+      "originalTitle": "",
+      "subject": "辅易航",
+      "action": "完成",
+      "object": "近亿元B轮",
+      "metrics": [],
+      "locations": [],
+      "marketScope": {
+        "market_region": "CN",
+        "china_market_match": true,
+        "china_market_basis": [
+          "event_market"
+        ],
+        "source_registry_ids": [],
+        "claim_refs": [
+          "CL-07da117f028eeeaf"
+        ]
+      },
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-6607fde1653deac9"
+      ],
+      "entityNames": [
+        "辅易航"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-07da117f028eeeaf",
+          "subject": "辅易航",
+          "object": "近亿元B轮",
+          "quote": "投资界（ID：pedaily2012）12月18日消息，辅易航宣布完成近亿元B轮融资，本轮融资由新微资本领投，老股东苏高新金控和敦钧资本继续增资。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-2aa1be3fd8ef17be",
+          "publisher": "news.pedaily.cn",
+          "url": "https://news.pedaily.cn/202612/573405.shtml"
+        }
+      ],
+      "sourceUrl": "https://news.pedaily.cn/202612/573405.shtml",
+      "publisher": "news.pedaily.cn",
+      "sourceExcerpt": "投资界（ID：pedaily2012）12月18日消息，辅易航宣布完成近亿元B轮融资，本轮融资由新微资本领投，老股东苏高新金控和敦钧资本继续增资。"
+    },
+    {
+      "id": "EV-a439f56784e10960",
+      "dataDate": "2026-12-19",
+      "date": "2026-12-18",
+      "updatedDate": "2026-12-18",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "planned",
+      "statusLabel": "计划中",
+      "publicationStatus": "partial",
+      "title": "A 轮投资方 Permanent Capital Ventures 如何判断 AI 初创公司的收入能否持续",
+      "originalTitle": "How Series A Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
+      "subject": "Permanent Capital Ventures",
+      "action": "Series A",
+      "object": "Investor Permanent Capital Ventures Tells Whether An AI Startup’s Revenue Will Stick",
+      "metrics": [
+        "$150 million",
+        "$200 million",
+        "$12 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-151e58a831306903",
+        "EN-8044aae1f86875d9"
+      ],
+      "entityNames": [
+        "They",
+        "How"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-2dbc1d4ac3971a78",
+          "subject": "Permanent Capital Ventures",
+          "object": "$200 million second fund",
+          "quote": "They raised $150 million for their first institutional fund and in August announced a $200 million second fund."
+        },
+        {
+          "id": "CL-91e152f63881d64e",
+          "subject": "Permanent Capital Ventures",
+          "object": "$12 million from friends and family for Fund Zero",
+          "quote": "In 2021 and 2022, the pair raised $12 million from friends and family for what they now call Fund Zero."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-3b5b5713265a8f28",
+          "publisher": "news.crunchbase.com",
+          "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
+        }
+      ],
+      "sourceUrl": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
+      "publisher": "news.crunchbase.com",
+      "sourceExcerpt": "They raised $150 million for their first institutional fund and in August announced a $200 million second fund."
+    },
+    {
       "id": "EV-34b20443383a4234",
-      "dataDate": "2026-12-18",
+      "dataDate": "2026-12-19",
       "date": "2026-12-17",
       "updatedDate": "2026-12-17",
       "eventType": "acquisition",
@@ -200,7 +345,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-42d4c299636f6f7a",
+          "id": "CL-8a6f3a9e81dbbc9e",
           "subject": "Snap",
           "object": "AI Factory",
           "quote": "He sold his first company, AI Factory, which developed face-filter technology, to Snap for $166 million in 2020."
@@ -208,7 +353,7 @@
       ],
       "sources": [
         {
-          "id": "SA-0c7580e5a3b8a1d3",
+          "id": "SA-cac71621647e4686",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
         }
@@ -219,7 +364,7 @@
     },
     {
       "id": "EV-5891cf7cae71d88b",
-      "dataDate": "2026-12-18",
+      "dataDate": "2026-12-19",
       "date": "2026-12-17",
       "updatedDate": "2026-12-17",
       "eventType": "funding",
@@ -262,7 +407,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-bd1ad44f84f6a6ac",
+          "id": "CL-05556cd241e7644b",
           "subject": "恒湾科技",
           "object": "，卡位 「AI-RAN」与 「6G 」发展双周期",
           "quote": "投资界（ID：pedaily2012）12月17日消息，近日，恒湾科技（Zillnk）宣布完成3亿元人民币B轮系列融资，本轮系列融资由深创投、国开科创，沃赋创投联合投资。"
@@ -348,6 +493,106 @@
       "sourceUrl": "https://tech.eu/2026/12/17/oaasis-raises-eur45m-to-scale-ai-native-supply-chain-planning/",
       "publisher": "tech.eu",
       "sourceExcerpt": "chain planning software, has raised €4.5 million in follow-on funding from HGT"
+    },
+    {
+      "id": "EV-d43a70de8b5538ef",
+      "dataDate": "2026-12-19",
+      "date": "2026-12-17",
+      "updatedDate": "2026-12-17",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "Artly 完成 880 万美元融资，总投资额达 2300 万美元",
+      "originalTitle": "Artly Closes $8.8 Million Funding Round, Bringing Total Investment to $23 Million",
+      "subject": "Artly",
+      "action": "Closes",
+      "object": "$8.8 Million Funding Round, Bringing Total Investment to $23 Million",
+      "metrics": [
+        "$8.8 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-1374b6a164fbdd56"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-1374b6a164fbdd56"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-1374b6a164fbdd56"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-3151a8f227c0e11f",
+        "EN-1374b6a164fbdd56"
+      ],
+      "entityNames": [
+        "SEATTLE",
+        "Artly"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-a91ff270749cdfbb",
+          "subject": "Artly",
+          "object": "$8.8 Million Funding Round, Bringing Total Investment to $23 Million",
+          "quote": "SEATTLE, Dec. 17, 2026 /PRNewswire/ -- Artly, a full-stack physical AI company building the infrastructure for real-world automation, today announced the successful close of an $8.8 million funding round."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-100593800e7341b6",
+          "publisher": "www.prnewswire.com",
+          "url": "https://www.prnewswire.com/news-releases/artly-closes-8-8-million-funding-round-bringing-total-investment-to-23-million-302970249.html"
+        }
+      ],
+      "sourceUrl": "https://www.prnewswire.com/news-releases/artly-closes-8-8-million-funding-round-bringing-total-investment-to-23-million-302970249.html",
+      "publisher": "www.prnewswire.com",
+      "sourceExcerpt": "SEATTLE, Dec. 17, 2026 /PRNewswire/ -- Artly, a full-stack physical AI company building the infrastructure for real-world automation, today announced the successful close of an $8.8 million funding round."
     },
     {
       "id": "EV-d9f7c85e5b3fa1ff",
@@ -449,7 +694,7 @@
     },
     {
       "id": "EV-18691c4b2f39eee3",
-      "dataDate": "2026-12-17",
+      "dataDate": "2026-12-19",
       "date": "2026-12-16",
       "updatedDate": "2026-12-16",
       "eventType": "funding",
@@ -493,7 +738,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-a6f1e59904afdbb2",
+          "id": "CL-131f366a8aeb5c09",
           "subject": "Ramp",
           "object": "$3 billion primary financing round at a $78 billion valuation",
           "quote": "Expense management company Ramp is raising a $3 billion primary financing round at a $78 billion valuation, money that the company says will go toward improving its own financial platform and bevy of side AI products."
@@ -501,7 +746,7 @@
       ],
       "sources": [
         {
-          "id": "SA-885fffab79778c40",
+          "id": "SA-45b14f0731f18af8",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/"
         }
@@ -512,7 +757,7 @@
     },
     {
       "id": "EV-7c82cd9f902f4894",
-      "dataDate": "2026-12-18",
+      "dataDate": "2026-12-19",
       "date": "2026-12-16",
       "updatedDate": "2026-12-16",
       "eventType": "funding",
@@ -553,7 +798,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-f5e9d0cfa7713632",
+          "id": "CL-f184db628be81c08",
           "subject": "复创智源",
           "object": "，以生物智药大模型重构抗体研发",
           "quote": "投资界（ID：pedaily2012）12月16日消息，复创智源完成种子轮融资，本轮融资由复旦科创领投，浦东创投共同领投，德同资本和仟港汇跟投。"
@@ -697,8 +942,70 @@
       "sourceExcerpt": "across Europe, has raised €31 million in a seed funding round led by Serena and"
     },
     {
+      "id": "EV-0c8d5726199948d5",
+      "dataDate": "2026-12-19",
+      "date": "2026-12-15",
+      "updatedDate": "2026-12-15",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "西雅图初创公司 Neuralwatt 获 700 万美元融资，帮助数据中心从现有电力中挖掘更多 AI 算力",
+      "originalTitle": "Seattle startup Neuralwatt lands $7M to help data centers squeeze more AI out of the power they already have",
+      "subject": "Neuralwatt",
+      "action": "funding",
+      "object": "$7 million seed round led by Blue Bear Capital",
+      "metrics": [
+        "$7 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-481a8795ca546b71"
+      ],
+      "entityNames": [
+        "Neuralwatt"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-e504a9a46b16785d",
+          "subject": "Neuralwatt",
+          "object": "$7 million seed round led by Blue Bear Capital",
+          "quote": "Neuralwatt, a Seattle-based startup working to slash AI energy use, announced Tuesday that it has raised $7 million to expand the reach of its technology."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-2072737c26b1efdc",
+          "publisher": "www.geekwire.com",
+          "url": "https://www.geekwire.com/2026/seattle-startup-neuralwatt-lands-7m-to-help-data-centers-squeeze-more-ai-out-of-the-power-they-already-have/"
+        }
+      ],
+      "sourceUrl": "https://www.geekwire.com/2026/seattle-startup-neuralwatt-lands-7m-to-help-data-centers-squeeze-more-ai-out-of-the-power-they-already-have/",
+      "publisher": "www.geekwire.com",
+      "sourceExcerpt": "Neuralwatt, a Seattle-based startup working to slash AI energy use, announced Tuesday that it has raised $7 million to expand the reach of its technology."
+    },
+    {
       "id": "EV-0cdaa0e9a945e45b",
-      "dataDate": "2026-12-17",
+      "dataDate": "2026-12-19",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
@@ -743,7 +1050,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-c504b286ecac3d81",
+          "id": "CL-bb0d7cd43c8d8252",
           "subject": "Fullcast",
           "object": "$34M to Accelerate AI-Native Revenue Platform Strategy and Strategic Acquisitions",
           "quote": "SALT LAKE CITY, Dec. 15, 2026 /PRNewswire/ -- Fullcast, the AI-native go-to-market platform for Chief Revenue Officers (CROs) and revenue teams, today announced it has raised $34 million in new funding."
@@ -762,7 +1069,7 @@
     },
     {
       "id": "EV-2022d76bd5b439c2",
-      "dataDate": "2026-12-18",
+      "dataDate": "2026-12-19",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
@@ -809,7 +1116,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-8d7e8b42b2d5cd72",
+          "id": "CL-66ab79360b7a6ef1",
           "subject": "Halter",
           "object": "$255 million Series F at a $5.3 billion valuation",
           "quote": "New Zealand-based Halter, which makes smart collars for cattle, announced Tuesday it raised a $255 million Series F at a $5.3 billion valuation, more than double its valuation when it raised a $220 million Series E in March."
@@ -817,7 +1124,7 @@
       ],
       "sources": [
         {
-          "id": "SA-459717d4c49977e8",
+          "id": "SA-dfc17ff57e4793d2",
           "publisher": "news.crunchbase.com",
           "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/"
         }
@@ -990,7 +1297,7 @@
     },
     {
       "id": "EV-79910c6af085d23f",
-      "dataDate": "2026-12-18",
+      "dataDate": "2026-12-19",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
@@ -1067,13 +1374,13 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-a9720e2c6f8a867c",
+          "id": "CL-ddb0a82f200a638d",
           "subject": "Goodfire, one of OpenAI&#8217;s safety auditors,",
           "object": "$200M at $2.1B valuation",
           "quote": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation"
         },
         {
-          "id": "CL-5fc344e3c60bf8fd",
+          "id": "CL-54145282fd139cf6",
           "subject": "Goodfire, one of OpenAI&#8217;s safety auditors,",
           "object": "$200M at $2.1B valuation",
           "quote": "Goodfire, an AI safety startup that helps AI labs “interpret” AI behavior, has raised $200 million in a Series C round, it announced."
@@ -1081,7 +1388,7 @@
       ],
       "sources": [
         {
-          "id": "SA-fcf4e9dd7c441abf",
+          "id": "SA-7441655698218b02",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
         }
@@ -1154,7 +1461,7 @@
     },
     {
       "id": "EV-f7fbab13c9e36bbd",
-      "dataDate": "2026-12-18",
+      "dataDate": "2026-12-19",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
@@ -1301,7 +1608,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-4209055bb186e462",
+          "id": "CL-a468bb76e4f1d761",
           "subject": "Freebuff",
           "object": "$15M as it bets ads can pay for free AI tools",
           "quote": "Freebuff, a Y Combinator-backed startup offering an ad-supported AI assistant and coding agent, has raised $15 million in funding as it takes on paid coding tools."
@@ -1320,7 +1627,7 @@
     },
     {
       "id": "EV-3e9def825682ea4e",
-      "dataDate": "2026-12-18",
+      "dataDate": "2026-12-19",
       "date": "2026-12-14",
       "updatedDate": "2026-12-14",
       "eventType": "funding",
@@ -1363,7 +1670,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-fcda927b8bb75a69",
+          "id": "CL-521f7af71e31be49",
           "subject": "Kara",
           "object": "$8.2M to cool AI chips with lab-grown diamonds",
           "quote": "The company just raised an $8.2 million seed round to pull heat off AI computing chips with diamond."
@@ -1381,8 +1688,81 @@
       "sourceExcerpt": "The company just raised an $8.2 million seed round to pull heat off AI computing chips with diamond."
     },
     {
+      "id": "EV-ab69f5fc96eaf403",
+      "dataDate": "2026-12-19",
+      "date": "2026-12-14",
+      "updatedDate": "2026-12-14",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "AI芯片担保融资规模达2320亿美元",
+      "originalTitle": "",
+      "subject": "AI芯片担保",
+      "action": "融资",
+      "object": "规模达2320亿美元",
+      "metrics": [
+        "2320亿"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-a45937b36aa5fc7a"
+      ],
+      "entityNames": [
+        "AI芯片担保"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-a91e54839fc8ab9b",
+          "subject": "AI芯片担保",
+          "object": "规模达2320亿美元",
+          "quote": "据测算，截至12月，这类芯片担保融资交易总规模达到2320亿美元，几乎全部是今年完成募集，已经成为AI基础设施领域增长最快的融资赛道。"
+        },
+        {
+          "id": "CL-fdbe84e7884f3824",
+          "subject": "AI芯片担保",
+          "object": "规模达2320亿美元",
+          "quote": "据测算，截至12月，这类芯片担保融资交易总规模达到2320亿美元，几乎全部是今年完成募集，已经成为AI基础设施领域增长最快的融资赛道。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-51ea72aa80b43a70",
+          "publisher": "tw.tradingview.com",
+          "url": "https://tw.tradingview.com/news/gelonghui:7d1a38969e3f9:0/"
+        },
+        {
+          "id": "SA-c898685f1bae3517",
+          "publisher": "www.google.com",
+          "url": "https://www.tradingview.com/news/gelonghui:7d1a38969e3f9:0/"
+        }
+      ],
+      "sourceUrl": "https://tw.tradingview.com/news/gelonghui:7d1a38969e3f9:0/",
+      "publisher": "tw.tradingview.com",
+      "sourceExcerpt": "据测算，截至12月，这类芯片担保融资交易总规模达到2320亿美元，几乎全部是今年完成募集，已经成为AI基础设施领域增长最快的融资赛道。"
+    },
+    {
       "id": "EV-e01543126498daee",
-      "dataDate": "2026-12-17",
+      "dataDate": "2026-12-19",
       "date": "2026-12-14",
       "updatedDate": "2026-12-14",
       "eventType": "funding",
@@ -1425,7 +1805,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-6847786d884b90f8",
+          "id": "CL-6eabfb932d6c2ffb",
           "subject": "百曜科技（Vitaura）",
           "object": "连续完成两轮融资，投资方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资等",
           "quote": "百曜科技（Vitaura）刚刚连续完成两轮融资，投资方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资等"
@@ -326776,7 +327156,9 @@
         {
           "name": "限时免费额度重置",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -330438,12 +330820,16 @@
         {
           "name": "构建 AI 原生营收组织",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Claude across a sales organization",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -364720,7 +365106,7 @@
     },
     {
       "id": "EV-b78c07c55bd19d3c",
-      "dataDate": "2026-12-18",
+      "dataDate": "2026-12-19",
       "date": "2026-12-13",
       "updatedDate": "2026-12-13",
       "eventType": "partnership",
@@ -364802,25 +365188,25 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-2a69457cd0282d1f",
+          "id": "CL-45aad1ca69900025",
           "subject": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方",
           "object": "关系有望扩展至股权层面",
           "quote": "三星电子此前已与 Rebellions 在半导体生产领域展开合作。"
         },
         {
-          "id": "CL-5effbd5fc1f51307",
+          "id": "CL-b9e4901c0a682efd",
           "subject": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方",
           "object": "关系有望扩展至股权层面",
           "quote": "Rebellions 面向数据中心开发的 AI 芯片采用了三星电子的晶圆代工（Foundry）工艺，双方一直保持着合作关系。"
         },
         {
-          "id": "CL-366462c90a19c8a4",
+          "id": "CL-91bb2ef92f4f6129",
           "subject": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方",
           "object": "关系有望扩展至股权层面",
           "quote": "如果此次投资顺利完成，三星电子与 Rebellions 的合作关系有望进一步扩展至股权层面。"
         },
         {
-          "id": "CL-3382d47d4daf94fb",
+          "id": "CL-fcc7dce61620e06f",
           "subject": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方",
           "object": "关系有望扩展至股权层面",
           "quote": "IT之家 12 月 13 日消息，据韩媒 ChosunBiz 今天报道，三星电子正考虑向韩国 AI 芯片设计企业 Rebellions 投资约 3,000 亿韩元（IT之家注：现汇率约合 15.08 亿元人民币），以获取该公司的股权。"
@@ -386095,6 +386481,70 @@
       "sourceExcerpt": "Stellantis and Mistral AI Expand Their Collaboration to Accelerate Enterprise-Wide AI Adoption"
     },
     {
+      "id": "EV-901fcbb10399fc99",
+      "dataDate": "2026-12-19",
+      "date": "2026-12-17",
+      "updatedDate": "2026-12-17",
+      "eventType": "product_release",
+      "eventTypeLabel": "产品发布",
+      "eventGroup": "模型、产品与服务",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "寒武纪：公司相关芯片支持超节点技术",
+      "originalTitle": "",
+      "subject": "中科曙光",
+      "action": "product_release",
+      "object": "新一代 scaleX 系列超节点（scaleX8、scaleX32/64、scaleX96/192）",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-281e1336c36307f8",
+        "EN-da6ed1e6ee3b0489",
+        "EN-aab7bebae24ea4fc"
+      ],
+      "entityNames": [
+        "中科曙光",
+        "Cambricon",
+        "Sugon"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-81d57c620a7b60f0",
+          "subject": "中科曙光",
+          "object": "新一代 scaleX 系列超节点（scaleX8、scaleX32/64、scaleX96/192）",
+          "quote": "本月 15 日，在光合组织 2026 人工智能创新大会上，中科曙光发布了新一代 scaleX 系列超节点，包括 scaleX8、scaleX32/64、scaleX96/192"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-4f24c2de884b46a0",
+          "publisher": "www.ithome.com",
+          "url": "https://www.ithome.com/1/043/550.htm"
+        }
+      ],
+      "sourceUrl": "https://www.ithome.com/1/043/550.htm",
+      "publisher": "www.ithome.com",
+      "sourceExcerpt": "本月 15 日，在光合组织 2026 人工智能创新大会上，中科曙光发布了新一代 scaleX 系列超节点，包括 scaleX8、scaleX32/64、scaleX96/192"
+    },
+    {
       "id": "EV-0951eb8e5326b6ac",
       "dataDate": "2026-12-17",
       "date": "2026-12-11",
@@ -389535,12 +389985,16 @@
         {
           "name": "Claude for Startups",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Claude Team",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -389646,12 +390100,16 @@
         {
           "name": "Claude for Startups",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Claude Team",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -391229,7 +391687,7 @@
           "name": "Gems for Skills",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenAI"
+            "Anthropic"
           ]
         }
       ],
@@ -392262,12 +392720,16 @@
         {
           "name": "Claude Sonnet 5.5",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Sonnet 5.5",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -396028,7 +396490,7 @@
           "name": "Claude Opus 5.5",
           "type": "模型",
           "ownerNames": [
-            "OpenAI"
+            "Anthropic"
           ]
         }
       ],
@@ -396110,7 +396572,7 @@
           "name": "Claude Marketplace",
           "type": "产品/服务",
           "ownerNames": [
-            "Google"
+            "Anthropic"
           ]
         }
       ],
@@ -396931,7 +397393,9 @@
         {
           "name": "Claude Opus 5.5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -397195,7 +397659,7 @@
           "name": "Claude Opus 5.5",
           "type": "产品/服务",
           "ownerNames": [
-            "Amazon"
+            "Anthropic"
           ]
         }
       ],
@@ -397517,7 +397981,7 @@
           "name": "Opus 5.5",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenAI"
+            "Anthropic"
           ]
         },
         {
@@ -397685,17 +398149,23 @@
         {
           "name": "Claude Opus 5.5",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Adaptive Reasoning",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Artificial Analysis",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -398132,7 +398602,7 @@
           "name": "Claude Opus 5.5",
           "type": "产品/服务",
           "ownerNames": [
-            "Google"
+            "Anthropic"
           ]
         }
       ],
@@ -398442,7 +398912,9 @@
         {
           "name": "Claude Opus 5.5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -404852,7 +405324,9 @@
         {
           "name": "Claude Code",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -405761,7 +406235,9 @@
         {
           "name": "Claude Chat",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -405835,7 +406311,9 @@
         {
           "name": "Claude Docs",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -405910,14 +406388,14 @@
           "name": "GitHub Copilot",
           "type": "模型",
           "ownerNames": [
-            "Microsoft"
+            "Anthropic"
           ]
         },
         {
           "name": "GitHub Changelog",
           "type": "模型",
           "ownerNames": [
-            "Microsoft"
+            "Anthropic"
           ]
         }
       ],
@@ -407503,7 +407981,9 @@
         {
           "name": "MarTech",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -409659,12 +410139,16 @@
         {
           "name": "Claude for Financial Advisors",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Claude",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -411441,7 +411925,9 @@
         {
           "name": "Claude Code",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -416264,7 +416750,9 @@
         {
           "name": "Claude",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -418650,7 +419138,7 @@
           "name": "GPT-6 Astra",
           "type": "产品/服务",
           "ownerNames": [
-            "Meta"
+            "Anthropic"
           ]
         }
       ],
@@ -422127,7 +422615,9 @@
         {
           "name": "Claude Commerce",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -424395,7 +424885,9 @@
         {
           "name": "Claude",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -425302,7 +425794,9 @@
         {
           "name": "Claude",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -425504,7 +425998,9 @@
         {
           "name": "Claude AI",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -426108,7 +426604,9 @@
         {
           "name": "Enterprise Frontier Safeguards",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -426752,7 +427250,9 @@
         {
           "name": "Claude Fable 5.1",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -426842,12 +427342,16 @@
         {
           "name": "Claude Fable 5.1",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Mythos 5.1",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -427448,7 +427952,9 @@
         {
           "name": "Claude Code",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -427694,12 +428200,16 @@
         {
           "name": "Claude Fable 5.1",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Mythos 5.1",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -427767,7 +428277,9 @@
         {
           "name": "Enterprise Frontier Safeguards",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -429934,7 +430446,9 @@
         {
           "name": "Claude Code",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -432016,7 +432530,9 @@
         {
           "name": "MHS",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -439651,7 +440167,9 @@
         {
           "name": "Fable 5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -442352,12 +442870,16 @@
         {
           "name": "Claude Opus 4.6",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Opus 4.6",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -442582,12 +443104,16 @@
         {
           "name": "Claude Mythos 5",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Claude Security",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -447749,7 +448275,9 @@
         {
           "name": "Model 2",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -448506,12 +449034,16 @@
         {
           "name": "Tag",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "CI",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -450273,17 +450805,23 @@
         {
           "name": "Claude Code",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "GitLab MR",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "GitLab merge request URL support",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -450758,21 +451296,21 @@
           "name": "Major Harness Upgrades",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenAI"
+            "Anthropic"
           ]
         },
         {
           "name": "WRITER Makes Agentic AI",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenAI"
+            "Anthropic"
           ]
         },
         {
           "name": "Economically Sustainable",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenAI"
+            "Anthropic"
           ]
         }
       ],
@@ -453843,7 +454381,7 @@
           "name": "Claude Cowork",
           "type": "产品/服务",
           "ownerNames": [
-            "Google"
+            "Anthropic"
           ]
         }
       ],
@@ -462242,7 +462780,9 @@
         {
           "name": "Claude Code",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -464468,7 +465008,9 @@
         {
           "name": "Claude Code",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -477868,7 +478410,9 @@
         {
           "name": "Cowork",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -478003,7 +478547,9 @@
         {
           "name": "CEO Dario Amodei",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -481906,12 +482452,16 @@
         {
           "name": "Claude Code",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Claude Opus 5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -482083,7 +482633,9 @@
         {
           "name": "Opus 5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -482176,14 +482728,14 @@
           "name": "Opus 5",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenAI"
+            "Anthropic"
           ]
         },
         {
           "name": "Fable 5",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenAI"
+            "Anthropic"
           ]
         }
       ],
@@ -482878,7 +483430,9 @@
         {
           "name": "Opus 5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -484822,14 +485376,14 @@
           "name": "Helios AI",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenAI"
+            "Anthropic"
           ]
         },
         {
           "name": "Helios",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenAI"
+            "Anthropic"
           ]
         }
       ],
@@ -487092,17 +487646,23 @@
         {
           "name": "Claude Code",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Claude Security",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Claude Security plugin",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -488455,7 +489015,9 @@
         {
           "name": "Economic Index",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -492953,17 +493515,23 @@
         {
           "name": "Claude Code",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Claude Tag",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Fireside Chat",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -499689,7 +500257,7 @@
           "name": "Fable 5",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenAI"
+            "Anthropic"
           ]
         }
       ],
@@ -502439,12 +503007,16 @@
         {
           "name": "Claude Code",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "EndConversation",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -504583,7 +505155,9 @@
         {
           "name": "Claude Code v2.1.212",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -508024,7 +508598,9 @@
         {
           "name": "Ode",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -510975,12 +511551,16 @@
         {
           "name": "Claude for Teachers",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Claude",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -511778,12 +512358,16 @@
         {
           "name": "Claude for Teachers",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Claude",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -513196,7 +513780,9 @@
         {
           "name": "Claude Code v2.1.208",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -517280,7 +517866,9 @@
         {
           "name": "Claude Fable 5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -524279,7 +524867,9 @@
         {
           "name": "Claude Cowork",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -525606,7 +526196,9 @@
         {
           "name": "Claude Code v2.1.202",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -525904,12 +526496,16 @@
         {
           "name": "OpenScience",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "AI workbench",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -526828,7 +527424,9 @@
         {
           "name": "Claude Code",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -526952,7 +527550,9 @@
         {
           "name": "Claude Science",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -528030,14 +528630,14 @@
           "name": "Cowork",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenAI"
+            "Anthropic"
           ]
         },
         {
           "name": "Cowork on Monday",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenAI"
+            "Anthropic"
           ]
         }
       ],
@@ -528458,7 +529058,9 @@
         {
           "name": "Claude Fable 5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -529819,7 +530421,9 @@
         {
           "name": "Claude Science",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -530128,7 +530732,9 @@
         {
           "name": "Fable 5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -530318,7 +530924,9 @@
         {
           "name": "Claude Fable 5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -530530,7 +531138,9 @@
         {
           "name": "Claude Managed",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -531721,17 +532331,23 @@
         {
           "name": "MCP Connector",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "MCP Connector for",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Claude",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -531877,7 +532493,9 @@
         {
           "name": "Claude Code v2.1.198",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -532267,7 +532885,9 @@
         {
           "name": "Claude Sonnet 5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -532753,7 +533373,9 @@
         {
           "name": "Claude Code",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -533129,7 +533751,9 @@
         {
           "name": "Claude Science",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -533253,12 +533877,16 @@
         {
           "name": "Claude Science",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Claude Science on Tuesday",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -533344,7 +533972,9 @@
         {
           "name": "Claude Science",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -533646,7 +534276,9 @@
         {
           "name": "Claude Sonnet 5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -534475,7 +535107,7 @@
           "name": "Claude Sonnet 5",
           "type": "产品/服务",
           "ownerNames": [
-            "Google"
+            "Anthropic"
           ]
         }
       ],
@@ -534871,7 +535503,9 @@
         {
           "name": "Claude Sonnet 5",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -535499,7 +536133,7 @@
           "name": "Claude",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "Anthropic"
           ]
         }
       ],
@@ -535822,21 +536456,21 @@
           "name": "Sapphire",
           "type": "产品/服务",
           "ownerNames": [
-            "Amazon"
+            "Anthropic"
           ]
         },
         {
           "name": "News",
           "type": "产品/服务",
           "ownerNames": [
-            "Amazon"
+            "Anthropic"
           ]
         },
         {
           "name": "Autonomous Enterprise",
           "type": "产品/服务",
           "ownerNames": [
-            "Amazon"
+            "Anthropic"
           ]
         }
       ],
@@ -536861,14 +537495,14 @@
           "name": "Mythos-like",
           "type": "产品/服务",
           "ownerNames": [
-            "Sakana AI"
+            "Anthropic"
           ]
         },
         {
           "name": "Asian AI",
           "type": "产品/服务",
           "ownerNames": [
-            "Sakana AI"
+            "Anthropic"
           ]
         }
       ],
@@ -537068,7 +537702,9 @@
         {
           "name": "Mythos",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -538095,7 +538731,7 @@
           "name": "Akrites",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenAI"
+            "Anthropic"
           ]
         }
       ],
@@ -538252,12 +538888,16 @@
         {
           "name": "Claude Code v2.1.193",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "autoMode.classifyAllShell setting",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -539053,12 +539693,16 @@
         {
           "name": "Claude Cowork",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "SaaS Workflows",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -539126,7 +539770,9 @@
         {
           "name": "Claude Tag",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -540766,7 +541412,7 @@
           "name": "Claude Tag",
           "type": "产品/服务",
           "ownerNames": [
-            "Intel"
+            "Anthropic"
           ]
         }
       ],
@@ -541116,7 +541762,9 @@
         {
           "name": "Claude Tag",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -541624,7 +542272,9 @@
         {
           "name": "Claude Tag",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -541800,7 +542450,9 @@
         {
           "name": "Claude Code v2.1.187",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -543680,7 +544332,9 @@
         {
           "name": "Claude Code v2.1.186",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -548033,7 +548687,7 @@
           "name": "Fable 5",
           "type": "产品/服务",
           "ownerNames": [
-            "Amazon"
+            "Anthropic"
           ]
         }
       ],
@@ -548240,7 +548894,9 @@
         {
           "name": "GLM-5.2",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -548573,7 +549229,7 @@
           "name": "Claude Fable 5",
           "type": "产品/服务",
           "ownerNames": [
-            "Thinking Machines Lab"
+            "Anthropic"
           ]
         }
       ],
@@ -548749,7 +549405,7 @@
           "name": "Fable",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenAI"
+            "Anthropic"
           ]
         }
       ],
@@ -550605,7 +551261,7 @@
           "name": "Claude Code v2.1.181",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "Anthropic"
           ]
         }
       ],
@@ -551462,7 +552118,9 @@
         {
           "name": "Code",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -552026,12 +552684,16 @@
         {
           "name": "Claude for Small Business",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Wednesday the launch of Claude",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -554147,14 +554809,14 @@
           "name": "Mythos AI",
           "type": "产品/服务",
           "ownerNames": [
-            "Intel"
+            "Anthropic"
           ]
         },
         {
           "name": "Mythos",
           "type": "产品/服务",
           "ownerNames": [
-            "Intel"
+            "Anthropic"
           ]
         }
       ],
@@ -557580,12 +558242,16 @@
         {
           "name": "Claude Code v2.1.176",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "footerLinksRegexes setting",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -558353,12 +559019,16 @@
         {
           "name": "Claude Code v2.1.174",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "wheelScrollAccelerationEnabled setting",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -561396,7 +562066,9 @@
         {
           "name": "ClaudeFable 5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -561873,17 +562545,23 @@
         {
           "name": "Claude Fable 5",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Claude Mythos 5",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Mythos",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -561969,7 +562647,9 @@
         {
           "name": "Claude Fable 5",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -562711,7 +563391,9 @@
         {
           "name": "Claude Code v2.1.170",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -563068,17 +563750,23 @@
         {
           "name": "Claude Fable 5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Mythos 5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Fable 5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -563166,7 +563854,9 @@
         {
           "name": "Claude Managed",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -563314,17 +564004,23 @@
         {
           "name": "Claude Fable 5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Mythos 5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Claude Fable 5 and Mythos 5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -563448,7 +564144,9 @@
         {
           "name": "Claude Fable 5",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -563541,14 +564239,14 @@
           "name": "Claude Fable 5",
           "type": "产品/服务",
           "ownerNames": [
-            "Xiaomi"
+            "Anthropic"
           ]
         },
         {
           "name": "Mythos 5",
           "type": "产品/服务",
           "ownerNames": [
-            "Xiaomi"
+            "Anthropic"
           ]
         }
       ],
@@ -564009,7 +564707,9 @@
         {
           "name": "Fable 5",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -570199,7 +570899,9 @@
         {
           "name": "Introducing Claude Opus 4.8",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -571871,7 +572573,9 @@
         {
           "name": "Claude Code v2.1.161",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -572814,7 +573518,9 @@
         {
           "name": "Claude Code v2.1.160",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -577539,12 +578245,16 @@
         {
           "name": "Claude Managed",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         },
         {
           "name": "Claude Blog",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -579243,7 +579953,9 @@
         {
           "name": "MCP AI",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -580047,8 +580759,71 @@
       "sourceExcerpt": "one thing we’d like to do soon is to create a language model with the approximate capability of GPT-3 that can run locally on consumer hardware and release that."
     },
     {
+      "id": "EV-99b409c5b30682e4",
+      "dataDate": "2026-12-19",
+      "date": "2026-12-19",
+      "updatedDate": "2026-12-19",
+      "eventType": "ipo_listing",
+      "eventTypeLabel": "IPO 与上市",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司",
+      "originalTitle": "",
+      "subject": "Anthropic",
+      "action": "ipo_listing",
+      "object": "纳斯达克 IPO",
+      "metrics": [
+        "1.8 万",
+        "12.08 万"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-c70eca6b0f88f44d"
+      ],
+      "entityNames": [
+        "Anthropic"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-f36e5fb4d194525e",
+          "subject": "Anthropic",
+          "object": "纳斯达克 IPO",
+          "quote": "Anthropic 公司于 11 月 19 日在纳斯达克完成 IPO，其融资规模创“人类史上最大 IPO”，上市首日市值为 1.8 万亿美元（现汇率约合 12.08 万亿元人民币）。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-290eb1912ff79054",
+          "publisher": "www.ithome.com",
+          "url": "https://www.ithome.com/1/044/349.htm"
+        }
+      ],
+      "sourceUrl": "https://www.ithome.com/1/044/349.htm",
+      "publisher": "www.ithome.com",
+      "sourceExcerpt": "Anthropic 公司于 11 月 19 日在纳斯达克完成 IPO，其融资规模创“人类史上最大 IPO”，上市首日市值为 1.8 万亿美元（现汇率约合 12.08 万亿元人民币）。"
+    },
+    {
       "id": "EV-bd8bd7ec198ab876",
-      "dataDate": "2026-12-18",
+      "dataDate": "2026-12-19",
       "date": "2026-12-12",
       "updatedDate": "2026-12-12",
       "eventType": "ipo_listing",
@@ -580091,19 +580866,19 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-648dd3866cbd41e4",
+          "id": "CL-95cdf3b98a02e891",
           "subject": "又一 AI 巨无霸冲刺上市：OpenAI 最快明年初敲钟，有望刷新人类史上",
           "object": "纪录",
           "quote": "IT之家 12 月 12 日消息，科技媒体 Business Insider 今天（12 月 12 日）发布博文，报道称 OpenAI 正在加速推进上市进程，乐观预估可在 2027 年上半年完成上市，并有可能刷新人类 IPO 上市纪录。"
         },
         {
-          "id": "CL-953b81568e342b55",
+          "id": "CL-8df2202db25299de",
           "subject": "又一 AI 巨无霸冲刺上市：OpenAI 最快明年初敲钟，有望刷新人类史上",
           "object": "纪录",
           "quote": "知情人士透露，OpenAI 公司已私下向 IPO 行业人士表示，对 2027 年上半年完成上市持乐观态度，并力争最早在 2027 年初做好上市准备。"
         },
         {
-          "id": "CL-e7f4720ca08e4771",
+          "id": "CL-a7feb7874002294e",
           "subject": "又一 AI 巨无霸冲刺上市：OpenAI 最快明年初敲钟，有望刷新人类史上",
           "object": "纪录",
           "quote": "借助 IPO，公司也有望接入体量更大的公开资本市场，为算力采购与业务扩张补充资金弹药。"
@@ -590571,7 +591346,9 @@
         {
           "name": "CRISPR-like",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -602024,7 +602801,7 @@
           "name": "Cameron Berg",
           "type": "产品/服务",
           "ownerNames": [
-            "Google DeepMind"
+            "Anthropic"
           ]
         }
       ],
@@ -613351,7 +614128,9 @@
         {
           "name": "Claude Code",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "Anthropic"
+          ]
         }
       ],
       "claims": [
@@ -637184,8 +637963,8 @@
         "苏州立妙达智能科技有限公司"
       ],
       "tags": [
-        "医疗与生命科学",
         "具身智能",
+        "医疗与生命科学",
         "科研与发现",
         "物理自动化",
         "制造业"
@@ -638095,8 +638874,8 @@
         "上海如身机器人科技有限公司"
       ],
       "tags": [
-        "医疗与生命科学",
         "具身智能",
+        "医疗与生命科学",
         "物理自动化",
         "企业用户",
         "机器人系统"
@@ -640620,9 +641399,9 @@
       "sourceType": "organization_candidate",
       "aliases": [],
       "tags": [
+        "具身智能",
         "智能体",
         "软件开发",
-        "具身智能",
         "芯片与加速器",
         "企业软件平台"
       ],
@@ -640702,11 +641481,11 @@
       "sourceType": "organization_candidate",
       "aliases": [],
       "tags": [
+        "具身智能",
         "智能体",
         "医疗与生命科学",
         "安全护栏",
-        "软件开发",
-        "安全运营"
+        "软件开发"
       ],
       "eventIds": [
         "EV-cf9db2fb3b102aad",
@@ -641077,6 +641856,7 @@
         "EV-8115dd18f2812a29",
         "EV-cf496e0f8a56ca97",
         "EV-8cb5b0ed18c7cdd8",
+        "EV-99b409c5b30682e4",
         "EV-b436a155728e5de7",
         "EV-abe1afeae8357070",
         "EV-52c50ef8389115b6",
@@ -641238,7 +642018,7 @@
         "EV-8654cc0faeb02d14"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "relatedEntityIds": [
         "EN-4d748ebd71af03a7",
         "EN-240389f4b730bad4",
@@ -642325,9 +643105,9 @@
         "深度求索"
       ],
       "tags": [
+        "具身智能",
         "智能体",
         "软件开发",
-        "具身智能",
         "模型",
         "科研与发现"
       ],
@@ -642771,11 +643551,11 @@
         "谷歌"
       ],
       "tags": [
+        "具身智能",
         "智能体",
         "医疗与生命科学",
         "代码生成",
-        "终端 AI 应用",
-        "软件开发"
+        "终端 AI 应用"
       ],
       "eventIds": [
         "EV-aed0fab261e78e21",
@@ -643256,11 +644036,11 @@
         "谷歌DeepMind"
       ],
       "tags": [
+        "具身智能",
         "智能体",
         "代码生成",
         "软件开发",
-        "安全运营",
-        "具身智能"
+        "安全运营"
       ],
       "eventIds": [
         "EV-11328b5d1c9282f8",
@@ -644839,11 +645619,11 @@
         "英伟达"
       ],
       "tags": [
+        "具身智能",
         "智能体",
         "医疗与生命科学",
         "代码生成",
-        "软件开发",
-        "安全运营"
+        "软件开发"
       ],
       "eventIds": [
         "EV-a3a24523e3cec646",
@@ -645892,7 +646672,7 @@
         "EV-e8e47f4bb528e107"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "relatedEntityIds": [
         "EN-3a7bd3e2360a3d29",
         "EN-968e2d5b08687bf4",
@@ -646827,7 +647607,7 @@
         "EV-5271985bba70f3d1"
       ],
       "firstSeen": "2026-01-28",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "relatedEntityIds": [
         "EN-7d3194f79e645c42",
         "EN-c04bd5ebd10ab696",
@@ -786305,6 +787085,200 @@
       }
     },
     {
+      "id": "INV-118eb7464d1fc6",
+      "name": "Translink Capital",
+      "aliases": [
+        "TransLink Capital"
+      ],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 2,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 2,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-08-05",
+      "latest_disclosed_at": "2026-12-15",
+      "role_counts": {
+        "participant": 2
+      },
+      "round_codes": [
+        "seed",
+        "series_b"
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "researched",
+        "summary": "TransLink Capital 官网称其投资科技公司，并帮助被投企业建立与亚洲企业的商业联系；官网披露其投资阶段以种子轮至B轮为主。",
+        "coverage_note": "阶段、地区和经验数据为机构自述；不把被投企业数量或合作网络等自报数字解释为独立核验的投资业绩。",
+        "facts": [
+          {
+            "field": "investment_stage",
+            "label": "投资阶段",
+            "value": "官网披露投资阶段为种子轮至B轮，重点为A轮。",
+            "source_id": "translink_stage"
+          },
+          {
+            "field": "geography",
+            "label": "投资地域",
+            "value": "官网称其全球投资，重点覆盖北美、西欧和亚洲。",
+            "source_id": "translink_geography"
+          },
+          {
+            "field": "investment_approach",
+            "label": "跨境支持",
+            "value": "官网称其帮助被投企业与亚洲大型企业建立客户、渠道伙伴或供应商关系。",
+            "source_id": "translink_crossborder"
+          }
+        ],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Neuralwatt · 种子轮 · 2026-12-15 · 本轮参投 · $7 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-8e3857c57ec36f38"
+          },
+          {
+            "description": "融资来源记录：WindBorne Systems · B轮 · 2026-08-05 · 本轮参投 · $37 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-2daabe6c0da09480"
+          }
+        ],
+        "contacts": [
+          {
+            "kind": "website",
+            "label": "机构官网",
+            "value": "Translink Capital",
+            "url": "https://www.translinkcapital.com/",
+            "source_id": "translink_crossborder"
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "translink_stage",
+            "source_url": "https://www.translinkcapital.com/",
+            "quote": "Stage of investments: Seed to Series B, with a focus on Series A",
+            "source_title": "Translink Capital USA-based venture capital partners | Translink Capital",
+            "source_content_hash": "64f6b59fb7dede70c4cfe44113b0dff5f37c85b98edce9456ead75e9cfe8e93d",
+            "quote_hash": "7b49b9117248c7aa24a2dc36c57fa6687fc4ca0d13b3f8ad89fc54a4da7b7c4b"
+          },
+          {
+            "source_id": "translink_geography",
+            "source_url": "https://www.translinkcapital.com/",
+            "quote": "We invest globally, but concentrated in North America, Western Europe, and Asia",
+            "source_title": "Translink Capital USA-based venture capital partners | Translink Capital",
+            "source_content_hash": "64f6b59fb7dede70c4cfe44113b0dff5f37c85b98edce9456ead75e9cfe8e93d",
+            "quote_hash": "70b7f43ab919112adece43584a9e624fbc85e14117ef6f07ba526286ad5c14dc"
+          },
+          {
+            "source_id": "translink_crossborder",
+            "source_url": "https://www.translinkcapital.com/",
+            "quote": "We help our portfolio companies establish customer, channel partner, or supplier relationships with Asia&#x27;s largest companies",
+            "source_title": "Translink Capital USA-based venture capital partners | Translink Capital",
+            "source_content_hash": "64f6b59fb7dede70c4cfe44113b0dff5f37c85b98edce9456ead75e9cfe8e93d",
+            "quote_hash": "8aef42b03b1c1a35105f990f589dd27ae4630c77ac27a95bef27838c9f0990b1"
+          },
+          {
+            "source_id": "FISRC-8e3857c57ec36f38",
+            "source_url": "https://www.geekwire.com/2026/seattle-startup-neuralwatt-lands-7m-to-help-data-centers-squeeze-more-ai-out-of-the-power-they-already-have/",
+            "source_title": "西雅图初创公司 Neuralwatt 获 700 万美元融资，帮助数据中心从现有电力中挖掘更多 AI 算力",
+            "source_content_hash": "74660781b50ffef40e4d73cf1769ccba23a8629f83f2eed0999ffeacbfe4f7b4",
+            "quote": "In addition to Blue Bear Capital, other seed round investors are Powerhouse Ventures, Remarkable Ventures Climate, Translink Capital through the BIPROGY and Translink Sustainability & Innovation Fund, and Banyan Ventures.",
+            "quote_hash": "14e8535d700ce2f3ebc79363856aa90006e031262ef593484409297189f5fbcf"
+          },
+          {
+            "source_id": "FISRC-2daabe6c0da09480",
+            "source_url": "https://techcrunch.com/2026/08/05/ai-makes-weather-prediction-better-can-windborne-make-it-lucrative",
+            "source_title": "WindBorne Systems 完成 3700 万美元 B 轮融资，用 AI 气象模型让天气预报更赚钱",
+            "source_content_hash": "dcf3c391fcc5ef9d",
+            "quote": "with additional investments from Translink Capital, Lux Capital, and previous investors",
+            "quote_hash": "4e88ddb77f70111a514c20f1062d62d0dc0c067dc77fab1beccf099097f26e24"
+          }
+        ],
+        "last_verified_at": "2026-10-02"
+      },
+      "activity_count": 2,
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-481a8795ca546b71",
+          "canonical_entity_id": "",
+          "name": "Neuralwatt"
+        },
+        {
+          "entity_id": "EN-6861f63c27eb0ada",
+          "canonical_entity_id": "",
+          "name": "WindBorne Systems"
+        }
+      ],
+      "latest_activities": [
+        {
+          "activity_id": "IA-d352c46d16e2b2d1",
+          "funding_insight_id": "FI-19a71d37fda13fa5",
+          "event_ids": [
+            "EV-0c8d5726199948d5"
+          ],
+          "company_entity_id": "EN-481a8795ca546b71",
+          "company_canonical_entity_id": "",
+          "company_name": "Neuralwatt",
+          "round": "种子轮",
+          "round_code": "seed",
+          "round_original": "种子轮",
+          "amount_original": "$7 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 7000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "700 万美元"
+          },
+          "announced_at": "2026-12-15",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        },
+        {
+          "activity_id": "IA-3b289fea365cbfd3",
+          "funding_insight_id": "FI-db2bd30618100f0d",
+          "event_ids": [
+            "EV-60f219702a66bf38"
+          ],
+          "company_entity_id": "EN-6861f63c27eb0ada",
+          "company_canonical_entity_id": "",
+          "company_name": "WindBorne Systems",
+          "round": "B轮",
+          "round_code": "series_b",
+          "round_original": "B轮",
+          "amount_original": "$37 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 37000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "3700 万美元"
+          },
+          "announced_at": "2026-08-05",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        }
+      ]
+    },
+    {
       "id": "INV-a30d01d99a6da6",
       "name": "Z Fellows",
       "aliases": [],
@@ -874839,6 +875813,221 @@
       }
     },
     {
+      "id": "INV-36171780a0c07e",
+      "name": "Banyan Ventures",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 1,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-15",
+      "latest_disclosed_at": "2026-12-15",
+      "role_counts": {
+        "historical_or_ambiguous": 1,
+        "participant": 1
+      },
+      "round_codes": [
+        "seed"
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "researched",
+        "coverage_note": "本档案依据机构官网、政府页面或被投公司融资公告；列举案例仅代表可追溯公开披露，不代表完整组合或投资业绩。",
+        "summary": "Banyan Ventures 官网介绍创始人 Sam Awrabi，并自述其支持 AI 公司、投资 Positron。Positron 官方融资公告也将 Banyan 列为其融资参投机构之一。",
+        "facts": [
+          {
+            "field": "founder",
+            "label": "创始人",
+            "value": "官网介绍 Sam Awrabi 创立 Banyan Ventures。",
+            "source_id": "banyan"
+          },
+          {
+            "field": "focus",
+            "label": "关注领域",
+            "value": "官网称其支持 AI 领域创业公司。",
+            "source_id": "banyan-positron"
+          },
+          {
+            "field": "track_record_scope",
+            "label": "公开投资案例",
+            "value": "Positron 官方融资公告将 Banyan Ventures 列为其融资参与方。",
+            "source_id": "positron"
+          }
+        ],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "Banyan 官网自述在种子轮投资 Positron，并在 5160 万美元 Series A 中继续投资。",
+            "source_id": "banyan-positron"
+          },
+          {
+            "description": "Positron 官方融资公告将 Banyan Ventures 列入该轮融资的参与方名单。",
+            "source_id": "positron"
+          },
+          {
+            "description": "融资来源记录：Neuralwatt · 种子轮 · 2026-12-15 · 本轮参投 · $7 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-8e3857c57ec36f38"
+          },
+          {
+            "description": "融资来源记录：Positron AI · 历史轮次未披露 · 参与整体融资安排，所属分期未披露。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-3947ce709f26c22a"
+          }
+        ],
+        "contacts": [
+          {
+            "kind": "website",
+            "label": "官方网站",
+            "value": "https://www.banyan-vc.com/team",
+            "source_id": "banyan",
+            "url": "https://www.banyan-vc.com/team"
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "banyan",
+            "source_url": "https://www.banyan-vc.com/team",
+            "source_title": "Team - About Banyans Founder &amp; GP Sam Awrabi",
+            "source_content_hash": "eae5c532ebaedbecafaea309e3919a06ba0b95226dde48d7c9bbe1d15994ecf0",
+            "quote": "ture , Deepnote , Activeloop , Segmind , Nomic , and Ori , among others. . Sam founded Banyan Ventures to further amplify his access & ability of backing crucial AI companies. Read More Sitemap Portfolio Thesis INsights Team Company Details HQ New York, New York Email sam@banyan-vc.com Copyright © 2025 Banyan V",
+            "quote_hash": "6e336c59202d6a0bfabaadeb01aadf09b63b1ddcab50f6585f72481da3f70fc7"
+          },
+          {
+            "source_id": "banyan-positron",
+            "source_url": "https://www.banyan-vc.com/insights/ai-fund-i-backed-positron-ai-at-seed-before-the-world-took-notice--now-featured-in-wsj-and-backed-by-top-funds-51-6m-series-a",
+            "source_title": "AI Fund I Backed Positron AI At Seed Before the World Took Notice—Now Featured in WSJ and Backed by Top Funds $51.6M Series A",
+            "source_content_hash": "821abb58687ab2653508a76a5f5f23e989c5b4fba991c7e5490cff93d75dedb1",
+            "quote": "nds $51.6M Series A At Banyan Ventures , we invested in Positron AI at the seed stage , before most of the world had heard their name. When the opportunity came to double down, we did—co-investing alongside top-tier firms in the company’s $51.6M oversubscribed Series A. Now Positron is earning ",
+            "quote_hash": "4cb69ea47e4881c01c1e51f02d8f313927b82cd605892f8000d90357a90827dc"
+          },
+          {
+            "source_id": "positron",
+            "source_url": "https://www.prnewswire.com/news-releases/positron-ai-raises-875-million-at-a-5-billion-valuation-to-bring-its-next-generation-inference-silicon-to-market-302874601.html",
+            "source_title": "Positron AI Raises $875 Million at a $5 Billion Valuation to Bring Its Next-Generation Inference Silicon to Market",
+            "source_content_hash": "4779658a236855fa12a78be80bee8f07e77ab5c5f2b4de68313520570d04d491",
+            "quote": "lume Ventures, Unless, Boardman Bay Capital Management, Fincadia Advisors, Banyan Ventures and U First Capital alongside strategic investors VentureTech Alliance, Hudson River Trading, Cisco Investments and Naver Ventures. The financing will fully fund the tapeout of Asimov, Positron's next-generation silicon; the brin",
+            "quote_hash": "63031b5a3a031bc2f8d99a9533f2537033891ecffe605accf6bbb919219786d8"
+          },
+          {
+            "source_id": "FISRC-8e3857c57ec36f38",
+            "source_url": "https://www.geekwire.com/2026/seattle-startup-neuralwatt-lands-7m-to-help-data-centers-squeeze-more-ai-out-of-the-power-they-already-have/",
+            "source_title": "西雅图初创公司 Neuralwatt 获 700 万美元融资，帮助数据中心从现有电力中挖掘更多 AI 算力",
+            "source_content_hash": "74660781b50ffef40e4d73cf1769ccba23a8629f83f2eed0999ffeacbfe4f7b4",
+            "quote": "In addition to Blue Bear Capital, other seed round investors are Powerhouse Ventures, Remarkable Ventures Climate, Translink Capital through the BIPROGY and Translink Sustainability & Innovation Fund, and Banyan Ventures.",
+            "quote_hash": "14e8535d700ce2f3ebc79363856aa90006e031262ef593484409297189f5fbcf"
+          },
+          {
+            "source_id": "FISRC-3947ce709f26c22a",
+            "source_url": "https://www.prnewswire.com/news-releases/positron-ai-raises-875-million-at-a-5-billion-valuation-to-bring-its-next-generation-inference-silicon-to-market-302874601.html",
+            "source_title": "Positron AI 以 50 亿美元估值融资 8.75 亿美元，将其下一代推理芯片推向市场",
+            "source_content_hash": "6fba1e5175dc31c470a941be5c7c5d5c6b11416aa4fb9195aa3578c9afe99fdb",
+            "quote": "Additional investors include DFJ Growth, Qatar Investment Authority (QIA), Resilience Reserve, Arena Private Wealth, Natural Capital, Helena, 1517 Fund, Flume Ventures, Unless, Boardman Bay Capital Management, Fincadia Advisors, Banyan Ventures and U First Capital alongside strategic investors VentureTech Alliance, Hudson River Trading, Cisco Investments and Naver Ventures.",
+            "quote_hash": "8a980d493a359f0235a0c339dc6ae076e291832ea1691a36308d7b472a144ba1"
+          }
+        ],
+        "last_verified_at": "2026-10-03"
+      },
+      "activity_count": 2,
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-481a8795ca546b71",
+          "canonical_entity_id": "",
+          "name": "Neuralwatt"
+        }
+      ],
+      "latest_activities": [
+        {
+          "activity_id": "IA-377e2636185c9871",
+          "funding_insight_id": "FI-19a71d37fda13fa5",
+          "event_ids": [
+            "EV-0c8d5726199948d5"
+          ],
+          "company_entity_id": "EN-481a8795ca546b71",
+          "company_canonical_entity_id": "",
+          "company_name": "Neuralwatt",
+          "round": "种子轮",
+          "round_code": "seed",
+          "round_original": "种子轮",
+          "amount_original": "$7 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 7000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "700 万美元"
+          },
+          "announced_at": "2026-12-15",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        },
+        {
+          "activity_id": "IA-a3f1176e5f294da5",
+          "funding_insight_id": "FI-16ec583e6204fbd2",
+          "event_ids": [
+            "EV-2c217907879cd2a8"
+          ],
+          "company_entity_id": "EN-897502f225e38bf5",
+          "company_canonical_entity_id": "",
+          "company_name": "Positron AI",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "参与整体融资安排，所属分期未披露",
+          "role_code": "historical_or_ambiguous"
+        }
+      ],
+      "translations": {
+        "zh-CN": {
+          "public_profile.summary": {
+            "text": "Banyan Ventures 官网介绍创始人 Sam Awrabi，并自述其支持 AI 公司、投资 Positron。Positron 官方融资公告也将 Banyan 列为其融资参投机构之一。",
+            "source_hash": "3427b2eaeb0c10d93f3835647ebd31f42477dabdcac39a4dea044b43f5819a1c",
+            "provider": "deepseek",
+            "model": "deepseek-flash",
+            "translated_at": "2026-10-03T00:38:28.338Z",
+            "status": "translated"
+          },
+          "public_profile.track_record[0].description": {
+            "text": "Banyan 官网自述在种子轮投资 Positron，并在 5160 万美元 Series A 中继续投资。",
+            "source_hash": "801e1eb2df4a57ac46f6137fd40c49e374807046213c12c9aeeaf8c2709fa3ca",
+            "provider": "deepseek",
+            "model": "deepseek-flash",
+            "translated_at": "2026-10-03T00:38:28.338Z",
+            "status": "translated"
+          },
+          "public_profile.track_record[1].description": {
+            "text": "Positron 官方融资公告将 Banyan Ventures 列入该轮融资的参与方名单。",
+            "source_hash": "6d81736cb3876b223eda9f53932f25cc3b783be86c9644c4e0b2a6db94a28c92",
+            "provider": "deepseek",
+            "model": "deepseek-flash",
+            "translated_at": "2026-10-03T00:38:28.338Z",
+            "status": "translated"
+          }
+        }
+      }
+    },
+    {
       "id": "INV-f6abbf8488d0e9",
       "name": "Blackbird",
       "aliases": [],
@@ -874961,6 +876150,99 @@
             "source_content_hash": "69bcc7bf3f6da42a",
             "quote": "Additional investors in the round include Battery Ventures, Blackbird, BOND, CapitalG, Conviction, D. E. Shaw Ventures, Diffusion, Durable Capital Partners, General Atlantic, Greylock, IVP, NVIDIA, Sapphire Ventures, Sound Ventures, South Park Commons, Spark Capital, WCM, Wellington Management, 01A, and many others.",
             "quote_hash": "8b551bf233b91e0bbfa7e43609e4fb768ff2aff2c8b3821e4f65024bac498fb9"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-6348c35ed07f5a",
+      "name": "Blue Bear Capital",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-15",
+      "latest_disclosed_at": "2026-12-15",
+      "role_counts": {
+        "lead": 1
+      },
+      "round_codes": [
+        "seed"
+      ],
+      "activity_count": 1,
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-481a8795ca546b71",
+          "canonical_entity_id": "",
+          "name": "Neuralwatt"
+        }
+      ],
+      "latest_activities": [
+        {
+          "activity_id": "IA-b0d03e26b0011c1d",
+          "funding_insight_id": "FI-19a71d37fda13fa5",
+          "event_ids": [
+            "EV-0c8d5726199948d5"
+          ],
+          "company_entity_id": "EN-481a8795ca546b71",
+          "company_canonical_entity_id": "",
+          "company_name": "Neuralwatt",
+          "round": "种子轮",
+          "round_code": "seed",
+          "round_original": "种子轮",
+          "amount_original": "$7 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 7000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "700 万美元"
+          },
+          "announced_at": "2026-12-15",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮领投",
+          "role_code": "lead"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "Blue Bear Capital 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-15；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Neuralwatt · 种子轮 · 2026-12-15 · 本轮领投 · $7 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-8e3857c57ec36f38"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-8e3857c57ec36f38",
+            "source_url": "https://www.geekwire.com/2026/seattle-startup-neuralwatt-lands-7m-to-help-data-centers-squeeze-more-ai-out-of-the-power-they-already-have/",
+            "source_title": "西雅图初创公司 Neuralwatt 获 700 万美元融资，帮助数据中心从现有电力中挖掘更多 AI 算力",
+            "source_content_hash": "74660781b50ffef40e4d73cf1769ccba23a8629f83f2eed0999ffeacbfe4f7b4",
+            "quote": "said Vaughn Blake, a partner at Blue Bear Capital, which led the funding round.",
+            "quote_hash": "fe16ce5c6f723093d350d325a64059cb8940721f0420c6299e131292c44b2cdb"
           }
         ],
         "last_verified_at": "2026-10-06"
@@ -875816,6 +877098,99 @@
       }
     },
     {
+      "id": "INV-348c6c34c10796",
+      "name": "Powerhouse Ventures",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-15",
+      "latest_disclosed_at": "2026-12-15",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "seed"
+      ],
+      "activity_count": 1,
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-481a8795ca546b71",
+          "canonical_entity_id": "",
+          "name": "Neuralwatt"
+        }
+      ],
+      "latest_activities": [
+        {
+          "activity_id": "IA-a0d333875f2de669",
+          "funding_insight_id": "FI-19a71d37fda13fa5",
+          "event_ids": [
+            "EV-0c8d5726199948d5"
+          ],
+          "company_entity_id": "EN-481a8795ca546b71",
+          "company_canonical_entity_id": "",
+          "company_name": "Neuralwatt",
+          "round": "种子轮",
+          "round_code": "seed",
+          "round_original": "种子轮",
+          "amount_original": "$7 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 7000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "700 万美元"
+          },
+          "announced_at": "2026-12-15",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "Powerhouse Ventures 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-15；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Neuralwatt · 种子轮 · 2026-12-15 · 本轮参投 · $7 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-8e3857c57ec36f38"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-8e3857c57ec36f38",
+            "source_url": "https://www.geekwire.com/2026/seattle-startup-neuralwatt-lands-7m-to-help-data-centers-squeeze-more-ai-out-of-the-power-they-already-have/",
+            "source_title": "西雅图初创公司 Neuralwatt 获 700 万美元融资，帮助数据中心从现有电力中挖掘更多 AI 算力",
+            "source_content_hash": "74660781b50ffef40e4d73cf1769ccba23a8629f83f2eed0999ffeacbfe4f7b4",
+            "quote": "In addition to Blue Bear Capital, other seed round investors are Powerhouse Ventures, Remarkable Ventures Climate, Translink Capital through the BIPROGY and Translink Sustainability & Innovation Fund, and Banyan Ventures.",
+            "quote_hash": "14e8535d700ce2f3ebc79363856aa90006e031262ef593484409297189f5fbcf"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
       "id": "INV-075cfe68032e88",
       "name": "PurposeTech",
       "aliases": [],
@@ -875903,6 +877278,99 @@
             "source_content_hash": "11cc57e154a9a9802bc5edb5744a301abe7c93baee2dcd21403f7930667b2e2a",
             "quote": "Other investors include PurposeTech, Z Fellows, BADideas.fund, Outlast Fund and Plug and Play, alongside more than 30 angel investors",
             "quote_hash": "63d646781bf7ce6c362520e766754c9ffc8daabf2e2289c217dfc5146d07f642"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-fd7f83c3d5e366",
+      "name": "Remarkable Ventures Climate",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-15",
+      "latest_disclosed_at": "2026-12-15",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "seed"
+      ],
+      "activity_count": 1,
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-481a8795ca546b71",
+          "canonical_entity_id": "",
+          "name": "Neuralwatt"
+        }
+      ],
+      "latest_activities": [
+        {
+          "activity_id": "IA-f1a7edc48fd02d45",
+          "funding_insight_id": "FI-19a71d37fda13fa5",
+          "event_ids": [
+            "EV-0c8d5726199948d5"
+          ],
+          "company_entity_id": "EN-481a8795ca546b71",
+          "company_canonical_entity_id": "",
+          "company_name": "Neuralwatt",
+          "round": "种子轮",
+          "round_code": "seed",
+          "round_original": "种子轮",
+          "amount_original": "$7 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 7000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "700 万美元"
+          },
+          "announced_at": "2026-12-15",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "Remarkable Ventures Climate 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-15；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Neuralwatt · 种子轮 · 2026-12-15 · 本轮参投 · $7 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-8e3857c57ec36f38"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-8e3857c57ec36f38",
+            "source_url": "https://www.geekwire.com/2026/seattle-startup-neuralwatt-lands-7m-to-help-data-centers-squeeze-more-ai-out-of-the-power-they-already-have/",
+            "source_title": "西雅图初创公司 Neuralwatt 获 700 万美元融资，帮助数据中心从现有电力中挖掘更多 AI 算力",
+            "source_content_hash": "74660781b50ffef40e4d73cf1769ccba23a8629f83f2eed0999ffeacbfe4f7b4",
+            "quote": "In addition to Blue Bear Capital, other seed round investors are Powerhouse Ventures, Remarkable Ventures Climate, Translink Capital through the BIPROGY and Translink Sustainability & Innovation Fund, and Banyan Ventures.",
+            "quote_hash": "14e8535d700ce2f3ebc79363856aa90006e031262ef593484409297189f5fbcf"
           }
         ],
         "last_verified_at": "2026-10-06"
@@ -1027207,150 +1028675,6 @@
           }
         }
       }
-    },
-    {
-      "id": "INV-118eb7464d1fc6",
-      "name": "TransLink Capital",
-      "aliases": [],
-      "canonical_entity_id": null,
-      "investor_kind": "investment_institution",
-      "investor_kind_label": "投资机构",
-      "classification_confidence": "evidence_bounded",
-      "collection_status": "evidence_backed",
-      "current_round_count": 1,
-      "historical_or_ambiguous_count": 0,
-      "portfolio_company_count": 1,
-      "market_regions": [
-        "GLOBAL"
-      ],
-      "china_market_activity_count": 0,
-      "china_market_company_count": 0,
-      "first_disclosed_at": "2026-08-05",
-      "latest_disclosed_at": "2026-08-05",
-      "role_counts": {
-        "participant": 1
-      },
-      "round_codes": [
-        "series_b"
-      ],
-      "public_profile": {
-        "profile_type": "organization",
-        "identity_status": "verified",
-        "coverage_status": "researched",
-        "summary": "TransLink Capital 官网称其投资科技公司，并帮助被投企业建立与亚洲企业的商业联系；官网披露其投资阶段以种子轮至B轮为主。",
-        "coverage_note": "阶段、地区和经验数据为机构自述；不把被投企业数量或合作网络等自报数字解释为独立核验的投资业绩。",
-        "facts": [
-          {
-            "field": "investment_stage",
-            "label": "投资阶段",
-            "value": "官网披露投资阶段为种子轮至B轮，重点为A轮。",
-            "source_id": "translink_stage"
-          },
-          {
-            "field": "geography",
-            "label": "投资地域",
-            "value": "官网称其全球投资，重点覆盖北美、西欧和亚洲。",
-            "source_id": "translink_geography"
-          },
-          {
-            "field": "investment_approach",
-            "label": "跨境支持",
-            "value": "官网称其帮助被投企业与亚洲大型企业建立客户、渠道伙伴或供应商关系。",
-            "source_id": "translink_crossborder"
-          }
-        ],
-        "milestones": [],
-        "track_record": [
-          {
-            "description": "融资来源记录：WindBorne Systems · B轮 · 2026-08-05 · 本轮参投 · $37 million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-2daabe6c0da09480"
-          }
-        ],
-        "contacts": [
-          {
-            "kind": "website",
-            "label": "机构官网",
-            "value": "Translink Capital",
-            "url": "https://www.translinkcapital.com/",
-            "source_id": "translink_crossborder"
-          }
-        ],
-        "sources": [
-          {
-            "source_id": "translink_stage",
-            "source_url": "https://www.translinkcapital.com/",
-            "quote": "Stage of investments: Seed to Series B, with a focus on Series A",
-            "source_title": "Translink Capital USA-based venture capital partners | Translink Capital",
-            "source_content_hash": "64f6b59fb7dede70c4cfe44113b0dff5f37c85b98edce9456ead75e9cfe8e93d",
-            "quote_hash": "7b49b9117248c7aa24a2dc36c57fa6687fc4ca0d13b3f8ad89fc54a4da7b7c4b"
-          },
-          {
-            "source_id": "translink_geography",
-            "source_url": "https://www.translinkcapital.com/",
-            "quote": "We invest globally, but concentrated in North America, Western Europe, and Asia",
-            "source_title": "Translink Capital USA-based venture capital partners | Translink Capital",
-            "source_content_hash": "64f6b59fb7dede70c4cfe44113b0dff5f37c85b98edce9456ead75e9cfe8e93d",
-            "quote_hash": "70b7f43ab919112adece43584a9e624fbc85e14117ef6f07ba526286ad5c14dc"
-          },
-          {
-            "source_id": "translink_crossborder",
-            "source_url": "https://www.translinkcapital.com/",
-            "quote": "We help our portfolio companies establish customer, channel partner, or supplier relationships with Asia&#x27;s largest companies",
-            "source_title": "Translink Capital USA-based venture capital partners | Translink Capital",
-            "source_content_hash": "64f6b59fb7dede70c4cfe44113b0dff5f37c85b98edce9456ead75e9cfe8e93d",
-            "quote_hash": "8aef42b03b1c1a35105f990f589dd27ae4630c77ac27a95bef27838c9f0990b1"
-          },
-          {
-            "source_id": "FISRC-2daabe6c0da09480",
-            "source_url": "https://techcrunch.com/2026/08/05/ai-makes-weather-prediction-better-can-windborne-make-it-lucrative",
-            "source_title": "WindBorne Systems 完成 3700 万美元 B 轮融资，用 AI 气象模型让天气预报更赚钱",
-            "source_content_hash": "dcf3c391fcc5ef9d",
-            "quote": "with additional investments from Translink Capital, Lux Capital, and previous investors",
-            "quote_hash": "4e88ddb77f70111a514c20f1062d62d0dc0c067dc77fab1beccf099097f26e24"
-          }
-        ],
-        "last_verified_at": "2026-10-02"
-      },
-      "activity_count": 1,
-      "portfolio_companies": [
-        {
-          "entity_id": "EN-6861f63c27eb0ada",
-          "canonical_entity_id": "",
-          "name": "WindBorne Systems"
-        }
-      ],
-      "latest_activities": [
-        {
-          "activity_id": "IA-3b289fea365cbfd3",
-          "funding_insight_id": "FI-db2bd30618100f0d",
-          "event_ids": [
-            "EV-60f219702a66bf38"
-          ],
-          "company_entity_id": "EN-6861f63c27eb0ada",
-          "company_canonical_entity_id": "",
-          "company_name": "WindBorne Systems",
-          "round": "B轮",
-          "round_code": "series_b",
-          "round_original": "B轮",
-          "amount_original": "$37 million",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 37000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "3700 万美元"
-          },
-          "announced_at": "2026-08-05",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant"
-        }
-      ]
     },
     {
       "id": "INV-15a82626e91ca5",
@@ -1226255,170 +1227579,6 @@
       ]
     },
     {
-      "id": "INV-36171780a0c07e",
-      "name": "Banyan Ventures",
-      "aliases": [],
-      "canonical_entity_id": null,
-      "investor_kind": "investment_institution",
-      "investor_kind_label": "投资机构",
-      "classification_confidence": "evidence_bounded",
-      "collection_status": "evidence_backed",
-      "current_round_count": 0,
-      "historical_or_ambiguous_count": 1,
-      "portfolio_company_count": 0,
-      "market_regions": [
-        "GLOBAL"
-      ],
-      "china_market_activity_count": 0,
-      "china_market_company_count": 0,
-      "first_disclosed_at": "",
-      "latest_disclosed_at": "",
-      "role_counts": {
-        "historical_or_ambiguous": 1
-      },
-      "round_codes": [],
-      "public_profile": {
-        "profile_type": "organization",
-        "identity_status": "verified",
-        "coverage_status": "researched",
-        "coverage_note": "本档案依据机构官网、政府页面或被投公司融资公告；列举案例仅代表可追溯公开披露，不代表完整组合或投资业绩。",
-        "summary": "Banyan Ventures 官网介绍创始人 Sam Awrabi，并自述其支持 AI 公司、投资 Positron。Positron 官方融资公告也将 Banyan 列为其融资参投机构之一。",
-        "facts": [
-          {
-            "field": "founder",
-            "label": "创始人",
-            "value": "官网介绍 Sam Awrabi 创立 Banyan Ventures。",
-            "source_id": "banyan"
-          },
-          {
-            "field": "focus",
-            "label": "关注领域",
-            "value": "官网称其支持 AI 领域创业公司。",
-            "source_id": "banyan-positron"
-          },
-          {
-            "field": "track_record_scope",
-            "label": "公开投资案例",
-            "value": "Positron 官方融资公告将 Banyan Ventures 列为其融资参与方。",
-            "source_id": "positron"
-          }
-        ],
-        "milestones": [],
-        "track_record": [
-          {
-            "description": "Banyan 官网自述在种子轮投资 Positron，并在 5160 万美元 Series A 中继续投资。",
-            "source_id": "banyan-positron"
-          },
-          {
-            "description": "Positron 官方融资公告将 Banyan Ventures 列入该轮融资的参与方名单。",
-            "source_id": "positron"
-          },
-          {
-            "description": "融资来源记录：Positron AI · 历史轮次未披露 · 参与整体融资安排，所属分期未披露。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-3947ce709f26c22a"
-          }
-        ],
-        "contacts": [
-          {
-            "kind": "website",
-            "label": "官方网站",
-            "value": "https://www.banyan-vc.com/team",
-            "source_id": "banyan",
-            "url": "https://www.banyan-vc.com/team"
-          }
-        ],
-        "sources": [
-          {
-            "source_id": "banyan",
-            "source_url": "https://www.banyan-vc.com/team",
-            "source_title": "Team - About Banyans Founder &amp; GP Sam Awrabi",
-            "source_content_hash": "eae5c532ebaedbecafaea309e3919a06ba0b95226dde48d7c9bbe1d15994ecf0",
-            "quote": "ture , Deepnote , Activeloop , Segmind , Nomic , and Ori , among others. . Sam founded Banyan Ventures to further amplify his access & ability of backing crucial AI companies. Read More Sitemap Portfolio Thesis INsights Team Company Details HQ New York, New York Email sam@banyan-vc.com Copyright © 2025 Banyan V",
-            "quote_hash": "6e336c59202d6a0bfabaadeb01aadf09b63b1ddcab50f6585f72481da3f70fc7"
-          },
-          {
-            "source_id": "banyan-positron",
-            "source_url": "https://www.banyan-vc.com/insights/ai-fund-i-backed-positron-ai-at-seed-before-the-world-took-notice--now-featured-in-wsj-and-backed-by-top-funds-51-6m-series-a",
-            "source_title": "AI Fund I Backed Positron AI At Seed Before the World Took Notice—Now Featured in WSJ and Backed by Top Funds $51.6M Series A",
-            "source_content_hash": "821abb58687ab2653508a76a5f5f23e989c5b4fba991c7e5490cff93d75dedb1",
-            "quote": "nds $51.6M Series A At Banyan Ventures , we invested in Positron AI at the seed stage , before most of the world had heard their name. When the opportunity came to double down, we did—co-investing alongside top-tier firms in the company’s $51.6M oversubscribed Series A. Now Positron is earning ",
-            "quote_hash": "4cb69ea47e4881c01c1e51f02d8f313927b82cd605892f8000d90357a90827dc"
-          },
-          {
-            "source_id": "positron",
-            "source_url": "https://www.prnewswire.com/news-releases/positron-ai-raises-875-million-at-a-5-billion-valuation-to-bring-its-next-generation-inference-silicon-to-market-302874601.html",
-            "source_title": "Positron AI Raises $875 Million at a $5 Billion Valuation to Bring Its Next-Generation Inference Silicon to Market",
-            "source_content_hash": "4779658a236855fa12a78be80bee8f07e77ab5c5f2b4de68313520570d04d491",
-            "quote": "lume Ventures, Unless, Boardman Bay Capital Management, Fincadia Advisors, Banyan Ventures and U First Capital alongside strategic investors VentureTech Alliance, Hudson River Trading, Cisco Investments and Naver Ventures. The financing will fully fund the tapeout of Asimov, Positron's next-generation silicon; the brin",
-            "quote_hash": "63031b5a3a031bc2f8d99a9533f2537033891ecffe605accf6bbb919219786d8"
-          },
-          {
-            "source_id": "FISRC-3947ce709f26c22a",
-            "source_url": "https://www.prnewswire.com/news-releases/positron-ai-raises-875-million-at-a-5-billion-valuation-to-bring-its-next-generation-inference-silicon-to-market-302874601.html",
-            "source_title": "Positron AI 以 50 亿美元估值融资 8.75 亿美元，将其下一代推理芯片推向市场",
-            "source_content_hash": "6fba1e5175dc31c470a941be5c7c5d5c6b11416aa4fb9195aa3578c9afe99fdb",
-            "quote": "Additional investors include DFJ Growth, Qatar Investment Authority (QIA), Resilience Reserve, Arena Private Wealth, Natural Capital, Helena, 1517 Fund, Flume Ventures, Unless, Boardman Bay Capital Management, Fincadia Advisors, Banyan Ventures and U First Capital alongside strategic investors VentureTech Alliance, Hudson River Trading, Cisco Investments and Naver Ventures.",
-            "quote_hash": "8a980d493a359f0235a0c339dc6ae076e291832ea1691a36308d7b472a144ba1"
-          }
-        ],
-        "last_verified_at": "2026-10-03"
-      },
-      "activity_count": 1,
-      "portfolio_companies": [],
-      "latest_activities": [
-        {
-          "activity_id": "IA-a3f1176e5f294da5",
-          "funding_insight_id": "FI-16ec583e6204fbd2",
-          "event_ids": [
-            "EV-2c217907879cd2a8"
-          ],
-          "company_entity_id": "EN-897502f225e38bf5",
-          "company_canonical_entity_id": "",
-          "company_name": "Positron AI",
-          "round": "历史轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "",
-          "amount_original": "",
-          "amount_normalized": null,
-          "announced_at": "",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "unknown",
-          "scope": "historical_or_ambiguous",
-          "role": "参与整体融资安排，所属分期未披露",
-          "role_code": "historical_or_ambiguous"
-        }
-      ],
-      "translations": {
-        "zh-CN": {
-          "public_profile.summary": {
-            "text": "Banyan Ventures 官网介绍创始人 Sam Awrabi，并自述其支持 AI 公司、投资 Positron。Positron 官方融资公告也将 Banyan 列为其融资参投机构之一。",
-            "source_hash": "3427b2eaeb0c10d93f3835647ebd31f42477dabdcac39a4dea044b43f5819a1c",
-            "provider": "deepseek",
-            "model": "deepseek-flash",
-            "translated_at": "2026-10-03T00:38:28.338Z",
-            "status": "translated"
-          },
-          "public_profile.track_record[0].description": {
-            "text": "Banyan 官网自述在种子轮投资 Positron，并在 5160 万美元 Series A 中继续投资。",
-            "source_hash": "801e1eb2df4a57ac46f6137fd40c49e374807046213c12c9aeeaf8c2709fa3ca",
-            "provider": "deepseek",
-            "model": "deepseek-flash",
-            "translated_at": "2026-10-03T00:38:28.338Z",
-            "status": "translated"
-          },
-          "public_profile.track_record[1].description": {
-            "text": "Positron 官方融资公告将 Banyan Ventures 列入该轮融资的参与方名单。",
-            "source_hash": "6d81736cb3876b223eda9f53932f25cc3b783be86c9644c4e0b2a6db94a28c92",
-            "provider": "deepseek",
-            "model": "deepseek-flash",
-            "translated_at": "2026-10-03T00:38:28.338Z",
-            "status": "translated"
-          }
-        }
-      }
-    },
-    {
       "id": "INV-b1fb257c29bc1f",
       "name": "Barclays",
       "aliases": [],
@@ -1271463,7 +1272623,7 @@
       ],
       "hardwareIds": [],
       "firstSeen": "2026-06-11",
-      "lastSeen": "2026-12-18"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "TX-product_form-security_software",
@@ -1272206,7 +1273366,7 @@
         "HW-b1302168a9ab18e8"
       ],
       "firstSeen": "2026-03-30",
-      "lastSeen": "2026-12-18"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "TX-industry-telecommunications",
@@ -1274602,6 +1275762,7 @@
       "typeLabel": "技术",
       "valueId": "embodied_ai",
       "eventIds": [
+        "EV-d43a70de8b5538ef",
         "EV-cf9db2fb3b102aad",
         "EV-44adce54a016b8bc",
         "EV-22c9456f8de77c07",
@@ -1274748,6 +1275909,7 @@
         "EV-08f736f61f2b46f3"
       ],
       "entityIds": [
+        "EN-1374b6a164fbdd56",
         "EN-26cb2c8fc68d615a",
         "EN-b1a392a5c748031b",
         "EN-da817ac6c30d7f3c",
@@ -1274886,7 +1276048,7 @@
         "HW-1450585d9cd5879f"
       ],
       "firstSeen": "2026-01-12",
-      "lastSeen": "2026-12-10"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "TX-ai_market_subcategory-development_deployment",
@@ -1279825,7 +1280987,7 @@
         "HW-033a5b73cdc3f4be"
       ],
       "firstSeen": "2023-04-27",
-      "lastSeen": "2026-12-18"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "TX-ai_market_subcategory-software_development_coding",
@@ -1282225,7 +1283387,7 @@
         "HW-4c176e4c40871adc"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-18"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "TX-ai_market_category-industry_applications",
@@ -1285528,7 +1286690,7 @@
         "HW-c5a22adcc66136ed"
       ],
       "firstSeen": "2019-03-11",
-      "lastSeen": "2026-12-18"
+      "lastSeen": "2026-12-19"
     },
     {
       "id": "TX-industry-professional_services",
@@ -1297227,7 +1298389,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1297243,7 +1298405,7 @@
       "timeline": [
         {
           "id": "EV-e01543126498daee",
-          "dataDate": "2026-12-17",
+          "dataDate": "2026-12-19",
           "date": "2026-12-14",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1311634,6 +1312796,55 @@
       "viewpoints": []
     },
     {
+      "id": "EN-6607fde1653deac9",
+      "name": "辅易航",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-9d31454beaf579d2"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-9d31454beaf579d2"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-9d31454beaf579d2",
+          "dataDate": "2026-12-19",
+          "date": "2026-12-18",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "pending_verification",
+          "statusLabel": "待核验",
+          "title": "辅易航宣布完成近亿元B轮融资，深耕AI智能感知",
+          "displayTags": [],
+          "entityIds": [
+            "EN-6607fde1653deac9"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
       "id": "EN-06b12c035d13414b",
       "name": "付智",
       "entityType": "person_candidate",
@@ -1312392,7 +1313603,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1312408,7 +1313619,7 @@
       "timeline": [
         {
           "id": "EV-7c82cd9f902f4894",
-          "dataDate": "2026-12-18",
+          "dataDate": "2026-12-19",
           "date": "2026-12-16",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1322303,7 +1323514,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1322319,7 +1323530,7 @@
       "timeline": [
         {
           "id": "EV-5891cf7cae71d88b",
-          "dataDate": "2026-12-18",
+          "dataDate": "2026-12-19",
           "date": "2026-12-17",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1340865,8 +1342076,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-industry-healthcare_life_sciences",
         "TX-technology-embodied_ai",
+        "TX-industry-healthcare_life_sciences",
         "TX-use_case-research_discovery",
         "TX-use_case-physical_automation",
         "TX-industry-manufacturing",
@@ -1361420,8 +1362631,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
-        "TX-technology-embodied_ai"
+        "TX-technology-embodied_ai",
+        "TX-technology-agentic_execution"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-07-18",
@@ -1361972,8 +1363183,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-industry-healthcare_life_sciences",
         "TX-technology-embodied_ai",
+        "TX-industry-healthcare_life_sciences",
         "TX-use_case-physical_automation",
         "TX-target_user-business_user",
         "TX-product_form-robotic_system",
@@ -1373303,7 +1374514,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1373319,7 +1374530,7 @@
       "timeline": [
         {
           "id": "EV-e01543126498daee",
-          "dataDate": "2026-12-17",
+          "dataDate": "2026-12-19",
           "date": "2026-12-14",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1410156,7 +1411367,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-12",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1410172,7 +1411383,7 @@
       "timeline": [
         {
           "id": "EV-bd8bd7ec198ab876",
-          "dataDate": "2026-12-18",
+          "dataDate": "2026-12-19",
           "date": "2026-12-12",
           "eventType": "ipo_listing",
           "eventTypeLabel": "IPO 与上市",
@@ -1423143,13 +1424354,14 @@
         "canonical"
       ],
       "eventIds": [
-        "EV-564343a124c7893d"
+        "EV-564343a124c7893d",
+        "EV-901fcbb10399fc99"
       ],
       "viewpointIds": [],
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-07-17",
-      "lastSeen": "2026-07-18",
+      "lastSeen": "2026-12-19",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [],
@@ -1423157,12 +1424369,30 @@
           "EV-564343a124c7893d"
         ],
         "partnerships": [],
-        "productsServices": [],
+        "productsServices": [
+          "EV-901fcbb10399fc99"
+        ],
         "hardware": [],
         "organizationPeople": [],
         "other": []
       },
       "timeline": [
+        {
+          "id": "EV-901fcbb10399fc99",
+          "dataDate": "2026-12-19",
+          "date": "2026-12-17",
+          "eventType": "product_release",
+          "eventTypeLabel": "产品发布",
+          "eventGroup": "模型、产品与服务",
+          "status": "announced",
+          "statusLabel": "已公布",
+          "title": "寒武纪：公司相关芯片支持超节点技术",
+          "displayTags": [],
+          "entityIds": [
+            "EN-281e1336c36307f8",
+            "EN-da6ed1e6ee3b0489"
+          ]
+        },
         {
           "id": "EV-564343a124c7893d",
           "dataDate": "2026-07-18",
@@ -1447142,6 +1448372,55 @@
       "viewpoints": []
     },
     {
+      "id": "EN-a45937b36aa5fc7a",
+      "name": "AI芯片担保",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-ab69f5fc96eaf403"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-19",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-ab69f5fc96eaf403"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-ab69f5fc96eaf403",
+          "dataDate": "2026-12-19",
+          "date": "2026-12-14",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "completed",
+          "statusLabel": "已完成",
+          "title": "AI芯片担保融资规模达2320亿美元",
+          "displayTags": [],
+          "entityIds": [
+            "EN-a45937b36aa5fc7a"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
       "id": "EN-665abf6e5c05d800",
       "name": "AI新物种FDE（前沿",
       "entityType": "organization_candidate",
@@ -1456764,9 +1458043,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-use_case-software_development",
-        "TX-technology-embodied_ai",
         "TX-product_form-chip_accelerator",
         "TX-product_form-enterprise_software_platform",
         "TX-use_case-physical_automation",
@@ -1461306,6 +1462585,7 @@
         "EV-8115dd18f2812a29",
         "EV-cf496e0f8a56ca97",
         "EV-8cb5b0ed18c7cdd8",
+        "EV-99b409c5b30682e4",
         "EV-b436a155728e5de7",
         "EV-abe1afeae8357070",
         "EV-52c50ef8389115b6",
@@ -1461468,12 +1462748,12 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-guardrails_safety",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
-        "TX-technology-embodied_ai",
         "TX-product_form-model",
         "TX-product_form-chip_accelerator",
         "TX-product_form-compute_cloud_service",
@@ -1461535,7 +1462815,7 @@
         "EN-da20c5952dba19d8"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "relationIds": [
         "REL2-6460871b6d621283",
         "REL2-02bdd133e9353ff7",
@@ -1461596,6 +1462876,7 @@
       ],
       "groupedEventIds": {
         "fundingAcquisition": [
+          "EV-99b409c5b30682e4",
           "EV-52c50ef8389115b6",
           "EV-60b3c1dfc82b4869",
           "EV-cf9db2fb3b102aad",
@@ -1462138,6 +1463419,21 @@
         ]
       },
       "timeline": [
+        {
+          "id": "EV-99b409c5b30682e4",
+          "dataDate": "2026-12-19",
+          "date": "2026-12-19",
+          "eventType": "ipo_listing",
+          "eventTypeLabel": "IPO 与上市",
+          "eventGroup": "融资与并购",
+          "status": "announced",
+          "statusLabel": "已公布",
+          "title": "股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司",
+          "displayTags": [],
+          "entityIds": [
+            "EN-c70eca6b0f88f44d"
+          ]
+        },
         {
           "id": "EV-b436a155728e5de7",
           "dataDate": "2026-12-18",
@@ -1486029,6 +1487325,70 @@
       "viewpoints": []
     },
     {
+      "id": "EN-1374b6a164fbdd56",
+      "name": "Artly",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-d43a70de8b5538ef"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-technology-embodied_ai"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-d43a70de8b5538ef"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-d43a70de8b5538ef",
+          "dataDate": "2026-12-19",
+          "date": "2026-12-17",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "completed",
+          "statusLabel": "已完成",
+          "title": "Artly 完成 880 万美元融资，总投资额达 2300 万美元",
+          "displayTags": [
+            {
+              "dimensionId": "technology",
+              "dimensionName": "技术",
+              "id": "embodied_ai",
+              "name": "具身智能",
+              "entityIds": [
+                "EN-1374b6a164fbdd56"
+              ],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            }
+          ],
+          "entityIds": [
+            "EN-3151a8f227c0e11f",
+            "EN-1374b6a164fbdd56"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
       "id": "EN-dcc6d54b5d41658b",
       "name": "As AI-led",
       "entityType": "product_candidate",
@@ -1502594,13 +1503954,14 @@
       ],
       "eventIds": [
         "EV-0d0b83c319d971b0",
-        "EV-5a1cfb0d6e47e552"
+        "EV-5a1cfb0d6e47e552",
+        "EV-901fcbb10399fc99"
       ],
       "viewpointIds": [],
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-05-08",
-      "lastSeen": "2026-09-24",
+      "lastSeen": "2026-12-19",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1502609,12 +1503970,30 @@
         ],
         "deployments": [],
         "partnerships": [],
-        "productsServices": [],
+        "productsServices": [
+          "EV-901fcbb10399fc99"
+        ],
         "hardware": [],
         "organizationPeople": [],
         "other": []
       },
       "timeline": [
+        {
+          "id": "EV-901fcbb10399fc99",
+          "dataDate": "2026-12-19",
+          "date": "2026-12-17",
+          "eventType": "product_release",
+          "eventTypeLabel": "产品发布",
+          "eventGroup": "模型、产品与服务",
+          "status": "announced",
+          "statusLabel": "已公布",
+          "title": "寒武纪：公司相关芯片支持超节点技术",
+          "displayTags": [],
+          "entityIds": [
+            "EN-281e1336c36307f8",
+            "EN-da6ed1e6ee3b0489"
+          ]
+        },
         {
           "id": "EV-0d0b83c319d971b0",
           "dataDate": "2026-09-24",
@@ -1527966,9 +1529345,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-use_case-software_development",
-        "TX-technology-embodied_ai",
         "TX-product_form-model",
         "TX-use_case-research_discovery",
         "TX-technology-on_device",
@@ -1552463,7 +1553842,7 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1552479,7 +1553858,7 @@
       "timeline": [
         {
           "id": "EV-f7fbab13c9e36bbd",
-          "dataDate": "2026-12-18",
+          "dataDate": "2026-12-19",
           "date": "2026-12-15",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1554081,7 +1555460,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1554097,7 +1555476,7 @@
       "timeline": [
         {
           "id": "EV-0cdaa0e9a945e45b",
-          "dataDate": "2026-12-17",
+          "dataDate": "2026-12-19",
           "date": "2026-12-15",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1564089,7 +1565468,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1564105,7 +1565484,7 @@
       "timeline": [
         {
           "id": "EV-79910c6af085d23f",
-          "dataDate": "2026-12-18",
+          "dataDate": "2026-12-19",
           "date": "2026-12-15",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1564620,13 +1565999,13 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-product_form-end_user_application",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
-        "TX-technology-embodied_ai",
         "TX-product_form-model",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
@@ -1575807,11 +1577186,11 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
-        "TX-technology-embodied_ai",
         "TX-product_form-model",
         "TX-product_form-chip_accelerator",
         "TX-product_form-enterprise_software_platform",
@@ -1585702,8 +1587081,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
-        "TX-technology-embodied_ai"
+        "TX-technology-embodied_ai",
+        "TX-technology-agentic_execution"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-01",
@@ -1586006,7 +1587385,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1586022,7 +1587401,7 @@
       "timeline": [
         {
           "id": "EV-2022d76bd5b439c2",
-          "dataDate": "2026-12-18",
+          "dataDate": "2026-12-19",
           "date": "2026-12-15",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1593445,16 +1594824,18 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-a439f56784e10960",
         "EV-d4e44892226be468"
       ],
       "viewpointIds": [],
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-06-30",
-      "lastSeen": "2026-06-30",
+      "lastSeen": "2026-12-19",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
+          "EV-a439f56784e10960",
           "EV-d4e44892226be468"
         ],
         "deployments": [],
@@ -1593465,6 +1594846,22 @@
         "other": []
       },
       "timeline": [
+        {
+          "id": "EV-a439f56784e10960",
+          "dataDate": "2026-12-19",
+          "date": "2026-12-18",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "planned",
+          "statusLabel": "计划中",
+          "title": "A 轮投资方 Permanent Capital Ventures 如何判断 AI 初创公司的收入能否持续",
+          "displayTags": [],
+          "entityIds": [
+            "EN-151e58a831306903",
+            "EN-8044aae1f86875d9"
+          ]
+        },
         {
           "id": "EV-d4e44892226be468",
           "dataDate": "2026-06-30",
@@ -1593870,9 +1595267,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-product_form-end_user_application",
-        "TX-technology-embodied_ai",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
         "TX-use_case-physical_automation"
@@ -1614477,7 +1615874,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-14",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1614493,7 +1615890,7 @@
       "timeline": [
         {
           "id": "EV-3e9def825682ea4e",
-          "dataDate": "2026-12-18",
+          "dataDate": "2026-12-19",
           "date": "2026-12-14",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1663354,6 +1664751,55 @@
       "viewpoints": []
     },
     {
+      "id": "EN-481a8795ca546b71",
+      "name": "Neuralwatt",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-0c8d5726199948d5"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-19",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-0c8d5726199948d5"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-0c8d5726199948d5",
+          "dataDate": "2026-12-19",
+          "date": "2026-12-15",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "announced",
+          "statusLabel": "已公布",
+          "title": "西雅图初创公司 Neuralwatt 获 700 万美元融资，帮助数据中心从现有电力中挖掘更多 AI 算力",
+          "displayTags": [],
+          "entityIds": [
+            "EN-481a8795ca546b71"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
       "id": "EN-bac6d661867571f7",
       "name": "Neurophos",
       "entityType": "organization_candidate",
@@ -1664250,7 +1665696,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1664266,7 +1665712,7 @@
       "timeline": [
         {
           "id": "EV-2022d76bd5b439c2",
-          "dataDate": "2026-12-18",
+          "dataDate": "2026-12-19",
           "date": "2026-12-15",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1669546,12 +1670992,12 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
         "TX-use_case-security_operations",
-        "TX-technology-embodied_ai",
         "TX-product_form-model",
         "TX-product_form-chip_accelerator",
         "TX-industry-food_hospitality",
@@ -1687136,7 +1688582,7 @@
         "EN-b9db1ff13ae8496e"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "relationIds": [
         "REL2-59587a82f0b820bc",
         "REL2-39c721b66f466667",
@@ -1687808,7 +1689254,7 @@
       "timeline": [
         {
           "id": "EV-79910c6af085d23f",
-          "dataDate": "2026-12-18",
+          "dataDate": "2026-12-19",
           "date": "2026-12-15",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1687834,7 +1689280,7 @@
         },
         {
           "id": "EV-bd8bd7ec198ab876",
-          "dataDate": "2026-12-18",
+          "dataDate": "2026-12-19",
           "date": "2026-12-12",
           "eventType": "ipo_listing",
           "eventTypeLabel": "IPO 与上市",
@@ -1723279,9 +1724725,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
-        "TX-technology-embodied_ai",
         "TX-industry-media_entertainment",
         "TX-technology-multimodal"
       ],
@@ -1730728,7 +1732174,7 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-08-20",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1730747,7 +1732193,7 @@
       "timeline": [
         {
           "id": "EV-18691c4b2f39eee3",
-          "dataDate": "2026-12-17",
+          "dataDate": "2026-12-19",
           "date": "2026-12-16",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1744043,7 +1745489,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-17",
+      "lastSeen": "2026-12-19",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1744059,7 +1745505,7 @@
       "timeline": [
         {
           "id": "EV-0cdaa0e9a945e45b",
-          "dataDate": "2026-12-17",
+          "dataDate": "2026-12-19",
           "date": "2026-12-15",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1744735,7 +1746181,7 @@
         "EN-d84c1d1c315bc2f8"
       ],
       "firstSeen": "2026-01-28",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "relationIds": [
         "REL2-39c721b66f466667",
         "REL2-15efabbf98ccde8f",
@@ -1744810,7 +1746256,7 @@
       "timeline": [
         {
           "id": "EV-b78c07c55bd19d3c",
-          "dataDate": "2026-12-18",
+          "dataDate": "2026-12-19",
           "date": "2026-12-13",
           "eventType": "partnership",
           "eventTypeLabel": "合作",
@@ -1750042,16 +1751488,18 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-d43a70de8b5538ef",
         "EV-2d55d882e4206937"
       ],
       "viewpointIds": [],
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-05",
+      "lastSeen": "2026-12-19",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
+          "EV-d43a70de8b5538ef",
           "EV-2d55d882e4206937"
         ],
         "deployments": [],
@@ -1750062,6 +1751510,34 @@
         "other": []
       },
       "timeline": [
+        {
+          "id": "EV-d43a70de8b5538ef",
+          "dataDate": "2026-12-19",
+          "date": "2026-12-17",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "completed",
+          "statusLabel": "已完成",
+          "title": "Artly 完成 880 万美元融资，总投资额达 2300 万美元",
+          "displayTags": [
+            {
+              "dimensionId": "technology",
+              "dimensionName": "技术",
+              "id": "embodied_ai",
+              "name": "具身智能",
+              "entityIds": [
+                "EN-1374b6a164fbdd56"
+              ],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            }
+          ],
+          "entityIds": [
+            "EN-3151a8f227c0e11f",
+            "EN-1374b6a164fbdd56"
+          ]
+        },
         {
           "id": "EV-2d55d882e4206937",
           "dataDate": "2026-12-05",
@@ -1759876,7 +1761352,7 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-06-19",
-      "lastSeen": "2026-12-18",
+      "lastSeen": "2026-12-19",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1759896,7 +1761372,7 @@
       "timeline": [
         {
           "id": "EV-34b20443383a4234",
-          "dataDate": "2026-12-18",
+          "dataDate": "2026-12-19",
           "date": "2026-12-17",
           "eventType": "acquisition",
           "eventTypeLabel": "并购",
@@ -1778219,16 +1779695,18 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-a439f56784e10960",
         "EV-f76b6b538d73590c"
       ],
       "viewpointIds": [],
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-16",
+      "lastSeen": "2026-12-19",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
+          "EV-a439f56784e10960",
           "EV-f76b6b538d73590c"
         ],
         "deployments": [],
@@ -1778239,6 +1779717,22 @@
         "other": []
       },
       "timeline": [
+        {
+          "id": "EV-a439f56784e10960",
+          "dataDate": "2026-12-19",
+          "date": "2026-12-18",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "planned",
+          "statusLabel": "计划中",
+          "title": "A 轮投资方 Permanent Capital Ventures 如何判断 AI 初创公司的收入能否持续",
+          "displayTags": [],
+          "entityIds": [
+            "EN-151e58a831306903",
+            "EN-8044aae1f86875d9"
+          ]
+        },
         {
           "id": "EV-f76b6b538d73590c",
           "dataDate": "2026-12-16",
@@ -1817812,7 +1819306,7 @@
     "coverage": {
       "startDate": "2017-09-07",
       "endDate": "2027-09-30",
-      "distinctDataDays": 203,
+      "distinctDataDays": 204,
       "dataBatchesByMonth": {
         "2026-05": 8,
         "2026-06": 30,
@@ -1817821,12 +1819315,12 @@
         "2026-09": 26,
         "2026-10": 31,
         "2026-11": 28,
-        "2026-12": 18
+        "2026-12": 19
       }
     },
     "counts": {
-      "entities": 4508,
-      "organizations": 3266,
+      "entities": 4512,
+      "organizations": 3270,
       "products": 1020,
       "people": 222,
       "taxonomyNodes": 113,
@@ -1833017,13 +1834511,13 @@
     {
       "id": "HWC-05dc9b418e4d2645",
       "snapshotKey": "05dc9b418e4d2645",
-      "snapshotId": "HWS-d9def698f913cd3a",
+      "snapshotId": "HWS-7949a8d7c5cf62fb",
       "eventId": "EV-b78c07c55bd19d3c",
       "eventIds": [
         "EV-b78c07c55bd19d3c"
       ],
-      "dataDate": "2026-12-18",
-      "date": "2026-12-18",
+      "dataDate": "2026-12-19",
+      "date": "2026-12-19",
       "title": "Samsung",
       "subject": "Samsung",
       "productNames": [],
@@ -1833035,12 +1834529,21 @@
         "oem_odm": {
           "metric_value": "",
           "unit": "",
-          "fact_ref": "HWF-31a80749bf2d3415"
+          "fact_ref": "HWF-c9aef757464ac060"
         }
       },
       "factCount": 1,
-      "snapshotCount": 5,
+      "snapshotCount": 6,
       "changes": [
+        {
+          "date": "2026-12-19",
+          "previousDate": "2026-12-18",
+          "snapshotId": "HWS-7949a8d7c5cf62fb",
+          "previousSnapshotId": "HWS-d9def698f913cd3a",
+          "changedFacts": [
+            "oem_odm"
+          ]
+        },
         {
           "date": "2026-12-18",
           "previousDate": "2026-12-17",
@@ -1833081,8 +1834584,8 @@
       "capacityFacts": [],
       "supplyFacts": [
         {
-          "data_date": "2026-12-18",
-          "hardware_fact_id": "HWF-31a80749bf2d3415",
+          "data_date": "2026-12-19",
+          "hardware_fact_id": "HWF-c9aef757464ac060",
           "fact_type": "oem_odm",
           "observed_at": "2026-12-13",
           "subject_entity_id": "EN-968e2d5b08687bf4",
@@ -1833096,11 +1834599,11 @@
           "event_refs": [
             "EV-b78c07c55bd19d3c"
           ],
-          "claim_ref": "CL-5effbd5fc1f51307",
+          "claim_ref": "CL-b9e4901c0a682efd",
           "source_refs": [
             "SA-cfbad60a0bdec10c"
           ],
-          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-18/hardware-facts.json"
+          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-19/hardware-facts.json"
         }
       ],
       "specificationFacts": [],
@@ -1851779,10 +1853282,10 @@
   ],
   "monitoringFunnel": [
     {
-      "data_date": "2026-12-18",
-      "funnel_id": "LF-679b23ae1dbf6dc2",
+      "data_date": "2026-12-19",
+      "funnel_id": "LF-61f41bae09690948",
       "lens": "fde",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "monitoring_paths": [],
       "raw_documents": 1,
       "original_sources": 1,
@@ -1851798,31 +1853301,31 @@
         "observation_rate": 1,
         "event_conversion_rate": 1
       },
-      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-18/monitoring-funnel.json"
+      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-19/monitoring-funnel.json"
     },
     {
-      "data_date": "2026-12-18",
-      "funnel_id": "LF-47ad8873bf073539",
+      "data_date": "2026-12-19",
+      "funnel_id": "LF-43811b7ed052eecd",
       "lens": "hardware",
-      "date": "2026-12-18",
+      "date": "2026-12-19",
       "monitoring_paths": [],
-      "raw_documents": 14,
-      "original_sources": 14,
-      "valid_claims": 6,
+      "raw_documents": 15,
+      "original_sources": 15,
+      "valid_claims": 8,
       "observations": 1,
-      "canonical_events": 3,
+      "canonical_events": 4,
       "blocker_counts": {
-        "event_not_ai_relevant": 8,
         "opinion_without_source_bounded_event": 1,
-        "no_source_bounded_event": 2
+        "no_source_bounded_event": 3,
+        "event_not_ai_relevant": 6
       },
       "rates": {
         "original_source_rate": 1,
-        "valid_claim_rate": 0.42857142857142855,
-        "observation_rate": 0.16666666666666666,
+        "valid_claim_rate": 0.5333333333333333,
+        "observation_rate": 0.125,
         "event_conversion_rate": 0.5
       },
-      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-18/monitoring-funnel.json"
+      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-19/monitoring-funnel.json"
     }
   ],
   "community": [

@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-18",
-    "currentDate": "2026-12-18",
-    "eventCount": 4766,
+    "latestDataDate": "2026-12-19",
+    "currentDate": "2026-12-19",
+    "eventCount": 4773,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,22 +61,71 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 0,
+    "current_round_count": 1,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 0,
+    "portfolio_company_count": 1,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
-    "first_disclosed_at": "",
-    "latest_disclosed_at": "",
+    "first_disclosed_at": "2026-12-15",
+    "latest_disclosed_at": "2026-12-15",
     "role_counts": {
-      "historical_or_ambiguous": 1
+      "historical_or_ambiguous": 1,
+      "participant": 1
     },
-    "round_codes": [],
-    "portfolio_companies": [],
+    "round_codes": [
+      "seed"
+    ],
+    "portfolio_companies": [
+      {
+        "entity_id": "EN-481a8795ca546b71",
+        "canonical_entity_id": "",
+        "name": "Neuralwatt"
+      }
+    ],
     "activities": [
+      {
+        "activity_id": "IA-377e2636185c9871",
+        "funding_insight_id": "FI-19a71d37fda13fa5",
+        "event_ids": [
+          "EV-0c8d5726199948d5"
+        ],
+        "company_entity_id": "EN-481a8795ca546b71",
+        "company_canonical_entity_id": "",
+        "company_name": "Neuralwatt",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "$7 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 7000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "700 万美元"
+        },
+        "announced_at": "2026-12-15",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-8e3857c57ec36f38",
+            "source_url": "https://www.geekwire.com/2026/seattle-startup-neuralwatt-lands-7m-to-help-data-centers-squeeze-more-ai-out-of-the-power-they-already-have/",
+            "source_title": "西雅图初创公司 Neuralwatt 获 700 万美元融资，帮助数据中心从现有电力中挖掘更多 AI 算力",
+            "source_content_hash": "74660781b50ffef40e4d73cf1769ccba23a8629f83f2eed0999ffeacbfe4f7b4",
+            "quote": "In addition to Blue Bear Capital, other seed round investors are Powerhouse Ventures, Remarkable Ventures Climate, Translink Capital through the BIPROGY and Translink Sustainability & Innovation Fund, and Banyan Ventures.",
+            "quote_hash": "14e8535d700ce2f3ebc79363856aa90006e031262ef593484409297189f5fbcf"
+          }
+        ]
+      },
       {
         "activity_id": "IA-a3f1176e5f294da5",
         "funding_insight_id": "FI-16ec583e6204fbd2",
@@ -111,6 +160,14 @@
       }
     ],
     "evidence": [
+      {
+        "source_id": "FISRC-8e3857c57ec36f38",
+        "source_url": "https://www.geekwire.com/2026/seattle-startup-neuralwatt-lands-7m-to-help-data-centers-squeeze-more-ai-out-of-the-power-they-already-have/",
+        "source_title": "西雅图初创公司 Neuralwatt 获 700 万美元融资，帮助数据中心从现有电力中挖掘更多 AI 算力",
+        "source_content_hash": "74660781b50ffef40e4d73cf1769ccba23a8629f83f2eed0999ffeacbfe4f7b4",
+        "quote": "In addition to Blue Bear Capital, other seed round investors are Powerhouse Ventures, Remarkable Ventures Climate, Translink Capital through the BIPROGY and Translink Sustainability & Innovation Fund, and Banyan Ventures.",
+        "quote_hash": "14e8535d700ce2f3ebc79363856aa90006e031262ef593484409297189f5fbcf"
+      },
       {
         "source_id": "FISRC-3947ce709f26c22a",
         "source_url": "https://www.prnewswire.com/news-releases/positron-ai-raises-875-million-at-a-5-billion-valuation-to-bring-its-next-generation-inference-silicon-to-market-302874601.html",
@@ -157,6 +214,10 @@
           "source_id": "positron"
         },
         {
+          "description": "融资来源记录：Neuralwatt · 种子轮 · 2026-12-15 · 本轮参投 · $7 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-8e3857c57ec36f38"
+        },
+        {
           "description": "融资来源记录：Positron AI · 历史轮次未披露 · 参与整体融资安排，所属分期未披露。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-3947ce709f26c22a"
         }
@@ -194,6 +255,14 @@
           "source_content_hash": "4779658a236855fa12a78be80bee8f07e77ab5c5f2b4de68313520570d04d491",
           "quote": "lume Ventures, Unless, Boardman Bay Capital Management, Fincadia Advisors, Banyan Ventures and U First Capital alongside strategic investors VentureTech Alliance, Hudson River Trading, Cisco Investments and Naver Ventures. The financing will fully fund the tapeout of Asimov, Positron's next-generation silicon; the brin",
           "quote_hash": "63031b5a3a031bc2f8d99a9533f2537033891ecffe605accf6bbb919219786d8"
+        },
+        {
+          "source_id": "FISRC-8e3857c57ec36f38",
+          "source_url": "https://www.geekwire.com/2026/seattle-startup-neuralwatt-lands-7m-to-help-data-centers-squeeze-more-ai-out-of-the-power-they-already-have/",
+          "source_title": "西雅图初创公司 Neuralwatt 获 700 万美元融资，帮助数据中心从现有电力中挖掘更多 AI 算力",
+          "source_content_hash": "74660781b50ffef40e4d73cf1769ccba23a8629f83f2eed0999ffeacbfe4f7b4",
+          "quote": "In addition to Blue Bear Capital, other seed round investors are Powerhouse Ventures, Remarkable Ventures Climate, Translink Capital through the BIPROGY and Translink Sustainability & Innovation Fund, and Banyan Ventures.",
+          "quote_hash": "14e8535d700ce2f3ebc79363856aa90006e031262ef593484409297189f5fbcf"
         },
         {
           "source_id": "FISRC-3947ce709f26c22a",
