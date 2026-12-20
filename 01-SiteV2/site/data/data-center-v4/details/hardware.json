@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-19",
-    "currentDate": "2026-12-19",
-    "eventCount": 4773,
+    "latestDataDate": "2026-12-20",
+    "currentDate": "2026-12-20",
+    "eventCount": 4776,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -3769,13 +3769,13 @@
     {
       "id": "HWC-05dc9b418e4d2645",
       "snapshotKey": "05dc9b418e4d2645",
-      "snapshotId": "HWS-7949a8d7c5cf62fb",
+      "snapshotId": "HWS-0aff96c7825e7c46",
       "eventId": "EV-b78c07c55bd19d3c",
       "eventIds": [
         "EV-b78c07c55bd19d3c"
       ],
-      "dataDate": "2026-12-19",
-      "date": "2026-12-19",
+      "dataDate": "2026-12-20",
+      "date": "2026-12-20",
       "title": "Samsung",
       "subject": "Samsung",
       "productNames": [],
@@ -3787,12 +3787,21 @@
         "oem_odm": {
           "metric_value": "",
           "unit": "",
-          "fact_ref": "HWF-c9aef757464ac060"
+          "fact_ref": "HWF-d5f0a8955c3515c4"
         }
       },
       "factCount": 1,
-      "snapshotCount": 6,
+      "snapshotCount": 7,
       "changes": [
+        {
+          "date": "2026-12-20",
+          "previousDate": "2026-12-19",
+          "snapshotId": "HWS-0aff96c7825e7c46",
+          "previousSnapshotId": "HWS-7949a8d7c5cf62fb",
+          "changedFacts": [
+            "oem_odm"
+          ]
+        },
         {
           "date": "2026-12-19",
           "previousDate": "2026-12-18",
@@ -3842,8 +3851,8 @@
       "capacityFacts": [],
       "supplyFacts": [
         {
-          "data_date": "2026-12-19",
-          "hardware_fact_id": "HWF-c9aef757464ac060",
+          "data_date": "2026-12-20",
+          "hardware_fact_id": "HWF-d5f0a8955c3515c4",
           "fact_type": "oem_odm",
           "observed_at": "2026-12-13",
           "subject_entity_id": "EN-968e2d5b08687bf4",
@@ -3857,11 +3866,11 @@
           "event_refs": [
             "EV-b78c07c55bd19d3c"
           ],
-          "claim_ref": "CL-b9e4901c0a682efd",
+          "claim_ref": "CL-0a8aab44012d85bc",
           "source_refs": [
             "SA-cfbad60a0bdec10c"
           ],
-          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-19/hardware-facts.json"
+          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-20/hardware-facts.json"
         }
       ],
       "specificationFacts": [],
@@ -22540,8 +22549,56 @@
   ],
   "events": [
     {
+      "id": "EV-2b471d2f418a3c0e",
+      "dataDate": "2026-12-20",
+      "date": "2026-12-18",
+      "updatedDate": "2026-12-18",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "completed",
+      "researchDeferral": "research_sources_insufficient",
+      "title": "瑞典 XIOS/3 融资 €12M，让 AI 生成的应用更易维护",
+      "originalTitle": "Sweden’s XIOS/3 raises €12M backing to make AI-generated apps easier to maintain",
+      "subject": "XIOS/3",
+      "action": "raises",
+      "object": "€12M backing to make AI-generated apps easier to maintain",
+      "metrics": [
+        "€12 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-9ae730dabee76be0"
+      ],
+      "entityNames": [
+        "XIOS/3"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://tech.eu/2026/12/18/swedens-xios3-discloses-eur12m-backing-to-make-ai-generated-apps-easier-to-maintain/",
+      "publisher": "tech.eu"
+    },
+    {
       "id": "EV-9d31454beaf579d2",
-      "dataDate": "2026-12-19",
+      "dataDate": "2026-12-20",
       "date": "2026-12-18",
       "updatedDate": "2026-12-18",
       "eventType": "funding",
@@ -22567,7 +22624,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-07da117f028eeeaf"
+          "CL-43ab6adb9d01555c"
         ]
       },
       "missingFields": [],
@@ -22598,7 +22655,7 @@
     },
     {
       "id": "EV-a439f56784e10960",
-      "dataDate": "2026-12-19",
+      "dataDate": "2026-12-20",
       "date": "2026-12-18",
       "updatedDate": "2026-12-18",
       "eventType": "funding",
@@ -22645,6 +22702,90 @@
       "products": [],
       "sourceUrl": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
       "publisher": "news.crunchbase.com"
+    },
+    {
+      "id": "EV-fe25da0d38738b10",
+      "dataDate": "2026-12-20",
+      "date": "2026-12-18",
+      "updatedDate": "2026-12-18",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "completed",
+      "researchDeferral": "research_sources_insufficient",
+      "title": "Sablefell 融资 700 万美元 pre-seed，欧洲权衡对海外网络 AI 的依赖",
+      "originalTitle": "Sablefell raises $7M pre-seed as Europe weighs reliance on overseas cyber AI",
+      "subject": "Sablefell",
+      "action": "raises",
+      "object": "$7M pre-seed as Europe weighs reliance on overseas cyber AI",
+      "metrics": [
+        "$7 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [
+          {
+            "dimensionId": "use_case",
+            "dimensionName": "应用场景",
+            "id": "security_operations",
+            "name": "安全运营",
+            "entityIds": [
+              "EN-20dce1087589ab92"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "security_operations",
+          "name": "安全运营",
+          "entityIds": [
+            "EN-20dce1087589ab92"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "security_operations",
+          "name": "安全运营",
+          "entityIds": [
+            "EN-20dce1087589ab92"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-20dce1087589ab92"
+      ],
+      "entityNames": [
+        "Sablefell"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://tech.eu/2026/12/18/sablefell-raises-7m-as-europe-weighs-reliance-on-overseas-cyber-ai/",
+      "publisher": "tech.eu"
     },
     {
       "id": "EV-34b20443383a4234",
@@ -22694,7 +22835,7 @@
     },
     {
       "id": "EV-5891cf7cae71d88b",
-      "dataDate": "2026-12-19",
+      "dataDate": "2026-12-20",
       "date": "2026-12-17",
       "updatedDate": "2026-12-17",
       "eventType": "funding",
@@ -22740,7 +22881,7 @@
     },
     {
       "id": "EV-882e977b5fc25abc",
-      "dataDate": "2026-12-18",
+      "dataDate": "2026-12-20",
       "date": "2026-12-17",
       "updatedDate": "2026-12-17",
       "eventType": "funding",
@@ -22872,7 +23013,7 @@
     },
     {
       "id": "EV-d9f7c85e5b3fa1ff",
-      "dataDate": "2026-12-18",
+      "dataDate": "2026-12-20",
       "date": "2026-12-17",
       "updatedDate": "2026-12-17",
       "eventType": "funding",
@@ -23001,7 +23142,7 @@
     },
     {
       "id": "EV-7c82cd9f902f4894",
-      "dataDate": "2026-12-19",
+      "dataDate": "2026-12-20",
       "date": "2026-12-16",
       "updatedDate": "2026-12-16",
       "eventType": "funding",
@@ -23045,7 +23186,7 @@
     },
     {
       "id": "EV-7da8b76aaeae04a6",
-      "dataDate": "2026-12-18",
+      "dataDate": "2026-12-20",
       "date": "2026-12-16",
       "updatedDate": "2026-12-16",
       "eventType": "funding",
@@ -23091,7 +23232,7 @@
     },
     {
       "id": "EV-0b81e6fbb6678f1c",
-      "dataDate": "2026-12-18",
+      "dataDate": "2026-12-20",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
@@ -23233,7 +23374,7 @@
     },
     {
       "id": "EV-2022d76bd5b439c2",
-      "dataDate": "2026-12-19",
+      "dataDate": "2026-12-20",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
@@ -23283,7 +23424,7 @@
     },
     {
       "id": "EV-207fefa8624326f9",
-      "dataDate": "2026-12-18",
+      "dataDate": "2026-12-20",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
@@ -23365,7 +23506,7 @@
     },
     {
       "id": "EV-4ccc7f94d3006bfe",
-      "dataDate": "2026-12-18",
+      "dataDate": "2026-12-20",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
@@ -23413,7 +23554,7 @@
     },
     {
       "id": "EV-79910c6af085d23f",
-      "dataDate": "2026-12-19",
+      "dataDate": "2026-12-20",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
@@ -23493,7 +23634,7 @@
     },
     {
       "id": "EV-86170fec99acce5f",
-      "dataDate": "2026-12-18",
+      "dataDate": "2026-12-20",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
@@ -23539,7 +23680,7 @@
     },
     {
       "id": "EV-f7fbab13c9e36bbd",
-      "dataDate": "2026-12-19",
+      "dataDate": "2026-12-20",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
@@ -23688,8 +23829,56 @@
       "publisher": "techcrunch.com"
     },
     {
+      "id": "EV-fbcc291ce9a77310",
+      "dataDate": "2026-12-20",
+      "date": "2026-12-15",
+      "updatedDate": "2026-12-15",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "planned",
+      "statusLabel": "计划中",
+      "publicationStatus": "partial",
+      "title": "AI芯片融资狂飙至2320亿美元，华尔街预计明年还将大幅扩张",
+      "originalTitle": "",
+      "subject": "AI芯片",
+      "action": "融资",
+      "object": "狂飙至2320亿美元，华尔街预计明年还将大幅扩张",
+      "metrics": [
+        "2320亿"
+      ],
+      "locations": [
+        "美国"
+      ],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-4b4370843133841f"
+      ],
+      "entityNames": [
+        "AI芯片"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.163.com/dy/article/LE7IP0AE05198NMR.html",
+      "publisher": "www.163.com"
+    },
+    {
       "id": "EV-3e9def825682ea4e",
-      "dataDate": "2026-12-19",
+      "dataDate": "2026-12-20",
       "date": "2026-12-14",
       "updatedDate": "2026-12-14",
       "eventType": "funding",
@@ -23735,7 +23924,7 @@
     },
     {
       "id": "EV-ab69f5fc96eaf403",
-      "dataDate": "2026-12-19",
+      "dataDate": "2026-12-20",
       "date": "2026-12-14",
       "updatedDate": "2026-12-14",
       "eventType": "funding",
@@ -23776,12 +23965,12 @@
       ],
       "productName": "",
       "products": [],
-      "sourceUrl": "https://tw.tradingview.com/news/gelonghui:7d1a38969e3f9:0/",
-      "publisher": "tw.tradingview.com"
+      "sourceUrl": "https://www.tradingview.com/news/gelonghui:7d1a38969e3f9:0/",
+      "publisher": "www.tradingview.com"
     },
     {
       "id": "EV-e01543126498daee",
-      "dataDate": "2026-12-19",
+      "dataDate": "2026-12-20",
       "date": "2026-12-14",
       "updatedDate": "2026-12-14",
       "eventType": "funding",
@@ -334072,7 +334261,7 @@
     },
     {
       "id": "EV-b78c07c55bd19d3c",
-      "dataDate": "2026-12-19",
+      "dataDate": "2026-12-20",
       "date": "2026-12-13",
       "updatedDate": "2026-12-13",
       "eventType": "partnership",
@@ -497477,6 +497666,52 @@
       "publisher": "Simon Willison 博客"
     },
     {
+      "id": "EV-98d17a188b67f023",
+      "dataDate": "2026-12-20",
+      "date": "2026-12-19",
+      "updatedDate": "2026-12-19",
+      "eventType": "ipo_listing",
+      "eventTypeLabel": "IPO 与上市",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司",
+      "originalTitle": "",
+      "subject": "Anthropic",
+      "action": "ipo_listing",
+      "object": "纳斯达克",
+      "metrics": [
+        "1.8 万"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-c70eca6b0f88f44d"
+      ],
+      "entityNames": [
+        "Anthropic"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.ithome.com/1/044/349.htm",
+      "publisher": "www.ithome.com"
+    },
+    {
       "id": "EV-99b409c5b30682e4",
       "dataDate": "2026-12-19",
       "date": "2026-12-19",
@@ -509254,52 +509489,6 @@
       "productName": "",
       "products": [],
       "sourceUrl": "https://ithome.com/1/001/923.htm",
-      "publisher": "IT之家（RSS）"
-    },
-    {
-      "id": "EV-98d17a188b67f023",
-      "dataDate": "2026-09-14",
-      "date": "2026-09-14",
-      "updatedDate": "2026-09-14",
-      "eventType": "ipo_listing",
-      "eventTypeLabel": "IPO 与上市",
-      "eventGroup": "融资与并购",
-      "status": "announced",
-      "statusLabel": "已公布",
-      "publicationStatus": "verified",
-      "title": "曝 Anthropic 选定纳斯达克上市，目标估值约 2 万亿美元",
-      "originalTitle": "",
-      "subject": "Anthropic",
-      "action": "ipo_listing",
-      "object": "纳斯达克",
-      "metrics": [],
-      "locations": [
-        "美国"
-      ],
-      "missingFields": [],
-      "conflicts": [],
-      "tags": [],
-      "facets": {
-        "ai_market_category": [],
-        "ai_market_subcategory": [],
-        "ai_market_application": [],
-        "product_form": [],
-        "use_case": [],
-        "industry": [],
-        "deployment_model": [],
-        "target_user": []
-      },
-      "classifications": [],
-      "displayTags": [],
-      "entityIds": [
-        "EN-c70eca6b0f88f44d"
-      ],
-      "entityNames": [
-        "Anthropic"
-      ],
-      "productName": "",
-      "products": [],
-      "sourceUrl": "https://ithome.com/1/001/871.htm",
       "publisher": "IT之家（RSS）"
     },
     {

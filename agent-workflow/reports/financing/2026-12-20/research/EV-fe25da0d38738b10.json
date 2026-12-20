@@ -1,0 +1,140 @@
+{
+  "event_id": "EV-fe25da0d38738b10",
+  "company_name": "Sablefell",
+  "status": "blocked",
+  "problems": [
+    "research_sources_insufficient"
+  ],
+  "source_resolution": {
+    "event_title": "Sablefell 融资 700 万美元 pre-seed，欧洲权衡对海外网络 AI 的依赖",
+    "event_source_refs": [
+      "SA-2a0d6362d1c633d1"
+    ],
+    "event_claim_refs": [
+      "CL-66c0810feb453d80"
+    ],
+    "event_entities": [
+      {
+        "entity_id": "EN-20dce1087589ab92",
+        "canonical_name": "Sablefell"
+      }
+    ],
+    "event_metrics": [
+      "$7 million"
+    ],
+    "accepted_funding_claims": [
+      {
+        "claim_id": "CL-66c0810feb453d80",
+        "raw_id": "RAW-d8cd0fdc07b80cc0",
+        "subject": "Sablefell",
+        "object": "$7M pre-seed as Europe weighs reliance on overseas cyber AI",
+        "source_quote_length": 252
+      }
+    ],
+    "intake_documents": [],
+    "source_quote_count": 1,
+    "resolved_company": "Sablefell"
+  },
+  "queries": [
+    "\"Sablefell\" 2026 funding round investors",
+    "\"Sablefell\" $7 million funding announcement",
+    "\"Sablefell\" official product customers",
+    "\"Sablefell\" \"why we invested\"",
+    "\"Sablefell\" 2026 raises led by",
+    "\"Sablefell\" founders headquarters product"
+  ],
+  "attempts": [
+    {
+      "provider": "anysearch",
+      "query": "\"Sablefell\" 2026 funding round investors",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Sablefell\" 2026 funding round investors",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"Sablefell\" 2026 funding round investors",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Sablefell\" 2026 funding round investors",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Sablefell\" $7 million funding announcement",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Sablefell\" $7 million funding announcement",
+      "status": "completed",
+      "count": 6
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Sablefell\" official product customers",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Sablefell\" official product customers",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Sablefell\" \"why we invested\"",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Sablefell\" \"why we invested\"",
+      "status": "completed",
+      "count": 7
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Sablefell\" 2026 raises led by",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Sablefell\" 2026 raises led by",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Sablefell\" founders headquarters product",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Sablefell\" founders headquarters product",
+      "status": "completed",
+      "count": 8
+    }
+  ]
+}

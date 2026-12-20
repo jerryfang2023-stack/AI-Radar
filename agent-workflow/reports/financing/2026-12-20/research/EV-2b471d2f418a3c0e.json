@@ -1,0 +1,140 @@
+{
+  "event_id": "EV-2b471d2f418a3c0e",
+  "company_name": "XIOS/3",
+  "status": "blocked",
+  "problems": [
+    "research_sources_insufficient"
+  ],
+  "source_resolution": {
+    "event_title": "瑞典 XIOS/3 融资 €12M，让 AI 生成的应用更易维护",
+    "event_source_refs": [
+      "SA-b53af145c72479f9"
+    ],
+    "event_claim_refs": [
+      "CL-09867ea0e5e5277c"
+    ],
+    "event_entities": [
+      {
+        "entity_id": "EN-9ae730dabee76be0",
+        "canonical_name": "XIOS/3"
+      }
+    ],
+    "event_metrics": [
+      "€12 million"
+    ],
+    "accepted_funding_claims": [
+      {
+        "claim_id": "CL-09867ea0e5e5277c",
+        "raw_id": "RAW-8ce4b88db0419fe4",
+        "subject": "XIOS/3",
+        "object": "€12 million backing from angel investors and family offices",
+        "source_quote_length": 88
+      }
+    ],
+    "intake_documents": [],
+    "source_quote_count": 1,
+    "resolved_company": "XIOS/3"
+  },
+  "queries": [
+    "\"XIOS/3\" 2026 funding round investors",
+    "\"XIOS/3\" €12 million funding announcement",
+    "\"XIOS/3\" official product customers",
+    "\"XIOS/3\" \"why we invested\"",
+    "\"XIOS/3\" 2026 raises led by",
+    "\"XIOS/3\" founders headquarters product"
+  ],
+  "attempts": [
+    {
+      "provider": "anysearch",
+      "query": "\"XIOS/3\" 2026 funding round investors",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "tavily",
+      "query": "\"XIOS/3\" 2026 funding round investors",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"XIOS/3\" 2026 funding round investors",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"XIOS/3\" 2026 funding round investors",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"XIOS/3\" €12 million funding announcement",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"XIOS/3\" €12 million funding announcement",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"XIOS/3\" official product customers",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"XIOS/3\" official product customers",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"XIOS/3\" \"why we invested\"",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"XIOS/3\" \"why we invested\"",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"XIOS/3\" 2026 raises led by",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"XIOS/3\" 2026 raises led by",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"XIOS/3\" founders headquarters product",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"XIOS/3\" founders headquarters product",
+      "status": "completed",
+      "count": 8
+    }
+  ]
+}

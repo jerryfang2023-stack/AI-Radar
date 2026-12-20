@@ -1,0 +1,515 @@
+{
+  "meta": {
+    "schema_version": "FUNDING-INSIGHT-V1.3",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-20T00:49:37.472Z",
+    "trigger": "accepted_financing_event_research",
+    "research_provider": "search-gateway+direct-original+deepseek",
+    "model": "deepseek-flash",
+    "human_review_required": false,
+    "auto_publish_gate": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1",
+    "counts": {
+      "funding_events": 15,
+      "auto_published": 0,
+      "blocked": 3,
+      "pending": 0,
+      "deduplicated": 12,
+      "deferred_for_evidence": 3
+    }
+  },
+  "cards": [],
+  "queue": [
+    {
+      "event_id": "EV-79910c6af085d23f",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-20T00:49:37.287Z"
+    },
+    {
+      "event_id": "EV-f7fbab13c9e36bbd",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-20T00:49:37.287Z"
+    },
+    {
+      "event_id": "EV-3e9def825682ea4e",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-20T00:49:37.287Z"
+    },
+    {
+      "event_id": "EV-ab69f5fc96eaf403",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-20T00:49:37.287Z"
+    },
+    {
+      "event_id": "EV-9d31454beaf579d2",
+      "company_name": "辅易航",
+      "status": "blocked",
+      "problems": [
+        "research_sources_insufficient"
+      ],
+      "queries": [
+        "\"辅易航\" 2026 融资 投资方",
+        "\"辅易航\" 近亿元 融资 领投 跟投",
+        "\"辅易航\" 官网 产品 服务",
+        "\"辅易航\" 投资机构 融资用途",
+        "\"辅易航\" 2026 本轮融资 公告",
+        "\"辅易航\" 客户 创始人 总部"
+      ],
+      "attempts": [
+        {
+          "provider": "anysearch",
+          "query": "\"辅易航\" 2026 融资 投资方",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "tavily",
+          "query": "\"辅易航\" 2026 融资 投资方",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "exa",
+          "query": "\"辅易航\" 2026 融资 投资方",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"辅易航\" 2026 融资 投资方",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"辅易航\" 近亿元 融资 领投 跟投",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"辅易航\" 近亿元 融资 领投 跟投",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"辅易航\" 官网 产品 服务",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"辅易航\" 官网 产品 服务",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"辅易航\" 投资机构 融资用途",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"辅易航\" 投资机构 融资用途",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"辅易航\" 2026 本轮融资 公告",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"辅易航\" 2026 本轮融资 公告",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"辅易航\" 客户 创始人 总部",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"辅易航\" 客户 创始人 总部",
+          "status": "completed",
+          "count": 8
+        }
+      ],
+      "updated_at": "2026-12-20T00:49:37.288Z",
+      "deferral": {
+        "version": "FINANCING-RESEARCH-DEFERRAL-1",
+        "event_id": "EV-9d31454beaf579d2",
+        "status": "pending_verification",
+        "reason": "research_sources_insufficient",
+        "sources": [
+          {
+            "raw_id": "RAW-db228d88c193f6c2",
+            "source_ref": "SA-2aa1be3fd8ef17be",
+            "content_hash": "a362ed91d56ef9d3546f216de51460fc189a4e7468689a4b773a83f58a095e93",
+            "source_url": "https://news.pedaily.cn/202612/573405.shtml"
+          }
+        ],
+        "input_hash": "bab86d1bef9518dacf3057f94a184359b87c054cc51f3055cbac6f8fa834127b",
+        "next_action": "recover_existing_originals_and_complete_independent_research",
+        "fact_approval": false
+      }
+    },
+    {
+      "event_id": "EV-86170fec99acce5f",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-20T00:49:37.287Z"
+    },
+    {
+      "event_id": "EV-207fefa8624326f9",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-20T00:49:37.287Z"
+    },
+    {
+      "event_id": "EV-0b81e6fbb6678f1c",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-20T00:49:37.287Z"
+    },
+    {
+      "event_id": "EV-4ccc7f94d3006bfe",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-20T00:49:37.287Z"
+    },
+    {
+      "event_id": "EV-2b471d2f418a3c0e",
+      "company_name": "XIOS/3",
+      "status": "blocked",
+      "problems": [
+        "research_sources_insufficient"
+      ],
+      "queries": [
+        "\"XIOS/3\" 2026 funding round investors",
+        "\"XIOS/3\" €12 million funding announcement",
+        "\"XIOS/3\" official product customers",
+        "\"XIOS/3\" \"why we invested\"",
+        "\"XIOS/3\" 2026 raises led by",
+        "\"XIOS/3\" founders headquarters product"
+      ],
+      "attempts": [
+        {
+          "provider": "anysearch",
+          "query": "\"XIOS/3\" 2026 funding round investors",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "tavily",
+          "query": "\"XIOS/3\" 2026 funding round investors",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "exa",
+          "query": "\"XIOS/3\" 2026 funding round investors",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"XIOS/3\" 2026 funding round investors",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"XIOS/3\" €12 million funding announcement",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"XIOS/3\" €12 million funding announcement",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"XIOS/3\" official product customers",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"XIOS/3\" official product customers",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"XIOS/3\" \"why we invested\"",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"XIOS/3\" \"why we invested\"",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"XIOS/3\" 2026 raises led by",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"XIOS/3\" 2026 raises led by",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"XIOS/3\" founders headquarters product",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"XIOS/3\" founders headquarters product",
+          "status": "completed",
+          "count": 8
+        }
+      ],
+      "updated_at": "2026-12-20T00:49:37.288Z",
+      "deferral": {
+        "version": "FINANCING-RESEARCH-DEFERRAL-1",
+        "event_id": "EV-2b471d2f418a3c0e",
+        "status": "pending_verification",
+        "reason": "research_sources_insufficient",
+        "sources": [
+          {
+            "raw_id": "RAW-8ce4b88db0419fe4",
+            "source_ref": "SA-b53af145c72479f9",
+            "content_hash": "6a6ca492a336e7342a0901b5ce0d91b9bc116e19db1eb417f8ef1beda89d32bb",
+            "source_url": "https://tech.eu/2026/12/18/swedens-xios3-discloses-eur12m-backing-to-make-ai-generated-apps-easier-to-maintain/"
+          }
+        ],
+        "input_hash": "ec8d16c58e562bb2a8158bcdead33a667c026444f7127393cd7f7f29054c3097",
+        "next_action": "recover_existing_originals_and_complete_independent_research",
+        "fact_approval": false
+      }
+    },
+    {
+      "event_id": "EV-fe25da0d38738b10",
+      "company_name": "Sablefell",
+      "status": "blocked",
+      "problems": [
+        "research_sources_insufficient"
+      ],
+      "queries": [
+        "\"Sablefell\" 2026 funding round investors",
+        "\"Sablefell\" $7 million funding announcement",
+        "\"Sablefell\" official product customers",
+        "\"Sablefell\" \"why we invested\"",
+        "\"Sablefell\" 2026 raises led by",
+        "\"Sablefell\" founders headquarters product"
+      ],
+      "attempts": [
+        {
+          "provider": "anysearch",
+          "query": "\"Sablefell\" 2026 funding round investors",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "tavily",
+          "query": "\"Sablefell\" 2026 funding round investors",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "exa",
+          "query": "\"Sablefell\" 2026 funding round investors",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"Sablefell\" 2026 funding round investors",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"Sablefell\" $7 million funding announcement",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"Sablefell\" $7 million funding announcement",
+          "status": "completed",
+          "count": 6
+        },
+        {
+          "provider": "tavily",
+          "query": "\"Sablefell\" official product customers",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"Sablefell\" official product customers",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"Sablefell\" \"why we invested\"",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"Sablefell\" \"why we invested\"",
+          "status": "completed",
+          "count": 7
+        },
+        {
+          "provider": "tavily",
+          "query": "\"Sablefell\" 2026 raises led by",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"Sablefell\" 2026 raises led by",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"Sablefell\" founders headquarters product",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"Sablefell\" founders headquarters product",
+          "status": "completed",
+          "count": 8
+        }
+      ],
+      "updated_at": "2026-12-20T00:49:37.288Z",
+      "deferral": {
+        "version": "FINANCING-RESEARCH-DEFERRAL-1",
+        "event_id": "EV-fe25da0d38738b10",
+        "status": "pending_verification",
+        "reason": "research_sources_insufficient",
+        "sources": [
+          {
+            "raw_id": "RAW-d8cd0fdc07b80cc0",
+            "source_ref": "SA-2a0d6362d1c633d1",
+            "content_hash": "c8a4e130574f648c73b8046cb7b00e900b62e9c6b8d217815ded8e48f2f5da7b",
+            "source_url": "https://tech.eu/2026/12/18/sablefell-raises-7m-as-europe-weighs-reliance-on-overseas-cyber-ai/"
+          }
+        ],
+        "input_hash": "e04fae9663e28c749e055760d67891bcc753cd17efd2de129ec5f607891432a7",
+        "next_action": "recover_existing_originals_and_complete_independent_research",
+        "fact_approval": false
+      }
+    },
+    {
+      "event_id": "EV-d9f7c85e5b3fa1ff",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-20T00:49:37.288Z"
+    },
+    {
+      "event_id": "EV-882e977b5fc25abc",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-20T00:49:37.288Z"
+    },
+    {
+      "event_id": "EV-7da8b76aaeae04a6",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-20T00:49:37.288Z"
+    },
+    {
+      "event_id": "EV-2022d76bd5b439c2",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-20T00:49:37.288Z"
+    }
+  ]
+}
