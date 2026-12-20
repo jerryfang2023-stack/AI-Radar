@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-19",
-    "currentDate": "2026-12-19",
-    "eventCount": 4773,
+    "latestDataDate": "2026-12-20",
+    "currentDate": "2026-12-20",
+    "eventCount": 4776,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -54,8 +54,72 @@
   },
   "events": [
     {
+      "id": "EV-2b471d2f418a3c0e",
+      "dataDate": "2026-12-20",
+      "date": "2026-12-18",
+      "updatedDate": "2026-12-18",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "completed",
+      "researchDeferral": "research_sources_insufficient",
+      "title": "瑞典 XIOS/3 融资 €12M，让 AI 生成的应用更易维护",
+      "originalTitle": "Sweden’s XIOS/3 raises €12M backing to make AI-generated apps easier to maintain",
+      "subject": "XIOS/3",
+      "action": "raises",
+      "object": "€12M backing to make AI-generated apps easier to maintain",
+      "metrics": [
+        "€12 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-9ae730dabee76be0"
+      ],
+      "entityNames": [
+        "XIOS/3"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-09867ea0e5e5277c",
+          "subject": "XIOS/3",
+          "object": "€12 million backing from angel investors and family offices",
+          "quote": "XIOS/3, the Swedish AI company, today disclosed €12 million backing from angel investors and family offices."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-b53af145c72479f9",
+          "publisher": "tech.eu",
+          "url": "https://tech.eu/2026/12/18/swedens-xios3-discloses-eur12m-backing-to-make-ai-generated-apps-easier-to-maintain/"
+        }
+      ],
+      "sourceUrl": "https://tech.eu/2026/12/18/swedens-xios3-discloses-eur12m-backing-to-make-ai-generated-apps-easier-to-maintain/",
+      "publisher": "tech.eu",
+      "sourceExcerpt": "XIOS/3, the Swedish AI company, today disclosed €12 million backing from angel investors and family offices."
+    },
+    {
       "id": "EV-9d31454beaf579d2",
-      "dataDate": "2026-12-19",
+      "dataDate": "2026-12-20",
       "date": "2026-12-18",
       "updatedDate": "2026-12-18",
       "eventType": "funding",
@@ -81,7 +145,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-07da117f028eeeaf"
+          "CL-43ab6adb9d01555c"
         ]
       },
       "missingFields": [],
@@ -109,7 +173,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-07da117f028eeeaf",
+          "id": "CL-43ab6adb9d01555c",
           "subject": "辅易航",
           "object": "近亿元B轮",
           "quote": "投资界（ID：pedaily2012）12月18日消息，辅易航宣布完成近亿元B轮融资，本轮融资由新微资本领投，老股东苏高新金控和敦钧资本继续增资。"
@@ -128,7 +192,7 @@
     },
     {
       "id": "EV-a439f56784e10960",
-      "dataDate": "2026-12-19",
+      "dataDate": "2026-12-20",
       "date": "2026-12-18",
       "updatedDate": "2026-12-18",
       "eventType": "funding",
@@ -175,13 +239,19 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-2dbc1d4ac3971a78",
+          "id": "CL-e7b9d0a7f0d2cc7c",
           "subject": "Permanent Capital Ventures",
-          "object": "$200 million second fund",
-          "quote": "They raised $150 million for their first institutional fund and in August announced a $200 million second fund."
+          "object": "$150 million first institutional fund",
+          "quote": "They raised $150 million for their first institutional fund"
         },
         {
-          "id": "CL-91e152f63881d64e",
+          "id": "CL-52a27d2a12109192",
+          "subject": "Permanent Capital Ventures",
+          "object": "$200 million second fund",
+          "quote": "in August announced a $200 million second fund"
+        },
+        {
+          "id": "CL-90ba8f2f00bc058a",
           "subject": "Permanent Capital Ventures",
           "object": "$12 million from friends and family for Fund Zero",
           "quote": "In 2021 and 2022, the pair raised $12 million from friends and family for what they now call Fund Zero."
@@ -189,14 +259,114 @@
       ],
       "sources": [
         {
-          "id": "SA-3b5b5713265a8f28",
+          "id": "SA-8c73f1a52b918a86",
           "publisher": "news.crunchbase.com",
           "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
         }
       ],
       "sourceUrl": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
       "publisher": "news.crunchbase.com",
-      "sourceExcerpt": "They raised $150 million for their first institutional fund and in August announced a $200 million second fund."
+      "sourceExcerpt": "They raised $150 million for their first institutional fund"
+    },
+    {
+      "id": "EV-fe25da0d38738b10",
+      "dataDate": "2026-12-20",
+      "date": "2026-12-18",
+      "updatedDate": "2026-12-18",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "completed",
+      "researchDeferral": "research_sources_insufficient",
+      "title": "Sablefell 融资 700 万美元 pre-seed，欧洲权衡对海外网络 AI 的依赖",
+      "originalTitle": "Sablefell raises $7M pre-seed as Europe weighs reliance on overseas cyber AI",
+      "subject": "Sablefell",
+      "action": "raises",
+      "object": "$7M pre-seed as Europe weighs reliance on overseas cyber AI",
+      "metrics": [
+        "$7 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [
+          {
+            "dimensionId": "use_case",
+            "dimensionName": "应用场景",
+            "id": "security_operations",
+            "name": "安全运营",
+            "entityIds": [
+              "EN-20dce1087589ab92"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "security_operations",
+          "name": "安全运营",
+          "entityIds": [
+            "EN-20dce1087589ab92"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "security_operations",
+          "name": "安全运营",
+          "entityIds": [
+            "EN-20dce1087589ab92"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-20dce1087589ab92"
+      ],
+      "entityNames": [
+        "Sablefell"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-66c0810feb453d80",
+          "subject": "Sablefell",
+          "object": "$7M pre-seed as Europe weighs reliance on overseas cyber AI",
+          "quote": "Sablefell, a British cybersecurity company developing AI defences for critical infrastructure operators, large enterprises and government bodies, has raised $7 million in pre-seed funding to build a UK-developed defensive capability for organisations facing a faster-moving cyber threat landscape."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-2a0d6362d1c633d1",
+          "publisher": "tech.eu",
+          "url": "https://tech.eu/2026/12/18/sablefell-raises-7m-as-europe-weighs-reliance-on-overseas-cyber-ai/"
+        }
+      ],
+      "sourceUrl": "https://tech.eu/2026/12/18/sablefell-raises-7m-as-europe-weighs-reliance-on-overseas-cyber-ai/",
+      "publisher": "tech.eu",
+      "sourceExcerpt": "Sablefell, a British cybersecurity company developing AI defences for critical infrastructure operators, large enterprises and government bodies, has raised $7 million in pre-seed funding to build a UK-developed defensive capability for organisations facing a faster-moving cyber threat landscape."
     },
     {
       "id": "EV-34b20443383a4234",
@@ -262,7 +432,7 @@
     },
     {
       "id": "EV-5891cf7cae71d88b",
-      "dataDate": "2026-12-19",
+      "dataDate": "2026-12-20",
       "date": "2026-12-17",
       "updatedDate": "2026-12-17",
       "eventType": "funding",
@@ -305,7 +475,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-05556cd241e7644b",
+          "id": "CL-cbabef2c14c7e19e",
           "subject": "恒湾科技",
           "object": "，卡位 「AI-RAN」与 「6G 」发展双周期",
           "quote": "投资界（ID：pedaily2012）12月17日消息，近日，恒湾科技（Zillnk）宣布完成3亿元人民币B轮系列融资，本轮系列融资由深创投、国开科创，沃赋创投联合投资。"
@@ -324,7 +494,7 @@
     },
     {
       "id": "EV-882e977b5fc25abc",
-      "dataDate": "2026-12-18",
+      "dataDate": "2026-12-20",
       "date": "2026-12-17",
       "updatedDate": "2026-12-17",
       "eventType": "funding",
@@ -369,13 +539,13 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-92205a046a685018",
+          "id": "CL-2aeff84c4256e59a",
           "subject": "OAASIS",
           "object": "€4.5M to scale AI-native supply chain planning",
           "quote": "chain planning software, has raised €4.5 million in follow-on funding from HGT"
         },
         {
-          "id": "CL-3b54c74a8a48cfa5",
+          "id": "CL-94f9a37e6e63b8b7",
           "subject": "OAASIS",
           "object": "€4.5M to scale AI-native supply chain planning",
           "quote": "previous €2.9 million funding round, bringing its total funding to €7.4 million.OAASIS develops end-to-end supply"
@@ -494,7 +664,7 @@
     },
     {
       "id": "EV-d9f7c85e5b3fa1ff",
-      "dataDate": "2026-12-18",
+      "dataDate": "2026-12-20",
       "date": "2026-12-17",
       "updatedDate": "2026-12-17",
       "eventType": "funding",
@@ -573,7 +743,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-4ed2e653c15f3028",
+          "id": "CL-3a2c0ccf57fcb64f",
           "subject": "KIME",
           "object": "€5.8M to help companies market to AI agents",
           "quote": "Agentic operating system KIME has raised €5.8M in seed funding, led by Seed Capital, with participation from existing investors PSV Tech and Nordic Makers, as well as a group of European angel investors that include Riccardo Zacconi, founder of King."
@@ -655,7 +825,7 @@
     },
     {
       "id": "EV-7c82cd9f902f4894",
-      "dataDate": "2026-12-19",
+      "dataDate": "2026-12-20",
       "date": "2026-12-16",
       "updatedDate": "2026-12-16",
       "eventType": "funding",
@@ -696,7 +866,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-f184db628be81c08",
+          "id": "CL-c12f51b0438dd1f9",
           "subject": "复创智源",
           "object": "，以生物智药大模型重构抗体研发",
           "quote": "投资界（ID：pedaily2012）12月16日消息，复创智源完成种子轮融资，本轮融资由复旦科创领投，浦东创投共同领投，德同资本和仟港汇跟投。"
@@ -715,7 +885,7 @@
     },
     {
       "id": "EV-7da8b76aaeae04a6",
-      "dataDate": "2026-12-18",
+      "dataDate": "2026-12-20",
       "date": "2026-12-16",
       "updatedDate": "2026-12-16",
       "eventType": "funding",
@@ -758,7 +928,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-37165119cf794e85",
+          "id": "CL-8a35c7a9274fbba0",
           "subject": "MemStera",
           "object": "€2.5M to tackle AI’s memory bottleneck with photonic memory",
           "quote": "Dutch deeptech company MemStera has raised €2.5 million"
@@ -777,7 +947,7 @@
     },
     {
       "id": "EV-0b81e6fbb6678f1c",
-      "dataDate": "2026-12-18",
+      "dataDate": "2026-12-20",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
@@ -822,7 +992,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-97fcc2ed9189b255",
+          "id": "CL-ad9efef0b5a44921",
           "subject": "Calcore",
           "object": "€31M from Serena and Impala to turn Europe's energy into AI compute",
           "quote": "across Europe, has raised €31 million in a seed funding round led by Serena and"
@@ -967,7 +1137,7 @@
     },
     {
       "id": "EV-2022d76bd5b439c2",
-      "dataDate": "2026-12-19",
+      "dataDate": "2026-12-20",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
@@ -1014,7 +1184,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-66ab79360b7a6ef1",
+          "id": "CL-711797e985a599f6",
           "subject": "Halter",
           "object": "$255 million Series F at a $5.3 billion valuation",
           "quote": "New Zealand-based Halter, which makes smart collars for cattle, announced Tuesday it raised a $255 million Series F at a $5.3 billion valuation, more than double its valuation when it raised a $220 million Series E in March."
@@ -1033,7 +1203,7 @@
     },
     {
       "id": "EV-207fefa8624326f9",
-      "dataDate": "2026-12-18",
+      "dataDate": "2026-12-20",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
@@ -1112,7 +1282,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-e067122c05e68c7c",
+          "id": "CL-de0a4e2a3a38aa36",
           "subject": "Amorphous",
           "object": "$2.3M to analyse hospital patient data using AI",
           "quote": "An Oxford-based healthtech founded by University of Oxford researchers that uses AI to analyse vast amounts of hospital patient data has emerged from stealth with a $2.3m pre-seed funding round."
@@ -1131,7 +1301,7 @@
     },
     {
       "id": "EV-4ccc7f94d3006bfe",
-      "dataDate": "2026-12-18",
+      "dataDate": "2026-12-20",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
@@ -1176,7 +1346,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-7d4fd35c1bdca622",
+          "id": "CL-7bd426cdade3ef13",
           "subject": "BMW i Ventures and Move Capital co-lead assemblean’s €17.5M",
           "object": "AI company assemblean has raised €17.5 million in a Series A funding round",
           "quote": "AI company assemblean has raised €17.5 million in a Series A funding round"
@@ -1195,7 +1365,7 @@
     },
     {
       "id": "EV-79910c6af085d23f",
-      "dataDate": "2026-12-19",
+      "dataDate": "2026-12-20",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
@@ -1272,13 +1442,13 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-ddb0a82f200a638d",
+          "id": "CL-ca85ea0aba747ae1",
           "subject": "Goodfire, one of OpenAI&#8217;s safety auditors,",
           "object": "$200M at $2.1B valuation",
           "quote": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation"
         },
         {
-          "id": "CL-54145282fd139cf6",
+          "id": "CL-773604a0c2982ec7",
           "subject": "Goodfire, one of OpenAI&#8217;s safety auditors,",
           "object": "$200M at $2.1B valuation",
           "quote": "Goodfire, an AI safety startup that helps AI labs “interpret” AI behavior, has raised $200 million in a Series C round, it announced."
@@ -1286,7 +1456,7 @@
       ],
       "sources": [
         {
-          "id": "SA-7441655698218b02",
+          "id": "SA-0ac3ef5b8ee5f03d",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
         }
@@ -1297,7 +1467,7 @@
     },
     {
       "id": "EV-86170fec99acce5f",
-      "dataDate": "2026-12-18",
+      "dataDate": "2026-12-20",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
@@ -1340,7 +1510,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-6a4f95e55bf2005a",
+          "id": "CL-dffa64264bb031fe",
           "subject": "Mentiora",
           "object": "€12M to build the customer data layer for enterprise AI",
           "quote": "startup Mentiora has raised €12 million in a seed funding round led by"
@@ -1359,7 +1529,7 @@
     },
     {
       "id": "EV-f7fbab13c9e36bbd",
-      "dataDate": "2026-12-19",
+      "dataDate": "2026-12-20",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
@@ -1506,7 +1676,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-a468bb76e4f1d761",
+          "id": "CL-b59360088b4a3630",
           "subject": "Freebuff",
           "object": "$15M as it bets ads can pay for free AI tools",
           "quote": "Freebuff, a Y Combinator-backed startup offering an ad-supported AI assistant and coding agent, has raised $15 million in funding as it takes on paid coding tools."
@@ -1514,7 +1684,7 @@
       ],
       "sources": [
         {
-          "id": "SA-3d7a11d1c73843a8",
+          "id": "SA-7242be912dd7b393",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
         }
@@ -1524,8 +1694,78 @@
       "sourceExcerpt": "Freebuff, a Y Combinator-backed startup offering an ad-supported AI assistant and coding agent, has raised $15 million in funding as it takes on paid coding tools."
     },
     {
+      "id": "EV-fbcc291ce9a77310",
+      "dataDate": "2026-12-20",
+      "date": "2026-12-15",
+      "updatedDate": "2026-12-15",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "planned",
+      "statusLabel": "计划中",
+      "publicationStatus": "partial",
+      "title": "AI芯片融资狂飙至2320亿美元，华尔街预计明年还将大幅扩张",
+      "originalTitle": "",
+      "subject": "AI芯片",
+      "action": "融资",
+      "object": "狂飙至2320亿美元，华尔街预计明年还将大幅扩张",
+      "metrics": [
+        "2320亿"
+      ],
+      "locations": [
+        "美国"
+      ],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-4b4370843133841f"
+      ],
+      "entityNames": [
+        "AI芯片"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-7352864395fb9ff3",
+          "subject": "AI芯片",
+          "object": "狂飙至2320亿美元，华尔街预计明年还将大幅扩张",
+          "quote": "以芯片为抵押的AI融资规模在短短一年内突破2320亿美元，已相当于美国页岩油繁荣期债务总量的三分之二，并催生出一个全新的结构性融资资产类别。"
+        },
+        {
+          "id": "CL-9e47d0b9da63d191",
+          "subject": "AI芯片",
+          "object": "狂飙至2320亿美元，华尔街预计明年还将大幅扩张",
+          "quote": "据英国《金融时报》梳理，这2320亿美元的融资可分为两个阶段。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-0afd3c2fce6b9c96",
+          "publisher": "www.163.com",
+          "url": "https://www.163.com/dy/article/LE7IP0AE05198NMR.html"
+        }
+      ],
+      "sourceUrl": "https://www.163.com/dy/article/LE7IP0AE05198NMR.html",
+      "publisher": "www.163.com",
+      "sourceExcerpt": "以芯片为抵押的AI融资规模在短短一年内突破2320亿美元，已相当于美国页岩油繁荣期债务总量的三分之二，并催生出一个全新的结构性融资资产类别。"
+    },
+    {
       "id": "EV-3e9def825682ea4e",
-      "dataDate": "2026-12-19",
+      "dataDate": "2026-12-20",
       "date": "2026-12-14",
       "updatedDate": "2026-12-14",
       "eventType": "funding",
@@ -1568,7 +1808,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-521f7af71e31be49",
+          "id": "CL-f018d5485a0dfba5",
           "subject": "Kara",
           "object": "$8.2M to cool AI chips with lab-grown diamonds",
           "quote": "The company just raised an $8.2 million seed round to pull heat off AI computing chips with diamond."
@@ -1576,7 +1816,7 @@
       ],
       "sources": [
         {
-          "id": "SA-b7d95222f264db20",
+          "id": "SA-42530ba78dcd3000",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/"
         }
@@ -1587,7 +1827,7 @@
     },
     {
       "id": "EV-ab69f5fc96eaf403",
-      "dataDate": "2026-12-19",
+      "dataDate": "2026-12-20",
       "date": "2026-12-14",
       "updatedDate": "2026-12-14",
       "eventType": "funding",
@@ -1630,13 +1870,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-a91e54839fc8ab9b",
-          "subject": "AI芯片担保",
-          "object": "规模达2320亿美元",
-          "quote": "据测算，截至12月，这类芯片担保融资交易总规模达到2320亿美元，几乎全部是今年完成募集，已经成为AI基础设施领域增长最快的融资赛道。"
-        },
-        {
-          "id": "CL-fdbe84e7884f3824",
+          "id": "CL-5ee1e91ca511bf54",
           "subject": "AI芯片担保",
           "object": "规模达2320亿美元",
           "quote": "据测算，截至12月，这类芯片担保融资交易总规模达到2320亿美元，几乎全部是今年完成募集，已经成为AI基础设施领域增长最快的融资赛道。"
@@ -1644,23 +1878,18 @@
       ],
       "sources": [
         {
-          "id": "SA-51ea72aa80b43a70",
-          "publisher": "tw.tradingview.com",
-          "url": "https://tw.tradingview.com/news/gelonghui:7d1a38969e3f9:0/"
-        },
-        {
-          "id": "SA-c898685f1bae3517",
-          "publisher": "www.google.com",
+          "id": "SA-1fbece03ccb00c7f",
+          "publisher": "www.tradingview.com",
           "url": "https://www.tradingview.com/news/gelonghui:7d1a38969e3f9:0/"
         }
       ],
-      "sourceUrl": "https://tw.tradingview.com/news/gelonghui:7d1a38969e3f9:0/",
-      "publisher": "tw.tradingview.com",
+      "sourceUrl": "https://www.tradingview.com/news/gelonghui:7d1a38969e3f9:0/",
+      "publisher": "www.tradingview.com",
       "sourceExcerpt": "据测算，截至12月，这类芯片担保融资交易总规模达到2320亿美元，几乎全部是今年完成募集，已经成为AI基础设施领域增长最快的融资赛道。"
     },
     {
       "id": "EV-e01543126498daee",
-      "dataDate": "2026-12-19",
+      "dataDate": "2026-12-20",
       "date": "2026-12-14",
       "updatedDate": "2026-12-14",
       "eventType": "funding",
@@ -1703,7 +1932,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-6eabfb932d6c2ffb",
+          "id": "CL-85471d65f27c4825",
           "subject": "百曜科技（Vitaura）",
           "object": "连续完成两轮融资，投资方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资等",
           "quote": "百曜科技（Vitaura）刚刚连续完成两轮融资，投资方包括华控基金、康君资本、零一创投、凯泰资本、齐济投资等"
@@ -365004,7 +365233,7 @@
     },
     {
       "id": "EV-b78c07c55bd19d3c",
-      "dataDate": "2026-12-19",
+      "dataDate": "2026-12-20",
       "date": "2026-12-13",
       "updatedDate": "2026-12-13",
       "eventType": "partnership",
@@ -365086,25 +365315,25 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-45aad1ca69900025",
+          "id": "CL-9250e91b8033db43",
           "subject": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方",
           "object": "关系有望扩展至股权层面",
           "quote": "三星电子此前已与 Rebellions 在半导体生产领域展开合作。"
         },
         {
-          "id": "CL-b9e4901c0a682efd",
+          "id": "CL-0a8aab44012d85bc",
           "subject": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方",
           "object": "关系有望扩展至股权层面",
           "quote": "Rebellions 面向数据中心开发的 AI 芯片采用了三星电子的晶圆代工（Foundry）工艺，双方一直保持着合作关系。"
         },
         {
-          "id": "CL-91bb2ef92f4f6129",
+          "id": "CL-8032dc225b381f78",
           "subject": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方",
           "object": "关系有望扩展至股权层面",
           "quote": "如果此次投资顺利完成，三星电子与 Rebellions 的合作关系有望进一步扩展至股权层面。"
         },
         {
-          "id": "CL-fcc7dce61620e06f",
+          "id": "CL-c30949fe9b71b531",
           "subject": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方",
           "object": "关系有望扩展至股权层面",
           "quote": "IT之家 12 月 13 日消息，据韩媒 ChosunBiz 今天报道，三星电子正考虑向韩国 AI 芯片设计企业 Rebellions 投资约 3,000 亿韩元（IT之家注：现汇率约合 15.08 亿元人民币），以获取该公司的股权。"
@@ -580657,6 +580886,68 @@
       "sourceExcerpt": "one thing we’d like to do soon is to create a language model with the approximate capability of GPT-3 that can run locally on consumer hardware and release that."
     },
     {
+      "id": "EV-98d17a188b67f023",
+      "dataDate": "2026-12-20",
+      "date": "2026-12-19",
+      "updatedDate": "2026-12-19",
+      "eventType": "ipo_listing",
+      "eventTypeLabel": "IPO 与上市",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司",
+      "originalTitle": "",
+      "subject": "Anthropic",
+      "action": "ipo_listing",
+      "object": "纳斯达克",
+      "metrics": [
+        "1.8 万"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-c70eca6b0f88f44d"
+      ],
+      "entityNames": [
+        "Anthropic"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-cd22f04b6597b162",
+          "subject": "Anthropic",
+          "object": "纳斯达克",
+          "quote": "Anthropic 公司于 11 月 19 日在纳斯达克完成 IPO，其融资规模创“人类史上最大 IPO”，上市首日市值为 1.8 万亿美元"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-290eb1912ff79054",
+          "publisher": "www.ithome.com",
+          "url": "https://www.ithome.com/1/044/349.htm"
+        }
+      ],
+      "sourceUrl": "https://www.ithome.com/1/044/349.htm",
+      "publisher": "www.ithome.com",
+      "sourceExcerpt": "Anthropic 公司于 11 月 19 日在纳斯达克完成 IPO，其融资规模创“人类史上最大 IPO”，上市首日市值为 1.8 万亿美元"
+    },
+    {
       "id": "EV-99b409c5b30682e4",
       "dataDate": "2026-12-19",
       "date": "2026-12-19",
@@ -597191,74 +597482,6 @@
       "sourceUrl": "https://ithome.com/1/001/923.htm",
       "publisher": "IT之家（RSS）",
       "sourceExcerpt": "谷歌云的平均 AI 服务器投资回收用时不到 2 年"
-    },
-    {
-      "id": "EV-98d17a188b67f023",
-      "dataDate": "2026-09-14",
-      "date": "2026-09-14",
-      "updatedDate": "2026-09-14",
-      "eventType": "ipo_listing",
-      "eventTypeLabel": "IPO 与上市",
-      "eventGroup": "融资与并购",
-      "status": "announced",
-      "statusLabel": "已公布",
-      "publicationStatus": "verified",
-      "title": "曝 Anthropic 选定纳斯达克上市，目标估值约 2 万亿美元",
-      "originalTitle": "",
-      "subject": "Anthropic",
-      "action": "ipo_listing",
-      "object": "纳斯达克",
-      "metrics": [],
-      "locations": [
-        "美国"
-      ],
-      "missingFields": [],
-      "conflicts": [],
-      "tags": [],
-      "facets": {
-        "ai_market_category": [],
-        "ai_market_subcategory": [],
-        "ai_market_application": [],
-        "product_form": [],
-        "use_case": [],
-        "industry": [],
-        "deployment_model": [],
-        "target_user": []
-      },
-      "classifications": [],
-      "displayTags": [],
-      "entityIds": [
-        "EN-c70eca6b0f88f44d"
-      ],
-      "entityNames": [
-        "Anthropic"
-      ],
-      "productName": "",
-      "products": [],
-      "claims": [
-        {
-          "id": "CL-09e909f970937360",
-          "subject": "Anthropic",
-          "object": "纳斯达克",
-          "quote": "报道称人工智能公司 Anthropic 已选定纳斯达克作为潜在首次公开募股（IPO）地点"
-        },
-        {
-          "id": "CL-26910ba287c79e4a",
-          "subject": "Anthropic",
-          "object": "美国证券交易委员会",
-          "quote": "Anthropic 已于 6 月 1 日向美国证券交易委员会（SEC）秘密提交 S-1 注册草案，正式开启上市审查流程"
-        }
-      ],
-      "sources": [
-        {
-          "id": "SA-ceb712918297fc7c",
-          "publisher": "IT之家（RSS）",
-          "url": "https://ithome.com/1/001/871.htm"
-        }
-      ],
-      "sourceUrl": "https://ithome.com/1/001/871.htm",
-      "publisher": "IT之家（RSS）",
-      "sourceExcerpt": "报道称人工智能公司 Anthropic 已选定纳斯达克作为潜在首次公开募股（IPO）地点"
     },
     {
       "id": "EV-b1b321fda18cc329",
