@@ -45,7 +45,7 @@ const expected = {
   dataCenterGitTag: "data-center-v4.8.1-internal-foundation",
   site: "SITE-V4.6.1-research-retirement",
   community: "CINT-V1.4.2-vi-alignment",
-  ops: "OPS-V3.12.0-pc-acquisition",
+  ops: "OPS-V3.13.0-traffic-attribution",
   reports: "REPORTS-V1.3.0-funding-portal",
   opportunity: "OMAP-V2.0.0-v4-evidence",
   trendRadar: "TRADAR-V1.1.0-tag-v4-1",

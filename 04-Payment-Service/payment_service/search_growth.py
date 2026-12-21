@@ -9,6 +9,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from flask import g, jsonify, request
+from payment_service.pc_analytics import acquisition_channel, classified_sessions, new_registration
 
 VERSION = "SEARCH-AI-GROWTH-V1"
 MEASUREMENT_VERSION = "GEO-MEASUREMENT-V2"
@@ -18,8 +19,6 @@ PROVIDERS = {
     "google_ai": "Google AI 搜索曝光", "bing_ai": "Bing AI 引用",
     "google_indexing": "Google 收录", "bing_indexing": "Bing 收录", "baidu_indexing": "百度收录",
 }
-AI_SOURCES = {"chatgpt", "perplexity", "copilot", "gemini", "deepseek", "doubao", "kimi", "qwen"}
-SEARCH_SOURCES = {"google", "bing", "baidu"}
 OBSERVATION_FIELDS = {"observationType", "searchMode", "collectionMethod", "language", "variantId", "answerStatus", "brandMentioned", "evidenceRef", "reviewedClaims", "correctClaims", "incorrectClaims"}
 COHORT_FIELDS = ("engine", "model", "observationType", "searchMode", "collectionMethod", "language", "variantId")
 
@@ -275,39 +274,49 @@ def normalize_import(body, today, questions):
 def traffic_summary(conn, start, now, tracking_since):
     sessions, totals, trend = {}, {"sessions": 0, "searchSessions": 0, "aiSessions": 0, "unattributedSessions": 0, "pageViews": 0}, {}
     conn.execute("PRAGMA query_only=ON")
-    for row in conn.execute("SELECT session_id,event_name,properties_json,page_path,occurred_at FROM analytics_events WHERE platform='pc' AND julianday(occurred_at)>=julianday(?) AND julianday(occurred_at)<=julianday(?) ORDER BY julianday(occurred_at),id", (max(start, parsed(tracking_since) or start).isoformat(), now.isoformat())):
-        try:
-            props = json.loads(row["properties_json"] or "{}")
-        except (ValueError, TypeError):
-            props = {}
-        if not isinstance(props, dict):
-            props = {}
-        item = sessions.setdefault(row["session_id"], {"first": None, "path": None, "evidence": "unknown", "views": 0, "content": 0, "research": False, "application": False})
-        event = row["event_name"]
-        if event == "page_view":
-            item["views"] += 1
-            if item["first"] is None:
-                source, medium = props.get("trafficSource"), props.get("trafficMedium")
-                valid = (medium == "ai_referral" and source in AI_SOURCES) or (medium == "organic_search" and source in SEARCH_SOURCES) or (medium == "direct" and source == "direct") or (medium == "other_referral" and source == "other") or (medium == "unattributed" and source == "unattributed")
-                item["first"] = (source if valid else "unattributed", medium if valid else "unattributed")
-                item["path"] = public_path(props.get("landingPath")) or public_path(row["page_path"])
-                evidence = props.get("attributionEvidence")
-                item["evidence"] = evidence if valid and evidence in {"utm_source", "referrer", "none"} else "unknown"
-            day = parsed(row["occurred_at"]).astimezone(LOCAL).date().isoformat()
-            daily = trend.setdefault(day, {"date": day, "pageViews": 0, "sessions": set()})
-            daily["pageViews"] += 1
-            daily["sessions"].add(row["session_id"])
-        elif event == "content_view":
-            item["content"] += 1
-        elif event == "public_cta_click":
-            item["research"] |= props.get("scope") == "full_research"
-            item["application"] |= props.get("scope") == "community_application"
+    rows = conn.execute(
+        "SELECT * FROM classified_analytics_events WHERE platform='pc' AND julianday(occurred_at)>=julianday(?) "
+        "AND julianday(occurred_at)<=julianday(?) ORDER BY julianday(occurred_at),id",
+        (max(start, parsed(tracking_since) or start).isoformat(), now.isoformat()))
+    conversions = set()
+    for identity, events, pages, props, kind in classified_sessions(rows):
+        if kind != 'ordinary':
+            continue
+        source, medium = props.get("trafficSource"), props.get("trafficMedium")
+        valid = acquisition_channel(props) or (medium, source) in {
+            ("direct", "direct"), ("other_referral", "other"), ("unattributed", "unattributed")}
+        evidence = props.get("attributionEvidence")
+        item = sessions[identity] = {
+            "first": (source, medium) if valid else ("unattributed", "unattributed"),
+            "path": public_path(props.get("landingPath")) or public_path(pages[0]["page_path"]),
+            "evidence": evidence if valid and evidence in {"utm_source", "referrer", "none"} else "unknown",
+            "views": len(pages), "content": 0, "research": False, "application": False, "registrations": 0}
+        for row in events:
+            event = row["event_name"]
+            if event == "page_view":
+                day = parsed(row["occurred_at"]).astimezone(LOCAL).date().isoformat()
+                daily = trend.setdefault(day, {"date": day, "pageViews": 0, "sessions": set()})
+                daily["pageViews"] += 1
+                daily["sessions"].add(identity)
+            elif event == "content_view":
+                item["content"] += 1
+            elif event == "public_cta_click":
+                try:
+                    details = json.loads(row["properties_json"] or "{}")
+                except (ValueError, TypeError):
+                    continue
+                if isinstance(details, dict):
+                    item["research"] |= details.get("scope") == "full_research"
+                    item["application"] |= details.get("scope") == "community_application"
+            elif new_registration(row, conversions):
+                item["registrations"] += 1
     groups, landings, evidence_groups = {}, {}, {}
     for item in sessions.values():
         if not item["first"]:
             continue
         source, medium = item["first"]
         group = groups.setdefault((source, medium), {"source": source, "medium": medium, "sessions": 0, "pageViews": 0, "contentViews": 0, "researchCtaSessions": 0, "applicationCtaSessions": 0})
+        group["registrations"] = group.get("registrations", 0) + item["registrations"]
         group["sessions"] += 1
         group["pageViews"] += item["views"]
         group["contentViews"] += item["content"]
@@ -328,7 +337,7 @@ def traffic_summary(conn, start, now, tracking_since):
             "trend": [{**d, "sessions": len(d["sessions"])} for d in sorted(trend.values(), key=lambda x: x["date"])] if tracking_since else [],
             "landingPages": sorted(landings.values(), key=lambda x: (-x["sessions"], x["source"], x["path"] or "")) if tracking_since else [],
             "attributionEvidence": sorted(evidence_groups.values(), key=lambda x: (-x["sessions"], x["source"], x["evidence"])) if tracking_since else [],
-            "conversions": {"status": "not_connected", "reason": "pc_acquisition_identity_not_linked", "registrations": None, "paidOrders": None, "paidRevenueCents": None}}
+            "conversions": {"status": "available" if tracking_since else "not_connected", "registrations": len(conversions) if tracking_since else None, "paidOrders": None, "paidRevenueCents": None}}
 
 
 def report_summary(conn, start_day, end_day):

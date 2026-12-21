@@ -34,10 +34,11 @@ def test_import_rejects_invalid_counts_dimensions_and_foreign_pages():
 
 def test_traffic_first_page_attribution_dedup_and_shanghai_boundary():
     conn = sqlite3.connect(':memory:'); conn.row_factory = sqlite3.Row
-    conn.execute('CREATE TABLE analytics_events(id INTEGER PRIMARY KEY, session_id,event_name,properties_json,page_path,occurred_at,platform)')
+    conn.execute('CREATE TABLE analytics_events(id INTEGER PRIMARY KEY, session_id,event_name,properties_json,page_path,occurred_at,platform,visitor_id,event_id,user_id,history_class)')
+    conn.execute('CREATE VIEW classified_analytics_events AS SELECT * FROM analytics_events')
     def event(sid, event, props, at, platform='pc'):
         conn.execute('INSERT INTO analytics_events(session_id,event_name,properties_json,page_path,occurred_at,platform) VALUES(?,?,?,?,?,?)', (sid,event,json.dumps(props), '/',at,platform))
-    event('secret_session_a', 'page_view', {'trafficSource':'chatgpt','trafficMedium':'ai_referral'}, '2026-10-01T16:00:00Z')
+    event('secret_session_a', 'page_view', {'trafficSource':'chatgpt','trafficMedium':'ai_referral','attributionEvidence':'referrer'}, '2026-10-01T16:00:00Z')
     event('secret_session_a', 'page_view', {'trafficSource':'google','trafficMedium':'organic_search'}, '2026-10-02T00:00:00+08:00')
     for _ in range(2): event('secret_session_a','public_cta_click',{'scope':'full_research'},'2026-10-02T01:00:00+08:00')
     event('secret_session_b','page_view',{},'2026-10-02T01:00:00+08:00')
@@ -136,7 +137,8 @@ def test_concurrent_import_replays_without_duplicate_rows(client):
 
 def test_geo_landing_attribution_keeps_first_page_and_strips_sensitive_parts():
     conn = sqlite3.connect(':memory:'); conn.row_factory = sqlite3.Row
-    conn.execute('CREATE TABLE analytics_events(id INTEGER PRIMARY KEY, session_id,event_name,properties_json,page_path,occurred_at,platform)')
+    conn.execute('CREATE TABLE analytics_events(id INTEGER PRIMARY KEY, session_id,event_name,properties_json,page_path,occurred_at,platform,visitor_id,event_id,user_id,history_class)')
+    conn.execute('CREATE VIEW classified_analytics_events AS SELECT * FROM analytics_events')
     rows = [
         ('one','page_view',{'trafficSource':'chatgpt','trafficMedium':'ai_referral','attributionEvidence':'utm_source','landingPath':'/companies/profile/EN-demo/?email=private#token'},'/','2026-10-02T00:00:00Z','pc'),
         ('one','page_view',{'trafficSource':'google','trafficMedium':'organic_search','attributionEvidence':'referrer','landingPath':'/about/'},'/about/','2026-10-02T00:01:00Z','pc'),
@@ -148,16 +150,16 @@ def test_geo_landing_attribution_keeps_first_page_and_strips_sensitive_parts():
     for sid,event,props,page,stamp,platform in rows:
         conn.execute('INSERT INTO analytics_events(session_id,event_name,properties_json,page_path,occurred_at,platform) VALUES(?,?,?,?,?,?)',(sid,event,json.dumps(props),page,stamp,platform))
     value=traffic_summary(conn,datetime.fromisoformat('2026-10-02T00:00:00Z'),datetime.fromisoformat('2026-10-02T12:00:00Z'),'2026-10-01T00:00:00Z')
-    assert value['totals']['aiSessions']==3
+    assert value['totals']['aiSessions']==1
     assert sum(x['sessions'] for x in value['landingPages'])==4
-    assert value['totals']['unattributedSessions']==1
+    assert value['totals']['unattributedSessions']==3
     first=next(x for x in value['landingPages'] if x['path']=='/companies/profile/EN-demo/')
     assert first['source']=='chatgpt' and first['researchCtaSessions']==1
     assert any(x['path'] is None for x in value['landingPages'])
     assert any(x['path']=='/funding/' for x in value['landingPages'])
     assert {x['evidence'] for x in value['attributionEvidence']}=={'utm_source','unknown','none'}
-    assert value['conversions']['status']=='not_connected'
-    assert value['conversions']['registrations'] is None
+    assert value['conversions']['status']=='available'
+    assert value['conversions']['registrations'] == 0
     assert not any(secret in json.dumps(value) for secret in ['private','evil.example','/ops/'])
 
 

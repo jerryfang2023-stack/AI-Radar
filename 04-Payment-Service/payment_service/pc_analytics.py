@@ -13,6 +13,40 @@ def tag(value, fallback=''):
     return value if TAG.fullmatch(value) and not re.search(r'\d{7}', value) else fallback
 
 
+SEARCH_SOURCES = {'google', 'bing', 'baidu'}
+AI_SOURCES = {'chatgpt', 'perplexity', 'copilot', 'gemini', 'deepseek', 'doubao', 'kimi', 'qwen'}
+GROUPS = ('ordinary', 'search_crawler', 'ai_crawler', 'suspected_automation')
+SEARCH_BOT = re.compile(
+    r'\b(?:googlebot|googleother|bingbot|bingpreview|baiduspider|sogou(?:\s+web)?\s+spider|'
+    r'360spider|yisouspider|yandex(?:bot|renderresourcesbot)|duckduckbot|applebot|slurp)\b', re.I)
+AI_BOT = re.compile(
+    r'\b(?:meta-webindexer|meta-externalagent|meta-externalfetcher|gptbot|oai-searchbot|chatgpt-user|'
+    r'claudebot|claude-web|claude-searchbot|claude-user|anthropic-ai|perplexitybot|perplexity-user|'
+    r'exasearchbot|youbot|deepseekbot|bytespider|amazonbot)\b', re.I)
+
+
+def agent_class(ua):
+    """Operational UA families only. The declaration does not verify ownership."""
+    if AI_BOT.search(ua):
+        return 'ai_crawler'
+    if SEARCH_BOT.search(ua):
+        return 'search_crawler'
+    if re.search(r'bot\b|crawler|spider|indexer|headless|playwright|puppeteer|selenium|python-requests|curl/', ua, re.I):
+        return 'automation'
+    return None
+
+
+def acquisition_channel(props):
+    source = props.get('trafficSource')
+    if props.get('attributionEvidence') not in ('referrer', 'utm_source'):
+        return None
+    if props.get('trafficMedium') == 'organic_search' and source in SEARCH_SOURCES:
+        return 'seo'
+    if props.get('trafficMedium') == 'ai_referral' and source in AI_SOURCES:
+        return 'geo'
+    return None
+
+
 def sanitize(properties, user_agent='', server=False):
     result = dict(properties)
     for key in ('trafficSource', 'trafficMedium', 'trafficCampaign', 'firstSource', 'firstMedium', 'firstCampaign'):
@@ -34,18 +68,64 @@ def sanitize(properties, user_agent='', server=False):
     # A user-agent declaration is evidence, not verified crawler ownership.
     result.pop('agentClass', None)
     result.pop('serverVerified', None)
-    if re.search(r'bot\b|crawler|spider|slurp', user_agent, re.I):
-        result['agentClass'] = 'declared_crawler'
-    elif re.search(r'headless|playwright|puppeteer|selenium', user_agent, re.I):
-        result['agentClass'] = 'automation'
+    label = agent_class(user_agent)
+    if label:
+        result['agentClass'] = label
     return result
 
 
-def acquisition_summary(rows):
+def classified_sessions(rows):
     sessions = defaultdict(list)
     for row in rows:
         if row['platform'] == 'pc':
             sessions[(row['visitor_id'], row['session_id'])].append(row)
+    for identity, events in sessions.items():
+        # Both consumers query in chronological order, with database ID as tie-breaker.
+        pages = [r for r in events if r['event_name'] == 'page_view']
+        if not pages:
+            continue
+        data = []
+        for row in events:
+            try:
+                props = json.loads(row['properties_json'] or '{}')
+            except (ValueError, TypeError):
+                props = {}
+            data.append(props if isinstance(props, dict) else {})
+        props = data[events.index(pages[0])]
+        labels = {r['history_class'] or p.get('agentClass') for r, p in zip(events, data)}
+        times = [datetime.fromisoformat(r['occurred_at'].replace('Z', '+00:00')).timestamp() for r in pages]
+        # Require both rapid repetition and breadth; a lone bounce is ordinary/unconfirmed.
+        rapid = False
+        left = 0
+        for right, stamp in enumerate(times):
+            while stamp - times[left] > 60:
+                left += 1
+            if right-left+1 >= 30 and len({r['page_path'] for r in pages[left:right+1]}) >= 20:
+                rapid = True
+                break
+        if props.get('trafficSource') == 'internal' and props.get('trafficMedium') == 'test':
+            kind = 'internal'
+        elif 'ai_crawler' in labels:
+            kind = 'ai_crawler'
+        elif 'search_crawler' in labels:
+            kind = 'search_crawler'
+        elif rapid or labels.intersection(('automation', 'declared_crawler')) or any(p.get('automationHint') is True for p in data):
+            kind = 'suspected_automation'
+        else:
+            kind = 'ordinary'
+        yield identity, events, pages, props, kind
+
+
+def new_registration(event, seen):
+    if (event['event_name'] == 'registration_success' and str(event['event_id']).startswith('server:')
+            and event['user_id'] is not None and event['user_id'] not in seen):
+        seen.add(event['user_id'])
+        return True
+    return False
+
+
+def acquisition_summary(rows):
+    acquisition, platforms = {}, {}
     channels, first_channels, daily, quality = {}, {}, {}, {}
     conversions = set()
 
@@ -64,47 +144,30 @@ def acquisition_summary(rows):
                 tag(props.get('firstMedium' if first else 'trafficMedium'), 'unattributed'),
                 tag(props.get('firstCampaign' if first else 'trafficCampaign')), str(props.get('firstReferralHost' if first else 'referralHost') or ''))
 
-    for identity, events in sessions.items():
-        events.sort(key=lambda r: datetime.fromisoformat(r['occurred_at'].replace('Z', '+00:00')))
-        pages = [r for r in events if r['event_name'] == 'page_view']
-        if not pages:
-            continue  # Server login/conversion events alone are not visits.
-        props = json.loads(pages[0]['properties_json'] or '{}')
+    for key in GROUPS:
+        item(quality, key, {'key': key})
+    for key in ('seo', 'geo'):
+        item(acquisition, key, {'key': key})
+    for identity, events, pages, props, kind in classified_sessions(rows):
         source, medium, campaign, host = channel(props)
         first_source, first_medium, first_campaign, first_host = channel(props, True)
-        data = [json.loads(r['properties_json'] or '{}') for r in events]
-        times = [datetime.fromisoformat(r['occurred_at'].replace('Z', '+00:00')).timestamp() for r in pages]
-        # Require both rapid repetition and breadth; a lone bounce is ordinary/unconfirmed.
-        rapid = False
-        left = 0
-        for right, stamp in enumerate(times):
-            while stamp - times[left] > 60:
-                left += 1
-            if right-left+1 >= 30 and len({r['page_path'] for r in pages[left:right+1]}) >= 20:
-                rapid = True
-                break
-        if source == 'internal' and medium == 'test':
-            kind = 'internal'
-        elif any(p.get('agentClass') == 'declared_crawler' for p in data):
-            kind = 'declared_crawler'
-        elif rapid or any(p.get('agentClass') == 'automation' or p.get('automationHint') is True for p in data):
-            kind = 'suspected_automation'
-        else:
-            kind = 'ordinary'
         visitor, session = identity
         c = item(channels, (source,medium,campaign,host,kind), {'source':source,'medium':medium,'campaign':campaign,'referralHost':host,'trafficType':kind})
         f = item(first_channels, (first_source,first_medium,first_campaign,first_host,kind), {'source':first_source,'medium':first_medium,'campaign':first_campaign,'referralHost':first_host,'trafficType':kind})
         q = item(quality, kind, {'key':kind})
-        for target in (c,f,q):
+        targets = [c, f, q]
+        key = acquisition_channel(props) if kind == 'ordinary' else None
+        if key:
+            targets.extend((acquisition[key], item(platforms, (key, source), {'key': key, 'source': source})))
+        for target in targets:
             count(target, visitor, identity, len(pages))
         for page in pages:
             day = datetime.fromisoformat(page['occurred_at'].replace('Z','+00:00')).astimezone(timezone(timedelta(hours=8))).date().isoformat()
             d = item(daily, (day,source,medium,campaign,host,kind), {'date':day,'source':source,'medium':medium,'campaign':campaign,'referralHost':host,'trafficType':kind})
             count(d,visitor,identity,1)
         for event in events:
-            if event['event_name'] == 'registration_success' and str(event['event_id']).startswith('server:') and event['user_id'] is not None and event['user_id'] not in conversions:
-                conversions.add(event['user_id'])
-                for target in (c,f,q):
+            if new_registration(event, conversions):
+                for target in targets:
                     target['_registrations'].add(event['user_id'])
                 day = datetime.fromisoformat(event['occurred_at'].replace('Z','+00:00')).astimezone(timezone(timedelta(hours=8))).date().isoformat()
                 d = item(daily, (day,source,medium,campaign,host,kind), {'date':day,'source':source,'medium':medium,'campaign':campaign,'referralHost':host,'trafficType':kind})
@@ -112,4 +175,12 @@ def acquisition_summary(rows):
 
     def finish(mapping):
         return sorted([dict({k:v for k,v in r.items() if not k.startswith('_')}, visitors=len(r['_visitors']), sessions=len(r['_sessions']), registrations=len(r['_registrations'])) for r in mapping.values()], key=lambda r:(-r['visitors'],str(r)))
-    return {'version':'PC-ACQUISITION-1','channels':finish(channels),'firstChannels':finish(first_channels),'daily':finish(daily),'quality':finish(quality), 'attributedRegistrations':len(conversions)}
+    groups = {row['key']: row for row in finish(quality)}
+    return {
+        'version': 'PC-ACQUISITION-2', 'channels': finish(channels),
+        'firstChannels': finish(first_channels), 'daily': finish(daily),
+        'quality': [groups[key] for key in GROUPS],
+        'internal': groups.get('internal'), 'attributedRegistrations': len(conversions),
+        'acquisition': sorted(finish(acquisition), key=lambda row: row['key'], reverse=True),
+        'acquisitionPlatforms': finish(platforms),
+    }

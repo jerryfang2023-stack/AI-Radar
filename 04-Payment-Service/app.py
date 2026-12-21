@@ -270,6 +270,13 @@ def create_app(test_config=None, *, pay_client=None, virtual_pay_client=None, co
                     received_at TEXT NOT NULL,
                     FOREIGN KEY(user_id) REFERENCES users(id)
                 );
+                CREATE TABLE IF NOT EXISTS pc_agent_history (
+                    analytics_id INTEGER PRIMARY KEY REFERENCES analytics_events(id) ON DELETE CASCADE,
+                    agent_class TEXT NOT NULL CHECK(agent_class IN ('search_crawler','ai_crawler','automation'))
+                );
+                CREATE VIEW IF NOT EXISTS classified_analytics_events AS
+                    SELECT e.*, h.agent_class AS history_class FROM analytics_events e
+                    LEFT JOIN pc_agent_history h ON h.analytics_id=e.id;
                 CREATE INDEX IF NOT EXISTS idx_analytics_events_occurred
                     ON analytics_events(occurred_at DESC);
                 CREATE INDEX IF NOT EXISTS idx_analytics_events_platform_occurred
@@ -970,7 +977,7 @@ def create_app(test_config=None, *, pay_client=None, virtual_pay_client=None, co
             params.append(platform)
         with closing(db()) as conn:
             rows = conn.execute(
-                f"SELECT * FROM analytics_events WHERE julianday(occurred_at)>=julianday(?){platform_clause} ORDER BY julianday(occurred_at) ASC",
+                f"SELECT * FROM classified_analytics_events WHERE julianday(occurred_at)>=julianday(?){platform_clause} ORDER BY julianday(occurred_at),id",
                 params,
             ).fetchall()
             user_rows = conn.execute(

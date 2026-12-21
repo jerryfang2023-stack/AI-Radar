@@ -45,8 +45,8 @@ def test_automation_evidence_is_separate_from_bounces_and_cannot_forge_server_ev
     groups={r['key']:r for r in report['quality']}
     assert groups['ordinary']['visitors'] == 1
     assert groups['suspected_automation']['visitors'] == 2
-    assert groups['declared_crawler']['visitors'] == 1
-    assert groups['internal']['visitors'] == 1
+    assert groups['search_crawler']['visitors'] == 1
+    assert report['internal']['visitors'] == 1
     assert sum(r['pageViews'] for r in report['channels']) == 34
     assert client.post('/api/v1/analytics/events',json=analytics_event(platform='pc',eventId='server:registration_success:spoof')).status_code == 400
 
@@ -57,3 +57,30 @@ def test_registration_without_tracking_does_not_invent_a_visitor_or_channel(clie
     assert summary['overview']['newRegistrations'] == 1
     assert summary['overview']['visitors'] == 0
     assert summary['pcAcquisition']['attributedRegistrations'] == 0
+
+
+def test_acquisition_excludes_bots_keeps_evidence_and_deduplicates(client):
+    seo = dict(trafficSource='baidu', trafficMedium='organic_search', attributionEvidence='referrer')
+    geo = dict(trafficSource='chatgpt', trafficMedium='ai_referral', attributionEvidence='utm_source')
+    for i, (ua, props) in enumerate([
+        ('Baiduspider-render/2.0', seo), ('meta-webindexer/1.1', geo), ('GPTBot/1', geo),
+        ('ExaSearchBot/1', seo), ('HeadlessChrome', seo), ('OtherBot/1', geo),
+        ('Mozilla', dict(seo, attributionEvidence='none')), ('Mozilla', seo),
+        ('Mozilla', dict(geo, agentClass='ai_crawler')), ('Mozilla', geo),
+        ('Mozilla', dict(geo, trafficSource='baidu')),
+    ]):
+        e = analytics_event(platform='pc', eventId=f'channel-test-{i}', visitorId='pc-visitor-shared',
+                            sessionId=f'pc-session-{i}', properties=props)
+        assert client.post('/api/v1/analytics/events', json=e, headers={'User-Agent':ua}).status_code == 200
+    challenge = client.post('/api/v1/auth/challenges',json={'type':'email','value':'testgeo@example.com'}).get_json()
+    headers = {'X-Analytics-Visitor':'pc-visitor-shared','X-Analytics-Session':'pc-session-8'}
+    assert client.post('/api/v1/auth/challenges/'+challenge['challengeId']+'/verify',
+                       json={'code':challenge['testCode']}, headers=headers).status_code == 200
+    report = client.get('/api/v1/analytics/summary?platform=pc').get_json()['pcAcquisition']
+    assert [q['pageViews'] for q in report['quality']] == [5, 1, 3, 2]
+    search, ai = report['acquisition']
+    assert search == dict(key='seo', visitors=1, sessions=1, pageViews=1, registrations=0)
+    assert ai == dict(key='geo', visitors=1, sessions=2, pageViews=2, registrations=1)
+    assert {r['source'] for r in report['acquisitionPlatforms']} == {'baidu', 'chatgpt'}
+    assert 'pc-visitor-shared' not in str(report)
+    assert client.get('/api/v1/analytics/summary?platform=miniprogram').get_json()['pcAcquisition'] is None

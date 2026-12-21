@@ -36,7 +36,7 @@
   function render(data, publication) {
     const t=data.traffic, totals=t.totals||{};
     $('[data-growth-kpis]').innerHTML=metric('搜索会话',n(totals.searchSessions))+metric('AI 来访会话',n(totals.aiSessions))+metric('页面浏览',n(totals.pageViews))+metric('未归因会话',n(totals.unattributedSessions));
-    $('[data-growth-channels]').innerHTML=t.status==='not_connected'?'<p class="growth-note">未接入</p>':table(['来源','会话','页面浏览','内容阅读','研究入口点击','社群入口点击'],t.channels.map(r=>[sources[r.source]||r.source,n(r.sessions),n(r.pageViews),n(r.contentViews),n(r.researchCtaSessions),n(r.applicationCtaSessions)]));
+    $('[data-growth-channels]').innerHTML=t.status==='not_connected'?'<p class="growth-note">未接入</p>':table(['来源','会话','页面浏览','新注册','内容阅读','研究入口点击','社群入口点击'],t.channels.map(r=>[sources[r.source]||r.source,n(r.sessions),n(r.pageViews),n(r.registrations),n(r.contentViews),n(r.researchCtaSessions),n(r.applicationCtaSessions)]));
     const max=Math.max(1,...t.trend.map(r=>r.sessions));
     $('[data-growth-trend]').innerHTML=t.trend.length?`<div class="growth-chart" role="img" aria-label="每日访问会话趋势">${t.trend.map((r,i)=>`<div class="growth-day" title="${esc(r.date)}：${r.sessions} 会话"><i style="height:${Math.max(2,r.sessions/max*100)}px"></i><span>${i===0||i===t.trend.length-1?esc(r.date.slice(5)):''}</span></div>`).join('')}</div>`:'';
     $('[data-growth-search]').innerHTML=renderReports(data.reports,['google_search','bing_search','baidu_search']);

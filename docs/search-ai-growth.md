@@ -12,7 +12,7 @@ Google 搜索现支持 [只读授权及每日 API 同步](google-search-console.
 | 简介 | 查看搜索表现、AI 引用和来源访问 | 一行，可在手机换行 |
 | 栏目 | 来源流量 / 搜索表现 / AI 引用 / 收录与发布 | 标题不超过 8 字 |
 | 流量指标 | 搜索会话 / AI 来访会话 / 页面浏览 / 未归因会话 | 会话归因使用窗口内首个页面事件；缺失归因保留 |
-| 表格 | 来源 / 会话 / 页面浏览 / 内容阅读 / 研究入口点击 / 社群入口点击 | 点击为意向，不推断注册和付费 |
+| 表格 | 来源 / 会话 / 页面浏览 / 新注册 / 内容阅读 / 研究入口点击 / 社群入口点击 | 点击为意向，不推断注册和付费 |
 | 搜索指标 | 展现 / 点击 / 点击率 / 平均排名 | 排名按展现加权；平台分别计算；仅日期维度汇总 |
 | 引用指标 | 引用次数 / 被引用页面 / 已评测回答 / 网站引用率 / 事实已核验 | 平台引用与固定题库观察分开；曝光不称引用 |
 | 接入与操作 | 未接入 / 未评测 / 当前周期暂无记录 / 数据读取失败，请刷新重试。 / 导入报表 / 下载模板 / 刷新 / 导入成功 / 登录后可查看 | 缺失和失败不得填零；导入成功代表已保存 |
@@ -54,7 +54,7 @@ Google 搜索现支持 [只读授权及每日 API 同步](google-search-console.
 
 - `traffic.landingPages` 按来源、渠道和首个公开着陆路径聚合会话、浏览、阅读及入口点击；移除查询参数和片段，只接受已知公开路径。私有、外站或未知路径记为 null。
 - `traffic.attributionEvidence` 区分 referrer、utm_source、none、unknown。它说明客户端上报的归因依据，不证明回答中出现本站引用。
-- `traffic.conversions` 当前为 `not_connected / pc_acquisition_identity_not_linked`，注册、付费订单和收入保留 null。现有 PC 匿名会话未关联登录账户，点击不能替代业务结果。
+- OPS V3.13.0 起，来源流量只统计 PC 真人候选会话。与[运营统计](pc-acquisition.md)共用分类和获客规则。`traffic.conversions.registrations` 按服务端确认且关联到会话的注册用户去重，付费订单和收入仍为 null。
 - 评测增加 `observationType`（legacy/discovery/direct_url）、`searchMode`（unknown/web_search/no_search）、`collectionMethod`（unknown/manual_ui/api_search/provider_report）、`language`（zh-CN/en）、`variantId`（默认 base）和 `answerStatus`（answered/failed）。自然发现与指定 URL 测试、界面与 API、联网与非联网、模型、语言和问题变体分别聚合到 `evaluation.cohorts`；`evaluation.cases` 在相同条件下细分问题。
 - `brandMentioned` 独立人工标记 true/false/null，未知不作为未提及。`reviewedClaims` 必须等于 `correctClaims + incorrectClaims`；三项同时提供或同时缺失。回答级审核与逐事实项准确率分别返回。失败请求不计入有效回答、引用率或提及率的分母。
 - `evidenceRef` 仅接受 `sha256:` 加 64 位小写哈希。完整回答与截图存放在私有证据目录；接口不收录原文、提示词、凭据或本机路径。引用 URL 只保留本站已知公开路径；引用不自动代表事实正确。`evidenceReferenced` 只说明存在证据标识，不代表原文已被服务核验。
