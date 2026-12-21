@@ -80,6 +80,7 @@
       "EV-917966af8545a380"
     ],
     "entityIds": [
+      "EN-8aaed48317ac7062",
       "EN-ddadc7e89f7cd629",
       "EN-c70eca6b0f88f44d",
       "EN-373ac021a2c0bb2c",
@@ -109,17 +110,15 @@
       "eventType": "funding",
       "eventTypeLabel": "融资",
       "eventGroup": "融资与并购",
-      "status": "completed",
-      "statusLabel": "已完成",
+      "status": "announced",
+      "statusLabel": "已公布",
       "publicationStatus": "verified",
       "title": "OpenAI 安全审计方之一 Goodfire 以 $2.1B 估值融资 $200M",
       "originalTitle": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
-      "subject": "Goodfire, one of OpenAI&#8217;s safety auditors,",
-      "action": "raises",
-      "object": "$200M at $2.1B valuation",
+      "subject": "Goodfire",
+      "action": "funding",
+      "object": "$200 million Series C led by NEA",
       "metrics": [
-        "$200M",
-        "$2.1B",
         "$200 million"
       ],
       "locations": [],
@@ -131,7 +130,9 @@
           "dimensionName": "技术",
           "id": "guardrails_safety",
           "name": "安全护栏",
-          "entityIds": [],
+          "entityIds": [
+            "EN-8aaed48317ac7062"
+          ],
           "provenance": "claim_assertion",
           "assertionId": ""
         }
@@ -152,7 +153,9 @@
           "dimensionName": "技术",
           "id": "guardrails_safety",
           "name": "安全护栏",
-          "entityIds": [],
+          "entityIds": [
+            "EN-8aaed48317ac7062"
+          ],
           "provenance": "claim_assertion",
           "assertionId": ""
         }
@@ -163,7 +166,9 @@
           "dimensionName": "技术",
           "id": "guardrails_safety",
           "name": "安全护栏",
-          "entityIds": [],
+          "entityIds": [
+            "EN-8aaed48317ac7062"
+          ],
           "provenance": "claim_assertion",
           "assertionId": ""
         }
@@ -1829,7 +1834,7 @@
           "name": "GPT-5.6 Sol",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenAI"
+            "Anthropic"
           ]
         }
       ],
@@ -2649,6 +2654,27 @@
   ],
   "entities": [
     {
+      "id": "EN-8aaed48317ac7062",
+      "name": "Goodfire",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-79910c6af085d23f"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-technology-guardrails_safety"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-21"
+    },
+    {
       "id": "EN-ddadc7e89f7cd629",
       "name": "特斯拉",
       "entityType": "organization_candidate",
@@ -2683,7 +2709,6 @@
         "canonical"
       ],
       "eventIds": [
-        "EV-7f7846d45f8e0143",
         "EV-cf9db2fb3b102aad",
         "EV-9f277593f8bbe7a0",
         "EV-60b3c1dfc82b4869",
@@ -3054,7 +3079,6 @@
         "EV-8cb5b0ed18c7cdd8",
         "EV-98d17a188b67f023",
         "EV-99b409c5b30682e4",
-        "EV-d6709593949c7ec6",
         "EV-b436a155728e5de7",
         "EV-abe1afeae8357070",
         "EV-52c50ef8389115b6",
@@ -3283,7 +3307,7 @@
         "EN-da20c5952dba19d8"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-20"
     },
     {
       "id": "EN-373ac021a2c0bb2c",
@@ -3340,7 +3364,6 @@
         "canonical"
       ],
       "eventIds": [
-        "EV-d1f3fda800bcbb9c",
         "EV-79910c6af085d23f",
         "EV-fd6e881a79cc0a10",
         "EV-7091b4e26b714bcd",

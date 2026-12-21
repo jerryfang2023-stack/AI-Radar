@@ -3564,6 +3564,326 @@
         }
       ],
       "generated_at": "2026-12-21T02:18:37.106Z"
+    },
+    {
+      "candidate_id": "MAC-3163b6009c90bc7a",
+      "task_type": "qa_repair",
+      "asset_id": "QA-responsible-20261221-Goodfire",
+      "raw_id": "RAW-d8506cee56cd8b14",
+      "source_ref": "SA-24da673bf72e0d48",
+      "source_hash": "49d63eda05881969",
+      "provider": "manual_review",
+      "model": "Codex",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "action": "extract_claim",
+        "quote": "Goodfire, an AI safety startup that helps AI labs “interpret” AI behavior, has raised $200 million in a Series C round, it announced. The round was led by NEA.",
+        "reason": "The source separately describes the valuation. Only Series C proceeds belong in the claim.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "Goodfire",
+            "object": "$200 million Series C led by NEA",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 137,
+          "end": 296,
+          "quote": "Goodfire, an AI safety startup that helps AI labs “interpret” AI behavior, has raised $200 million in a Series C round, it announced. The round was led by NEA."
+        }
+      ],
+      "review": {
+        "decision": "accept",
+        "reviewer": "Codex responsible financing reviewer",
+        "reviewed_at": "2026-12-21T15:34:08.237Z",
+        "note": "The source separately describes the valuation. Only Series C proceeds belong in the claim."
+      },
+      "generated_at": "2026-12-21T15:34:08.237Z",
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        }
+      ]
+    },
+    {
+      "candidate_id": "MAC-203276e5fca6008a",
+      "task_type": "qa_repair",
+      "asset_id": "QA-responsible-20261221-Kara",
+      "raw_id": "RAW-4cc37edc1e4576bf",
+      "source_ref": "SA-3a0acad1aa37e749",
+      "source_hash": "6fd326ea6c91131c",
+      "provider": "manual_review",
+      "model": "Codex",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "action": "extract_claim",
+        "quote": "startup Kara is proving otherwise. The company just raised an $8.2 million seed round to pull heat off AI computing chips with diamond. The round was led by Initialized Capital, with backing from angels Paul Graham, Matt Bellamy, and Jason Miller.",
+        "reason": "The company and its seed round are identified in consecutive sentences. Preserve the lead and angels.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "Kara",
+            "object": "$8.2 million seed round led by Initialized Capital with Paul Graham, Matt Bellamy and Jason Miller",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 271,
+          "end": 518,
+          "quote": "startup Kara is proving otherwise. The company just raised an $8.2 million seed round to pull heat off AI computing chips with diamond. The round was led by Initialized Capital, with backing from angels Paul Graham, Matt Bellamy, and Jason Miller."
+        }
+      ],
+      "review": {
+        "decision": "accept",
+        "reviewer": "Codex responsible financing reviewer",
+        "reviewed_at": "2026-12-21T15:34:08.237Z",
+        "note": "The company and its seed round are identified in consecutive sentences. Preserve the lead and angels."
+      },
+      "generated_at": "2026-12-21T15:34:08.237Z",
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        }
+      ]
+    },
+    {
+      "candidate_id": "MAC-ea162bed1a1d64ab",
+      "task_type": "qa_repair",
+      "asset_id": "QA-responsible-20261221-Freebuff",
+      "raw_id": "RAW-06c5fb7273f2367e",
+      "source_ref": "SA-fa1fd88e36554626",
+      "source_hash": "d6167efddce81c12",
+      "provider": "manual_review",
+      "model": "Codex",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "action": "extract_claim",
+        "quote": "$13.3 million Series A.",
+        "reason": "The correction supersedes the headline. The larger amount is cumulative and is excluded from Series A proceeds.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "Freebuff",
+            "object": "$13.3 million Series A",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 3120,
+          "end": 3143,
+          "quote": "$13.3 million Series A."
+        },
+        {
+          "start": 0,
+          "end": 94,
+          "quote": "Freebuff, a Y Combinator-backed startup offering an ad-supported AI assistant and coding agent"
+        },
+        {
+          "start": 3144,
+          "end": 3214,
+          "quote": "Updated to correct that the total funding, not the Series A, was $15M."
+        }
+      ],
+      "review": {
+        "decision": "accept",
+        "reviewer": "Codex responsible financing reviewer",
+        "reviewed_at": "2026-12-21T15:34:08.237Z",
+        "note": "The correction supersedes the headline. The larger amount is cumulative and is excluded from Series A proceeds."
+      },
+      "generated_at": "2026-12-21T15:34:08.237Z",
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        }
+      ]
+    },
+    {
+      "candidate_id": "MAC-50a50aa92bf3ca8a",
+      "task_type": "qa_repair",
+      "asset_id": "QA-responsible-20261221-Fullcast",
+      "raw_id": "RAW-aad78a2356e5f55c",
+      "source_ref": "SA-302fe19d5621fafa",
+      "source_hash": "b49d1fbb0642c73a",
+      "provider": "manual_review",
+      "model": "Codex",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "action": "extract_claim",
+        "quote": "Fullcast, the AI-native go-to-market platform for Chief Revenue Officers (CROs) and revenue teams, today announced it has raised $34 million in new funding.",
+        "reason": "Identify the recipient in the issuer announcement after the dateline. Salt Lake City is a location.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "Fullcast",
+            "object": "$34 million in new funding",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 202,
+          "end": 358,
+          "quote": "Fullcast, the AI-native go-to-market platform for Chief Revenue Officers (CROs) and revenue teams, today announced it has raised $34 million in new funding."
+        }
+      ],
+      "review": {
+        "decision": "accept",
+        "reviewer": "Codex responsible financing reviewer",
+        "reviewed_at": "2026-12-21T15:34:08.237Z",
+        "note": "Identify the recipient in the issuer announcement after the dateline. Salt Lake City is a location."
+      },
+      "generated_at": "2026-12-21T15:34:08.237Z",
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        }
+      ]
+    },
+    {
+      "candidate_id": "MAC-22d2b70272f497c3",
+      "task_type": "qa_repair",
+      "asset_id": "QA-responsible-20261221-Halter",
+      "raw_id": "RAW-e8ab4993a261e803",
+      "source_ref": "SA-d8d8997b35043b27",
+      "source_hash": "25997b9e53614b2d",
+      "provider": "manual_review",
+      "model": "Codex",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "action": "extract_claim",
+        "quote": "Halter, which makes smart collars for cattle, announced Tuesday it raised a $255 million Series F",
+        "reason": "Separate the financing amount from the valuation and earlier Series E. The location is not part of the issuer name.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "Halter",
+            "object": "$255 million Series F led by Blackbird",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 737,
+          "end": 834,
+          "quote": "Halter, which makes smart collars for cattle, announced Tuesday it raised a $255 million Series F"
+        },
+        {
+          "start": 944,
+          "end": 981,
+          "quote": "The latest round was led by Blackbird"
+        }
+      ],
+      "review": {
+        "decision": "accept",
+        "reviewer": "Codex responsible financing reviewer",
+        "reviewed_at": "2026-12-21T15:34:08.237Z",
+        "note": "Separate the financing amount from the valuation and earlier Series E. The location is not part of the issuer name."
+      },
+      "generated_at": "2026-12-21T15:34:08.237Z",
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        }
+      ]
     }
   ]
 }
