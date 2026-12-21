@@ -42,17 +42,33 @@ def reconcile(conn, logs, before, apply=False):
         requests[key].append(label)
     if not requests:
         return {}, 0
-    start = min(k[0] for k in requests)
+    start = min(k[0] for k in requests) - 2
+    declared = set()
     candidates = defaultdict(list)
-    for event, stamp, path in conn.execute(
-        """SELECT id,received_at,page_path FROM analytics_events
+    for event, stamp, path, label in conn.execute(
+        """SELECT id,received_at,page_path,json_extract(properties_json,'$.agentClass')
+           FROM analytics_events
            WHERE platform='pc' AND event_name='page_view'
            AND unixepoch(received_at)>=? AND unixepoch(received_at)<?""", (start, before)):
         key = (int(datetime.fromisoformat(stamp).timestamp()), (path or '').split('?')[0].split('#')[0])
-        if key in requests:
-            candidates[key].append(event)
+        candidates[key].append(event)
+        if label == 'declared_crawler':
+            declared.add(event)
     updates = [(ids[0], requests[key][0]) for key, ids in candidates.items()
-               if len(ids) == len(requests[key]) == 1 and requests[key][0]]
+               if key in requests and len(ids) == len(requests[key]) == 1 and requests[key][0]]
+    # Nginx timestamps the response, not the insert. Only refine existing bot labels
+    # if the delayed request and page have exactly one possible counterpart each.
+    for (ts, path), ids in candidates.items():
+        if len(ids) != 1 or ids[0] not in declared or (ts, path) in requests:
+            continue
+        later = [(ts + offset, path) for offset in (1, 2) if (ts + offset, path) in requests]
+        if len(later) != 1:
+            continue
+        key = later[0]
+        if key[0] >= before or len(requests[key]) != 1 or requests[key][0] not in ('ai_crawler', 'search_crawler'):
+            continue
+        if sum(len(candidates.get((key[0] - offset, path), ())) for offset in range(3)) == 1:
+            updates.append((ids[0], requests[key][0]))
     changed = 0
     if apply:
         with conn:

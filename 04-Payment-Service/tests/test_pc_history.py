@@ -22,7 +22,7 @@ def test_log_backfill_is_conservative_and_idempotent(client, tmp_path):
             return f'test - - [{stamp}] "POST /api/v1/analytics/events HTTP/2.0" 200 12 "https://www.zkdlj.vip/item{i}" "{agent}"'
         (tmp_path/'access.log').write_text(chr(10).join([line(0,'meta-webindexer/1.1'),
             line(1,'GPTBot'),line(1,'Mozilla'),line(2,'Baiduspider-render/2.0')]))
-        cutoff = int(now.timestamp()) + 2
+        cutoff = int(now.timestamp()) + 3
         assert reconcile(db, read_logs(tmp_path), cutoff)[1] == 0
         assert reconcile(db, read_logs(tmp_path), cutoff, True)[1] == 2
         assert reconcile(db, read_logs(tmp_path), cutoff, True)[1] == 0
@@ -33,3 +33,17 @@ def test_log_backfill_is_conservative_and_idempotent(client, tmp_path):
     report = client.get('/api/v1/analytics/summary?platform=pc').get_json()['pcAcquisition']
     assert [r['sessions'] for r in report['quality']] == [1,1,1,0]
     assert report['acquisition'][0]['sessions'] == 1
+
+
+def test_delayed_log_requires_prior_bot_evidence_and_no_competing_requests():
+    db = sqlite3.connect(':memory:')
+    db.execute('CREATE TABLE analytics_events (id,received_at,page_path,properties_json,platform,event_name)')
+    stamp = datetime.now(timezone.utc)
+    ts = int(stamp.timestamp())
+    paths = ['/single', '/ordinary', '/collision', '/collision', '/multiple']
+    for i, path in enumerate(paths):
+        props = '{}' if path == '/ordinary' else '{"agentClass":"declared_crawler"}'
+        db.execute("INSERT INTO analytics_events VALUES(?,?,?,?,'pc','page_view')", (i, stamp.isoformat(), path, props))
+    logs = [((ts+2, path), 'search_crawler') for path in set(paths)]
+    logs.append(((ts+1, '/multiple'), 'ai_crawler'))
+    assert reconcile(db, logs, ts+3) == ({'search_crawler': 1}, 0)
