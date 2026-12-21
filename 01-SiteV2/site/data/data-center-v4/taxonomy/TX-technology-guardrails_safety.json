@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-20",
-    "currentDate": "2026-12-20",
-    "eventCount": 4776,
+    "latestDataDate": "2026-12-21",
+    "currentDate": "2026-12-21",
+    "eventCount": 4780,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -80,6 +80,7 @@
       "EV-917966af8545a380"
     ],
     "entityIds": [
+      "EN-8aaed48317ac7062",
       "EN-ddadc7e89f7cd629",
       "EN-c70eca6b0f88f44d",
       "EN-373ac021a2c0bb2c",
@@ -98,28 +99,26 @@
     ],
     "hardwareIds": [],
     "firstSeen": "2026-06-11",
-    "lastSeen": "2026-12-20"
+    "lastSeen": "2026-12-21"
   },
   "events": [
     {
       "id": "EV-79910c6af085d23f",
-      "dataDate": "2026-12-20",
+      "dataDate": "2026-12-21",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
       "eventTypeLabel": "融资",
       "eventGroup": "融资与并购",
-      "status": "completed",
-      "statusLabel": "已完成",
+      "status": "announced",
+      "statusLabel": "已公布",
       "publicationStatus": "verified",
       "title": "OpenAI 安全审计方之一 Goodfire 以 $2.1B 估值融资 $200M",
       "originalTitle": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
-      "subject": "Goodfire, one of OpenAI&#8217;s safety auditors,",
-      "action": "raises",
-      "object": "$200M at $2.1B valuation",
+      "subject": "Goodfire",
+      "action": "funding",
+      "object": "$200 million Series C led by NEA",
       "metrics": [
-        "$200M",
-        "$2.1B",
         "$200 million"
       ],
       "locations": [],
@@ -131,7 +130,9 @@
           "dimensionName": "技术",
           "id": "guardrails_safety",
           "name": "安全护栏",
-          "entityIds": [],
+          "entityIds": [
+            "EN-8aaed48317ac7062"
+          ],
           "provenance": "claim_assertion",
           "assertionId": ""
         }
@@ -152,7 +153,9 @@
           "dimensionName": "技术",
           "id": "guardrails_safety",
           "name": "安全护栏",
-          "entityIds": [],
+          "entityIds": [
+            "EN-8aaed48317ac7062"
+          ],
           "provenance": "claim_assertion",
           "assertionId": ""
         }
@@ -163,7 +166,9 @@
           "dimensionName": "技术",
           "id": "guardrails_safety",
           "name": "安全护栏",
-          "entityIds": [],
+          "entityIds": [
+            "EN-8aaed48317ac7062"
+          ],
           "provenance": "claim_assertion",
           "assertionId": ""
         }
@@ -1829,7 +1834,7 @@
           "name": "GPT-5.6 Sol",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenAI"
+            "Anthropic"
           ]
         }
       ],
@@ -2648,6 +2653,27 @@
     }
   ],
   "entities": [
+    {
+      "id": "EN-8aaed48317ac7062",
+      "name": "Goodfire",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-79910c6af085d23f"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-technology-guardrails_safety"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-21"
+    },
     {
       "id": "EN-ddadc7e89f7cd629",
       "name": "特斯拉",
@@ -3997,7 +4023,7 @@
         "EN-b9db1ff13ae8496e"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-20"
+      "lastSeen": "2026-12-21"
     },
     {
       "id": "EN-efa98ef1e586ac73",

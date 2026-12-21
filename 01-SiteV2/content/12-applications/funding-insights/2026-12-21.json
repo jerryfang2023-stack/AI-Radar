@@ -1,0 +1,196 @@
+{
+  "meta": {
+    "schema_version": "FUNDING-INSIGHT-V1.3",
+    "date": "2026-12-21",
+    "generated_at": "2026-12-21T02:18:59.485Z",
+    "trigger": "accepted_financing_event_research",
+    "research_provider": "search-gateway+direct-original+deepseek",
+    "model": "deepseek-flash",
+    "human_review_required": false,
+    "auto_publish_gate": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1",
+    "counts": {
+      "funding_events": 6,
+      "auto_published": 0,
+      "blocked": 1,
+      "pending": 0,
+      "deduplicated": 5,
+      "deferred_for_evidence": 1
+    }
+  },
+  "cards": [],
+  "queue": [
+    {
+      "event_id": "EV-9d31454beaf579d2",
+      "company_name": "辅易航",
+      "status": "blocked",
+      "problems": [
+        "research_sources_insufficient"
+      ],
+      "queries": [
+        "\"辅易航\" 2026 融资 投资方",
+        "\"辅易航\" 近亿元 融资 领投 跟投",
+        "\"辅易航\" 官网 产品 服务",
+        "\"辅易航\" 投资机构 融资用途",
+        "\"辅易航\" 2026 本轮融资 公告",
+        "\"辅易航\" 客户 创始人 总部"
+      ],
+      "attempts": [
+        {
+          "provider": "anysearch",
+          "query": "\"辅易航\" 2026 融资 投资方",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "tavily",
+          "query": "\"辅易航\" 2026 融资 投资方",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "exa",
+          "query": "\"辅易航\" 2026 融资 投资方",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"辅易航\" 2026 融资 投资方",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"辅易航\" 近亿元 融资 领投 跟投",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"辅易航\" 近亿元 融资 领投 跟投",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"辅易航\" 官网 产品 服务",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"辅易航\" 官网 产品 服务",
+          "status": "completed",
+          "count": 7
+        },
+        {
+          "provider": "tavily",
+          "query": "\"辅易航\" 投资机构 融资用途",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"辅易航\" 投资机构 融资用途",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"辅易航\" 2026 本轮融资 公告",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"辅易航\" 2026 本轮融资 公告",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"辅易航\" 客户 创始人 总部",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"辅易航\" 客户 创始人 总部",
+          "status": "completed",
+          "count": 7
+        }
+      ],
+      "updated_at": "2026-12-21T02:18:59.238Z",
+      "deferral": {
+        "version": "FINANCING-RESEARCH-DEFERRAL-1",
+        "event_id": "EV-9d31454beaf579d2",
+        "status": "pending_verification",
+        "reason": "research_sources_insufficient",
+        "sources": [
+          {
+            "raw_id": "RAW-622a6ece125179c8",
+            "source_ref": "SA-2aa1be3fd8ef17be",
+            "content_hash": "a362ed91d56ef9d3546f216de51460fc189a4e7468689a4b773a83f58a095e93",
+            "source_url": "https://news.pedaily.cn/202612/573405.shtml"
+          }
+        ],
+        "input_hash": "153421bda17a51517b4993447d43ee5b8a7a9efb83bbe54e253e4f80303a3c9f",
+        "next_action": "recover_existing_originals_and_complete_independent_research",
+        "fact_approval": false
+      }
+    },
+    {
+      "event_id": "EV-3e9def825682ea4e",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-21T02:18:59.238Z"
+    },
+    {
+      "event_id": "EV-79910c6af085d23f",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-21T02:18:59.238Z"
+    },
+    {
+      "event_id": "EV-741434d8d2158146",
+      "company_name": "Freebuff",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-21T15:37:36.371382+00:00"
+    },
+    {
+      "event_id": "EV-3e708972f5640a46",
+      "company_name": "Fullcast",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-21T15:37:36.372098+00:00"
+    },
+    {
+      "event_id": "EV-50473d9a13757311",
+      "company_name": "Halter",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-21T15:37:36.372533+00:00"
+    }
+  ]
+}
