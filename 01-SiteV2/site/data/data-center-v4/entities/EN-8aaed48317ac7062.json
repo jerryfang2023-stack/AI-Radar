@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-21",
-    "currentDate": "2026-12-21",
-    "eventCount": 4780,
+    "latestDataDate": "2026-12-22",
+    "currentDate": "2026-12-22",
+    "eventCount": 4783,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -66,12 +66,10 @@
       "EV-79910c6af085d23f"
     ],
     "viewpointIds": [],
-    "classificationRefs": [
-      "TX-technology-guardrails_safety"
-    ],
+    "classificationRefs": [],
     "relatedEntityIds": [],
     "firstSeen": "2026-12-15",
-    "lastSeen": "2026-12-21",
+    "lastSeen": "2026-12-22",
     "relationIds": [],
     "groupedEventIds": {
       "fundingAcquisition": [
@@ -87,13 +85,13 @@
     "timeline": [
       {
         "id": "EV-79910c6af085d23f",
-        "dataDate": "2026-12-21",
+        "dataDate": "2026-12-22",
         "date": "2026-12-15",
         "eventType": "funding",
         "eventTypeLabel": "融资",
         "eventGroup": "融资与并购",
-        "status": "announced",
-        "statusLabel": "已公布",
+        "status": "completed",
+        "statusLabel": "已完成",
         "title": "OpenAI 安全审计方之一 Goodfire 以 $2.1B 估值融资 $200M",
         "displayTags": [
           {
@@ -101,9 +99,7 @@
             "dimensionName": "技术",
             "id": "guardrails_safety",
             "name": "安全护栏",
-            "entityIds": [
-              "EN-8aaed48317ac7062"
-            ],
+            "entityIds": [],
             "provenance": "claim_assertion",
             "assertionId": ""
           }
@@ -118,57 +114,7 @@
   },
   "relatedEntities": [],
   "relationships": [],
-  "taxonomyNodes": [
-    {
-      "id": "TX-technology-guardrails_safety",
-      "name": "安全护栏",
-      "nodeType": "technology",
-      "typeLabel": "技术",
-      "valueId": "guardrails_safety",
-      "eventIds": [
-        "EV-79910c6af085d23f",
-        "EV-ee40b65cc5f85c36",
-        "EV-729a0261934b73d9",
-        "EV-d1e2a7c6d314612c",
-        "EV-b240fb11e65b018e",
-        "EV-fe63a869fe4cee45",
-        "EV-49577d438cb6624b",
-        "EV-92634b09de96ca83",
-        "EV-39d56d5cef4cea80",
-        "EV-db304937ceac95d2",
-        "EV-5ec22cf9a1fb59d4",
-        "EV-3b7b9040dd2c2a89",
-        "EV-cf176636839e45be",
-        "EV-9c0552732b34f278",
-        "EV-3ff2a155035d01e7",
-        "EV-66338f5fb682617e",
-        "EV-e197177f2547fff3",
-        "EV-fece8aa7a115c364",
-        "EV-917966af8545a380"
-      ],
-      "entityIds": [
-        "EN-8aaed48317ac7062",
-        "EN-ddadc7e89f7cd629",
-        "EN-c70eca6b0f88f44d",
-        "EN-373ac021a2c0bb2c",
-        "EN-7d3194f79e645c42",
-        "EN-920510199770f4d6",
-        "EN-efa98ef1e586ac73",
-        "EN-ae31f30d39374a8b",
-        "EN-c857d09db23e6822",
-        "EN-4e7e886400fe6a83",
-        "EN-396f3f190a868b19"
-      ],
-      "fdeIds": [
-        "FDE-5ca4d6b1a0aff93c",
-        "FDE-0ee0fe3baa3f1364",
-        "FDE-8cc818b0e819b217"
-      ],
-      "hardwareIds": [],
-      "firstSeen": "2026-06-11",
-      "lastSeen": "2026-12-21"
-    }
-  ],
+  "taxonomyNodes": [],
   "fde": [],
   "hardware": []
 }

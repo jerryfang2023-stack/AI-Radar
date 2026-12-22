@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-21",
-    "currentDate": "2026-12-21",
-    "eventCount": 4780,
+    "latestDataDate": "2026-12-22",
+    "currentDate": "2026-12-22",
+    "eventCount": 4783,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -80,7 +80,6 @@
       "EV-917966af8545a380"
     ],
     "entityIds": [
-      "EN-8aaed48317ac7062",
       "EN-ddadc7e89f7cd629",
       "EN-c70eca6b0f88f44d",
       "EN-373ac021a2c0bb2c",
@@ -99,26 +98,28 @@
     ],
     "hardwareIds": [],
     "firstSeen": "2026-06-11",
-    "lastSeen": "2026-12-21"
+    "lastSeen": "2026-12-22"
   },
   "events": [
     {
       "id": "EV-79910c6af085d23f",
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
       "eventTypeLabel": "融资",
       "eventGroup": "融资与并购",
-      "status": "announced",
-      "statusLabel": "已公布",
+      "status": "completed",
+      "statusLabel": "已完成",
       "publicationStatus": "verified",
       "title": "OpenAI 安全审计方之一 Goodfire 以 $2.1B 估值融资 $200M",
       "originalTitle": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
-      "subject": "Goodfire",
-      "action": "funding",
-      "object": "$200 million Series C led by NEA",
+      "subject": "Goodfire, one of OpenAI&#8217;s safety auditors,",
+      "action": "raises",
+      "object": "$200M at $2.1B valuation",
       "metrics": [
+        "$200M",
+        "$2.1B",
         "$200 million"
       ],
       "locations": [],
@@ -130,9 +131,7 @@
           "dimensionName": "技术",
           "id": "guardrails_safety",
           "name": "安全护栏",
-          "entityIds": [
-            "EN-8aaed48317ac7062"
-          ],
+          "entityIds": [],
           "provenance": "claim_assertion",
           "assertionId": ""
         }
@@ -153,9 +152,7 @@
           "dimensionName": "技术",
           "id": "guardrails_safety",
           "name": "安全护栏",
-          "entityIds": [
-            "EN-8aaed48317ac7062"
-          ],
+          "entityIds": [],
           "provenance": "claim_assertion",
           "assertionId": ""
         }
@@ -166,9 +163,7 @@
           "dimensionName": "技术",
           "id": "guardrails_safety",
           "name": "安全护栏",
-          "entityIds": [
-            "EN-8aaed48317ac7062"
-          ],
+          "entityIds": [],
           "provenance": "claim_assertion",
           "assertionId": ""
         }
@@ -1834,7 +1829,7 @@
           "name": "GPT-5.6 Sol",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -2654,27 +2649,6 @@
   ],
   "entities": [
     {
-      "id": "EN-8aaed48317ac7062",
-      "name": "Goodfire",
-      "entityType": "organization_candidate",
-      "typeLabel": "公司与机构",
-      "aliases": [],
-      "verificationStatus": "candidate",
-      "datasetScopes": [
-        "canonical"
-      ],
-      "eventIds": [
-        "EV-79910c6af085d23f"
-      ],
-      "viewpointIds": [],
-      "classificationRefs": [
-        "TX-technology-guardrails_safety"
-      ],
-      "relatedEntityIds": [],
-      "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-21"
-    },
-    {
       "id": "EN-ddadc7e89f7cd629",
       "name": "特斯拉",
       "entityType": "organization_candidate",
@@ -2709,6 +2683,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-77f790b4daa1a2c8",
         "EV-cf9db2fb3b102aad",
         "EV-9f277593f8bbe7a0",
         "EV-60b3c1dfc82b4869",
@@ -3307,7 +3282,7 @@
         "EN-da20c5952dba19d8"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-12-20"
+      "lastSeen": "2026-12-22"
     },
     {
       "id": "EN-373ac021a2c0bb2c",
@@ -4023,7 +3998,7 @@
         "EN-b9db1ff13ae8496e"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "id": "EN-efa98ef1e586ac73",
