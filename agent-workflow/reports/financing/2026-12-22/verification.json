@@ -48610,8 +48610,8 @@
     "https://news.pedaily.cn/202612/573482.shtml": {
       "source_url": "https://news.pedaily.cn/202612/573482.shtml",
       "original_reason": "embodied_or_robotics_core_business_review",
-      "status": "pending",
-      "reason": "no_accepted_financing_event_manual_review_required",
+      "status": "excluded",
+      "reason": "responsible_source_disposition",
       "checks": {
         "company_identity": "pending",
         "ai_relevance": "pending",
@@ -48635,72 +48635,40 @@
         "RAW-9c28d7f08b83fc44"
       ],
       "evidence_ref": "evidence://b2af73f2336388cd8aa52b49209e551db762ced2b5f60446a1ec74f3bb34cec2",
-      "followup": {
-        "source_url": "https://news.pedaily.cn/202612/573482.shtml",
-        "original_reason": "embodied_or_robotics_core_business_review",
-        "status": "pending",
-        "reason": "no_accepted_financing_event_manual_review_required",
-        "checks": {
-          "company_identity": "pending",
-          "ai_relevance": "pending",
-          "date": "pending",
-          "amount": "pending",
-          "round": "pending",
-          "deduplication": "pending"
-        },
-        "capture_attempts": [],
-        "title": "索拉智能完成Pre-A轮融资,致力于打造数字化人工智能交互终端零部件",
-        "origin_date": "2026-12-22",
-        "rounds": 1,
-        "stop_after_date": "2026-12-29",
-        "content_hash": "b2af73f2336388cd8aa52b49209e551db762ced2b5f60446a1ec74f3bb34cec2",
-        "evidence_source_url": "https://news.pedaily.cn/202612/573482.shtml",
-        "used_existing_original": true,
-        "alternate_source": false,
-        "resumed_fact_review": false,
-        "source_identity_reviewed": false,
-        "raw_ids": [
-          "RAW-9c28d7f08b83fc44"
-        ],
-        "evidence_ref": "evidence://b2af73f2336388cd8aa52b49209e551db762ced2b5f60446a1ec74f3bb34cec2",
-        "last_processed_date": "2026-12-22",
-        "next_due_date": "2026-12-23",
-        "owner": "responsible_financing_reviewer",
-        "next_action": "next_existing_daily_verify",
-        "review_stage": "fact_conflict_review",
-        "last_fact_review_hash": "b2af73f2336388cd8aa52b49209e551db762ced2b5f60446a1ec74f3bb34cec2",
-        "fact_review_completed": true
-      },
-      "research_deferral": {
-        "version": "FINANCING-RESEARCH-DEFERRAL-1",
-        "event_id": "EV-ab4aea6267ca7bf0",
-        "status": "pending_verification",
-        "reason": "research_sources_insufficient",
-        "sources": [
-          {
-            "raw_id": "RAW-9c28d7f08b83fc44",
-            "source_ref": "SA-beb72000285c08d2",
-            "content_hash": "b2af73f2336388cd8aa52b49209e551db762ced2b5f60446a1ec74f3bb34cec2",
-            "source_url": "https://news.pedaily.cn/202612/573482.shtml"
-          }
-        ],
-        "input_hash": "f8498f4b3e6ce01060002cdb135ecc6a5dee9dab5f976515fcc9c997eff9da51",
-        "next_action": "recover_existing_originals_and_complete_independent_research",
-        "fact_approval": false
-      },
       "fact_review_completed": true,
-      "unresolved_event_ids": [
-        "EV-ab4aea6267ca7bf0"
+      "unresolved_event_ids": [],
+      "qa_hints": [
+        "reviewed_source_lead_only"
       ],
-      "qa_hints": [],
-      "pending_reasons": [
-        "research_sources_insufficient"
-      ],
+      "pending_reasons": [],
       "results": [],
       "review_refs": [
         "01-SiteV2/content/11-databases/data-center-v4/2026-12-22/qa-queue.json",
         "01-SiteV2/content/12-applications/funding-insights/2026-12-22.json"
-      ]
+      ],
+      "disposition": {
+        "action": "close",
+        "reason": "responsible_source_disposition",
+        "proof": {
+          "review_ref": "agent-workflow/reports/financing/2026-12-22/disposition-review.json#responsible-20261222-SA-beb72000285c08d2",
+          "reviewer": "Codex responsible source review",
+          "reviewed_at": "2026-12-22T02:31:00.654263+00:00",
+          "reviewed_status": "excluded_robotics",
+          "review_reason": "主体为精密执行机构、车载执行系统及机器人灵巧手/关节模组等末端执行器厂商。按当前具身智能和机器人核心部件主营排除规则处置，不是普通AI软件仅服务机器人客户的例外。融资原文保留，不准入本任务融资事实。",
+          "review_hash": "b12ddff3f38fbb983e47ac28dd48cbceaf30ad2f0189f66beb63aee822439fe2",
+          "source_url": "https://news.pedaily.cn/202612/573482.shtml",
+          "content_hash": "b2af73f2336388cd8aa52b49209e551db762ced2b5f60446a1ec74f3bb34cec2",
+          "evidence_sources": [
+            {
+              "source_url": "https://news.pedaily.cn/202612/573482.shtml",
+              "content_hash": "b2af73f2336388cd8aa52b49209e551db762ced2b5f60446a1ec74f3bb34cec2",
+              "quote": "索拉智能业务覆盖车载执行系统（包括后排吸顶屏总成、智能座舱执行系统等，产品已配套小鹏、奇瑞等车企多款车型）、具身智能（涵盖机器人二次开发，以及灵巧手、关节模组等末端执行器），同时具备上游铝镁合金精密压铸及独特的图像处理能力。"
+            }
+          ],
+          "valid_through": "2026-12-29"
+        },
+        "proof_hash": "3d85941a18da8860157ade01fcac3f1cb7f73a6fb5723228200185e5aab5d2e4"
+      }
     },
     "https://www.eu-startups.com/2026/12/swedish-marine-technology-company-candela-secures-e25-million-to-tackle-urban-congestion/": {
       "source_url": "https://www.eu-startups.com/2026/12/swedish-marine-technology-company-candela-secures-e25-million-to-tackle-urban-congestion/",
@@ -206051,6 +206019,82 @@
         "next_action": "next_existing_daily_verify",
         "review_stage": "needs_original"
       }
+    },
+    "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/": {
+      "source_url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
+      "content_hash": "6cef1c6c37d4510305c292c4b27175772e2b727e305ad2498b6d69ba40596fe5",
+      "origin_date": "2026-12-22",
+      "status": "excluded",
+      "reason": "responsible_source_disposition",
+      "checks": {
+        "company_identity": "pending",
+        "ai_relevance": "pending",
+        "date": "pending",
+        "amount": "pending",
+        "round": "pending",
+        "deduplication": "pending"
+      },
+      "disposition": {
+        "action": "close",
+        "reason": "responsible_source_disposition",
+        "proof": {
+          "review_ref": "agent-workflow/reports/financing/2026-12-22/disposition-review.json#responsible-20261222-SA-316706177842ba84",
+          "reviewer": "Codex responsible source review",
+          "reviewed_at": "2026-12-22T02:31:00.654263+00:00",
+          "reviewed_status": "not_financing",
+          "review_reason": "原文是Permanent Capital Ventures投资机构访谈，150/200/12百万美元均为基金募资及历史Fund Zero，不是受资AI企业新一轮融资。They和How不是融资企业名称。本次正文hash已变化，按当前原文重新审核，不继承旧正文结论批准事实。",
+          "review_hash": "2cef4566747a34aa8265cfa560a709770c73f0fc53bba211c0e08727a9464d26",
+          "source_url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
+          "content_hash": "6cef1c6c37d4510305c292c4b27175772e2b727e305ad2498b6d69ba40596fe5",
+          "evidence_sources": [
+            {
+              "source_url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
+              "content_hash": "6cef1c6c37d4510305c292c4b27175772e2b727e305ad2498b6d69ba40596fe5",
+              "quote": "They raised $150 million for their first institutional fund and in August announced a $200 million second fund."
+            }
+          ],
+          "valid_through": "2026-12-29"
+        },
+        "proof_hash": "4e4799d45af0f6f7e7a7dba1ab8a6c05476c50392fb1a819a5cdd5613de3adfb"
+      }
+    },
+    "https://www.google.com/goto?url=CAEScgHEIkXXHAX1cmZsehGLeCPeYm1lLpb5CFqRqUlGs6HLdTcbTzx4pK-jPx39rluF0eqQnFj1tXn_ko5G3XsghRA3Pq90zDWUNWc_RUz5-zbks7Os44MZriXHkKf0LLs-JhH-T2euRKiYsLCOO6dHB9gC9g&gsessionid=l6Gfpkf9GZnwbwrpsi5HseV9es9KH7Th7OCYg-dmlhwJ5qT3L9-7BQ": {
+      "source_url": "https://www.google.com/goto?url=CAEScgHEIkXXHAX1cmZsehGLeCPeYm1lLpb5CFqRqUlGs6HLdTcbTzx4pK-jPx39rluF0eqQnFj1tXn_ko5G3XsghRA3Pq90zDWUNWc_RUz5-zbks7Os44MZriXHkKf0LLs-JhH-T2euRKiYsLCOO6dHB9gC9g&gsessionid=l6Gfpkf9GZnwbwrpsi5HseV9es9KH7Th7OCYg-dmlhwJ5qT3L9-7BQ",
+      "content_hash": "44835d94f15b2a4399655673845b530b0b176ace704a05c997f1ee9166fdc1c8",
+      "origin_date": "2026-12-22",
+      "status": "excluded",
+      "reason": "responsible_source_disposition",
+      "checks": {
+        "company_identity": "pending",
+        "ai_relevance": "pending",
+        "date": "pending",
+        "amount": "pending",
+        "round": "pending",
+        "deduplication": "pending"
+      },
+      "disposition": {
+        "action": "close",
+        "reason": "responsible_source_disposition",
+        "proof": {
+          "review_ref": "agent-workflow/reports/financing/2026-12-22/disposition-review.json#responsible-20261222-SA-2eb12e41c60915bc",
+          "reviewer": "Codex responsible source review",
+          "reviewed_at": "2026-12-22T02:31:00.654263+00:00",
+          "reviewed_status": "not_financing",
+          "review_reason": "2320亿美元是跨主体芯片抵押借贷存量/行业统计，不是AI芯片这一企业的本轮融资。原文所含各历史融资背景不在本条中重新批准或计数。",
+          "review_hash": "b1798ea649f3dcdabca0e1cc06192a387ba0220d59e62a3186a3b9b8f69f2421",
+          "source_url": "https://www.google.com/goto?url=CAEScgHEIkXXHAX1cmZsehGLeCPeYm1lLpb5CFqRqUlGs6HLdTcbTzx4pK-jPx39rluF0eqQnFj1tXn_ko5G3XsghRA3Pq90zDWUNWc_RUz5-zbks7Os44MZriXHkKf0LLs-JhH-T2euRKiYsLCOO6dHB9gC9g&gsessionid=l6Gfpkf9GZnwbwrpsi5HseV9es9KH7Th7OCYg-dmlhwJ5qT3L9-7BQ",
+          "content_hash": "44835d94f15b2a4399655673845b530b0b176ace704a05c997f1ee9166fdc1c8",
+          "evidence_sources": [
+            {
+              "source_url": "https://www.google.com/goto?url=CAEScgHEIkXXHAX1cmZsehGLeCPeYm1lLpb5CFqRqUlGs6HLdTcbTzx4pK-jPx39rluF0eqQnFj1tXn_ko5G3XsghRA3Pq90zDWUNWc_RUz5-zbks7Os44MZriXHkKf0LLs-JhH-T2euRKiYsLCOO6dHB9gC9g&gsessionid=l6Gfpkf9GZnwbwrpsi5HseV9es9KH7Th7OCYg-dmlhwJ5qT3L9-7BQ",
+              "content_hash": "44835d94f15b2a4399655673845b530b0b176ace704a05c997f1ee9166fdc1c8",
+              "quote": "以芯片为抵押的AI融资规模在短短一年内突破2320亿美元，已相当于美国页岩油繁荣期债务总量的三分之二，并催生出一个全新的结构性融资资产类别。"
+            }
+          ],
+          "valid_through": "2026-12-29"
+        },
+        "proof_hash": "8881c17c8e6a4e9aff53ec04e3871f6a6e2a9179ae642543cc71850c86f6eb0b"
+      }
     }
   },
   "publication_holds": {
@@ -206084,10 +206128,10 @@
   "prepared": true,
   "status": "completed",
   "counts": {
-    "total": 1739,
+    "total": 1741,
     "verified": 0,
-    "excluded": 37,
+    "excluded": 40,
     "reviewed": 0,
-    "pending": 1702
+    "pending": 1701
   }
 }
