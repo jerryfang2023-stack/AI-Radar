@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-21",
-    "currentDate": "2026-12-21",
-    "eventCount": 4780,
+    "latestDataDate": "2026-12-22",
+    "currentDate": "2026-12-22",
+    "eventCount": 4784,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -53,6 +53,70 @@
     ]
   },
   "events": [
+    {
+      "id": "EV-ab4aea6267ca7bf0",
+      "dataDate": "2026-12-22",
+      "date": "2026-12-21",
+      "updatedDate": "2026-12-21",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "completed",
+      "researchDeferral": "research_sources_insufficient",
+      "title": "索拉智能完成Pre-A轮融资,致力于打造数字化人工智能交互终端零部件",
+      "originalTitle": "",
+      "subject": "索拉智能",
+      "action": "完成Pre-A轮融资",
+      "object": ",致力于打造数字化人工智能交互终端零部件",
+      "metrics": [
+        "数千万元"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-b8dce357823c488e"
+      ],
+      "entityNames": [
+        "索拉智能"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-60357a46781adb5a",
+          "subject": "索拉智能",
+          "object": ",致力于打造数字化人工智能交互终端零部件",
+          "quote": "投资界（ID：pedaily2012）12月21日消息，索拉智能完成数千万元Pre-A轮融资，由苏州趋势投资管理的创投基金投资。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-beb72000285c08d2",
+          "publisher": "news.pedaily.cn",
+          "url": "https://news.pedaily.cn/202612/573482.shtml"
+        }
+      ],
+      "sourceUrl": "https://news.pedaily.cn/202612/573482.shtml",
+      "publisher": "news.pedaily.cn",
+      "sourceExcerpt": "投资界（ID：pedaily2012）12月21日消息，索拉智能完成数千万元Pre-A轮融资，由苏州趋势投资管理的创投基金投资。"
+    },
     {
       "id": "EV-2b471d2f418a3c0e",
       "dataDate": "2026-12-20",
@@ -118,8 +182,84 @@
       "sourceExcerpt": "XIOS/3, the Swedish AI company, today disclosed €12 million backing from angel investors and family offices."
     },
     {
+      "id": "EV-77f790b4daa1a2c8",
+      "dataDate": "2026-12-22",
+      "date": "2026-12-18",
+      "updatedDate": "2026-12-18",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "英伟达5000亿美元算力融资平台完成首单，中国由金融租赁公司承担AI算力融资角色",
+      "originalTitle": "",
+      "subject": "Anthropic",
+      "action": "完成首单，中国由金融租赁公司承担AI算力融资",
+      "object": "角色",
+      "metrics": [
+        "170亿",
+        "5000亿"
+      ],
+      "locations": [],
+      "marketScope": {
+        "market_region": "CN",
+        "china_market_match": true,
+        "china_market_basis": [
+          "event_market"
+        ],
+        "source_registry_ids": [],
+        "claim_refs": [
+          "CL-64b4d8cb3d8e784f"
+        ]
+      },
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-c70eca6b0f88f44d",
+        "EN-8d4321d936320802"
+      ],
+      "entityNames": [
+        "Anthropic",
+        "NVIDIA"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-64b4d8cb3d8e784f",
+          "subject": "Anthropic",
+          "object": "约170亿美元用于购买英伟达芯片的融资谈判",
+          "quote": "Anthropic正与黑石、阿波罗、高盛等贷款方谈判，筹资约170亿美元用于购买英伟达芯片，这是英伟达5000亿美元算力融资平台的第一单。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-d5176d8cba565780",
+          "publisher": "www.huxiu.com",
+          "url": "https://www.huxiu.com/article/4914449.html"
+        }
+      ],
+      "sourceUrl": "https://www.huxiu.com/article/4914449.html",
+      "publisher": "www.huxiu.com",
+      "sourceExcerpt": "Anthropic正与黑石、阿波罗、高盛等贷款方谈判，筹资约170亿美元用于购买英伟达芯片，这是英伟达5000亿美元算力融资平台的第一单。"
+    },
+    {
       "id": "EV-9d31454beaf579d2",
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "date": "2026-12-18",
       "updatedDate": "2026-12-18",
       "eventType": "funding",
@@ -145,7 +285,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-2be17441dc8eed5a"
+          "CL-17c0051635dafbc0"
         ]
       },
       "missingFields": [],
@@ -173,7 +313,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-2be17441dc8eed5a",
+          "id": "CL-17c0051635dafbc0",
           "subject": "辅易航",
           "object": "近亿元B轮",
           "quote": "投资界（ID：pedaily2012）12月18日消息，辅易航宣布完成近亿元B轮融资，本轮融资由新微资本领投，老股东苏高新金控和敦钧资本继续增资。"
@@ -192,7 +332,7 @@
     },
     {
       "id": "EV-a439f56784e10960",
-      "dataDate": "2026-12-20",
+      "dataDate": "2026-12-22",
       "date": "2026-12-18",
       "updatedDate": "2026-12-18",
       "eventType": "funding",
@@ -239,19 +379,13 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-e7b9d0a7f0d2cc7c",
-          "subject": "Permanent Capital Ventures",
-          "object": "$150 million first institutional fund",
-          "quote": "They raised $150 million for their first institutional fund"
-        },
-        {
-          "id": "CL-52a27d2a12109192",
+          "id": "CL-c9cf5dddb03dc35b",
           "subject": "Permanent Capital Ventures",
           "object": "$200 million second fund",
-          "quote": "in August announced a $200 million second fund"
+          "quote": "They raised $150 million for their first institutional fund and in August announced a $200 million second fund."
         },
         {
-          "id": "CL-90ba8f2f00bc058a",
+          "id": "CL-1342ea09377454e1",
           "subject": "Permanent Capital Ventures",
           "object": "$12 million from friends and family for Fund Zero",
           "quote": "In 2021 and 2022, the pair raised $12 million from friends and family for what they now call Fund Zero."
@@ -259,14 +393,14 @@
       ],
       "sources": [
         {
-          "id": "SA-8c73f1a52b918a86",
+          "id": "SA-316706177842ba84",
           "publisher": "news.crunchbase.com",
           "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
         }
       ],
       "sourceUrl": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
       "publisher": "news.crunchbase.com",
-      "sourceExcerpt": "They raised $150 million for their first institutional fund"
+      "sourceExcerpt": "They raised $150 million for their first institutional fund and in August announced a $200 million second fund."
     },
     {
       "id": "EV-fe25da0d38738b10",
@@ -432,7 +566,7 @@
     },
     {
       "id": "EV-5891cf7cae71d88b",
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "date": "2026-12-17",
       "updatedDate": "2026-12-17",
       "eventType": "funding",
@@ -475,7 +609,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-32616175d8eb5087",
+          "id": "CL-edcc42ea62dd4901",
           "subject": "恒湾科技",
           "object": "，卡位 「AI-RAN」与 「6G 」发展双周期",
           "quote": "投资界（ID：pedaily2012）12月17日消息，近日，恒湾科技（Zillnk）宣布完成3亿元人民币B轮系列融资，本轮系列融资由深创投、国开科创，沃赋创投联合投资。"
@@ -825,7 +959,7 @@
     },
     {
       "id": "EV-7c82cd9f902f4894",
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "date": "2026-12-16",
       "updatedDate": "2026-12-16",
       "eventType": "funding",
@@ -866,7 +1000,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-84a5e63ef69a374e",
+          "id": "CL-19e4742ab40bbcca",
           "subject": "复创智源",
           "object": "，以生物智药大模型重构抗体研发",
           "quote": "投资界（ID：pedaily2012）12月16日消息，复创智源完成种子轮融资，本轮融资由复旦科创领投，浦东创投共同领投，德同资本和仟港汇跟投。"
@@ -1137,7 +1271,7 @@
     },
     {
       "id": "EV-2022d76bd5b439c2",
-      "dataDate": "2026-12-20",
+      "dataDate": "2026-12-22",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
@@ -1184,7 +1318,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-711797e985a599f6",
+          "id": "CL-94ecfac8496a8aa6",
           "subject": "Halter",
           "object": "$255 million Series F at a $5.3 billion valuation",
           "quote": "New Zealand-based Halter, which makes smart collars for cattle, announced Tuesday it raised a $255 million Series F at a $5.3 billion valuation, more than double its valuation when it raised a $220 million Series E in March."
@@ -1192,7 +1326,7 @@
       ],
       "sources": [
         {
-          "id": "SA-dfc17ff57e4793d2",
+          "id": "SA-dd57480ce0cadc26",
           "publisher": "news.crunchbase.com",
           "url": "https://news.crunchbase.com/agtech-foodtech/largest-funding-deals-data-halter-smart-collar-cattle/"
         }
@@ -1301,7 +1435,7 @@
     },
     {
       "id": "EV-3e708972f5640a46",
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
@@ -1344,7 +1478,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-119a4d31a666f9c0",
+          "id": "CL-5e1872718fcdc357",
           "subject": "Fullcast",
           "object": "$34 million in new funding",
           "quote": "Fullcast, the AI-native go-to-market platform for Chief Revenue Officers (CROs) and revenue teams, today announced it has raised $34 million in new funding."
@@ -1551,21 +1685,23 @@
     },
     {
       "id": "EV-79910c6af085d23f",
-      "dataDate": "2026-12-21",
+      "dataDate": "2026-12-22",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
       "eventTypeLabel": "融资",
       "eventGroup": "融资与并购",
-      "status": "announced",
-      "statusLabel": "已公布",
+      "status": "completed",
+      "statusLabel": "已完成",
       "publicationStatus": "verified",
       "title": "OpenAI 安全审计方之一 Goodfire 以 $2.1B 估值融资 $200M",
       "originalTitle": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
-      "subject": "Goodfire",
-      "action": "funding",
-      "object": "$200 million Series C led by NEA",
+      "subject": "Goodfire, one of OpenAI&#8217;s safety auditors,",
+      "action": "raises",
+      "object": "$200M at $2.1B valuation",
       "metrics": [
+        "$200M",
+        "$2.1B",
         "$200 million"
       ],
       "locations": [],
@@ -1577,9 +1713,7 @@
           "dimensionName": "技术",
           "id": "guardrails_safety",
           "name": "安全护栏",
-          "entityIds": [
-            "EN-8aaed48317ac7062"
-          ],
+          "entityIds": [],
           "provenance": "claim_assertion",
           "assertionId": ""
         }
@@ -1600,9 +1734,7 @@
           "dimensionName": "技术",
           "id": "guardrails_safety",
           "name": "安全护栏",
-          "entityIds": [
-            "EN-8aaed48317ac7062"
-          ],
+          "entityIds": [],
           "provenance": "claim_assertion",
           "assertionId": ""
         }
@@ -1613,9 +1745,7 @@
           "dimensionName": "技术",
           "id": "guardrails_safety",
           "name": "安全护栏",
-          "entityIds": [
-            "EN-8aaed48317ac7062"
-          ],
+          "entityIds": [],
           "provenance": "claim_assertion",
           "assertionId": ""
         }
@@ -1632,22 +1762,28 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-74d956ff28f81ade",
-          "subject": "Goodfire",
-          "object": "$200 million Series C led by NEA",
-          "quote": "Goodfire, an AI safety startup that helps AI labs “interpret” AI behavior, has raised $200 million in a Series C round, it announced. The round was led by NEA."
+          "id": "CL-9b7a51bb02459b7d",
+          "subject": "Goodfire, one of OpenAI&#8217;s safety auditors,",
+          "object": "$200M at $2.1B valuation",
+          "quote": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation"
+        },
+        {
+          "id": "CL-7479cd6231ab9734",
+          "subject": "Goodfire, one of OpenAI&#8217;s safety auditors,",
+          "object": "$200M at $2.1B valuation",
+          "quote": "Goodfire, an AI safety startup that helps AI labs “interpret” AI behavior, has raised $200 million in a Series C round, it announced."
         }
       ],
       "sources": [
         {
-          "id": "SA-24da673bf72e0d48",
+          "id": "SA-f5a0b15e3550d74d",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
         }
       ],
       "sourceUrl": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
       "publisher": "techcrunch.com",
-      "sourceExcerpt": "Goodfire, an AI safety startup that helps AI labs “interpret” AI behavior, has raised $200 million in a Series C round, it announced. The round was led by NEA."
+      "sourceExcerpt": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation"
     },
     {
       "id": "EV-86170fec99acce5f",
@@ -1713,7 +1849,7 @@
     },
     {
       "id": "EV-f7fbab13c9e36bbd",
-      "dataDate": "2026-12-20",
+      "dataDate": "2026-12-22",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
@@ -1722,7 +1858,7 @@
       "status": "completed",
       "statusLabel": "已完成",
       "publicationStatus": "verified",
-      "title": "Freebuff 融资 $15M，押注广告可为免费 AI 工具买单",
+      "title": "Freebuff 累计融资 $15M，尝试用广告支持免费 AI 工具",
       "originalTitle": "Freebuff raises $15M as it bets ads can pay for free AI tools",
       "subject": "Freebuff",
       "action": "raises",
@@ -1860,7 +1996,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-b59360088b4a3630",
+          "id": "CL-6d2048096a21dff2",
           "subject": "Freebuff",
           "object": "$15M as it bets ads can pay for free AI tools",
           "quote": "Freebuff, a Y Combinator-backed startup offering an ad-supported AI assistant and coding agent, has raised $15 million in funding as it takes on paid coding tools."
@@ -1868,7 +2004,7 @@
       ],
       "sources": [
         {
-          "id": "SA-7242be912dd7b393",
+          "id": "SA-abc47ab93bf20423",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/"
         }
@@ -1879,7 +2015,7 @@
     },
     {
       "id": "EV-fbcc291ce9a77310",
-      "dataDate": "2026-12-20",
+      "dataDate": "2026-12-22",
       "date": "2026-12-15",
       "updatedDate": "2026-12-15",
       "eventType": "funding",
@@ -1924,13 +2060,13 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-7352864395fb9ff3",
+          "id": "CL-16371af0d5c19884",
           "subject": "AI芯片",
           "object": "狂飙至2320亿美元，华尔街预计明年还将大幅扩张",
           "quote": "以芯片为抵押的AI融资规模在短短一年内突破2320亿美元，已相当于美国页岩油繁荣期债务总量的三分之二，并催生出一个全新的结构性融资资产类别。"
         },
         {
-          "id": "CL-9e47d0b9da63d191",
+          "id": "CL-d8df79505e0b0596",
           "subject": "AI芯片",
           "object": "狂飙至2320亿美元，华尔街预计明年还将大幅扩张",
           "quote": "据英国《金融时报》梳理，这2320亿美元的融资可分为两个阶段。"
@@ -1938,13 +2074,13 @@
       ],
       "sources": [
         {
-          "id": "SA-0afd3c2fce6b9c96",
-          "publisher": "www.163.com",
+          "id": "SA-2eb12e41c60915bc",
+          "publisher": "www.google.com",
           "url": "https://www.163.com/dy/article/LE7IP0AE05198NMR.html"
         }
       ],
       "sourceUrl": "https://www.163.com/dy/article/LE7IP0AE05198NMR.html",
-      "publisher": "www.163.com",
+      "publisher": "www.google.com",
       "sourceExcerpt": "以芯片为抵押的AI融资规模在短短一年内突破2320亿美元，已相当于美国页岩油繁荣期债务总量的三分之二，并催生出一个全新的结构性融资资产类别。"
     },
     {
@@ -267998,7 +268134,7 @@
           "name": "Featherless.ai",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -330862,9 +330998,7 @@
         {
           "name": "Kimi",
           "type": "产品/服务",
-          "ownerNames": [
-            "Moonshot AI"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -333396,7 +333530,9 @@
         {
           "name": "GPT-6 Astra",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -386852,6 +386988,173 @@
       "sourceExcerpt": "Stellantis and Mistral AI Expand Their Collaboration to Accelerate Enterprise-Wide AI Adoption"
     },
     {
+      "id": "EV-00306e6245aa9b68",
+      "dataDate": "2026-12-22",
+      "date": "2026-12-21",
+      "updatedDate": "2026-12-21",
+      "eventType": "product_release",
+      "eventTypeLabel": "产品发布",
+      "eventGroup": "模型、产品与服务",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "Earendil 发布 Pi Roam，一款开源智能体操作系统",
+      "originalTitle": "Earendil releases Pi Roam, an open source agentic operating system",
+      "subject": "Earendil",
+      "action": "releases",
+      "object": "Pi Roam, an open source agentic operating system",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-03be000a0e6680fe"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-03be000a0e6680fe"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [
+          {
+            "dimensionId": "product_form",
+            "dimensionName": "产品形态",
+            "id": "model",
+            "name": "模型",
+            "entityIds": [
+              "EN-03be000a0e6680fe"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-03be000a0e6680fe"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "model",
+          "name": "模型",
+          "entityIds": [
+            "EN-03be000a0e6680fe"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "model",
+          "name": "模型",
+          "entityIds": [
+            "EN-03be000a0e6680fe"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-03be000a0e6680fe"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-03be000a0e6680fe",
+        "EN-f0ac73478056ac0a"
+      ],
+      "entityNames": [
+        "Earendil",
+        "Pi Roam"
+      ],
+      "productName": "Pi Roam",
+      "products": [
+        {
+          "name": "Pi Roam",
+          "type": "产品/服务",
+          "ownerNames": []
+        }
+      ],
+      "claims": [
+        {
+          "id": "CL-ecc086f1dc234f65",
+          "subject": "Earendil",
+          "object": "Pi Roam, an open source agentic operating system",
+          "quote": "The startup behind Pi, a popular open source AI model harness, is releasing Pi Roam, a novel platform that allows multiple users to build, share, and run AI agents."
+        },
+        {
+          "id": "CL-9a5a71f2d0a23985",
+          "subject": "Earendil",
+          "object": "Pi Roam, an open source agentic operating system",
+          "quote": "The funding will allow the company to expand its team and build a business around its open source software."
+        },
+        {
+          "id": "CL-6315d67d0e95a782",
+          "subject": "Earendil",
+          "object": "Pi Roam, an open source agentic operating system",
+          "quote": "Pi was built as an open source alternative harness by Mario Zechner, who joined Earendil and took Pi with him in April 2026."
+        },
+        {
+          "id": "CL-a07a02b9e54f1b75",
+          "subject": "Earendil",
+          "object": "Pi Roam, an open source agentic operating system",
+          "quote": "“You can think of it like an agentic operating system where you launch the application, but it can reprogram itself into other experiences, in a way that is also secure,” Armin Ronacher, an Earendil co-founder, said. “You can have different roles, different permissions within that space that you have.”"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-eb1b05a2e31e7c90",
+          "publisher": "techcrunch.com",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+        }
+      ],
+      "sourceUrl": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "publisher": "techcrunch.com",
+      "sourceExcerpt": "The startup behind Pi, a popular open source AI model harness, is releasing Pi Roam, a novel platform that allows multiple users to build, share, and run AI agents."
+    },
+    {
       "id": "EV-901fcbb10399fc99",
       "dataDate": "2026-12-19",
       "date": "2026-12-17",
@@ -387859,7 +388162,9 @@
         {
           "name": "MedChemBench",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -391130,7 +391435,7 @@
           "name": "TypeSafe",
           "type": "产品/服务",
           "ownerNames": [
-            "Databricks"
+            "OpenAI"
           ]
         }
       ],
@@ -391718,7 +392023,9 @@
         {
           "name": "GPT-6.1 Sol",
           "type": "AI 硬件",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -391809,7 +392116,7 @@
           "name": "AI Tamagotchis",
           "type": "AI 硬件",
           "ownerNames": [
-            "Apple"
+            "OpenAI"
           ]
         }
       ],
@@ -392472,7 +392779,7 @@
           "name": "Dot",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "OpenAI"
           ]
         }
       ],
@@ -392719,7 +393026,9 @@
         {
           "name": "Decisions API",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -392827,17 +393136,23 @@
         {
           "name": "Decisions API",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "Why Dwarkesh",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "Computer Use",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -395414,7 +395729,9 @@
         {
           "name": "GPT-6 Astra",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -397842,12 +398159,16 @@
         {
           "name": "GPT-6 Sol",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "GPT-6 Luna",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -398341,7 +398662,7 @@
           "name": "GPT-6 Sol",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -399044,12 +399365,16 @@
         {
           "name": "GPT-6 Sol",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "GPT-6 Sol and Luna",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -399434,7 +399759,9 @@
         {
           "name": "System One",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -400749,12 +401076,16 @@
         {
           "name": "AI Agents News",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "AI operations hub",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -403384,12 +403715,16 @@
         {
           "name": "Claude Code",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "Codex",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -404981,12 +405316,16 @@
         {
           "name": "Astra for Law",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "Astra",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -405154,12 +405493,16 @@
         {
           "name": "Astra for Law",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "Astra",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -406315,7 +406658,9 @@
         {
           "name": "EOS R8 Mark II",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -406468,17 +406813,23 @@
         {
           "name": "TypeSafe AI",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "Diogo Almeida",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "Jev",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -408138,14 +408489,14 @@
           "name": "GPT-Live-1",
           "type": "产品/服务",
           "ownerNames": [
-            "Google"
+            "OpenAI"
           ]
         },
         {
           "name": "Gemini 3.8 Live",
           "type": "产品/服务",
           "ownerNames": [
-            "Google"
+            "OpenAI"
           ]
         }
       ],
@@ -411118,12 +411469,16 @@
         {
           "name": "GPT-6 Astra",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "Altmans Critical Warning",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -411917,12 +412272,16 @@
         {
           "name": "ChatGPT",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "ChatGPT for Financial",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -412546,12 +412905,16 @@
         {
           "name": "Agents API",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "ChatGPT",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -413201,7 +413564,9 @@
         {
           "name": "Agents API",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -413359,12 +413724,16 @@
         {
           "name": "ChatGPT",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "ChatGPT for Financial",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -413450,7 +413819,9 @@
         {
           "name": "Agents API",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -413931,7 +414302,9 @@
         {
           "name": "GPT-Live-1",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -414111,17 +414484,23 @@
         {
           "name": "GPT-Live-1",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "GPT-Live-1 API",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "GPT-Live-1 as a developer API.",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -414225,7 +414604,9 @@
         {
           "name": "ChatGPT Images 2.5",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -415377,12 +415758,16 @@
         {
           "name": "GPT-6 Astra",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "Pro",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -416175,12 +416560,16 @@
         {
           "name": "ChatGPT Images 2.5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "Sketch",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -417184,7 +417573,9 @@
         {
           "name": "GPT-6 Astra",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -419131,7 +419522,7 @@
           "name": "Astra",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "OpenAI"
           ]
         }
       ],
@@ -420249,7 +420640,9 @@
         {
           "name": "GPT-6 Astra",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -421109,7 +421502,9 @@
         {
           "name": "GPT-6 Astra",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -421465,12 +421860,16 @@
         {
           "name": "GPT-6 Astra",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "ChatGPT Work",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -421728,7 +422127,9 @@
         {
           "name": "GPT-6 Astra",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -422678,7 +423079,7 @@
           "name": "GPT-6 Astra",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenRouter"
+            "OpenAI"
           ]
         }
       ],
@@ -422965,7 +423366,7 @@
           "name": "GPT-6 Astra",
           "type": "模型",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -423435,7 +423836,9 @@
         {
           "name": "GPT-6 Astra",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -423563,17 +423966,23 @@
         {
           "name": "CyberAgents Exchange AI Inspector",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "AI Inspector",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "AI Agents News",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -423992,12 +424401,16 @@
         {
           "name": "Daybreak for Frontline Defenders",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "Daybreak",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -424367,7 +424780,9 @@
         {
           "name": "Astra",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -425752,7 +426167,7 @@
           "name": "TechRadar",
           "type": "AI 硬件",
           "ownerNames": [
-            "NVIDIA"
+            "OpenAI"
           ]
         }
       ],
@@ -425930,7 +426345,7 @@
           "name": "GPT-6 Astra",
           "type": "产品/服务",
           "ownerNames": [
-            "Amazon"
+            "OpenAI"
           ]
         }
       ],
@@ -426629,21 +427044,21 @@
           "name": "ChatGPT",
           "type": "产品/服务",
           "ownerNames": [
-            "xAI"
+            "OpenAI"
           ]
         },
         {
           "name": "GenAI.mil",
           "type": "产品/服务",
           "ownerNames": [
-            "xAI"
+            "OpenAI"
           ]
         },
         {
           "name": "ChatGPT and Grok",
           "type": "产品/服务",
           "ownerNames": [
-            "xAI"
+            "OpenAI"
           ]
         }
       ],
@@ -430843,7 +431258,9 @@
         {
           "name": "GPT-6",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -432506,7 +432923,9 @@
         {
           "name": "Always-on",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -437570,7 +437989,9 @@
         {
           "name": "ChatGPT Work",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -437925,7 +438346,9 @@
         {
           "name": "ChatGPT Plus",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -438403,7 +438826,7 @@
           "name": "Jalape",
           "type": "AI 硬件",
           "ownerNames": [
-            "NVIDIA"
+            "OpenAI"
           ]
         }
       ],
@@ -438498,7 +438921,7 @@
           "name": "GPT-3",
           "type": "产品/服务",
           "ownerNames": [
-            "智谱AI"
+            "OpenAI"
           ]
         }
       ],
@@ -441180,7 +441603,9 @@
         {
           "name": "Python",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -441324,7 +441749,9 @@
         {
           "name": "Python",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -441630,7 +442057,9 @@
         {
           "name": "ChatGPT",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -442235,7 +442664,9 @@
         {
           "name": "Codex",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -443632,7 +444063,9 @@
         {
           "name": "Codex Harness",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -443877,7 +444310,7 @@
           "name": "ChatGPT",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "OpenAI"
           ]
         }
       ],
@@ -445027,7 +445460,7 @@
           "name": "Agent OS",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -445114,7 +445547,9 @@
         {
           "name": "Private Safety Processing",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -447590,7 +448025,7 @@
           "name": "Private Safety Processing",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -448338,7 +448773,9 @@
         {
           "name": "ChatGPT",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -448424,7 +448861,9 @@
         {
           "name": "ChatGPT",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -448725,7 +449164,7 @@
           "name": "MatrAIx",
           "type": "产品/服务",
           "ownerNames": [
-            "Google DeepMind"
+            "OpenAI"
           ]
         }
       ],
@@ -448933,14 +449372,14 @@
           "name": "GPT-5.6 Sol",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenRouter"
+            "OpenAI"
           ]
         },
         {
           "name": "GPT-5.6",
           "type": "产品/服务",
           "ownerNames": [
-            "OpenRouter"
+            "OpenAI"
           ]
         }
       ],
@@ -451828,12 +452267,16 @@
         {
           "name": "GPT-5.6 Sol",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "Ultrafast mode powered by Cerebras",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -452650,12 +453093,16 @@
         {
           "name": "GPT-5.6 Sol Ultrafast",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "Ultrafast",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -454320,7 +454767,7 @@
           "name": "Ultrafast",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -456857,12 +457304,16 @@
         {
           "name": "ChatGPT Linux",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "ChatGPT desktop",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -457523,12 +457974,16 @@
         {
           "name": "ChatGPT",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "ChatGPT for Linux",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -459291,12 +459746,16 @@
         {
           "name": "ChatGPT Business",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "Premium Seats for ChatGPT",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -460069,7 +460528,7 @@
           "name": "GPT-5.6-Cyber",
           "type": "模型",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -460223,14 +460682,14 @@
           "name": "AI-led",
           "type": "模型",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         },
         {
           "name": "As AI-led",
           "type": "模型",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -461274,7 +461733,9 @@
         {
           "name": "GPT-5.6-Cyber",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -461737,7 +462198,9 @@
         {
           "name": "August 2026 Latest Updates",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -462402,14 +462865,14 @@
           "name": "Pokee-Isaac",
           "type": "产品/服务",
           "ownerNames": [
-            "SGLang"
+            "OpenAI"
           ]
         },
         {
           "name": "Pokee-Isaac 28",
           "type": "产品/服务",
           "ownerNames": [
-            "SGLang"
+            "OpenAI"
           ]
         }
       ],
@@ -465432,7 +465895,9 @@
         {
           "name": "ChatGPT",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -465649,12 +466114,16 @@
         {
           "name": "GPT-4.5",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "Astra AI",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -465742,12 +466211,16 @@
         {
           "name": "GPT-5.6 Luna",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "ChatGPT",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -472955,7 +473428,9 @@
         {
           "name": "July 2026 Latest Updates",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -473347,12 +473822,16 @@
         {
           "name": "GPT-5.6 Sol",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "ARC-AGI-3",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -474405,7 +474884,7 @@
           "name": "GPT-5.6",
           "type": "产品/服务",
           "ownerNames": [
-            "Google"
+            "OpenAI"
           ]
         }
       ],
@@ -475284,12 +475763,16 @@
         {
           "name": "ChatGPT",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "ChatGPT for Academic Researchers",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -475695,7 +476178,7 @@
           "name": "Codex Security CLI",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -476115,12 +476598,16 @@
         {
           "name": "GPT-Live-Transcribe",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "GPT-Transcribe",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -476406,7 +476893,9 @@
         {
           "name": "Modal Labs",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -476492,7 +476981,9 @@
         {
           "name": "Codex Security CLI",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -478946,9 +479437,7 @@
         {
           "name": "AgentENV",
           "type": "模型",
-          "ownerNames": [
-            "Moonshot AI"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -479343,7 +479832,7 @@
           "name": "Claude Opus 5",
           "type": "模型",
           "ownerNames": [
-            "NVIDIA"
+            "OpenAI"
           ]
         }
       ],
@@ -481575,7 +482064,7 @@
           "name": "Presence",
           "type": "产品/服务",
           "ownerNames": [
-            "Google"
+            "OpenAI"
           ]
         }
       ],
@@ -483093,7 +483582,9 @@
         {
           "name": "Presence",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -486418,7 +486909,7 @@
           "name": "GPT-5.6 Sol",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -488510,12 +489001,16 @@
         {
           "name": "Hugging Face",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "GLM-5.2",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -489448,7 +489943,7 @@
           "name": "Presence",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -490018,7 +490513,7 @@
           "name": "Gemini 3.6 Flash",
           "type": "模型",
           "ownerNames": [
-            "Google"
+            "OpenAI"
           ]
         }
       ],
@@ -490632,7 +491127,9 @@
         {
           "name": "GPT-6",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -491489,7 +491986,9 @@
         {
           "name": "Hugging Face",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -492834,9 +493333,7 @@
         {
           "name": "Kimi Hosted",
           "type": "产品/服务",
-          "ownerNames": [
-            "Moonshot AI"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -494564,7 +495061,9 @@
         {
           "name": "Hugging Face",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -497049,7 +497548,9 @@
         {
           "name": "Codex",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -500419,7 +500920,7 @@
           "name": "Claude Fable 5",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         },
         {
@@ -502778,7 +503279,9 @@
         {
           "name": "GPT-5.6 Sol",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -503019,7 +503522,7 @@
           "name": "ChatGPT",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "OpenAI"
           ]
         }
       ],
@@ -510986,7 +511489,9 @@
         {
           "name": "GPT-5.6 Sol",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -512414,7 +512919,7 @@
           "name": "GPT-5.6 Sol",
           "type": "产品/服务",
           "ownerNames": [
-            "Amazon"
+            "OpenAI"
           ]
         }
       ],
@@ -515550,12 +516055,16 @@
         {
           "name": "GPT-5.6 Sol",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "Claude Opus 4.8",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -515997,7 +516506,7 @@
           "name": "GPT-5.6 Sol",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -517607,7 +518116,9 @@
         {
           "name": "GPT-5.6 Sol Ultra",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -517935,7 +518446,9 @@
         {
           "name": "GPT-5.6 Sol",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -518257,7 +518770,9 @@
         {
           "name": "ChatGPT Work",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -518778,7 +519293,7 @@
           "name": "GPT-5.6",
           "type": "模型",
           "ownerNames": [
-            "Intel"
+            "OpenAI"
           ]
         }
       ],
@@ -519195,7 +519710,9 @@
         {
           "name": "ChatGPT",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -519319,7 +519836,9 @@
         {
           "name": "GPT-5.6 Sol",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -520129,7 +520648,7 @@
           "name": "GPT-5.6",
           "type": "产品/服务",
           "ownerNames": [
-            "xAI"
+            "OpenAI"
           ]
         }
       ],
@@ -520354,7 +520873,9 @@
         {
           "name": "ChatGPT Work",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -520917,12 +521438,16 @@
         {
           "name": "ChatGPT Atlas",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "ChatGPT",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -521263,7 +521788,9 @@
         {
           "name": "SWE-Bench Pro",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -521916,7 +522443,9 @@
         {
           "name": "Introducing GPT",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -523173,7 +523702,7 @@
           "name": "U.S",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -523492,12 +524021,16 @@
         {
           "name": "GPT-5.6 Sol",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "GPT-5.6 Thursday",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -538006,14 +538539,14 @@
           "name": "GPT-5.6 Sol",
           "type": "产品/服务",
           "ownerNames": [
-            "Aina"
+            "OpenAI"
           ]
         },
         {
           "name": "Claude Mythos",
           "type": "产品/服务",
           "ownerNames": [
-            "Aina"
+            "OpenAI"
           ]
         }
       ],
@@ -538100,7 +538633,9 @@
         {
           "name": "Quoting OpenAI",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -538330,17 +538865,23 @@
         {
           "name": "GPT-5.6",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "US AI",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "GPT-5.6 amid US AI regulatory drama",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -540062,12 +540603,16 @@
         {
           "name": "AI Workflow Automation",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "Agent Builder",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -540306,7 +540851,7 @@
           "name": "DevDay 2025",
           "type": "产品/服务",
           "ownerNames": [
-            "Canva"
+            "OpenAI"
           ]
         }
       ],
@@ -543277,7 +543822,7 @@
           "name": "Claude Mythos 5",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -545290,7 +545835,7 @@
           "name": "Baichuan-M4",
           "type": "模型",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -547611,7 +548156,7 @@
           "name": "GPT-5.6",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -548111,7 +548656,9 @@
         {
           "name": "GPT-5.6",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -550919,7 +551466,9 @@
         {
           "name": "ChatGPT",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -551588,7 +552137,9 @@
         {
           "name": "AgentKit",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -552333,17 +552884,23 @@
         {
           "name": "ChatGPT",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "GPT-Bidi-1",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "GPT-Bidi-1 AI",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -557996,23 +558553,17 @@
         {
           "name": "K2.7 Code",
           "type": "模型",
-          "ownerNames": [
-            "Moonshot AI"
-          ]
+          "ownerNames": []
         },
         {
           "name": "GPT-5.5",
           "type": "模型",
-          "ownerNames": [
-            "Moonshot AI"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Kimi K2.7",
           "type": "模型",
-          "ownerNames": [
-            "Moonshot AI"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -558718,16 +559269,12 @@
         {
           "name": "K2.7-Code",
           "type": "模型",
-          "ownerNames": [
-            "Moonshot AI"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Kimi K2.7-Code",
           "type": "模型",
-          "ownerNames": [
-            "Moonshot AI"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -562420,7 +562967,9 @@
         {
           "name": "Oasis 3",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -563611,7 +564160,9 @@
         {
           "name": "GPT-2",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -567838,7 +568389,7 @@
           "name": "Clive Chan",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -568582,12 +569133,16 @@
         {
           "name": "GPT-5 API",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "GPT-5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -569165,7 +569720,9 @@
         {
           "name": "Lockdown Mode",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -570116,9 +570673,7 @@
         {
           "name": "Kimi Code CLI",
           "type": "产品/服务",
-          "ownerNames": [
-            "Moonshot AI"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -572203,12 +572758,16 @@
         {
           "name": "Codex Sites",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "Sites",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -572826,7 +573385,9 @@
         {
           "name": "Codex",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -573334,7 +573895,9 @@
         {
           "name": "ChatGPT",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -573886,7 +574449,7 @@
           "name": "Vera",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "OpenAI"
           ]
         }
       ],
@@ -576655,7 +577218,7 @@
           "name": "Fara1.5",
           "type": "模型",
           "ownerNames": [
-            "Microsoft"
+            "OpenAI"
           ]
         }
       ],
@@ -576872,12 +577435,16 @@
         {
           "name": "Frontier",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "Frontier on February 5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -576986,7 +577553,9 @@
         {
           "name": "Frontier in bid",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -577655,7 +578224,7 @@
           "name": "Composer 2.5",
           "type": "产品/服务",
           "ownerNames": [
-            "Moonshot AI"
+            "Anthropic"
           ]
         }
       ],
@@ -578242,17 +578811,23 @@
         {
           "name": "Becomes First Business",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "Automation",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "Native Integration for Coding",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -579319,14 +579894,14 @@
           "name": "Open Source Distribution",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         },
         {
           "name": "Distribution",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -580817,7 +581392,9 @@
         {
           "name": "Sam Altman 2022",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -580838,6 +581415,71 @@
       "sourceUrl": "https://simonwillison.net/2026/Jul/20/sam-altman",
       "publisher": "Simon Willison 博客",
       "sourceExcerpt": "one thing we’d like to do soon is to create a language model with the approximate capability of GPT-3 that can run locally on consumer hardware and release that."
+    },
+    {
+      "id": "EV-8373f30c68f34e35",
+      "dataDate": "2026-12-22",
+      "date": "2026-12-21",
+      "updatedDate": "2026-12-21",
+      "eventType": "capital_investment",
+      "eventTypeLabel": "资本性投资",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "蛋白粉厂商投资 AI，汤臣倍健 7000 万元认购月之暗面股份",
+      "originalTitle": "",
+      "subject": "汤臣倍健",
+      "action": "capital_investment",
+      "object": "北京月之暗面科技股份有限公司",
+      "metrics": [
+        "7,000 万",
+        "0.13%"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-c2dd04c19aa33cc1",
+        "EN-b5251b35f15bedc4"
+      ],
+      "entityNames": [
+        "汤臣倍健",
+        "Moonshot AI"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-00514d26434b79d6",
+          "subject": "汤臣倍健",
+          "object": "北京月之暗面科技股份有限公司",
+          "quote": "公司已正式签署 F 轮《增资协议》，以 7,000 万元认购标的公司 F 轮股份，完成后合计持有标的公司 0.13% 股权。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-06bb7adfd3f5fd4f",
+          "publisher": "www.ithome.com",
+          "url": "https://www.ithome.com/1/045/288.htm"
+        }
+      ],
+      "sourceUrl": "https://www.ithome.com/1/045/288.htm",
+      "publisher": "www.ithome.com",
+      "sourceExcerpt": "公司已正式签署 F 轮《增资协议》，以 7,000 万元认购标的公司 F 轮股份，完成后合计持有标的公司 0.13% 股权。"
     },
     {
       "id": "EV-98d17a188b67f023",
@@ -595294,7 +595936,9 @@
         {
           "name": "GPT-6 Astra",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -596541,7 +597185,7 @@
           "name": "AI report from Mozilla",
           "type": "产品/服务",
           "ownerNames": [
-            "Moonshot AI"
+            "Anthropic"
           ]
         }
       ],
@@ -599924,7 +600568,7 @@
           "name": "Navier-Stokes",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -600232,14 +600876,14 @@
           "name": "Navier-Stokes",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         },
         {
           "name": "GPT-6 Astra alongside 10",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -601187,7 +601831,9 @@
         {
           "name": "GPT-6 Astra",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -607609,7 +608255,7 @@
           "name": "Jalape",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "OpenAI"
           ]
         }
       ],
@@ -623435,9 +624081,7 @@
         {
           "name": "PerceptionBench",
           "type": "产品/服务",
-          "ownerNames": [
-            "Moonshot AI"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -630672,7 +631316,9 @@
         {
           "name": "GeneBench-Pro",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [
@@ -631893,12 +632539,16 @@
         {
           "name": "AA-Omniscience",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "GPT-5.5",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "claims": [

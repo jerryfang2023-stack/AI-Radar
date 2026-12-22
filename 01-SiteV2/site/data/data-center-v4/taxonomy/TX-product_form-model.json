@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-21",
-    "currentDate": "2026-12-21",
-    "eventCount": 4780,
+    "latestDataDate": "2026-12-22",
+    "currentDate": "2026-12-22",
+    "eventCount": 4784,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -259,6 +259,7 @@
       "EV-2ffc3377977da114",
       "EV-2fd730d0ad452334",
       "EV-fd21441fb6e143c3",
+      "EV-00306e6245aa9b68",
       "EV-30f226e60b20de03",
       "EV-44b4a5564faf8106",
       "EV-b611fec3bb1ed987",
@@ -636,6 +637,7 @@
       "EN-88e2cce43eeadb36",
       "EN-c890cfa67d1da908",
       "EN-7df09a7717ef2feb",
+      "EN-03be000a0e6680fe",
       "EN-bbdefa2950f49882",
       "EN-c608c4787821de1b",
       "EN-c5da36ead951ea76",
@@ -767,7 +769,7 @@
       "HW-19692cd9428f2e0f"
     ],
     "firstSeen": "2022-10-01",
-    "lastSeen": "2026-12-10"
+    "lastSeen": "2026-12-22"
   },
   "events": [
     {
@@ -33077,7 +33079,7 @@
           "name": "Featherless.ai",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -47945,6 +47947,139 @@
       "publisher": "IT之家（RSS）"
     },
     {
+      "id": "EV-00306e6245aa9b68",
+      "dataDate": "2026-12-22",
+      "date": "2026-12-21",
+      "updatedDate": "2026-12-21",
+      "eventType": "product_release",
+      "eventTypeLabel": "产品发布",
+      "eventGroup": "模型、产品与服务",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "Earendil 发布 Pi Roam，一款开源智能体操作系统",
+      "originalTitle": "Earendil releases Pi Roam, an open source agentic operating system",
+      "subject": "Earendil",
+      "action": "releases",
+      "object": "Pi Roam, an open source agentic operating system",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-03be000a0e6680fe"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-03be000a0e6680fe"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [
+          {
+            "dimensionId": "product_form",
+            "dimensionName": "产品形态",
+            "id": "model",
+            "name": "模型",
+            "entityIds": [
+              "EN-03be000a0e6680fe"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-03be000a0e6680fe"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "model",
+          "name": "模型",
+          "entityIds": [
+            "EN-03be000a0e6680fe"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "model",
+          "name": "模型",
+          "entityIds": [
+            "EN-03be000a0e6680fe"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-03be000a0e6680fe"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-03be000a0e6680fe",
+        "EN-f0ac73478056ac0a"
+      ],
+      "entityNames": [
+        "Earendil",
+        "Pi Roam"
+      ],
+      "productName": "Pi Roam",
+      "products": [
+        {
+          "name": "Pi Roam",
+          "type": "产品/服务",
+          "ownerNames": []
+        }
+      ],
+      "sourceUrl": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "publisher": "techcrunch.com"
+    },
+    {
       "id": "EV-30f226e60b20de03",
       "dataDate": "2026-10-21",
       "date": "2026-10-14",
@@ -49048,7 +49183,7 @@
           "name": "GPT-6 Sol",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -51047,7 +51182,7 @@
           "name": "Astra",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "OpenAI"
           ]
         }
       ],
@@ -51275,7 +51410,9 @@
         {
           "name": "GPT-6 Astra",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "sourceUrl": "https://ithome.com/0/998/833.htm",
@@ -51629,7 +51766,9 @@
         {
           "name": "Astra",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "sourceUrl": "https://techcrunch.com/2026/09/03/openai-launches-astra-its-powerful-and-controversial-new-model",
@@ -52206,7 +52345,7 @@
           "name": "GPT-6 Astra",
           "type": "产品/服务",
           "ownerNames": [
-            "Amazon"
+            "OpenAI"
           ]
         }
       ],
@@ -57277,14 +57416,14 @@
           "name": "AI-led",
           "type": "模型",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         },
         {
           "name": "As AI-led",
           "type": "模型",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -57926,14 +58065,14 @@
           "name": "Pokee-Isaac",
           "type": "产品/服务",
           "ownerNames": [
-            "SGLang"
+            "OpenAI"
           ]
         },
         {
           "name": "Pokee-Isaac 28",
           "type": "产品/服务",
           "ownerNames": [
-            "SGLang"
+            "OpenAI"
           ]
         }
       ],
@@ -59205,7 +59344,7 @@
           "name": "GPT-5.6",
           "type": "产品/服务",
           "ownerNames": [
-            "Google"
+            "OpenAI"
           ]
         }
       ],
@@ -60909,12 +61048,16 @@
         {
           "name": "Hugging Face",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         },
         {
           "name": "GLM-5.2",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "sourceUrl": "https://ithome.com/0/980/837.htm",
@@ -61092,7 +61235,7 @@
           "name": "Presence",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -67477,7 +67620,7 @@
           "name": "Baichuan-M4",
           "type": "模型",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -68971,23 +69114,17 @@
         {
           "name": "K2.7 Code",
           "type": "模型",
-          "ownerNames": [
-            "Moonshot AI"
-          ]
+          "ownerNames": []
         },
         {
           "name": "GPT-5.5",
           "type": "模型",
-          "ownerNames": [
-            "Moonshot AI"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Kimi K2.7",
           "type": "模型",
-          "ownerNames": [
-            "Moonshot AI"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://the-decoder.com/moonshots-open-model-kimi-k2-7-code-undercuts-gpt-5-5-and-claude-by-up-to-12x-on-price-per-token",
@@ -72391,7 +72528,9 @@
         {
           "name": "Sam Altman 2022",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "OpenAI"
+          ]
         }
       ],
       "sourceUrl": "https://simonwillison.net/2026/Jul/20/sam-altman",
@@ -73257,14 +73396,14 @@
           "name": "Navier-Stokes",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         },
         {
           "name": "GPT-6 Astra alongside 10",
           "type": "产品/服务",
           "ownerNames": [
-            "Anthropic"
+            "OpenAI"
           ]
         }
       ],
@@ -77259,6 +77398,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-77f790b4daa1a2c8",
         "EV-a3a24523e3cec646",
         "EV-fd6e881a79cc0a10",
         "EV-f999053d4df423a6",
@@ -77684,7 +77824,7 @@
         "EN-171fa23d27b5894b"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-18"
+      "lastSeen": "2026-12-22"
     },
     {
       "id": "EN-7dd2a89f628d7525",
@@ -77839,6 +77979,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-77f790b4daa1a2c8",
         "EV-cf9db2fb3b102aad",
         "EV-9f277593f8bbe7a0",
         "EV-60b3c1dfc82b4869",
@@ -78437,7 +78578,7 @@
         "EN-da20c5952dba19d8"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-12-20"
+      "lastSeen": "2026-12-22"
     },
     {
       "id": "EN-d4ae6a7547092a6f",
@@ -78655,6 +78796,7 @@
         "EV-8e6f9c324aa0b2f3",
         "EV-e9a86c47da229331",
         "EV-773ffcc6e1df56fa",
+        "EV-8373f30c68f34e35",
         "EV-8dfe5703fea93b67",
         "EV-56bc7f2ed9916d0e",
         "EV-c44f8fbab9e200ca",
@@ -78686,7 +78828,7 @@
         "EN-b57c95289680078c"
       ],
       "firstSeen": "2026-05-07",
-      "lastSeen": "2026-11-10"
+      "lastSeen": "2026-12-22"
     },
     {
       "id": "EN-1e370456c222cbd2",
@@ -82075,7 +82217,7 @@
         "EN-b9db1ff13ae8496e"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-21"
+      "lastSeen": "2026-12-22"
     },
     {
       "id": "EN-22152786a70738a1",
@@ -82266,6 +82408,28 @@
       ],
       "firstSeen": "2026-06-20",
       "lastSeen": "2026-07-29"
+    },
+    {
+      "id": "EN-03be000a0e6680fe",
+      "name": "Earendil",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-00306e6245aa9b68"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-technology-agentic_execution",
+        "TX-product_form-model"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-22"
     },
     {
       "id": "EN-bbdefa2950f49882",
