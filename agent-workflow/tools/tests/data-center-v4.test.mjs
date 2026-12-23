@@ -3374,3 +3374,59 @@ test('relative-year historical rounds cannot acquire an analysis article publica
     assert.equal(check('今年3月，Acme完成了1200万美元融资。', '2026-12-04', headline).accepted, true, headline);
   }
 });
+
+test('investor-first and descriptive headlines bind one recipient to two independent seed sources', () => {
+  const issuer = 'Desert Ant Labs';
+  const articles = [
+    entry('backer-prefix', 'Backed by Plural and Relentless, Desert Ant Labs raises €21M to rethink AI',
+      'European AI lab Desert Ant Labs has\nraised €21 million in seed funding in a round co-led by Plural and Relentless\nto develop efficient AI models for everyday devices.'),
+    entry('descriptive-prefix', 'Dutch AI startup Desert Ant Labs raises €21 million to develop AI',
+      'Desert Ant Labs, the Dutch AI lab building an intelligence layer for personal devices, has raised €21 million in Seed funding for new model research.'),
+  ];
+  const b = buildBundle(articles, taxonomy, date, date + 'T00:00:00Z');
+  assert.equal(b.canonical_events.length, 1);
+  assert.equal(b.canonical_events[0].source_refs.length, 2);
+  assert.deepEqual(b.entities.map(e => e.canonical_name), [issuer]);
+  assert.equal(b.claims.length, 2);
+  for (const claim of b.claims) {
+    assert.equal(claim.subject, issuer);
+    assert.ok(claim.source_quote.includes(issuer));
+    const doc = b.raw_documents.find(x => x.raw_id === claim.raw_id);
+    const raw = articles.find(x => sourceArtifact(x.raw, x.file).source_artifact_id === doc.source_artifact_id).raw;
+    assert.equal(raw.clean_text.slice(claim.source_span.start, claim.source_span.end), claim.source_quote);
+  }
+});
+
+test('a backer headline alone cannot authorize an investor or a conflicting round as the recipient', () => {
+  const title = 'Backed by Alpha and Beta, Horizon AI raises €21M for new models';
+  for (const [i, body] of [
+    'Horizon AI has raised $21 million in seed funding.',
+    'Horizon AI has raised €12 million in seed funding.',
+    'Horizon AI plans to raise €21 million in seed funding.',
+    'Alpha raised €21 million to invest in AI startups.',
+    title,
+  ].entries()) {
+    const b = buildBundle([entry('bad-backer-' + i, title, body)], taxonomy, date, date + 'T00:00:00Z');
+    assert.equal(b.canonical_events.length, 0, body);
+    assert.ok(b.qa_queue.some(row => row.reason === 'funding_recipient_needs_original_confirmation'));
+  }
+});
+
+test('market financing totals and investor fund interviews stay out of company rounds', () => {
+  const rows = [
+    ['AI芯片融资狂飙至2320亿美元，华尔街预计明年还将大幅扩张', '以芯片为抵押的AI融资规模在短短一年内突破2320亿美元，已相当于美国页岩油繁荣期债务总量的三分之二。'],
+    ['How Series A Investor North Ventures Tells Whether An AI Startup’s Revenue Will Stick', 'They raised $150 million for their first institutional fund and announced a $200 million second fund.'],
+  ];
+  for (const [title, body] of rows) {
+    assert.equal(eventSourceEligibility({body_clean:body, clean_text:body}, {source_url:'https://example.com/story'}, title, date, {eventType:'funding'}).accepted, false);
+  }
+  assert.equal(eventStatus('AI公司筹资购买芯片', '该公司正与银行谈判，希望获得170亿美元融资。', 'funding'), 'in_progress');
+  assert.equal(eventStatus('星舟AI完成B轮融资', '星舟AI完成B轮融资，正与客户谈判采购价格。', 'funding'), 'completed');
+});
+
+test('a matching amount does not resolve contradictory funding rounds', () => {
+  const title = 'Backed by Alpha and Beta, Horizon AI raises €21M in Series B funding';
+  const body = 'Horizon AI has raised €21 million in seed funding to build efficient AI software.';
+  const b = buildBundle([entry('other-round', title, body)], taxonomy, date, date + 'T00:00:00Z');
+  assert.equal(b.canonical_events.length, 0);
+});

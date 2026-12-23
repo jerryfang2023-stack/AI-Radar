@@ -363,6 +363,19 @@ function eventSourceEligibility(raw, artifact, title, dataDate = "", options = {
       && !/\b(?:raises?|raised|secures?|secured|closes?|closed)\b/iu.test(title)) {
     return { accepted: false, reason: "investor_activity_not_company_funding_source" };
   }
+  // These headlines describe an asset class or a fund manager, not a company
+  // round. Require the corresponding aggregate or fund language in the article.
+  if (options.eventType === "funding") {
+    if (/^(?:全球|美国|欧洲|中国)?\s*(?:AI|人工智能)?\s*芯片融资(?:狂飙|激增|增长|攀升|突破|达到)/iu.test(title)
+        && /(?:芯片为抵押|芯片抵押)[^。！？]{0,40}融资规模[^。！？]{0,35}(?:突破|达到|超过)/u.test(sourceLead)) {
+      return { accepted: false, reason: "market_overview_not_company_funding_source" };
+    }
+    if (/^(?:How|Why)\s+(?:Series\s+[A-Z]\s+|Seed\s+)?Investor\b/iu.test(title)
+        && /\b(?:they|we)\s+raised\b[^.!?]{0,90}\bfor (?:their|our) (?:first |second |new )?(?:institutional )?fund\b/iu.test(sourceLead)
+        && !/\b(?:raises|raised|secures|secured)\s+[$€£]/iu.test(title)) {
+      return { accepted: false, reason: "investor_activity_not_company_funding_source" };
+    }
+  }
   // Periodic market totals describe many transactions, even when a company
   // leads the headline. Require both the report label and aggregate source span;
   // a company named 月报科技 or 月之暗面 is not itself a report container.
@@ -843,6 +856,8 @@ function eventStatus(title, lead, eventType = "") {
   // A translated “正以…完成融资” headline cannot turn the original's
   // explicitly unfinished financing round into completed proceeds.
   if (eventType === "funding" && /\bis finalizing a new round of funding\b/iu.test(lead)) return "in_progress";
+  if (eventType === "funding" && !/(?:已完成|完成|已获|宣布获得)[^。！？]{0,30}融资/u.test(title)
+      && /正(?:在)?与[^。！？\n]{1,50}谈判[，,]?[^。！？\n]{0,36}(?:融资|筹资|贷款)/u.test(lead)) return "in_progress";
   if (eventType === "funding" && isPendingFundingTitle(title)) return "in_progress";
   if (/\bRoblox\b/iu.test(text) && /\bBuild\b/iu.test(text) && PLANNED.test(text)) return "planned";
   if (/\b1Password\b/iu.test(text) && /\bClaude\b/iu.test(text)) return "announced";
@@ -1300,6 +1315,37 @@ function buildModelClaim(rawId, proposed, evidence, index, status) {
     extraction_confidence: 0.72,
     verification_status: ["rumored", "disputed"].includes(status) ? "disputed" : "accepted"
   };
+}
+
+// Do not split the investor list into issuer candidates. A decorated headline
+// may supply a name hint, but only a separate article sentence can bind it.
+// Keep original offsets even when extraction wrapped "has raised" over lines.
+function corroboratedFundingRecipient(parsed, body) {
+  const backed = /^(?:Backed|Supported)\s+by\s+/iu.test(parsed.subject);
+  const tail = backed ? parsed.subject.slice(parsed.subject.lastIndexOf(",") + 1).trim()
+    : parsed.subject.match(/^(?:[A-Z][a-z]+\s+)?(?:AI\s+)?(?:startup|firm|company)\s+(.+)$/u)?.[1];
+  if (!tail || !/^(?:raises?|raised|secures?|secured)$/iu.test(parsed.action)) return null;
+  if (!/^[A-Z][\w.&'-]*(?:\s+[A-Z][\w.&'-]*){0,5}$/u.test(tail)) return null;
+  const expected = metricValues(parsed.object)[0];
+  if (!expected || !parsed.object.startsWith(expected)) return null;
+  const escaped = tail.replace(/\./gu, "\\.");
+  const pattern = new RegExp(
+    "(?:^|[.!?]\\s+|\\n)(?:(?:[A-Z][a-z]+\\s+)?(?:AI\\s+)?(?:lab|startup|company|firm)\\s+)?(" + escaped +
+    ")(?:,\\s+(?:the|a|an)\\s+[^,;.!?\\n]{1,160},)?\\s+(?:has\\s+)?(?:raised|secured)\\s+" +
+    "([$€£][\\d,]+(?:\\.\\d+)?\\s*(?:million|billion|thousand|mn|bn|[kKmMbB])\\b)" +
+    "(?:\\s+in\\s+(?:a\\s+)?(?:[Ss]eed|[Pp]re-[Ss]eed|Series\\s+[A-Z])(?:\\s+(?:funding|round))?)?", "gu");
+  const article = financingDecisionText(body);
+  for (const match of article.matchAll(pattern)) {
+    if (normalizedFundingMetric(match[2]) !== normalizedFundingMetric(expected)) continue;
+    const round = text => text.match(/\b(?:pre-seed|seed|series\s+[a-z])\b/iu)?.[0].toLowerCase();
+    if (round(parsed.object) && round(parsed.object) !== round(match[0])) continue;
+    const start = match.index + match[0].indexOf(match[1]);
+    const end = match.index + match[0].length;
+    const quote = body.slice(start, end);
+    if (!match[0].endsWith(quote) || !quote.startsWith(tail)) continue;
+    return { subject: tail, object: quote.slice(quote.indexOf(match[2])), span: { start, end, quote } };
+  }
+  return null;
 }
 
 // Repair a malformed headline subject only when a named recipient and the
@@ -2269,6 +2315,17 @@ export function buildBundle(rawEntries, taxonomy, date, generatedAt = new Date()
       const parsed = deterministicRule
         ? actionMatch(title, rule.pattern)
         : { subject: cleanString(proposedModelClaim.subject), action: proposedModelClaim.event_type, object: cleanString(proposedModelClaim.object) };
+      const recipient = deterministicRule && rule.eventType === "funding"
+        ? corroboratedFundingRecipient(parsed, bodyClean) : null;
+      if (recipient) {
+        parsed.subject = recipient.subject;
+        parsed.object = recipient.object;
+      } else if (deterministicRule && rule.eventType === "funding" && /^(?:Backed|Supported)\s+by\s+/iu.test(parsed.subject)) {
+        qaQueue.push({ qa_id: 'QA-' + hash(rawId + '|recipient'), asset_id: rawId,
+          reason: "funding_recipient_needs_original_confirmation", status: "review_optional", source_ref: artifact.source_artifact_id });
+        rawDocuments.push(doc);
+        continue;
+      }
       const repairedFundingIdentity = deterministicRule && rule.eventType === "funding"
         ? repairFundingHeadlineIdentity(title, bodyClean, parsed) : null;
       if (repairedFundingIdentity) Object.assign(parsed, repairedFundingIdentity);
@@ -2294,7 +2351,7 @@ export function buildBundle(rawEntries, taxonomy, date, generatedAt = new Date()
         parsed.object = "Gemini Enterprise store phone support";
       }
       const status = eventStatus(reviewedRepair ? `${parsed.subject} ${parsed.object}` : title, bodyClean.slice(0, 1600), rule.eventType);
-      let spans = deterministicRule ? claimCandidates(bodyClean, title, rule, parsed.subject) : [];
+      let spans = recipient ? [recipient.span] : deterministicRule ? claimCandidates(bodyClean, title, rule, parsed.subject) : [];
       if (repairedFundingIdentity) spans = spans.filter(span => {
         const text=normalizeSpace(span.quote);
         // A roundup's comparison with other recipients is not this round.

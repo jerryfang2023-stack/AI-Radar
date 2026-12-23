@@ -1257,6 +1257,15 @@ export function fundingTrancheDisclosureNeedsReview(event = {}, claims = []) {
 
 export function fundingEventCardConsistencyProblems(card = {}, event = {}, claims = [], entities = []) {
   if (!card?.company?.entity_id || !event?.event_id) return [];
+  // Enforce role separation on fresh and recovered cards. A separately
+  // reviewed application identity may legitimately differ from the source ID.
+  const companyId = card.company.application_entity_id || card.company.entity_id;
+  const bound = entities.find(item => item.entity_id === companyId);
+  const boundName = normalizedName(bound?.canonical_name);
+  if (boundName && ![card.company.name, card.company.full_name].some(name => normalizedName(name) === boundName)
+      && (card.financing?.investors || []).some(inv => normalizedName(inv.name) === boundName || inv.entity_id === companyId)) {
+    return ["subject_company_unresolved"];
+  }
   if (fundingVehicleCapitalRaise(event, claims)) return ["funding_event_is_fund_capital_raise"];
   if ((card.financing?.investors || []).some((investor) => (
     /(?:集团|公司|资本|基金|投资|创投|控股|机构)(?:联合)?创始人$/u.test(clean(investor?.name))
@@ -1725,6 +1734,9 @@ export function subjectCompanyForEvent(event, entities, entityIndex = {}, claims
   const eventClaims = (event.claim_refs || []).map((id) => claimById.get(id)).filter(Boolean);
   const acceptedFundingClaims = eventClaims
     .filter((claim) => claim?.claim_type === "funding" && claim?.verification_status === "accepted");
+  // Old checkpoints may still have a composite investor-first subject.
+  // Never send research queries for the investor just because it ranked first.
+  if (acceptedFundingClaims.some(claim => /^(?:Backed|Supported)\s+by\s+/iu.test(clean(claim.subject)))) return null;
   const issuer = firstPersonWireRecipient(event, entities, acceptedFundingClaims, sourceQuotes);
   if (issuer.applicable) return issuer.company;
   const selfIdentified = firstPersonSelfIdentifiedRecipient(event, entities, acceptedFundingClaims, sourceQuotes);
