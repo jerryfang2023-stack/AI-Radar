@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-22",
-    "currentDate": "2026-12-22",
-    "eventCount": 4783,
+    "latestDataDate": "2026-12-23",
+    "currentDate": "2026-12-23",
+    "eventCount": 4789,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,6 +63,7 @@
       "canonical"
     ],
     "eventIds": [
+      "EV-72470b0ab117b253",
       "EV-00306e6245aa9b68"
     ],
     "viewpointIds": [],
@@ -72,10 +73,12 @@
     ],
     "relatedEntityIds": [],
     "firstSeen": "2026-12-21",
-    "lastSeen": "2026-12-22",
+    "lastSeen": "2026-12-23",
     "relationIds": [],
     "groupedEventIds": {
-      "fundingAcquisition": [],
+      "fundingAcquisition": [
+        "EV-72470b0ab117b253"
+      ],
       "deployments": [],
       "partnerships": [],
       "productsServices": [
@@ -87,8 +90,36 @@
     },
     "timeline": [
       {
+        "id": "EV-72470b0ab117b253",
+        "dataDate": "2026-12-23",
+        "date": "2026-12-22",
+        "eventType": "funding",
+        "eventTypeLabel": "融资",
+        "eventGroup": "融资与并购",
+        "status": "pending_verification",
+        "statusLabel": "待核验",
+        "title": "受《指环王》启发的 Earendil 为开源 AI 智能体融资 €23 million",
+        "displayTags": [
+          {
+            "dimensionId": "technology",
+            "dimensionName": "技术",
+            "id": "agentic_execution",
+            "name": "智能体",
+            "entityIds": [
+              "EN-e7cac2d601f70c12"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "entityIds": [
+          "EN-03be000a0e6680fe",
+          "EN-e7cac2d601f70c12"
+        ]
+      },
+      {
         "id": "EV-00306e6245aa9b68",
-        "dataDate": "2026-12-22",
+        "dataDate": "2026-12-23",
         "date": "2026-12-21",
         "eventType": "product_release",
         "eventTypeLabel": "产品发布",
@@ -138,6 +169,7 @@
       "typeLabel": "技术",
       "valueId": "agentic_execution",
       "eventIds": [
+        "EV-72470b0ab117b253",
         "EV-d9f7c85e5b3fa1ff",
         "EV-e2819759f45780b8",
         "EV-1195205dd1ae16ad",
@@ -855,6 +887,7 @@
         "EV-c17f5a364ed6a3ac"
       ],
       "entityIds": [
+        "EN-e7cac2d601f70c12",
         "EN-e95d52cb04144773",
         "EN-35a5b1a4f0adbc2e",
         "EN-b92231fc15698337",
@@ -2093,7 +2126,7 @@
         "HW-19692cd9428f2e0f"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     }
   ],
   "fde": [],

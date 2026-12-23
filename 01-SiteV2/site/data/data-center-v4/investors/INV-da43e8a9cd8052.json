@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-22",
-    "currentDate": "2026-12-22",
-    "eventCount": 4783,
+    "latestDataDate": "2026-12-23",
+    "currentDate": "2026-12-23",
+    "eventCount": 4789,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,24 +61,31 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-10-01",
-    "latest_disclosed_at": "2026-10-01",
+    "latest_disclosed_at": "2026-12-21",
     "role_counts": {
+      "co_lead": 1,
       "historical_or_ambiguous": 1,
       "participant": 1
     },
     "round_codes": [
+      "seed",
       "series_c"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-7bf8d121771437b5",
+        "canonical_entity_id": "",
+        "name": "Desert Ant Labs"
+      },
       {
         "entity_id": "EN-0aa3069e184a3bce",
         "canonical_entity_id": "",
@@ -86,6 +93,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-126acae8bb00cf5f",
+        "funding_insight_id": "FI-5d5f28f5dce1bb51",
+        "event_ids": [
+          "EV-be693841d453f41b"
+        ],
+        "company_entity_id": "EN-7bf8d121771437b5",
+        "company_canonical_entity_id": "",
+        "company_name": "Desert Ant Labs",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "€21 million",
+        "amount_normalized": {
+          "currency": "EUR",
+          "value": 21000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "2100 万欧元"
+        },
+        "announced_at": "2026-12-21",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮联合领投",
+        "role_code": "co_lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-9c2863a82f9ae199",
+            "source_url": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/",
+            "source_title": "Desert Ant Labs 获 Plural 和 Relentless 支持，融资 €21M 以重塑 AI 经济模式",
+            "source_content_hash": "ff1d56d7df63739347ae885f3f4a6216caa3ecdfd4763e5a20e6f958791e3050",
+            "quote": "in a round co-led by Plural and Relentless",
+            "quote_hash": "b143fa527e25fe1a28f182530c3562a798e8230a9389bc5cfe01bd6d5efe98de"
+          }
+        ]
+      },
       {
         "activity_id": "IA-3ecf2b8ec1a1fd91",
         "funding_insight_id": "FI-568706815472d154",
@@ -161,6 +208,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-9c2863a82f9ae199",
+        "source_url": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/",
+        "source_title": "Desert Ant Labs 获 Plural 和 Relentless 支持，融资 €21M 以重塑 AI 经济模式",
+        "source_content_hash": "ff1d56d7df63739347ae885f3f4a6216caa3ecdfd4763e5a20e6f958791e3050",
+        "quote": "in a round co-led by Plural and Relentless",
+        "quote_hash": "b143fa527e25fe1a28f182530c3562a798e8230a9389bc5cfe01bd6d5efe98de"
+      },
+      {
         "source_id": "FISRC-62e06e29d2d7be04",
         "source_url": "https://www.thesaasnews.com/news/metaview-raises-60m-series-c/",
         "source_title": "Metaview 完成 6000 万美元 C 轮融资",
@@ -200,6 +255,10 @@
         {
           "description": "公开融资来源将其列为 OLIX Computing Ltd. 历史轮次投资方。",
           "source_id": "FISRC-b8ac45c45da22b49"
+        },
+        {
+          "description": "融资来源记录：Desert Ant Labs · 种子轮 · 2026-12-21 · 本轮联合领投 · €21 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-9c2863a82f9ae199"
         }
       ],
       "contacts": [],
@@ -227,6 +286,14 @@
           "source_content_hash": "4f3676f9abf2f407bbd05dfe2d5bec8c63707264c1ca20559a4abc3fa6d0009e",
           "quote": "provides certain investment advisory services only to privately offered venture capital funds",
           "quote_hash": "f9a5a566928d3492aadf6240957e6aefc4a4db81e15395c668db4e7e681667c7"
+        },
+        {
+          "source_id": "FISRC-9c2863a82f9ae199",
+          "source_url": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/",
+          "source_title": "Desert Ant Labs 获 Plural 和 Relentless 支持，融资 €21M 以重塑 AI 经济模式",
+          "source_content_hash": "ff1d56d7df63739347ae885f3f4a6216caa3ecdfd4763e5a20e6f958791e3050",
+          "quote": "in a round co-led by Plural and Relentless",
+          "quote_hash": "b143fa527e25fe1a28f182530c3562a798e8230a9389bc5cfe01bd6d5efe98de"
         }
       ],
       "last_verified_at": "2026-10-03",

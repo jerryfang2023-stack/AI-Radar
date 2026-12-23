@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-22",
-    "currentDate": "2026-12-22",
-    "eventCount": 4783,
+    "latestDataDate": "2026-12-23",
+    "currentDate": "2026-12-23",
+    "eventCount": 4789,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -156,6 +156,426 @@
   },
   "events": [
     {
+      "id": "EV-72470b0ab117b253",
+      "dataDate": "2026-12-23",
+      "date": "2026-12-22",
+      "updatedDate": "2026-12-22",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "completed",
+      "researchDeferral": "research_sources_insufficient",
+      "title": "受《指环王》启发的 Earendil 为开源 AI 智能体融资 €23 million",
+      "originalTitle": "Lord of the Rings-inspired Earendil raises €23 million for open-source AI agents",
+      "subject": "Lord of the Rings-inspired Earendil",
+      "action": "raises",
+      "object": "€23 million for open-source AI agents",
+      "metrics": [
+        "€23 million",
+        "$25 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-e7cac2d601f70c12"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-e7cac2d601f70c12"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-e7cac2d601f70c12"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-e7cac2d601f70c12"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "agentic_execution",
+          "name": "智能体",
+          "entityIds": [
+            "EN-e7cac2d601f70c12"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-03be000a0e6680fe",
+        "EN-e7cac2d601f70c12"
+      ],
+      "entityNames": [
+        "Earendil",
+        "Lord of the Rings-inspired Earendil"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-95c4f3909f19ce9c",
+          "subject": "Lord of the Rings-inspired Earendil",
+          "object": "€23 million for open-source AI agents",
+          "quote": "HomeAustria-StartupsLord of the Rings-inspired Earendil raises €23 million for open-source AI agents"
+        },
+        {
+          "id": "CL-e202fede3507a989",
+          "subject": "Lord of the Rings-inspired Earendil",
+          "object": "€23 million for open-source AI agents",
+          "quote": "Lord of the Rings-inspired Earendil raises €23 million for open-source AI agents"
+        },
+        {
+          "id": "CL-bf34fb6e525ca751",
+          "subject": "Lord of the Rings-inspired Earendil",
+          "object": "€23 million for open-source AI agents",
+          "quote": "Earendil, an Austrian startup building a Pi open-source software that enables AI agents to carry out complex tasks, has raised €23 million ($25 million) in Seed funding as well as launched Pi Roam; their open source OS for building, running and sharing agentic applications."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-82a2e6cc378cacad",
+          "publisher": "www.eu-startups.com",
+          "url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/"
+        }
+      ],
+      "sourceUrl": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+      "publisher": "www.eu-startups.com",
+      "sourceExcerpt": "HomeAustria-StartupsLord of the Rings-inspired Earendil raises €23 million for open-source AI agents"
+    },
+    {
+      "id": "EV-fa02db85f7fa56da",
+      "dataDate": "2026-12-23",
+      "date": "2026-12-22",
+      "updatedDate": "2026-12-22",
+      "eventType": "acquisition",
+      "eventTypeLabel": "并购",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "SAP 拟收购法国 AI 初创公司 Pigment，此前其完成 €233 million E 轮融资",
+      "originalTitle": "SAP looks to acquire French AI scaleup Pigment following its €233 million Series E",
+      "subject": "SAP looks to",
+      "action": "acquire",
+      "object": "French AI scaleup Pigment following its €233 million Series E",
+      "metrics": [
+        "€233 million",
+        "€1 billion"
+      ],
+      "locations": [
+        "Europe"
+      ],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-d2f18f0f9334e825"
+      ],
+      "entityNames": [
+        "SAP looks"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-85dbea79896ffca5",
+          "subject": "SAP looks to",
+          "object": "French AI scaleup Pigment following its €233 million Series E",
+          "quote": "HomeAcquisitionsSAP looks to acquire French AI scaleup Pigment following its €233 million..."
+        },
+        {
+          "id": "CL-7824aaf6dbc2900c",
+          "subject": "SAP looks to",
+          "object": "French AI scaleup Pigment following its €233 million Series E",
+          "quote": "SAP looks to acquire French AI scaleup Pigment following its €233 million Series E"
+        },
+        {
+          "id": "CL-6c0ec42ac0b893e4",
+          "subject": "SAP looks to",
+          "object": "French AI scaleup Pigment following its €233 million Series E",
+          "quote": "Pigment, the French business forecasting platform, has today announced that they have entered exclusive discussions with German multinational software company SAP regarding their acquisition."
+        },
+        {
+          "id": "CL-3e712e1909e38c37",
+          "subject": "SAP looks to",
+          "object": "French AI scaleup Pigment following its €233 million Series E",
+          "quote": "The proposed transaction also follows SAP’s acquisition of German AI startup Prior Labs in July 2026, while the Scaleup Europe Fund only made its debut investment in August, co-leading Finnish SpaceTech company ICEYE’s €1 billion Series F."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-c4064ae8b6a1e42b",
+          "publisher": "www.eu-startups.com",
+          "url": "https://www.eu-startups.com/2026/12/sap-looks-to-acquire-french-ai-scaleup-pigment-following-its-e233-million-series-e/"
+        }
+      ],
+      "sourceUrl": "https://www.eu-startups.com/2026/12/sap-looks-to-acquire-french-ai-scaleup-pigment-following-its-e233-million-series-e/",
+      "publisher": "www.eu-startups.com",
+      "sourceExcerpt": "HomeAcquisitionsSAP looks to acquire French AI scaleup Pigment following its €233 million..."
+    },
+    {
+      "id": "EV-3401feb72a59d1d6",
+      "dataDate": "2026-12-23",
+      "date": "2026-12-21",
+      "updatedDate": "2026-12-21",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "completed",
+      "researchDeferral": "research_sources_insufficient",
+      "title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+      "originalTitle": "Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre",
+      "subject": "Dutch AI startup Desert Ant Labs",
+      "action": "raises",
+      "object": "€21 million to turn your cellphone into a data centre",
+      "metrics": [
+        "€21 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-19b7b6c36da42bb0"
+      ],
+      "entityNames": [
+        "Dutch AI startup Desert Ant Labs"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-1999c38e40f04fbf",
+          "subject": "Dutch AI startup Desert Ant Labs",
+          "object": "€21 million to turn your cellphone into a data centre",
+          "quote": "Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre"
+        },
+        {
+          "id": "CL-489f0586174d84ac",
+          "subject": "Dutch AI startup Desert Ant Labs",
+          "object": "€21 million to turn your cellphone into a data centre",
+          "quote": "Desert Ant Labs, the Dutch AI lab building an intelligence layer for personal devices, has raised €21 million in Seed funding in order to fund new model research, support for more chips and a larger team."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-20ac661504d2cb25",
+          "publisher": "www.eu-startups.com",
+          "url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/"
+        }
+      ],
+      "sourceUrl": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+      "publisher": "www.eu-startups.com",
+      "sourceExcerpt": "Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre"
+    },
+    {
+      "id": "EV-be693841d453f41b",
+      "dataDate": "2026-12-23",
+      "date": "2026-12-21",
+      "updatedDate": "2026-12-21",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "Desert Ant Labs 获 Plural 和 Relentless 支持，融资 €21M 以重塑 AI 经济模式",
+      "originalTitle": "Backed by Plural and Relentless, Desert Ant Labs raises €21M to rethink the economics of AI",
+      "subject": "Backed by Plural and Relentless, Desert Ant Labs",
+      "action": "raises",
+      "object": "€21M to rethink the economics of AI",
+      "metrics": [
+        "€21 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-9bbb7fe7e12916ce",
+        "EN-fb49e8d8ca133980",
+        "EN-7bf8d121771437b5"
+      ],
+      "entityNames": [
+        "Backed by Plural and Relentless",
+        "Backed by Plural",
+        "Relentless"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-2cb7bd802a7632d9",
+          "subject": "Backed by Plural and Relentless, Desert Ant Labs",
+          "object": "€21M to rethink the economics of AI",
+          "quote": "raised €21 million in seed funding in a round co-led by Plural and Relentless"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-5f4066ccbd1c4126",
+          "publisher": "tech.eu",
+          "url": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/"
+        }
+      ],
+      "sourceUrl": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/",
+      "publisher": "tech.eu",
+      "sourceExcerpt": "raised €21 million in seed funding in a round co-led by Plural and Relentless"
+    },
+    {
+      "id": "EV-770748053829cec5",
+      "dataDate": "2026-12-23",
+      "date": "2026-12-20",
+      "updatedDate": "2026-12-20",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "in_progress",
+      "statusLabel": "进行中",
+      "publicationStatus": "partial",
+      "title": "冰狐互娱即将完成 1900 万元 B 轮融资，借力AI游戏研发",
+      "originalTitle": "",
+      "subject": "冰狐互娱即将",
+      "action": "完成 1900 万元 B 轮融资",
+      "object": "，借力AI游戏研发",
+      "metrics": [
+        "1900 万"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-b0881a6a482cfc44",
+        "EN-b3e02bca266ffcbe"
+      ],
+      "entityNames": [
+        "冰狐互娱即",
+        "冰狐互娱即将"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-35fc77e1857a9137",
+          "subject": "冰狐互娱即将",
+          "object": "，借力AI游戏研发",
+          "quote": "近日,据知情人士透露,冰狐互娱即将完成 1900 万元 B 轮融资,投资方是来自于重庆的产业资本。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-94d4e1add0f4062c",
+          "publisher": "finance.ifeng.com",
+          "url": "https://finance.ifeng.com/c/8z0n1Rr7jce"
+        }
+      ],
+      "sourceUrl": "https://finance.ifeng.com/c/8z0n1Rr7jce",
+      "publisher": "finance.ifeng.com",
+      "sourceExcerpt": "近日,据知情人士透露,冰狐互娱即将完成 1900 万元 B 轮融资,投资方是来自于重庆的产业资本。"
+    },
+    {
       "id": "EV-2b471d2f418a3c0e",
       "dataDate": "2026-12-20",
       "date": "2026-12-18",
@@ -297,7 +717,7 @@
     },
     {
       "id": "EV-9d31454beaf579d2",
-      "dataDate": "2026-12-22",
+      "dataDate": "2026-12-23",
       "date": "2026-12-18",
       "updatedDate": "2026-12-18",
       "eventType": "funding",
@@ -323,7 +743,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-17c0051635dafbc0"
+          "CL-62a09973631b697a"
         ]
       },
       "missingFields": [],
@@ -351,7 +771,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-17c0051635dafbc0",
+          "id": "CL-62a09973631b697a",
           "subject": "辅易航",
           "object": "近亿元B轮",
           "quote": "投资界（ID：pedaily2012）12月18日消息，辅易航宣布完成近亿元B轮融资，本轮融资由新微资本领投，老股东苏高新金控和敦钧资本继续增资。"
@@ -370,7 +790,7 @@
     },
     {
       "id": "EV-a439f56784e10960",
-      "dataDate": "2026-12-20",
+      "dataDate": "2026-12-23",
       "date": "2026-12-18",
       "updatedDate": "2026-12-18",
       "eventType": "funding",
@@ -417,19 +837,13 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-e7b9d0a7f0d2cc7c",
-          "subject": "Permanent Capital Ventures",
-          "object": "$150 million first institutional fund",
-          "quote": "They raised $150 million for their first institutional fund"
-        },
-        {
-          "id": "CL-52a27d2a12109192",
+          "id": "CL-c54a941338602720",
           "subject": "Permanent Capital Ventures",
           "object": "$200 million second fund",
-          "quote": "in August announced a $200 million second fund"
+          "quote": "They raised $150 million for their first institutional fund and in August announced a $200 million second fund."
         },
         {
-          "id": "CL-90ba8f2f00bc058a",
+          "id": "CL-b2e91dc79e092f30",
           "subject": "Permanent Capital Ventures",
           "object": "$12 million from friends and family for Fund Zero",
           "quote": "In 2021 and 2022, the pair raised $12 million from friends and family for what they now call Fund Zero."
@@ -437,14 +851,14 @@
       ],
       "sources": [
         {
-          "id": "SA-8c73f1a52b918a86",
+          "id": "SA-825d4067e7efd267",
           "publisher": "news.crunchbase.com",
           "url": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/"
         }
       ],
       "sourceUrl": "https://news.crunchbase.com/startups/permanent-capital-ventures-series-a-investing-strategy-jason-duboe-mike-gamson/",
       "publisher": "news.crunchbase.com",
-      "sourceExcerpt": "They raised $150 million for their first institutional fund"
+      "sourceExcerpt": "They raised $150 million for their first institutional fund and in August announced a $200 million second fund."
     },
     {
       "id": "EV-fe25da0d38738b10",
@@ -610,7 +1024,7 @@
     },
     {
       "id": "EV-5891cf7cae71d88b",
-      "dataDate": "2026-12-22",
+      "dataDate": "2026-12-23",
       "date": "2026-12-17",
       "updatedDate": "2026-12-17",
       "eventType": "funding",
@@ -653,7 +1067,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-edcc42ea62dd4901",
+          "id": "CL-68b3df8410391155",
           "subject": "恒湾科技",
           "object": "，卡位 「AI-RAN」与 「6G 」发展双周期",
           "quote": "投资界（ID：pedaily2012）12月17日消息，近日，恒湾科技（Zillnk）宣布完成3亿元人民币B轮系列融资，本轮系列融资由深创投、国开科创，沃赋创投联合投资。"
@@ -1003,7 +1417,7 @@
     },
     {
       "id": "EV-7c82cd9f902f4894",
-      "dataDate": "2026-12-22",
+      "dataDate": "2026-12-23",
       "date": "2026-12-16",
       "updatedDate": "2026-12-16",
       "eventType": "funding",
@@ -1044,7 +1458,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-19e4742ab40bbcca",
+          "id": "CL-08a9b8edaee970e2",
           "subject": "复创智源",
           "object": "，以生物智药大模型重构抗体研发",
           "quote": "投资界（ID：pedaily2012）12月16日消息，复创智源完成种子轮融资，本轮融资由复旦科创领投，浦东创投共同领投，德同资本和仟港汇跟投。"
@@ -365553,6 +365967,120 @@
       "sourceExcerpt": "The General Services Administration has struck a new agentic artificial intelligence OneGov deal with CORAS"
     },
     {
+      "id": "EV-e35c6eb8ecc635d5",
+      "dataDate": "2026-12-23",
+      "date": "2026-12-23",
+      "updatedDate": "2026-12-23",
+      "eventType": "partnership",
+      "eventTypeLabel": "合作",
+      "eventGroup": "商业合作",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "OpenAI 金融版 ChatGPT 升级接入 GPT-6.3 Astra：强化金融推理与检索能力，新增多项工具",
+      "originalTitle": "",
+      "subject": "OpenAI 金融版 ChatGPT 升级",
+      "action": "接入",
+      "object": "GPT-6.3 Astra：强化金融推理与检索能力，新增多项工具",
+      "metrics": [
+        "50.9%",
+        "46.8%",
+        "70%"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [
+          {
+            "dimensionId": "industry",
+            "dimensionName": "行业",
+            "id": "financial_services",
+            "name": "金融服务",
+            "entityIds": [],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "industry",
+          "dimensionName": "行业",
+          "id": "financial_services",
+          "name": "金融服务",
+          "entityIds": [],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "industry",
+          "dimensionName": "行业",
+          "id": "financial_services",
+          "name": "金融服务",
+          "entityIds": [],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-7d3194f79e645c42",
+        "EN-c70eca6b0f88f44d"
+      ],
+      "entityNames": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-8bb2ae4f995312be",
+          "subject": "OpenAI 金融版 ChatGPT 升级",
+          "object": "GPT-6.3 Astra：强化金融推理与检索能力，新增多项工具",
+          "quote": "OpenAI 于今年 9 月推出该产品，接入了标普全球、伦敦证券交易所集团（LSEG）、穆迪和 PitchBook 等机构的授权数据，并承诺将在新模型发布后陆续引入。"
+        },
+        {
+          "id": "CL-bf3ee8938b867602",
+          "subject": "OpenAI 金融版 ChatGPT 升级",
+          "object": "GPT-6.3 Astra：强化金融推理与检索能力，新增多项工具",
+          "quote": "该公司还在与标普全球、明晟（MSCI）和穆迪等机构合作，让员工能够直接使用 ChatGPT 账号访问所在企业已付费订阅的数据。"
+        },
+        {
+          "id": "CL-0cfad6750b344003",
+          "subject": "OpenAI 金融版 ChatGPT 升级",
+          "object": "GPT-6.3 Astra：强化金融推理与检索能力，新增多项工具",
+          "quote": "据 OpenAI 公布的数据，在该公司自行设计的 56 项投资银行业务测试中，12 月 11 日发布的 GPT-6.3 Astra 平均得分达到 50.9%，超过了 Anthropic 旗下 Claude Fable 5.2 的 46.8%。"
+        },
+        {
+          "id": "CL-5ac9c8cd4271cece",
+          "subject": "OpenAI 金融版 ChatGPT 升级",
+          "object": "GPT-6.3 Astra：强化金融推理与检索能力，新增多项工具",
+          "quote": "与此同时，GPT-6.3 Astra 完成每项任务的成本比 Claude Fable 5.2 低约 70%。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-ebd6e944b579d9e9",
+          "publisher": "www.ithome.com",
+          "url": "https://www.ithome.com/1/046/007.htm"
+        }
+      ],
+      "sourceUrl": "https://www.ithome.com/1/046/007.htm",
+      "publisher": "www.ithome.com",
+      "sourceExcerpt": "OpenAI 于今年 9 月推出该产品，接入了标普全球、伦敦证券交易所集团（LSEG）、穆迪和 PitchBook 等机构的授权数据，并承诺将在新模型发布后陆续引入。"
+    },
+    {
       "id": "EV-49c72c4c1bbd1aee",
       "dataDate": "2026-12-18",
       "date": "2026-12-17",
@@ -387033,7 +387561,7 @@
     },
     {
       "id": "EV-00306e6245aa9b68",
-      "dataDate": "2026-12-22",
+      "dataDate": "2026-12-23",
       "date": "2026-12-21",
       "updatedDate": "2026-12-21",
       "eventType": "product_release",
@@ -387163,25 +387691,25 @@
       ],
       "claims": [
         {
-          "id": "CL-ecc086f1dc234f65",
+          "id": "CL-a4c91f8ad37511b2",
           "subject": "Earendil",
           "object": "Pi Roam, an open source agentic operating system",
           "quote": "The startup behind Pi, a popular open source AI model harness, is releasing Pi Roam, a novel platform that allows multiple users to build, share, and run AI agents."
         },
         {
-          "id": "CL-9a5a71f2d0a23985",
+          "id": "CL-e1c4eb16cd170fc9",
           "subject": "Earendil",
           "object": "Pi Roam, an open source agentic operating system",
           "quote": "The funding will allow the company to expand its team and build a business around its open source software."
         },
         {
-          "id": "CL-6315d67d0e95a782",
+          "id": "CL-95c0c6f9535a555a",
           "subject": "Earendil",
           "object": "Pi Roam, an open source agentic operating system",
           "quote": "Pi was built as an open source alternative harness by Mario Zechner, who joined Earendil and took Pi with him in April 2026."
         },
         {
-          "id": "CL-a07a02b9e54f1b75",
+          "id": "CL-f23946e1307f5d73",
           "subject": "Earendil",
           "object": "Pi Roam, an open source agentic operating system",
           "quote": "“You can think of it like an agentic operating system where you launch the application, but it can reprogram itself into other experiences, in a way that is also secure,” Armin Ronacher, an Earendil co-founder, said. “You can have different roles, different permissions within that space that you have.”"
@@ -387189,7 +387717,7 @@
       ],
       "sources": [
         {
-          "id": "SA-eb1b05a2e31e7c90",
+          "id": "SA-26383fb9041575c3",
           "publisher": "techcrunch.com",
           "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
         }
@@ -581462,7 +581990,7 @@
     },
     {
       "id": "EV-8373f30c68f34e35",
-      "dataDate": "2026-12-22",
+      "dataDate": "2026-12-23",
       "date": "2026-12-21",
       "updatedDate": "2026-12-21",
       "eventType": "capital_investment",
@@ -581508,7 +582036,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-00514d26434b79d6",
+          "id": "CL-cf876b8aa64e6681",
           "subject": "汤臣倍健",
           "object": "北京月之暗面科技股份有限公司",
           "quote": "公司已正式签署 F 轮《增资协议》，以 7,000 万元认购标的公司 F 轮股份，完成后合计持有标的公司 0.13% 股权。"
@@ -642158,8 +642686,8 @@
       "sourceType": "organization_candidate",
       "aliases": [],
       "tags": [
-        "具身智能",
         "智能体",
+        "具身智能",
         "软件开发",
         "芯片与加速器",
         "企业软件平台"
@@ -642240,9 +642768,9 @@
       "sourceType": "organization_candidate",
       "aliases": [],
       "tags": [
+        "智能体",
         "安全运营",
         "具身智能",
-        "智能体",
         "医疗与生命科学",
         "安全护栏"
       ],
@@ -642345,6 +642873,7 @@
         "EV-3a704c40204ecfd9",
         "EV-94e0afb44c320c99",
         "EV-777eb5b7783b71fb",
+        "EV-e35c6eb8ecc635d5",
         "EV-0f241385f0cd6c2d",
         "EV-bbb3ed2040b40e3f",
         "EV-d2247eeac1478994",
@@ -642778,7 +643307,7 @@
         "EV-8654cc0faeb02d14"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "relatedEntityIds": [
         "EN-4d748ebd71af03a7",
         "EN-240389f4b730bad4",
@@ -643120,8 +643649,8 @@
         "Arcade.dev"
       ],
       "tags": [
-        "安全运营",
         "智能体",
+        "安全运营",
         "基础设施与算力",
         "企业用户",
         "开发者"
@@ -643865,8 +644394,8 @@
         "深度求索"
       ],
       "tags": [
-        "具身智能",
         "智能体",
+        "具身智能",
         "软件开发",
         "模型",
         "科研与发现"
@@ -644311,9 +644840,9 @@
         "谷歌"
       ],
       "tags": [
+        "智能体",
         "安全运营",
         "具身智能",
-        "智能体",
         "医疗与生命科学",
         "代码生成"
       ],
@@ -644796,9 +645325,9 @@
         "谷歌DeepMind"
       ],
       "tags": [
+        "智能体",
         "安全运营",
         "具身智能",
-        "智能体",
         "代码生成",
         "软件开发"
       ],
@@ -645049,8 +645578,8 @@
       "sourceType": "organization_candidate",
       "aliases": [],
       "tags": [
-        "安全运营",
         "智能体",
+        "安全运营",
         "软件开发",
         "模型",
         "金融服务"
@@ -645804,8 +646333,8 @@
         "微软"
       ],
       "tags": [
-        "安全运营",
         "智能体",
+        "安全运营",
         "模型",
         "制造业",
         "企业用户"
@@ -646262,7 +646791,7 @@
         "EV-74b965de27bc0515"
       ],
       "firstSeen": "2026-05-07",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "relatedEntityIds": [
         "EN-eb732565c71e6b85",
         "EN-2cfed21b7a971267",
@@ -646380,9 +646909,9 @@
         "英伟达"
       ],
       "tags": [
+        "智能体",
         "安全运营",
         "具身智能",
-        "智能体",
         "医疗与生命科学",
         "代码生成"
       ],
@@ -646837,8 +647366,8 @@
       "sourceType": "organization_candidate",
       "aliases": [],
       "tags": [
-        "安全运营",
         "智能体",
+        "安全运营",
         "医疗与生命科学",
         "安全护栏",
         "代码生成"
@@ -646966,6 +647495,7 @@
         "EV-8abf5adc3e72fbb8",
         "EV-3a704c40204ecfd9",
         "EV-777eb5b7783b71fb",
+        "EV-e35c6eb8ecc635d5",
         "EV-c5be1ca1072f5c60",
         "EV-1b3b7ad66d2a9a05",
         "EV-8e56fdb3485ef7f2",
@@ -647434,7 +647964,7 @@
         "EV-e8e47f4bb528e107"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "relatedEntityIds": [
         "EN-3a7bd3e2360a3d29",
         "EN-968e2d5b08687bf4",
@@ -648163,8 +648693,8 @@
         "MCP AI"
       ],
       "tags": [
-        "安全运营",
         "智能体",
+        "安全运营",
         "医疗与生命科学",
         "餐饮与酒店",
         "金融服务"
@@ -648186,8 +648716,8 @@
       "sourceType": "organization_candidate",
       "aliases": [],
       "tags": [
-        "安全运营",
-        "智能体"
+        "智能体",
+        "安全运营"
       ],
       "eventIds": [
         "EV-1492451202cc5928",
@@ -786449,6 +786979,202 @@
       }
     },
     {
+      "id": "INV-da43e8a9cd8052",
+      "name": "Plural",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 2,
+      "historical_or_ambiguous_count": 1,
+      "portfolio_company_count": 2,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-10-01",
+      "latest_disclosed_at": "2026-12-21",
+      "role_counts": {
+        "co_lead": 1,
+        "historical_or_ambiguous": 1,
+        "participant": 1
+      },
+      "round_codes": [
+        "seed",
+        "series_c"
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "researched",
+        "coverage_note": "机构与基金顾问关系来自 Plural 官方法律页面；组合名单来自 Plural 官网。Metaview和OLIX具体融资记录来自 The SaaS News 与 SiliconANGLE，名称按官网品牌“Plural”记录。",
+        "summary": "Plural 官方法律页面将 Plural UK Management Limited 确认为其投资顾问，并说明其仅为私募风险投资基金提供投资顾问服务。其官网组合列表包含 OLIX 和 Metaview；二手融资报道也分别将 Plural 列为两家公司的投资方。",
+        "facts": [
+          {
+            "field": "legal_structure_and_business",
+            "label": "官网法律披露的投资顾问关系",
+            "value": "Plural UK Management Limited 是 Plural 的投资顾问，只为其私募风险投资基金提供投资顾问服务。",
+            "source_id": "PROFILE-COLLECT-INV-da43e8a9cd8052-M-3"
+          }
+        ],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "公开融资来源将其列为 Metaview C轮 本轮参投。",
+            "source_id": "FISRC-62e06e29d2d7be04"
+          },
+          {
+            "description": "公开融资来源将其列为 OLIX Computing Ltd. 历史轮次投资方。",
+            "source_id": "FISRC-b8ac45c45da22b49"
+          },
+          {
+            "description": "融资来源记录：Desert Ant Labs · 种子轮 · 2026-12-21 · 本轮联合领投 · €21 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-9c2863a82f9ae199"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-62e06e29d2d7be04",
+            "source_url": "https://www.thesaasnews.com/news/metaview-raises-60m-series-c/",
+            "source_title": "Metaview Raises $60M Series C",
+            "source_content_hash": "2d40f005fcc9e7180cc0d68e88b55dceeb607e3448dc1ed110509df983c1e94f",
+            "quote": "Additional investors participating in the round include GV, Intrepid Growth Partners, Seedcamp, Vertex Ventures US, Plural, and Garuda Ventures.",
+            "quote_hash": "16a7517656068d3f1048a9df70246545a5ef06f573e9a31d29dc4be2254818aa"
+          },
+          {
+            "source_id": "FISRC-b8ac45c45da22b49",
+            "source_url": "https://siliconangle.com/2026/02/11/photonic-ai-chip-startup-olix-nabs-220m-investment/",
+            "source_title": "Photonic AI chip startup OLIX nabs $220M investment - SiliconANGLE",
+            "source_content_hash": "4627b9d9b9fc83042b5fa7962d331f6373d46f3a2a11a0a23ee8f4c8396029e3",
+            "quote": "The company previously raised an undisclosed amount of funding from Plural, Vertex Ventures, LocalGlobe and Entrepreneurs First.",
+            "quote_hash": "d40641b698e2fe5a5d8acdc9e6f890f4c2be6865312d99aa85c5e18e6972b91d"
+          },
+          {
+            "source_id": "PROFILE-COLLECT-INV-da43e8a9cd8052-M-3",
+            "source_url": "https://www.pluralplatform.com/legal",
+            "source_title": "Legal | Plural",
+            "source_content_hash": "4f3676f9abf2f407bbd05dfe2d5bec8c63707264c1ca20559a4abc3fa6d0009e",
+            "quote": "provides certain investment advisory services only to privately offered venture capital funds",
+            "quote_hash": "f9a5a566928d3492aadf6240957e6aefc4a4db81e15395c668db4e7e681667c7"
+          },
+          {
+            "source_id": "FISRC-9c2863a82f9ae199",
+            "source_url": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/",
+            "source_title": "Desert Ant Labs 获 Plural 和 Relentless 支持，融资 €21M 以重塑 AI 经济模式",
+            "source_content_hash": "ff1d56d7df63739347ae885f3f4a6216caa3ecdfd4763e5a20e6f958791e3050",
+            "quote": "in a round co-led by Plural and Relentless",
+            "quote_hash": "b143fa527e25fe1a28f182530c3562a798e8230a9389bc5cfe01bd6d5efe98de"
+          }
+        ],
+        "last_verified_at": "2026-10-03",
+        "current_roles": [],
+        "career": [],
+        "education": [],
+        "experience_summary": "公开融资资料将其列为所列融资活动的投资方；本档案只记录经原文核实的示例，不代表完整投资组合。"
+      },
+      "activity_count": 3,
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-7bf8d121771437b5",
+          "canonical_entity_id": "",
+          "name": "Desert Ant Labs"
+        },
+        {
+          "entity_id": "EN-0aa3069e184a3bce",
+          "canonical_entity_id": "",
+          "name": "Metaview"
+        }
+      ],
+      "latest_activities": [
+        {
+          "activity_id": "IA-126acae8bb00cf5f",
+          "funding_insight_id": "FI-5d5f28f5dce1bb51",
+          "event_ids": [
+            "EV-be693841d453f41b"
+          ],
+          "company_entity_id": "EN-7bf8d121771437b5",
+          "company_canonical_entity_id": "",
+          "company_name": "Desert Ant Labs",
+          "round": "种子轮",
+          "round_code": "seed",
+          "round_original": "种子轮",
+          "amount_original": "€21 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 21000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "2100 万欧元"
+          },
+          "announced_at": "2026-12-21",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮联合领投",
+          "role_code": "co_lead"
+        },
+        {
+          "activity_id": "IA-3ecf2b8ec1a1fd91",
+          "funding_insight_id": "FI-568706815472d154",
+          "event_ids": [
+            "EV-f30a987e608c70ae"
+          ],
+          "company_entity_id": "EN-0aa3069e184a3bce",
+          "company_canonical_entity_id": "",
+          "company_name": "Metaview",
+          "round": "C轮",
+          "round_code": "series_c",
+          "round_original": "C轮",
+          "amount_original": "$60M",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 60000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "6000 万美元"
+          },
+          "announced_at": "2026-10-01",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        },
+        {
+          "activity_id": "IA-79227cc5fc584db7",
+          "funding_insight_id": "FI-3e6cc07696a6e9e0",
+          "event_ids": [
+            "EV-18554a19b342911e"
+          ],
+          "company_entity_id": "EN-1360aaacd76daa34",
+          "company_canonical_entity_id": "",
+          "company_name": "OLIX Computing Ltd.",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "历史轮次投资方",
+          "role_code": "historical_or_ambiguous"
+        }
+      ]
+    },
+    {
       "id": "INV-e6d28cdcf20093",
       "name": "Nordic Makers",
       "aliases": [],
@@ -875215,6 +875941,99 @@
       }
     },
     {
+      "id": "INV-47aa271e6309d3",
+      "name": "Relentless",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-21",
+      "latest_disclosed_at": "2026-12-21",
+      "role_counts": {
+        "co_lead": 1
+      },
+      "round_codes": [
+        "seed"
+      ],
+      "activity_count": 1,
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-7bf8d121771437b5",
+          "canonical_entity_id": "",
+          "name": "Desert Ant Labs"
+        }
+      ],
+      "latest_activities": [
+        {
+          "activity_id": "IA-5d9e50f048beda41",
+          "funding_insight_id": "FI-5d5f28f5dce1bb51",
+          "event_ids": [
+            "EV-be693841d453f41b"
+          ],
+          "company_entity_id": "EN-7bf8d121771437b5",
+          "company_canonical_entity_id": "",
+          "company_name": "Desert Ant Labs",
+          "round": "种子轮",
+          "round_code": "seed",
+          "round_original": "种子轮",
+          "amount_original": "€21 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 21000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "2100 万欧元"
+          },
+          "announced_at": "2026-12-21",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮联合领投",
+          "role_code": "co_lead"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "Relentless 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-12-21；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Desert Ant Labs · 种子轮 · 2026-12-21 · 本轮联合领投 · €21 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-9c2863a82f9ae199"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-9c2863a82f9ae199",
+            "source_url": "https://tech.eu/2026/12/21/backed-by-plural-and-relentless-desert-ant-labs-raises-eur21m-to-rethink-the-economics-of-ai/",
+            "source_title": "Desert Ant Labs 获 Plural 和 Relentless 支持，融资 €21M 以重塑 AI 经济模式",
+            "source_content_hash": "ff1d56d7df63739347ae885f3f4a6216caa3ecdfd4763e5a20e6f958791e3050",
+            "quote": "in a round co-led by Plural and Relentless",
+            "quote_hash": "b143fa527e25fe1a28f182530c3562a798e8230a9389bc5cfe01bd6d5efe98de"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
       "id": "INV-23f52e31968475",
       "name": "HGT Invest",
       "aliases": [],
@@ -957162,153 +957981,6 @@
           }
         }
       }
-    },
-    {
-      "id": "INV-da43e8a9cd8052",
-      "name": "Plural",
-      "aliases": [],
-      "canonical_entity_id": null,
-      "investor_kind": "unverified_investor",
-      "investor_kind_label": "投资方（类型待核验）",
-      "classification_confidence": "unverified",
-      "collection_status": "evidence_backed",
-      "current_round_count": 1,
-      "historical_or_ambiguous_count": 1,
-      "portfolio_company_count": 1,
-      "market_regions": [
-        "GLOBAL"
-      ],
-      "china_market_activity_count": 0,
-      "china_market_company_count": 0,
-      "first_disclosed_at": "2026-10-01",
-      "latest_disclosed_at": "2026-10-01",
-      "role_counts": {
-        "historical_or_ambiguous": 1,
-        "participant": 1
-      },
-      "round_codes": [
-        "series_c"
-      ],
-      "public_profile": {
-        "profile_type": "organization",
-        "identity_status": "verified",
-        "coverage_status": "researched",
-        "coverage_note": "机构与基金顾问关系来自 Plural 官方法律页面；组合名单来自 Plural 官网。Metaview和OLIX具体融资记录来自 The SaaS News 与 SiliconANGLE，名称按官网品牌“Plural”记录。",
-        "summary": "Plural 官方法律页面将 Plural UK Management Limited 确认为其投资顾问，并说明其仅为私募风险投资基金提供投资顾问服务。其官网组合列表包含 OLIX 和 Metaview；二手融资报道也分别将 Plural 列为两家公司的投资方。",
-        "facts": [
-          {
-            "field": "legal_structure_and_business",
-            "label": "官网法律披露的投资顾问关系",
-            "value": "Plural UK Management Limited 是 Plural 的投资顾问，只为其私募风险投资基金提供投资顾问服务。",
-            "source_id": "PROFILE-COLLECT-INV-da43e8a9cd8052-M-3"
-          }
-        ],
-        "milestones": [],
-        "track_record": [
-          {
-            "description": "公开融资来源将其列为 Metaview C轮 本轮参投。",
-            "source_id": "FISRC-62e06e29d2d7be04"
-          },
-          {
-            "description": "公开融资来源将其列为 OLIX Computing Ltd. 历史轮次投资方。",
-            "source_id": "FISRC-b8ac45c45da22b49"
-          }
-        ],
-        "contacts": [],
-        "sources": [
-          {
-            "source_id": "FISRC-62e06e29d2d7be04",
-            "source_url": "https://www.thesaasnews.com/news/metaview-raises-60m-series-c/",
-            "source_title": "Metaview Raises $60M Series C",
-            "source_content_hash": "2d40f005fcc9e7180cc0d68e88b55dceeb607e3448dc1ed110509df983c1e94f",
-            "quote": "Additional investors participating in the round include GV, Intrepid Growth Partners, Seedcamp, Vertex Ventures US, Plural, and Garuda Ventures.",
-            "quote_hash": "16a7517656068d3f1048a9df70246545a5ef06f573e9a31d29dc4be2254818aa"
-          },
-          {
-            "source_id": "FISRC-b8ac45c45da22b49",
-            "source_url": "https://siliconangle.com/2026/02/11/photonic-ai-chip-startup-olix-nabs-220m-investment/",
-            "source_title": "Photonic AI chip startup OLIX nabs $220M investment - SiliconANGLE",
-            "source_content_hash": "4627b9d9b9fc83042b5fa7962d331f6373d46f3a2a11a0a23ee8f4c8396029e3",
-            "quote": "The company previously raised an undisclosed amount of funding from Plural, Vertex Ventures, LocalGlobe and Entrepreneurs First.",
-            "quote_hash": "d40641b698e2fe5a5d8acdc9e6f890f4c2be6865312d99aa85c5e18e6972b91d"
-          },
-          {
-            "source_id": "PROFILE-COLLECT-INV-da43e8a9cd8052-M-3",
-            "source_url": "https://www.pluralplatform.com/legal",
-            "source_title": "Legal | Plural",
-            "source_content_hash": "4f3676f9abf2f407bbd05dfe2d5bec8c63707264c1ca20559a4abc3fa6d0009e",
-            "quote": "provides certain investment advisory services only to privately offered venture capital funds",
-            "quote_hash": "f9a5a566928d3492aadf6240957e6aefc4a4db81e15395c668db4e7e681667c7"
-          }
-        ],
-        "last_verified_at": "2026-10-03",
-        "current_roles": [],
-        "career": [],
-        "education": [],
-        "experience_summary": "公开融资资料将其列为所列融资活动的投资方；本档案只记录经原文核实的示例，不代表完整投资组合。"
-      },
-      "activity_count": 2,
-      "portfolio_companies": [
-        {
-          "entity_id": "EN-0aa3069e184a3bce",
-          "canonical_entity_id": "",
-          "name": "Metaview"
-        }
-      ],
-      "latest_activities": [
-        {
-          "activity_id": "IA-3ecf2b8ec1a1fd91",
-          "funding_insight_id": "FI-568706815472d154",
-          "event_ids": [
-            "EV-f30a987e608c70ae"
-          ],
-          "company_entity_id": "EN-0aa3069e184a3bce",
-          "company_canonical_entity_id": "",
-          "company_name": "Metaview",
-          "round": "C轮",
-          "round_code": "series_c",
-          "round_original": "C轮",
-          "amount_original": "$60M",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 60000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "6000 万美元"
-          },
-          "announced_at": "2026-10-01",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant"
-        },
-        {
-          "activity_id": "IA-79227cc5fc584db7",
-          "funding_insight_id": "FI-3e6cc07696a6e9e0",
-          "event_ids": [
-            "EV-18554a19b342911e"
-          ],
-          "company_entity_id": "EN-1360aaacd76daa34",
-          "company_canonical_entity_id": "",
-          "company_name": "OLIX Computing Ltd.",
-          "round": "历史轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "",
-          "amount_original": "",
-          "amount_normalized": null,
-          "announced_at": "",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "unknown",
-          "scope": "historical_or_ambiguous",
-          "role": "历史轮次投资方",
-          "role_code": "historical_or_ambiguous"
-        }
-      ]
     },
     {
       "id": "INV-e6e3033eca0c9f",
@@ -1276318,6 +1276990,7 @@
         "EV-d1e2a7c6d314612c",
         "EV-33717672cb5e8004",
         "EV-83b2e8f7fe679bc3",
+        "EV-e35c6eb8ecc635d5",
         "EV-129ffa6be41bb485",
         "EV-d04d03b37046f0ad",
         "EV-8f1b01897707b941",
@@ -1276472,7 +1277145,7 @@
         "HW-a033b945449628d5"
       ],
       "firstSeen": "2025-08-27",
-      "lastSeen": "2026-12-09"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "TX-ai_market_subcategory-financial_services",
@@ -1279171,7 +1279844,7 @@
         "HW-19692cd9428f2e0f"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "TX-ai_market_application-models",
@@ -1285969,6 +1286642,7 @@
       "typeLabel": "技术",
       "valueId": "agentic_execution",
       "eventIds": [
+        "EV-72470b0ab117b253",
         "EV-d9f7c85e5b3fa1ff",
         "EV-e2819759f45780b8",
         "EV-1195205dd1ae16ad",
@@ -1286686,6 +1287360,7 @@
         "EV-c17f5a364ed6a3ac"
       ],
       "entityIds": [
+        "EN-e7cac2d601f70c12",
         "EN-e95d52cb04144773",
         "EN-35a5b1a4f0adbc2e",
         "EN-b92231fc15698337",
@@ -1303490,6 +1304165,106 @@
       "viewpoints": []
     },
     {
+      "id": "EN-b0881a6a482cfc44",
+      "name": "冰狐互娱即",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-770748053829cec5"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-23",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-770748053829cec5"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-770748053829cec5",
+          "dataDate": "2026-12-23",
+          "date": "2026-12-20",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "in_progress",
+          "statusLabel": "进行中",
+          "title": "冰狐互娱即将完成 1900 万元 B 轮融资，借力AI游戏研发",
+          "displayTags": [],
+          "entityIds": [
+            "EN-b0881a6a482cfc44",
+            "EN-b3e02bca266ffcbe"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
+      "id": "EN-b3e02bca266ffcbe",
+      "name": "冰狐互娱即将",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-770748053829cec5"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-20",
+      "lastSeen": "2026-12-23",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-770748053829cec5"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-770748053829cec5",
+          "dataDate": "2026-12-23",
+          "date": "2026-12-20",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "in_progress",
+          "statusLabel": "进行中",
+          "title": "冰狐互娱即将完成 1900 万元 B 轮融资，借力AI游戏研发",
+          "displayTags": [],
+          "entityIds": [
+            "EN-b0881a6a482cfc44",
+            "EN-b3e02bca266ffcbe"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
       "id": "EN-36e7b65ca553a198",
       "name": "博登智能",
       "entityType": "organization_candidate",
@@ -1313580,7 +1314355,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-18",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1313596,7 +1314371,7 @@
       "timeline": [
         {
           "id": "EV-9d31454beaf579d2",
-          "dataDate": "2026-12-22",
+          "dataDate": "2026-12-23",
           "date": "2026-12-18",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1314371,7 +1315146,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-16",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1314387,7 +1315162,7 @@
       "timeline": [
         {
           "id": "EV-7c82cd9f902f4894",
-          "dataDate": "2026-12-22",
+          "dataDate": "2026-12-23",
           "date": "2026-12-16",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1317561,8 +1318336,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
-        "TX-technology-agentic_execution"
+        "TX-technology-agentic_execution",
+        "TX-use_case-security_operations"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-07-29",
@@ -1324282,7 +1325057,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1324298,7 +1325073,7 @@
       "timeline": [
         {
           "id": "EV-5891cf7cae71d88b",
-          "dataDate": "2026-12-22",
+          "dataDate": "2026-12-23",
           "date": "2026-12-17",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1363399,8 +1364174,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-embodied_ai",
-        "TX-technology-agentic_execution"
+        "TX-technology-agentic_execution",
+        "TX-technology-embodied_ai"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-07-18",
@@ -1380681,7 +1381456,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [],
@@ -1380697,7 +1381472,7 @@
       "timeline": [
         {
           "id": "EV-8373f30c68f34e35",
-          "dataDate": "2026-12-22",
+          "dataDate": "2026-12-23",
           "date": "2026-12-21",
           "eventType": "capital_investment",
           "eventTypeLabel": "资本性投资",
@@ -1450453,8 +1451228,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
@@ -1458878,8 +1459653,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
+        "TX-technology-embodied_ai",
         "TX-use_case-software_development",
         "TX-product_form-chip_accelerator",
         "TX-product_form-enterprise_software_platform",
@@ -1463150,6 +1463925,7 @@
         "EV-3a704c40204ecfd9",
         "EV-94e0afb44c320c99",
         "EV-777eb5b7783b71fb",
+        "EV-e35c6eb8ecc635d5",
         "EV-0f241385f0cd6c2d",
         "EV-bbb3ed2040b40e3f",
         "EV-d2247eeac1478994",
@@ -1463584,9 +1464360,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
         "TX-technology-embodied_ai",
-        "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-guardrails_safety",
         "TX-use_case-software_development",
@@ -1463651,7 +1464427,7 @@
         "EN-da20c5952dba19d8"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "relationIds": [
         "REL2-6460871b6d621283",
         "REL2-02bdd133e9353ff7",
@@ -1463879,6 +1464655,7 @@
           "EV-3a704c40204ecfd9"
         ],
         "partnerships": [
+          "EV-e35c6eb8ecc635d5",
           "EV-0f241385f0cd6c2d",
           "EV-bbb3ed2040b40e3f",
           "EV-d2247eeac1478994",
@@ -1464256,6 +1465033,32 @@
         ]
       },
       "timeline": [
+        {
+          "id": "EV-e35c6eb8ecc635d5",
+          "dataDate": "2026-12-23",
+          "date": "2026-12-23",
+          "eventType": "partnership",
+          "eventTypeLabel": "合作",
+          "eventGroup": "商业合作",
+          "status": "announced",
+          "statusLabel": "已公布",
+          "title": "OpenAI 金融版 ChatGPT 升级接入 GPT-6.3 Astra：强化金融推理与检索能力，新增多项工具",
+          "displayTags": [
+            {
+              "dimensionId": "industry",
+              "dimensionName": "行业",
+              "id": "financial_services",
+              "name": "金融服务",
+              "entityIds": [],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            }
+          ],
+          "entityIds": [
+            "EN-7d3194f79e645c42",
+            "EN-c70eca6b0f88f44d"
+          ]
+        },
         {
           "id": "EV-77f790b4daa1a2c8",
           "dataDate": "2026-12-22",
@@ -1485375,8 +1486178,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
         "TX-target_user-developer",
@@ -1486951,8 +1487754,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-product_form-model",
         "TX-target_user-public_sector_user"
       ],
@@ -1494388,6 +1495191,108 @@
       "viewpoints": []
     },
     {
+      "id": "EN-fb49e8d8ca133980",
+      "name": "Backed by Plural",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-be693841d453f41b"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-be693841d453f41b"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-be693841d453f41b",
+          "dataDate": "2026-12-23",
+          "date": "2026-12-21",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "completed",
+          "statusLabel": "已完成",
+          "title": "Desert Ant Labs 获 Plural 和 Relentless 支持，融资 €21M 以重塑 AI 经济模式",
+          "displayTags": [],
+          "entityIds": [
+            "EN-9bbb7fe7e12916ce",
+            "EN-fb49e8d8ca133980",
+            "EN-7bf8d121771437b5"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
+      "id": "EN-9bbb7fe7e12916ce",
+      "name": "Backed by Plural and Relentless",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-be693841d453f41b"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-be693841d453f41b"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-be693841d453f41b",
+          "dataDate": "2026-12-23",
+          "date": "2026-12-21",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "completed",
+          "statusLabel": "已完成",
+          "title": "Desert Ant Labs 获 Plural 和 Relentless 支持，融资 €21M 以重塑 AI 经济模式",
+          "displayTags": [],
+          "entityIds": [
+            "EN-9bbb7fe7e12916ce",
+            "EN-fb49e8d8ca133980",
+            "EN-7bf8d121771437b5"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
       "id": "EN-04468f769adbb15b",
       "name": "Backflip AI",
       "entityType": "organization_candidate",
@@ -1496219,8 +1497124,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
         "TX-target_user-developer",
@@ -1523611,8 +1524516,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-product_form-model"
       ],
       "relatedEntityIds": [],
@@ -1525676,8 +1526581,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
-        "TX-technology-agentic_execution"
+        "TX-technology-agentic_execution",
+        "TX-use_case-security_operations"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-10-06",
@@ -1530198,8 +1531103,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
+        "TX-technology-embodied_ai",
         "TX-use_case-software_development",
         "TX-product_form-model",
         "TX-use_case-research_discovery",
@@ -1538192,6 +1539097,55 @@
       "viewpoints": []
     },
     {
+      "id": "EN-19b7b6c36da42bb0",
+      "name": "Dutch AI startup Desert Ant Labs",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-3401feb72a59d1d6"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-3401feb72a59d1d6"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-3401feb72a59d1d6",
+          "dataDate": "2026-12-23",
+          "date": "2026-12-21",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "pending_verification",
+          "statusLabel": "待核验",
+          "title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+          "displayTags": [],
+          "entityIds": [
+            "EN-19b7b6c36da42bb0"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
       "id": "EN-f4f81a0f6378eced",
       "name": "Dutch photonics startup Photon Bridge",
       "entityType": "organization_candidate",
@@ -1538722,6 +1539676,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-72470b0ab117b253",
         "EV-00306e6245aa9b68"
       ],
       "viewpointIds": [],
@@ -1538731,10 +1539686,12 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "relationIds": [],
       "groupedEventIds": {
-        "fundingAcquisition": [],
+        "fundingAcquisition": [
+          "EV-72470b0ab117b253"
+        ],
         "deployments": [],
         "partnerships": [],
         "productsServices": [
@@ -1538746,8 +1539703,36 @@
       },
       "timeline": [
         {
+          "id": "EV-72470b0ab117b253",
+          "dataDate": "2026-12-23",
+          "date": "2026-12-22",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "pending_verification",
+          "statusLabel": "待核验",
+          "title": "受《指环王》启发的 Earendil 为开源 AI 智能体融资 €23 million",
+          "displayTags": [
+            {
+              "dimensionId": "technology",
+              "dimensionName": "技术",
+              "id": "agentic_execution",
+              "name": "智能体",
+              "entityIds": [
+                "EN-e7cac2d601f70c12"
+              ],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            }
+          ],
+          "entityIds": [
+            "EN-03be000a0e6680fe",
+            "EN-e7cac2d601f70c12"
+          ]
+        },
+        {
           "id": "EV-00306e6245aa9b68",
-          "dataDate": "2026-12-22",
+          "dataDate": "2026-12-23",
           "date": "2026-12-21",
           "eventType": "product_release",
           "eventTypeLabel": "产品发布",
@@ -1552786,8 +1553771,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
-        "TX-technology-agentic_execution"
+        "TX-technology-agentic_execution",
+        "TX-use_case-security_operations"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-08",
@@ -1555070,8 +1556055,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
-        "TX-technology-agentic_execution"
+        "TX-technology-agentic_execution",
+        "TX-use_case-security_operations"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-10-05",
@@ -1563454,8 +1564439,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
-        "TX-technology-agentic_execution"
+        "TX-technology-agentic_execution",
+        "TX-use_case-security_operations"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-06-08",
@@ -1566962,9 +1567947,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
         "TX-technology-embodied_ai",
-        "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-product_form-end_user_application",
@@ -1578149,9 +1579134,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
         "TX-technology-embodied_ai",
-        "TX-technology-agentic_execution",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
         "TX-product_form-model",
@@ -1588044,8 +1589029,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-embodied_ai",
-        "TX-technology-agentic_execution"
+        "TX-technology-agentic_execution",
+        "TX-technology-embodied_ai"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-01",
@@ -1595860,7 +1596845,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-06-30",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-23",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1595877,7 +1596862,7 @@
       "timeline": [
         {
           "id": "EV-a439f56784e10960",
-          "dataDate": "2026-12-20",
+          "dataDate": "2026-12-23",
           "date": "2026-12-18",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1596296,8 +1597281,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
+        "TX-technology-embodied_ai",
         "TX-product_form-end_user_application",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
@@ -1598081,8 +1599066,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-use_case-software_development",
         "TX-product_form-model",
         "TX-industry-financial_services",
@@ -1627320,6 +1628305,70 @@
       "viewpoints": []
     },
     {
+      "id": "EN-e7cac2d601f70c12",
+      "name": "Lord of the Rings-inspired Earendil",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-72470b0ab117b253"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-technology-agentic_execution"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-72470b0ab117b253"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-72470b0ab117b253",
+          "dataDate": "2026-12-23",
+          "date": "2026-12-22",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "pending_verification",
+          "statusLabel": "待核验",
+          "title": "受《指环王》启发的 Earendil 为开源 AI 智能体融资 €23 million",
+          "displayTags": [
+            {
+              "dimensionId": "technology",
+              "dimensionName": "技术",
+              "id": "agentic_execution",
+              "name": "智能体",
+              "entityIds": [
+                "EN-e7cac2d601f70c12"
+              ],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            }
+          ],
+          "entityIds": [
+            "EN-03be000a0e6680fe",
+            "EN-e7cac2d601f70c12"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
       "id": "EN-1ec1b8fdca3f51bc",
       "name": "Louis v. SafeRent Solutions",
       "entityType": "organization_candidate",
@@ -1630549,8 +1631598,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
-        "TX-technology-agentic_execution"
+        "TX-technology-agentic_execution",
+        "TX-use_case-security_operations"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-07-27",
@@ -1643747,8 +1644796,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-product_form-model",
         "TX-industry-manufacturing",
         "TX-target_user-business_user",
@@ -1656339,7 +1657388,7 @@
         "EN-b57c95289680078c"
       ],
       "firstSeen": "2026-05-07",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "relationIds": [
         "REL2-043910685537ede7",
         "REL2-6099c03394d4a343",
@@ -1656395,7 +1657444,7 @@
       "timeline": [
         {
           "id": "EV-8373f30c68f34e35",
-          "dataDate": "2026-12-22",
+          "dataDate": "2026-12-23",
           "date": "2026-12-21",
           "eventType": "capital_investment",
           "eventTypeLabel": "资本性投资",
@@ -1664725,8 +1665774,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
         "TX-product_form-security_software",
@@ -1664867,8 +1665916,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
         "TX-product_form-security_software",
@@ -1672040,9 +1673089,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
         "TX-technology-embodied_ai",
-        "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
@@ -1689110,6 +1690159,7 @@
         "EV-8abf5adc3e72fbb8",
         "EV-3a704c40204ecfd9",
         "EV-777eb5b7783b71fb",
+        "EV-e35c6eb8ecc635d5",
         "EV-c5be1ca1072f5c60",
         "EV-1b3b7ad66d2a9a05",
         "EV-8e56fdb3485ef7f2",
@@ -1689579,8 +1690629,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-guardrails_safety",
         "TX-technology-code_generation",
@@ -1689647,7 +1690697,7 @@
         "EN-b9db1ff13ae8496e"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "relationIds": [
         "REL2-59587a82f0b820bc",
         "REL2-39c721b66f466667",
@@ -1689876,6 +1690926,7 @@
           "EV-3a704c40204ecfd9"
         ],
         "partnerships": [
+          "EV-e35c6eb8ecc635d5",
           "EV-c5be1ca1072f5c60",
           "EV-1b3b7ad66d2a9a05",
           "EV-8e56fdb3485ef7f2",
@@ -1690317,6 +1691368,32 @@
         ]
       },
       "timeline": [
+        {
+          "id": "EV-e35c6eb8ecc635d5",
+          "dataDate": "2026-12-23",
+          "date": "2026-12-23",
+          "eventType": "partnership",
+          "eventTypeLabel": "合作",
+          "eventGroup": "商业合作",
+          "status": "announced",
+          "statusLabel": "已公布",
+          "title": "OpenAI 金融版 ChatGPT 升级接入 GPT-6.3 Astra：强化金融推理与检索能力，新增多项工具",
+          "displayTags": [
+            {
+              "dimensionId": "industry",
+              "dimensionName": "行业",
+              "id": "financial_services",
+              "name": "金融服务",
+              "entityIds": [],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            }
+          ],
+          "entityIds": [
+            "EN-7d3194f79e645c42",
+            "EN-c70eca6b0f88f44d"
+          ]
+        },
         {
           "id": "EV-79910c6af085d23f",
           "dataDate": "2026-12-22",
@@ -1721463,7 +1722540,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-21",
-      "lastSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [],
@@ -1721479,7 +1722556,7 @@
       "timeline": [
         {
           "id": "EV-00306e6245aa9b68",
-          "dataDate": "2026-12-22",
+          "dataDate": "2026-12-23",
           "date": "2026-12-21",
           "eventType": "product_release",
           "eventTypeLabel": "产品发布",
@@ -1725863,8 +1726940,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
+        "TX-technology-embodied_ai",
         "TX-industry-healthcare_life_sciences",
         "TX-industry-media_entertainment",
         "TX-technology-multimodal"
@@ -1729654,8 +1730731,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
         "TX-target_user-business_user",
@@ -1734034,8 +1735111,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-product_form-security_software"
       ],
       "relatedEntityIds": [],
@@ -1735527,6 +1736604,57 @@
           "displayTags": [],
           "entityIds": [
             "EN-682fbae20f3428bc"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
+      "id": "EN-7bf8d121771437b5",
+      "name": "Relentless",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-be693841d453f41b"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-23",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-be693841d453f41b"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-be693841d453f41b",
+          "dataDate": "2026-12-23",
+          "date": "2026-12-21",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "completed",
+          "statusLabel": "已完成",
+          "title": "Desert Ant Labs 获 Plural 和 Relentless 支持，融资 €21M 以重塑 AI 经济模式",
+          "displayTags": [],
+          "entityIds": [
+            "EN-9bbb7fe7e12916ce",
+            "EN-fb49e8d8ca133980",
+            "EN-7bf8d121771437b5"
           ]
         }
       ],
@@ -1742182,8 +1743310,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-deployment_model-hybrid"
       ],
       "relatedEntityIds": [],
@@ -1742610,8 +1743738,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-industry-healthcare_life_sciences",
         "TX-industry-food_hospitality",
         "TX-industry-financial_services",
@@ -1744471,8 +1745599,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
-        "TX-technology-agentic_execution"
+        "TX-technology-agentic_execution",
+        "TX-use_case-security_operations"
       ],
       "relatedEntityIds": [
         "EN-d5b8915a8c232010",
@@ -1751338,6 +1752466,55 @@
             "EN-bbdefa2950f49882",
             "EN-9fbf261b62c1d7c0",
             "EN-8d4321d936320802"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
+      "id": "EN-d2f18f0f9334e825",
+      "name": "SAP looks",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-fa02db85f7fa56da"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-22",
+      "lastSeen": "2026-12-23",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-fa02db85f7fa56da"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-fa02db85f7fa56da",
+          "dataDate": "2026-12-23",
+          "date": "2026-12-22",
+          "eventType": "acquisition",
+          "eventTypeLabel": "并购",
+          "eventGroup": "融资与并购",
+          "status": "completed",
+          "statusLabel": "已完成",
+          "title": "SAP 拟收购法国 AI 初创公司 Pigment，此前其完成 €233 million E 轮融资",
+          "displayTags": [],
+          "entityIds": [
+            "EN-d2f18f0f9334e825"
           ]
         }
       ],
@@ -1780903,7 +1782080,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-09",
-      "lastSeen": "2026-12-20",
+      "lastSeen": "2026-12-23",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1780920,7 +1782097,7 @@
       "timeline": [
         {
           "id": "EV-a439f56784e10960",
-          "dataDate": "2026-12-20",
+          "dataDate": "2026-12-23",
           "date": "2026-12-18",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1786279,8 +1787456,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-industry-healthcare_life_sciences",
         "TX-use_case-software_development",
         "TX-industry-food_hospitality",
@@ -1800876,8 +1802053,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-industry-financial_services",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
@@ -1820556,7 +1821733,7 @@
     "coverage": {
       "startDate": "2017-09-07",
       "endDate": "2027-09-30",
-      "distinctDataDays": 207,
+      "distinctDataDays": 208,
       "dataBatchesByMonth": {
         "2026-05": 8,
         "2026-06": 30,
@@ -1820565,12 +1821742,12 @@
         "2026-09": 26,
         "2026-10": 31,
         "2026-11": 28,
-        "2026-12": 22
+        "2026-12": 23
       }
     },
     "counts": {
-      "entities": 4518,
-      "organizations": 3275,
+      "entities": 4526,
+      "organizations": 3283,
       "products": 1021,
       "people": 222,
       "taxonomyNodes": 113,
@@ -1854541,10 +1855718,10 @@
   ],
   "monitoringFunnel": [
     {
-      "data_date": "2026-12-22",
-      "funnel_id": "LF-5b0707acca24d20c",
+      "data_date": "2026-12-23",
+      "funnel_id": "LF-61241ef75a133242",
       "lens": "fde",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "monitoring_paths": [],
       "raw_documents": 0,
       "original_sources": 0,
@@ -1854558,32 +1855735,31 @@
         "observation_rate": 1,
         "event_conversion_rate": 1
       },
-      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-22/monitoring-funnel.json"
+      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-23/monitoring-funnel.json"
     },
     {
-      "data_date": "2026-12-22",
-      "funnel_id": "LF-076452fb76e335a0",
+      "data_date": "2026-12-23",
+      "funnel_id": "LF-1c07597509be5df3",
       "lens": "hardware",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "monitoring_paths": [],
-      "raw_documents": 13,
-      "original_sources": 13,
-      "valid_claims": 2,
+      "raw_documents": 10,
+      "original_sources": 10,
+      "valid_claims": 0,
       "observations": 0,
-      "canonical_events": 2,
+      "canonical_events": 0,
       "blocker_counts": {
         "event_not_ai_relevant": 7,
-        "opinion_without_source_bounded_event": 1,
-        "reviewed_source_lead_only": 1,
-        "no_source_bounded_event": 2
+        "no_source_bounded_event": 2,
+        "event_entity_unresolved": 1
       },
       "rates": {
         "original_source_rate": 1,
-        "valid_claim_rate": 0.15384615384615385,
-        "observation_rate": 0,
+        "valid_claim_rate": 0,
+        "observation_rate": 1,
         "event_conversion_rate": 1
       },
-      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-22/monitoring-funnel.json"
+      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-23/monitoring-funnel.json"
     }
   ],
   "community": [
