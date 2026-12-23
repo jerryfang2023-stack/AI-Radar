@@ -10,6 +10,7 @@ from urllib.parse import urlsplit
 
 from flask import g, jsonify, request
 from payment_service.pc_analytics import acquisition_channel, classified_sessions, new_registration
+from payment_service.pc_quality import READERS
 
 VERSION = "SEARCH-AI-GROWTH-V1"
 MEASUREMENT_VERSION = "GEO-MEASUREMENT-V2"
@@ -275,12 +276,14 @@ def traffic_summary(conn, start, now, tracking_since):
     sessions, totals, trend = {}, {"sessions": 0, "searchSessions": 0, "aiSessions": 0, "unattributedSessions": 0, "pageViews": 0}, {}
     conn.execute("PRAGMA query_only=ON")
     rows = conn.execute(
-        "SELECT * FROM classified_analytics_events WHERE platform='pc' AND julianday(occurred_at)>=julianday(?) "
+        "SELECT e.*, n.ip_tag, n.country_code, c.analytics_id IS NOT NULL AS cloud_network "
+        "FROM classified_analytics_events e LEFT JOIN pc_page_network n ON n.analytics_id=e.id "
+        "LEFT JOIN pc_cloud_pages c ON c.analytics_id=e.id WHERE platform='pc' AND julianday(occurred_at)>=julianday(?) "
         "AND julianday(occurred_at)<=julianday(?) ORDER BY julianday(occurred_at),id",
         (max(start, parsed(tracking_since) or start).isoformat(), now.isoformat()))
     conversions = set()
     for identity, events, pages, props, kind in classified_sessions(rows):
-        if kind != 'ordinary':
+        if kind not in READERS:
             continue
         source, medium = props.get("trafficSource"), props.get("trafficMedium")
         valid = acquisition_channel(props) or (medium, source) in {

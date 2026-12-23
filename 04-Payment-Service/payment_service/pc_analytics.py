@@ -1,7 +1,8 @@
 """PC acquisition aggregates. No raw identities, IPs or user agents in output/storage."""
 import json
 import re
-from collections import defaultdict
+from collections import defaultdict, Counter
+from payment_service.pc_quality import READERS, coordinated_visits, field, has_engagement, rotating_scan
 from datetime import datetime, timedelta, timezone
 
 TAG = re.compile(r'^[a-z][a-z0-9_-]{0,47}$', re.I)
@@ -15,7 +16,7 @@ def tag(value, fallback=''):
 
 SEARCH_SOURCES = {'google', 'bing', 'baidu'}
 AI_SOURCES = {'chatgpt', 'perplexity', 'copilot', 'gemini', 'deepseek', 'doubao', 'kimi', 'qwen'}
-GROUPS = ('ordinary', 'search_crawler', 'ai_crawler', 'suspected_automation')
+GROUPS = ('ordinary', 'search_crawler', 'ai_crawler', 'suspected_automation', 'engaged')
 SEARCH_BOT = re.compile(
     r'\b(?:googlebot|googleother|bingbot|bingpreview|baiduspider|sogou(?:\s+web)?\s+spider|'
     r'360spider|yisouspider|yandex(?:bot|renderresourcesbot)|duckduckbot|applebot|slurp)\b', re.I)
@@ -76,7 +77,8 @@ def sanitize(properties, user_agent='', server=False):
     return result
 
 
-def classified_sessions(rows):
+def classified_sessions(rows, signals=None):
+    records = []
     sessions = defaultdict(list)
     for row in rows:
         if row['platform'] == 'pc':
@@ -105,6 +107,7 @@ def classified_sessions(rows):
             if right-left+1 >= 30 and len({r['page_path'] for r in pages[left:right+1]}) >= 20:
                 rapid = True
                 break
+        reason = None
         if props.get('trafficSource') == 'internal' and props.get('trafficMedium') == 'test':
             kind = 'internal'
         elif 'ai_crawler' in labels:
@@ -113,8 +116,22 @@ def classified_sessions(rows):
             kind = 'search_crawler'
         elif rapid or labels.intersection(('automation', 'declared_crawler')) or any(p.get('automationHint') is True for p in data):
             kind = 'suspected_automation'
+            reason = 'rapid' if rapid else 'agent'
+        elif rotating_scan(pages, times):
+            kind, reason = 'suspected_automation', 'rotating_scan'
+        elif has_engagement(events, data, times):
+            kind = 'engaged'
         else:
             kind = 'ordinary'
+        records.append((identity, events, pages, props, kind, reason))
+    flagged = coordinated_visits(records)
+    for identity, events, pages, props, kind, reason in records:
+        if identity in flagged:
+            kind, reason = 'suspected_automation', flagged[identity]
+        if signals is not None:
+            if reason:
+                signals[reason] += len(pages)
+            signals['cloud'] += sum(bool(field(page,'cloud_network')) for page in pages)
         yield identity, events, pages, props, kind
 
 
@@ -131,6 +148,7 @@ def acquisition_summary(rows):
     countries = {}
     channels, first_channels, daily, quality = {}, {}, {}, {}
     conversions = set()
+    signals = Counter()
 
     def item(mapping, key, fields):
         return mapping.setdefault(key, {**fields, '_visitors':set(), '_sessions':set(), '_registrations':set(), 'pageViews':0})
@@ -151,7 +169,7 @@ def acquisition_summary(rows):
         item(quality, key, {'key': key})
     for key in ('seo', 'geo'):
         item(acquisition, key, {'key': key})
-    for identity, events, pages, props, kind in classified_sessions(rows):
+    for identity, events, pages, props, kind in classified_sessions(rows, signals):
         source, medium, campaign, host = channel(props)
         first_source, first_medium, first_campaign, first_host = channel(props, True)
         visitor, session = identity
@@ -159,7 +177,7 @@ def acquisition_summary(rows):
         f = item(first_channels, (first_source,first_medium,first_campaign,first_host,kind), {'source':first_source,'medium':first_medium,'campaign':first_campaign,'referralHost':first_host,'trafficType':kind})
         q = item(quality, kind, {'key':kind})
         targets = [c, f, q]
-        key = acquisition_channel(props) if kind == 'ordinary' else None
+        key = acquisition_channel(props) if kind in READERS else None
         if key:
             targets.extend((acquisition[key], item(platforms, (key, source), {'key': key, 'source': source})))
         for target in targets:
@@ -167,7 +185,7 @@ def acquisition_summary(rows):
         for page in pages:
             # All groups must be de-duplicated independently, not summed.
             code = page['country_code'] or 'ZZ'
-            for group in ('all', kind):
+            for group in (('all', kind, 'readers') if kind in READERS else ('all', kind)):
                 region = item(countries, (code, group), {'country':code, 'trafficType':group})
                 count(region, visitor, identity, 1)
                 ips = region.setdefault('_ips', set())
@@ -192,7 +210,7 @@ def acquisition_summary(rows):
         region['uniqueIPs'] = len(region['_ips'])
     groups = {row['key']: row for row in finish(quality)}
     return {
-        'version': 'PC-ACQUISITION-2', 'channels': finish(channels),
+        'version': 'PC-ACQUISITION-3', 'signals':dict(signals), 'channels': finish(channels),
         'countries': sorted(({k:v for k,v in r.items() if k != 'registrations'} for r in finish(countries)),
                             key=lambda r: (-r['uniqueIPs'], -r['pageViews'], r['country'])),
         'firstChannels': finish(first_channels), 'daily': finish(daily),

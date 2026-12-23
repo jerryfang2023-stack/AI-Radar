@@ -31,7 +31,7 @@ def test_log_backfill_is_conservative_and_idempotent(client, tmp_path):
         growth = traffic_summary(db, start, now + timedelta(minutes=1), start.isoformat())
         assert growth['totals']['searchSessions'] == 1
     report = client.get('/api/v1/analytics/summary?platform=pc').get_json()['pcAcquisition']
-    assert [r['sessions'] for r in report['quality']] == [1,1,1,0]
+    assert [r['sessions'] for r in report['quality']] == [1,1,1,0,0]
     assert report['acquisition'][0]['sessions'] == 1
 
 

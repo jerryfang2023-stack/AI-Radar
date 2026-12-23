@@ -84,7 +84,7 @@
   }
   const sources = {wechat:'微信',xiaohongshu:'小红书',partner:'合作伙伴',internal:'内部',unattributed:'来源未知',other:'其他外部网站',google:'Google',baidu:'百度',bing:'Bing',chatgpt:'ChatGPT',perplexity:'Perplexity',deepseek:'DeepSeek',gemini:'Gemini',copilot:'Copilot',doubao:'豆包',kimi:'Kimi',qwen:'通义千问'};
   const media = {group:'社群',official_account:'公众号',moments:'朋友圈',social:'社交内容',referral:'推荐',test:'测试',organic_search:'自然搜索',ai_referral:'AI 引荐',other_referral:'外部引荐',campaign:'推广',unattributed:'未识别'};
-  const types = {ordinary:'真人候选',search_crawler:'搜索引擎爬虫',ai_crawler:'AI 爬虫',suspected_automation:'其他自动化',internal:'内部测试'};
+  const types = {engaged:'高可信访问',ordinary:'普通候选',search_crawler:'搜索引擎爬虫',ai_crawler:'AI 爬虫',suspected_automation:'疑似自动化',internal:'内部测试'};
   function renderOutcomes(report) {
     const labels = {seo:'SEO · 自然搜索', geo:'GEO · AI 引荐'};
     const row = (label, r) => `<tr><td>${escapeHtml(label)}</td><td>${number(r.visitors)}</td><td>${number(r.sessions)}</td><td>${number(r.pageViews)}</td><td>${number(r.registrations)}</td><td>${r.visitors ? percent(r.registrations / r.visitors) : '—'}</td></tr>`;
@@ -122,11 +122,17 @@
     panel.hidden = !pcAcquisition;
     if (!pcAcquisition) return;
     const selected = $('[data-pc-type]').value;
-    const visible = rows => (rows || []).filter(r => selected === 'all' || r.trafficType === selected);
-    $('[data-pc-quality]').innerHTML = (pcAcquisition.quality || []).map(r =>
+    const visible = rows => (rows || []).filter(r => selected === 'all' || r.trafficType === selected || (selected === 'readers' && ['ordinary','engaged'].includes(r.trafficType)));
+    $('[data-pc-quality]').innerHTML = [...(pcAcquisition.quality || [])].sort((a,b) => Number(b.key === 'engaged') - Number(a.key === 'engaged')).map(r =>
       `<article class="aa-platform"><span>${escapeHtml(types[r.key] || r.key)}</span><strong>${number(r.pageViews)} 浏览</strong><small>${number(r.visitors)} 访客 · ${number(r.sessions)} 会话</small></article>`
     ).join('');
     $('[data-pc-internal]').textContent = pcAcquisition.internal ? `本期内部测试 ${number(pcAcquisition.internal.pageViews)} 次浏览。` : '';
+    const evidence = pcAcquisition.signals;
+    const reasons = {agent:'自动化标记',rapid:'高频翻页',rotating_scan:'高速跨页扫描',uniform_sweep:'相同窗口批量访问',catalog_sweep:'分散遍历目录'};
+    $('[data-pc-signals]').textContent = evidence
+      ? '疑似自动化（浏览次数）  ' + Object.entries(reasons).map(([key,label]) => label + ' ' + number(evidence[key] || 0)).join(' · ')
+        + '。另有 ' + number(evidence.cloud || 0) + ' 次浏览来自已知云网络，可能与各组重合。'
+      : '';
     renderOutcomes(pcAcquisition);
     renderCountries((pcAcquisition.countries || []).filter(row => row.trafficType === selected));
     const table = (rows, daily=false) => rows.length ? `<div style="overflow-x:auto"><table style="width:100%;text-align:left;white-space:nowrap"><thead><tr>${daily?'<th>日期</th>':''}<th>渠道 / 活动</th><th>分组</th><th>访客</th><th>会话</th><th>浏览</th><th>新注册</th></tr></thead><tbody>${rows.map(r => `<tr>${daily?`<td>${escapeHtml(r.date)}</td>`:''}<td>${escapeHtml(r.source==='other' && r.referralHost ? r.referralHost : (sources[r.source]||r.source))} / ${escapeHtml(media[r.medium]||r.medium)}${r.campaign?`<br><small>${escapeHtml(r.campaign)}</small>`:''}</td><td>${escapeHtml(types[r.trafficType]||r.trafficType)}</td><td>${number(r.visitors)}</td><td>${number(r.sessions)}</td><td>${number(r.pageViews)}</td><td>${number(r.registrations)}</td></tr>`).join('')}</tbody></table></div>` : '<p class="aa-empty">当前筛选暂无访问记录。</p>';
@@ -202,7 +208,7 @@
   function clearSession() {
     pcAcquisition = null;
     $('[data-pc-acquisition]')?.setAttribute('hidden','');
-    for (const name of ['pc-quality','pc-outcomes','pc-internal','pc-countries','pc-channels','pc-daily','channel-link-output']) if ($('[data-'+name+']')) $('[data-'+name+']').textContent='';
+    for (const name of ['pc-quality','pc-signals','pc-outcomes','pc-internal','pc-countries','pc-channels','pc-daily','channel-link-output']) if ($('[data-'+name+']')) $('[data-'+name+']').textContent='';
     state.requestId += 1; state.started = false;
     activeController?.abort(); activeController = null;
     for (const name of ["kpis", "trend-chart", "funnel", "registration-failures", "top-pages", "top-content", "platforms"]) $("[data-" + name + "]").innerHTML = "";

@@ -237,6 +237,8 @@ def init_schema(conn):
             FOREIGN KEY(user_id) REFERENCES users(id)
         );
         CREATE INDEX IF NOT EXISTS idx_content_access_recent ON content_access_events(ip_hash, created_at DESC);
+        CREATE INDEX IF NOT EXISTS idx_content_access_account ON content_access_events(user_id, created_at DESC)
+            WHERE decision='ALLOW' AND user_id IS NOT NULL;
         CREATE TABLE IF NOT EXISTS risk_actions (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
             actor_hash TEXT NOT NULL,
@@ -315,7 +317,10 @@ def register_routes(app, *, db, membership, user_by_id, fulfill_order, complete_
     sender = VerificationSender(app.config)
 
     def client_ip():
-        return (request.headers.get("X-Forwarded-For") or request.remote_addr or "unknown").split(",")[0].strip()
+        # Only the loopback reverse proxy sets the peer address. Client-supplied forwarding chains are not authoritative.
+        if request.remote_addr in ("127.0.0.1", "::1"):
+            return request.headers.get("X-Real-IP") or request.remote_addr
+        return request.remote_addr or "unknown"
 
     def cookie_options():
         return {
@@ -965,6 +970,28 @@ def register_routes(app, *, db, membership, user_by_id, fulfill_order, complete_
             conn.commit()
         return private_json({"following":True})
 
+    def distinct_retry(conn, uid, kind, resource, now):
+        # Across sessions and networks, count only successfully opened, distinct canonical resources.
+        # Use the latest access per resource. Reopening something recently read uses no new slot.
+        windows = ((60, 30), (600, 120))
+        previous = conn.execute(
+            """SELECT resource_type,resource_id,MAX(created_at) AS last_seen
+               FROM content_access_events WHERE user_id=? AND decision='ALLOW' AND created_at>?
+               GROUP BY resource_type,resource_id ORDER BY last_seen DESC""",
+            (uid, iso(now-timedelta(seconds=windows[-1][0])))).fetchall()
+        waits = []
+        for seconds, limit in windows:
+            if len(previous) < limit:
+                continue
+            cutoff = iso(now-timedelta(seconds=seconds))
+            if previous[limit-1]['last_seen'] <= cutoff:
+                continue
+            if any(r['resource_type']==kind and r['resource_id']==resource and r['last_seen']>cutoff for r in previous):
+                continue
+            last_seen = datetime.fromisoformat(previous[limit-1]['last_seen'])
+            waits.append(max(1, seconds-int((now-last_seen).total_seconds())))
+        return max(waits, default=0)
+
     @app.get("/api/v1/content/<kind>/<resource_id>")
     def protected_content(kind, resource_id):
         path = resource_path(kind, resource_id)
@@ -985,14 +1012,19 @@ def register_routes(app, *, db, membership, user_by_id, fulfill_order, complete_
         now = utcnow()
         decision = "DENY"
         reason = "MEMBERSHIP_REQUIRED"
+        retry = 0
         with closing(db()) as conn:
+            conn.execute("BEGIN IMMEDIATE")
             recent = conn.execute("SELECT COUNT(*) FROM content_access_events WHERE ip_hash=? AND created_at>?", (ip_hash, iso(now - timedelta(minutes=1)))).fetchone()[0]
             if recent >= int(app.config["CONTENT_RATE_PER_MINUTE"]):
                 reason = "RATE_LIMITED"
             elif user and membership(user)["active"]:
-                decision, reason = "ALLOW", "ENTITLED"
+                retry = distinct_retry(conn, user['id'], kind, access_resource_id, now)
+                if retry:
+                    reason = "DISTINCT_CONTENT_LIMIT"
+                else:
+                    decision, reason = "ALLOW", "ENTITLED"
             elif not user:
-                conn.execute("BEGIN IMMEDIATE")
                 grant = conn.execute("SELECT * FROM content_sample_grants WHERE visitor_hash=?", (visitor_hash,)).fetchone()
                 if not grant:
                     conn.execute("INSERT INTO content_sample_grants(visitor_hash, resource_type, resource_id, granted_at) VALUES(?,?,?,?)", (visitor_hash, kind, access_resource_id, iso(now)))
@@ -1013,8 +1045,9 @@ def register_routes(app, *, db, membership, user_by_id, fulfill_order, complete_
                         seen.add(resource_id)
                         conn.execute("UPDATE entity_follows SET seen_ids=? WHERE user_id=? AND resource_id=?",(json.dumps(sorted(seen)),user["id"],record["resource_id"]))
                 conn.commit()
-        if reason == "RATE_LIMITED":
-            response = make_response(jsonify(error={"code": reason, "message": "访问较频繁，请稍后再试"}), 429)
+        if reason in ("RATE_LIMITED", "DISTINCT_CONTENT_LIMIT"):
+            response = make_response(jsonify(error={"code": "RATE_LIMITED", "message": "访问较频繁，请稍后再试"}), 429)
+            response.headers["Retry-After"] = str(retry or 60)
         elif decision != "ALLOW":
             response = make_response(jsonify(
                 error={"code": "MEMBERSHIP_REQUIRED", "message": "浏览权益已到期，请前往会员中心查看" if user else "注册后可继续浏览，会员可查看全部内容", "accessState": "expired" if user else "unregistered"},

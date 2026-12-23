@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="wavesight-ops-console-version" content="OPS-V3.14.0-country-traffic">
+  <meta name="wavesight-ops-console-version" content="OPS-V3.15.0-traffic-quality">
   <title>运营后台｜观澜 AI</title>
   <style>
     :root {
@@ -400,7 +400,7 @@
 <body class="page-operations-console">
   <main class="shell" data-ops-console tabindex="-1" hidden>
     <aside class="rail">
-      <div class="brand"><strong>观澜 AI</strong><span>WAVESIGHT AI</span><small>OPS V3.14.0</small></div>
+      <div class="brand"><strong>观澜 AI</strong><span>WAVESIGHT AI</span><small>OPS V3.15.0</small></div>
       <nav class="nav">
         <button type="button" data-tab="overview" aria-current="true"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7" cy="7" r="3"/><circle cx="17" cy="7" r="3"/><circle cx="7" cy="17" r="3"/><path d="M14 17h6"/></svg></span><span class="nav-text">总览</span></button>
         <button type="button" data-tab="quality"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 18V8l7 4 9-7v13"/><path d="M4 18h16"/></svg></span><span class="nav-text">数据质量</span></button>
@@ -476,7 +476,7 @@
           <div class="growth-toolbar" aria-label="统计周期"><button type="button" data-growth-days="7" aria-pressed="false">近 7 天</button><button type="button" data-growth-days="30" aria-pressed="true">近 30 天</button><button type="button" data-growth-days="90" aria-pressed="false">近 90 天</button><button type="button" data-growth-refresh>刷新</button></div>
           <p class="growth-status" data-growth-status role="status">登录后可查看</p>
           <div data-growth-content hidden>
-            <section class="growth-section"><h2>来源流量</h2><div class="growth-kpis" data-growth-kpis></div><div data-growth-trend></div><div data-growth-channels></div><p class="growth-note">仅统计 PC 真人候选会话，剔除已识别的爬虫、其他自动化和内部测试。注册按本次会话来源统计。</p></section>
+            <section class="growth-section"><h2>来源流量</h2><div class="growth-kpis" data-growth-kpis></div><div data-growth-trend></div><div data-growth-channels></div><p class="growth-note">仅统计 PC 真人候选会话，剔除已识别的爬虫、疑似自动化和内部测试。注册按本次会话来源统计。</p></section>
             <section class="growth-section"><h2>搜索表现</h2><div class="growth-card growth-google"><h3>Google Search Console</h3><p data-growth-google-state></p><p class="growth-note" data-growth-google-freshness></p><div class="growth-toolbar"><button type="button" data-growth-google="connect">连接 Google</button><button type="button" data-growth-google="sync">立即同步</button><button type="button" data-growth-google="disconnect">断开连接</button></div><p class="growth-note">每天北京时间 09:00 同步。Google 报表按太平洋日期统计，仅包含 PC 主站。</p><p class="growth-note" data-growth-google-message role="status"></p></div><div class="growth-grid" data-growth-search></div><p class="growth-note">平台报告按原平台口径展示，Google 日期为太平洋时间。</p><p><a href="https://search.google.com/search-console" target="_blank" rel="noopener noreferrer">Google Search Console ↗</a> · <a href="https://www.bing.com/webmasters/" target="_blank" rel="noopener noreferrer">Bing Webmaster Tools ↗</a> · <a href="https://ziyuan.baidu.com/" target="_blank" rel="noopener noreferrer">百度搜索资源平台 ↗</a></p></section>
             <section class="growth-section"><h2>AI 引用</h2><div class="growth-grid" data-growth-ai-platforms></div><p class="growth-note" data-growth-question-count></p><div data-growth-evaluations></div><p class="growth-note">引用率仅针对已录入的题库回答。</p></section>
             <section class="growth-section"><h2>收录与发布</h2><div class="growth-grid" data-growth-indexing></div><div class="growth-card" data-growth-health></div><p class="growth-note">更新通知已接收不代表收录或引用。</p></section>
@@ -545,14 +545,15 @@
                 <section class="aa-panel" data-pc-acquisition hidden>
                   <header class="aa-section-head compact"><div><p>PC ACQUISITION</p><h2>PC 渠道与访问质量</h2></div></header>
                   <div class="aa-platforms" data-pc-quality></div>
-                  <p>真人候选指未发现自动化线索的会话，可能包含未识别的抓取。内部测试单列。<span data-pc-internal></span></p>
+                  <p data-pc-signals></p>
+                  <p>高可信访问有注册或持续互动证据，普通候选仍可能包含抓取。两组合计用于 SEO 和 GEO 获客统计。<span data-pc-internal></span></p>
                   <h3>SEO 与 GEO 获客效果</h3>
                   <div data-pc-outcomes></div>
                   <p>按真人候选的本次会话来源统计，仅计有引荐或渠道标记的访问。注册率为服务端确认的新注册数除以去重访客数。跨渠道访客可能重合。</p>
                   <h3>访问来源</h3>
                   <div class="aa-controls">
                     <label>归因口径 <select data-pc-basis><option value="channels">本次会话来源</option><option value="firstChannels">首次来源</option></select></label>
-                    <label>访问分组 <select data-pc-type><option value="all">全部（保留原始统计）</option><option value="ordinary">真人候选</option><option value="search_crawler">搜索引擎爬虫</option><option value="ai_crawler">AI 爬虫</option><option value="suspected_automation">其他自动化</option><option value="internal">内部测试</option></select></label>
+                    <label>访问分组 <select data-pc-type><option value="all">全部（保留原始统计）</option><option value="readers">真人候选合计</option><option value="engaged">高可信访问</option><option value="ordinary">普通候选</option><option value="search_crawler">搜索引擎爬虫</option><option value="ai_crawler">AI 爬虫</option><option value="suspected_automation">疑似自动化</option><option value="internal">内部测试</option></select></label>
                   </div>
                   <h3>IP 来源国家与地区</h3>
                   <div data-pc-countries></div>
@@ -732,7 +733,7 @@
   <script src="data/pipeline-dashboard.js"></script>
   <script src="data/ops-console.js"></script>
   <script src="assets/operations-console.js?v=ops-390-growth-20261002"></script>
-  <script src="assets/application-analytics.js?v=regions-20261223"></script>
+  <script src="assets/application-analytics.js?v=quality-20261223"></script>
   <script src="assets/member-operations.js?v=ops-astra-20260912"></script>
   <script src="assets/search-growth.js?v=traffic-20261221"></script>
   <script src="assets/operations-auth.js?v=ops-astra-20260912"></script>

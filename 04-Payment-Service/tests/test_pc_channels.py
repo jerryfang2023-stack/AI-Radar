@@ -77,7 +77,7 @@ def test_acquisition_excludes_bots_keeps_evidence_and_deduplicates(client):
     assert client.post('/api/v1/auth/challenges/'+challenge['challengeId']+'/verify',
                        json={'code':challenge['testCode']}, headers=headers).status_code == 200
     report = client.get('/api/v1/analytics/summary?platform=pc').get_json()['pcAcquisition']
-    assert [q['pageViews'] for q in report['quality']] == [5, 1, 3, 2]
+    assert [q['pageViews'] for q in report['quality']] == [4, 1, 3, 2, 1]
     search, ai = report['acquisition']
     assert search == dict(key='seo', visitors=1, sessions=1, pageViews=1, registrations=0)
     assert ai == dict(key='geo', visitors=1, sessions=2, pageViews=2, registrations=1)

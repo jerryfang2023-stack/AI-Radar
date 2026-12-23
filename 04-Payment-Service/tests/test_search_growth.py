@@ -35,6 +35,8 @@ def test_import_rejects_invalid_counts_dimensions_and_foreign_pages():
 def test_traffic_first_page_attribution_dedup_and_shanghai_boundary():
     conn = sqlite3.connect(':memory:'); conn.row_factory = sqlite3.Row
     conn.execute('CREATE TABLE analytics_events(id INTEGER PRIMARY KEY, session_id,event_name,properties_json,page_path,occurred_at,platform,visitor_id,event_id,user_id,history_class)')
+    conn.execute('CREATE TABLE pc_page_network(analytics_id INTEGER,ip_tag BLOB,country_code TEXT)')
+    conn.execute('CREATE TABLE pc_cloud_pages(analytics_id INTEGER)')
     conn.execute('CREATE VIEW classified_analytics_events AS SELECT * FROM analytics_events')
     def event(sid, event, props, at, platform='pc'):
         conn.execute('INSERT INTO analytics_events(session_id,event_name,properties_json,page_path,occurred_at,platform) VALUES(?,?,?,?,?,?)', (sid,event,json.dumps(props), '/',at,platform))
@@ -138,6 +140,8 @@ def test_concurrent_import_replays_without_duplicate_rows(client):
 def test_geo_landing_attribution_keeps_first_page_and_strips_sensitive_parts():
     conn = sqlite3.connect(':memory:'); conn.row_factory = sqlite3.Row
     conn.execute('CREATE TABLE analytics_events(id INTEGER PRIMARY KEY, session_id,event_name,properties_json,page_path,occurred_at,platform,visitor_id,event_id,user_id,history_class)')
+    conn.execute('CREATE TABLE pc_page_network(analytics_id INTEGER,ip_tag BLOB,country_code TEXT)')
+    conn.execute('CREATE TABLE pc_cloud_pages(analytics_id INTEGER)')
     conn.execute('CREATE VIEW classified_analytics_events AS SELECT * FROM analytics_events')
     rows = [
         ('one','page_view',{'trafficSource':'chatgpt','trafficMedium':'ai_referral','attributionEvidence':'utm_source','landingPath':'/companies/profile/EN-demo/?email=private#token'},'/','2026-10-02T00:00:00Z','pc'),

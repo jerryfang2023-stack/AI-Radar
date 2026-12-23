@@ -1,8 +1,8 @@
 # Unified Operations Console
 
-Release baseline: OPS-V3.14.0-country-traffic / Skill Store v2.4.0
+Release baseline: OPS-V3.15.0-traffic-quality / Skill Store v2.4.0
 
-运营统计增加 [PC 渠道与访问质量](pc-acquisition.md)：国家与地区独立 IP 统计，真人候选、搜索引擎爬虫、AI 爬虫与其他自动化分组，SEO 和 GEO 分平台统计获客与注册率。来源未知保持未知，原始数据保留。
+运营统计增加 [PC 渠道与访问质量](pc-acquisition.md)：国家与地区独立 IP 统计，高可信访问、普通候选、搜索引擎爬虫、AI 爬虫与疑似自动化分组，SEO 和 GEO 分平台统计获客与注册率。来源未知保持未知，原始数据保留。
 
 Google Search Console adds administrator-initiated read-only OAuth and daily 09:00 Asia/Shanghai synchronization for PC Search Analytics. See [setup, reporting and credential boundaries](google-search-console.md). The exact Google callback is an anonymous, one-time code staging page; completing the connection requires the initiating OPS session and CSRF. It does not expose dashboard data.
 

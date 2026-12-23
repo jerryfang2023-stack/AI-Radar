@@ -275,6 +275,9 @@ def create_app(test_config=None, *, pay_client=None, virtual_pay_client=None, co
                     country_code TEXT NOT NULL CHECK(country_code GLOB '[A-Z][A-Z]'),
                     ip_tag BLOB NOT NULL CHECK(length(ip_tag)=16)
                 );
+                CREATE TABLE IF NOT EXISTS pc_cloud_pages (
+                    analytics_id INTEGER PRIMARY KEY REFERENCES pc_page_network(analytics_id) ON DELETE CASCADE
+                );
                 CREATE TABLE IF NOT EXISTS pc_agent_history (
                     analytics_id INTEGER PRIMARY KEY REFERENCES analytics_events(id) ON DELETE CASCADE,
                     agent_class TEXT NOT NULL CHECK(agent_class IN ('search_crawler','ai_crawler','automation'))
@@ -693,6 +696,9 @@ def create_app(test_config=None, *, pay_client=None, virtual_pay_client=None, co
                                app.config["SECRET_KEY"])
             if location:
                 conn.execute("INSERT INTO pc_page_network VALUES(?,?,?)", (inserted.lastrowid, *location))
+                from payment_service.pc_cloud import cloud_address
+                if cloud_address(request.headers.get("X-Real-IP")):
+                    conn.execute("INSERT INTO pc_cloud_pages VALUES(?)", (inserted.lastrowid,))
         return conn.total_changes > before
 
     def record_system_analytics(conn, event_name, user_id, properties=None, *, event_key=""):
@@ -989,7 +995,7 @@ def create_app(test_config=None, *, pay_client=None, virtual_pay_client=None, co
             params.append(platform)
         with closing(db()) as conn:
             rows = conn.execute(
-                f"SELECT e.*, n.country_code, n.ip_tag FROM classified_analytics_events e LEFT JOIN pc_page_network n ON n.analytics_id=e.id WHERE julianday(occurred_at)>=julianday(?){platform_clause} ORDER BY julianday(occurred_at),id",
+                f"SELECT e.*, n.country_code, n.ip_tag, c.analytics_id IS NOT NULL AS cloud_network FROM classified_analytics_events e LEFT JOIN pc_page_network n ON n.analytics_id=e.id LEFT JOIN pc_cloud_pages c ON c.analytics_id=e.id WHERE julianday(occurred_at)>=julianday(?){platform_clause} ORDER BY julianday(occurred_at),id",
                 params,
             ).fetchall()
             user_rows = conn.execute(
