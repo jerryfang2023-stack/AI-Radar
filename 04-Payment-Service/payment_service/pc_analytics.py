@@ -49,6 +49,8 @@ def acquisition_channel(props):
 
 def sanitize(properties, user_agent='', server=False):
     result = dict(properties)
+    for key in ('ip', 'ipTag', 'ipAddress', 'countryCode', 'country', 'uniqueIPs'):
+        result.pop(key, None)
     for key in ('trafficSource', 'trafficMedium', 'trafficCampaign', 'firstSource', 'firstMedium', 'firstCampaign'):
         if key in result:
             result[key] = tag(result[key])
@@ -126,6 +128,7 @@ def new_registration(event, seen):
 
 def acquisition_summary(rows):
     acquisition, platforms = {}, {}
+    countries = {}
     channels, first_channels, daily, quality = {}, {}, {}, {}
     conversions = set()
 
@@ -162,6 +165,16 @@ def acquisition_summary(rows):
         for target in targets:
             count(target, visitor, identity, len(pages))
         for page in pages:
+            # All groups must be de-duplicated independently, not summed.
+            code = page['country_code'] or 'ZZ'
+            for group in ('all', kind):
+                region = item(countries, (code, group), {'country':code, 'trafficType':group})
+                count(region, visitor, identity, 1)
+                ips = region.setdefault('_ips', set())
+                if page['ip_tag']:
+                    ips.add(page['ip_tag'])
+                else:
+                    region['unmatchedViews'] = region.get('unmatchedViews', 0) + 1
             day = datetime.fromisoformat(page['occurred_at'].replace('Z','+00:00')).astimezone(timezone(timedelta(hours=8))).date().isoformat()
             d = item(daily, (day,source,medium,campaign,host,kind), {'date':day,'source':source,'medium':medium,'campaign':campaign,'referralHost':host,'trafficType':kind})
             count(d,visitor,identity,1)
@@ -175,9 +188,13 @@ def acquisition_summary(rows):
 
     def finish(mapping):
         return sorted([dict({k:v for k,v in r.items() if not k.startswith('_')}, visitors=len(r['_visitors']), sessions=len(r['_sessions']), registrations=len(r['_registrations'])) for r in mapping.values()], key=lambda r:(-r['visitors'],str(r)))
+    for region in countries.values():
+        region['uniqueIPs'] = len(region['_ips'])
     groups = {row['key']: row for row in finish(quality)}
     return {
         'version': 'PC-ACQUISITION-2', 'channels': finish(channels),
+        'countries': sorted(({k:v for k,v in r.items() if k != 'registrations'} for r in finish(countries)),
+                            key=lambda r: (-r['uniqueIPs'], -r['pageViews'], r['country'])),
         'firstChannels': finish(first_channels), 'daily': finish(daily),
         'quality': [groups[key] for key in GROUPS],
         'internal': groups.get('internal'), 'attributedRegistrations': len(conversions),

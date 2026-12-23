@@ -96,6 +96,26 @@
       ? `<table><thead><tr><th>渠道 / 平台</th><th>访客</th><th>会话</th><th>浏览</th><th>新注册</th><th>注册率</th></tr></thead>${groups.join('')}</table>`
       : '<p class="aa-empty">当前周期暂无获客数据。</p>';
   }
+  const countryNames = typeof Intl.DisplayNames === 'function' ? new Intl.DisplayNames(['zh-CN'], {type:'region'}) : null;
+  function renderCountries(rows) {
+    const target = $('[data-pc-countries]');
+    if (!target) return;
+    if (!rows.length) {
+      target.innerHTML = '<p class="aa-empty">当前筛选暂无地区数据。</p>';
+      return;
+    }
+    const views = rows.reduce((n,row) => n + row.pageViews, 0);
+    const body = rows.map(row => {
+      const code = /^[A-Z]{2}$/.test(row.country) ? row.country : 'ZZ';
+      const name = code === 'ZZ' ? '未识别' : countryNames?.of(code) || code;
+      const percent = views ? (100 * row.pageViews / views).toFixed(1) : '0.0';
+      const ips = row.unmatchedViews === row.pageViews ? '—' : number(row.uniqueIPs);
+      return '<tr><td>' + escapeHtml(name) + '</td><td>' + ips + '</td><td>' + number(row.visitors)
+        + '</td><td>' + number(row.sessions) + '</td><td>' + number(row.pageViews)
+        + '</td><td><span class="ip-share"><i style="width:' + percent + '%"></i></span>' + percent + '%</td></tr>';
+    });
+    target.innerHTML = '<table><thead><tr><th>国家 / 地区</th><th>独立 IP</th><th>访客</th><th>会话</th><th>浏览</th><th>浏览占比</th></tr></thead><tbody>' + body.join('') + '</tbody></table>';
+  }
   function renderChannels() {
     const panel = $('[data-pc-acquisition]');
     if (!panel) return;
@@ -108,6 +128,7 @@
     ).join('');
     $('[data-pc-internal]').textContent = pcAcquisition.internal ? `本期内部测试 ${number(pcAcquisition.internal.pageViews)} 次浏览。` : '';
     renderOutcomes(pcAcquisition);
+    renderCountries((pcAcquisition.countries || []).filter(row => row.trafficType === selected));
     const table = (rows, daily=false) => rows.length ? `<div style="overflow-x:auto"><table style="width:100%;text-align:left;white-space:nowrap"><thead><tr>${daily?'<th>日期</th>':''}<th>渠道 / 活动</th><th>分组</th><th>访客</th><th>会话</th><th>浏览</th><th>新注册</th></tr></thead><tbody>${rows.map(r => `<tr>${daily?`<td>${escapeHtml(r.date)}</td>`:''}<td>${escapeHtml(r.source==='other' && r.referralHost ? r.referralHost : (sources[r.source]||r.source))} / ${escapeHtml(media[r.medium]||r.medium)}${r.campaign?`<br><small>${escapeHtml(r.campaign)}</small>`:''}</td><td>${escapeHtml(types[r.trafficType]||r.trafficType)}</td><td>${number(r.visitors)}</td><td>${number(r.sessions)}</td><td>${number(r.pageViews)}</td><td>${number(r.registrations)}</td></tr>`).join('')}</tbody></table></div>` : '<p class="aa-empty">当前筛选暂无访问记录。</p>';
     $('[data-pc-channels]').innerHTML = table(visible(pcAcquisition[$('[data-pc-basis]').value]));
     $('[data-pc-daily]').innerHTML = table(visible(pcAcquisition.daily).sort((a,b)=>b.date.localeCompare(a.date)),true);
@@ -181,7 +202,7 @@
   function clearSession() {
     pcAcquisition = null;
     $('[data-pc-acquisition]')?.setAttribute('hidden','');
-    for (const name of ['pc-quality','pc-outcomes','pc-internal','pc-channels','pc-daily','channel-link-output']) if ($('[data-'+name+']')) $('[data-'+name+']').textContent='';
+    for (const name of ['pc-quality','pc-outcomes','pc-internal','pc-countries','pc-channels','pc-daily','channel-link-output']) if ($('[data-'+name+']')) $('[data-'+name+']').textContent='';
     state.requestId += 1; state.started = false;
     activeController?.abort(); activeController = null;
     for (const name of ["kpis", "trend-chart", "funnel", "registration-failures", "top-pages", "top-content", "platforms"]) $("[data-" + name + "]").innerHTML = "";

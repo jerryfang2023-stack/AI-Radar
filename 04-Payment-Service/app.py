@@ -270,6 +270,11 @@ def create_app(test_config=None, *, pay_client=None, virtual_pay_client=None, co
                     received_at TEXT NOT NULL,
                     FOREIGN KEY(user_id) REFERENCES users(id)
                 );
+                CREATE TABLE IF NOT EXISTS pc_page_network (
+                    analytics_id INTEGER PRIMARY KEY REFERENCES analytics_events(id) ON DELETE CASCADE,
+                    country_code TEXT NOT NULL CHECK(country_code GLOB '[A-Z][A-Z]'),
+                    ip_tag BLOB NOT NULL CHECK(length(ip_tag)=16)
+                );
                 CREATE TABLE IF NOT EXISTS pc_agent_history (
                     analytics_id INTEGER PRIMARY KEY REFERENCES analytics_events(id) ON DELETE CASCADE,
                     agent_class TEXT NOT NULL CHECK(agent_class IN ('search_crawler','ai_crawler','automation'))
@@ -670,7 +675,7 @@ def create_app(test_config=None, *, pay_client=None, virtual_pay_client=None, co
         if occurred_at is None or (live_from and occurred_at < live_from):
             return False
         before = conn.total_changes
-        conn.execute(
+        inserted = conn.execute(
             """INSERT OR IGNORE INTO analytics_events(
                 event_id, event_name, platform, user_id, visitor_id, session_id, page_path,
                 referrer, app_version, properties_json, occurred_at, received_at
@@ -681,6 +686,13 @@ def create_app(test_config=None, *, pay_client=None, virtual_pay_client=None, co
                 iso(occurred_at), iso(utcnow()),
             ),
         )
+        if (inserted.rowcount and not server and platform == "pc" and event_name == "page_view"
+                and has_request_context() and request.remote_addr in ("127.0.0.1", "::1")):
+            from payment_service.pc_network import network
+            location = network(request.headers.get("X-Real-IP"), request.headers.get("X-WaveSight-Country"),
+                               app.config["SECRET_KEY"])
+            if location:
+                conn.execute("INSERT INTO pc_page_network VALUES(?,?,?)", (inserted.lastrowid, *location))
         return conn.total_changes > before
 
     def record_system_analytics(conn, event_name, user_id, properties=None, *, event_key=""):
@@ -977,7 +989,7 @@ def create_app(test_config=None, *, pay_client=None, virtual_pay_client=None, co
             params.append(platform)
         with closing(db()) as conn:
             rows = conn.execute(
-                f"SELECT * FROM classified_analytics_events WHERE julianday(occurred_at)>=julianday(?){platform_clause} ORDER BY julianday(occurred_at),id",
+                f"SELECT e.*, n.country_code, n.ip_tag FROM classified_analytics_events e LEFT JOIN pc_page_network n ON n.analytics_id=e.id WHERE julianday(occurred_at)>=julianday(?){platform_clause} ORDER BY julianday(occurred_at),id",
                 params,
             ).fetchall()
             user_rows = conn.execute(

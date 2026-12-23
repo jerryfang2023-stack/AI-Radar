@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="wavesight-ops-console-version" content="OPS-V3.13.0-traffic-attribution">
+  <meta name="wavesight-ops-console-version" content="OPS-V3.14.0-country-traffic">
   <title>运营后台｜观澜 AI</title>
   <style>
     :root {
@@ -367,6 +367,12 @@
 [data-pc-quality] .aa-platform:first-child span { color:#e6d3a3; }
 [data-pc-quality] .aa-platform:first-child small { color:#d2dfeb; }
 [data-pc-quality] small { display:block; color:#586b7c; margin-top:6px; font:400 13px/20px var(--sans); }
+[data-pc-countries] { overflow:auto; max-height:420px; }
+[data-pc-countries] table { width:100%; text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+[data-pc-countries] th { position:sticky; top:0; background:#fffdf8; }
+[data-pc-countries] :is(td,th):first-child { text-align:left; }
+[data-pc-countries] .ip-share { display:inline-block; height:6px; width:clamp(40px,8vw,115px); margin-right:12px; background:#eeeae2; border-radius:3px; overflow:hidden; }
+[data-pc-countries] .ip-share i { display:block; height:100%; background:#b4904b; }
 [data-pc-outcomes] { overflow-x:auto; }
 [data-pc-outcomes] table { width:100%; white-space:nowrap; text-align:right; font-variant-numeric:tabular-nums; }
 [data-pc-outcomes] tr > :first-child { text-align:left; }
@@ -394,7 +400,7 @@
 <body class="page-operations-console">
   <main class="shell" data-ops-console tabindex="-1" hidden>
     <aside class="rail">
-      <div class="brand"><strong>观澜 AI</strong><span>WAVESIGHT AI</span><small>OPS V3.13.0</small></div>
+      <div class="brand"><strong>观澜 AI</strong><span>WAVESIGHT AI</span><small>OPS V3.14.0</small></div>
       <nav class="nav">
         <button type="button" data-tab="overview" aria-current="true"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="7" cy="7" r="3"/><circle cx="17" cy="7" r="3"/><circle cx="7" cy="17" r="3"/><path d="M14 17h6"/></svg></span><span class="nav-text">总览</span></button>
         <button type="button" data-tab="quality"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 18V8l7 4 9-7v13"/><path d="M4 18h16"/></svg></span><span class="nav-text">数据质量</span></button>
@@ -543,11 +549,15 @@
                   <h3>SEO 与 GEO 获客效果</h3>
                   <div data-pc-outcomes></div>
                   <p>按真人候选的本次会话来源统计，仅计有引荐或渠道标记的访问。注册率为服务端确认的新注册数除以去重访客数。跨渠道访客可能重合。</p>
-                  <h3>渠道明细</h3>
+                  <h3>访问来源</h3>
                   <div class="aa-controls">
                     <label>归因口径 <select data-pc-basis><option value="channels">本次会话来源</option><option value="firstChannels">首次来源</option></select></label>
                     <label>访问分组 <select data-pc-type><option value="all">全部（保留原始统计）</option><option value="ordinary">真人候选</option><option value="search_crawler">搜索引擎爬虫</option><option value="ai_crawler">AI 爬虫</option><option value="suspected_automation">其他自动化</option><option value="internal">内部测试</option></select></label>
                   </div>
+                  <h3>IP 来源国家与地区</h3>
+                  <div data-pc-countries></div>
+                  <small>按 PC 浏览上报时的网络出口估算。同一 IP 在所选周期与分组内按地区去重，代理或共享网络会影响归属。缺少可靠记录的访问归入未识别。</small>
+                  <h3>渠道明细</h3>
                   <div data-pc-channels></div>
                   <details><summary>每日渠道明细（本次来源）</summary><div data-pc-daily></div></details>
                   <details><summary>生成推广链接</summary>
@@ -722,7 +732,7 @@
   <script src="data/pipeline-dashboard.js"></script>
   <script src="data/ops-console.js"></script>
   <script src="assets/operations-console.js?v=ops-390-growth-20261002"></script>
-  <script src="assets/application-analytics.js?v=traffic-20261221"></script>
+  <script src="assets/application-analytics.js?v=regions-20261223"></script>
   <script src="assets/member-operations.js?v=ops-astra-20260912"></script>
   <script src="assets/search-growth.js?v=traffic-20261221"></script>
   <script src="assets/operations-auth.js?v=ops-astra-20260912"></script>

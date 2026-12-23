@@ -21,7 +21,7 @@ test("OPS owns analytics and the old entry redirects without a duplicate dashboa
   assert.match(page, /meta name="robots" content="noindex,nofollow"/);
   assert.match(page, /data-tab="analytics"/);
   assert.match(page, /data-panel="analytics" data-application-analytics/);
-  assert.match(page, /assets\/application-analytics\.js\?v=traffic-20261221/);
+  assert.match(page, /assets\/application-analytics\.js\?v=regions-20261223/);
   const analyticsStart = page.indexOf('data-panel="analytics"');
   const membershipStart = page.indexOf('data-panel="membership"');
   assert.ok(analyticsStart >= 0 && membershipStart > analyticsStart);
@@ -107,14 +107,21 @@ test('PC channel report filters quality, generates tagged links and clears on lo
   app.element('[data-pc-basis]').value='channels';
   app.element('[data-pc-type]').value='all';
   const rows=[{source:'wechat',medium:'group',campaign:'season2',trafficType:'ordinary',visitors:3,sessions:4,pageViews:8,registrations:1}, {source:'unattributed',medium:'unattributed',trafficType:'suspected_automation',visitors:2,sessions:2,pageViews:80,registrations:0}];
-  await respond(app.requests[0],{...production(),pcAcquisition:{channels:rows,firstChannels:rows,daily:rows.map(r=>({...r,date:'2026-10-12'})),quality:[{key:'ai_crawler',pageViews:90}],acquisition:[{key:'geo',visitors:4,registrations:1},{key:'seo',visitors:0,registrations:0}],acquisitionPlatforms:[{key:'geo',source:'chatgpt',visitors:4,registrations:1}]}});
+  await respond(app.requests[0],{...production(),pcAcquisition:{countries:[
+    {country:'CN',trafficType:'all',uniqueIPs:1,visitors:2,sessions:3,pageViews:6},
+    {country:'ZZ',trafficType:'all',uniqueIPs:0,unmatchedViews:2,visitors:1,sessions:1,pageViews:2},
+    {country:'US',trafficType:'ordinary',uniqueIPs:1,visitors:1,sessions:1,pageViews:1}
+  ],channels:rows,firstChannels:rows,daily:rows.map(r=>({...r,date:'2026-10-12'})),quality:[{key:'ai_crawler',pageViews:90}],acquisition:[{key:'geo',visitors:4,registrations:1},{key:'seo',visitors:0,registrations:0}],acquisitionPlatforms:[{key:'geo',source:'chatgpt',visitors:4,registrations:1}]}});
   assert.match(app.element('[data-pc-quality]').innerHTML,/AI 爬虫/);
   assert.match(app.element('[data-pc-outcomes]').innerHTML,/GEO .*25.0%.*ChatGPT.*SEO .*—/);
 
   assert.match(app.element('[data-pc-channels]').innerHTML,/微信群|微信/);
   assert.match(app.element('[data-pc-channels]').innerHTML,/其他自动化/);
+  assert.match(app.element('[data-pc-countries]').innerHTML,/中国.*75.0%.*未识别.*—/);
   app.element('[data-pc-type]').value='ordinary';
   app.element('[data-pc-type]').listeners.change();
+  assert.match(app.element('[data-pc-countries]').innerHTML,/美国.*100.0%/);
+  assert.doesNotMatch(app.element('[data-pc-countries]').innerHTML,/中国/);
   assert.doesNotMatch(app.element('[data-pc-channels]').innerHTML,/其他自动化/);
   const elements={campaign:{value:'season2'},channel:{value:'wechat:group'},path:{value:'/en/'}};
   const submit=()=>app.element('[data-channel-link-form]').listeners.submit({preventDefault(){},target:{elements}});

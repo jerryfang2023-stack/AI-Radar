@@ -1,6 +1,6 @@
 # PC 渠道与访问质量
 
-OPS-V3.13.0。入口：运营统计 → PC 渠道与访问质量。PC 网站版本 FUNDING-PORTAL-V2.14.2；无需上传小程序。
+OPS-V3.14.0。入口：运营统计 → PC 渠道与访问质量。PC 网站版本 FUNDING-PORTAL-V2.15.0；无需上传小程序。
 
 ## 使用
 
@@ -23,8 +23,18 @@ OPS-V3.13.0。入口：运营统计 → PC 渠道与访问质量。PC 网站版�
 
 按统计窗口内会话首个页面的本次来源归因。仅纳入真人候选，要求有引荐或有效 UTM 来源标记。SEO 匹配自然搜索和已知搜索来源，GEO 匹配 AI 引荐和已知 AI 平台。分平台列出 UV、会话、PV、服务端新注册及新注册数除以去重 UV。没有访客时注册率显示横线。渠道汇总重新去重，明细筛选不改变汇总。AI 来访不代表回答中一定引用了本站。搜索与 AI 增长使用同一会话规则，外部展现和引用统计独立。
 
+## IP 来源国家与地区
+
+在「应用运营 → PC 渠道与访问质量」选择统计周期和访问分组。按每次 PC 页面上报的出口 IP 统计独立 IP、访客、会话、浏览和浏览占比。各地区和分组均单独去重，汇总从原记录重新计算。跨区访问的访客和会话可出现在多个地区。代理和共享网络会影响识别，IP 数不能替代访客数。未能关联的历史浏览计入未识别，无去重依据时 IP 栏显示横线。没有上报页面浏览的请求不计入。
+
+公网入口使用 Nginx 连接地址及本地 [user-country](https://github.com/sapics/ip-location-db) 数据库，支持 IPv4 和 IPv6。只接受本机代理覆盖的 X-Real-IP 和 X-WaveSight-Country。pc_page_network 只关联页面事件 ID、两位地区代码和带密钥的去重摘要，汇总接口不返回摘要。历史匹配通过系统 Python 执行 scripts.backfill_pc_network，仅读取同站同秒同路径唯一对应的成功上报，默认只试算。维护时加载服务的环境变量，指定 --before 为切换时间的 Unix 秒，核对后加 --apply。重复执行不会覆盖已记录数据。
+
+在 Nginx http 上下文加载 deploy/nginx/wavesight-country.conf。先安装 GeoIP2 模块和系统 Python 的 maxminddb，运行 update-wavesight-country.sh 初始化库并每周更新。校验失败保留上一版。站点 /api/ 代理覆盖 X-WaveSight-Country 为 $ws_country，覆盖 X-Real-IP 为 $remote_addr。HTTPS PC server 下添加 add_header Set-Cookie $ws_language_cookie always 和 add_header Cache-Control $ws_page_cache always。在 location / 的 try_files 之前 include wavesight-language.inc。用 test-wavesight-language.sh 在独立环回端口验证。
+
+浏览器首次访问中文公共路径时，大陆及港澳台默认中文，其他已识别地区在存在对应页面时临时跳转英文。未识别、显式英文路径、站内导航、已知爬虫、API、运营后台及小程序资源保留原路径。使用现有语言链接切换后，本站通过同源引荐识别选择，保存一年。也可通过首页 ?lang=zh 或 ?lang=en 明确选择。
+
 ## 历史数据和验证
 
-服务端只保留请求分类，不在分析数据库保存原始 UA 或 IP。历史分类在服务端执行 `python -m scripts.backfill_pc_agents --db <数据库> --before <上线前的 Unix 秒>` 试算。匹配同秒同站同路径且双向唯一的成功上报与 PC 浏览。对原已标记为爬虫的页面，也接受完成时间滞后 1 至 2 秒且双向唯一的爬虫上报。核对后追加 `--apply`，幂等写入 pc_agent_history，不修改原始事件。日志缺失或冲突时沿用已有证据，早期无法细分的通用爬虫归入其他自动化。
+服务端保留请求分类、国家或地区代码和用于去重的密钥摘要，不在分析数据库保存原始 UA 或 IP。历史分类在服务端执行 `python -m scripts.backfill_pc_agents --db <数据库> --before <上线前的 Unix 秒>` 试算。匹配同秒同站同路径且双向唯一的成功上报与 PC 浏览。对原已标记为爬虫的页面，也接受完成时间滞后 1 至 2 秒且双向唯一的爬虫上报。核对后追加 `--apply`，幂等写入 pc_agent_history，不修改原始事件。日志缺失或冲突时沿用已有证据，早期无法细分的通用爬虫归入其他自动化。
 
 回归覆盖服务端分类、注册去重、历史匹配冲突、搜索增长、OPS 渠道筛选和退出清理。

@@ -13,7 +13,7 @@ from payment_service.pc_analytics import agent_class
 LOG = re.compile(r'^\S+ .*?\[([^]]+)\] "POST /api/v1/analytics/events [^"]+" 200 \S+ "([^"]*)" "([^"]*)"')
 
 
-def read_logs(directory):
+def read_logs(directory, network_lookup=None):
     for path in directory.glob("access.log*"):
         if not path.is_file():
             continue
@@ -32,7 +32,8 @@ def read_logs(directory):
                 except ValueError:
                     continue
                 if url.hostname == "www.zkdlj.vip":
-                    yield (int(when.timestamp()), url.path), agent_class(ua)
+                    value = network_lookup(line.split(' ', 1)[0]) if network_lookup else agent_class(ua)
+                    yield (int(when.timestamp()), url.path), value
 
 
 def reconcile(conn, logs, before, apply=False):
