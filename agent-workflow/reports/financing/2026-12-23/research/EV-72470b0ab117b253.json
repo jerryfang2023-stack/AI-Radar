@@ -1,0 +1,161 @@
+{
+  "event_id": "EV-72470b0ab117b253",
+  "company_name": "Earendil",
+  "status": "blocked",
+  "problems": [
+    "research_sources_insufficient"
+  ],
+  "source_resolution": {
+    "event_title": "受《指环王》启发的 Earendil 为开源 AI 智能体融资 €23 million",
+    "event_source_refs": [
+      "SA-82a2e6cc378cacad"
+    ],
+    "event_claim_refs": [
+      "CL-95c4f3909f19ce9c",
+      "CL-e202fede3507a989",
+      "CL-bf34fb6e525ca751"
+    ],
+    "event_entities": [
+      {
+        "entity_id": "EN-03be000a0e6680fe",
+        "canonical_name": "Earendil"
+      },
+      {
+        "entity_id": "EN-e7cac2d601f70c12",
+        "canonical_name": "Lord of the Rings-inspired Earendil"
+      }
+    ],
+    "event_metrics": [
+      "€23 million",
+      "$25 million"
+    ],
+    "accepted_funding_claims": [
+      {
+        "claim_id": "CL-95c4f3909f19ce9c",
+        "raw_id": "RAW-cd4b0a98401efb40",
+        "subject": "Lord of the Rings-inspired Earendil",
+        "object": "€23 million for open-source AI agents",
+        "source_quote_length": 85
+      },
+      {
+        "claim_id": "CL-e202fede3507a989",
+        "raw_id": "RAW-cd4b0a98401efb40",
+        "subject": "Lord of the Rings-inspired Earendil",
+        "object": "€23 million for open-source AI agents",
+        "source_quote_length": 66
+      },
+      {
+        "claim_id": "CL-bf34fb6e525ca751",
+        "raw_id": "RAW-cd4b0a98401efb40",
+        "subject": "Lord of the Rings-inspired Earendil",
+        "object": "€23 million for open-source AI agents",
+        "source_quote_length": 221
+      }
+    ],
+    "intake_documents": [],
+    "source_quote_count": 2,
+    "resolved_company": "Earendil"
+  },
+  "queries": [
+    "\"Earendil\" 2026 funding round investors",
+    "\"Earendil\" €23 million funding announcement",
+    "\"Earendil\" official product customers",
+    "\"Earendil\" \"why we invested\"",
+    "\"Earendil\" 2026 raises led by",
+    "\"Earendil\" founders headquarters product"
+  ],
+  "attempts": [
+    {
+      "provider": "anysearch",
+      "query": "\"Earendil\" 2026 funding round investors",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Earendil\" 2026 funding round investors",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"Earendil\" 2026 funding round investors",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Earendil\" 2026 funding round investors",
+      "status": "completed",
+      "count": 6
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Earendil\" €23 million funding announcement",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Earendil\" €23 million funding announcement",
+      "status": "completed",
+      "count": 7
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Earendil\" official product customers",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Earendil\" official product customers",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Earendil\" \"why we invested\"",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Earendil\" \"why we invested\"",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Earendil\" 2026 raises led by",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Earendil\" 2026 raises led by",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"Earendil\" founders headquarters product",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"Earendil\" founders headquarters product",
+      "status": "completed",
+      "count": 8
+    }
+  ]
+}

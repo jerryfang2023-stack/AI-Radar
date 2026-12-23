@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-22",
-    "currentDate": "2026-12-22",
-    "eventCount": 4783,
+    "latestDataDate": "2026-12-23",
+    "currentDate": "2026-12-23",
+    "eventCount": 4788,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -160,6 +160,7 @@
       "EV-d1e2a7c6d314612c",
       "EV-33717672cb5e8004",
       "EV-83b2e8f7fe679bc3",
+      "EV-e35c6eb8ecc635d5",
       "EV-129ffa6be41bb485",
       "EV-d04d03b37046f0ad",
       "EV-8f1b01897707b941",
@@ -314,7 +315,7 @@
       "HW-a033b945449628d5"
     ],
     "firstSeen": "2025-08-27",
-    "lastSeen": "2026-12-09"
+    "lastSeen": "2026-12-23"
   },
   "events": [
     {
@@ -37078,6 +37079,86 @@
       "publisher": "keepingupwith.ai"
     },
     {
+      "id": "EV-e35c6eb8ecc635d5",
+      "dataDate": "2026-12-23",
+      "date": "2026-12-23",
+      "updatedDate": "2026-12-23",
+      "eventType": "partnership",
+      "eventTypeLabel": "合作",
+      "eventGroup": "商业合作",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "OpenAI 金融版 ChatGPT 升级接入 GPT-6.3 Astra：强化金融推理与检索能力，新增多项工具",
+      "originalTitle": "",
+      "subject": "OpenAI 金融版 ChatGPT 升级",
+      "action": "接入",
+      "object": "GPT-6.3 Astra：强化金融推理与检索能力，新增多项工具",
+      "metrics": [
+        "50.9%",
+        "46.8%",
+        "70%"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [
+          {
+            "dimensionId": "industry",
+            "dimensionName": "行业",
+            "id": "financial_services",
+            "name": "金融服务",
+            "entityIds": [],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "industry",
+          "dimensionName": "行业",
+          "id": "financial_services",
+          "name": "金融服务",
+          "entityIds": [],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "industry",
+          "dimensionName": "行业",
+          "id": "financial_services",
+          "name": "金融服务",
+          "entityIds": [],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-7d3194f79e645c42",
+        "EN-c70eca6b0f88f44d"
+      ],
+      "entityNames": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.ithome.com/1/046/007.htm",
+      "publisher": "www.ithome.com"
+    },
+    {
       "id": "EV-129ffa6be41bb485",
       "dataDate": "2026-08-20",
       "date": "2026-08-13",
@@ -41510,6 +41591,7 @@
         "EV-3a704c40204ecfd9",
         "EV-94e0afb44c320c99",
         "EV-777eb5b7783b71fb",
+        "EV-e35c6eb8ecc635d5",
         "EV-0f241385f0cd6c2d",
         "EV-bbb3ed2040b40e3f",
         "EV-d2247eeac1478994",
@@ -41944,9 +42026,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
         "TX-technology-embodied_ai",
-        "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-guardrails_safety",
         "TX-use_case-software_development",
@@ -42011,7 +42093,7 @@
         "EN-da20c5952dba19d8"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "EN-8d4321d936320802",
@@ -42368,9 +42450,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
         "TX-technology-embodied_ai",
-        "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
@@ -42965,8 +43047,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
         "TX-target_user-business_user",
@@ -43119,8 +43201,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-industry-healthcare_life_sciences",
         "TX-industry-food_hospitality",
         "TX-industry-financial_services",
@@ -43165,8 +43247,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-industry-healthcare_life_sciences",
         "TX-use_case-software_development",
         "TX-industry-food_hospitality",
@@ -43390,8 +43472,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-industry-financial_services",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
@@ -44191,6 +44273,7 @@
         "EV-8abf5adc3e72fbb8",
         "EV-3a704c40204ecfd9",
         "EV-777eb5b7783b71fb",
+        "EV-e35c6eb8ecc635d5",
         "EV-c5be1ca1072f5c60",
         "EV-1b3b7ad66d2a9a05",
         "EV-8e56fdb3485ef7f2",
@@ -44660,8 +44743,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-guardrails_safety",
         "TX-technology-code_generation",
@@ -44728,7 +44811,7 @@
         "EN-b9db1ff13ae8496e"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-23"
     },
     {
       "id": "EN-376967c5f350003c",
@@ -45086,8 +45169,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-technology-agentic_execution",
+        "TX-use_case-security_operations",
         "TX-use_case-software_development",
         "TX-product_form-model",
         "TX-industry-financial_services",
@@ -45475,9 +45558,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
         "TX-technology-embodied_ai",
-        "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-product_form-end_user_application",

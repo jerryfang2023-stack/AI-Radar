@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-22",
-    "currentDate": "2026-12-22",
-    "eventCount": 4783,
+    "latestDataDate": "2026-12-23",
+    "currentDate": "2026-12-23",
+    "eventCount": 4788,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,18 +61,19 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 2,
+    "current_round_count": 3,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 2,
+    "portfolio_company_count": 3,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2025-10-31",
-    "latest_disclosed_at": "2026-01-22",
+    "latest_disclosed_at": "2026-12-21",
     "role_counts": {
-      "lead": 2
+      "lead": 2,
+      "participant": 1
     },
     "round_codes": [
       "seed",
@@ -85,12 +86,57 @@
         "name": "Adam"
       },
       {
+        "entity_id": "EN-1a61db8665a63a83",
+        "canonical_entity_id": "",
+        "name": "Desert Ant Labs"
+      },
+      {
         "entity_id": "EN-e34d1c9011e06204",
         "canonical_entity_id": "",
         "name": "Railway"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-383d97d516bbded5",
+        "funding_insight_id": "FI-2af9ceb4ba6bb847",
+        "event_ids": [
+          "EV-f2886dcbdcd81d80"
+        ],
+        "company_entity_id": "EN-1a61db8665a63a83",
+        "company_canonical_entity_id": "",
+        "company_name": "Desert Ant Labs",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "€21 million",
+        "amount_normalized": {
+          "currency": "EUR",
+          "value": 21000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "2100 万欧元"
+        },
+        "announced_at": "2026-12-21",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-499edb873a084fa6",
+            "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+            "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+            "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+            "quote": "Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine.",
+            "quote_hash": "acb6d1e86df3989d75f195e1304305a0a23d32f1e1da36d83fee7c31c530faa8"
+          }
+        ]
+      },
       {
         "activity_id": "IA-72346929667dd746",
         "funding_insight_id": "FI-306e35da8ebe8088",
@@ -174,6 +220,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-499edb873a084fa6",
+        "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+        "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+        "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+        "quote": "Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine.",
+        "quote_hash": "acb6d1e86df3989d75f195e1304305a0a23d32f1e1da36d83fee7c31c530faa8"
+      },
+      {
         "source_id": "FISRC-978c6dfd9f2ff831",
         "source_url": "https://www.prnewswire.com/news-releases/railway-raises-100-million-series-b-as-ai-pushes-todays-cloud-infrastructure-past-its-limits-302667768.html",
         "source_title": "Railway 完成 1 亿美元 B 轮融资，AI 推动当今云基础设施突破极限",
@@ -215,6 +269,10 @@
           "source_id": "PFSRC-INV-56c0edb4a13d2e-2"
         },
         {
+          "description": "融资来源记录：Desert Ant Labs · 种子轮 · 2026-12-21 · 本轮参投 · €21 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-499edb873a084fa6"
+        },
+        {
           "description": "融资来源记录：Railway · B轮 · 2026-01-22 · 本轮领投 · $100 Million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-978c6dfd9f2ff831"
         },
@@ -240,6 +298,14 @@
           "source_content_hash": "68bd5116b3f5bd5c39e5691bdda4c1eb87bad2f114731bdb6ad7fc68b177a19d",
           "quote": "Adam Enterprise AI North America 2025",
           "quote_hash": "3b741ed0178c29348c49c2f3fcd9b59ea2f5a7c054257db188be6347371cb1b9"
+        },
+        {
+          "source_id": "FISRC-499edb873a084fa6",
+          "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+          "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+          "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+          "quote": "Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine.",
+          "quote_hash": "acb6d1e86df3989d75f195e1304305a0a23d32f1e1da36d83fee7c31c530faa8"
         },
         {
           "source_id": "FISRC-978c6dfd9f2ff831",

@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-22",
-    "currentDate": "2026-12-22",
-    "eventCount": 4783,
+    "latestDataDate": "2026-12-23",
+    "currentDate": "2026-12-23",
+    "eventCount": 4788,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,24 +61,30 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-10-06",
-    "latest_disclosed_at": "2026-10-06",
+    "latest_disclosed_at": "2026-12-21",
     "role_counts": {
       "historical_or_ambiguous": 1,
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
+      "seed",
       "series_a"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-1a61db8665a63a83",
+        "canonical_entity_id": "",
+        "name": "Desert Ant Labs"
+      },
       {
         "entity_id": "EN-8744077cb9056031",
         "canonical_entity_id": "",
@@ -86,6 +92,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-802264f2fbcb58dc",
+        "funding_insight_id": "FI-2af9ceb4ba6bb847",
+        "event_ids": [
+          "EV-f2886dcbdcd81d80"
+        ],
+        "company_entity_id": "EN-1a61db8665a63a83",
+        "company_canonical_entity_id": "",
+        "company_name": "Desert Ant Labs",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "种子轮",
+        "amount_original": "€21 million",
+        "amount_normalized": {
+          "currency": "EUR",
+          "value": 21000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "2100 万欧元"
+        },
+        "announced_at": "2026-12-21",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-499edb873a084fa6",
+            "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+            "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+            "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+            "quote": "Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine.",
+            "quote_hash": "acb6d1e86df3989d75f195e1304305a0a23d32f1e1da36d83fee7c31c530faa8"
+          }
+        ]
+      },
       {
         "activity_id": "IA-e4e47e6595fde5bb",
         "funding_insight_id": "FI-f0a9463c47929218",
@@ -161,6 +207,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-499edb873a084fa6",
+        "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+        "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+        "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+        "quote": "Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine.",
+        "quote_hash": "acb6d1e86df3989d75f195e1304305a0a23d32f1e1da36d83fee7c31c530faa8"
+      },
+      {
         "source_id": "FISRC-360cd6e723b3bc05",
         "source_url": "https://tech.eu/2026/10/06/autonomous-b2b-trade-gets-a-boost-as-procuros-raises-eur20m/",
         "source_title": "自主B2B贸易获提振，Procuros融资€20M",
@@ -182,10 +236,14 @@
       "identity_status": "pending_verification",
       "coverage_status": "identity_unverified",
       "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
-      "summary": "Point Nine 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-10-06；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+      "summary": "Point Nine 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-12-21；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
       "facts": [],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：Desert Ant Labs · 种子轮 · 2026-12-21 · 本轮参投 · €21 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-499edb873a084fa6"
+        },
         {
           "description": "融资来源记录：Procuros · A轮 · 2026-10-06 · 本轮参投 · €20 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-360cd6e723b3bc05"
@@ -197,6 +255,14 @@
       ],
       "contacts": [],
       "sources": [
+        {
+          "source_id": "FISRC-499edb873a084fa6",
+          "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+          "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+          "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+          "quote": "Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine.",
+          "quote_hash": "acb6d1e86df3989d75f195e1304305a0a23d32f1e1da36d83fee7c31c530faa8"
+        },
         {
           "source_id": "FISRC-360cd6e723b3bc05",
           "source_url": "https://tech.eu/2026/10/06/autonomous-b2b-trade-gets-a-boost-as-procuros-raises-eur20m/",
