@@ -3412,6 +3412,138 @@
         }
       ],
       "generated_at": "2026-12-23T01:14:01.046Z"
+    },
+    {
+      "candidate_id": "MAC-b77864bd113fbc82",
+      "task_type": "qa_repair",
+      "asset_id": "QA-responsible-20261223-Desert Ant Labs",
+      "raw_id": "RAW-6a6a5bfc8379a860",
+      "source_ref": "SA-20ac661504d2cb25",
+      "source_hash": "c7479625e8acdc52",
+      "provider": "manual_review",
+      "model": "Codex",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "action": "extract_claim",
+        "quote": "Desert Ant Labs, the Dutch AI lab building an intelligence layer for personal devices, has raised €21 million in Seed funding in order to fund new model research, support for more chips and a larger team.",
+        "reason": "The Dutch AI lab is the issuer. EU-Startups and Tech.eu both report the same seed round. Plural and Relentless are co-leads.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "Desert Ant Labs",
+            "object": "€21 million in Seed funding",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 277,
+          "end": 481,
+          "quote": "Desert Ant Labs, the Dutch AI lab building an intelligence layer for personal devices, has raised €21 million in Seed funding in order to fund new model research, support for more chips and a larger team."
+        },
+        {
+          "start": 482,
+          "end": 533,
+          "quote": "The investment was co-led by Plural and Relentless."
+        }
+      ],
+      "review": {
+        "decision": "accept",
+        "reviewer": "Codex responsible financing reviewer",
+        "reviewed_at": "2026-12-23T01:59:32.172Z",
+        "note": "The Dutch AI lab is the issuer. EU-Startups and Tech.eu both report the same seed round. Plural and Relentless are co-leads."
+      },
+      "generated_at": "2026-12-23T01:59:32.172Z",
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        }
+      ]
+    },
+    {
+      "candidate_id": "MAC-29f064921721ec36",
+      "task_type": "qa_repair",
+      "asset_id": "QA-responsible-20261223-Desert Ant Labs",
+      "raw_id": "RAW-b5c8b0b3e3085b28",
+      "source_ref": "SA-5f4066ccbd1c4126",
+      "source_hash": "ff1d56d7df637393",
+      "provider": "manual_review",
+      "model": "Codex",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "action": "extract_claim",
+        "quote": "European AI lab Desert Ant Labs has\nraised €21 million in seed funding in a round co-led by Plural and Relentless",
+        "reason": "The recipient occurs after the opening investor clause in the headline. The lead sentence and EU-Startups independently identify the same issuer, round, date and currency. Preserve the exact line break.",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "Desert Ant Labs",
+            "object": "€21 million in seed funding",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "start": 0,
+          "end": 113,
+          "quote": "European AI lab Desert Ant Labs has\nraised €21 million in seed funding in a round co-led by Plural and Relentless"
+        },
+        {
+          "start": 114,
+          "end": 237,
+          "quote": "to develop efficient AI models and software designed to run directly on\neveryday devices, including smartphones and laptops"
+        }
+      ],
+      "review": {
+        "decision": "accept",
+        "reviewer": "Codex responsible financing reviewer",
+        "reviewed_at": "2026-12-23T01:59:32.172Z",
+        "note": "The recipient occurs after the opening investor clause in the headline. The lead sentence and EU-Startups independently identify the same issuer, round, date and currency. Preserve the exact line break."
+      },
+      "generated_at": "2026-12-23T01:59:32.172Z",
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "Native exact-source evaluation passed"
+        }
+      ]
     }
   ]
 }

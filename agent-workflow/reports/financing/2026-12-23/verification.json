@@ -39033,15 +39033,15 @@
       "stop_after_date": "2026-12-29",
       "title": "Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre",
       "checks": {
-        "company_identity": "pending",
-        "ai_relevance": "pending",
-        "date": "pending",
-        "amount": "pending",
-        "round": "pending",
-        "deduplication": "pending"
+        "company_identity": "accepted_by_existing_gates_not_full_disclosure",
+        "ai_relevance": "accepted_by_existing_gates_not_full_disclosure",
+        "date": "accepted_by_existing_gates_not_full_disclosure",
+        "amount": "accepted_by_existing_gates_not_full_disclosure",
+        "round": "accepted_by_existing_gates_not_full_disclosure",
+        "deduplication": "accepted_by_existing_gates_not_full_disclosure"
       },
-      "status": "pending",
-      "reason": "no_accepted_financing_event_manual_review_required",
+      "status": "verified",
+      "reason": "existing_gates_reconciled",
       "collection_reconciled": true,
       "collection_date": "2026-12-23",
       "content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
@@ -39085,7 +39085,55 @@
         "last_fact_review_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
         "fact_review_completed": true
       },
-      "research_deferral": {
+      "fact_review_completed": true,
+      "unresolved_event_ids": [],
+      "qa_hints": [],
+      "pending_reasons": [],
+      "results": [
+        {
+          "card_id": "FI-5a72c47747fc85c0",
+          "event_id": "EV-f2886dcbdcd81d80",
+          "accepted": true,
+          "scope": "included",
+          "reason": "existing_gates_passed",
+          "company": "Desert Ant Labs",
+          "announced_at": "2026-12-21",
+          "amount": "€21 million",
+          "round": "种子轮",
+          "disclosure_status": "disclosed",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-9c2863a82f9ae199",
+              "quote_hash": "92c266d5722d69b220094d2b85549f89482d4bf9014f6059fe6c960e448c14a0"
+            },
+            {
+              "source_id": "FISRC-9c2863a82f9ae199",
+              "quote_hash": "708ef25e797f01b12594c9c72b52ced0f5643a96a25c7b253eba481f499164ce"
+            },
+            {
+              "source_id": "FISRC-499edb873a084fa6",
+              "quote_hash": "37ce3c49aed97b19d113619eb6849821aefd49dc65340e4b97da0c6b492e8305"
+            },
+            {
+              "source_id": "FISRC-9c2863a82f9ae199",
+              "quote_hash": "4cc95a041c42834145a35c89b8d23e0f713bae6e1bcfc7af102d910af971851b"
+            },
+            {
+              "source_id": "FISRC-9c2863a82f9ae199",
+              "quote_hash": "f75c12fb4e8b8ee79e0cfc468385cad68e50c335a038923f74a8578eb076fa7b"
+            },
+            {
+              "source_id": "FISRC-499edb873a084fa6",
+              "quote_hash": "37ce3c49aed97b19d113619eb6849821aefd49dc65340e4b97da0c6b492e8305"
+            }
+          ]
+        }
+      ],
+      "review_refs": [
+        "01-SiteV2/content/11-databases/data-center-v4/2026-12-23/qa-queue.json",
+        "01-SiteV2/content/12-applications/funding-insights/2026-12-23.json"
+      ],
+      "resolved_research_deferral": {
         "version": "FINANCING-RESEARCH-DEFERRAL-1",
         "event_id": "EV-3401feb72a59d1d6",
         "status": "pending_verification",
@@ -39100,21 +39148,10 @@
         ],
         "input_hash": "32d78414c7f30621598930e7c41b2f0da56744dd14b237f22f7ded9cee8efc24",
         "next_action": "recover_existing_originals_and_complete_independent_research",
-        "fact_approval": false
-      },
-      "fact_review_completed": true,
-      "unresolved_event_ids": [
-        "EV-3401feb72a59d1d6"
-      ],
-      "qa_hints": [],
-      "pending_reasons": [
-        "research_sources_insufficient"
-      ],
-      "results": [],
-      "review_refs": [
-        "01-SiteV2/content/11-databases/data-center-v4/2026-12-23/qa-queue.json",
-        "01-SiteV2/content/12-applications/funding-insights/2026-12-23.json"
-      ]
+        "fact_approval": false,
+        "resolved_at": "2026-12-23",
+        "resolution": "verified"
+      }
     },
     "https://www.geekwire.com/2026/first-robotics-funding-left-out-of-washington-governors-budget-plan/": {
       "source_url": "https://www.geekwire.com/2026/first-robotics-funding-left-out-of-washington-governors-budget-plan/",
@@ -215004,7 +215041,65 @@
       "review_refs": [
         "01-SiteV2/content/11-databases/data-center-v4/2026-12-23/qa-queue.json",
         "01-SiteV2/content/12-applications/funding-insights/2026-12-23.json"
-      ]
+      ],
+      "followup": {
+        "source_url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+        "evidence_source_url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+        "origin_date": "2026-12-23",
+        "title": "Lord of the Rings-inspired Earendil raises €23 million for open-source AI agents",
+        "raw_ids": [
+          "RAW-cd4b0a98401efb40"
+        ],
+        "content_hash": "6225f60060ee05423a15dea3ecbdfb6bbeb97170ec51c987d7c650d39a1feeb0",
+        "status": "pending",
+        "reason": "no_accepted_financing_event_manual_review_required",
+        "research_deferral": {
+          "version": "FINANCING-RESEARCH-DEFERRAL-1",
+          "event_id": "EV-72470b0ab117b253",
+          "status": "pending_verification",
+          "reason": "research_sources_insufficient",
+          "sources": [
+            {
+              "raw_id": "RAW-cd4b0a98401efb40",
+              "source_ref": "SA-82a2e6cc378cacad",
+              "content_hash": "6225f60060ee05423a15dea3ecbdfb6bbeb97170ec51c987d7c650d39a1feeb0",
+              "source_url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/"
+            }
+          ],
+          "input_hash": "6f8c37a39458bb4495916c67c191ab813962b367e15103d4c53a14c65a6cf125",
+          "next_action": "recover_existing_originals_and_complete_independent_research",
+          "fact_approval": false
+        },
+        "checks": {
+          "company_identity": "pending",
+          "ai_relevance": "pending",
+          "date": "pending",
+          "amount": "pending",
+          "round": "pending",
+          "deduplication": "pending"
+        },
+        "alternate_source": false,
+        "fact_review_completed": true,
+        "unresolved_event_ids": [
+          "EV-72470b0ab117b253"
+        ],
+        "qa_hints": [],
+        "pending_reasons": [
+          "research_sources_insufficient"
+        ],
+        "results": [],
+        "review_refs": [
+          "01-SiteV2/content/11-databases/data-center-v4/2026-12-23/qa-queue.json",
+          "01-SiteV2/content/12-applications/funding-insights/2026-12-23.json"
+        ],
+        "last_processed_date": "2026-12-23",
+        "last_fact_review_hash": "6225f60060ee05423a15dea3ecbdfb6bbeb97170ec51c987d7c650d39a1feeb0",
+        "review_stage": "fact_conflict_review",
+        "rounds": 0,
+        "next_due_date": "2026-12-24",
+        "owner": "responsible_financing_reviewer",
+        "next_action": "next_existing_daily_verify"
+      }
     }
   },
   "publication_holds": {
@@ -215039,9 +215134,9 @@
   "status": "completed",
   "counts": {
     "total": 1794,
-    "verified": 0,
+    "verified": 1,
     "excluded": 47,
     "reviewed": 0,
-    "pending": 1747
+    "pending": 1746
   }
 }

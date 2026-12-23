@@ -3,9 +3,9 @@
     "schema_version": "INVESTMENT-INSTITUTION-V1.0",
     "generated_at": "2026-12-23T01:14:21.358Z",
     "source_contract": "FUNDING-INSIGHT-V1.3",
-    "institution_count": 3917,
-    "evidence_backed_count": 3917,
-    "current_round_activity_count": 5403,
+    "institution_count": 3918,
+    "evidence_backed_count": 3918,
+    "current_round_activity_count": 5407,
     "individual_investor_count": 222,
     "boundary": "融资应用证据投影，不自动写入 Data Center V4 规范实体或 RELATION-V2.1"
   },
@@ -149635,6 +149635,614 @@
       }
     },
     {
+      "id": "INV-6ae52a0ab635d8",
+      "name": "Speedinvest",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 3,
+      "historical_or_ambiguous_count": 1,
+      "portfolio_company_count": 3,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-06-24",
+      "latest_disclosed_at": "2026-12-21",
+      "role_counts": {
+        "historical_or_ambiguous": 1,
+        "lead": 1,
+        "participant": 2
+      },
+      "round_codes": [
+        "seed",
+        "series_a"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-1a61db8665a63a83",
+          "canonical_entity_id": "",
+          "name": "Desert Ant Labs"
+        },
+        {
+          "entity_id": "EN-e23228440ca5340f",
+          "canonical_entity_id": "",
+          "name": "Seltz"
+        },
+        {
+          "entity_id": "EN-be5329425800b5cc",
+          "canonical_entity_id": "",
+          "name": "Vocca"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-4ec489d35f922930",
+          "funding_insight_id": "FI-2af9ceb4ba6bb847",
+          "event_ids": [
+            "EV-f2886dcbdcd81d80"
+          ],
+          "company_entity_id": "EN-1a61db8665a63a83",
+          "company_canonical_entity_id": "",
+          "company_name": "Desert Ant Labs",
+          "round": "种子轮",
+          "round_code": "seed",
+          "round_original": "种子轮",
+          "amount_original": "€21 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 21000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "2100 万欧元"
+          },
+          "announced_at": "2026-12-21",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-499edb873a084fa6",
+              "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+              "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+              "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+              "quote": "Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine.",
+              "quote_hash": "acb6d1e86df3989d75f195e1304305a0a23d32f1e1da36d83fee7c31c530faa8"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-994c5d2ed96cdf18",
+          "funding_insight_id": "FI-2ea747bd5cbf1b16",
+          "event_ids": [
+            "EV-72b9c45a713e9d6f"
+          ],
+          "company_entity_id": "EN-be5329425800b5cc",
+          "company_canonical_entity_id": "",
+          "company_name": "Vocca",
+          "round": "A轮",
+          "round_code": "series_a",
+          "round_original": "A轮",
+          "amount_original": "$20M",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 20000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "2000 万美元"
+          },
+          "announced_at": "2026-10-06",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-c4b2501946675440",
+              "source_url": "https://www.prnewswire.com/news-releases/vocca-raises-20m-after-growing-from-2-000-to-15-000-medical-practitioners-in-a-year-302902414.html",
+              "source_title": "Vocca 在一年内从 2,000 名医疗从业者增长至 15,000 名后融资 2000 万美元",
+              "source_content_hash": "832b44487090846987c7638ef575fbcf07d85ab7b61a962dfd33cda6a41925a5",
+              "quote": "Vocca announced a $20M Series A led by Norrsken VC, with participation from Heal Capital, Speedinvest and Firstminute Capital.",
+              "quote_hash": "e44afcf666d53786b1232f3725cb8a818db8cbe87ce13276089b8125828e634b"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-8abe6b8a7bdd8868",
+          "funding_insight_id": "FI-180a459d0573eb2a",
+          "event_ids": [
+            "EV-f54ec32c67e9447c",
+            "EV-2bb63a3015195f9b"
+          ],
+          "company_entity_id": "EN-e23228440ca5340f",
+          "company_canonical_entity_id": "",
+          "company_name": "Seltz",
+          "round": "种子轮",
+          "round_code": "seed",
+          "round_original": "种子轮",
+          "amount_original": "$12.5 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 12500000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "1250 万美元"
+          },
+          "announced_at": "2026-06-24",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮领投",
+          "role_code": "lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-05007e2b6b43ffda",
+              "source_url": "https://siliconangle.com/2026/06/24/agentic-infrastructure-startup-seltz-raises-12-5m-help-ai-agents-search-web-answers/",
+              "source_title": "智能体基础设施初创公司Seltz融资1250万美元，帮助AI代理搜索网络答案 - SiliconANGLE",
+              "source_content_hash": "4affcb58ccdfce57",
+              "quote": "The round was led by Speedinvest and B Capital.",
+              "quote_hash": "b68bf6c771cbe20280d08f6c63dfd6539e7a25e0e0151d64b99b2f0be98c15ce"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-8d3b95b931068f5a",
+          "funding_insight_id": "FI-2ea747bd5cbf1b16",
+          "event_ids": [
+            "EV-72b9c45a713e9d6f"
+          ],
+          "company_entity_id": "EN-be5329425800b5cc",
+          "company_canonical_entity_id": "",
+          "company_name": "Vocca",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "种子轮联合领投",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-1dc0ddde95bcb5a9",
+              "source_url": "https://techfundingnews.com/vocca-raises-20m-series-a-led-by-norrsken-vc-to-answer-medical-practices-phones-with-ai/",
+              "source_title": "Vocca raises $20M Series A led by Norrsken VC to answer medical practices&#8217; phones with AI",
+              "source_content_hash": "f7ec4503d8b96042",
+              "quote": "Speedinvest and Firstminute co-led Vocca’s $5.5 million seed round in September 2025.",
+              "quote_hash": "1dfd59148597a616cb4395765f13c809fc5bb857208d80f3b27907f6850b6307"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-499edb873a084fa6",
+          "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+          "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+          "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+          "quote": "Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine.",
+          "quote_hash": "acb6d1e86df3989d75f195e1304305a0a23d32f1e1da36d83fee7c31c530faa8"
+        },
+        {
+          "source_id": "FISRC-c4b2501946675440",
+          "source_url": "https://www.prnewswire.com/news-releases/vocca-raises-20m-after-growing-from-2-000-to-15-000-medical-practitioners-in-a-year-302902414.html",
+          "source_title": "Vocca 在一年内从 2,000 名医疗从业者增长至 15,000 名后融资 2000 万美元",
+          "source_content_hash": "832b44487090846987c7638ef575fbcf07d85ab7b61a962dfd33cda6a41925a5",
+          "quote": "Vocca announced a $20M Series A led by Norrsken VC, with participation from Heal Capital, Speedinvest and Firstminute Capital.",
+          "quote_hash": "e44afcf666d53786b1232f3725cb8a818db8cbe87ce13276089b8125828e634b"
+        },
+        {
+          "source_id": "FISRC-05007e2b6b43ffda",
+          "source_url": "https://siliconangle.com/2026/06/24/agentic-infrastructure-startup-seltz-raises-12-5m-help-ai-agents-search-web-answers/",
+          "source_title": "智能体基础设施初创公司Seltz融资1250万美元，帮助AI代理搜索网络答案 - SiliconANGLE",
+          "source_content_hash": "4affcb58ccdfce57",
+          "quote": "The round was led by Speedinvest and B Capital.",
+          "quote_hash": "b68bf6c771cbe20280d08f6c63dfd6539e7a25e0e0151d64b99b2f0be98c15ce"
+        },
+        {
+          "source_id": "FISRC-1dc0ddde95bcb5a9",
+          "source_url": "https://techfundingnews.com/vocca-raises-20m-series-a-led-by-norrsken-vc-to-answer-medical-practices-phones-with-ai/",
+          "source_title": "Vocca raises $20M Series A led by Norrsken VC to answer medical practices&#8217; phones with AI",
+          "source_content_hash": "f7ec4503d8b96042",
+          "quote": "Speedinvest and Firstminute co-led Vocca’s $5.5 million seed round in September 2025.",
+          "quote_hash": "1dfd59148597a616cb4395765f13c809fc5bb857208d80f3b27907f6850b6307"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "researched",
+        "coverage_note": "投资阶段和地域依据官网 How We Work 页面；团队与全球网络支持方式据同页自述。",
+        "summary": "Speedinvest 官网称其投资欧洲及其他地区的 pre-seed、seed 和 growth 阶段公司，并以团队和全球网络支持创业公司。",
+        "facts": [
+          {
+            "field": "investment_stages",
+            "label": "投资阶段",
+            "value": [
+              "pre-seed",
+              "seed",
+              "growth stage"
+            ],
+            "source_id": "speedinvest_approach"
+          },
+          {
+            "field": "investment_geography",
+            "label": "投资地域",
+            "value": "欧洲及其他地区",
+            "source_id": "speedinvest_approach"
+          },
+          {
+            "field": "founder_support",
+            "label": "创业支持",
+            "value": "官网称通过团队及全球网络（客户、人才、后续投资者、行业人士和创业者）从早期支持公司",
+            "source_id": "speedinvest_support"
+          }
+        ],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Desert Ant Labs · 种子轮 · 2026-12-21 · 本轮参投 · €21 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-499edb873a084fa6"
+          },
+          {
+            "description": "融资来源记录：Vocca · A轮 · 2026-10-06 · 本轮参投 · $20M。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-c4b2501946675440"
+          },
+          {
+            "description": "融资来源记录：Seltz · 种子轮 · 2026-06-24 · 本轮领投 · $12.5 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-05007e2b6b43ffda"
+          }
+        ],
+        "contacts": [
+          {
+            "kind": "website",
+            "label": "官网",
+            "value": "https://www.speedinvest.com/how-we-work",
+            "url": "https://www.speedinvest.com/how-we-work",
+            "source_id": "speedinvest_approach"
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "speedinvest_approach",
+            "source_url": "https://www.speedinvest.com/how-we-work",
+            "source_title": "Pre-Seed, Seed, Growth Tech Startup VC | Speedinvest",
+            "source_content_hash": "4e7a3f8ffea48d04eed70284f4b13bb366813d6ad65560fedc7e4d9e7c9618c1",
+            "quote": "Investing in pre-seed, seed and growth-stage companies across Europe and beyond, our mission is to turn bold ideas into category-defining companies that drive global innovation — together.",
+            "quote_hash": "55e78947d49c8f7a3aeb7c4875c1ad8eee937a6d1ea6967616a40da406b5c080"
+          },
+          {
+            "source_id": "speedinvest_support",
+            "source_url": "https://www.speedinvest.com/how-we-work",
+            "source_title": "Pre-Seed, Seed, Growth Tech Startup VC | Speedinvest",
+            "source_content_hash": "4e7a3f8ffea48d04eed70284f4b13bb366813d6ad65560fedc7e4d9e7c9618c1",
+            "quote": "That’s why we commit the full power of our team and global network: customers, talent, top-tier follow-on investors, industry leaders, and experienced entrepreneurs, from day one.",
+            "quote_hash": "adcdded30c3736a6dc9dd7f9a89907d720148a9616d3341b2af47304bb497e84"
+          },
+          {
+            "source_id": "FISRC-499edb873a084fa6",
+            "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+            "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+            "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+            "quote": "Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine.",
+            "quote_hash": "acb6d1e86df3989d75f195e1304305a0a23d32f1e1da36d83fee7c31c530faa8"
+          },
+          {
+            "source_id": "FISRC-c4b2501946675440",
+            "source_url": "https://www.prnewswire.com/news-releases/vocca-raises-20m-after-growing-from-2-000-to-15-000-medical-practitioners-in-a-year-302902414.html",
+            "source_title": "Vocca 在一年内从 2,000 名医疗从业者增长至 15,000 名后融资 2000 万美元",
+            "source_content_hash": "832b44487090846987c7638ef575fbcf07d85ab7b61a962dfd33cda6a41925a5",
+            "quote": "Vocca announced a $20M Series A led by Norrsken VC, with participation from Heal Capital, Speedinvest and Firstminute Capital.",
+            "quote_hash": "e44afcf666d53786b1232f3725cb8a818db8cbe87ce13276089b8125828e634b"
+          },
+          {
+            "source_id": "FISRC-05007e2b6b43ffda",
+            "source_url": "https://siliconangle.com/2026/06/24/agentic-infrastructure-startup-seltz-raises-12-5m-help-ai-agents-search-web-answers/",
+            "source_title": "智能体基础设施初创公司Seltz融资1250万美元，帮助AI代理搜索网络答案 - SiliconANGLE",
+            "source_content_hash": "4affcb58ccdfce57",
+            "quote": "The round was led by Speedinvest and B Capital.",
+            "quote_hash": "b68bf6c771cbe20280d08f6c63dfd6539e7a25e0e0151d64b99b2f0be98c15ce"
+          }
+        ],
+        "last_verified_at": "2026-10-05"
+      }
+    },
+    {
+      "id": "INV-56c0edb4a13d2e",
+      "name": "TQ Ventures",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 3,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 3,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2025-10-31",
+      "latest_disclosed_at": "2026-12-21",
+      "role_counts": {
+        "lead": 2,
+        "participant": 1
+      },
+      "round_codes": [
+        "seed",
+        "series_b"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-f30ad7677baf7ea2",
+          "canonical_entity_id": "",
+          "name": "Adam"
+        },
+        {
+          "entity_id": "EN-1a61db8665a63a83",
+          "canonical_entity_id": "",
+          "name": "Desert Ant Labs"
+        },
+        {
+          "entity_id": "EN-e34d1c9011e06204",
+          "canonical_entity_id": "",
+          "name": "Railway"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-383d97d516bbded5",
+          "funding_insight_id": "FI-2af9ceb4ba6bb847",
+          "event_ids": [
+            "EV-f2886dcbdcd81d80"
+          ],
+          "company_entity_id": "EN-1a61db8665a63a83",
+          "company_canonical_entity_id": "",
+          "company_name": "Desert Ant Labs",
+          "round": "种子轮",
+          "round_code": "seed",
+          "round_original": "种子轮",
+          "amount_original": "€21 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 21000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "2100 万欧元"
+          },
+          "announced_at": "2026-12-21",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-499edb873a084fa6",
+              "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+              "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+              "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+              "quote": "Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine.",
+              "quote_hash": "acb6d1e86df3989d75f195e1304305a0a23d32f1e1da36d83fee7c31c530faa8"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-72346929667dd746",
+          "funding_insight_id": "FI-306e35da8ebe8088",
+          "event_ids": [
+            "EV-b58eb81bf5235a33"
+          ],
+          "company_entity_id": "EN-e34d1c9011e06204",
+          "company_canonical_entity_id": "",
+          "company_name": "Railway",
+          "round": "B轮",
+          "round_code": "series_b",
+          "round_original": "B轮",
+          "amount_original": "$100 Million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 100000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "1 亿美元"
+          },
+          "announced_at": "2026-01-22",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮领投",
+          "role_code": "lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-978c6dfd9f2ff831",
+              "source_url": "https://www.prnewswire.com/news-releases/railway-raises-100-million-series-b-as-ai-pushes-todays-cloud-infrastructure-past-its-limits-302667768.html",
+              "source_title": "Railway 完成 1 亿美元 B 轮融资，AI 推动当今云基础设施突破极限",
+              "source_content_hash": "b6a948ff822aa4537ecc53f24924d65cbeac70d053fac9073e4c549875efb011",
+              "quote": "its $100 Million Series B round led by TQ Ventures",
+              "quote_hash": "e7038533da899e9729bd3bcf41eee93242891fe0fc5e0e6a285b5959151ea458"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-be529f63b3967bf0",
+          "funding_insight_id": "FI-488e2ec37c8e7bc2",
+          "event_ids": [
+            "EV-e12b17260d19c5ff"
+          ],
+          "company_entity_id": "EN-f30ad7677baf7ea2",
+          "company_canonical_entity_id": "",
+          "company_name": "Adam",
+          "round": "种子轮",
+          "round_code": "seed",
+          "round_original": "种子轮",
+          "amount_original": "$4.1 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 4100000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "410 万美元"
+          },
+          "announced_at": "2025-10-31",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮领投",
+          "role_code": "lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-1e12e93a65d54b9a",
+              "source_url": "https://techcrunch.com/2025/10/31/yc-alum-adam-raises-4-1m-to-turn-viral-text-to-3d-tool-into-ai-copilot/",
+              "source_title": "YC 校友 Adam 获 410 万美元融资，将爆款文本转 3D 工具打造成 AI 智能体",
+              "source_content_hash": "49f3c01467bded27",
+              "quote": "Adam quickly went with TQ Ventures as its lead investor",
+              "quote_hash": "21d97208a2c28f6eeba638be586f88b6921309aa9716c17d37855ca227b61c19"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-499edb873a084fa6",
+          "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+          "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+          "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+          "quote": "Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine.",
+          "quote_hash": "acb6d1e86df3989d75f195e1304305a0a23d32f1e1da36d83fee7c31c530faa8"
+        },
+        {
+          "source_id": "FISRC-978c6dfd9f2ff831",
+          "source_url": "https://www.prnewswire.com/news-releases/railway-raises-100-million-series-b-as-ai-pushes-todays-cloud-infrastructure-past-its-limits-302667768.html",
+          "source_title": "Railway 完成 1 亿美元 B 轮融资，AI 推动当今云基础设施突破极限",
+          "source_content_hash": "b6a948ff822aa4537ecc53f24924d65cbeac70d053fac9073e4c549875efb011",
+          "quote": "its $100 Million Series B round led by TQ Ventures",
+          "quote_hash": "e7038533da899e9729bd3bcf41eee93242891fe0fc5e0e6a285b5959151ea458"
+        },
+        {
+          "source_id": "FISRC-1e12e93a65d54b9a",
+          "source_url": "https://techcrunch.com/2025/10/31/yc-alum-adam-raises-4-1m-to-turn-viral-text-to-3d-tool-into-ai-copilot/",
+          "source_title": "YC 校友 Adam 获 410 万美元融资，将爆款文本转 3D 工具打造成 AI 智能体",
+          "source_content_hash": "49f3c01467bded27",
+          "quote": "Adam quickly went with TQ Ventures as its lead investor",
+          "quote_hash": "21d97208a2c28f6eeba638be586f88b6921309aa9716c17d37855ca227b61c19"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "researched",
+        "coverage_note": "机构方法来自 TQ Ventures 官网自述；组合案例仅列官网公开的 Adam 一例，不能据此视作完整组合。",
+        "summary": "TQ Ventures 官网介绍其从投资基本原则出发、深度支持创始人的方法；官网组合页将 Adam 列为 2025 年 Enterprise AI 公司。",
+        "current_roles": [],
+        "career": [],
+        "education": [],
+        "experience_summary": "",
+        "facts": [
+          {
+            "field": "investment_approach",
+            "label": "官网自述的投资方法",
+            "value": "从投资基本原则出发，与有前景的创始人建立深入合作关系。",
+            "source_id": "PFSRC-INV-56c0edb4a13d2e-1"
+          }
+        ],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "TQ Ventures 官网组合页将 Adam 列为 2025 年 Enterprise AI 公司。",
+            "source_id": "PFSRC-INV-56c0edb4a13d2e-2"
+          },
+          {
+            "description": "融资来源记录：Desert Ant Labs · 种子轮 · 2026-12-21 · 本轮参投 · €21 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-499edb873a084fa6"
+          },
+          {
+            "description": "融资来源记录：Railway · B轮 · 2026-01-22 · 本轮领投 · $100 Million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-978c6dfd9f2ff831"
+          },
+          {
+            "description": "融资来源记录：Adam · 种子轮 · 2025-10-31 · 本轮领投 · $4.1 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-1e12e93a65d54b9a"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "PFSRC-INV-56c0edb4a13d2e-1",
+            "source_url": "https://tq.vc/about",
+            "source_title": "About | TQ Ventures",
+            "source_content_hash": "b2314a767f29099fb516b398362f960d762d2d6a66cf4044143106aa81b10392",
+            "quote": "they built TQ from first principles around the simple question: how do we identify, partner with, and support the world’s most promising founders?",
+            "quote_hash": "fd8525d4678b224a45700a7e9147083e509fc98319c85a25b2aba73b34c9f4c1"
+          },
+          {
+            "source_id": "PFSRC-INV-56c0edb4a13d2e-2",
+            "source_url": "https://tq.vc/companies",
+            "source_title": "Companies | TQ Ventures",
+            "source_content_hash": "68bd5116b3f5bd5c39e5691bdda4c1eb87bad2f114731bdb6ad7fc68b177a19d",
+            "quote": "Adam Enterprise AI North America 2025",
+            "quote_hash": "3b741ed0178c29348c49c2f3fcd9b59ea2f5a7c054257db188be6347371cb1b9"
+          },
+          {
+            "source_id": "FISRC-499edb873a084fa6",
+            "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+            "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+            "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+            "quote": "Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine.",
+            "quote_hash": "acb6d1e86df3989d75f195e1304305a0a23d32f1e1da36d83fee7c31c530faa8"
+          },
+          {
+            "source_id": "FISRC-978c6dfd9f2ff831",
+            "source_url": "https://www.prnewswire.com/news-releases/railway-raises-100-million-series-b-as-ai-pushes-todays-cloud-infrastructure-past-its-limits-302667768.html",
+            "source_title": "Railway 完成 1 亿美元 B 轮融资，AI 推动当今云基础设施突破极限",
+            "source_content_hash": "b6a948ff822aa4537ecc53f24924d65cbeac70d053fac9073e4c549875efb011",
+            "quote": "its $100 Million Series B round led by TQ Ventures",
+            "quote_hash": "e7038533da899e9729bd3bcf41eee93242891fe0fc5e0e6a285b5959151ea458"
+          },
+          {
+            "source_id": "FISRC-1e12e93a65d54b9a",
+            "source_url": "https://techcrunch.com/2025/10/31/yc-alum-adam-raises-4-1m-to-turn-viral-text-to-3d-tool-into-ai-copilot/",
+            "source_title": "YC 校友 Adam 获 410 万美元融资，将爆款文本转 3D 工具打造成 AI 智能体",
+            "source_content_hash": "49f3c01467bded27",
+            "quote": "Adam quickly went with TQ Ventures as its lead investor",
+            "quote_hash": "21d97208a2c28f6eeba638be586f88b6921309aa9716c17d37855ca227b61c19"
+          }
+        ],
+        "last_verified_at": "2026-10-02"
+      }
+    },
+    {
       "id": "INV-31961cc4a1e173",
       "name": "PSV Tech",
       "aliases": [],
@@ -199658,7 +200266,7 @@
       ],
       "portfolio_companies": [
         {
-          "entity_id": "EN-7bf8d121771437b5",
+          "entity_id": "EN-1a61db8665a63a83",
           "canonical_entity_id": "",
           "name": "Desert Ant Labs"
         },
@@ -199670,12 +200278,12 @@
       ],
       "activities": [
         {
-          "activity_id": "IA-126acae8bb00cf5f",
-          "funding_insight_id": "FI-5d5f28f5dce1bb51",
+          "activity_id": "IA-d91da3e6bffe3134",
+          "funding_insight_id": "FI-2af9ceb4ba6bb847",
           "event_ids": [
-            "EV-be693841d453f41b"
+            "EV-f2886dcbdcd81d80"
           ],
-          "company_entity_id": "EN-7bf8d121771437b5",
+          "company_entity_id": "EN-1a61db8665a63a83",
           "company_canonical_entity_id": "",
           "company_name": "Desert Ant Labs",
           "round": "种子轮",
@@ -199706,6 +200314,14 @@
               "source_content_hash": "ff1d56d7df63739347ae885f3f4a6216caa3ecdfd4763e5a20e6f958791e3050",
               "quote": "in a round co-led by Plural and Relentless",
               "quote_hash": "b143fa527e25fe1a28f182530c3562a798e8230a9389bc5cfe01bd6d5efe98de"
+            },
+            {
+              "source_id": "FISRC-499edb873a084fa6",
+              "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+              "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+              "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+              "quote": "The investment was co-led by Plural and Relentless.",
+              "quote_hash": "aa842c4e2ddd11295743d329b27051617e7b2af492d6b0c8b3a065b1e537207a"
             }
           ]
         },
@@ -199792,6 +200408,14 @@
           "quote_hash": "b143fa527e25fe1a28f182530c3562a798e8230a9389bc5cfe01bd6d5efe98de"
         },
         {
+          "source_id": "FISRC-499edb873a084fa6",
+          "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+          "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+          "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+          "quote": "The investment was co-led by Plural and Relentless.",
+          "quote_hash": "aa842c4e2ddd11295743d329b27051617e7b2af492d6b0c8b3a065b1e537207a"
+        },
+        {
           "source_id": "FISRC-62e06e29d2d7be04",
           "source_url": "https://www.thesaasnews.com/news/metaview-raises-60m-series-c/",
           "source_title": "Metaview 完成 6000 万美元 C 轮融资",
@@ -199870,6 +200494,14 @@
             "source_content_hash": "ff1d56d7df63739347ae885f3f4a6216caa3ecdfd4763e5a20e6f958791e3050",
             "quote": "in a round co-led by Plural and Relentless",
             "quote_hash": "b143fa527e25fe1a28f182530c3562a798e8230a9389bc5cfe01bd6d5efe98de"
+          },
+          {
+            "source_id": "FISRC-499edb873a084fa6",
+            "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+            "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+            "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+            "quote": "The investment was co-led by Plural and Relentless.",
+            "quote_hash": "aa842c4e2ddd11295743d329b27051617e7b2af492d6b0c8b3a065b1e537207a"
           }
         ],
         "last_verified_at": "2026-10-03",
@@ -199877,6 +200509,237 @@
         "career": [],
         "education": [],
         "experience_summary": "公开融资资料将其列为所列融资活动的投资方；本档案只记录经原文核实的示例，不代表完整投资组合。"
+      }
+    },
+    {
+      "id": "INV-4f285fe28bfa1e",
+      "name": "Point Nine",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 2,
+      "historical_or_ambiguous_count": 1,
+      "portfolio_company_count": 2,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-10-06",
+      "latest_disclosed_at": "2026-12-21",
+      "role_counts": {
+        "historical_or_ambiguous": 1,
+        "participant": 2
+      },
+      "round_codes": [
+        "seed",
+        "series_a"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-1a61db8665a63a83",
+          "canonical_entity_id": "",
+          "name": "Desert Ant Labs"
+        },
+        {
+          "entity_id": "EN-8744077cb9056031",
+          "canonical_entity_id": "",
+          "name": "Procuros"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-802264f2fbcb58dc",
+          "funding_insight_id": "FI-2af9ceb4ba6bb847",
+          "event_ids": [
+            "EV-f2886dcbdcd81d80"
+          ],
+          "company_entity_id": "EN-1a61db8665a63a83",
+          "company_canonical_entity_id": "",
+          "company_name": "Desert Ant Labs",
+          "round": "种子轮",
+          "round_code": "seed",
+          "round_original": "种子轮",
+          "amount_original": "€21 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 21000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "2100 万欧元"
+          },
+          "announced_at": "2026-12-21",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-499edb873a084fa6",
+              "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+              "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+              "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+              "quote": "Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine.",
+              "quote_hash": "acb6d1e86df3989d75f195e1304305a0a23d32f1e1da36d83fee7c31c530faa8"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-e4e47e6595fde5bb",
+          "funding_insight_id": "FI-f0a9463c47929218",
+          "event_ids": [
+            "EV-c96f8475f771fe20"
+          ],
+          "company_entity_id": "EN-8744077cb9056031",
+          "company_canonical_entity_id": "",
+          "company_name": "Procuros",
+          "round": "A轮",
+          "round_code": "series_a",
+          "round_original": "Series A",
+          "amount_original": "€20 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 20000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "2000 万欧元"
+          },
+          "announced_at": "2026-10-06",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-360cd6e723b3bc05",
+              "source_url": "https://tech.eu/2026/10/06/autonomous-b2b-trade-gets-a-boost-as-procuros-raises-eur20m/",
+              "source_title": "自主B2B贸易获提振，Procuros融资€20M",
+              "source_content_hash": "f7d120b3df4554262d0da5bd08876d2c2ac7cdac38f52ec2fafeeebf245e592d",
+              "quote": "The round was led by XAnge, with existing investors Point Nine, Creandum and b2venture participating alongside several angel investors.",
+              "quote_hash": "ce311148a5c2587b59889a704014bbaf29804484d933d94171a54121c6db1b3f"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-17ccc0956e2b57ce",
+          "funding_insight_id": "FI-12eea724c4286066",
+          "event_ids": [
+            "EV-6cfd616213869b4d"
+          ],
+          "company_entity_id": "EN-3a80455d5300b722",
+          "company_canonical_entity_id": "",
+          "company_name": "Reonic",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "历史投资方",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-ac162ca58c286fda",
+              "source_url": "https://www.eu-startups.com/2026/12/northzone-backed-reonic-raises-over-e40-million-to-scale-its-ai-platform-for-renewable-energy-installers",
+              "source_title": "Northzone 投资的 Reonic 融资超 4000 万欧元，以扩展面向可再生能源安装商的 AI 平台",
+              "source_content_hash": "f16599e8f50f8a495d3d42bc0d30389800e50772ef51ed924a1ea5e730940cfd",
+              "quote": "including prior investments from Northzone and Point Nine",
+              "quote_hash": "e90dac79a96d8b2cbf49d61478d5a7c2dd4f60b1d000eda3b23cd3e27600d8b4"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-499edb873a084fa6",
+          "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+          "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+          "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+          "quote": "Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine.",
+          "quote_hash": "acb6d1e86df3989d75f195e1304305a0a23d32f1e1da36d83fee7c31c530faa8"
+        },
+        {
+          "source_id": "FISRC-360cd6e723b3bc05",
+          "source_url": "https://tech.eu/2026/10/06/autonomous-b2b-trade-gets-a-boost-as-procuros-raises-eur20m/",
+          "source_title": "自主B2B贸易获提振，Procuros融资€20M",
+          "source_content_hash": "f7d120b3df4554262d0da5bd08876d2c2ac7cdac38f52ec2fafeeebf245e592d",
+          "quote": "The round was led by XAnge, with existing investors Point Nine, Creandum and b2venture participating alongside several angel investors.",
+          "quote_hash": "ce311148a5c2587b59889a704014bbaf29804484d933d94171a54121c6db1b3f"
+        },
+        {
+          "source_id": "FISRC-ac162ca58c286fda",
+          "source_url": "https://www.eu-startups.com/2026/12/northzone-backed-reonic-raises-over-e40-million-to-scale-its-ai-platform-for-renewable-energy-installers",
+          "source_title": "Northzone 投资的 Reonic 融资超 4000 万欧元，以扩展面向可再生能源安装商的 AI 平台",
+          "source_content_hash": "f16599e8f50f8a495d3d42bc0d30389800e50772ef51ed924a1ea5e730940cfd",
+          "quote": "including prior investments from Northzone and Point Nine",
+          "quote_hash": "e90dac79a96d8b2cbf49d61478d5a7c2dd4f60b1d000eda3b23cd3e27600d8b4"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "Point Nine 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-12-21；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Desert Ant Labs · 种子轮 · 2026-12-21 · 本轮参投 · €21 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-499edb873a084fa6"
+          },
+          {
+            "description": "融资来源记录：Procuros · A轮 · 2026-10-06 · 本轮参投 · €20 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-360cd6e723b3bc05"
+          },
+          {
+            "description": "融资来源记录：Reonic · 历史轮次未披露 · 历史投资方。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-ac162ca58c286fda"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-499edb873a084fa6",
+            "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+            "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+            "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+            "quote": "Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine.",
+            "quote_hash": "acb6d1e86df3989d75f195e1304305a0a23d32f1e1da36d83fee7c31c530faa8"
+          },
+          {
+            "source_id": "FISRC-360cd6e723b3bc05",
+            "source_url": "https://tech.eu/2026/10/06/autonomous-b2b-trade-gets-a-boost-as-procuros-raises-eur20m/",
+            "source_title": "自主B2B贸易获提振，Procuros融资€20M",
+            "source_content_hash": "f7d120b3df4554262d0da5bd08876d2c2ac7cdac38f52ec2fafeeebf245e592d",
+            "quote": "The round was led by XAnge, with existing investors Point Nine, Creandum and b2venture participating alongside several angel investors.",
+            "quote_hash": "ce311148a5c2587b59889a704014bbaf29804484d933d94171a54121c6db1b3f"
+          },
+          {
+            "source_id": "FISRC-ac162ca58c286fda",
+            "source_url": "https://www.eu-startups.com/2026/12/northzone-backed-reonic-raises-over-e40-million-to-scale-its-ai-platform-for-renewable-energy-installers",
+            "source_title": "Northzone 投资的 Reonic 融资超 4000 万欧元，以扩展面向可再生能源安装商的 AI 平台",
+            "source_content_hash": "f16599e8f50f8a495d3d42bc0d30389800e50772ef51ed924a1ea5e730940cfd",
+            "quote": "including prior investments from Northzone and Point Nine",
+            "quote_hash": "e90dac79a96d8b2cbf49d61478d5a7c2dd4f60b1d000eda3b23cd3e27600d8b4"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
       }
     },
     {
@@ -248065,286 +248928,6 @@
           }
         ],
         "last_verified_at": "2026-10-02"
-      }
-    },
-    {
-      "id": "INV-6ae52a0ab635d8",
-      "name": "Speedinvest",
-      "aliases": [],
-      "canonical_entity_id": null,
-      "investor_kind": "unverified_investor",
-      "investor_kind_label": "投资方（类型待核验）",
-      "classification_confidence": "unverified",
-      "collection_status": "evidence_backed",
-      "current_round_count": 2,
-      "historical_or_ambiguous_count": 1,
-      "portfolio_company_count": 2,
-      "market_regions": [
-        "GLOBAL"
-      ],
-      "china_market_activity_count": 0,
-      "china_market_company_count": 0,
-      "first_disclosed_at": "2026-06-24",
-      "latest_disclosed_at": "2026-10-06",
-      "role_counts": {
-        "historical_or_ambiguous": 1,
-        "lead": 1,
-        "participant": 1
-      },
-      "round_codes": [
-        "seed",
-        "series_a"
-      ],
-      "portfolio_companies": [
-        {
-          "entity_id": "EN-e23228440ca5340f",
-          "canonical_entity_id": "",
-          "name": "Seltz"
-        },
-        {
-          "entity_id": "EN-be5329425800b5cc",
-          "canonical_entity_id": "",
-          "name": "Vocca"
-        }
-      ],
-      "activities": [
-        {
-          "activity_id": "IA-994c5d2ed96cdf18",
-          "funding_insight_id": "FI-2ea747bd5cbf1b16",
-          "event_ids": [
-            "EV-72b9c45a713e9d6f"
-          ],
-          "company_entity_id": "EN-be5329425800b5cc",
-          "company_canonical_entity_id": "",
-          "company_name": "Vocca",
-          "round": "A轮",
-          "round_code": "series_a",
-          "round_original": "A轮",
-          "amount_original": "$20M",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 20000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "2000 万美元"
-          },
-          "announced_at": "2026-10-06",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant",
-          "evidence": [
-            {
-              "source_id": "FISRC-c4b2501946675440",
-              "source_url": "https://www.prnewswire.com/news-releases/vocca-raises-20m-after-growing-from-2-000-to-15-000-medical-practitioners-in-a-year-302902414.html",
-              "source_title": "Vocca 在一年内从 2,000 名医疗从业者增长至 15,000 名后融资 2000 万美元",
-              "source_content_hash": "832b44487090846987c7638ef575fbcf07d85ab7b61a962dfd33cda6a41925a5",
-              "quote": "Vocca announced a $20M Series A led by Norrsken VC, with participation from Heal Capital, Speedinvest and Firstminute Capital.",
-              "quote_hash": "e44afcf666d53786b1232f3725cb8a818db8cbe87ce13276089b8125828e634b"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-8abe6b8a7bdd8868",
-          "funding_insight_id": "FI-180a459d0573eb2a",
-          "event_ids": [
-            "EV-f54ec32c67e9447c",
-            "EV-2bb63a3015195f9b"
-          ],
-          "company_entity_id": "EN-e23228440ca5340f",
-          "company_canonical_entity_id": "",
-          "company_name": "Seltz",
-          "round": "种子轮",
-          "round_code": "seed",
-          "round_original": "种子轮",
-          "amount_original": "$12.5 million",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 12500000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "1250 万美元"
-          },
-          "announced_at": "2026-06-24",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮领投",
-          "role_code": "lead",
-          "evidence": [
-            {
-              "source_id": "FISRC-05007e2b6b43ffda",
-              "source_url": "https://siliconangle.com/2026/06/24/agentic-infrastructure-startup-seltz-raises-12-5m-help-ai-agents-search-web-answers/",
-              "source_title": "智能体基础设施初创公司Seltz融资1250万美元，帮助AI代理搜索网络答案 - SiliconANGLE",
-              "source_content_hash": "4affcb58ccdfce57",
-              "quote": "The round was led by Speedinvest and B Capital.",
-              "quote_hash": "b68bf6c771cbe20280d08f6c63dfd6539e7a25e0e0151d64b99b2f0be98c15ce"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-8d3b95b931068f5a",
-          "funding_insight_id": "FI-2ea747bd5cbf1b16",
-          "event_ids": [
-            "EV-72b9c45a713e9d6f"
-          ],
-          "company_entity_id": "EN-be5329425800b5cc",
-          "company_canonical_entity_id": "",
-          "company_name": "Vocca",
-          "round": "历史轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "",
-          "amount_original": "",
-          "amount_normalized": null,
-          "announced_at": "",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "unknown",
-          "scope": "historical_or_ambiguous",
-          "role": "种子轮联合领投",
-          "role_code": "historical_or_ambiguous",
-          "evidence": [
-            {
-              "source_id": "FISRC-1dc0ddde95bcb5a9",
-              "source_url": "https://techfundingnews.com/vocca-raises-20m-series-a-led-by-norrsken-vc-to-answer-medical-practices-phones-with-ai/",
-              "source_title": "Vocca raises $20M Series A led by Norrsken VC to answer medical practices&#8217; phones with AI",
-              "source_content_hash": "f7ec4503d8b96042",
-              "quote": "Speedinvest and Firstminute co-led Vocca’s $5.5 million seed round in September 2025.",
-              "quote_hash": "1dfd59148597a616cb4395765f13c809fc5bb857208d80f3b27907f6850b6307"
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "source_id": "FISRC-c4b2501946675440",
-          "source_url": "https://www.prnewswire.com/news-releases/vocca-raises-20m-after-growing-from-2-000-to-15-000-medical-practitioners-in-a-year-302902414.html",
-          "source_title": "Vocca 在一年内从 2,000 名医疗从业者增长至 15,000 名后融资 2000 万美元",
-          "source_content_hash": "832b44487090846987c7638ef575fbcf07d85ab7b61a962dfd33cda6a41925a5",
-          "quote": "Vocca announced a $20M Series A led by Norrsken VC, with participation from Heal Capital, Speedinvest and Firstminute Capital.",
-          "quote_hash": "e44afcf666d53786b1232f3725cb8a818db8cbe87ce13276089b8125828e634b"
-        },
-        {
-          "source_id": "FISRC-05007e2b6b43ffda",
-          "source_url": "https://siliconangle.com/2026/06/24/agentic-infrastructure-startup-seltz-raises-12-5m-help-ai-agents-search-web-answers/",
-          "source_title": "智能体基础设施初创公司Seltz融资1250万美元，帮助AI代理搜索网络答案 - SiliconANGLE",
-          "source_content_hash": "4affcb58ccdfce57",
-          "quote": "The round was led by Speedinvest and B Capital.",
-          "quote_hash": "b68bf6c771cbe20280d08f6c63dfd6539e7a25e0e0151d64b99b2f0be98c15ce"
-        },
-        {
-          "source_id": "FISRC-1dc0ddde95bcb5a9",
-          "source_url": "https://techfundingnews.com/vocca-raises-20m-series-a-led-by-norrsken-vc-to-answer-medical-practices-phones-with-ai/",
-          "source_title": "Vocca raises $20M Series A led by Norrsken VC to answer medical practices&#8217; phones with AI",
-          "source_content_hash": "f7ec4503d8b96042",
-          "quote": "Speedinvest and Firstminute co-led Vocca’s $5.5 million seed round in September 2025.",
-          "quote_hash": "1dfd59148597a616cb4395765f13c809fc5bb857208d80f3b27907f6850b6307"
-        }
-      ],
-      "public_profile": {
-        "profile_type": "organization",
-        "identity_status": "verified",
-        "coverage_status": "researched",
-        "coverage_note": "投资阶段和地域依据官网 How We Work 页面；团队与全球网络支持方式据同页自述。",
-        "summary": "Speedinvest 官网称其投资欧洲及其他地区的 pre-seed、seed 和 growth 阶段公司，并以团队和全球网络支持创业公司。",
-        "facts": [
-          {
-            "field": "investment_stages",
-            "label": "投资阶段",
-            "value": [
-              "pre-seed",
-              "seed",
-              "growth stage"
-            ],
-            "source_id": "speedinvest_approach"
-          },
-          {
-            "field": "investment_geography",
-            "label": "投资地域",
-            "value": "欧洲及其他地区",
-            "source_id": "speedinvest_approach"
-          },
-          {
-            "field": "founder_support",
-            "label": "创业支持",
-            "value": "官网称通过团队及全球网络（客户、人才、后续投资者、行业人士和创业者）从早期支持公司",
-            "source_id": "speedinvest_support"
-          }
-        ],
-        "milestones": [],
-        "track_record": [
-          {
-            "description": "融资来源记录：Vocca · A轮 · 2026-10-06 · 本轮参投 · $20M。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-c4b2501946675440"
-          },
-          {
-            "description": "融资来源记录：Seltz · 种子轮 · 2026-06-24 · 本轮领投 · $12.5 million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-05007e2b6b43ffda"
-          },
-          {
-            "description": "融资来源记录：Vocca · 历史轮次未披露 · 种子轮联合领投。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-1dc0ddde95bcb5a9"
-          }
-        ],
-        "contacts": [
-          {
-            "kind": "website",
-            "label": "官网",
-            "value": "https://www.speedinvest.com/how-we-work",
-            "url": "https://www.speedinvest.com/how-we-work",
-            "source_id": "speedinvest_approach"
-          }
-        ],
-        "sources": [
-          {
-            "source_id": "speedinvest_approach",
-            "source_url": "https://www.speedinvest.com/how-we-work",
-            "source_title": "Pre-Seed, Seed, Growth Tech Startup VC | Speedinvest",
-            "source_content_hash": "4e7a3f8ffea48d04eed70284f4b13bb366813d6ad65560fedc7e4d9e7c9618c1",
-            "quote": "Investing in pre-seed, seed and growth-stage companies across Europe and beyond, our mission is to turn bold ideas into category-defining companies that drive global innovation — together.",
-            "quote_hash": "55e78947d49c8f7a3aeb7c4875c1ad8eee937a6d1ea6967616a40da406b5c080"
-          },
-          {
-            "source_id": "speedinvest_support",
-            "source_url": "https://www.speedinvest.com/how-we-work",
-            "source_title": "Pre-Seed, Seed, Growth Tech Startup VC | Speedinvest",
-            "source_content_hash": "4e7a3f8ffea48d04eed70284f4b13bb366813d6ad65560fedc7e4d9e7c9618c1",
-            "quote": "That’s why we commit the full power of our team and global network: customers, talent, top-tier follow-on investors, industry leaders, and experienced entrepreneurs, from day one.",
-            "quote_hash": "adcdded30c3736a6dc9dd7f9a89907d720148a9616d3341b2af47304bb497e84"
-          },
-          {
-            "source_id": "FISRC-c4b2501946675440",
-            "source_url": "https://www.prnewswire.com/news-releases/vocca-raises-20m-after-growing-from-2-000-to-15-000-medical-practitioners-in-a-year-302902414.html",
-            "source_title": "Vocca 在一年内从 2,000 名医疗从业者增长至 15,000 名后融资 2000 万美元",
-            "source_content_hash": "832b44487090846987c7638ef575fbcf07d85ab7b61a962dfd33cda6a41925a5",
-            "quote": "Vocca announced a $20M Series A led by Norrsken VC, with participation from Heal Capital, Speedinvest and Firstminute Capital.",
-            "quote_hash": "e44afcf666d53786b1232f3725cb8a818db8cbe87ce13276089b8125828e634b"
-          },
-          {
-            "source_id": "FISRC-05007e2b6b43ffda",
-            "source_url": "https://siliconangle.com/2026/06/24/agentic-infrastructure-startup-seltz-raises-12-5m-help-ai-agents-search-web-answers/",
-            "source_title": "智能体基础设施初创公司Seltz融资1250万美元，帮助AI代理搜索网络答案 - SiliconANGLE",
-            "source_content_hash": "4affcb58ccdfce57",
-            "quote": "The round was led by Speedinvest and B Capital.",
-            "quote_hash": "b68bf6c771cbe20280d08f6c63dfd6539e7a25e0e0151d64b99b2f0be98c15ce"
-          },
-          {
-            "source_id": "FISRC-1dc0ddde95bcb5a9",
-            "source_url": "https://techfundingnews.com/vocca-raises-20m-series-a-led-by-norrsken-vc-to-answer-medical-practices-phones-with-ai/",
-            "source_title": "Vocca raises $20M Series A led by Norrsken VC to answer medical practices&#8217; phones with AI",
-            "source_content_hash": "f7ec4503d8b96042",
-            "quote": "Speedinvest and Firstminute co-led Vocca’s $5.5 million seed round in September 2025.",
-            "quote_hash": "1dfd59148597a616cb4395765f13c809fc5bb857208d80f3b27907f6850b6307"
-          }
-        ],
-        "last_verified_at": "2026-10-05"
       }
     },
     {
@@ -307137,215 +307720,6 @@
       }
     },
     {
-      "id": "INV-56c0edb4a13d2e",
-      "name": "TQ Ventures",
-      "aliases": [],
-      "canonical_entity_id": null,
-      "investor_kind": "investment_institution",
-      "investor_kind_label": "投资机构",
-      "classification_confidence": "evidence_bounded",
-      "collection_status": "evidence_backed",
-      "current_round_count": 2,
-      "historical_or_ambiguous_count": 0,
-      "portfolio_company_count": 2,
-      "market_regions": [
-        "GLOBAL"
-      ],
-      "china_market_activity_count": 0,
-      "china_market_company_count": 0,
-      "first_disclosed_at": "2025-10-31",
-      "latest_disclosed_at": "2026-01-22",
-      "role_counts": {
-        "lead": 2
-      },
-      "round_codes": [
-        "seed",
-        "series_b"
-      ],
-      "portfolio_companies": [
-        {
-          "entity_id": "EN-f30ad7677baf7ea2",
-          "canonical_entity_id": "",
-          "name": "Adam"
-        },
-        {
-          "entity_id": "EN-e34d1c9011e06204",
-          "canonical_entity_id": "",
-          "name": "Railway"
-        }
-      ],
-      "activities": [
-        {
-          "activity_id": "IA-72346929667dd746",
-          "funding_insight_id": "FI-306e35da8ebe8088",
-          "event_ids": [
-            "EV-b58eb81bf5235a33"
-          ],
-          "company_entity_id": "EN-e34d1c9011e06204",
-          "company_canonical_entity_id": "",
-          "company_name": "Railway",
-          "round": "B轮",
-          "round_code": "series_b",
-          "round_original": "B轮",
-          "amount_original": "$100 Million",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 100000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "1 亿美元"
-          },
-          "announced_at": "2026-01-22",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮领投",
-          "role_code": "lead",
-          "evidence": [
-            {
-              "source_id": "FISRC-978c6dfd9f2ff831",
-              "source_url": "https://www.prnewswire.com/news-releases/railway-raises-100-million-series-b-as-ai-pushes-todays-cloud-infrastructure-past-its-limits-302667768.html",
-              "source_title": "Railway 完成 1 亿美元 B 轮融资，AI 推动当今云基础设施突破极限",
-              "source_content_hash": "b6a948ff822aa4537ecc53f24924d65cbeac70d053fac9073e4c549875efb011",
-              "quote": "its $100 Million Series B round led by TQ Ventures",
-              "quote_hash": "e7038533da899e9729bd3bcf41eee93242891fe0fc5e0e6a285b5959151ea458"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-be529f63b3967bf0",
-          "funding_insight_id": "FI-488e2ec37c8e7bc2",
-          "event_ids": [
-            "EV-e12b17260d19c5ff"
-          ],
-          "company_entity_id": "EN-f30ad7677baf7ea2",
-          "company_canonical_entity_id": "",
-          "company_name": "Adam",
-          "round": "种子轮",
-          "round_code": "seed",
-          "round_original": "种子轮",
-          "amount_original": "$4.1 million",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 4100000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "410 万美元"
-          },
-          "announced_at": "2025-10-31",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮领投",
-          "role_code": "lead",
-          "evidence": [
-            {
-              "source_id": "FISRC-1e12e93a65d54b9a",
-              "source_url": "https://techcrunch.com/2025/10/31/yc-alum-adam-raises-4-1m-to-turn-viral-text-to-3d-tool-into-ai-copilot/",
-              "source_title": "YC 校友 Adam 获 410 万美元融资，将爆款文本转 3D 工具打造成 AI 智能体",
-              "source_content_hash": "49f3c01467bded27",
-              "quote": "Adam quickly went with TQ Ventures as its lead investor",
-              "quote_hash": "21d97208a2c28f6eeba638be586f88b6921309aa9716c17d37855ca227b61c19"
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "source_id": "FISRC-978c6dfd9f2ff831",
-          "source_url": "https://www.prnewswire.com/news-releases/railway-raises-100-million-series-b-as-ai-pushes-todays-cloud-infrastructure-past-its-limits-302667768.html",
-          "source_title": "Railway 完成 1 亿美元 B 轮融资，AI 推动当今云基础设施突破极限",
-          "source_content_hash": "b6a948ff822aa4537ecc53f24924d65cbeac70d053fac9073e4c549875efb011",
-          "quote": "its $100 Million Series B round led by TQ Ventures",
-          "quote_hash": "e7038533da899e9729bd3bcf41eee93242891fe0fc5e0e6a285b5959151ea458"
-        },
-        {
-          "source_id": "FISRC-1e12e93a65d54b9a",
-          "source_url": "https://techcrunch.com/2025/10/31/yc-alum-adam-raises-4-1m-to-turn-viral-text-to-3d-tool-into-ai-copilot/",
-          "source_title": "YC 校友 Adam 获 410 万美元融资，将爆款文本转 3D 工具打造成 AI 智能体",
-          "source_content_hash": "49f3c01467bded27",
-          "quote": "Adam quickly went with TQ Ventures as its lead investor",
-          "quote_hash": "21d97208a2c28f6eeba638be586f88b6921309aa9716c17d37855ca227b61c19"
-        }
-      ],
-      "public_profile": {
-        "profile_type": "organization",
-        "identity_status": "verified",
-        "coverage_status": "researched",
-        "coverage_note": "机构方法来自 TQ Ventures 官网自述；组合案例仅列官网公开的 Adam 一例，不能据此视作完整组合。",
-        "summary": "TQ Ventures 官网介绍其从投资基本原则出发、深度支持创始人的方法；官网组合页将 Adam 列为 2025 年 Enterprise AI 公司。",
-        "current_roles": [],
-        "career": [],
-        "education": [],
-        "experience_summary": "",
-        "facts": [
-          {
-            "field": "investment_approach",
-            "label": "官网自述的投资方法",
-            "value": "从投资基本原则出发，与有前景的创始人建立深入合作关系。",
-            "source_id": "PFSRC-INV-56c0edb4a13d2e-1"
-          }
-        ],
-        "milestones": [],
-        "track_record": [
-          {
-            "description": "TQ Ventures 官网组合页将 Adam 列为 2025 年 Enterprise AI 公司。",
-            "source_id": "PFSRC-INV-56c0edb4a13d2e-2"
-          },
-          {
-            "description": "融资来源记录：Railway · B轮 · 2026-01-22 · 本轮领投 · $100 Million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-978c6dfd9f2ff831"
-          },
-          {
-            "description": "融资来源记录：Adam · 种子轮 · 2025-10-31 · 本轮领投 · $4.1 million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-1e12e93a65d54b9a"
-          }
-        ],
-        "contacts": [],
-        "sources": [
-          {
-            "source_id": "PFSRC-INV-56c0edb4a13d2e-1",
-            "source_url": "https://tq.vc/about",
-            "source_title": "About | TQ Ventures",
-            "source_content_hash": "b2314a767f29099fb516b398362f960d762d2d6a66cf4044143106aa81b10392",
-            "quote": "they built TQ from first principles around the simple question: how do we identify, partner with, and support the world’s most promising founders?",
-            "quote_hash": "fd8525d4678b224a45700a7e9147083e509fc98319c85a25b2aba73b34c9f4c1"
-          },
-          {
-            "source_id": "PFSRC-INV-56c0edb4a13d2e-2",
-            "source_url": "https://tq.vc/companies",
-            "source_title": "Companies | TQ Ventures",
-            "source_content_hash": "68bd5116b3f5bd5c39e5691bdda4c1eb87bad2f114731bdb6ad7fc68b177a19d",
-            "quote": "Adam Enterprise AI North America 2025",
-            "quote_hash": "3b741ed0178c29348c49c2f3fcd9b59ea2f5a7c054257db188be6347371cb1b9"
-          },
-          {
-            "source_id": "FISRC-978c6dfd9f2ff831",
-            "source_url": "https://www.prnewswire.com/news-releases/railway-raises-100-million-series-b-as-ai-pushes-todays-cloud-infrastructure-past-its-limits-302667768.html",
-            "source_title": "Railway 完成 1 亿美元 B 轮融资，AI 推动当今云基础设施突破极限",
-            "source_content_hash": "b6a948ff822aa4537ecc53f24924d65cbeac70d053fac9073e4c549875efb011",
-            "quote": "its $100 Million Series B round led by TQ Ventures",
-            "quote_hash": "e7038533da899e9729bd3bcf41eee93242891fe0fc5e0e6a285b5959151ea458"
-          },
-          {
-            "source_id": "FISRC-1e12e93a65d54b9a",
-            "source_url": "https://techcrunch.com/2025/10/31/yc-alum-adam-raises-4-1m-to-turn-viral-text-to-3d-tool-into-ai-copilot/",
-            "source_title": "YC 校友 Adam 获 410 万美元融资，将爆款文本转 3D 工具打造成 AI 智能体",
-            "source_content_hash": "49f3c01467bded27",
-            "quote": "Adam quickly went with TQ Ventures as its lead investor",
-            "quote_hash": "21d97208a2c28f6eeba638be586f88b6921309aa9716c17d37855ca227b61c19"
-          }
-        ],
-        "last_verified_at": "2026-10-02"
-      }
-    },
-    {
       "id": "INV-b7b37ed5f2576a",
       "name": "Abhishek Goyal",
       "aliases": [],
@@ -307633,6 +308007,118 @@
       }
     },
     {
+      "id": "INV-3dc330a31d696f",
+      "name": "NP-Hard Ventures",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-21",
+      "latest_disclosed_at": "2026-12-21",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "seed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-1a61db8665a63a83",
+          "canonical_entity_id": "",
+          "name": "Desert Ant Labs"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-d6bccde33bee828e",
+          "funding_insight_id": "FI-2af9ceb4ba6bb847",
+          "event_ids": [
+            "EV-f2886dcbdcd81d80"
+          ],
+          "company_entity_id": "EN-1a61db8665a63a83",
+          "company_canonical_entity_id": "",
+          "company_name": "Desert Ant Labs",
+          "round": "种子轮",
+          "round_code": "seed",
+          "round_original": "种子轮",
+          "amount_original": "€21 million",
+          "amount_normalized": {
+            "currency": "EUR",
+            "value": 21000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "2100 万欧元"
+          },
+          "announced_at": "2026-12-21",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-499edb873a084fa6",
+              "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+              "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+              "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+              "quote": "Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine.",
+              "quote_hash": "acb6d1e86df3989d75f195e1304305a0a23d32f1e1da36d83fee7c31c530faa8"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-499edb873a084fa6",
+          "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+          "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+          "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+          "quote": "Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine.",
+          "quote_hash": "acb6d1e86df3989d75f195e1304305a0a23d32f1e1da36d83fee7c31c530faa8"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "NP-Hard Ventures 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-21；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Desert Ant Labs · 种子轮 · 2026-12-21 · 本轮参投 · €21 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-499edb873a084fa6"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-499edb873a084fa6",
+            "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+            "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+            "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+            "quote": "Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine.",
+            "quote_hash": "acb6d1e86df3989d75f195e1304305a0a23d32f1e1da36d83fee7c31c530faa8"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
       "id": "INV-47aa271e6309d3",
       "name": "Relentless",
       "aliases": [],
@@ -307659,19 +308145,19 @@
       ],
       "portfolio_companies": [
         {
-          "entity_id": "EN-7bf8d121771437b5",
+          "entity_id": "EN-1a61db8665a63a83",
           "canonical_entity_id": "",
           "name": "Desert Ant Labs"
         }
       ],
       "activities": [
         {
-          "activity_id": "IA-5d9e50f048beda41",
-          "funding_insight_id": "FI-5d5f28f5dce1bb51",
+          "activity_id": "IA-1e95a5ad17791843",
+          "funding_insight_id": "FI-2af9ceb4ba6bb847",
           "event_ids": [
-            "EV-be693841d453f41b"
+            "EV-f2886dcbdcd81d80"
           ],
-          "company_entity_id": "EN-7bf8d121771437b5",
+          "company_entity_id": "EN-1a61db8665a63a83",
           "company_canonical_entity_id": "",
           "company_name": "Desert Ant Labs",
           "round": "种子轮",
@@ -307702,6 +308188,14 @@
               "source_content_hash": "ff1d56d7df63739347ae885f3f4a6216caa3ecdfd4763e5a20e6f958791e3050",
               "quote": "in a round co-led by Plural and Relentless",
               "quote_hash": "b143fa527e25fe1a28f182530c3562a798e8230a9389bc5cfe01bd6d5efe98de"
+            },
+            {
+              "source_id": "FISRC-499edb873a084fa6",
+              "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+              "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+              "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+              "quote": "The investment was co-led by Plural and Relentless.",
+              "quote_hash": "aa842c4e2ddd11295743d329b27051617e7b2af492d6b0c8b3a065b1e537207a"
             }
           ]
         }
@@ -307714,6 +308208,14 @@
           "source_content_hash": "ff1d56d7df63739347ae885f3f4a6216caa3ecdfd4763e5a20e6f958791e3050",
           "quote": "in a round co-led by Plural and Relentless",
           "quote_hash": "b143fa527e25fe1a28f182530c3562a798e8230a9389bc5cfe01bd6d5efe98de"
+        },
+        {
+          "source_id": "FISRC-499edb873a084fa6",
+          "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+          "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+          "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+          "quote": "The investment was co-led by Plural and Relentless.",
+          "quote_hash": "aa842c4e2ddd11295743d329b27051617e7b2af492d6b0c8b3a065b1e537207a"
         }
       ],
       "public_profile": {
@@ -307728,6 +308230,10 @@
           {
             "description": "融资来源记录：Desert Ant Labs · 种子轮 · 2026-12-21 · 本轮联合领投 · €21 million。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-9c2863a82f9ae199"
+          },
+          {
+            "description": "融资来源记录：Desert Ant Labs · 种子轮 · 2026-12-21 · 本轮联合领投 · €21 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-499edb873a084fa6"
           }
         ],
         "contacts": [],
@@ -307739,6 +308245,14 @@
             "source_content_hash": "ff1d56d7df63739347ae885f3f4a6216caa3ecdfd4763e5a20e6f958791e3050",
             "quote": "in a round co-led by Plural and Relentless",
             "quote_hash": "b143fa527e25fe1a28f182530c3562a798e8230a9389bc5cfe01bd6d5efe98de"
+          },
+          {
+            "source_id": "FISRC-499edb873a084fa6",
+            "source_url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+            "source_title": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心",
+            "source_content_hash": "4f3afb4c3cd6e16c5f1eda047d970311b801c7240c170bf607cae65322c1d3c1",
+            "quote": "The investment was co-led by Plural and Relentless.",
+            "quote_hash": "aa842c4e2ddd11295743d329b27051617e7b2af492d6b0c8b3a065b1e537207a"
           }
         ],
         "last_verified_at": "2026-10-06"
@@ -396982,171 +397496,6 @@
             "source_content_hash": "58fca4c121c8b3b4",
             "quote": "Other investors in the seed round included Ovo Fund, Valkyrie, Zelda Ventures, Alpha Square Group, Founders Future and Brave Capital",
             "quote_hash": "196e7d11f01def97941438d9827f5029c773b39de914d159fefad0cad8638603"
-          }
-        ],
-        "last_verified_at": "2026-10-06"
-      }
-    },
-    {
-      "id": "INV-4f285fe28bfa1e",
-      "name": "Point Nine",
-      "aliases": [],
-      "canonical_entity_id": null,
-      "investor_kind": "unverified_investor",
-      "investor_kind_label": "投资方（类型待核验）",
-      "classification_confidence": "unverified",
-      "collection_status": "evidence_backed",
-      "current_round_count": 1,
-      "historical_or_ambiguous_count": 1,
-      "portfolio_company_count": 1,
-      "market_regions": [
-        "GLOBAL"
-      ],
-      "china_market_activity_count": 0,
-      "china_market_company_count": 0,
-      "first_disclosed_at": "2026-10-06",
-      "latest_disclosed_at": "2026-10-06",
-      "role_counts": {
-        "historical_or_ambiguous": 1,
-        "participant": 1
-      },
-      "round_codes": [
-        "series_a"
-      ],
-      "portfolio_companies": [
-        {
-          "entity_id": "EN-8744077cb9056031",
-          "canonical_entity_id": "",
-          "name": "Procuros"
-        }
-      ],
-      "activities": [
-        {
-          "activity_id": "IA-e4e47e6595fde5bb",
-          "funding_insight_id": "FI-f0a9463c47929218",
-          "event_ids": [
-            "EV-c96f8475f771fe20"
-          ],
-          "company_entity_id": "EN-8744077cb9056031",
-          "company_canonical_entity_id": "",
-          "company_name": "Procuros",
-          "round": "A轮",
-          "round_code": "series_a",
-          "round_original": "Series A",
-          "amount_original": "€20 million",
-          "amount_normalized": {
-            "currency": "EUR",
-            "value": 20000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "2000 万欧元"
-          },
-          "announced_at": "2026-10-06",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant",
-          "evidence": [
-            {
-              "source_id": "FISRC-360cd6e723b3bc05",
-              "source_url": "https://tech.eu/2026/10/06/autonomous-b2b-trade-gets-a-boost-as-procuros-raises-eur20m/",
-              "source_title": "自主B2B贸易获提振，Procuros融资€20M",
-              "source_content_hash": "f7d120b3df4554262d0da5bd08876d2c2ac7cdac38f52ec2fafeeebf245e592d",
-              "quote": "The round was led by XAnge, with existing investors Point Nine, Creandum and b2venture participating alongside several angel investors.",
-              "quote_hash": "ce311148a5c2587b59889a704014bbaf29804484d933d94171a54121c6db1b3f"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-17ccc0956e2b57ce",
-          "funding_insight_id": "FI-12eea724c4286066",
-          "event_ids": [
-            "EV-6cfd616213869b4d"
-          ],
-          "company_entity_id": "EN-3a80455d5300b722",
-          "company_canonical_entity_id": "",
-          "company_name": "Reonic",
-          "round": "历史轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "",
-          "amount_original": "",
-          "amount_normalized": null,
-          "announced_at": "",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "unknown",
-          "scope": "historical_or_ambiguous",
-          "role": "历史投资方",
-          "role_code": "historical_or_ambiguous",
-          "evidence": [
-            {
-              "source_id": "FISRC-ac162ca58c286fda",
-              "source_url": "https://www.eu-startups.com/2026/12/northzone-backed-reonic-raises-over-e40-million-to-scale-its-ai-platform-for-renewable-energy-installers",
-              "source_title": "Northzone 投资的 Reonic 融资超 4000 万欧元，以扩展面向可再生能源安装商的 AI 平台",
-              "source_content_hash": "f16599e8f50f8a495d3d42bc0d30389800e50772ef51ed924a1ea5e730940cfd",
-              "quote": "including prior investments from Northzone and Point Nine",
-              "quote_hash": "e90dac79a96d8b2cbf49d61478d5a7c2dd4f60b1d000eda3b23cd3e27600d8b4"
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "source_id": "FISRC-360cd6e723b3bc05",
-          "source_url": "https://tech.eu/2026/10/06/autonomous-b2b-trade-gets-a-boost-as-procuros-raises-eur20m/",
-          "source_title": "自主B2B贸易获提振，Procuros融资€20M",
-          "source_content_hash": "f7d120b3df4554262d0da5bd08876d2c2ac7cdac38f52ec2fafeeebf245e592d",
-          "quote": "The round was led by XAnge, with existing investors Point Nine, Creandum and b2venture participating alongside several angel investors.",
-          "quote_hash": "ce311148a5c2587b59889a704014bbaf29804484d933d94171a54121c6db1b3f"
-        },
-        {
-          "source_id": "FISRC-ac162ca58c286fda",
-          "source_url": "https://www.eu-startups.com/2026/12/northzone-backed-reonic-raises-over-e40-million-to-scale-its-ai-platform-for-renewable-energy-installers",
-          "source_title": "Northzone 投资的 Reonic 融资超 4000 万欧元，以扩展面向可再生能源安装商的 AI 平台",
-          "source_content_hash": "f16599e8f50f8a495d3d42bc0d30389800e50772ef51ed924a1ea5e730940cfd",
-          "quote": "including prior investments from Northzone and Point Nine",
-          "quote_hash": "e90dac79a96d8b2cbf49d61478d5a7c2dd4f60b1d000eda3b23cd3e27600d8b4"
-        }
-      ],
-      "public_profile": {
-        "profile_type": "unverified",
-        "identity_status": "pending_verification",
-        "coverage_status": "identity_unverified",
-        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
-        "summary": "Point Nine 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-10-06；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
-        "facts": [],
-        "milestones": [],
-        "track_record": [
-          {
-            "description": "融资来源记录：Procuros · A轮 · 2026-10-06 · 本轮参投 · €20 million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-360cd6e723b3bc05"
-          },
-          {
-            "description": "融资来源记录：Reonic · 历史轮次未披露 · 历史投资方。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-ac162ca58c286fda"
-          }
-        ],
-        "contacts": [],
-        "sources": [
-          {
-            "source_id": "FISRC-360cd6e723b3bc05",
-            "source_url": "https://tech.eu/2026/10/06/autonomous-b2b-trade-gets-a-boost-as-procuros-raises-eur20m/",
-            "source_title": "自主B2B贸易获提振，Procuros融资€20M",
-            "source_content_hash": "f7d120b3df4554262d0da5bd08876d2c2ac7cdac38f52ec2fafeeebf245e592d",
-            "quote": "The round was led by XAnge, with existing investors Point Nine, Creandum and b2venture participating alongside several angel investors.",
-            "quote_hash": "ce311148a5c2587b59889a704014bbaf29804484d933d94171a54121c6db1b3f"
-          },
-          {
-            "source_id": "FISRC-ac162ca58c286fda",
-            "source_url": "https://www.eu-startups.com/2026/12/northzone-backed-reonic-raises-over-e40-million-to-scale-its-ai-platform-for-renewable-energy-installers",
-            "source_title": "Northzone 投资的 Reonic 融资超 4000 万欧元，以扩展面向可再生能源安装商的 AI 平台",
-            "source_content_hash": "f16599e8f50f8a495d3d42bc0d30389800e50772ef51ed924a1ea5e730940cfd",
-            "quote": "including prior investments from Northzone and Point Nine",
-            "quote_hash": "e90dac79a96d8b2cbf49d61478d5a7c2dd4f60b1d000eda3b23cd3e27600d8b4"
           }
         ],
         "last_verified_at": "2026-10-06"

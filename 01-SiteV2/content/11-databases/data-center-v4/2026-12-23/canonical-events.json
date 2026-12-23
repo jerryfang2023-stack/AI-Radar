@@ -252,24 +252,25 @@
   },
   {
     "event_type": "funding",
-    "event_status": "completed",
+    "event_status": "announced",
     "event_time": "2026-12-21",
     "disclosed_at": "2026-12-21",
     "entities": [
-      "EN-19b7b6c36da42bb0"
+      "EN-1a61db8665a63a83"
     ],
-    "action": "raises",
-    "object": "€21 million to turn your cellphone into a data centre",
+    "action": "funding",
+    "object": "€21 million in Seed funding",
     "metrics": [
       "€21 million"
     ],
     "locations": [],
     "claim_refs": [
-      "CL-1999c38e40f04fbf",
-      "CL-489f0586174d84ac"
+      "CL-072a2939ca948c3e",
+      "CL-c2f44bb909e3a735"
     ],
     "source_refs": [
-      "SA-20ac661504d2cb25"
+      "SA-20ac661504d2cb25",
+      "SA-5f4066ccbd1c4126"
     ],
     "conflicts": [],
     "missing_fields": [],
@@ -277,11 +278,16 @@
       {
         "source_ref": "SA-20ac661504d2cb25",
         "disclosed_at": "2026-12-21",
-        "status": "completed"
+        "status": "announced"
+      },
+      {
+        "source_ref": "SA-5f4066ccbd1c4126",
+        "disclosed_at": "2026-12-21",
+        "status": "announced"
       }
     ],
     "publication_status": "verified",
-    "event_id": "EV-3401feb72a59d1d6",
+    "event_id": "EV-f2886dcbdcd81d80",
     "display_title_zh": "荷兰 AI 初创公司 Desert Ant Labs 融资 €21 million，将手机变成数据中心"
   },
   {
@@ -394,40 +400,5 @@
     "publication_status": "verified",
     "event_id": "EV-8373f30c68f34e35",
     "display_title_zh": "蛋白粉厂商投资 AI，汤臣倍健 7000 万元认购月之暗面股份"
-  },
-  {
-    "event_type": "funding",
-    "event_status": "completed",
-    "event_time": "2026-12-21",
-    "disclosed_at": "2026-12-21",
-    "entities": [
-      "EN-9bbb7fe7e12916ce",
-      "EN-fb49e8d8ca133980",
-      "EN-7bf8d121771437b5"
-    ],
-    "action": "raises",
-    "object": "€21M to rethink the economics of AI",
-    "metrics": [
-      "€21 million"
-    ],
-    "locations": [],
-    "claim_refs": [
-      "CL-2cb7bd802a7632d9"
-    ],
-    "source_refs": [
-      "SA-5f4066ccbd1c4126"
-    ],
-    "conflicts": [],
-    "missing_fields": [],
-    "update_history": [
-      {
-        "source_ref": "SA-5f4066ccbd1c4126",
-        "disclosed_at": "2026-12-21",
-        "status": "completed"
-      }
-    ],
-    "publication_status": "verified",
-    "event_id": "EV-be693841d453f41b",
-    "display_title_zh": "Desert Ant Labs 获 Plural 和 Relentless 支持，融资 €21M 以重塑 AI 经济模式"
   }
 ]
