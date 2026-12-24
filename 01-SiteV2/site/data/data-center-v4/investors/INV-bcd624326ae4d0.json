@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-23",
-    "currentDate": "2026-12-23",
-    "eventCount": 4788,
+    "latestDataDate": "2026-12-24",
+    "currentDate": "2026-12-24",
+    "eventCount": 4789,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,22 +61,23 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 2,
+    "current_round_count": 3,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 2,
+    "portfolio_company_count": 3,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-05-06",
-    "latest_disclosed_at": "2026-11-11",
+    "latest_disclosed_at": "2026-12-22",
     "role_counts": {
-      "lead": 1,
+      "lead": 2,
       "participant": 1
     },
     "round_codes": [
       "pre_seed",
+      "seed",
       "series_c"
     ],
     "portfolio_companies": [
@@ -86,12 +87,57 @@
         "name": "Davis"
       },
       {
+        "entity_id": "EN-03be000a0e6680fe",
+        "canonical_entity_id": "",
+        "name": "Earendil"
+      },
+      {
         "entity_id": "EN-8da5eafb322ee86e",
         "canonical_entity_id": "",
         "name": "Fractile"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-462b07a2ef32c1e1",
+        "funding_insight_id": "FI-2fbf5d5291ba26be",
+        "event_ids": [
+          "EV-72470b0ab117b253"
+        ],
+        "company_entity_id": "EN-03be000a0e6680fe",
+        "company_canonical_entity_id": "",
+        "company_name": "Earendil",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "Seed",
+        "amount_original": "€23 million",
+        "amount_normalized": {
+          "currency": "EUR",
+          "value": 23000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "2300 万欧元"
+        },
+        "announced_at": "2026-12-22",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-053e7a748df1e6b3",
+            "source_url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+            "source_title": "受《指环王》启发的 Earendil 为开源 AI 智能体融资 €23 million",
+            "source_content_hash": "6225f60060ee05423a15dea3ecbdfb6bbeb97170ec51c987d7c650d39a1feeb0",
+            "quote": "The round was led by Union Square Ventures (USV), Accel and Balderton.",
+            "quote_hash": "085d5a7d414e892aa76c7c29d52474a751e024e87b2704015b2b02a98479fa05"
+          }
+        ]
+      },
       {
         "activity_id": "IA-cba6222e7f060e35",
         "funding_insight_id": "FI-70d164861fee0af8",
@@ -183,6 +229,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-053e7a748df1e6b3",
+        "source_url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+        "source_title": "受《指环王》启发的 Earendil 为开源 AI 智能体融资 €23 million",
+        "source_content_hash": "6225f60060ee05423a15dea3ecbdfb6bbeb97170ec51c987d7c650d39a1feeb0",
+        "quote": "The round was led by Union Square Ventures (USV), Accel and Balderton.",
+        "quote_hash": "085d5a7d414e892aa76c7c29d52474a751e024e87b2704015b2b02a98479fa05"
+      },
+      {
         "source_id": "FISRC-59233bfbeb9628bf",
         "source_url": "https://dealroom.co/news/171711-fractile-raises-720m-series-c-at-6-5b-to-challenge-nvidia-on-ai-chips/",
         "source_title": "Fractile raises $720M at a $7B valuation as Britain backs its bid to take on Nvidia in AI inference chips",
@@ -228,6 +282,10 @@
           "source_id": "PROFILE-B14-INV-bcd624326ae4d0-2"
         },
         {
+          "description": "融资来源记录：Earendil · 种子轮 · 2026-12-22 · 本轮领投 · €23 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-053e7a748df1e6b3"
+        },
+        {
           "description": "融资来源记录：Fractile · C轮 · 2026-11-11 · 本轮参投 · $720 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-59233bfbeb9628bf"
         },
@@ -267,6 +325,14 @@
           "quote_hash": "3da880c385cc289ecec6634df00ac0e1f2640d8450e8e2c64cbf936dc331c5be"
         },
         {
+          "source_id": "FISRC-053e7a748df1e6b3",
+          "source_url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+          "source_title": "受《指环王》启发的 Earendil 为开源 AI 智能体融资 €23 million",
+          "source_content_hash": "6225f60060ee05423a15dea3ecbdfb6bbeb97170ec51c987d7c650d39a1feeb0",
+          "quote": "The round was led by Union Square Ventures (USV), Accel and Balderton.",
+          "quote_hash": "085d5a7d414e892aa76c7c29d52474a751e024e87b2704015b2b02a98479fa05"
+        },
+        {
           "source_id": "FISRC-59233bfbeb9628bf",
           "source_url": "https://dealroom.co/news/171711-fractile-raises-720m-series-c-at-6-5b-to-challenge-nvidia-on-ai-chips/",
           "source_title": "Fractile raises $720M at a $7B valuation as Britain backs its bid to take on Nvidia in AI inference chips",
@@ -281,14 +347,6 @@
           "source_content_hash": "e0d1baa182929cff",
           "quote": "The round was led by Heartcore Capital and Balderton",
           "quote_hash": "3da880c385cc289ecec6634df00ac0e1f2640d8450e8e2c64cbf936dc331c5be"
-        },
-        {
-          "source_id": "FISRC-6a88f57902f30c9d",
-          "source_url": "https://techfundingnews.com/davis-secures-5-5m-led-by-heartcore-balderton-to-bring-ai-into-real-estate-design-workflows/",
-          "source_title": "Davis 获 Heartcore、Balderton 领投 550 万美元，将 AI 引入房地产设计工作流",
-          "source_content_hash": "5ab4c5a48cc34f50",
-          "quote": "Heartcore Capital and Balderton Capital led the fundraise",
-          "quote_hash": "ca72b3fb65259fdd24ca6302900d504f46b9d80610badfd679ad53d00d748dc0"
         }
       ],
       "last_verified_at": "2026-10-05"
