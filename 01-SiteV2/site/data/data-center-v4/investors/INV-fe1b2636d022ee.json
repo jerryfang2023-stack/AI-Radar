@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-23",
-    "currentDate": "2026-12-23",
-    "eventCount": 4788,
+    "latestDataDate": "2026-12-24",
+    "currentDate": "2026-12-24",
+    "eventCount": 4789,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,21 +61,22 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 3,
+    "current_round_count": 4,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 3,
+    "portfolio_company_count": 4,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-09-22",
-    "latest_disclosed_at": "2026-10-29",
+    "latest_disclosed_at": "2026-12-22",
     "role_counts": {
-      "participant": 3
+      "participant": 4
     },
     "round_codes": [
       "other",
+      "seed",
       "series_b",
       "undisclosed"
     ],
@@ -84,6 +85,11 @@
         "entity_id": "EN-ffad923c7afc100d",
         "canonical_entity_id": "",
         "name": "Daytona"
+      },
+      {
+        "entity_id": "EN-03be000a0e6680fe",
+        "canonical_entity_id": "",
+        "name": "Earendil"
       },
       {
         "entity_id": "EN-0830e0bf8e8fa471",
@@ -97,6 +103,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-d691ae7f9cc77c13",
+        "funding_insight_id": "FI-2fbf5d5291ba26be",
+        "event_ids": [
+          "EV-72470b0ab117b253"
+        ],
+        "company_entity_id": "EN-03be000a0e6680fe",
+        "company_canonical_entity_id": "",
+        "company_name": "Earendil",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "Seed",
+        "amount_original": "€23 million",
+        "amount_normalized": {
+          "currency": "EUR",
+          "value": 23000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "2300 万欧元"
+        },
+        "announced_at": "2026-12-22",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-053e7a748df1e6b3",
+            "source_url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+            "source_title": "受《指环王》启发的 Earendil 为开源 AI 智能体融资 €23 million",
+            "source_content_hash": "6225f60060ee05423a15dea3ecbdfb6bbeb97170ec51c987d7c650d39a1feeb0",
+            "quote": "Angel investors include Cal Henderson (Slack), David Cramer (Sentry), Fernando Terrés (ARQ), Gustav Söderström (Spotify), Ivan Zhang (Scaling intelligence), Jan Oberhauser (n8n), Karri Saarinen (Linear), Peter Steinberger (OpenClaw), Tobi Lütke (Shopify), and Vlad Yatsenko (Revolut), among others.",
+            "quote_hash": "e024f53b2c965bd6d7721072bc921dd64ef91ec280466cbe6b8157d1bc61dd9f"
+          }
+        ]
+      },
       {
         "activity_id": "IA-72af0ab683bc8aed",
         "funding_insight_id": "FI-85c91dbd238af2fb",
@@ -220,6 +266,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-053e7a748df1e6b3",
+        "source_url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+        "source_title": "受《指环王》启发的 Earendil 为开源 AI 智能体融资 €23 million",
+        "source_content_hash": "6225f60060ee05423a15dea3ecbdfb6bbeb97170ec51c987d7c650d39a1feeb0",
+        "quote": "Angel investors include Cal Henderson (Slack), David Cramer (Sentry), Fernando Terrés (ARQ), Gustav Söderström (Spotify), Ivan Zhang (Scaling intelligence), Jan Oberhauser (n8n), Karri Saarinen (Linear), Peter Steinberger (OpenClaw), Tobi Lütke (Shopify), and Vlad Yatsenko (Revolut), among others.",
+        "quote_hash": "e024f53b2c965bd6d7721072bc921dd64ef91ec280466cbe6b8157d1bc61dd9f"
+      },
+      {
         "source_id": "FISRC-bc01622ffa1cd4de",
         "source_url": "https://techcrunch.com/2026/10/29/wabi-the-ai-agent-that-builds-mini-apps-now-valued-at-1-25b-after-latest-round/",
         "source_title": "构建迷你应用的 AI 智能体 Wabi 最新一轮融资后估值达 $1.25B",
@@ -258,16 +312,16 @@
           "source_id": "haa-a16z-tobi-lutke"
         },
         {
+          "description": "融资来源记录：Earendil · 种子轮 · 2026-12-22 · 本轮参投 · €23 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-053e7a748df1e6b3"
+        },
+        {
           "description": "融资来源记录：Wabi · 轮次未披露 · 2026-10-29 · 本轮参投 · $55 million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-bc01622ffa1cd4de"
         },
         {
           "description": "融资来源记录：Daytona · B轮 · 2026-10-20 · 本轮参投 · $60M。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-c5dadf72976d5866"
-        },
-        {
-          "description": "融资来源记录：Horowitz Andreessen Academy · 其他融资 · 2026-09-22 · 本轮参投 · $42 million。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-1f3aa9ba4c739ca7"
         }
       ],
       "contacts": [],
@@ -293,6 +347,14 @@
           "quote_hash": "d2eef7b971cb4ca95feb339c6d9b62d77095b2287c224411bba0b57a1eb7b2c1"
         },
         {
+          "source_id": "FISRC-053e7a748df1e6b3",
+          "source_url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+          "source_title": "受《指环王》启发的 Earendil 为开源 AI 智能体融资 €23 million",
+          "source_content_hash": "6225f60060ee05423a15dea3ecbdfb6bbeb97170ec51c987d7c650d39a1feeb0",
+          "quote": "Angel investors include Cal Henderson (Slack), David Cramer (Sentry), Fernando Terrés (ARQ), Gustav Söderström (Spotify), Ivan Zhang (Scaling intelligence), Jan Oberhauser (n8n), Karri Saarinen (Linear), Peter Steinberger (OpenClaw), Tobi Lütke (Shopify), and Vlad Yatsenko (Revolut), among others.",
+          "quote_hash": "e024f53b2c965bd6d7721072bc921dd64ef91ec280466cbe6b8157d1bc61dd9f"
+        },
+        {
           "source_id": "FISRC-bc01622ffa1cd4de",
           "source_url": "https://techcrunch.com/2026/10/29/wabi-the-ai-agent-that-builds-mini-apps-now-valued-at-1-25b-after-latest-round/",
           "source_title": "构建迷你应用的 AI 智能体 Wabi 最新一轮融资后估值达 $1.25B",
@@ -307,14 +369,6 @@
           "source_content_hash": "5886fcaa1793e461fb2a99824402837f7a463f214b8a2a522e17479e8fef4d0c",
           "quote": "The round includes seven tech founders investing as angels: Patrick Collison of Stripe, Tobi Lütke of Shopify, Aravind Srinivas of Perplexity, Eric Yuan of Zoom, Olivier Pomel of Datadog, Adam D’Angelo of Quora and Brendan Foody of Mercor.",
           "quote_hash": "c6c6da54b2c77b01f7a44bd99e629b97f69ef2fdfb9ff6d45d3f7ce9a2b50663"
-        },
-        {
-          "source_id": "FISRC-1f3aa9ba4c739ca7",
-          "source_url": "https://pulse2.com/horowitz-andreessen-academy-raises-42-million-and-launches-tuition-free-fellowship-in-san-francisco/",
-          "source_title": "Horowitz Andreessen Academy Raises $42 Million And Launches Tuition-Free Fellowship In San Francisco",
-          "source_content_hash": "bb1048a5af39e427",
-          "quote": "The $42 million financing comes from a16z and a group of individual investors, including Adam D’Angelo, co-founder of Quora; Tobi Lütke, CEO of Shopify; Tony Xu, CEO of DoorDash; Fidji Simo, who recently served as CEO of Applications at OpenAI; Garry Tan of Y Combinator; Joe Liemandt of Alpha School; and Shyam Sankar, CTO of Palantir.",
-          "quote_hash": "66f075ad9a5112fbd5e30b27263196962b1250767ea2b56f8dae3803d67dd806"
         }
       ],
       "last_verified_at": "2026-10-04"

@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-23",
-    "currentDate": "2026-12-23",
-    "eventCount": 4788,
+    "latestDataDate": "2026-12-24",
+    "currentDate": "2026-12-24",
+    "eventCount": 4789,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,22 +61,71 @@
     "investor_kind_label": "个人投资者",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 0,
+    "current_round_count": 1,
     "historical_or_ambiguous_count": 2,
-    "portfolio_company_count": 0,
+    "portfolio_company_count": 1,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
-    "first_disclosed_at": "",
-    "latest_disclosed_at": "",
+    "first_disclosed_at": "2026-12-22",
+    "latest_disclosed_at": "2026-12-22",
     "role_counts": {
-      "historical_or_ambiguous": 2
+      "historical_or_ambiguous": 2,
+      "participant": 1
     },
-    "round_codes": [],
-    "portfolio_companies": [],
+    "round_codes": [
+      "seed"
+    ],
+    "portfolio_companies": [
+      {
+        "entity_id": "EN-03be000a0e6680fe",
+        "canonical_entity_id": "",
+        "name": "Earendil"
+      }
+    ],
     "activities": [
+      {
+        "activity_id": "IA-ad95e6867108cffa",
+        "funding_insight_id": "FI-2fbf5d5291ba26be",
+        "event_ids": [
+          "EV-72470b0ab117b253"
+        ],
+        "company_entity_id": "EN-03be000a0e6680fe",
+        "company_canonical_entity_id": "",
+        "company_name": "Earendil",
+        "round": "种子轮",
+        "round_code": "seed",
+        "round_original": "Seed",
+        "amount_original": "€23 million",
+        "amount_normalized": {
+          "currency": "EUR",
+          "value": 23000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "2300 万欧元"
+        },
+        "announced_at": "2026-12-22",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-053e7a748df1e6b3",
+            "source_url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+            "source_title": "受《指环王》启发的 Earendil 为开源 AI 智能体融资 €23 million",
+            "source_content_hash": "6225f60060ee05423a15dea3ecbdfb6bbeb97170ec51c987d7c650d39a1feeb0",
+            "quote": "Angel investors include Cal Henderson (Slack), David Cramer (Sentry), Fernando Terrés (ARQ), Gustav Söderström (Spotify), Ivan Zhang (Scaling intelligence), Jan Oberhauser (n8n), Karri Saarinen (Linear), Peter Steinberger (OpenClaw), Tobi Lütke (Shopify), and Vlad Yatsenko (Revolut), among others.",
+            "quote_hash": "e024f53b2c965bd6d7721072bc921dd64ef91ec280466cbe6b8157d1bc61dd9f"
+          }
+        ]
+      },
       {
         "activity_id": "IA-57fe5d75908ac0e7",
         "funding_insight_id": "FI-a7a280029acd72db",
@@ -144,6 +193,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-053e7a748df1e6b3",
+        "source_url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+        "source_title": "受《指环王》启发的 Earendil 为开源 AI 智能体融资 €23 million",
+        "source_content_hash": "6225f60060ee05423a15dea3ecbdfb6bbeb97170ec51c987d7c650d39a1feeb0",
+        "quote": "Angel investors include Cal Henderson (Slack), David Cramer (Sentry), Fernando Terrés (ARQ), Gustav Söderström (Spotify), Ivan Zhang (Scaling intelligence), Jan Oberhauser (n8n), Karri Saarinen (Linear), Peter Steinberger (OpenClaw), Tobi Lütke (Shopify), and Vlad Yatsenko (Revolut), among others.",
+        "quote_hash": "e024f53b2c965bd6d7721072bc921dd64ef91ec280466cbe6b8157d1bc61dd9f"
+      },
+      {
         "source_id": "FISRC-9fd6ba5210b37fed",
         "source_url": "https://modem.dev/blog/modem-raises-4-4m",
         "source_title": "Modem 融资 440 万美元，为智能体编程时代打造自动分诊 PM",
@@ -190,6 +247,10 @@
           "source_id": "activity"
         },
         {
+          "description": "融资来源记录：Earendil · 种子轮 · 2026-12-22 · 本轮参投 · €23 million。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-053e7a748df1e6b3"
+        },
+        {
           "description": "融资来源记录：Modem · 历史轮次未披露 · 天使投资人（Sentry）。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-9fd6ba5210b37fed"
         },
@@ -224,6 +285,14 @@
           "quote_hash": "374fbaccf566332e86878441fd3328ff3facf6170251c9a8d7c8a7be534587e5"
         },
         {
+          "source_id": "FISRC-053e7a748df1e6b3",
+          "source_url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+          "source_title": "受《指环王》启发的 Earendil 为开源 AI 智能体融资 €23 million",
+          "source_content_hash": "6225f60060ee05423a15dea3ecbdfb6bbeb97170ec51c987d7c650d39a1feeb0",
+          "quote": "Angel investors include Cal Henderson (Slack), David Cramer (Sentry), Fernando Terrés (ARQ), Gustav Söderström (Spotify), Ivan Zhang (Scaling intelligence), Jan Oberhauser (n8n), Karri Saarinen (Linear), Peter Steinberger (OpenClaw), Tobi Lütke (Shopify), and Vlad Yatsenko (Revolut), among others.",
+          "quote_hash": "e024f53b2c965bd6d7721072bc921dd64ef91ec280466cbe6b8157d1bc61dd9f"
+        },
+        {
           "source_id": "FISRC-9fd6ba5210b37fed",
           "source_url": "https://modem.dev/blog/modem-raises-4-4m",
           "source_title": "Modem 融资 440 万美元，为智能体编程时代打造自动分诊 PM",
@@ -245,7 +314,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[0].role": {
+        "activities[1].role": {
           "text": "天使投资人（Sentry）",
           "source_hash": "dfbee7dc2ca5830587d00b076695e52f64101940382fd940beffe18509f3b718",
           "provider": "manual_review",
