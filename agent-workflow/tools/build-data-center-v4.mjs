@@ -356,6 +356,16 @@ function eventSourceEligibility(raw, artifact, title, dataDate = "", options = {
   // Portfolio activity counts describe an investor's deployments, not its raise.
   // Require both the report title and a counted investing span in the lead;
   // an explicit company financing headline remains independently eligible.
+  // Chinese portfolio summaries often quote a dollar total and a count of
+  // rounds. Both title and source must describe the same multi-deal activity.
+  const countedRounds = /(?:参与|参投)(?:了)?\s*(?:至少|超过|逾|近|共计|累计)?\s*([1-9]\d*)\s*轮(?:企业|初创企业|创业公司)?融资/u;
+  const portfolioCount = title.match(countedRounds)?.[1];
+  if (options.eventType === "funding" && !explicitCompanyRaise
+      && Number(portfolioCount) > 1
+      && /(?:今年|年内|全年|累计|合计|总计|年度|过去一年|\d{4}\s*年)[^。！？]{0,16}投资[^。！？]{0,12}\d/u.test(title)
+      && [...sourceLead.matchAll(new RegExp(countedRounds, "gu"))].some(match => match[1] === portfolioCount)) {
+    return { accepted: false, reason: "investor_activity_not_company_funding_source" };
+  }
   const investorActivityTitle = /\b(?:startup\s+(?:funding\s+)?deals|venture\s+investments)\b/iu.test(title);
   const countedInvesting = /\bparticipated\s+in\s+(?:more\s+than\s+|over\s+)?\d+\s+(?:startup\s+)?funding\s+deals\b/iu.test(sourceLead)
     && /\b(?:corporate|private-company|startup)\s+investors?\b/iu.test(sourceLead);

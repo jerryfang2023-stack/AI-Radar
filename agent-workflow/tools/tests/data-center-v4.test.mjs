@@ -3430,3 +3430,16 @@ test('a matching amount does not resolve contradictory funding rounds', () => {
   const b = buildBundle([entry('other-round', title, body)], taxonomy, date, date + 'T00:00:00Z');
   assert.equal(b.canonical_events.length, 0);
 });
+
+test('Chinese investor deployment totals require corroborating portfolio counts and preserve company rounds', () => {
+  const title = '甲公司今年投资至少 700 亿美元：参与 148 轮融资';
+  const body = '数据显示，2026 年甲公司参与了 148 轮企业融资，较上年大幅增长。其投资组合包括多个模型公司。';
+  const decide = (headline, text=body) => eventSourceEligibility({published_at:'2026-12-23',clean_text:text},{source_url:'https://example.com/portfolio'},headline,'2026-12-24',{eventType:'funding'});
+  assert.equal(decide(title).reason,'investor_activity_not_company_funding_source');
+  assert.equal(decide('甲公司累计投资近 10 亿元，参投 12 轮融资','该机构已参投12轮融资。').reason,'investor_activity_not_company_funding_source');
+  assert.equal(decide('乙公司完成 2 亿元融资，领投方今年投资 10 亿元并参与 12 轮融资').accepted,true);
+  assert.equal(decide(title,'该公司参与了一轮投资。').accepted,true);
+  assert.equal(decide(title,'当年该公司参与了 12 轮企业融资。').accepted,true);
+  assert.equal(decide('甲公司今年投资 1 亿元，参与 1 轮融资','本年参与了 1 轮企业融资。').accepted,true);
+  assert.equal(decide('乙公司完成新一轮融资').accepted,true);
+});
