@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-24",
-    "currentDate": "2026-12-24",
-    "eventCount": 4789,
+    "latestDataDate": "2026-12-25",
+    "currentDate": "2026-12-25",
+    "eventCount": 4796,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -59,6 +59,7 @@
     "typeLabel": "技术",
     "valueId": "embodied_ai",
     "eventIds": [
+      "EV-62b11f72fea8a4bc",
       "EV-d43a70de8b5538ef",
       "EV-cf9db2fb3b102aad",
       "EV-44adce54a016b8bc",
@@ -206,6 +207,7 @@
       "EV-08f736f61f2b46f3"
     ],
     "entityIds": [
+      "EN-c230e003ef2062d6",
       "EN-1374b6a164fbdd56",
       "EN-26cb2c8fc68d615a",
       "EN-b1a392a5c748031b",
@@ -345,9 +347,91 @@
       "HW-1450585d9cd5879f"
     ],
     "firstSeen": "2026-01-12",
-    "lastSeen": "2026-12-19"
+    "lastSeen": "2026-12-25"
   },
   "events": [
+    {
+      "id": "EV-62b11f72fea8a4bc",
+      "dataDate": "2026-12-25",
+      "date": "2026-12-24",
+      "updatedDate": "2026-12-24",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "天绛芯华完成种子轮融资，加速推进具身智能走进真实场景",
+      "originalTitle": "",
+      "subject": "天绛芯华",
+      "action": "完成种子轮融资",
+      "object": "，加速推进具身智能走进真实场景",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-c230e003ef2062d6"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-c230e003ef2062d6"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "embodied_ai",
+          "name": "具身智能",
+          "entityIds": [
+            "EN-c230e003ef2062d6"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-c230e003ef2062d6",
+        "EN-3dbb1d74048b84bb"
+      ],
+      "entityNames": [
+        "天绛芯华",
+        "天绛芯华自成立仅半年多时间便"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://news.pedaily.cn/202612/573615.shtml",
+      "publisher": "news.pedaily.cn"
+    },
     {
       "id": "EV-d43a70de8b5538ef",
       "dataDate": "2026-12-19",
@@ -28680,6 +28764,27 @@
   ],
   "entities": [
     {
+      "id": "EN-c230e003ef2062d6",
+      "name": "天绛芯华",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-62b11f72fea8a4bc"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-technology-embodied_ai"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-24",
+      "lastSeen": "2026-12-25"
+    },
+    {
       "id": "EN-1374b6a164fbdd56",
       "name": "Artly",
       "entityType": "organization_candidate",
@@ -28804,8 +28909,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
-        "TX-technology-embodied_ai"
+        "TX-technology-embodied_ai",
+        "TX-technology-agentic_execution"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-01",
@@ -29140,8 +29245,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-technology-embodied_ai",
+        "TX-technology-agentic_execution",
         "TX-use_case-software_development",
         "TX-product_form-chip_accelerator",
         "TX-product_form-enterprise_software_platform",
@@ -29916,8 +30021,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-technology-embodied_ai",
+        "TX-technology-agentic_execution",
         "TX-industry-healthcare_life_sciences",
         "TX-industry-media_entertainment",
         "TX-technology-multimodal"
@@ -30686,9 +30791,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
-        "TX-technology-embodied_ai",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-product_form-end_user_application",
@@ -31336,6 +31441,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-539adb21726a8de9",
         "EV-77f790b4daa1a2c8",
         "EV-a3a24523e3cec646",
         "EV-fd6e881a79cc0a10",
@@ -31627,6 +31733,7 @@
         "EV-02b19ffbe883ee2e",
         "EV-8993e021ac17df4a",
         "EV-34929bdd016dc8d6",
+        "EV-ce64ebf5ecf79378",
         "EV-08dcdb357ca0afc3",
         "EV-706bd95c90692397",
         "EV-6b34d2e2a2aea1b9",
@@ -31678,9 +31785,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
-        "TX-technology-embodied_ai",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
@@ -31762,7 +31869,7 @@
         "EN-171fa23d27b5894b"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-25"
     },
     {
       "id": "EN-0ad1a6d446cfd5e2",
@@ -32290,6 +32397,7 @@
         "EV-8115dd18f2812a29",
         "EV-cf496e0f8a56ca97",
         "EV-8cb5b0ed18c7cdd8",
+        "EV-ce64ebf5ecf79378",
         "EV-98d17a188b67f023",
         "EV-99b409c5b30682e4",
         "EV-b436a155728e5de7",
@@ -32453,9 +32561,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
-        "TX-technology-embodied_ai",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-guardrails_safety",
         "TX-use_case-software_development",
@@ -32520,7 +32628,7 @@
         "EN-da20c5952dba19d8"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-12-24"
+      "lastSeen": "2026-12-25"
     },
     {
       "id": "EN-e3ce9cc5efa9354c",
@@ -32541,8 +32649,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-technology-embodied_ai",
+        "TX-technology-agentic_execution",
         "TX-product_form-end_user_application",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
@@ -32728,9 +32836,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
-        "TX-technology-embodied_ai",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
         "TX-product_form-model",
@@ -32816,8 +32924,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
-        "TX-technology-embodied_ai"
+        "TX-technology-embodied_ai",
+        "TX-technology-agentic_execution"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-07-18",
@@ -33090,8 +33198,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-technology-embodied_ai",
+        "TX-technology-agentic_execution",
         "TX-use_case-software_development",
         "TX-product_form-model",
         "TX-use_case-research_discovery",

@@ -1,0 +1,138 @@
+{
+  "event_id": "EV-9d31454beaf579d2",
+  "company_name": "辅易航",
+  "status": "blocked",
+  "problems": [
+    "research_sources_insufficient"
+  ],
+  "source_resolution": {
+    "event_title": "辅易航宣布完成近亿元B轮融资，深耕AI智能感知",
+    "event_source_refs": [
+      "SA-2aa1be3fd8ef17be"
+    ],
+    "event_claim_refs": [
+      "CL-6de504356deb9066"
+    ],
+    "event_entities": [
+      {
+        "entity_id": "EN-6607fde1653deac9",
+        "canonical_name": "辅易航"
+      }
+    ],
+    "event_metrics": [],
+    "accepted_funding_claims": [
+      {
+        "claim_id": "CL-6de504356deb9066",
+        "raw_id": "RAW-29dfc30915042f70",
+        "subject": "辅易航",
+        "object": "近亿元B轮",
+        "source_quote_length": 66
+      }
+    ],
+    "intake_documents": [],
+    "source_quote_count": 2,
+    "resolved_company": "辅易航"
+  },
+  "queries": [
+    "\"辅易航\" 2026 融资 投资方",
+    "\"辅易航\" 近亿元 融资 领投 跟投",
+    "\"辅易航\" 官网 产品 服务",
+    "\"辅易航\" 投资机构 融资用途",
+    "\"辅易航\" 2026 本轮融资 公告",
+    "\"辅易航\" 客户 创始人 总部"
+  ],
+  "attempts": [
+    {
+      "provider": "anysearch",
+      "query": "\"辅易航\" 2026 融资 投资方",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "tavily",
+      "query": "\"辅易航\" 2026 融资 投资方",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"辅易航\" 2026 融资 投资方",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"辅易航\" 2026 融资 投资方",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"辅易航\" 近亿元 融资 领投 跟投",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"辅易航\" 近亿元 融资 领投 跟投",
+      "status": "completed",
+      "count": 5
+    },
+    {
+      "provider": "tavily",
+      "query": "\"辅易航\" 官网 产品 服务",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"辅易航\" 官网 产品 服务",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"辅易航\" 投资机构 融资用途",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"辅易航\" 投资机构 融资用途",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"辅易航\" 2026 本轮融资 公告",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"辅易航\" 2026 本轮融资 公告",
+      "status": "completed",
+      "count": 7
+    },
+    {
+      "provider": "tavily",
+      "query": "\"辅易航\" 客户 创始人 总部",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"辅易航\" 客户 创始人 总部",
+      "status": "completed",
+      "count": 7
+    }
+  ]
+}
