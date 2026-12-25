@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-24",
-    "currentDate": "2026-12-24",
-    "eventCount": 4789,
+    "latestDataDate": "2026-12-25",
+    "currentDate": "2026-12-25",
+    "eventCount": 4796,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -221,6 +221,7 @@
       "EV-1c6adfef6f405319",
       "EV-66df35d14361a6cb",
       "EV-3c4d6d70ac763885",
+      "EV-ddc886deaa5ad167",
       "EV-9737ecd03fcffc17",
       "EV-c006d06db6838014",
       "EV-91ac71aa6dc52a21",
@@ -513,6 +514,7 @@
       "EV-02b19ffbe883ee2e",
       "EV-cf496e0f8a56ca97",
       "EV-00834dd71037c7cc",
+      "EV-ce64ebf5ecf79378",
       "EV-bd8bd7ec198ab876",
       "EV-21c992ee54e4f8a9",
       "EV-5085da61040c388b",
@@ -723,7 +725,7 @@
       "EN-b9db1ff13ae8496e"
     ],
     "firstSeen": "2022-10-01",
-    "lastSeen": "2026-12-24",
+    "lastSeen": "2026-12-25",
     "relationIds": [
       "REL2-59587a82f0b820bc",
       "REL2-39c721b66f466667",
@@ -908,6 +910,7 @@
         "EV-c5643983538c6513"
       ],
       "deployments": [
+        "EV-ce64ebf5ecf79378",
         "EV-5bd4ad184627c301",
         "EV-8fd2621317a8a577",
         "EV-fd18ed4c81ae1791",
@@ -990,6 +993,7 @@
         "EV-66df35d14361a6cb"
       ],
       "productsServices": [
+        "EV-ddc886deaa5ad167",
         "EV-9737ecd03fcffc17",
         "EV-91ac71aa6dc52a21",
         "EV-3fedd108f2945506",
@@ -1396,7 +1400,7 @@
     "timeline": [
       {
         "id": "EV-e35c6eb8ecc635d5",
-        "dataDate": "2026-12-24",
+        "dataDate": "2026-12-25",
         "date": "2026-12-23",
         "eventType": "partnership",
         "eventTypeLabel": "合作",
@@ -1418,6 +1422,62 @@
         "entityIds": [
           "EN-7d3194f79e645c42",
           "EN-c70eca6b0f88f44d"
+        ]
+      },
+      {
+        "id": "EV-ddc886deaa5ad167",
+        "dataDate": "2026-12-25",
+        "date": "2026-12-23",
+        "eventType": "product_release",
+        "eventTypeLabel": "产品发布",
+        "eventGroup": "模型、产品与服务",
+        "status": "announced",
+        "statusLabel": "已公布",
+        "title": "AI不再只是研发工具：2026年药企、AI公司与数据之争",
+        "displayTags": [
+          {
+            "dimensionId": "target_user",
+            "dimensionName": "目标用户",
+            "id": "business_user",
+            "name": "企业用户",
+            "entityIds": [
+              "EN-7d3194f79e645c42"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          },
+          {
+            "dimensionId": "industry",
+            "dimensionName": "行业",
+            "id": "healthcare_life_sciences",
+            "name": "医疗与生命科学",
+            "entityIds": [
+              "EN-7d3194f79e645c42"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "entityIds": [
+          "EN-7d3194f79e645c42"
+        ]
+      },
+      {
+        "id": "EV-ce64ebf5ecf79378",
+        "dataDate": "2026-12-25",
+        "date": "2026-12-23",
+        "eventType": "capital_investment",
+        "eventTypeLabel": "资本性投资",
+        "eventGroup": "融资与并购",
+        "status": "completed",
+        "statusLabel": "已完成",
+        "title": "英伟达2026年狂投至少700亿美元，被称“AI央行”；参与148轮融资；投资回流芯片订单，加深AI生态绑定；明年交易数量或下降，更挑剔_大风号",
+        "displayTags": [],
+        "entityIds": [
+          "EN-8d4321d936320802",
+          "EN-c70eca6b0f88f44d",
+          "EN-7d3194f79e645c42",
+          "EN-ea3bd73e2b506e00"
         ]
       },
       {
@@ -18552,6 +18612,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-539adb21726a8de9",
         "EV-77f790b4daa1a2c8",
         "EV-a3a24523e3cec646",
         "EV-fd6e881a79cc0a10",
@@ -18843,6 +18904,7 @@
         "EV-02b19ffbe883ee2e",
         "EV-8993e021ac17df4a",
         "EV-34929bdd016dc8d6",
+        "EV-ce64ebf5ecf79378",
         "EV-08dcdb357ca0afc3",
         "EV-706bd95c90692397",
         "EV-6b34d2e2a2aea1b9",
@@ -18894,9 +18956,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
-        "TX-technology-embodied_ai",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-code_generation",
         "TX-use_case-software_development",
@@ -18978,7 +19040,7 @@
         "EN-171fa23d27b5894b"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-25"
     },
     {
       "id": "EN-7839fb10a8f14c70",
@@ -19461,6 +19523,7 @@
         "EV-8115dd18f2812a29",
         "EV-cf496e0f8a56ca97",
         "EV-8cb5b0ed18c7cdd8",
+        "EV-ce64ebf5ecf79378",
         "EV-98d17a188b67f023",
         "EV-99b409c5b30682e4",
         "EV-b436a155728e5de7",
@@ -19624,9 +19687,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
-        "TX-technology-embodied_ai",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-guardrails_safety",
         "TX-use_case-software_development",
@@ -19691,7 +19754,7 @@
         "EN-da20c5952dba19d8"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-12-24"
+      "lastSeen": "2026-12-25"
     },
     {
       "id": "EN-52fc33ae4d101a5d",
@@ -23195,6 +23258,7 @@
         "EV-e999f3386aba7a2e",
         "EV-bad301e14b034fbd",
         "EV-4763b46821ab746e",
+        "EV-ddc886deaa5ad167",
         "EV-d675907ad59a707e",
         "EV-53957f94b3924ad3",
         "EV-082a9cdae7904aac",
@@ -23332,6 +23396,7 @@
         "EN-ab877737b6081bd1",
         "EN-cbadff7c58c26e1a",
         "EN-06b5472c16feae4c",
+        "EN-7d3194f79e645c42",
         "EN-ebb2319d88e082f4",
         "EN-35e36dc1a5213fa3",
         "EN-0b914b1a1e589338",
@@ -23345,7 +23410,6 @@
         "EN-a81b5ef9c23cdf0c",
         "EN-b21a23767d4d35a9",
         "EN-ea3bd73e2b506e00",
-        "EN-7d3194f79e645c42",
         "EN-a19ad969c84178e9"
       ],
       "fdeIds": [
@@ -23364,7 +23428,7 @@
         "HW-ceb55d9bc637c1d3"
       ],
       "firstSeen": "2026-01-20",
-      "lastSeen": "2026-12-20"
+      "lastSeen": "2026-12-25"
     },
     {
       "id": "TX-technology-guardrails_safety",
@@ -24794,7 +24858,7 @@
         "HW-19692cd9428f2e0f"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-24"
+      "lastSeen": "2026-12-25"
     },
     {
       "id": "TX-product_form-chip_accelerator",
@@ -25375,7 +25439,7 @@
         "HW-a033b945449628d5"
       ],
       "firstSeen": "2025-08-27",
-      "lastSeen": "2026-12-24"
+      "lastSeen": "2026-12-25"
     },
     {
       "id": "TX-product_form-enterprise_software_platform",
@@ -26852,6 +26916,7 @@
         "EV-22f0d8caaa65a6a2",
         "EV-7f2811d2272cf4a3",
         "EV-c0a65877001ed413",
+        "EV-ddc886deaa5ad167",
         "EV-b8eb460540c33d68",
         "EV-3bf02572d01ed324",
         "EV-c45b1098a3092e03",
@@ -27211,7 +27276,7 @@
         "HW-9d84fd7aa512dddd"
       ],
       "firstSeen": "2023-06-28",
-      "lastSeen": "2026-11-08"
+      "lastSeen": "2026-12-25"
     },
     {
       "id": "TX-target_user-developer",

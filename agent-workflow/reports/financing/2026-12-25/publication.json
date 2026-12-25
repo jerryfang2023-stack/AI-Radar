@@ -1,0 +1,37 @@
+{
+  "verification": {
+    "version": "FINANCING-VERIFICATION-1",
+    "status": "completed",
+    "counts": {
+      "total": 1845,
+      "verified": 0,
+      "excluded": 33,
+      "reviewed": 0,
+      "pending": 1812
+    },
+    "ledger": "verification.json",
+    "deferred_research": [
+      {
+        "event_id": "EV-9d31454beaf579d2",
+        "reason": "research_sources_insufficient",
+        "input_hash": "044ffe21019fcb31d9f1c7ca2b1f15521d37a0f112e9c6d2adfffd6770cb9687"
+      },
+      {
+        "event_id": "EV-0c14c89867a4da09",
+        "reason": "research_sources_insufficient",
+        "input_hash": "dc58498d9ee1ce660dc9660b2743c346edc8845f4b35b94801cd57e3c4843e59"
+      }
+    ]
+  },
+  "version": "FINANCING-MONITOR-1",
+  "date": "2026-12-25",
+  "status": "ready_for_review",
+  "counts": {
+    "leads": 417,
+    "accepted_originals": 63,
+    "pending": 231,
+    "excluded": 123
+  },
+  "next": "merge_pages_portal_and_live_parity",
+  "generated_at": "2026-12-25T00:59:20.539Z"
+}
