@@ -1,0 +1,138 @@
+{
+  "event_id": "EV-0c14c89867a4da09",
+  "company_name": "豌豆智能",
+  "status": "blocked",
+  "problems": [
+    "research_sources_insufficient"
+  ],
+  "source_resolution": {
+    "event_title": "豌豆智能完成亿元级天使+轮融资，加速AI睡眠算法迭代",
+    "event_source_refs": [
+      "SA-da4fbdd33e3a47b5"
+    ],
+    "event_claim_refs": [
+      "CL-19c045f8c9727fdd"
+    ],
+    "event_entities": [
+      {
+        "entity_id": "EN-61aa7975bd48dc5b",
+        "canonical_name": "豌豆智能"
+      }
+    ],
+    "event_metrics": [],
+    "accepted_funding_claims": [
+      {
+        "claim_id": "CL-19c045f8c9727fdd",
+        "raw_id": "RAW-f4afb0f5ddcfdcee",
+        "subject": "豌豆智能",
+        "object": "，加速AI睡眠算法迭代",
+        "source_quote_length": 68
+      }
+    ],
+    "intake_documents": [],
+    "source_quote_count": 2,
+    "resolved_company": "豌豆智能"
+  },
+  "queries": [
+    "\"豌豆智能\" 2026 融资 投资方",
+    "\"豌豆智能\" 亿元级 融资 领投 跟投",
+    "\"豌豆智能\" 官网 产品 服务",
+    "\"豌豆智能\" 投资机构 融资用途",
+    "\"豌豆智能\" 2026 本轮融资 公告",
+    "\"豌豆智能\" 客户 创始人 总部"
+  ],
+  "attempts": [
+    {
+      "provider": "anysearch",
+      "query": "\"豌豆智能\" 2026 融资 投资方",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "tavily",
+      "query": "\"豌豆智能\" 2026 融资 投资方",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"豌豆智能\" 2026 融资 投资方",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"豌豆智能\" 2026 融资 投资方",
+      "status": "completed",
+      "count": 5
+    },
+    {
+      "provider": "tavily",
+      "query": "\"豌豆智能\" 亿元级 融资 领投 跟投",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"豌豆智能\" 亿元级 融资 领投 跟投",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"豌豆智能\" 官网 产品 服务",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"豌豆智能\" 官网 产品 服务",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"豌豆智能\" 投资机构 融资用途",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"豌豆智能\" 投资机构 融资用途",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"豌豆智能\" 2026 本轮融资 公告",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"豌豆智能\" 2026 本轮融资 公告",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"豌豆智能\" 客户 创始人 总部",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"豌豆智能\" 客户 创始人 总部",
+      "status": "completed",
+      "count": 8
+    }
+  ]
+}

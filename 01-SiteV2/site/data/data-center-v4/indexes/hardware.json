@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-25",
-    "currentDate": "2026-12-25",
-    "eventCount": 4796,
+    "latestDataDate": "2026-12-26",
+    "currentDate": "2026-12-26",
+    "eventCount": 4801,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -22549,29 +22549,29 @@
   ],
   "monitoringFunnel": [
     {
-      "data_date": "2026-12-25",
-      "funnel_id": "LF-8b13e743fb319fdc",
+      "data_date": "2026-12-26",
+      "funnel_id": "LF-cd71f62f53901997",
       "lens": "hardware",
-      "date": "2026-12-25",
+      "date": "2026-12-26",
       "monitoring_paths": [],
-      "raw_documents": 15,
-      "original_sources": 15,
-      "valid_claims": 1,
+      "raw_documents": 16,
+      "original_sources": 16,
+      "valid_claims": 2,
       "observations": 0,
-      "canonical_events": 1,
+      "canonical_events": 2,
       "blocker_counts": {
+        "no_source_bounded_claim": 1,
         "historical_funding_reference_requires_original_date": 1,
-        "no_source_bounded_claim": 2,
-        "event_not_ai_relevant": 9,
+        "event_not_ai_relevant": 10,
         "cumulative_funding_total_not_single_round": 2
       },
       "rates": {
         "original_source_rate": 1,
-        "valid_claim_rate": 0.06666666666666667,
+        "valid_claim_rate": 0.125,
         "observation_rate": 0,
         "event_conversion_rate": 1
       },
-      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-25/monitoring-funnel.json"
+      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-26/monitoring-funnel.json"
     }
   ]
 }
