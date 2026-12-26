@@ -1,0 +1,152 @@
+{
+  "event_id": "EV-3577025a8c470d78",
+  "company_name": "「SiClink」曦涟科技",
+  "status": "blocked",
+  "problems": [
+    "research_sources_insufficient"
+  ],
+  "source_resolution": {
+    "event_title": "「SiClink」曦涟科技完成新一轮超亿元融资，为AI时代生产神经数据",
+    "event_source_refs": [
+      "SA-f0f331e155d89683"
+    ],
+    "event_claim_refs": [
+      "CL-4f78662081c1cc0b"
+    ],
+    "event_entities": [
+      {
+        "entity_id": "EN-7071018b9da5f215",
+        "canonical_name": "「SiClink」曦涟科技"
+      }
+    ],
+    "event_metrics": [
+      "超亿元"
+    ],
+    "accepted_funding_claims": [
+      {
+        "claim_id": "CL-4f78662081c1cc0b",
+        "raw_id": "RAW-a510d112a6147d73",
+        "subject": "「SiClink」曦涟科技",
+        "object": "，为AI时代生产神经数据",
+        "source_quote_length": 88
+      }
+    ],
+    "intake_documents": [],
+    "source_quote_count": 2,
+    "resolved_company": "「SiClink」曦涟科技"
+  },
+  "queries": [
+    "\"「SiClink」曦涟科技\" 2026 融资 投资方",
+    "\"「SiClink」曦涟科技\" 超亿元 融资 领投 跟投",
+    "\"「SiClink」曦涟科技\" 官网 产品 服务",
+    "\"「SiClink」曦涟科技\" 投资机构 融资用途",
+    "\"「SiClink」曦涟科技\" 2026 本轮融资 公告",
+    "\"「SiClink」曦涟科技\" 客户 创始人 总部"
+  ],
+  "attempts": [
+    {
+      "provider": "anysearch",
+      "query": "\"「SiClink」曦涟科技\" 2026 融资 投资方",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "tavily",
+      "query": "\"「SiClink」曦涟科技\" 2026 融资 投资方",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "exa",
+      "query": "\"「SiClink」曦涟科技\" 2026 融资 投资方",
+      "status": "quota_exhausted",
+      "http_status": 402,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"「SiClink」曦涟科技\" 2026 融资 投资方",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"「SiClink」曦涟科技\" 超亿元 融资 领投 跟投",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"「SiClink」曦涟科技\" 超亿元 融资 领投 跟投",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"「SiClink」曦涟科技\" 官网 产品 服务",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"「SiClink」曦涟科技\" 官网 产品 服务",
+      "status": "completed",
+      "count": 7
+    },
+    {
+      "provider": "original",
+      "url": "https://---------.livejournal.com/",
+      "status": "failed",
+      "reason": "original_capture_failed"
+    },
+    {
+      "provider": "original",
+      "url": "https://i.livejournal.com/",
+      "status": "failed",
+      "reason": "original_capture_failed"
+    },
+    {
+      "provider": "tavily",
+      "query": "\"「SiClink」曦涟科技\" 投资机构 融资用途",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"「SiClink」曦涟科技\" 投资机构 融资用途",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "tavily",
+      "query": "\"「SiClink」曦涟科技\" 2026 本轮融资 公告",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"「SiClink」曦涟科技\" 2026 本轮融资 公告",
+      "status": "completed",
+      "count": 7
+    },
+    {
+      "provider": "tavily",
+      "query": "\"「SiClink」曦涟科技\" 客户 创始人 总部",
+      "status": "failed",
+      "http_status": 432,
+      "retry_after": ""
+    },
+    {
+      "provider": "bing_rss",
+      "query": "\"「SiClink」曦涟科技\" 客户 创始人 总部",
+      "status": "completed",
+      "count": 3
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "meta": {
+    "schema_version": "FUNDING-INSIGHT-V1.3",
+    "date": "2026-12-26",
+    "generated_at": "2026-12-26T00:56:12.439Z",
+    "trigger": "accepted_financing_event_research",
+    "research_provider": "search-gateway+direct-original+deepseek",
+    "model": "deepseek-flash",
+    "human_review_required": false,
+    "auto_publish_gate": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1",
+    "counts": {
+      "funding_events": 3,
+      "auto_published": 0,
+      "blocked": 2,
+      "pending": 0,
+      "deduplicated": 1,
+      "deferred_for_evidence": 2
+    }
+  },
+  "cards": [],
+  "queue": [
+    {
+      "event_id": "EV-0c14c89867a4da09",
+      "company_name": "豌豆智能",
+      "status": "blocked",
+      "problems": [
+        "research_sources_insufficient"
+      ],
+      "queries": [
+        "\"豌豆智能\" 2026 融资 投资方",
+        "\"豌豆智能\" 亿元级 融资 领投 跟投",
+        "\"豌豆智能\" 官网 产品 服务",
+        "\"豌豆智能\" 投资机构 融资用途",
+        "\"豌豆智能\" 2026 本轮融资 公告",
+        "\"豌豆智能\" 客户 创始人 总部"
+      ],
+      "attempts": [
+        {
+          "provider": "anysearch",
+          "query": "\"豌豆智能\" 2026 融资 投资方",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "tavily",
+          "query": "\"豌豆智能\" 2026 融资 投资方",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "exa",
+          "query": "\"豌豆智能\" 2026 融资 投资方",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"豌豆智能\" 2026 融资 投资方",
+          "status": "completed",
+          "count": 5
+        },
+        {
+          "provider": "tavily",
+          "query": "\"豌豆智能\" 亿元级 融资 领投 跟投",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"豌豆智能\" 亿元级 融资 领投 跟投",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"豌豆智能\" 官网 产品 服务",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"豌豆智能\" 官网 产品 服务",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"豌豆智能\" 投资机构 融资用途",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"豌豆智能\" 投资机构 融资用途",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"豌豆智能\" 2026 本轮融资 公告",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"豌豆智能\" 2026 本轮融资 公告",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"豌豆智能\" 客户 创始人 总部",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"豌豆智能\" 客户 创始人 总部",
+          "status": "completed",
+          "count": 8
+        }
+      ],
+      "updated_at": "2026-12-26T00:56:12.206Z",
+      "deferral": {
+        "version": "FINANCING-RESEARCH-DEFERRAL-1",
+        "event_id": "EV-0c14c89867a4da09",
+        "status": "pending_verification",
+        "reason": "research_sources_insufficient",
+        "sources": [
+          {
+            "raw_id": "RAW-f4afb0f5ddcfdcee",
+            "source_ref": "SA-da4fbdd33e3a47b5",
+            "content_hash": "3845f91837875f38a18d9aa871f2e0952dbd6309b7eef6da410ec08665b2c9f2",
+            "source_url": "https://news.pedaily.cn/202612/573638.shtml"
+          }
+        ],
+        "input_hash": "842bfe85550524c670fcf17a24ba126e4e1dc8f1d36451492d7c7ce1921dc935",
+        "next_action": "recover_existing_originals_and_complete_independent_research",
+        "fact_approval": false
+      }
+    },
+    {
+      "event_id": "EV-3577025a8c470d78",
+      "company_name": "「SiClink」曦涟科技",
+      "status": "blocked",
+      "problems": [
+        "research_sources_insufficient"
+      ],
+      "queries": [
+        "\"「SiClink」曦涟科技\" 2026 融资 投资方",
+        "\"「SiClink」曦涟科技\" 超亿元 融资 领投 跟投",
+        "\"「SiClink」曦涟科技\" 官网 产品 服务",
+        "\"「SiClink」曦涟科技\" 投资机构 融资用途",
+        "\"「SiClink」曦涟科技\" 2026 本轮融资 公告",
+        "\"「SiClink」曦涟科技\" 客户 创始人 总部"
+      ],
+      "attempts": [
+        {
+          "provider": "anysearch",
+          "query": "\"「SiClink」曦涟科技\" 2026 融资 投资方",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "tavily",
+          "query": "\"「SiClink」曦涟科技\" 2026 融资 投资方",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "exa",
+          "query": "\"「SiClink」曦涟科技\" 2026 融资 投资方",
+          "status": "quota_exhausted",
+          "http_status": 402,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"「SiClink」曦涟科技\" 2026 融资 投资方",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"「SiClink」曦涟科技\" 超亿元 融资 领投 跟投",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"「SiClink」曦涟科技\" 超亿元 融资 领投 跟投",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"「SiClink」曦涟科技\" 官网 产品 服务",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"「SiClink」曦涟科技\" 官网 产品 服务",
+          "status": "completed",
+          "count": 7
+        },
+        {
+          "provider": "original",
+          "url": "https://---------.livejournal.com/",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "original",
+          "url": "https://i.livejournal.com/",
+          "status": "failed",
+          "reason": "original_capture_failed"
+        },
+        {
+          "provider": "tavily",
+          "query": "\"「SiClink」曦涟科技\" 投资机构 融资用途",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"「SiClink」曦涟科技\" 投资机构 融资用途",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "tavily",
+          "query": "\"「SiClink」曦涟科技\" 2026 本轮融资 公告",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"「SiClink」曦涟科技\" 2026 本轮融资 公告",
+          "status": "completed",
+          "count": 7
+        },
+        {
+          "provider": "tavily",
+          "query": "\"「SiClink」曦涟科技\" 客户 创始人 总部",
+          "status": "failed",
+          "http_status": 432,
+          "retry_after": ""
+        },
+        {
+          "provider": "bing_rss",
+          "query": "\"「SiClink」曦涟科技\" 客户 创始人 总部",
+          "status": "completed",
+          "count": 3
+        }
+      ],
+      "updated_at": "2026-12-26T00:56:12.206Z",
+      "deferral": {
+        "version": "FINANCING-RESEARCH-DEFERRAL-1",
+        "event_id": "EV-3577025a8c470d78",
+        "status": "pending_verification",
+        "reason": "research_sources_insufficient",
+        "sources": [
+          {
+            "raw_id": "RAW-a510d112a6147d73",
+            "source_ref": "SA-f0f331e155d89683",
+            "content_hash": "34908748bd4c5a57b1eb3c3568a56f3d685a1d681cb14157e5da0618dff49e84",
+            "source_url": "https://news.pedaily.cn/202612/573672.shtml"
+          }
+        ],
+        "input_hash": "6d34c354f6f484de826522dffc216c93aeb93189edc972e93fe0124295f55610",
+        "next_action": "recover_existing_originals_and_complete_independent_research",
+        "fact_approval": false
+      }
+    },
+    {
+      "event_id": "EV-f2886dcbdcd81d80",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2026-12-26T00:56:12.206Z"
+    }
+  ]
+}
