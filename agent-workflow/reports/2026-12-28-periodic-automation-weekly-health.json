@@ -1,0 +1,25 @@
+{
+  "ok": true,
+  "status": "passed",
+  "actions": [
+    {
+      "label": "weekly health",
+      "ok": true,
+      "status": 0,
+      "command": "node agent-workflow/tools/write-weekly-health-report.mjs --date=2026-12-28 --days=7",
+      "stdout": "{\n  \"ok\": true,\n  \"status\": \"review\",\n  \"report\": \"agent-workflow/reports/2026-12-28-weekly-health.json\",\n  \"markdown\": \"agent-workflow/reports/2026-12-28-weekly-health.md\"\n}",
+      "stderr": ""
+    }
+  ],
+  "inbox": "",
+  "window": {
+    "start": "2026-12-22",
+    "end": "2026-12-28",
+    "reportDate": "2026-12-28"
+  },
+  "phase": "weekly-health",
+  "date": "2026-12-28",
+  "dry_run": false,
+  "report_provider": "deepseek",
+  "generated_at": "2026-12-27T16:50:39.627Z"
+}
