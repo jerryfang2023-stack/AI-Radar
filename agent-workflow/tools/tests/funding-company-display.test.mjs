@@ -12,3 +12,14 @@ test("prefers only an explicitly attached company abbreviation and retains unkno
   assert.equal(fundingCompanyDisplayName(card, [{ canonical_name: "以太之心", legal_names: [name], aliases: ["以太之心"] }]), "以太之心");
   assert.equal(fundingCompanyDisplayName({ company: { name: "DeepSeek" } }), "DeepSeek");
 });
+
+test("bilingual abbreviations keep only the confirmed Chinese short name", () => {
+  const display = (name, suffix) => fundingCompanyDisplayName({ company: {
+    name, full_name: name, evidence_refs: [{ quote: name + suffix }],
+  } });
+  assert.equal(display("浙江未名拾光生物技术有限公司", "（以下简称“未名拾光（Veminsyn）”）"), "未名拾光");
+  assert.equal(display("上海曦涟科技有限公司", "（简称：SiClink，曦涟科技）"), "曦涟科技");
+  assert.equal(display("上海曦涟科技有限公司", "(简称:曦涟科技,SiClink)"), "曦涟科技");
+  assert.equal(display("上海曦涟科技有限公司", "（简称：SiClink，其他公司）"), "上海曦涟科技有限公司");
+  assert.equal(display("上海曦涟科技有限公司", "（简称“曦涟科技（SiClink）"), "上海曦涟科技有限公司");
+});
