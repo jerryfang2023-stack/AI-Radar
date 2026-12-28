@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-27",
-    "currentDate": "2026-12-27",
-    "eventCount": 4801,
+    "latestDataDate": "2026-12-28",
+    "currentDate": "2026-12-28",
+    "eventCount": 4802,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,24 +61,25 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 4,
+    "current_round_count": 5,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 4,
+    "portfolio_company_count": 5,
     "market_regions": [
       "CN"
     ],
-    "china_market_activity_count": 4,
-    "china_market_company_count": 4,
+    "china_market_activity_count": 5,
+    "china_market_company_count": 5,
     "first_disclosed_at": "2026-01-12",
-    "latest_disclosed_at": "2026-12-09",
+    "latest_disclosed_at": "2026-12-25",
     "role_counts": {
       "historical_or_ambiguous": 1,
-      "participant": 4
+      "participant": 5
     },
     "round_codes": [
       "multi_round",
       "series_a_plus_plus",
-      "strategic"
+      "strategic",
+      "undisclosed"
     ],
     "portfolio_companies": [
       {
@@ -97,12 +98,57 @@
         "name": "三启万物"
       },
       {
+        "entity_id": "EN-7071018b9da5f215",
+        "canonical_entity_id": "",
+        "name": "上海曦涟科技有限公司"
+      },
+      {
         "entity_id": "EN-8dc72a4672894e0f",
         "canonical_entity_id": "EN-8dc72a4672894e0f",
         "name": "自变量机器人"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-e92a8075413e29de",
+        "funding_insight_id": "FI-5431bad5215915e3",
+        "event_ids": [
+          "EV-3577025a8c470d78"
+        ],
+        "company_entity_id": "EN-7071018b9da5f215",
+        "company_canonical_entity_id": "",
+        "company_name": "上海曦涟科技有限公司",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "超亿元",
+        "amount_normalized": {
+          "currency": "CNY",
+          "value": 100000000,
+          "min_value": 100000000,
+          "max_value": null,
+          "unit": "base",
+          "status": "lower_bound",
+          "display_zh": "超过 1 亿元"
+        },
+        "announced_at": "2026-12-25",
+        "market_region": "CN",
+        "china_market_match": true,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-c288ba98d4ffecc5",
+            "source_url": "https://news.pedaily.cn/202612/573672.shtml",
+            "source_title": "「SiClink」曦涟科技完成新一轮超亿元融资，为AI时代生产神经数据",
+            "source_content_hash": "34908748bd4c5a57b1eb3c3568a56f3d685a1d681cb14157e5da0618dff49e84",
+            "quote": "本轮融资由深创投、元璟资本、东方嘉富、锡创投、拙朴投资、兴证投资、清科控股共同投资，老股东高瓴创投、蓝驰创投持续加码。",
+            "quote_hash": "643d7bd6943776ae408c8eaeba930bda171a19f5cca8d10e1e6e3450f4fea568"
+          }
+        ]
+      },
       {
         "activity_id": "IA-e31b391b9d35b338",
         "funding_insight_id": "FI-2e0ea1241c04c00a",
@@ -301,6 +347,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-c288ba98d4ffecc5",
+        "source_url": "https://news.pedaily.cn/202612/573672.shtml",
+        "source_title": "「SiClink」曦涟科技完成新一轮超亿元融资，为AI时代生产神经数据",
+        "source_content_hash": "34908748bd4c5a57b1eb3c3568a56f3d685a1d681cb14157e5da0618dff49e84",
+        "quote": "本轮融资由深创投、元璟资本、东方嘉富、锡创投、拙朴投资、兴证投资、清科控股共同投资，老股东高瓴创投、蓝驰创投持续加码。",
+        "quote_hash": "643d7bd6943776ae408c8eaeba930bda171a19f5cca8d10e1e6e3450f4fea568"
+      },
+      {
         "source_id": "FISRC-299d7355ec6b9e76",
         "source_url": "https://news.pedaily.cn/202612/573019.shtml",
         "source_title": "诺宇医药完成近3亿元B轮及B+轮融资，加速核药核心管线商业化与AI药物研发",
@@ -405,16 +459,16 @@
           "source_id": "wuxi_track"
         },
         {
+          "description": "融资来源记录：上海曦涟科技有限公司 · 轮次未披露 · 2026-12-25 · 本轮参投 · 超亿元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-c288ba98d4ffecc5"
+        },
+        {
           "description": "融资来源记录：诺宇医药 · 多轮融资 · 2026-12-09 · 本轮参投 · 近3亿元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-299d7355ec6b9e76"
         },
         {
           "description": "融资来源记录：三启万物 · 战略融资 · 2026-07-02 · 本轮参投 · 10亿人民币。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-a4dbd49c64cb5834"
-        },
-        {
-          "description": "融资来源记录：灵初智能 · 多轮融资 · 2026-03-10 · 本轮参投 · 20亿元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-10c7fcf01fad4e2f"
         }
       ],
       "contacts": [
@@ -480,6 +534,14 @@
           "quote_hash": "3b057b5d53cb1a4ac08cc7d6d726587c5f5a5c503567173c3a5072811c170285"
         },
         {
+          "source_id": "FISRC-c288ba98d4ffecc5",
+          "source_url": "https://news.pedaily.cn/202612/573672.shtml",
+          "source_title": "「SiClink」曦涟科技完成新一轮超亿元融资，为AI时代生产神经数据",
+          "source_content_hash": "34908748bd4c5a57b1eb3c3568a56f3d685a1d681cb14157e5da0618dff49e84",
+          "quote": "本轮融资由深创投、元璟资本、东方嘉富、锡创投、拙朴投资、兴证投资、清科控股共同投资，老股东高瓴创投、蓝驰创投持续加码。",
+          "quote_hash": "643d7bd6943776ae408c8eaeba930bda171a19f5cca8d10e1e6e3450f4fea568"
+        },
+        {
           "source_id": "FISRC-299d7355ec6b9e76",
           "source_url": "https://news.pedaily.cn/202612/573019.shtml",
           "source_title": "诺宇医药完成近3亿元B轮及B+轮融资，加速核药核心管线商业化与AI药物研发",
@@ -494,14 +556,6 @@
           "source_content_hash": "3e7e05417d6a96b1",
           "quote": "本轮融资由 吉利资本 等头部产业方， 四三九九、贪玩游戏、巨人网络 等游戏厂商， 某知名互联网战投，亦庄国投、基石资本、毅达资本、成都科创投、复星创富、华控基金、锡创投、慕华科创、策源资本 等一线投资机构及地方产业基金联合参投。",
           "quote_hash": "7527f82237477a3a2ed0e5d30806255bdf065f05e531c3d003ce1bd49373de09"
-        },
-        {
-          "source_id": "FISRC-10c7fcf01fad4e2f",
-          "source_url": "https://finance.sina.com.cn/cj/2026-03-10/doc-inhqnmhx6407658.shtml",
-          "source_title": "灵初智能已完成20亿融资，获“国家队”资本重磅投资，助力中国具身智能高质量发展 | 华兴交易",
-          "source_content_hash": "20f81c1ca1ce317a8829a288b011283ff55820a5b683df55a4b9078e8f2ce857",
-          "quote": "Pre-A轮由 上海国资徐汇资本等 基金领投， 梁溪科创产业二期母基金（博华资本管理）、锡创投等地方国资 ，及 普丰资本、钛铭资本等 市场化基金跟投，多家老股东实现超额跟投。",
-          "quote_hash": "95375f30e297229a1ad0438fbc221ee39f1b8ccfa3bd723fe1b08c75fe9bdf74"
         }
       ],
       "last_verified_at": "2026-09-26",

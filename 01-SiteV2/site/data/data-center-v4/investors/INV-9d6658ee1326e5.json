@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-27",
-    "currentDate": "2026-12-27",
-    "eventCount": 4801,
+    "latestDataDate": "2026-12-28",
+    "currentDate": "2026-12-28",
+    "eventCount": 4802,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,21 +61,23 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 2,
+    "current_round_count": 3,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 2,
+    "portfolio_company_count": 3,
     "market_regions": [
       "CN"
     ],
-    "china_market_activity_count": 2,
-    "china_market_company_count": 2,
+    "china_market_activity_count": 3,
+    "china_market_company_count": 3,
     "first_disclosed_at": "2026-06-30",
-    "latest_disclosed_at": "2026-07-03",
+    "latest_disclosed_at": "2026-12-24",
     "role_counts": {
       "historical_or_ambiguous": 1,
+      "lead": 1,
       "participant": 2
     },
     "round_codes": [
+      "angel_plus",
       "pre_series_a",
       "series_a_plus"
     ],
@@ -86,12 +88,57 @@
         "name": "如身机器人"
       },
       {
+        "entity_id": "EN-61aa7975bd48dc5b",
+        "canonical_entity_id": "",
+        "name": "豌豆智能"
+      },
+      {
         "entity_id": "EN-7753b0382f29e6a8",
         "canonical_entity_id": "",
         "name": "耀速科技"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-2b584b6090e4cf25",
+        "funding_insight_id": "FI-2b423a518b913f32",
+        "event_ids": [
+          "EV-0c14c89867a4da09"
+        ],
+        "company_entity_id": "EN-61aa7975bd48dc5b",
+        "company_canonical_entity_id": "",
+        "company_name": "豌豆智能",
+        "round": "天使+轮",
+        "round_code": "angel_plus",
+        "round_original": "天使+轮",
+        "amount_original": "亿元级",
+        "amount_normalized": {
+          "currency": "CNY",
+          "value": null,
+          "min_value": 100000000,
+          "max_value": 1000000000,
+          "unit": "base",
+          "status": "range",
+          "display_zh": "1 亿元–10 亿元"
+        },
+        "announced_at": "2026-12-24",
+        "market_region": "CN",
+        "china_market_match": true,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-9928d84536fa444f",
+            "source_url": "https://news.pedaily.cn/202612/573638.shtml",
+            "source_title": "豌豆智能完成亿元级天使+轮融资，加速AI睡眠算法迭代",
+            "source_content_hash": "3845f91837875f38a18d9aa871f2e0952dbd6309b7eef6da410ec08665b2c9f2",
+            "quote": "由清松资本领投，老股东君联资本跟投",
+            "quote_hash": "67a0e58504d7463526f4ea7f2083a57aea5dfc487abf1fd76717615debf6feaa"
+          }
+        ]
+      },
       {
         "activity_id": "IA-5497e99acec38b35",
         "funding_insight_id": "FI-0d0e4d0d5b40a2c0",
@@ -208,6 +255,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-9928d84536fa444f",
+        "source_url": "https://news.pedaily.cn/202612/573638.shtml",
+        "source_title": "豌豆智能完成亿元级天使+轮融资，加速AI睡眠算法迭代",
+        "source_content_hash": "3845f91837875f38a18d9aa871f2e0952dbd6309b7eef6da410ec08665b2c9f2",
+        "quote": "由清松资本领投，老股东君联资本跟投",
+        "quote_hash": "67a0e58504d7463526f4ea7f2083a57aea5dfc487abf1fd76717615debf6feaa"
+      },
+      {
         "source_id": "FISRC-994a98c6328cb7a7",
         "source_url": "https://news.pedaily.cn/202607/565817.shtml",
         "source_title": "如身机器人完成亿元Pre-A轮融资，推动养老机器人规模化落地 - 投资界",
@@ -249,6 +304,10 @@
       "milestones": [],
       "track_record": [
         {
+          "description": "融资来源记录：豌豆智能 · 天使+轮 · 2026-12-24 · 本轮领投 · 亿元级。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-9928d84536fa444f"
+        },
+        {
           "description": "融资来源记录：如身机器人 · Pre-A轮 · 2026-07-03 · 本轮参投 · 亿元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-994a98c6328cb7a7"
         },
@@ -282,6 +341,14 @@
           "source_content_hash": "719e17cb10ddc3decd2653aaf121dda4aa89a8e215bc2369ff172f12d5dac4f9",
           "quote": "登记编码为P1063549",
           "quote_hash": "a63bdd71ffb87291a66714d85094cdbe8ae599dd6908f07c3381b344cae141e1"
+        },
+        {
+          "source_id": "FISRC-9928d84536fa444f",
+          "source_url": "https://news.pedaily.cn/202612/573638.shtml",
+          "source_title": "豌豆智能完成亿元级天使+轮融资，加速AI睡眠算法迭代",
+          "source_content_hash": "3845f91837875f38a18d9aa871f2e0952dbd6309b7eef6da410ec08665b2c9f2",
+          "quote": "由清松资本领投，老股东君联资本跟投",
+          "quote_hash": "67a0e58504d7463526f4ea7f2083a57aea5dfc487abf1fd76717615debf6feaa"
         },
         {
           "source_id": "FISRC-994a98c6328cb7a7",
