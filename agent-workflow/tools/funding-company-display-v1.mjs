@@ -11,9 +11,15 @@ export function fundingCompanyDisplayName(card, aliases = []) {
     for (const name of names) {
       const at = quote.indexOf(name);
       if (at < 0) continue;
-      const match = quote.slice(at + name.length).match(/^[（(](?:以下简称|简称|下称)[:：为]?[“"'「『]?([^”"'」』)）]{1,30})[”"'」』]?[)）]/u);
-      const short = match?.[1]?.trim();
-      if (short && short.length < current.length && !legalName(short)) return short;
+      const match = quote.slice(at + name.length).match(/^[（(](?:以下简称|简称|下称)[:：为]?[“"'「『]?([^”"'」』()（）]{1,60})(?:[（(][A-Za-z][A-Za-z0-9.&+-]{0,39}[)）])?[”"'」』]?[)）]/u);
+      if (!match) continue;
+      // A bilingual list may put the English alias first. Do not guess
+      // between multiple Chinese names or take unrelated trailing prose.
+      const parts = match[1].split(/[,，]/u);
+      const short = parts.length === 1 ? parts[0] : parts.length === 2
+        && parts.some(part => /^[A-Za-z][A-Za-z0-9.&+-]*$/u.test(part))
+        ? parts.find(part => /\p{Script=Han}/u.test(part) && name.includes(part)) : "";
+      if (short && short.length <= 30 && short.length < current.length && !legalName(short)) return short;
     }
   }
   const entry = aliases.find(item => [item.canonical_name, ...(item.aliases || []), ...(item.legal_names || [])].some(name => names.includes(compact(name))));
