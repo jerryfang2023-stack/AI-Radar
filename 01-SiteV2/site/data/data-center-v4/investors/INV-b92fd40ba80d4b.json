@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-27",
-    "currentDate": "2026-12-27",
-    "eventCount": 4801,
+    "latestDataDate": "2026-12-28",
+    "currentDate": "2026-12-28",
+    "eventCount": 4802,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,22 +61,79 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 0,
+    "current_round_count": 1,
     "historical_or_ambiguous_count": 3,
-    "portfolio_company_count": 0,
+    "portfolio_company_count": 1,
     "market_regions": [
       "CN"
     ],
-    "china_market_activity_count": 0,
-    "china_market_company_count": 0,
+    "china_market_activity_count": 1,
+    "china_market_company_count": 1,
     "first_disclosed_at": "2025-01",
-    "latest_disclosed_at": "2026-06",
+    "latest_disclosed_at": "2026-12-22",
     "role_counts": {
-      "historical_or_ambiguous": 3
+      "historical_or_ambiguous": 3,
+      "lead": 1
     },
-    "round_codes": [],
-    "portfolio_companies": [],
+    "round_codes": [
+      "series_c"
+    ],
+    "portfolio_companies": [
+      {
+        "entity_id": "EN-f32c7e97a7e46ea8",
+        "canonical_entity_id": "",
+        "name": "未名拾光（Veminsyn"
+      }
+    ],
     "activities": [
+      {
+        "activity_id": "IA-35db14f69d368a7f",
+        "funding_insight_id": "FI-655f9ac31b580dd4",
+        "event_ids": [
+          "EV-a523b94a466be1cb"
+        ],
+        "company_entity_id": "EN-f32c7e97a7e46ea8",
+        "company_canonical_entity_id": "",
+        "company_name": "未名拾光（Veminsyn",
+        "round": "C轮",
+        "round_code": "series_c",
+        "round_original": "C轮",
+        "amount_original": "2亿元",
+        "amount_normalized": {
+          "currency": "CNY",
+          "value": 200000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "2 亿元"
+        },
+        "announced_at": "2026-12-22",
+        "market_region": "CN",
+        "china_market_match": true,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-0c8c8e3b643b8985",
+            "source_url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyiaa2650188.shtml",
+            "source_title": "未名拾光完成2亿元C轮战略融资，发力AI+生物制造与原料出海",
+            "source_content_hash": "d6fb53c41100b93b",
+            "quote": "本次领投未名拾光，是国科投资在AI for Science驱动的生物制造领域的重要布局。",
+            "quote_hash": "0aed7e818d57bd2691d6af198d433831e5087ee7c868207e1d3d2a40ff1c63fb"
+          },
+          {
+            "source_id": "FISRC-4668ed7d35df1976",
+            "source_url": "https://www.pedaily.cn/first/201773.shtml",
+            "source_title": "未名拾光完成2亿元C轮战略融资，发力AI+生物制造与原料出海",
+            "source_content_hash": "dc56ea2cf5b3fcd2c5d379f9d58e2cc429464ac1da7aa47c2df4a0b5a8cb89e7",
+            "quote": "投资方为浙江省科风投、浙创投、国科投资。",
+            "quote_hash": "c71b162730556d5150dac11ea88eb8f54072fda1c387f7bc90d56846ea3509d7"
+          }
+        ]
+      },
       {
         "activity_id": "IA-f8d3b4f843b4ea08",
         "funding_insight_id": "FI-2cbb173107521cbd",
@@ -178,6 +235,22 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-0c8c8e3b643b8985",
+        "source_url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyiaa2650188.shtml",
+        "source_title": "未名拾光完成2亿元C轮战略融资，发力AI+生物制造与原料出海",
+        "source_content_hash": "d6fb53c41100b93b",
+        "quote": "本次领投未名拾光，是国科投资在AI for Science驱动的生物制造领域的重要布局。",
+        "quote_hash": "0aed7e818d57bd2691d6af198d433831e5087ee7c868207e1d3d2a40ff1c63fb"
+      },
+      {
+        "source_id": "FISRC-4668ed7d35df1976",
+        "source_url": "https://www.pedaily.cn/first/201773.shtml",
+        "source_title": "未名拾光完成2亿元C轮战略融资，发力AI+生物制造与原料出海",
+        "source_content_hash": "dc56ea2cf5b3fcd2c5d379f9d58e2cc429464ac1da7aa47c2df4a0b5a8cb89e7",
+        "quote": "投资方为浙江省科风投、浙创投、国科投资。",
+        "quote_hash": "c71b162730556d5150dac11ea88eb8f54072fda1c387f7bc90d56846ea3509d7"
+      },
+      {
         "source_id": "FISRC-14b9e2fb94b1b102",
         "source_url": "https://www.pharnexcloud.com/trz/institution_90988a1fb9bec606932f7266d943f3c0",
         "source_title": "达晨财智主投领域与最新投资情况_摩熵医药",
@@ -233,6 +306,10 @@
           "source_id": "FISRC-449b969616ed1e95"
         },
         {
+          "description": "融资来源记录：未名拾光（Veminsyn · C轮 · 2026-12-22 · 本轮领投 · 2亿元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-0c8c8e3b643b8985"
+        },
+        {
           "description": "融资来源记录：百奥几何 · 历史轮次未披露 · 2026-06 · 2026年6月战略融资联合领投。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-14b9e2fb94b1b102"
         }
@@ -262,6 +339,22 @@
           "source_content_hash": "d672e135d09d1119f30f3dc51356b3fd4fd3a64da3f8fe9f07d366e7827dd0b3",
           "quote": "About 中国科技产业投资管理有限公司 国科投资以“为居于行业领先地位的企业提供资金支持和增值服务，帮助其成为具有国际竞争力的优秀企业”为使命，致力于成为国内领先的私募股权投资基金管理人。",
           "quote_hash": "718edaebe75d3578e881449bf28ba7e614ada1b5ec1de3a6d70bd048c3db0df7"
+        },
+        {
+          "source_id": "FISRC-0c8c8e3b643b8985",
+          "source_url": "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkeyiaa2650188.shtml",
+          "source_title": "未名拾光完成2亿元C轮战略融资，发力AI+生物制造与原料出海",
+          "source_content_hash": "d6fb53c41100b93b",
+          "quote": "本次领投未名拾光，是国科投资在AI for Science驱动的生物制造领域的重要布局。",
+          "quote_hash": "0aed7e818d57bd2691d6af198d433831e5087ee7c868207e1d3d2a40ff1c63fb"
+        },
+        {
+          "source_id": "FISRC-4668ed7d35df1976",
+          "source_url": "https://www.pedaily.cn/first/201773.shtml",
+          "source_title": "未名拾光完成2亿元C轮战略融资，发力AI+生物制造与原料出海",
+          "source_content_hash": "dc56ea2cf5b3fcd2c5d379f9d58e2cc429464ac1da7aa47c2df4a0b5a8cb89e7",
+          "quote": "投资方为浙江省科风投、浙创投、国科投资。",
+          "quote_hash": "c71b162730556d5150dac11ea88eb8f54072fda1c387f7bc90d56846ea3509d7"
         },
         {
           "source_id": "FISRC-14b9e2fb94b1b102",

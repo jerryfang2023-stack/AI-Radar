@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-27",
-    "currentDate": "2026-12-27",
-    "eventCount": 4801,
+    "latestDataDate": "2026-12-28",
+    "currentDate": "2026-12-28",
+    "eventCount": 4802,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,22 +61,71 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 0,
+    "current_round_count": 1,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 0,
+    "portfolio_company_count": 1,
     "market_regions": [
       "CN"
     ],
-    "china_market_activity_count": 0,
-    "china_market_company_count": 0,
-    "first_disclosed_at": "",
-    "latest_disclosed_at": "",
+    "china_market_activity_count": 1,
+    "china_market_company_count": 1,
+    "first_disclosed_at": "2026-12-25",
+    "latest_disclosed_at": "2026-12-25",
     "role_counts": {
-      "historical_or_ambiguous": 1
+      "historical_or_ambiguous": 1,
+      "participant": 1
     },
-    "round_codes": [],
-    "portfolio_companies": [],
+    "round_codes": [
+      "undisclosed"
+    ],
+    "portfolio_companies": [
+      {
+        "entity_id": "EN-7071018b9da5f215",
+        "canonical_entity_id": "",
+        "name": "上海曦涟科技有限公司"
+      }
+    ],
     "activities": [
+      {
+        "activity_id": "IA-ccf037b97e1fd77b",
+        "funding_insight_id": "FI-5431bad5215915e3",
+        "event_ids": [
+          "EV-3577025a8c470d78"
+        ],
+        "company_entity_id": "EN-7071018b9da5f215",
+        "company_canonical_entity_id": "",
+        "company_name": "上海曦涟科技有限公司",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "超亿元",
+        "amount_normalized": {
+          "currency": "CNY",
+          "value": 100000000,
+          "min_value": 100000000,
+          "max_value": null,
+          "unit": "base",
+          "status": "lower_bound",
+          "display_zh": "超过 1 亿元"
+        },
+        "announced_at": "2026-12-25",
+        "market_region": "CN",
+        "china_market_match": true,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-c288ba98d4ffecc5",
+            "source_url": "https://news.pedaily.cn/202612/573672.shtml",
+            "source_title": "「SiClink」曦涟科技完成新一轮超亿元融资，为AI时代生产神经数据",
+            "source_content_hash": "34908748bd4c5a57b1eb3c3568a56f3d685a1d681cb14157e5da0618dff49e84",
+            "quote": "本轮融资由深创投、元璟资本、东方嘉富、锡创投、拙朴投资、兴证投资、清科控股共同投资，老股东高瓴创投、蓝驰创投持续加码。",
+            "quote_hash": "643d7bd6943776ae408c8eaeba930bda171a19f5cca8d10e1e6e3450f4fea568"
+          }
+        ]
+      },
       {
         "activity_id": "IA-25a1c2dbc860af1f",
         "funding_insight_id": "FI-257e4f42c36415ea",
@@ -114,6 +163,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-c288ba98d4ffecc5",
+        "source_url": "https://news.pedaily.cn/202612/573672.shtml",
+        "source_title": "「SiClink」曦涟科技完成新一轮超亿元融资，为AI时代生产神经数据",
+        "source_content_hash": "34908748bd4c5a57b1eb3c3568a56f3d685a1d681cb14157e5da0618dff49e84",
+        "quote": "本轮融资由深创投、元璟资本、东方嘉富、锡创投、拙朴投资、兴证投资、清科控股共同投资，老股东高瓴创投、蓝驰创投持续加码。",
+        "quote_hash": "643d7bd6943776ae408c8eaeba930bda171a19f5cca8d10e1e6e3450f4fea568"
+      },
+      {
         "source_id": "FISRC-5a92715d1392fa36",
         "source_url": "https://finance.sina.com.cn/wm/2026-03-26/doc-inhsiqkn0105281.shtml",
         "source_title": "讯兔科技（Alpha派）完成近2亿元A轮融资：金融行业是AI垂直落地的最优赛道|AI_新浪财经_新浪网",
@@ -146,6 +203,10 @@
       ],
       "milestones": [],
       "track_record": [
+        {
+          "description": "融资来源记录：上海曦涟科技有限公司 · 轮次未披露 · 2026-12-25 · 本轮参投 · 超亿元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-c288ba98d4ffecc5"
+        },
         {
           "description": "融资来源记录：讯兔科技 · 历史轮次未披露 · A轮跟投。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-5a92715d1392fa36"
@@ -208,6 +269,14 @@
           "source_content_hash": "ad2b7bafb7ab40aa68d86d3b200db804c37128e5f17719b699ff170b90ff6367",
           "quote": "清科投资旗下包括清科创投、清科母基金、清科产投",
           "quote_hash": "a0ec2eedc5b541f4c6104b9659b38cf8b7bf80cecec0eb348c2d32b8e818be13"
+        },
+        {
+          "source_id": "FISRC-c288ba98d4ffecc5",
+          "source_url": "https://news.pedaily.cn/202612/573672.shtml",
+          "source_title": "「SiClink」曦涟科技完成新一轮超亿元融资，为AI时代生产神经数据",
+          "source_content_hash": "34908748bd4c5a57b1eb3c3568a56f3d685a1d681cb14157e5da0618dff49e84",
+          "quote": "本轮融资由深创投、元璟资本、东方嘉富、锡创投、拙朴投资、兴证投资、清科控股共同投资，老股东高瓴创投、蓝驰创投持续加码。",
+          "quote_hash": "643d7bd6943776ae408c8eaeba930bda171a19f5cca8d10e1e6e3450f4fea568"
         },
         {
           "source_id": "FISRC-5a92715d1392fa36",

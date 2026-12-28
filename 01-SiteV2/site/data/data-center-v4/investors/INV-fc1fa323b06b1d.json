@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-27",
-    "currentDate": "2026-12-27",
-    "eventCount": 4801,
+    "latestDataDate": "2026-12-28",
+    "currentDate": "2026-12-28",
+    "eventCount": 4802,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,23 +61,24 @@
     "investor_kind_label": "投资方（类型待核验）",
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
-    "current_round_count": 6,
-    "historical_or_ambiguous_count": 8,
-    "portfolio_company_count": 6,
+    "current_round_count": 7,
+    "historical_or_ambiguous_count": 9,
+    "portfolio_company_count": 7,
     "market_regions": [
       "CN"
     ],
-    "china_market_activity_count": 6,
-    "china_market_company_count": 6,
+    "china_market_activity_count": 7,
+    "china_market_company_count": 7,
     "first_disclosed_at": "2026-04-02",
-    "latest_disclosed_at": "2026-08-26",
+    "latest_disclosed_at": "2026-12-24",
     "role_counts": {
-      "historical_or_ambiguous": 8,
+      "historical_or_ambiguous": 9,
       "lead": 1,
-      "participant": 5
+      "participant": 6
     },
     "round_codes": [
       "angel",
+      "angel_plus",
       "infrastructure",
       "series_a"
     ],
@@ -98,6 +99,11 @@
         "name": "求之科技"
       },
       {
+        "entity_id": "EN-61aa7975bd48dc5b",
+        "canonical_entity_id": "",
+        "name": "豌豆智能"
+      },
+      {
         "entity_id": "EN-0369c8fcda657a43",
         "canonical_entity_id": "EN-0369c8fcda657a43",
         "name": "无问芯穹"
@@ -114,6 +120,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-592e152e0b245a72",
+        "funding_insight_id": "FI-2b423a518b913f32",
+        "event_ids": [
+          "EV-0c14c89867a4da09"
+        ],
+        "company_entity_id": "EN-61aa7975bd48dc5b",
+        "company_canonical_entity_id": "",
+        "company_name": "豌豆智能",
+        "round": "天使+轮",
+        "round_code": "angel_plus",
+        "round_original": "天使+轮",
+        "amount_original": "亿元级",
+        "amount_normalized": {
+          "currency": "CNY",
+          "value": null,
+          "min_value": 100000000,
+          "max_value": 1000000000,
+          "unit": "base",
+          "status": "range",
+          "display_zh": "1 亿元–10 亿元"
+        },
+        "announced_at": "2026-12-24",
+        "market_region": "CN",
+        "china_market_match": true,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-9928d84536fa444f",
+            "source_url": "https://news.pedaily.cn/202612/573638.shtml",
+            "source_title": "豌豆智能完成亿元级天使+轮融资，加速AI睡眠算法迭代",
+            "source_content_hash": "3845f91837875f38a18d9aa871f2e0952dbd6309b7eef6da410ec08665b2c9f2",
+            "quote": "由清松资本领投，老股东君联资本跟投",
+            "quote_hash": "67a0e58504d7463526f4ea7f2083a57aea5dfc487abf1fd76717615debf6feaa"
+          }
+        ]
+      },
       {
         "activity_id": "IA-7d79fcfb6744ec63",
         "funding_insight_id": "FI-8cf15f7318cc6265",
@@ -429,6 +475,38 @@
         ]
       },
       {
+        "activity_id": "IA-1e47f0e865516862",
+        "funding_insight_id": "FI-2b423a518b913f32",
+        "event_ids": [
+          "EV-0c14c89867a4da09"
+        ],
+        "company_entity_id": "EN-61aa7975bd48dc5b",
+        "company_canonical_entity_id": "",
+        "company_name": "豌豆智能",
+        "round": "历史轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "",
+        "amount_original": "",
+        "amount_normalized": null,
+        "announced_at": "",
+        "market_region": "CN",
+        "china_market_match": true,
+        "disclosure_status": "unknown",
+        "scope": "historical_or_ambiguous",
+        "role": "天使轮独家投资方",
+        "role_code": "historical_or_ambiguous",
+        "evidence": [
+          {
+            "source_id": "FISRC-379d0a37a23ee3cc",
+            "source_url": "https://eu.36kr.com/zh/p/4125562141643268",
+            "source_title": "豌豆智能半年内完成两轮亿元级融资落地 企业融资最新进展",
+            "source_content_hash": "15ed575eb7561314",
+            "quote": "2026年上半年，公司已完成君联资本独家投资的天使轮。",
+            "quote_hash": "4935da681f7d890edb5ab437b04f241301421b4a9e526e43440649a762e8656b"
+          }
+        ]
+      },
+      {
         "activity_id": "IA-ce4005851022b096",
         "funding_insight_id": "FI-ec899db298fe1efb",
         "event_ids": [
@@ -626,6 +704,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-9928d84536fa444f",
+        "source_url": "https://news.pedaily.cn/202612/573638.shtml",
+        "source_title": "豌豆智能完成亿元级天使+轮融资，加速AI睡眠算法迭代",
+        "source_content_hash": "3845f91837875f38a18d9aa871f2e0952dbd6309b7eef6da410ec08665b2c9f2",
+        "quote": "由清松资本领投，老股东君联资本跟投",
+        "quote_hash": "67a0e58504d7463526f4ea7f2083a57aea5dfc487abf1fd76717615debf6feaa"
+      },
+      {
         "source_id": "FISRC-662073c15d82f553",
         "source_url": "http://jxt.hubei.gov.cn/bmdt/rdjj/202608/t20260826_6001551.shtml",
         "source_title": "湖北省经济和信息化厅",
@@ -696,6 +782,14 @@
         "source_content_hash": "6e9cfd36fd6943c7",
         "quote": "老股东君联资本等也持续加码。",
         "quote_hash": "a05d9ce54923c229860f924a516aa8582eba626684335303691ad8d96c1e9346"
+      },
+      {
+        "source_id": "FISRC-379d0a37a23ee3cc",
+        "source_url": "https://eu.36kr.com/zh/p/4125562141643268",
+        "source_title": "豌豆智能半年内完成两轮亿元级融资落地 企业融资最新进展",
+        "source_content_hash": "15ed575eb7561314",
+        "quote": "2026年上半年，公司已完成君联资本独家投资的天使轮。",
+        "quote_hash": "4935da681f7d890edb5ab437b04f241301421b4a9e526e43440649a762e8656b"
       },
       {
         "source_id": "FISRC-e930be8aa5120588",
@@ -797,16 +891,16 @@
           "source_id": "legendcapital_profile"
         },
         {
+          "description": "融资来源记录：豌豆智能 · 天使+轮 · 2026-12-24 · 本轮参投 · 亿元级。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-9928d84536fa444f"
+        },
+        {
           "description": "融资来源记录：清雁科技 · A轮 · 2026-08-19 · 本轮领投 · 数亿元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-b7725acf292395aa"
         },
         {
           "description": "融资来源记录：墨奇智能 · 天使轮 · 2026-07-09 · 本轮参投 · 10 亿元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-bea9d0be613bc1cd"
-        },
-        {
-          "description": "融资来源记录：求之科技 · 天使轮 · 2026-07-01 · 本轮参投 · 1亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-d45f7a4d8fd76b88"
         }
       ],
       "contacts": [
@@ -899,6 +993,14 @@
           "quote_hash": "fa0efa2170098f4b30290b619d7549dfce67c2e313da51204bbbb0aacba594dd"
         },
         {
+          "source_id": "FISRC-9928d84536fa444f",
+          "source_url": "https://news.pedaily.cn/202612/573638.shtml",
+          "source_title": "豌豆智能完成亿元级天使+轮融资，加速AI睡眠算法迭代",
+          "source_content_hash": "3845f91837875f38a18d9aa871f2e0952dbd6309b7eef6da410ec08665b2c9f2",
+          "quote": "由清松资本领投，老股东君联资本跟投",
+          "quote_hash": "67a0e58504d7463526f4ea7f2083a57aea5dfc487abf1fd76717615debf6feaa"
+        },
+        {
           "source_id": "FISRC-b7725acf292395aa",
           "source_url": "https://finance.sina.com.cn/tech/roll/2026-08-19/doc-ininvmyx9448955.shtml",
           "source_title": "清雁科技完成数亿元A轮融资",
@@ -913,14 +1015,6 @@
           "source_content_hash": "311224a4dfb089df",
           "quote": "蓝驰创投、君联资本、华业天成、高榕资本、中科创星、源码资本、光合创投、柏睿资本、58 产业基金等多家专业投资机构共同参与",
           "quote_hash": "ec3f3255ca1ad3b762f10c8464560a301ec0efedbd9e312f027cac2f0749684b"
-        },
-        {
-          "source_id": "FISRC-d45f7a4d8fd76b88",
-          "source_url": "https://www.sohu.com/a/1044130792_120109837",
-          "source_title": "求之科技完成超1亿美元天使轮融资",
-          "source_content_hash": "ef8ed950cecf5cd3",
-          "quote": "参投方包括君联资本、信产投资、联想创投、沄柏资本、普华资本、临港科创投、琥珀资本、庚辛资本等。",
-          "quote_hash": "cd4df0216b022c08c23ab0d5f2c10ad4f2f0ea25858f492d74541294ea3c5c62"
         }
       ],
       "coverage_status": "researched",
@@ -931,7 +1025,7 @@
     },
     "translations": {
       "zh-CN": {
-        "activities[10].role": {
+        "activities[12].role": {
           "text": "Pre-A++轮领投",
           "source_hash": "c17edb52e19a80f769b3d7eaff613c94c5bc182eadef3ef691dfcf2d817465cd",
           "provider": "deepseek",
