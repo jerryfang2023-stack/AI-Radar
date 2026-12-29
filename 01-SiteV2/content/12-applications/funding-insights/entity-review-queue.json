@@ -2,11 +2,11 @@
   "meta": {
     "schema_version": "FUNDING-INSIGHT-ENTITY-REVIEW-V1.0",
     "funding_insight_version": "FUNDING-INSIGHT-V1.3",
-    "candidate_count": 3541,
-    "product_candidates": 1976,
+    "candidate_count": 3544,
+    "product_candidates": 1979,
     "person_candidates": 1565,
-    "china_market_candidates": 800,
-    "china_market_product_candidates": 634,
+    "china_market_candidates": 803,
+    "china_market_product_candidates": 637,
     "china_market_person_candidates": 166,
     "rule": "Application evidence never mutates canonical V4 entities automatically."
   },
@@ -81216,6 +81216,40 @@
       "china_market_match": false
     },
     {
+      "candidate_id": "FIER-99e1b88415e700b4",
+      "candidate_kind": "product",
+      "research_name": "OCSR 服务",
+      "status": "pending_canonical_review",
+      "reason": "canonical_exact_match_missing",
+      "company_entity_ids": [
+        "EN-51281074394ff4fd"
+      ],
+      "funding_insight_ids": [
+        "FI-fd94acda4fc7f808"
+      ],
+      "source_event_ids": [
+        "EV-616ec8637f30420e"
+      ],
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-3b79d47596db9407",
+          "quote": "原子流打造了融合光学化学结构识别（OCSR）与大语言模型的化学语料解析工作流：先由 OCSR 从图像中提取分子结构，再由 LLM 结合化合物编号与上下文语义，自动匹配对应的实验记录",
+          "source_content_hash": "1c57537295ccd935d5ac6c23fda234e321f3d05018fcb488d97187fe4463f02b",
+          "quote_hash": "cd4c6df422fd9c5f54e2ac5e5c056b7d979912fe3f0d849bcc540ed45e19bffb"
+        },
+        {
+          "source_id": "FISRC-3b79d47596db9407",
+          "quote": "2026 年，原子流正式上线 OCSR 服务。",
+          "source_content_hash": "1c57537295ccd935d5ac6c23fda234e321f3d05018fcb488d97187fe4463f02b",
+          "quote_hash": "f50c4b4ad2fa3d5efedd4492b36c175f915cb3d16aa94a9987923b2550385743"
+        }
+      ],
+      "market_regions": [
+        "CN"
+      ],
+      "china_market_match": true
+    },
+    {
       "candidate_id": "FIER-7b78bf5e1e58fc26",
       "candidate_kind": "product",
       "research_name": "Odyss N1",
@@ -109335,6 +109369,34 @@
       "china_market_match": true
     },
     {
+      "candidate_id": "FIER-b173c9a756039a63",
+      "candidate_kind": "product",
+      "research_name": "通用化学研发智能体",
+      "status": "pending_canonical_review",
+      "reason": "canonical_exact_match_missing",
+      "company_entity_ids": [
+        "EN-51281074394ff4fd"
+      ],
+      "funding_insight_ids": [
+        "FI-fd94acda4fc7f808"
+      ],
+      "source_event_ids": [
+        "EV-616ec8637f30420e"
+      ],
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-3b79d47596db9407",
+          "quote": "原子流在同年推出通用化学研发智能体，协助科研人员高效完成文献检索、分子性质分析、合成路线比较及实验依据核验",
+          "source_content_hash": "1c57537295ccd935d5ac6c23fda234e321f3d05018fcb488d97187fe4463f02b",
+          "quote_hash": "60e7e66117ff2dd05d4f1eb7f2017784620c1140bb84922e3424e5b405d9fc1a"
+        }
+      ],
+      "market_regions": [
+        "CN"
+      ],
+      "china_market_match": true
+    },
+    {
       "candidate_id": "FIER-fb24b62db6a9fed9",
       "candidate_kind": "product",
       "research_name": "通用移动操作机器人",
@@ -109663,6 +109725,34 @@
           "quote": "量子二号升级为轮式仿人形结构，具备更高自由度与精细力控能力，用于采集复杂操作与高质量物理交互数据。",
           "source_content_hash": "466042b9c1271f10",
           "quote_hash": "f1864b3fc595e1259cded3a257198465097b355524ce4fce6c431820d36ecf74"
+        }
+      ],
+      "market_regions": [
+        "CN"
+      ],
+      "china_market_match": true
+    },
+    {
+      "candidate_id": "FIER-53c71957eb4f3215",
+      "candidate_kind": "product",
+      "research_name": "量子化学计算智能体",
+      "status": "pending_canonical_review",
+      "reason": "canonical_exact_match_missing",
+      "company_entity_ids": [
+        "EN-51281074394ff4fd"
+      ],
+      "funding_insight_ids": [
+        "FI-fd94acda4fc7f808"
+      ],
+      "source_event_ids": [
+        "EV-616ec8637f30420e"
+      ],
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-3b79d47596db9407",
+          "quote": "原子流研发的量子化学计算智能体也已正式开放内测。该智能体可调用公司自研计算引擎，一键完成复杂的量子化学计算任务，并给出报告。",
+          "source_content_hash": "1c57537295ccd935d5ac6c23fda234e321f3d05018fcb488d97187fe4463f02b",
+          "quote_hash": "7b7ec415d3368acdf6808a49c8a22ad584167f47466b172cc61785c796e8d79d"
         }
       ],
       "market_regions": [
