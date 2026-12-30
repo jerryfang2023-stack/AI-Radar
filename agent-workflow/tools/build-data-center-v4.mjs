@@ -353,6 +353,17 @@ function eventSourceEligibility(raw, artifact, title, dataDate = "", options = {
   if (options.eventType === "funding" && circularScaleTitle && crossCompanyEstimate && !explicitCompanyRaise) {
     return { accepted: false, reason: "market_overview_not_company_funding_source" };
   }
+  // Require both a year-in-review headline and separate IPO and funding
+  // record headings. Page counters can change without changing those facts.
+  if (options.eventType === "funding" && !explicitCompanyRaise
+      && /\brecords\b/iu.test(title) && /\b20\d{2}\b/u.test(title)
+      && /\bIPO\b/iu.test(title) && /\bfunding round\b/iu.test(title)) {
+    const opening = cleanString(raw.clean_text || raw.full_text).slice(0, 2600);
+    if (/\b(?:biggest|largest)\s+funding round\s*:/iu.test(opening)
+        && /\b(?:biggest|largest)\s+IPO(?: fundraise)?\s*:/iu.test(opening)) {
+      return { accepted: false, reason: "multi_event_roundup_not_single_event_source" };
+    }
+  }
   // Portfolio activity counts describe an investor's deployments, not its raise.
   // Require both the report title and a counted investing span in the lead;
   // an explicit company financing headline remains independently eligible.

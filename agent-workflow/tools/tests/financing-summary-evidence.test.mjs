@@ -156,3 +156,15 @@ test('cached research restores only source metadata matching the current raw has
   assert.equal(other.financing.evidence_refs[0].quote,header);
  }
 });
+
+test('annual IPO and financing records are separate items, even when page counters change', () => {
+ const title = 'From Biggest IPO To Largest Funding Round, Startups Set New Records In 2026';
+ const body = 'Biggest funding round: Example raised $4 billion in March.\nBiggest IPO fundraise: Another raised $1 billion in November.';
+ const check = (headline, clean_text) => eventSourceEligibility(
+  {published_at:'2026-12-28',clean_text}, {source_url:'https://example.org/annual-report'},
+  headline, '2026-12-30', {eventType:'funding'});
+ for (const n of [1,2]) assert.equal(check(title, n + '\n' + body).reason, 'multi_event_roundup_not_single_event_source');
+ assert.equal(check(title, 'Example raised $4 billion in a funding round.').accepted, true);
+ assert.equal(check('Example raises $5 billion and sets new records in 2026', body).accepted, true);
+ assert.equal(check('Largest funding round of 2026 for Example', body).accepted, true);
+});
