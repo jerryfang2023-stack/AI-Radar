@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-29",
-    "currentDate": "2026-12-29",
-    "eventCount": 4805,
+    "latestDataDate": "2026-12-30",
+    "currentDate": "2026-12-30",
+    "eventCount": 4807,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -63,16 +63,18 @@
       "canonical"
     ],
     "eventIds": [
+      "EV-99a05eaeae9d9cba",
       "EV-b5b93d1b6f0bce86"
     ],
     "viewpointIds": [],
     "classificationRefs": [],
     "relatedEntityIds": [],
     "firstSeen": "2026-11-19",
-    "lastSeen": "2026-11-22",
+    "lastSeen": "2026-12-30",
     "relationIds": [],
     "groupedEventIds": {
       "fundingAcquisition": [
+        "EV-99a05eaeae9d9cba",
         "EV-b5b93d1b6f0bce86"
       ],
       "deployments": [],
@@ -83,6 +85,34 @@
       "other": []
     },
     "timeline": [
+      {
+        "id": "EV-99a05eaeae9d9cba",
+        "dataDate": "2026-12-30",
+        "date": "2026-12-23",
+        "eventType": "funding",
+        "eventTypeLabel": "融资",
+        "eventGroup": "融资与并购",
+        "status": "completed",
+        "statusLabel": "已完成",
+        "title": "Apkudo完成1.05亿美元D轮融资 聚焦设备数据平台_大风号",
+        "displayTags": [
+          {
+            "dimensionId": "industry",
+            "dimensionName": "行业",
+            "id": "financial_services",
+            "name": "金融服务",
+            "entityIds": [
+              "EN-b4a5076c1180e186"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "entityIds": [
+          "EN-b52bd1429cae45a9",
+          "EN-b4a5076c1180e186"
+        ]
+      },
       {
         "id": "EV-b5b93d1b6f0bce86",
         "dataDate": "2026-11-22",

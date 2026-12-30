@@ -1,11 +1,11 @@
 {
   "meta": {
     "schema_version": "INVESTMENT-INSTITUTION-V1.0",
-    "generated_at": "2026-12-29T02:42:44.138Z",
+    "generated_at": "2026-12-30T02:46:12.690Z",
     "source_contract": "FUNDING-INSIGHT-V1.3",
-    "institution_count": 3937,
-    "evidence_backed_count": 3937,
-    "current_round_activity_count": 5438,
+    "institution_count": 3942,
+    "evidence_backed_count": 3942,
+    "current_round_activity_count": 5443,
     "individual_investor_count": 222,
     "boundary": "融资应用证据投影，不自动写入 Data Center V4 规范实体或 RELATION-V2.1"
   },
@@ -309989,6 +309989,118 @@
       }
     },
     {
+      "id": "INV-98a38509d84b29",
+      "name": "三菱日联金融集团(MUFG)",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "corporate_investor",
+      "investor_kind_label": "企业投资方",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-23",
+      "latest_disclosed_at": "2026-12-23",
+      "role_counts": {
+        "co_lead": 1
+      },
+      "round_codes": [
+        "series_d"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-b4a5076c1180e186",
+          "canonical_entity_id": "",
+          "name": "Apkudo"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-3eede78550b6c6eb",
+          "funding_insight_id": "FI-b78b4217869078e9",
+          "event_ids": [
+            "EV-99a05eaeae9d9cba"
+          ],
+          "company_entity_id": "EN-b4a5076c1180e186",
+          "company_canonical_entity_id": "",
+          "company_name": "Apkudo",
+          "round": "D轮",
+          "round_code": "series_d",
+          "round_original": "D轮",
+          "amount_original": "1.05亿美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 105000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "1.05 亿美元"
+          },
+          "announced_at": "2026-12-23",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮联合领投",
+          "role_code": "co_lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-5322196ff783297d",
+              "source_url": "https://feng.ifeng.com/c/8z5oWbT9rfT",
+              "source_title": "Apkudo完成1.05亿美元D轮融资 聚焦设备数据平台_大风号",
+              "source_content_hash": "242a7a4296f12fb264cbb5136d200c598f722ec0e804adbf4933b96b4efa61d8",
+              "quote": "本轮由三菱日联金融集团(MUFG)与Grotech Ventures联合领投",
+              "quote_hash": "0cf26bb24082fe6314a64161c26a7d3d3d38a59b2eb5b244e4d55a40e4dd2861"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-5322196ff783297d",
+          "source_url": "https://feng.ifeng.com/c/8z5oWbT9rfT",
+          "source_title": "Apkudo完成1.05亿美元D轮融资 聚焦设备数据平台_大风号",
+          "source_content_hash": "242a7a4296f12fb264cbb5136d200c598f722ec0e804adbf4933b96b4efa61d8",
+          "quote": "本轮由三菱日联金融集团(MUFG)与Grotech Ventures联合领投",
+          "quote_hash": "0cf26bb24082fe6314a64161c26a7d3d3d38a59b2eb5b244e4d55a40e4dd2861"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "三菱日联金融集团(MUFG) 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-23；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Apkudo · D轮 · 2026-12-23 · 本轮联合领投 · 1.05亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-5322196ff783297d"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-5322196ff783297d",
+            "source_url": "https://feng.ifeng.com/c/8z5oWbT9rfT",
+            "source_title": "Apkudo完成1.05亿美元D轮融资 聚焦设备数据平台_大风号",
+            "source_content_hash": "242a7a4296f12fb264cbb5136d200c598f722ec0e804adbf4933b96b4efa61d8",
+            "quote": "本轮由三菱日联金融集团(MUFG)与Grotech Ventures联合领投",
+            "quote_hash": "0cf26bb24082fe6314a64161c26a7d3d3d38a59b2eb5b244e4d55a40e4dd2861"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
       "id": "INV-debb258a39b53f",
       "name": "祥峰投资Vertex Ventures",
       "aliases": [],
@@ -310207,6 +310319,454 @@
             "source_content_hash": "cbf708fa53878245375d1396b3af2c665d64f6d08f481245322a03ef76d75bb8",
             "quote": "公司已完成7300万美元A轮融资，投资方包括祥峰投资Vertex Ventures和Carbide Ventures",
             "quote_hash": "5f685cc85957632424348eb58f0d0bd3f872931e148d5f3566d5073d790e6669"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-2d80082718049c",
+      "name": "Grotech Ventures",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-23",
+      "latest_disclosed_at": "2026-12-23",
+      "role_counts": {
+        "co_lead": 1
+      },
+      "round_codes": [
+        "series_d"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-b4a5076c1180e186",
+          "canonical_entity_id": "",
+          "name": "Apkudo"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-90085d75bac3e3f5",
+          "funding_insight_id": "FI-b78b4217869078e9",
+          "event_ids": [
+            "EV-99a05eaeae9d9cba"
+          ],
+          "company_entity_id": "EN-b4a5076c1180e186",
+          "company_canonical_entity_id": "",
+          "company_name": "Apkudo",
+          "round": "D轮",
+          "round_code": "series_d",
+          "round_original": "D轮",
+          "amount_original": "1.05亿美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 105000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "1.05 亿美元"
+          },
+          "announced_at": "2026-12-23",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮联合领投",
+          "role_code": "co_lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-5322196ff783297d",
+              "source_url": "https://feng.ifeng.com/c/8z5oWbT9rfT",
+              "source_title": "Apkudo完成1.05亿美元D轮融资 聚焦设备数据平台_大风号",
+              "source_content_hash": "242a7a4296f12fb264cbb5136d200c598f722ec0e804adbf4933b96b4efa61d8",
+              "quote": "本轮由三菱日联金融集团(MUFG)与Grotech Ventures联合领投",
+              "quote_hash": "0cf26bb24082fe6314a64161c26a7d3d3d38a59b2eb5b244e4d55a40e4dd2861"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-5322196ff783297d",
+          "source_url": "https://feng.ifeng.com/c/8z5oWbT9rfT",
+          "source_title": "Apkudo完成1.05亿美元D轮融资 聚焦设备数据平台_大风号",
+          "source_content_hash": "242a7a4296f12fb264cbb5136d200c598f722ec0e804adbf4933b96b4efa61d8",
+          "quote": "本轮由三菱日联金融集团(MUFG)与Grotech Ventures联合领投",
+          "quote_hash": "0cf26bb24082fe6314a64161c26a7d3d3d38a59b2eb5b244e4d55a40e4dd2861"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "Grotech Ventures 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-23；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Apkudo · D轮 · 2026-12-23 · 本轮联合领投 · 1.05亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-5322196ff783297d"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-5322196ff783297d",
+            "source_url": "https://feng.ifeng.com/c/8z5oWbT9rfT",
+            "source_title": "Apkudo完成1.05亿美元D轮融资 聚焦设备数据平台_大风号",
+            "source_content_hash": "242a7a4296f12fb264cbb5136d200c598f722ec0e804adbf4933b96b4efa61d8",
+            "quote": "本轮由三菱日联金融集团(MUFG)与Grotech Ventures联合领投",
+            "quote_hash": "0cf26bb24082fe6314a64161c26a7d3d3d38a59b2eb5b244e4d55a40e4dd2861"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-ab02118906f3c7",
+      "name": "Harbert Growth Partners",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-23",
+      "latest_disclosed_at": "2026-12-23",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "series_d"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-b4a5076c1180e186",
+          "canonical_entity_id": "",
+          "name": "Apkudo"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-4dc1b1419b9c6c81",
+          "funding_insight_id": "FI-b78b4217869078e9",
+          "event_ids": [
+            "EV-99a05eaeae9d9cba"
+          ],
+          "company_entity_id": "EN-b4a5076c1180e186",
+          "company_canonical_entity_id": "",
+          "company_name": "Apkudo",
+          "round": "D轮",
+          "round_code": "series_d",
+          "round_original": "D轮",
+          "amount_original": "1.05亿美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 105000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "1.05 亿美元"
+          },
+          "announced_at": "2026-12-23",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-5322196ff783297d",
+              "source_url": "https://feng.ifeng.com/c/8z5oWbT9rfT",
+              "source_title": "Apkudo完成1.05亿美元D轮融资 聚焦设备数据平台_大风号",
+              "source_content_hash": "242a7a4296f12fb264cbb5136d200c598f722ec0e804adbf4933b96b4efa61d8",
+              "quote": "Harbert Growth Partners、Lavrock Ventures、MissionOG参与投资",
+              "quote_hash": "87c10db6fc2a1988b5afc65e9938dba902187a0be6c278d5e29925e761b7f1bc"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-5322196ff783297d",
+          "source_url": "https://feng.ifeng.com/c/8z5oWbT9rfT",
+          "source_title": "Apkudo完成1.05亿美元D轮融资 聚焦设备数据平台_大风号",
+          "source_content_hash": "242a7a4296f12fb264cbb5136d200c598f722ec0e804adbf4933b96b4efa61d8",
+          "quote": "Harbert Growth Partners、Lavrock Ventures、MissionOG参与投资",
+          "quote_hash": "87c10db6fc2a1988b5afc65e9938dba902187a0be6c278d5e29925e761b7f1bc"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "Harbert Growth Partners 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-23；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Apkudo · D轮 · 2026-12-23 · 本轮参投 · 1.05亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-5322196ff783297d"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-5322196ff783297d",
+            "source_url": "https://feng.ifeng.com/c/8z5oWbT9rfT",
+            "source_title": "Apkudo完成1.05亿美元D轮融资 聚焦设备数据平台_大风号",
+            "source_content_hash": "242a7a4296f12fb264cbb5136d200c598f722ec0e804adbf4933b96b4efa61d8",
+            "quote": "Harbert Growth Partners、Lavrock Ventures、MissionOG参与投资",
+            "quote_hash": "87c10db6fc2a1988b5afc65e9938dba902187a0be6c278d5e29925e761b7f1bc"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-ade9673348925d",
+      "name": "Lavrock Ventures",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-23",
+      "latest_disclosed_at": "2026-12-23",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "series_d"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-b4a5076c1180e186",
+          "canonical_entity_id": "",
+          "name": "Apkudo"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-8624f99f5b9a13c4",
+          "funding_insight_id": "FI-b78b4217869078e9",
+          "event_ids": [
+            "EV-99a05eaeae9d9cba"
+          ],
+          "company_entity_id": "EN-b4a5076c1180e186",
+          "company_canonical_entity_id": "",
+          "company_name": "Apkudo",
+          "round": "D轮",
+          "round_code": "series_d",
+          "round_original": "D轮",
+          "amount_original": "1.05亿美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 105000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "1.05 亿美元"
+          },
+          "announced_at": "2026-12-23",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-5322196ff783297d",
+              "source_url": "https://feng.ifeng.com/c/8z5oWbT9rfT",
+              "source_title": "Apkudo完成1.05亿美元D轮融资 聚焦设备数据平台_大风号",
+              "source_content_hash": "242a7a4296f12fb264cbb5136d200c598f722ec0e804adbf4933b96b4efa61d8",
+              "quote": "Harbert Growth Partners、Lavrock Ventures、MissionOG参与投资",
+              "quote_hash": "87c10db6fc2a1988b5afc65e9938dba902187a0be6c278d5e29925e761b7f1bc"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-5322196ff783297d",
+          "source_url": "https://feng.ifeng.com/c/8z5oWbT9rfT",
+          "source_title": "Apkudo完成1.05亿美元D轮融资 聚焦设备数据平台_大风号",
+          "source_content_hash": "242a7a4296f12fb264cbb5136d200c598f722ec0e804adbf4933b96b4efa61d8",
+          "quote": "Harbert Growth Partners、Lavrock Ventures、MissionOG参与投资",
+          "quote_hash": "87c10db6fc2a1988b5afc65e9938dba902187a0be6c278d5e29925e761b7f1bc"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "Lavrock Ventures 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-23；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Apkudo · D轮 · 2026-12-23 · 本轮参投 · 1.05亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-5322196ff783297d"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-5322196ff783297d",
+            "source_url": "https://feng.ifeng.com/c/8z5oWbT9rfT",
+            "source_title": "Apkudo完成1.05亿美元D轮融资 聚焦设备数据平台_大风号",
+            "source_content_hash": "242a7a4296f12fb264cbb5136d200c598f722ec0e804adbf4933b96b4efa61d8",
+            "quote": "Harbert Growth Partners、Lavrock Ventures、MissionOG参与投资",
+            "quote_hash": "87c10db6fc2a1988b5afc65e9938dba902187a0be6c278d5e29925e761b7f1bc"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-5273e99bf4f056",
+      "name": "MissionOG",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-23",
+      "latest_disclosed_at": "2026-12-23",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "series_d"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-b4a5076c1180e186",
+          "canonical_entity_id": "",
+          "name": "Apkudo"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-c4195ecde895369a",
+          "funding_insight_id": "FI-b78b4217869078e9",
+          "event_ids": [
+            "EV-99a05eaeae9d9cba"
+          ],
+          "company_entity_id": "EN-b4a5076c1180e186",
+          "company_canonical_entity_id": "",
+          "company_name": "Apkudo",
+          "round": "D轮",
+          "round_code": "series_d",
+          "round_original": "D轮",
+          "amount_original": "1.05亿美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 105000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "1.05 亿美元"
+          },
+          "announced_at": "2026-12-23",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-5322196ff783297d",
+              "source_url": "https://feng.ifeng.com/c/8z5oWbT9rfT",
+              "source_title": "Apkudo完成1.05亿美元D轮融资 聚焦设备数据平台_大风号",
+              "source_content_hash": "242a7a4296f12fb264cbb5136d200c598f722ec0e804adbf4933b96b4efa61d8",
+              "quote": "Harbert Growth Partners、Lavrock Ventures、MissionOG参与投资",
+              "quote_hash": "87c10db6fc2a1988b5afc65e9938dba902187a0be6c278d5e29925e761b7f1bc"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-5322196ff783297d",
+          "source_url": "https://feng.ifeng.com/c/8z5oWbT9rfT",
+          "source_title": "Apkudo完成1.05亿美元D轮融资 聚焦设备数据平台_大风号",
+          "source_content_hash": "242a7a4296f12fb264cbb5136d200c598f722ec0e804adbf4933b96b4efa61d8",
+          "quote": "Harbert Growth Partners、Lavrock Ventures、MissionOG参与投资",
+          "quote_hash": "87c10db6fc2a1988b5afc65e9938dba902187a0be6c278d5e29925e761b7f1bc"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "MissionOG 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-12-23；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Apkudo · D轮 · 2026-12-23 · 本轮参投 · 1.05亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-5322196ff783297d"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-5322196ff783297d",
+            "source_url": "https://feng.ifeng.com/c/8z5oWbT9rfT",
+            "source_title": "Apkudo完成1.05亿美元D轮融资 聚焦设备数据平台_大风号",
+            "source_content_hash": "242a7a4296f12fb264cbb5136d200c598f722ec0e804adbf4933b96b4efa61d8",
+            "quote": "Harbert Growth Partners、Lavrock Ventures、MissionOG参与投资",
+            "quote_hash": "87c10db6fc2a1988b5afc65e9938dba902187a0be6c278d5e29925e761b7f1bc"
           }
         ],
         "last_verified_at": "2026-10-06"

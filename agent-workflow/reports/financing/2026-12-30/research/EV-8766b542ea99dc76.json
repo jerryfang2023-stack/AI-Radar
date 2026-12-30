@@ -1,0 +1,62 @@
+{
+  "event_id": "EV-8766b542ea99dc76",
+  "company_name": "Anthropic",
+  "status": "blocked",
+  "problems": [
+    "funding_event_company_amount_mismatch"
+  ],
+  "queries": [
+    "\"Anthropic\" 2026 funding round investors",
+    "\"Anthropic\" \"why we invested\""
+  ],
+  "attempts": [
+    {
+      "provider": "anysearch",
+      "query": "\"Anthropic\" 2026 funding round investors",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "planner",
+      "query": "\"Anthropic\" $122 billion funding announcement",
+      "status": "skipped",
+      "reason": "accepted_originals_cover_gap"
+    },
+    {
+      "provider": "planner",
+      "query": "\"Anthropic\" official product customers",
+      "status": "skipped",
+      "reason": "accepted_originals_cover_gap"
+    },
+    {
+      "provider": "anysearch",
+      "query": "\"Anthropic\" \"why we invested\"",
+      "status": "completed",
+      "count": 8
+    },
+    {
+      "provider": "original",
+      "url": "https://www.adamsstreetpartners.com/wp-content/uploads/2025/09/2025-09-04-Why-We-Invested-in-Anthropic_P.pdf",
+      "status": "failed",
+      "reason": "original_capture_failed"
+    },
+    {
+      "provider": "original",
+      "url": "https://medium.com/point-nine-news/why-we-invested-in-anthropic-88f504a65d2a",
+      "status": "failed",
+      "reason": "original_capture_failed"
+    },
+    {
+      "provider": "planner",
+      "query": "\"Anthropic\" 2026 raises led by",
+      "status": "skipped",
+      "reason": "accepted_originals_cover_gap"
+    },
+    {
+      "provider": "planner",
+      "query": "\"Anthropic\" founders headquarters product",
+      "status": "skipped",
+      "reason": "accepted_originals_cover_gap"
+    }
+  ]
+}
