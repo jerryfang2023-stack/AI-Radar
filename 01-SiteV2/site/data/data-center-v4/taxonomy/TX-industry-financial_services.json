@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-29",
-    "currentDate": "2026-12-29",
-    "eventCount": 4805,
+    "latestDataDate": "2026-12-30",
+    "currentDate": "2026-12-30",
+    "eventCount": 4807,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -59,6 +59,7 @@
     "typeLabel": "行业",
     "valueId": "financial_services",
     "eventIds": [
+      "EV-99a05eaeae9d9cba",
       "EV-21c4a3b4d8e5bb2a",
       "EV-e67e37ac15390245",
       "EV-27b9c5896b1b9c27",
@@ -188,6 +189,7 @@
       "EV-889f518dcce85a8f"
     ],
     "entityIds": [
+      "EN-b4a5076c1180e186",
       "EN-385da8aafb5ee6e9",
       "EN-7d690d67321c4dc9",
       "EN-cb3a9e70e51c2f47",
@@ -315,9 +317,97 @@
       "HW-a033b945449628d5"
     ],
     "firstSeen": "2025-08-27",
-    "lastSeen": "2026-12-29"
+    "lastSeen": "2026-12-30"
   },
   "events": [
+    {
+      "id": "EV-99a05eaeae9d9cba",
+      "dataDate": "2026-12-30",
+      "date": "2026-12-23",
+      "updatedDate": "2026-12-23",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "Apkudo完成1.05亿美元D轮融资 聚焦设备数据平台_大风号",
+      "originalTitle": "",
+      "subject": "Apkudo",
+      "action": "完成1.05亿美元D轮融资",
+      "object": "聚焦设备数据平台",
+      "metrics": [
+        "1.05亿",
+        "8000万",
+        "3750万"
+      ],
+      "locations": [
+        "美国"
+      ],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [
+          {
+            "dimensionId": "industry",
+            "dimensionName": "行业",
+            "id": "financial_services",
+            "name": "金融服务",
+            "entityIds": [
+              "EN-b4a5076c1180e186"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "industry",
+          "dimensionName": "行业",
+          "id": "financial_services",
+          "name": "金融服务",
+          "entityIds": [
+            "EN-b4a5076c1180e186"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "industry",
+          "dimensionName": "行业",
+          "id": "financial_services",
+          "name": "金融服务",
+          "entityIds": [
+            "EN-b4a5076c1180e186"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-b52bd1429cae45a9",
+        "EN-b4a5076c1180e186"
+      ],
+      "entityNames": [
+        "智通财经APP",
+        "Apkudo"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://feng.ifeng.com/c/8z5oWbT9rfT",
+      "publisher": "feng.ifeng.com"
+    },
     {
       "id": "EV-21c4a3b4d8e5bb2a",
       "dataDate": "2026-12-09",
@@ -40686,6 +40776,27 @@
   ],
   "entities": [
     {
+      "id": "EN-b4a5076c1180e186",
+      "name": "Apkudo",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-99a05eaeae9d9cba"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-industry-financial_services"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-23",
+      "lastSeen": "2026-12-30"
+    },
+    {
       "id": "EN-385da8aafb5ee6e9",
       "name": "OmAI联汇",
       "entityType": "organization_candidate",
@@ -40900,8 +41011,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-industry-financial_services",
+        "TX-product_form-chip_accelerator",
         "TX-use_case-physical_automation",
         "TX-industry-manufacturing"
       ],
@@ -40990,8 +41101,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
-        "TX-product_form-model",
-        "TX-industry-financial_services"
+        "TX-industry-financial_services",
+        "TX-product_form-model"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-09-30",
@@ -41087,8 +41198,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-industry-financial_services",
+        "TX-technology-agentic_execution",
         "TX-product_form-enterprise_software_platform",
         "TX-target_user-business_user",
         "TX-ai_market_category-industry_applications",
@@ -41115,8 +41226,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
-        "TX-product_form-chip_accelerator",
         "TX-industry-financial_services",
+        "TX-product_form-chip_accelerator",
         "TX-use_case-physical_automation",
         "TX-ai_market_application-chips",
         "TX-ai_market_category-infrastructure_compute",
@@ -41200,8 +41311,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-end_user_application",
         "TX-industry-financial_services",
+        "TX-product_form-end_user_application",
         "TX-use_case-research_discovery",
         "TX-target_user-business_user",
         "TX-ai_market_category-industry_applications",
@@ -41229,8 +41340,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-end_user_application",
         "TX-industry-financial_services",
+        "TX-product_form-end_user_application",
         "TX-use_case-research_discovery",
         "TX-target_user-business_user",
         "TX-ai_market_category-industry_applications",
@@ -41258,8 +41369,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-industry-financial_services",
+        "TX-use_case-security_operations",
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
@@ -41318,11 +41429,11 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
+        "TX-industry-financial_services",
         "TX-use_case-security_operations",
         "TX-use_case-software_development",
         "TX-product_form-model",
         "TX-industry-food_hospitality",
-        "TX-industry-financial_services",
         "TX-industry-media_entertainment",
         "TX-use_case-research_discovery",
         "TX-industry-manufacturing",
@@ -41392,10 +41503,10 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-industry-financial_services",
         "TX-use_case-software_development",
         "TX-product_form-model",
         "TX-product_form-compute_cloud_service",
-        "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
         "TX-industry-manufacturing",
         "TX-use_case-content_creation",
@@ -41441,9 +41552,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-industry-financial_services",
         "TX-product_form-model",
-        "TX-product_form-chip_accelerator",
-        "TX-industry-financial_services"
+        "TX-product_form-chip_accelerator"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-08-19",
@@ -42030,6 +42141,7 @@
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
         "TX-technology-embodied_ai",
+        "TX-industry-financial_services",
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
         "TX-technology-guardrails_safety",
@@ -42037,7 +42149,6 @@
         "TX-product_form-model",
         "TX-product_form-chip_accelerator",
         "TX-product_form-compute_cloud_service",
-        "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
         "TX-use_case-research_discovery",
@@ -42095,7 +42206,7 @@
         "EN-da20c5952dba19d8"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "EN-8d4321d936320802",
@@ -42457,6 +42568,7 @@
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
         "TX-technology-embodied_ai",
+        "TX-industry-financial_services",
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
         "TX-technology-code_generation",
@@ -42465,7 +42577,6 @@
         "TX-product_form-chip_accelerator",
         "TX-industry-food_hospitality",
         "TX-product_form-compute_cloud_service",
-        "TX-industry-financial_services",
         "TX-product_form-ai_infrastructure_software",
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
@@ -42539,7 +42650,7 @@
         "EN-171fa23d27b5894b"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "EN-22f5eb5f2bfabefd",
@@ -42579,9 +42690,9 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
+        "TX-industry-financial_services",
         "TX-industry-food_hospitality",
         "TX-product_form-compute_cloud_service",
-        "TX-industry-financial_services",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
         "TX-industry-legal_services",
@@ -42623,9 +42734,9 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
+        "TX-industry-financial_services",
         "TX-use_case-security_operations",
         "TX-industry-food_hospitality",
-        "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
@@ -42669,9 +42780,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-industry-financial_services",
         "TX-use_case-software_development",
         "TX-product_form-chip_accelerator",
-        "TX-industry-financial_services",
         "TX-use_case-research_discovery",
         "TX-industry-manufacturing",
         "TX-ai_market_application-chips",
@@ -42702,8 +42813,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-industry-financial_services",
+        "TX-technology-agentic_execution",
         "TX-product_form-enterprise_software_platform",
         "TX-target_user-business_user",
         "TX-ai_market_category-industry_applications",
@@ -42731,9 +42842,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-industry-financial_services",
         "TX-technology-agentic_execution",
         "TX-product_form-end_user_application",
-        "TX-industry-financial_services",
         "TX-target_user-business_user",
         "TX-use_case-sales",
         "TX-ai_market_category-enterprise_applications",
@@ -42759,8 +42870,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-industry-financial_services",
+        "TX-technology-agentic_execution",
         "TX-product_form-enterprise_software_platform",
         "TX-target_user-business_user",
         "TX-ai_market_category-industry_applications",
@@ -42786,9 +42897,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-industry-financial_services",
         "TX-product_form-model",
         "TX-industry-food_hospitality",
-        "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
         "TX-industry-manufacturing",
         "TX-industry-automotive_transportation",
@@ -42869,8 +42980,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
-        "TX-industry-food_hospitality",
         "TX-industry-financial_services",
+        "TX-industry-food_hospitality",
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
@@ -42911,8 +43022,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
-        "TX-use_case-security_operations",
         "TX-industry-financial_services",
+        "TX-use_case-security_operations",
         "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
@@ -42945,8 +43056,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-technology-embodied_ai",
-        "TX-industry-food_hospitality",
         "TX-industry-financial_services",
+        "TX-industry-food_hospitality",
         "TX-use_case-physical_automation",
         "TX-target_user-business_user",
         "TX-product_form-robotic_system",
@@ -42972,8 +43083,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-industry-financial_services",
+        "TX-technology-agentic_execution",
         "TX-product_form-enterprise_software_platform",
         "TX-target_user-business_user"
       ],
@@ -42996,8 +43107,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-industry-financial_services",
+        "TX-technology-agentic_execution",
         "TX-product_form-enterprise_software_platform",
         "TX-industry-legal_services",
         "TX-target_user-business_user",
@@ -43024,8 +43135,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-industry-financial_services",
+        "TX-technology-agentic_execution",
         "TX-product_form-enterprise_software_platform",
         "TX-industry-legal_services",
         "TX-target_user-business_user",
@@ -43052,9 +43163,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-industry-financial_services",
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
-        "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
         "TX-target_user-business_user",
         "TX-ai_market_category-industry_applications",
@@ -43083,8 +43194,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-industry-financial_services",
+        "TX-product_form-model",
         "TX-industry-media_entertainment"
       ],
       "relatedEntityIds": [],
@@ -43108,8 +43219,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-industry-financial_services",
+        "TX-product_form-model",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
         "TX-use_case-content_creation",
@@ -43141,8 +43252,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
-        "TX-technology-agentic_execution",
         "TX-industry-financial_services",
+        "TX-technology-agentic_execution",
         "TX-product_form-enterprise_software_platform",
         "TX-industry-manufacturing",
         "TX-ai_market_category-infrastructure_compute",
@@ -43173,8 +43284,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
-        "TX-product_form-model",
         "TX-industry-financial_services",
+        "TX-product_form-model",
         "TX-use_case-research_discovery",
         "TX-technology-open_weights",
         "TX-ai_market_category-infrastructure_compute",
@@ -43207,10 +43318,10 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
+        "TX-industry-financial_services",
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
         "TX-industry-food_hospitality",
-        "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
@@ -43253,11 +43364,11 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
+        "TX-industry-financial_services",
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
         "TX-use_case-software_development",
         "TX-industry-food_hospitality",
-        "TX-industry-financial_services",
         "TX-product_form-ai_infrastructure_software",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
@@ -43299,10 +43410,10 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
+        "TX-industry-financial_services",
         "TX-product_form-end_user_application",
         "TX-product_form-model",
         "TX-industry-food_hospitality",
-        "TX-industry-financial_services",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
         "TX-industry-legal_services",
@@ -43342,8 +43453,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-industry-financial_services",
+        "TX-use_case-security_operations",
         "TX-product_form-enterprise_software_platform",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
@@ -43390,8 +43501,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-industry-financial_services",
+        "TX-technology-agentic_execution",
         "TX-product_form-enterprise_software_platform",
         "TX-industry-manufacturing",
         "TX-target_user-business_user",
@@ -43420,8 +43531,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-industry-financial_services",
+        "TX-technology-agentic_execution",
         "TX-product_form-enterprise_software_platform",
         "TX-target_user-business_user",
         "TX-ai_market_category-industry_applications",
@@ -43449,8 +43560,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
-        "TX-use_case-software_development",
         "TX-industry-financial_services",
+        "TX-use_case-software_development",
         "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_category-infrastructure_compute",
         "TX-industry-telecommunications",
@@ -43477,9 +43588,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-industry-financial_services",
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
-        "TX-industry-financial_services",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
         "TX-target_user-developer",
@@ -43512,9 +43623,9 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
+        "TX-industry-financial_services",
         "TX-technology-agentic_execution",
         "TX-product_form-model",
-        "TX-industry-financial_services",
         "TX-technology-multimodal",
         "TX-technology-vision_language"
       ],
@@ -43540,8 +43651,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-software_development",
         "TX-industry-financial_services",
+        "TX-use_case-software_development",
         "TX-product_form-ai_infrastructure_software",
         "TX-use_case-content_creation",
         "TX-ai_market_category-infrastructure_compute",
@@ -43578,8 +43689,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-industry-financial_services",
+        "TX-product_form-model",
         "TX-use_case-content_creation",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
@@ -43611,8 +43722,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
-        "TX-technology-agentic_execution",
         "TX-industry-financial_services",
+        "TX-technology-agentic_execution",
         "TX-product_form-enterprise_software_platform",
         "TX-target_user-business_user",
         "TX-use_case-productivity_enterprise_workflows",
@@ -43724,8 +43835,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
-        "TX-use_case-security_operations",
         "TX-industry-financial_services",
+        "TX-use_case-security_operations",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
         "TX-target_user-developer",
@@ -43753,8 +43864,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-industry-financial_services",
+        "TX-technology-agentic_execution",
         "TX-industry-media_entertainment",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
@@ -43785,9 +43896,9 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
+        "TX-industry-financial_services",
         "TX-product_form-end_user_application",
         "TX-industry-food_hospitality",
-        "TX-industry-financial_services",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
         "TX-industry-legal_services",
@@ -43828,8 +43939,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-end_user_application",
         "TX-industry-financial_services",
+        "TX-product_form-end_user_application",
         "TX-target_user-business_user",
         "TX-ai_market_category-industry_applications",
         "TX-use_case-sales",
@@ -43891,10 +44002,10 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-industry-financial_services",
         "TX-technology-agentic_execution",
         "TX-product_form-end_user_application",
         "TX-product_form-model",
-        "TX-industry-financial_services",
         "TX-use_case-research_discovery",
         "TX-target_user-business_user",
         "TX-ai_market_category-industry_applications",
@@ -43922,9 +44033,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-industry-financial_services",
         "TX-technology-agentic_execution",
         "TX-product_form-end_user_application",
-        "TX-industry-financial_services",
         "TX-target_user-business_user",
         "TX-use_case-finance_accounting",
         "TX-use_case-productivity_enterprise_workflows",
@@ -43952,10 +44063,10 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
+        "TX-industry-financial_services",
         "TX-technology-agentic_execution",
         "TX-use_case-software_development",
         "TX-industry-food_hospitality",
-        "TX-industry-financial_services",
         "TX-product_form-ai_infrastructure_software",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
@@ -43997,8 +44108,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
-        "TX-technology-agentic_execution",
         "TX-industry-financial_services",
+        "TX-technology-agentic_execution",
         "TX-product_form-enterprise_software_platform",
         "TX-industry-manufacturing",
         "TX-target_user-business_user",
@@ -44034,10 +44145,10 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
+        "TX-industry-financial_services",
         "TX-technology-agentic_execution",
         "TX-product_form-end_user_application",
         "TX-industry-food_hospitality",
-        "TX-industry-financial_services",
         "TX-industry-media_entertainment",
         "TX-industry-manufacturing",
         "TX-industry-legal_services",
@@ -44099,8 +44210,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
-        "TX-use_case-software_development",
         "TX-industry-financial_services",
+        "TX-use_case-software_development",
         "TX-industry-media_entertainment",
         "TX-use_case-research_discovery",
         "TX-industry-manufacturing",
@@ -44610,7 +44721,6 @@
         "EV-866ba2a48583bd27",
         "EV-8c18d1cb506173cc",
         "EV-4d5e3af14fb58c47",
-        "EV-ce64ebf5ecf79378",
         "EV-bd8bd7ec198ab876",
         "EV-21c992ee54e4f8a9",
         "EV-5085da61040c388b",
@@ -44754,6 +44864,7 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
+        "TX-industry-financial_services",
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
         "TX-technology-guardrails_safety",
@@ -44762,7 +44873,6 @@
         "TX-use_case-software_development",
         "TX-product_form-model",
         "TX-product_form-chip_accelerator",
-        "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
         "TX-use_case-research_discovery",
@@ -44821,7 +44931,7 @@
         "EN-b9db1ff13ae8496e"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-29"
+      "lastSeen": "2026-12-30"
     },
     {
       "id": "EN-376967c5f350003c",
@@ -44841,8 +44951,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-security_operations",
         "TX-industry-financial_services",
+        "TX-use_case-security_operations",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
         "TX-target_user-public_sector_user",
@@ -44900,8 +45010,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-end_user_application",
         "TX-industry-financial_services",
+        "TX-product_form-end_user_application",
         "TX-target_user-business_user",
         "TX-ai_market_category-industry_applications",
         "TX-use_case-productivity_enterprise_workflows",
@@ -44999,8 +45109,8 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
-        "TX-technology-agentic_execution",
         "TX-industry-financial_services",
+        "TX-technology-agentic_execution",
         "TX-industry-telecommunications",
         "TX-product_form-ai_compute_system"
       ],
@@ -45046,8 +45156,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-industry-financial_services",
+        "TX-technology-agentic_execution",
         "TX-product_form-enterprise_software_platform",
         "TX-use_case-customer_support"
       ],
@@ -45114,8 +45224,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
-        "TX-industry-financial_services"
+        "TX-industry-financial_services",
+        "TX-product_form-chip_accelerator"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-06-14",
@@ -45136,8 +45246,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
-        "TX-industry-financial_services"
+        "TX-industry-financial_services",
+        "TX-product_form-model"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-06-06",
@@ -45179,11 +45289,11 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-industry-financial_services",
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
         "TX-use_case-software_development",
         "TX-product_form-model",
-        "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
         "TX-technology-speech_audio",
         "TX-industry-telecommunications",
@@ -45569,13 +45679,13 @@
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
         "TX-technology-embodied_ai",
+        "TX-industry-financial_services",
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
         "TX-technology-code_generation",
         "TX-product_form-end_user_application",
         "TX-use_case-software_development",
         "TX-product_form-model",
-        "TX-industry-financial_services",
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
         "TX-use_case-research_discovery",
@@ -45711,10 +45821,10 @@
       "viewpointIds": [],
       "classificationRefs": [
         "TX-industry-healthcare_life_sciences",
+        "TX-industry-financial_services",
         "TX-technology-agentic_execution",
         "TX-product_form-model",
         "TX-product_form-chip_accelerator",
-        "TX-industry-financial_services",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
         "TX-technology-open_weights",
@@ -45741,8 +45851,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
-        "TX-industry-financial_services"
+        "TX-industry-financial_services",
+        "TX-technology-agentic_execution"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-07-14",
@@ -45763,8 +45873,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-end_user_application",
-        "TX-industry-financial_services"
+        "TX-industry-financial_services",
+        "TX-product_form-end_user_application"
       ],
       "relatedEntityIds": [
         "EN-a4eee620f5a081bd"
@@ -45830,8 +45940,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-industry-financial_services",
+        "TX-technology-agentic_execution",
         "TX-technology-model_context_protocol"
       ],
       "relatedEntityIds": [],
@@ -45853,8 +45963,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-compute_cloud_service",
-        "TX-industry-financial_services"
+        "TX-industry-financial_services",
+        "TX-product_form-compute_cloud_service"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-07-17",
@@ -45908,9 +46018,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-industry-financial_services",
         "TX-technology-agentic_execution",
         "TX-product_form-model",
-        "TX-industry-financial_services",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
         "TX-technology-tool_use"
