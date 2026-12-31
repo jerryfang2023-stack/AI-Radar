@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-30",
-    "currentDate": "2026-12-30",
-    "eventCount": 4807,
+    "latestDataDate": "2026-12-31",
+    "currentDate": "2026-12-31",
+    "eventCount": 4815,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -156,8 +156,365 @@
   },
   "events": [
     {
+      "id": "EV-35fc0e1d41b5060b",
+      "dataDate": "2026-12-31",
+      "date": "2026-12-30",
+      "updatedDate": "2026-12-30",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "Foundry Bio完成新一轮千万美元级融资，布局 AI 蛋白质设计与长寿科学",
+      "originalTitle": "",
+      "subject": "Foundry Bio",
+      "action": "完成新一轮千万美元级融资",
+      "object": "，布局 AI 蛋白质设计与长寿科学",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [
+          {
+            "dimensionId": "industry",
+            "dimensionName": "行业",
+            "id": "healthcare_life_sciences",
+            "name": "医疗与生命科学",
+            "entityIds": [
+              "EN-9b1b09cba3095d9a"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "industry",
+          "dimensionName": "行业",
+          "id": "healthcare_life_sciences",
+          "name": "医疗与生命科学",
+          "entityIds": [
+            "EN-9b1b09cba3095d9a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "industry",
+          "dimensionName": "行业",
+          "id": "healthcare_life_sciences",
+          "name": "医疗与生命科学",
+          "entityIds": [
+            "EN-9b1b09cba3095d9a"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-9b1b09cba3095d9a",
+        "EN-a89151ba4b5ac0f2"
+      ],
+      "entityNames": [
+        "Foundry Bio",
+        "Baidu"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-f69f0bf947588852",
+          "subject": "Foundry Bio",
+          "object": "，布局 AI 蛋白质设计与长寿科学",
+          "quote": "投资界（ID：pedaily2012）12月30日消息，Foundry Bio宣布完成千万美元级融资，由云启资本领投，百度风投、医疗专业基金、产业资本及老股东共同跟投。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-f6c23f4920d174d3",
+          "publisher": "news.pedaily.cn",
+          "url": "https://news.pedaily.cn/202612/573855.shtml"
+        }
+      ],
+      "sourceUrl": "https://news.pedaily.cn/202612/573855.shtml",
+      "publisher": "news.pedaily.cn",
+      "sourceExcerpt": "投资界（ID：pedaily2012）12月30日消息，Foundry Bio宣布完成千万美元级融资，由云启资本领投，百度风投、医疗专业基金、产业资本及老股东共同跟投。"
+    },
+    {
+      "id": "EV-b30731142cef2ff1",
+      "dataDate": "2026-12-31",
+      "date": "2026-12-30",
+      "updatedDate": "2026-12-30",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "pending_verification",
+      "statusLabel": "待核验",
+      "publicationStatus": "pending_verification",
+      "reportedStatus": "completed",
+      "researchDeferral": "subject_company_unresolved",
+      "title": "八月瓜科技完成新一轮超亿元融资，国资开始重仓这条赛道",
+      "originalTitle": "首发| 八月瓜科技完成新一轮超亿元融资，国资开始重仓这条赛道",
+      "subject": "首发| 八月瓜科技",
+      "action": "完成新一轮超亿元融资",
+      "object": "，国资开始重仓这条赛道",
+      "metrics": [
+        "超亿元"
+      ],
+      "locations": [],
+      "marketScope": {
+        "market_region": "CN",
+        "china_market_match": true,
+        "china_market_basis": [
+          "event_market"
+        ],
+        "source_registry_ids": [],
+        "claim_refs": [
+          "CL-b2aefd0c85a8dd8f"
+        ]
+      },
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-a3fe795d8ff44abc"
+      ],
+      "entityNames": [
+        "首发| 八月瓜科技"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-b2aefd0c85a8dd8f",
+          "subject": "首发| 八月瓜科技",
+          "object": "，国资开始重仓这条赛道",
+          "quote": "投资界获悉，国内“AI+知识产权数据”服务商八月瓜科技完成新一轮超亿元融资，由政府基金与产业基金共同参与。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-e6b77ad41fa11f7f",
+          "publisher": "news.pedaily.cn",
+          "url": "https://news.pedaily.cn/202612/573846.shtml"
+        }
+      ],
+      "sourceUrl": "https://news.pedaily.cn/202612/573846.shtml",
+      "publisher": "news.pedaily.cn",
+      "sourceExcerpt": "投资界获悉，国内“AI+知识产权数据”服务商八月瓜科技完成新一轮超亿元融资，由政府基金与产业基金共同参与。"
+    },
+    {
+      "id": "EV-c1dc8c15cd9e4013",
+      "dataDate": "2026-12-31",
+      "date": "2026-12-30",
+      "updatedDate": "2026-12-30",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "烜翊数智完成C+轮融资，持续深耕工业软件与AI",
+      "originalTitle": "",
+      "subject": "烜翊数智",
+      "action": "完成C+轮融资",
+      "object": "，持续深耕工业软件与AI",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-ffdeac6408151d37"
+      ],
+      "entityNames": [
+        "烜翊数智"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-92605697519a0a9c",
+          "subject": "烜翊数智",
+          "object": "，持续深耕工业软件与AI",
+          "quote": "投资界（ID：pedaily2012）12月30日消息，烜翊数智宣布完成C+轮融资，本轮投资方是深创投旗下的红土崇实、闵金投以及虹桥镇旗下的大零号湾虹翊。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-b7ab1823172fb60d",
+          "publisher": "news.pedaily.cn",
+          "url": "https://news.pedaily.cn/202612/573873.shtml"
+        }
+      ],
+      "sourceUrl": "https://news.pedaily.cn/202612/573873.shtml",
+      "publisher": "news.pedaily.cn",
+      "sourceExcerpt": "投资界（ID：pedaily2012）12月30日消息，烜翊数智宣布完成C+轮融资，本轮投资方是深创投旗下的红土崇实、闵金投以及虹桥镇旗下的大零号湾虹翊。"
+    },
+    {
+      "id": "EV-f52257e306f03a2b",
+      "dataDate": "2026-12-31",
+      "date": "2026-12-30",
+      "updatedDate": "2026-12-30",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "清研电子完成数亿元融资，宁德时代产投下注",
+      "originalTitle": "首发| 清研电子完成数亿元融资，宁德时代产投下注",
+      "subject": "首发| 清研电子",
+      "action": "完成数亿元融资",
+      "object": "，宁德时代产投下注",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-2ae6a214ab0060d2",
+        "EN-a68d3e7cd42d2125"
+      ],
+      "entityNames": [
+        "首发| 清研电子",
+        "清研电子"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-001f71c3a44e20f5",
+          "subject": "首发| 清研电子",
+          "object": "，宁德时代产投下注",
+          "quote": "投资界AI获悉，12月30日，粉体成膜技术平台型公司清研电子宣布连续完成A轮及A+轮数亿元融资。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-86685c8ab49ada6c",
+          "publisher": "news.pedaily.cn",
+          "url": "https://news.pedaily.cn/202612/573847.shtml"
+        }
+      ],
+      "sourceUrl": "https://news.pedaily.cn/202612/573847.shtml",
+      "publisher": "news.pedaily.cn",
+      "sourceExcerpt": "投资界AI获悉，12月30日，粉体成膜技术平台型公司清研电子宣布连续完成A轮及A+轮数亿元融资。"
+    },
+    {
+      "id": "EV-a0d5712065586714",
+      "dataDate": "2026-12-31",
+      "date": "2026-12-29",
+      "updatedDate": "2026-12-29",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "融资丨赛砥英科完成千万美元级种子轮融资",
+      "originalTitle": "",
+      "subject": "赛砥英科（Ragentile Intelligence Labs）",
+      "action": "完成千万美元级种子轮融资",
+      "object": "融资丨赛砥英科完成千万美元级种子轮融资",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [
+        "object"
+      ],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-db8159a33f9230e7"
+      ],
+      "entityNames": [
+        "赛砥英科（Ragentile Intelligence Labs）"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-e7de77de2a7f49e8",
+          "subject": "赛砥英科（Ragentile Intelligence Labs）",
+          "object": "千万美元级种子轮融资，由星连资本、紫金港投资联合投资",
+          "quote": "近日，聚焦强化学习的 AI 实验室赛砥英科（Ragentile Intelligence Labs）完成千万美元级种子轮融资，由星连资本、紫金港投资联合投资，华兴资本担任长期独家财务顾问。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-deab2b91d1f9eb00",
+          "publisher": "www.cyzone.cn",
+          "url": "https://www.cyzone.cn/article/858768.html"
+        }
+      ],
+      "sourceUrl": "https://www.cyzone.cn/article/858768.html",
+      "publisher": "www.cyzone.cn",
+      "sourceExcerpt": "近日，聚焦强化学习的 AI 实验室赛砥英科（Ragentile Intelligence Labs）完成千万美元级种子轮融资，由星连资本、紫金港投资联合投资，华兴资本担任长期独家财务顾问。"
+    },
+    {
       "id": "EV-a81c14b6ff2edc8e",
-      "dataDate": "2026-12-30",
+      "dataDate": "2026-12-31",
       "date": "2026-12-29",
       "updatedDate": "2026-12-29",
       "eventType": "funding",
@@ -204,7 +561,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-52ccc50b5feb3479",
+          "id": "CL-e83070a350f4c882",
           "subject": "蚂蚁灵波",
           "object": "，将加大具身原生基础模型研发投入",
           "quote": "投资界（ID：pedaily2012）12月29日消息，蚂蚁灵波科技宣布完成60亿元A轮融资，据悉，参与蚂蚁灵波A轮融资的投资机构超过20家，包括：中国电信人工智能基金、汇川产投、西子联合、鱼跃科技、航民股份、蓝思科技、长飞基金、杭州数据集团、西湖科创投等产业资本，以及深创投、君联资本、金石投资、北京机器人基金、浦东创投、春华资本、凯辉基金、上海国方创投、中信证券投资、前海方舟、复星锐正、长江创投等财务投资者，蚂蚁集团持续参投。"
@@ -222,8 +579,77 @@
       "sourceExcerpt": "投资界（ID：pedaily2012）12月29日消息，蚂蚁灵波科技宣布完成60亿元A轮融资，据悉，参与蚂蚁灵波A轮融资的投资机构超过20家，包括：中国电信人工智能基金、汇川产投、西子联合、鱼跃科技、航民股份、蓝思科技、长飞基金、杭州数据集团、西湖科创投等产业资本，以及深创投、君联资本、金石投资、北京机器人基金、浦东创投、春华资本、凯辉基金、上海国方创投、中信证券投资、前海方舟、复星锐正、长江创投等财务投资者，蚂蚁集团持续参投。"
     },
     {
+      "id": "EV-d00475fccf498e50",
+      "dataDate": "2026-12-31",
+      "date": "2026-12-29",
+      "updatedDate": "2026-12-29",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "麦麦科技完成2.4亿元A轮融资，投后估值39亿元",
+      "originalTitle": "",
+      "subject": "麦麦科技",
+      "action": "完成2.4亿元A轮融资",
+      "object": "，投后估值39亿元",
+      "metrics": [
+        "2.4亿",
+        "39亿"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-685aaa752deabb87"
+      ],
+      "entityNames": [
+        "麦麦科技"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-53c459bdc0d00a55",
+          "subject": "麦麦科技",
+          "object": "，投后估值39亿元",
+          "quote": "麦麦科技完成2.4亿元A轮融资，投后估值39亿元"
+        },
+        {
+          "id": "CL-6b39fadf282decde",
+          "subject": "麦麦科技",
+          "object": "，投后估值39亿元",
+          "quote": "12月29日，澎湃新闻记者获悉，AI+产业深度应用企业麦麦科技宣布完成2.4亿元A轮融资。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-5ec2ffcaffc54148",
+          "publisher": "www.thepaper.cn",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34807055"
+        }
+      ],
+      "sourceUrl": "https://www.thepaper.cn/newsDetail_forward_34807055",
+      "publisher": "www.thepaper.cn",
+      "sourceExcerpt": "麦麦科技完成2.4亿元A轮融资，投后估值39亿元"
+    },
+    {
       "id": "EV-616ec8637f30420e",
-      "dataDate": "2026-12-30",
+      "dataDate": "2026-12-31",
       "date": "2026-12-28",
       "updatedDate": "2026-12-28",
       "eventType": "funding",
@@ -304,7 +730,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-eef79c850c869874",
+          "id": "CL-79d4310d164bb0a6",
           "subject": "原子流（深圳）科技有限公司",
           "object": "超千万元人民币融资",
           "quote": "近日，原子流完成超千万元人民币融资。本轮融资由丹麓资本领投，龙华资本、未来之光、乐普医疗等跟投。"
@@ -323,7 +749,7 @@
     },
     {
       "id": "EV-3577025a8c470d78",
-      "dataDate": "2026-12-30",
+      "dataDate": "2026-12-31",
       "date": "2026-12-25",
       "updatedDate": "2026-12-25",
       "eventType": "funding",
@@ -366,7 +792,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-f2ecf4376166d7f7",
+          "id": "CL-a3e95fd0f4519103",
           "subject": "「SiClink」曦涟科技",
           "object": "，为AI时代生产神经数据",
           "quote": "投资界（ID：pedaily2012）12月25日消息，曦涟科技完成超亿元新一轮融资，本轮融资由深创投、元璟资本、东方嘉富、锡创投、拙朴投资、兴证投资、清科控股共同投资，老股东高瓴创投、蓝驰创投持续加码。"
@@ -385,7 +811,7 @@
     },
     {
       "id": "EV-0c14c89867a4da09",
-      "dataDate": "2026-12-30",
+      "dataDate": "2026-12-31",
       "date": "2026-12-24",
       "updatedDate": "2026-12-24",
       "eventType": "funding",
@@ -426,7 +852,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-35e4ccd63d622680",
+          "id": "CL-dac798f3984c1d1e",
           "subject": "豌豆智能",
           "object": "，加速AI睡眠算法迭代",
           "quote": "投资界（ID：pedaily2012）12月24日消息，豌豆智能完成亿元级天使+轮融资，由清松资本领投，老股东君联资本跟投，多维资本担任本轮独 家财务顾问。"
@@ -549,7 +975,7 @@
     },
     {
       "id": "EV-a40554e119c4a98e",
-      "dataDate": "2026-12-30",
+      "dataDate": "2026-12-31",
       "date": "2026-12-24",
       "updatedDate": "2026-12-24",
       "eventType": "funding",
@@ -590,7 +1016,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-a3bc5c8ce011527e",
+          "id": "CL-590694ae083de573",
           "subject": "众联世纪",
           "object": "，深化AI 安全产业协同",
           "quote": "投资界（ID：pedaily2012）12月24日消息，众联世纪完成新一轮融资，元起资本旗下基金苏州元起鸿成创业投资合伙企业（有限合伙）（简称：元起鸿成）战略入股公司。"
@@ -328340,6 +328766,170 @@
       "sourceExcerpt": "Press release: New Conversational AI Company Front AI Raises €500k in Seed Funding"
     },
     {
+      "id": "EV-508c7b8df14f86c9",
+      "dataDate": "2026-12-31",
+      "date": "2026-12-30",
+      "updatedDate": "2026-12-30",
+      "eventType": "deployment",
+      "eventTypeLabel": "部署",
+      "eventGroup": "部署与案例",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "OpenAI 押注的 1X NEO 机器人终于交付，但首批用户仅限团队亲友",
+      "originalTitle": "",
+      "subject": "1X",
+      "action": "deployment",
+      "object": "NEO 家用机器人首批交付",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [
+          {
+            "dimensionId": "product_form",
+            "dimensionName": "产品形态",
+            "id": "robotic_system",
+            "name": "机器人系统",
+            "entityIds": [
+              "EN-7d3194f79e645c42"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "use_case": [
+          {
+            "dimensionId": "use_case",
+            "dimensionName": "应用场景",
+            "id": "physical_automation",
+            "name": "物理自动化",
+            "entityIds": [
+              "EN-7d3194f79e645c42"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": [
+          {
+            "dimensionId": "target_user",
+            "dimensionName": "目标用户",
+            "id": "consumer",
+            "name": "个人用户",
+            "entityIds": [
+              "EN-7d3194f79e645c42"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ]
+      },
+      "classifications": [
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "robotic_system",
+          "name": "机器人系统",
+          "entityIds": [
+            "EN-7d3194f79e645c42"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "physical_automation",
+          "name": "物理自动化",
+          "entityIds": [
+            "EN-7d3194f79e645c42"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "target_user",
+          "dimensionName": "目标用户",
+          "id": "consumer",
+          "name": "个人用户",
+          "entityIds": [
+            "EN-7d3194f79e645c42"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "robotic_system",
+          "name": "机器人系统",
+          "entityIds": [
+            "EN-7d3194f79e645c42"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "physical_automation",
+          "name": "物理自动化",
+          "entityIds": [
+            "EN-7d3194f79e645c42"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "target_user",
+          "dimensionName": "目标用户",
+          "id": "consumer",
+          "name": "个人用户",
+          "entityIds": [
+            "EN-7d3194f79e645c42"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-7d3194f79e645c42"
+      ],
+      "entityNames": [
+        "OpenAI"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-7ad8e20ffd6dc3b3",
+          "subject": "1X",
+          "object": "NEO 家用机器人首批交付",
+          "quote": "获得 OpenAI 投资的人形机器人初创公司 1X 已开始交付其家用机器人 NEO，不过首批用户并非普通消费者，而是公司团队成员的亲友。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-01dc2fbb73ae87e1",
+          "publisher": "www.ithome.com",
+          "url": "https://www.ithome.com/1/050/017.htm"
+        }
+      ],
+      "sourceUrl": "https://www.ithome.com/1/050/017.htm",
+      "publisher": "www.ithome.com",
+      "sourceExcerpt": "获得 OpenAI 投资的人形机器人初创公司 1X 已开始交付其家用机器人 NEO，不过首批用户并非普通消费者，而是公司团队成员的亲友。"
+    },
+    {
       "id": "EV-fcaf084ec5c515b0",
       "dataDate": "2026-11-15",
       "date": "2026-11-08",
@@ -329277,9 +329867,7 @@
         {
           "name": "Baseten",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -390189,9 +390777,7 @@
         {
           "name": "Jensen Huang",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -393145,16 +393731,12 @@
         {
           "name": "AI TOP 100",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "AI TOP 100 B850",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -393276,9 +393858,7 @@
         {
           "name": "Kumo Tabular",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -395368,9 +395948,7 @@
         {
           "name": "AI Inference",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -395474,9 +396052,7 @@
         {
           "name": "Nemotron 3 Diarization",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -397355,9 +397931,7 @@
         {
           "name": "Nemotron 3 Diarization",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -398497,9 +399071,7 @@
         {
           "name": "Nemotron 3 Diarization",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -400406,16 +400978,12 @@
         {
           "name": "SoL-Pi",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Pi coding",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -400571,9 +401139,7 @@
         {
           "name": "Isaac ROS 5.0",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -401429,9 +401995,7 @@
         {
           "name": "DSX Ready",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -405955,23 +406519,17 @@
         {
           "name": "Production Branch",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Docs",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "August 2026.",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -406089,23 +406647,17 @@
         {
           "name": "AI Server",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "RTX Pro Server",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "AI Server for Enterprise",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -407863,9 +408415,7 @@
         {
           "name": "MLPerf Inference v6.1",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -410754,7 +411304,7 @@
           "name": "Nemotron",
           "type": "模型",
           "ownerNames": [
-            "NVIDIA"
+            "Salesforce"
           ]
         }
       ],
@@ -412015,9 +412565,7 @@
         {
           "name": "OSMO",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -412133,23 +412681,17 @@
         {
           "name": "GeForce RTX PCs",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "RTX PRO Workstations",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Portable",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -414392,16 +414934,12 @@
         {
           "name": "AI Linux",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Thelio Mira AI Linux",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -415320,9 +415858,7 @@
         {
           "name": "A.I",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -421089,16 +421625,12 @@
         {
           "name": "Jetson Thor",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "HomeAgent",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -426739,9 +427271,7 @@
         {
           "name": "Tech Industry Intelligence",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -426894,7 +427424,7 @@
           "name": "Switchyard",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "OpenAI"
           ]
         }
       ],
@@ -435888,9 +436418,7 @@
         {
           "name": "GLM-5.3-Flash",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -437439,9 +437967,7 @@
         {
           "name": "NVHBM",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -437874,16 +438400,12 @@
         {
           "name": "Jetson Orin Nano 2",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Jetson Orin Nano",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -439307,9 +439829,7 @@
         {
           "name": "Jetson Orin Nano 2",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -442056,23 +442576,17 @@
         {
           "name": "Groq 3",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Groq 3 LPX",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Vera Rubin",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -456719,23 +457233,17 @@
         {
           "name": "Nemotron 3.5",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Nemotron 3.5 Lightning",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Oracle AI",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -458111,23 +458619,17 @@
         {
           "name": "NeMo Switchyard",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Nemotron 3.5 Lightning",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "MoE",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -458620,9 +459122,7 @@
         {
           "name": "Nemotron 3.5 Lightning",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -458985,23 +459485,17 @@
         {
           "name": "AI GPU Cluster Powered",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "H200 GPUs",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Master Group",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -459291,7 +459785,7 @@
           "name": "Nemotron 3.5 Lightning",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "SGLang"
           ]
         }
       ],
@@ -459797,9 +460291,7 @@
         {
           "name": "LTX-2.5",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -461013,9 +461505,7 @@
         {
           "name": "Nemotron 3.5 Lightning",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -461493,16 +461983,12 @@
         {
           "name": "NeMo Switchyard",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Nemotron 3.5 Lightning",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -465738,23 +466224,17 @@
         {
           "name": "RTX Pro Server",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "RTX PRO Servers",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "AI Factories",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -468636,7 +469116,7 @@
           "name": "Alpamayo 2 Super",
           "type": "模型",
           "ownerNames": [
-            "NVIDIA"
+            "Meta"
           ]
         }
       ],
@@ -470629,23 +471109,17 @@
         {
           "name": "White House",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Chinese AI",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Silicon Valley",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -470913,16 +471387,12 @@
         {
           "name": "Alpamayo 2",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Alpamayo 2 Super",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -482229,9 +482699,7 @@
         {
           "name": "GPU MI355X",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -488540,7 +489008,7 @@
           "name": "Helios AI",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "Microsoft"
           ]
         }
       ],
@@ -489197,9 +489665,7 @@
         {
           "name": "Physical AI",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -489289,16 +489755,12 @@
         {
           "name": "Venice CPU",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Helios",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -491835,7 +492297,7 @@
           "name": "SVD",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "Meta"
           ]
         }
       ],
@@ -492764,7 +493226,7 @@
           "name": "Laguna S 2.1",
           "type": "模型",
           "ownerNames": [
-            "NVIDIA"
+            "DeepSeek"
           ]
         }
       ],
@@ -493664,9 +494126,7 @@
         {
           "name": "Vera CPU",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -496258,7 +496718,7 @@
           "name": "AI 材料工厂",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "Meta"
           ]
         }
       ],
@@ -498207,9 +498667,7 @@
         {
           "name": "Cosmos 3 Edge",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -504597,9 +505055,7 @@
         {
           "name": "Nemotron 3 Embed",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -507646,14 +508102,14 @@
           "name": "SiliconANGLE",
           "type": "模型",
           "ownerNames": [
-            "NVIDIA"
+            "Intel"
           ]
         },
         {
           "name": "Cosmos 3 Edge",
           "type": "模型",
           "ownerNames": [
-            "NVIDIA"
+            "Intel"
           ]
         }
       ],
@@ -510412,21 +510868,21 @@
           "name": "Jetson Thor",
           "type": "AI 硬件",
           "ownerNames": [
-            "NVIDIA"
+            "Amazon"
           ]
         },
         {
           "name": "Advance Mainstream Robotics",
           "type": "AI 硬件",
           "ownerNames": [
-            "NVIDIA"
+            "Amazon"
           ]
         },
         {
           "name": "Edge AI",
           "type": "AI 硬件",
           "ownerNames": [
-            "NVIDIA"
+            "Amazon"
           ]
         }
       ],
@@ -510950,7 +511406,7 @@
           "name": "Cosmos 3 Edge",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "Intel"
           ]
         }
       ],
@@ -517543,9 +517999,7 @@
         {
           "name": "Nexus",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -520981,9 +521435,7 @@
         {
           "name": "Booster T2",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -524204,9 +524656,7 @@
         {
           "name": "Hot French",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -526542,14 +526992,14 @@
           "name": "Nemotron-Labs-Audex-30B-A3B",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "Intel"
           ]
         },
         {
           "name": "Audex",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "Intel"
           ]
         }
       ],
@@ -531037,16 +531487,12 @@
         {
           "name": "Advance Autonomous Vehicle Ecosystem",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Releases New AI",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -532117,9 +532563,7 @@
         {
           "name": "Nemotron-Labs-TwoTower",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -532409,9 +532853,7 @@
         {
           "name": "FPC-9309W-G5",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -543380,16 +543822,12 @@
         {
           "name": "Jetson Thor",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "MS-NAT5000",
           "type": "AI 硬件",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -546035,9 +546473,7 @@
         {
           "name": "PowerEdge XE8812",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -547978,9 +548414,7 @@
         {
           "name": "Halos for Robotics",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -548148,9 +548582,7 @@
         {
           "name": "RTX Spark",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -549469,23 +549901,17 @@
         {
           "name": "BioNeMo",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Massive Foundation Model for",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Biomolecular Sciences Now Available",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -549812,21 +550238,21 @@
           "name": "GPT-5.2",
           "type": "模型",
           "ownerNames": [
-            "NVIDIA"
+            "OpenAI"
           ]
         },
         {
           "name": "AI Grows More Complex",
           "type": "模型",
           "ownerNames": [
-            "NVIDIA"
+            "OpenAI"
           ]
         },
         {
           "name": "As AI Grows More",
           "type": "模型",
           "ownerNames": [
-            "NVIDIA"
+            "OpenAI"
           ]
         }
       ],
@@ -555514,23 +555940,17 @@
         {
           "name": "AI Factory",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "RTX PRO Blackwell",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Server Edition GPUs",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -569948,9 +570368,7 @@
         {
           "name": "RTX Spark",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -570356,14 +570774,14 @@
           "name": "Blackwell",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "Intel"
           ]
         },
         {
           "name": "Open Source",
           "type": "产品/服务",
           "ownerNames": [
-            "NVIDIA"
+            "Intel"
           ]
         }
       ],
@@ -571283,9 +571701,7 @@
         {
           "name": "Nemotron 3.5 ASR",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -572257,9 +572673,7 @@
         {
           "name": "Nemotron 3 Ultra",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -574074,9 +574488,7 @@
         {
           "name": "NemoClaw",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -575393,16 +575805,12 @@
         {
           "name": "EdgeMesa N AI",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "RTX Spark",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -575710,16 +576118,12 @@
         {
           "name": "OpenShell",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "RTX Spark",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -576098,9 +576502,7 @@
         {
           "name": "Cosmos 3",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -576273,9 +576675,7 @@
         {
           "name": "Alpamayo 2 Super",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -576495,9 +576895,7 @@
         {
           "name": "Nemotron 3 Ultra",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -576758,9 +577156,7 @@
         {
           "name": "Cosmos 3 Edge",
           "type": "模型",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -581099,21 +581495,21 @@
           "name": "AI Processing Chip",
           "type": "AI 硬件",
           "ownerNames": [
-            "NVIDIA"
+            "OpenAI"
           ]
         },
         {
           "name": "Set",
           "type": "AI 硬件",
           "ownerNames": [
-            "NVIDIA"
+            "OpenAI"
           ]
         },
         {
           "name": "It Plans",
           "type": "AI 硬件",
           "ownerNames": [
-            "NVIDIA"
+            "OpenAI"
           ]
         }
       ],
@@ -582489,21 +582885,21 @@
           "name": "RTX PRO 6000",
           "type": "AI 硬件",
           "ownerNames": [
-            "NVIDIA"
+            "Intel"
           ]
         },
         {
           "name": "H200 NVL",
           "type": "AI 硬件",
           "ownerNames": [
-            "NVIDIA"
+            "Intel"
           ]
         },
         {
           "name": "Optimized Systems Supporting",
           "type": "AI 硬件",
           "ownerNames": [
-            "NVIDIA"
+            "Intel"
           ]
         }
       ],
@@ -582823,8 +583219,68 @@
       "sourceExcerpt": "one thing we’d like to do soon is to create a language model with the approximate capability of GPT-3 that can run locally on consumer hardware and release that."
     },
     {
+      "id": "EV-89a85ba37ce093d8",
+      "dataDate": "2026-12-31",
+      "date": "2026-12-30",
+      "updatedDate": "2026-12-30",
+      "eventType": "organization_people",
+      "eventTypeLabel": "组织与人员",
+      "eventGroup": "组织、政策与法律",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "英伟达资助了大量AI公司激增——如今可能让它们陷入困境",
+      "originalTitle": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "subject": "Nvidia",
+      "action": "leave",
+      "object": "them hanging",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-8d4321d936320802"
+      ],
+      "entityNames": [
+        "NVIDIA"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-d77be33a917ad542",
+          "subject": "Nvidia",
+          "object": "chief compliance officer",
+          "quote": "Huang is back now, of course, but his reinstatement has come with a new chief compliance officer."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-b005478932041fb9",
+          "publisher": "www.theverge.com",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+        }
+      ],
+      "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "publisher": "www.theverge.com",
+      "sourceExcerpt": "Huang is back now, of course, but his reinstatement has come with a new chief compliance officer."
+    },
+    {
       "id": "EV-866ba2a48583bd27",
-      "dataDate": "2026-12-30",
+      "dataDate": "2026-12-31",
       "date": "2026-12-29",
       "updatedDate": "2026-12-29",
       "eventType": "financial_performance",
@@ -582872,19 +583328,19 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-980c9344260cf361",
+          "id": "CL-617e01af49feece1",
           "subject": "投资者认为，OpenAI 必须大幅提高",
           "object": "万亿美元潜在估值",
           "quote": "据知情人士透露，今年夏季年化营收达到 500 亿美元（现汇率约合 3,342.85 亿元人民币）后，OpenAI 的营收增速开始放缓，第四季度的表现也未达内部预期。"
         },
         {
-          "id": "CL-df4bebaa31f20868",
+          "id": "CL-7148a131c1c09836",
           "subject": "投资者认为，OpenAI 必须大幅提高",
           "object": "万亿美元潜在估值",
           "quote": "要兑现到 2030 年投入约 6,000 亿美元（现汇率约合 4.01 万亿元人民币）购买算力、建设基础设施的承诺，OpenAI 的营收还得大幅增长。"
         },
         {
-          "id": "CL-6811bbcd0171ebd2",
+          "id": "CL-27502718dc4a4eda",
           "subject": "投资者认为，OpenAI 必须大幅提高",
           "object": "万亿美元潜在估值",
           "quote": "“营收将是我们最重要的经营指标，提高效率也能带动营收增长。"
@@ -582903,7 +583359,7 @@
     },
     {
       "id": "EV-8c18d1cb506173cc",
-      "dataDate": "2026-12-30",
+      "dataDate": "2026-12-31",
       "date": "2026-12-28",
       "updatedDate": "2026-12-28",
       "eventType": "ipo_listing",
@@ -582946,7 +583402,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-9b2e08de620f8cb5",
+          "id": "CL-3cfab9d46101839b",
           "subject": "OpenAI",
           "object": "美国证券交易委员会（SEC）IPO注册文件草案",
           "quote": "该公司于今年 6 月 8 日宣布，已秘密向美国证券交易委员会（SEC）提交 IPO 注册文件草案。"
@@ -582965,7 +583421,7 @@
     },
     {
       "id": "EV-7e1e7c350c43f5ae",
-      "dataDate": "2026-12-30",
+      "dataDate": "2026-12-31",
       "date": "2026-12-25",
       "updatedDate": "2026-12-25",
       "eventType": "lawsuit_settlement",
@@ -583077,19 +583533,19 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-6ee43a09bd54ab83",
+          "id": "CL-94e53c5fe0bb3427",
           "subject": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民",
           "object": "，距离公寓楼仅 11 米",
           "quote": "由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能在住宅区域内建设）。"
         },
         {
-          "id": "CL-8f41c80513cdf5d6",
+          "id": "CL-4c8c0f24aba9442b",
           "subject": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民",
           "object": "，距离公寓楼仅 11 米",
           "quote": "目前，居民已就项目审批问题提起诉讼，要求将数据中心认定为工厂，而不是普通办公建筑。"
         },
         {
-          "id": "CL-f8d2f92e8dc78ae1",
+          "id": "CL-79c2b4db6a9e4473",
           "subject": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民",
           "object": "，距离公寓楼仅 11 米",
           "quote": "诉讼对象包括项目审批机构 Japan ERI 以及印西市政府。"
@@ -593999,9 +594455,7 @@
         {
           "name": "SWE-Serve",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -597510,9 +597964,7 @@
         {
           "name": "AIPerf",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -598770,16 +599222,12 @@
         {
           "name": "TensorRT Edge-LLM",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         },
         {
           "name": "AGX Thor",
           "type": "产品/服务",
-          "ownerNames": [
-            "NVIDIA"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -640888,7 +641336,7 @@
         "EV-9718a3d74dae5446"
       ],
       "firstSeen": "2026-01-20",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "relatedEntityIds": [
         "EN-8989aada6eb4a4c3"
       ],
@@ -640922,7 +641370,7 @@
         "EV-d633676a4a7d89a3"
       ],
       "firstSeen": "2026-07-09",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "relatedEntityIds": [
         "EN-7a3ecc54829211df"
       ],
@@ -645247,6 +645695,7 @@
         "多模态"
       ],
       "eventIds": [
+        "EV-35fc0e1d41b5060b",
         "EV-2d8aac79925b9c97",
         "EV-7baf4ab86798fef5",
         "EV-23bba84b34c5834d",
@@ -645276,7 +645725,7 @@
         "EV-10ce9a2cc2400e4f"
       ],
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-31",
       "relatedEntityIds": [
         "EN-33ea25778e18d372"
       ],
@@ -648655,6 +649104,7 @@
         "EV-02b19ffbe883ee2e",
         "EV-8993e021ac17df4a",
         "EV-34929bdd016dc8d6",
+        "EV-89a85ba37ce093d8",
         "EV-4d5e3af14fb58c47",
         "EV-ce64ebf5ecf79378",
         "EV-08dcdb357ca0afc3",
@@ -648707,7 +649157,7 @@
         "EV-0b49d637d7c07ce0"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "relatedEntityIds": [
         "EN-240389f4b730bad4",
         "EN-9fbf261b62c1d7c0",
@@ -648912,6 +649362,7 @@
         "EV-ef1de880e4ef9f75",
         "EV-acdeebead5324344",
         "EV-68d5a02e5213b43c",
+        "EV-508c7b8df14f86c9",
         "EV-da26b43d3924136e",
         "EV-96b70ec91c60db68",
         "EV-2bb9ea947e9541c3",
@@ -649418,7 +649869,7 @@
         "EV-e8e47f4bb528e107"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "relatedEntityIds": [
         "EN-3a7bd3e2360a3d29",
         "EN-968e2d5b08687bf4",
@@ -700943,6 +701394,296 @@
       ]
     },
     {
+      "id": "INV-d44c7e56fc72a8",
+      "name": "星连资本",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 9,
+      "historical_or_ambiguous_count": 4,
+      "portfolio_company_count": 7,
+      "market_regions": [
+        "CN",
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 7,
+      "china_market_company_count": 5,
+      "first_disclosed_at": "2026-02-05",
+      "latest_disclosed_at": "2026-12-29",
+      "role_counts": {
+        "co_lead": 2,
+        "historical_or_ambiguous": 4,
+        "lead": 3,
+        "participant": 4
+      },
+      "round_codes": [
+        "pre_series_a",
+        "seed",
+        "series_a_plus",
+        "series_b",
+        "strategic"
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "researched",
+        "coverage_note": "主体资料来自 36 氪机构档案（第三方）；页面未充分拆分的累计投资规模和项目数量未纳入，也不推断未披露的团队履历。",
+        "summary": "36 氪机构档案称星连资本由清华系资深团队创办，成立于 2021 年，定位为前沿科技早期投资机构，涉及 AI、芯片、算力、模型及应用层。",
+        "facts": [
+          {
+            "field": "founded",
+            "label": "成立时间",
+            "value": "2021",
+            "source_id": "PROFILE-COLLECT-INV-d44c7e56fc72a8-1"
+          },
+          {
+            "field": "investment_stage",
+            "label": "投资阶段",
+            "value": "前沿科技早期投资",
+            "source_id": "PROFILE-COLLECT-INV-d44c7e56fc72a8-1"
+          },
+          {
+            "field": "investment_focus",
+            "label": "投资方向",
+            "value": "人工智能、芯片、算力、模型及应用层",
+            "source_id": "PROFILE-COLLECT-INV-d44c7e56fc72a8-2"
+          }
+        ],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "公开融资来源将其列为 九章智电 战略融资 本轮参投。",
+            "source_id": "FISRC-75f2758fb9aa9e2d"
+          },
+          {
+            "description": "公开融资来源将其列为 趋境科技 Pre-A轮 本轮联合领投。",
+            "source_id": "FISRC-0a40102abd985684"
+          },
+          {
+            "description": "公开融资来源将其列为 生数科技 B轮 本轮参投。",
+            "source_id": "PROFILE-ab135fdc03eef1e4d192"
+          },
+          {
+            "description": "融资来源记录：赛砥英科（Ragentile Intelligence Labs） · 种子轮 · 2026-12-29 · 本轮参投 · 千万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-2bd32a4637a26704"
+          },
+          {
+            "description": "融资来源记录：趋境科技 · B轮 · 2026-10-26 · 本轮领投 · 超13亿人民币。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-90580bd62bf3633c"
+          },
+          {
+            "description": "融资来源记录：上海模思智能科技有限公司 · Pre-A轮 · 2026-10-12 · 本轮参投 · 超10亿元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-2b099c2278c91b1d"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-75f2758fb9aa9e2d",
+            "source_url": "https://news.pedaily.cn/202609/568814.shtml",
+            "source_title": "九章智电完成首轮数千万战略融资，深耕AI+电力交易赛道_投资界",
+            "source_content_hash": "53047b5f6a0af64ec64bd96b767b7ef7af6deba815d0e4fc2e5582aba24696a7",
+            "quote": "本轮由 中金资本旗下基金 领投， 星连资本、京成燕北 共同跟投。",
+            "quote_hash": "cf6a2ae7b72f7486fc9eec0f77f5eb7d3abf93e13129d33fd983728af2fd81dd"
+          },
+          {
+            "source_id": "FISRC-0a40102abd985684",
+            "source_url": "https://news.pedaily.cn/202605/564126.shtml",
+            "source_title": "趋境科技完成数亿元Pre-A轮融资，加速建设高品质AI Token生产基础设施_投资界",
+            "source_content_hash": "4331862d2103ec2c16fb90a9f330cbe33d70ab1b346d24f8a9badc51d7e64fc1",
+            "quote": "本轮融资由 星连资本与华控科技联合领投，弘晖资本、天壕能源、尚势资本、天津仁爱弘盛、杭州福成 等机构跟投，老股东 高瓴创投（GL Ventures） 持续加注。",
+            "quote_hash": "7f3312a250a9bb0429e31afd20808ce3652b5d3b5cd8c9724ddf67ed16fad278"
+          },
+          {
+            "source_id": "PROFILE-ab135fdc03eef1e4d192",
+            "source_url": "https://news.pedaily.cn/202604/562614.shtml",
+            "source_title": "生数科技完成近20亿元B轮融资，阿里云领投_投资界",
+            "source_content_hash": "ad192fa38f112b71ff7752bed5fd1cf5c35f99cc3e3c1456831e510dcf2df57a",
+            "quote": "星连资本、达泰资本、建发新兴投资、BV百度风投、卓源亚洲等原有股东持续追加投资",
+            "quote_hash": "f35899115b693a02a891df90bd23087e3313109be82ae0066df26adecfb5827b"
+          },
+          {
+            "source_id": "PROFILE-COLLECT-INV-d44c7e56fc72a8-1",
+            "source_url": "https://www.36kr.com/organization/LINK_X_CAPITAL",
+            "source_title": "星连资本投资机构信息_36氪",
+            "source_content_hash": "06a180b3d96343bf350c9a76b9891309f6ac46812e84fc7298eafbc9b9f32e6c",
+            "quote": "星连资本是清华系资深团队创办的前沿科技早期投资机构，成立于2021年。",
+            "quote_hash": "ab64a483a423265e017044413ae4c1d32c64aa6d28f9c24bfd5094f87e2fbe8d"
+          },
+          {
+            "source_id": "PROFILE-COLLECT-INV-d44c7e56fc72a8-2",
+            "source_url": "https://www.36kr.com/organization/LINK_X_CAPITAL",
+            "source_title": "星连资本投资机构信息_36氪",
+            "source_content_hash": "06a180b3d96343bf350c9a76b9891309f6ac46812e84fc7298eafbc9b9f32e6c",
+            "quote": "人工智能（泛AI） 芯片 算力 模型及应用层",
+            "quote_hash": "11fa5ec0317ba98a30c22d29f7ba28417276ad4e862a4d67d503630622dbafd5"
+          },
+          {
+            "source_id": "FISRC-2bd32a4637a26704",
+            "source_url": "https://www.cyzone.cn/article/858768.html",
+            "source_title": "融资丨赛砥英科完成千万美元级种子轮融资",
+            "source_content_hash": "c5a484a71a3bfefb0ceee202065b5256a4ddc2493e8f311763520595fbcfd311",
+            "quote": "由星连资本、紫金港投资联合投资，华兴资本担任长期独家财务顾问。",
+            "quote_hash": "45e2ffdee4259ed8396b1384150181e89f845887cc5eedd2c5c7f3fcb5d03d97"
+          },
+          {
+            "source_id": "FISRC-90580bd62bf3633c",
+            "source_url": "https://www.36kr.com/p/4042389277071233",
+            "source_title": "趋境科技完成 B 轮融资，半年实现超十倍速增长，加速高品质 AI Token 规模化交付｜星连被投动态-36氪",
+            "source_content_hash": "cbb3ea532d8bd59cbad82d8c1d8a7eaeb25084e0af2ec3add56aee61b93ae9f3",
+            "quote": "本轮融资由浙财创新、萧山资本、工银投资、中关村科学城、星连资本及钱江世纪城共同领投。",
+            "quote_hash": "938b2c729b3f144c18502986961c7dc8d12cc654a9e135976681aaedbe8a7d62"
+          },
+          {
+            "source_id": "FISRC-2b099c2278c91b1d",
+            "source_url": "https://finance.sina.com.cn/roll/2026-10-12/doc-iniuxwif5328359.shtml",
+            "source_title": "10亿！上海大模型创企拿下新融资",
+            "source_content_hash": "6c261236c11c6464f74ef22dabf2ee2c0984cf3b85ad5a21effae07f6459f78e",
+            "quote": "元禾控股、上海国投旗下上海科创集团、星连资本等老股东持续投资",
+            "quote_hash": "62b728419005a4cd2337d541f802356d120e9d0210a407794abd1784e217667a"
+          }
+        ],
+        "last_verified_at": "2026-10-03",
+        "current_roles": [],
+        "career": [],
+        "education": [],
+        "experience_summary": "公开融资资料将其列为所列融资活动的投资方；本档案只记录经原文核实的示例，不代表完整投资组合。"
+      },
+      "activity_count": 13,
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-a01847b090a53c6e",
+          "canonical_entity_id": "",
+          "name": "九章智电"
+        },
+        {
+          "entity_id": "EN-aef5bb4e898f303c",
+          "canonical_entity_id": "EN-aef5bb4e898f303c",
+          "name": "奇点逃逸"
+        },
+        {
+          "entity_id": "EN-0355fdd77dae437b",
+          "canonical_entity_id": "EN-0355fdd77dae437b",
+          "name": "趋境科技"
+        },
+        {
+          "entity_id": "EN-db8159a33f9230e7",
+          "canonical_entity_id": "",
+          "name": "赛砥英科（Ragentile Intelligence Labs）"
+        },
+        {
+          "entity_id": "EN-2a5cec351194b94a",
+          "canonical_entity_id": "",
+          "name": "上海模思智能科技有限公司"
+        },
+        {
+          "entity_id": "EN-9b21c9bf3305c0d6",
+          "canonical_entity_id": "EN-9b21c9bf3305c0d6",
+          "name": "生数科技"
+        },
+        {
+          "entity_id": "EN-c39021d4e261ee12",
+          "canonical_entity_id": "",
+          "name": "Kando AI"
+        }
+      ],
+      "latest_activities": [
+        {
+          "activity_id": "IA-e77128709ddae38f",
+          "funding_insight_id": "FI-83a607b295400e04",
+          "event_ids": [
+            "EV-a0d5712065586714"
+          ],
+          "company_entity_id": "EN-db8159a33f9230e7",
+          "company_canonical_entity_id": "",
+          "company_name": "赛砥英科（Ragentile Intelligence Labs）",
+          "round": "种子轮",
+          "round_code": "seed",
+          "round_original": "种子轮",
+          "amount_original": "千万美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 10000000,
+            "min_value": 10000000,
+            "max_value": 10000000,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "千万美元"
+          },
+          "announced_at": "2026-12-29",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        },
+        {
+          "activity_id": "IA-12e6074820d901e4",
+          "funding_insight_id": "FI-37d7c5e453ca9656",
+          "event_ids": [
+            "EV-370b7f7ebf16be3d"
+          ],
+          "company_entity_id": "EN-0355fdd77dae437b",
+          "company_canonical_entity_id": "EN-0355fdd77dae437b",
+          "company_name": "趋境科技",
+          "round": "B轮",
+          "round_code": "series_b",
+          "round_original": "B轮",
+          "amount_original": "超13亿人民币",
+          "amount_normalized": {
+            "currency": "CNY",
+            "value": 1300000000,
+            "min_value": 1300000000,
+            "max_value": null,
+            "unit": "base",
+            "status": "lower_bound",
+            "display_zh": "超过 13 亿元"
+          },
+          "announced_at": "2026-10-26",
+          "market_region": "CN",
+          "china_market_match": true,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮领投",
+          "role_code": "lead"
+        },
+        {
+          "activity_id": "IA-7685d064b410871a",
+          "funding_insight_id": "FI-24db5bbc2d1045e9",
+          "event_ids": [
+            "EV-64d88a6be3258064"
+          ],
+          "company_entity_id": "EN-2a5cec351194b94a",
+          "company_canonical_entity_id": "",
+          "company_name": "上海模思智能科技有限公司",
+          "round": "Pre-A轮",
+          "round_code": "pre_series_a",
+          "round_original": "Pre-A轮",
+          "amount_original": "超10亿元",
+          "amount_normalized": {
+            "currency": "CNY",
+            "value": 1000000000,
+            "min_value": 1000000000,
+            "max_value": null,
+            "unit": "base",
+            "status": "lower_bound",
+            "display_zh": "超过 10 亿元"
+          },
+          "announced_at": "2026-10-12",
+          "market_region": "CN",
+          "china_market_match": true,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        }
+      ]
+    },
+    {
       "id": "INV-a83f8b9c272b41",
       "name": "BlackRock",
       "aliases": [],
@@ -705898,279 +706639,6 @@
       ]
     },
     {
-      "id": "INV-d44c7e56fc72a8",
-      "name": "星连资本",
-      "aliases": [],
-      "canonical_entity_id": null,
-      "investor_kind": "unverified_investor",
-      "investor_kind_label": "投资方（类型待核验）",
-      "classification_confidence": "unverified",
-      "collection_status": "evidence_backed",
-      "current_round_count": 8,
-      "historical_or_ambiguous_count": 4,
-      "portfolio_company_count": 6,
-      "market_regions": [
-        "CN",
-        "GLOBAL"
-      ],
-      "china_market_activity_count": 7,
-      "china_market_company_count": 5,
-      "first_disclosed_at": "2026-02-05",
-      "latest_disclosed_at": "2026-10-26",
-      "role_counts": {
-        "co_lead": 2,
-        "historical_or_ambiguous": 4,
-        "lead": 3,
-        "participant": 3
-      },
-      "round_codes": [
-        "pre_series_a",
-        "seed",
-        "series_a_plus",
-        "series_b",
-        "strategic"
-      ],
-      "public_profile": {
-        "profile_type": "organization",
-        "identity_status": "verified",
-        "coverage_status": "researched",
-        "coverage_note": "主体资料来自 36 氪机构档案（第三方）；页面未充分拆分的累计投资规模和项目数量未纳入，也不推断未披露的团队履历。",
-        "summary": "36 氪机构档案称星连资本由清华系资深团队创办，成立于 2021 年，定位为前沿科技早期投资机构，涉及 AI、芯片、算力、模型及应用层。",
-        "facts": [
-          {
-            "field": "founded",
-            "label": "成立时间",
-            "value": "2021",
-            "source_id": "PROFILE-COLLECT-INV-d44c7e56fc72a8-1"
-          },
-          {
-            "field": "investment_stage",
-            "label": "投资阶段",
-            "value": "前沿科技早期投资",
-            "source_id": "PROFILE-COLLECT-INV-d44c7e56fc72a8-1"
-          },
-          {
-            "field": "investment_focus",
-            "label": "投资方向",
-            "value": "人工智能、芯片、算力、模型及应用层",
-            "source_id": "PROFILE-COLLECT-INV-d44c7e56fc72a8-2"
-          }
-        ],
-        "milestones": [],
-        "track_record": [
-          {
-            "description": "公开融资来源将其列为 九章智电 战略融资 本轮参投。",
-            "source_id": "FISRC-75f2758fb9aa9e2d"
-          },
-          {
-            "description": "公开融资来源将其列为 趋境科技 Pre-A轮 本轮联合领投。",
-            "source_id": "FISRC-0a40102abd985684"
-          },
-          {
-            "description": "公开融资来源将其列为 生数科技 B轮 本轮参投。",
-            "source_id": "PROFILE-ab135fdc03eef1e4d192"
-          },
-          {
-            "description": "融资来源记录：趋境科技 · B轮 · 2026-10-26 · 本轮领投 · 超13亿人民币。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-90580bd62bf3633c"
-          },
-          {
-            "description": "融资来源记录：上海模思智能科技有限公司 · Pre-A轮 · 2026-10-12 · 本轮参投 · 超10亿元。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-2b099c2278c91b1d"
-          }
-        ],
-        "contacts": [],
-        "sources": [
-          {
-            "source_id": "FISRC-75f2758fb9aa9e2d",
-            "source_url": "https://news.pedaily.cn/202609/568814.shtml",
-            "source_title": "九章智电完成首轮数千万战略融资，深耕AI+电力交易赛道_投资界",
-            "source_content_hash": "53047b5f6a0af64ec64bd96b767b7ef7af6deba815d0e4fc2e5582aba24696a7",
-            "quote": "本轮由 中金资本旗下基金 领投， 星连资本、京成燕北 共同跟投。",
-            "quote_hash": "cf6a2ae7b72f7486fc9eec0f77f5eb7d3abf93e13129d33fd983728af2fd81dd"
-          },
-          {
-            "source_id": "FISRC-0a40102abd985684",
-            "source_url": "https://news.pedaily.cn/202605/564126.shtml",
-            "source_title": "趋境科技完成数亿元Pre-A轮融资，加速建设高品质AI Token生产基础设施_投资界",
-            "source_content_hash": "4331862d2103ec2c16fb90a9f330cbe33d70ab1b346d24f8a9badc51d7e64fc1",
-            "quote": "本轮融资由 星连资本与华控科技联合领投，弘晖资本、天壕能源、尚势资本、天津仁爱弘盛、杭州福成 等机构跟投，老股东 高瓴创投（GL Ventures） 持续加注。",
-            "quote_hash": "7f3312a250a9bb0429e31afd20808ce3652b5d3b5cd8c9724ddf67ed16fad278"
-          },
-          {
-            "source_id": "PROFILE-ab135fdc03eef1e4d192",
-            "source_url": "https://news.pedaily.cn/202604/562614.shtml",
-            "source_title": "生数科技完成近20亿元B轮融资，阿里云领投_投资界",
-            "source_content_hash": "ad192fa38f112b71ff7752bed5fd1cf5c35f99cc3e3c1456831e510dcf2df57a",
-            "quote": "星连资本、达泰资本、建发新兴投资、BV百度风投、卓源亚洲等原有股东持续追加投资",
-            "quote_hash": "f35899115b693a02a891df90bd23087e3313109be82ae0066df26adecfb5827b"
-          },
-          {
-            "source_id": "PROFILE-COLLECT-INV-d44c7e56fc72a8-1",
-            "source_url": "https://www.36kr.com/organization/LINK_X_CAPITAL",
-            "source_title": "星连资本投资机构信息_36氪",
-            "source_content_hash": "06a180b3d96343bf350c9a76b9891309f6ac46812e84fc7298eafbc9b9f32e6c",
-            "quote": "星连资本是清华系资深团队创办的前沿科技早期投资机构，成立于2021年。",
-            "quote_hash": "ab64a483a423265e017044413ae4c1d32c64aa6d28f9c24bfd5094f87e2fbe8d"
-          },
-          {
-            "source_id": "PROFILE-COLLECT-INV-d44c7e56fc72a8-2",
-            "source_url": "https://www.36kr.com/organization/LINK_X_CAPITAL",
-            "source_title": "星连资本投资机构信息_36氪",
-            "source_content_hash": "06a180b3d96343bf350c9a76b9891309f6ac46812e84fc7298eafbc9b9f32e6c",
-            "quote": "人工智能（泛AI） 芯片 算力 模型及应用层",
-            "quote_hash": "11fa5ec0317ba98a30c22d29f7ba28417276ad4e862a4d67d503630622dbafd5"
-          },
-          {
-            "source_id": "FISRC-90580bd62bf3633c",
-            "source_url": "https://www.36kr.com/p/4042389277071233",
-            "source_title": "趋境科技完成 B 轮融资，半年实现超十倍速增长，加速高品质 AI Token 规模化交付｜星连被投动态-36氪",
-            "source_content_hash": "cbb3ea532d8bd59cbad82d8c1d8a7eaeb25084e0af2ec3add56aee61b93ae9f3",
-            "quote": "本轮融资由浙财创新、萧山资本、工银投资、中关村科学城、星连资本及钱江世纪城共同领投。",
-            "quote_hash": "938b2c729b3f144c18502986961c7dc8d12cc654a9e135976681aaedbe8a7d62"
-          },
-          {
-            "source_id": "FISRC-2b099c2278c91b1d",
-            "source_url": "https://finance.sina.com.cn/roll/2026-10-12/doc-iniuxwif5328359.shtml",
-            "source_title": "10亿！上海大模型创企拿下新融资",
-            "source_content_hash": "6c261236c11c6464f74ef22dabf2ee2c0984cf3b85ad5a21effae07f6459f78e",
-            "quote": "元禾控股、上海国投旗下上海科创集团、星连资本等老股东持续投资",
-            "quote_hash": "62b728419005a4cd2337d541f802356d120e9d0210a407794abd1784e217667a"
-          }
-        ],
-        "last_verified_at": "2026-10-03",
-        "current_roles": [],
-        "career": [],
-        "education": [],
-        "experience_summary": "公开融资资料将其列为所列融资活动的投资方；本档案只记录经原文核实的示例，不代表完整投资组合。"
-      },
-      "activity_count": 12,
-      "portfolio_companies": [
-        {
-          "entity_id": "EN-a01847b090a53c6e",
-          "canonical_entity_id": "",
-          "name": "九章智电"
-        },
-        {
-          "entity_id": "EN-aef5bb4e898f303c",
-          "canonical_entity_id": "EN-aef5bb4e898f303c",
-          "name": "奇点逃逸"
-        },
-        {
-          "entity_id": "EN-0355fdd77dae437b",
-          "canonical_entity_id": "EN-0355fdd77dae437b",
-          "name": "趋境科技"
-        },
-        {
-          "entity_id": "EN-2a5cec351194b94a",
-          "canonical_entity_id": "",
-          "name": "上海模思智能科技有限公司"
-        },
-        {
-          "entity_id": "EN-9b21c9bf3305c0d6",
-          "canonical_entity_id": "EN-9b21c9bf3305c0d6",
-          "name": "生数科技"
-        },
-        {
-          "entity_id": "EN-c39021d4e261ee12",
-          "canonical_entity_id": "",
-          "name": "Kando AI"
-        }
-      ],
-      "latest_activities": [
-        {
-          "activity_id": "IA-12e6074820d901e4",
-          "funding_insight_id": "FI-37d7c5e453ca9656",
-          "event_ids": [
-            "EV-370b7f7ebf16be3d"
-          ],
-          "company_entity_id": "EN-0355fdd77dae437b",
-          "company_canonical_entity_id": "EN-0355fdd77dae437b",
-          "company_name": "趋境科技",
-          "round": "B轮",
-          "round_code": "series_b",
-          "round_original": "B轮",
-          "amount_original": "超13亿人民币",
-          "amount_normalized": {
-            "currency": "CNY",
-            "value": 1300000000,
-            "min_value": 1300000000,
-            "max_value": null,
-            "unit": "base",
-            "status": "lower_bound",
-            "display_zh": "超过 13 亿元"
-          },
-          "announced_at": "2026-10-26",
-          "market_region": "CN",
-          "china_market_match": true,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮领投",
-          "role_code": "lead"
-        },
-        {
-          "activity_id": "IA-7685d064b410871a",
-          "funding_insight_id": "FI-24db5bbc2d1045e9",
-          "event_ids": [
-            "EV-64d88a6be3258064"
-          ],
-          "company_entity_id": "EN-2a5cec351194b94a",
-          "company_canonical_entity_id": "",
-          "company_name": "上海模思智能科技有限公司",
-          "round": "Pre-A轮",
-          "round_code": "pre_series_a",
-          "round_original": "Pre-A轮",
-          "amount_original": "超10亿元",
-          "amount_normalized": {
-            "currency": "CNY",
-            "value": 1000000000,
-            "min_value": 1000000000,
-            "max_value": null,
-            "unit": "base",
-            "status": "lower_bound",
-            "display_zh": "超过 10 亿元"
-          },
-          "announced_at": "2026-10-12",
-          "market_region": "CN",
-          "china_market_match": true,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant"
-        },
-        {
-          "activity_id": "IA-b98177ee96f731c5",
-          "funding_insight_id": "FI-5797999d683fac6b",
-          "event_ids": [
-            "EV-65d274d4277815dc"
-          ],
-          "company_entity_id": "EN-a01847b090a53c6e",
-          "company_canonical_entity_id": "",
-          "company_name": "九章智电",
-          "round": "战略融资",
-          "round_code": "strategic",
-          "round_original": "战略融资",
-          "amount_original": "数千万",
-          "amount_normalized": {
-            "currency": "CNY",
-            "value": null,
-            "min_value": 20000000,
-            "max_value": 90000000,
-            "unit": "base",
-            "status": "range",
-            "display_zh": "2000 万元–9000 万元"
-          },
-          "announced_at": "2026-09-10",
-          "market_region": "CN",
-          "china_market_match": true,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant"
-        }
-      ]
-    },
-    {
       "id": "INV-31b30415e63c71",
       "name": "顺禧基金",
       "aliases": [
@@ -707722,6 +708190,337 @@
           }
         }
       }
+    },
+    {
+      "id": "INV-a1e018abd40842",
+      "name": "云启资本",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 7,
+      "historical_or_ambiguous_count": 4,
+      "portfolio_company_count": 7,
+      "market_regions": [
+        "CN",
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 6,
+      "china_market_company_count": 6,
+      "first_disclosed_at": "2026-07-14",
+      "latest_disclosed_at": "2026-12-30",
+      "role_counts": {
+        "historical_or_ambiguous": 4,
+        "lead": 1,
+        "other_current_round": 1,
+        "participant": 5
+      },
+      "round_codes": [
+        "angel",
+        "multi_round",
+        "seed",
+        "undisclosed"
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "coverage_status": "researched",
+        "coverage_note": "机构策略、团队和联系方式来自云启资本官网。网站所列榜单为引用方评选结果；未披露管理规模或具体投资回报，故不作推算。",
+        "summary": "云启资本成立于2014年，长期投资早中期科技创业企业，官网介绍其以人工智能为主线并布局应用与基础设施，覆盖商业航天、集成电路、量子计算、脑机接口、能源和智能机器人等方向。",
+        "facts": [
+          {
+            "field": "founded",
+            "label": "成立年份",
+            "value": "2014",
+            "source_id": "yunqi_official_about"
+          },
+          {
+            "field": "investment_stage",
+            "label": "投资阶段",
+            "value": "早中期科技企业",
+            "source_id": "yunqi_official_about"
+          },
+          {
+            "field": "sectors",
+            "label": "官网列示投资领域",
+            "value": [
+              "人工智能",
+              "商业航天",
+              "集成电路",
+              "量子计算",
+              "脑机接口",
+              "能源",
+              "核能",
+              "智能机器人"
+            ],
+            "source_id": "yunqi_official_about"
+          },
+          {
+            "field": "funds_and_programs",
+            "label": "基金及创业项目",
+            "value": [
+              "云启主基金",
+              "交大-云启AI天使基金",
+              "Y Transformers"
+            ],
+            "source_id": "yunqi_official_about"
+          },
+          {
+            "field": "management_team",
+            "label": "官网列示管理合伙人",
+            "value": [
+              "毛丞宇（创始管理合伙人）",
+              "黄榆镔（创始管理合伙人）",
+              "陈昱（管理合伙人）"
+            ],
+            "source_id": "yunqi_official_team"
+          },
+          {
+            "field": "offices",
+            "label": "办公城市",
+            "value": [
+              "上海",
+              "北京"
+            ],
+            "source_id": "yunqi_official_home"
+          }
+        ],
+        "milestones": [
+          {
+            "date": "2014",
+            "description": "成立云启资本。",
+            "source_id": "yunqi_official_about"
+          }
+        ],
+        "track_record": [
+          {
+            "description": "官网创业者案例提及MiniMax、PingCAP、群核科技等被投企业；此处记录官网展示的组合关系，不据此推断投资回报。",
+            "source_id": "yunqi_official_about"
+          },
+          {
+            "description": "官网列示投中、清科、甲子光年、界面新闻等在2025年给予的机构榜单认可；各榜单范围不同，按官网所引评选表述。",
+            "source_id": "yunqi_official_about"
+          },
+          {
+            "description": "融资来源记录：广东省焕元生物科技有限责任公司（Foundry BioSciences） · 轮次未披露 · 2026-12-30 · 本轮领投 · 千万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-d23c8ee6d6927895"
+          },
+          {
+            "description": "融资来源记录：观壹智能 · 轮次未披露 · 2026-11-18 · 本轮参投 · 数亿元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-67d4fce9cfc7ae67"
+          },
+          {
+            "description": "融资来源记录：智子光垣 · 种子轮 · 2026-11-03 · 本轮参投 · 数亿元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-1b53637be8245762"
+          }
+        ],
+        "contacts": [
+          {
+            "kind": "website",
+            "label": "官方网站",
+            "value": "云启资本",
+            "url": "https://yunqi.vc/",
+            "source_id": "yunqi_official_home"
+          },
+          {
+            "kind": "phone",
+            "label": "公开联系电话",
+            "value": "021-64681818",
+            "url": "https://yunqi.vc/",
+            "source_id": "yunqi_official_home"
+          },
+          {
+            "kind": "email",
+            "label": "公开联系邮箱",
+            "value": "community@yunqi.vc",
+            "url": "https://yunqi.vc/",
+            "source_id": "yunqi_official_home"
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "yunqi_official_about",
+            "source_url": "https://yunqi.vc/about",
+            "source_title": "云启资本-关于云启",
+            "source_content_hash": "b3195b09964fe8d900ff7b12103b4cb59df0d56a0c976319857420e49906692f",
+            "quote": "2014年成立；深耕人工智能10+年；布局应用与基础设施；持续探索前沿科技。",
+            "quote_hash": "37a376b947d58ea5e10b5eaf38a5f90578ed27900a92d580ca42091dcde66c3e"
+          },
+          {
+            "source_id": "yunqi_official_team",
+            "source_url": "https://yunqi.vc/team",
+            "source_title": "云启资本-团队",
+            "source_content_hash": "a07eac25bececcc643d7ed506e7712d920e698150ec71a0a422284e716efd789",
+            "quote": "毛丞宇 创始管理合伙人；黄榆镔 创始管理合伙人；陈昱 管理合伙人。",
+            "quote_hash": "77c4980fcb185aec896fe79ee940b1865cb22fc1e605fd4b4584dab3a95d963f"
+          },
+          {
+            "source_id": "yunqi_official_home",
+            "source_url": "https://yunqi.vc/",
+            "source_title": "云启资本",
+            "source_content_hash": "41f31257a19401135617f13be591a63bb57b33b0c7b2c56d5ad1c6d49d223063",
+            "quote": "021-64681818；community@yunqi.vc；上海 · 北京。",
+            "quote_hash": "af232b342a2eb27cfed34c138513122bd587c2c9f9eee0df32d2748d80cd24ac"
+          },
+          {
+            "source_id": "FISRC-d23c8ee6d6927895",
+            "source_url": "https://news.pedaily.cn/202612/573855.shtml",
+            "source_title": "Foundry Bio完成新一轮千万美元级融资，布局 AI 蛋白质设计与长寿科学",
+            "source_content_hash": "ba6c1a58dac6f9c9ebd4645ccaeba80a21b00e487aec6d664f0c40120aba1e56",
+            "quote": "由云启资本领投，百度风投、医疗专业基金、产业资本及老股东共同跟投。",
+            "quote_hash": "d9565cca3b8819f0635bf6674b0aad3e4382eafcf9f8e72a2633eb24b1f9ac97"
+          },
+          {
+            "source_id": "FISRC-67d4fce9cfc7ae67",
+            "source_url": "https://news.pedaily.cn/202611/572052.shtml",
+            "source_title": "观壹智能完成数亿元融资，加速生命智能基础模型研发",
+            "source_content_hash": "ea86a311a0f3b6910de6d2f2582e4884feb8550cb1151b30cd8d746f417364b3",
+            "quote": "由IDG资本领投，创世伙伴创投(CCV)、沄柏资本、交大菡源资产、云启资本跟投",
+            "quote_hash": "f8ba5d42360c7f864babf87804fadad4e2d49ae2ac7c689e30f26facab639025"
+          },
+          {
+            "source_id": "FISRC-1b53637be8245762",
+            "source_url": "https://news.pedaily.cn/202611/571283.shtml",
+            "source_title": "智子光垣完成数亿元种子轮融资，深耕光计算与芯片设计领域",
+            "source_content_hash": "5b6d4759a0a315447609d3c35b687beb1cb4e3a7f12e1d7cfe5cb57af27b0915",
+            "quote": "投资方包括海桐国际创新中心、云启资本、国泰海通、险峰长青、原子创投、同鑫资本和上海交通大学AI未来基金。",
+            "quote_hash": "52640585a86324ff9b26c889c128a4c0960ae2ed8fb06e6c857f8a2ee1a886b8"
+          }
+        ],
+        "last_verified_at": "2026-09-25",
+        "identity_status": "verified"
+      },
+      "activity_count": 11,
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-9016c2842633a955",
+          "canonical_entity_id": "",
+          "name": "观壹智能"
+        },
+        {
+          "entity_id": "EN-9b1b09cba3095d9a",
+          "canonical_entity_id": "",
+          "name": "广东省焕元生物科技有限责任公司（Foundry BioSciences）"
+        },
+        {
+          "entity_id": "EN-670f7279903a5551",
+          "canonical_entity_id": "EN-670f7279903a5551",
+          "name": "幻码跃迁"
+        },
+        {
+          "entity_id": "EN-f1de3226b9e510ac",
+          "canonical_entity_id": "EN-f1de3226b9e510ac",
+          "name": "昆腾动力"
+        },
+        {
+          "entity_id": "EN-6965b510ec922ad4",
+          "canonical_entity_id": "",
+          "name": "瞬原科技"
+        },
+        {
+          "entity_id": "EN-37b24c76821f9ff1",
+          "canonical_entity_id": "EN-37b24c76821f9ff1",
+          "name": "索格智算"
+        },
+        {
+          "entity_id": "EN-e9458059073ecfc0",
+          "canonical_entity_id": "",
+          "name": "智子光垣"
+        }
+      ],
+      "latest_activities": [
+        {
+          "activity_id": "IA-4a68c1d91eb00cdb",
+          "funding_insight_id": "FI-a8dc7c8c0d085132",
+          "event_ids": [
+            "EV-35fc0e1d41b5060b"
+          ],
+          "company_entity_id": "EN-9b1b09cba3095d9a",
+          "company_canonical_entity_id": "",
+          "company_name": "广东省焕元生物科技有限责任公司（Foundry BioSciences）",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "千万美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 10000000,
+            "min_value": 10000000,
+            "max_value": 10000000,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "千万美元"
+          },
+          "announced_at": "2026-12-30",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮领投",
+          "role_code": "lead"
+        },
+        {
+          "activity_id": "IA-31bceee7add7df86",
+          "funding_insight_id": "FI-7c9d6b176d1ad54e",
+          "event_ids": [
+            "EV-dc8755b16a5344ed"
+          ],
+          "company_entity_id": "EN-9016c2842633a955",
+          "company_canonical_entity_id": "",
+          "company_name": "观壹智能",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "数亿元",
+          "amount_normalized": {
+            "currency": "CNY",
+            "value": null,
+            "min_value": 200000000,
+            "max_value": 900000000,
+            "unit": "base",
+            "status": "range",
+            "display_zh": "2 亿元–9 亿元"
+          },
+          "announced_at": "2026-11-18",
+          "market_region": "CN",
+          "china_market_match": true,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        },
+        {
+          "activity_id": "IA-f799e74fde633773",
+          "funding_insight_id": "FI-81f3d9d913f1c2e9",
+          "event_ids": [
+            "EV-d5633a878500d130"
+          ],
+          "company_entity_id": "EN-e9458059073ecfc0",
+          "company_canonical_entity_id": "",
+          "company_name": "智子光垣",
+          "round": "种子轮",
+          "round_code": "seed",
+          "round_original": "种子轮",
+          "amount_original": "数亿元",
+          "amount_normalized": {
+            "currency": "CNY",
+            "value": null,
+            "min_value": 200000000,
+            "max_value": 900000000,
+            "unit": "base",
+            "status": "range",
+            "display_zh": "2 亿元–9 亿元"
+          },
+          "announced_at": "2026-11-03",
+          "market_region": "CN",
+          "china_market_match": true,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        }
+      ]
     },
     {
       "id": "INV-fc1fa323b06b1d",
@@ -714118,330 +714917,6 @@
           }
         }
       }
-    },
-    {
-      "id": "INV-a1e018abd40842",
-      "name": "云启资本",
-      "aliases": [],
-      "canonical_entity_id": null,
-      "investor_kind": "investment_institution",
-      "investor_kind_label": "投资机构",
-      "classification_confidence": "evidence_bounded",
-      "collection_status": "evidence_backed",
-      "current_round_count": 6,
-      "historical_or_ambiguous_count": 4,
-      "portfolio_company_count": 6,
-      "market_regions": [
-        "CN"
-      ],
-      "china_market_activity_count": 6,
-      "china_market_company_count": 6,
-      "first_disclosed_at": "2026-07-14",
-      "latest_disclosed_at": "2026-11-18",
-      "role_counts": {
-        "historical_or_ambiguous": 4,
-        "other_current_round": 1,
-        "participant": 5
-      },
-      "round_codes": [
-        "angel",
-        "multi_round",
-        "seed",
-        "undisclosed"
-      ],
-      "public_profile": {
-        "profile_type": "organization",
-        "coverage_status": "researched",
-        "coverage_note": "机构策略、团队和联系方式来自云启资本官网。网站所列榜单为引用方评选结果；未披露管理规模或具体投资回报，故不作推算。",
-        "summary": "云启资本成立于2014年，长期投资早中期科技创业企业，官网介绍其以人工智能为主线并布局应用与基础设施，覆盖商业航天、集成电路、量子计算、脑机接口、能源和智能机器人等方向。",
-        "facts": [
-          {
-            "field": "founded",
-            "label": "成立年份",
-            "value": "2014",
-            "source_id": "yunqi_official_about"
-          },
-          {
-            "field": "investment_stage",
-            "label": "投资阶段",
-            "value": "早中期科技企业",
-            "source_id": "yunqi_official_about"
-          },
-          {
-            "field": "sectors",
-            "label": "官网列示投资领域",
-            "value": [
-              "人工智能",
-              "商业航天",
-              "集成电路",
-              "量子计算",
-              "脑机接口",
-              "能源",
-              "核能",
-              "智能机器人"
-            ],
-            "source_id": "yunqi_official_about"
-          },
-          {
-            "field": "funds_and_programs",
-            "label": "基金及创业项目",
-            "value": [
-              "云启主基金",
-              "交大-云启AI天使基金",
-              "Y Transformers"
-            ],
-            "source_id": "yunqi_official_about"
-          },
-          {
-            "field": "management_team",
-            "label": "官网列示管理合伙人",
-            "value": [
-              "毛丞宇（创始管理合伙人）",
-              "黄榆镔（创始管理合伙人）",
-              "陈昱（管理合伙人）"
-            ],
-            "source_id": "yunqi_official_team"
-          },
-          {
-            "field": "offices",
-            "label": "办公城市",
-            "value": [
-              "上海",
-              "北京"
-            ],
-            "source_id": "yunqi_official_home"
-          }
-        ],
-        "milestones": [
-          {
-            "date": "2014",
-            "description": "成立云启资本。",
-            "source_id": "yunqi_official_about"
-          }
-        ],
-        "track_record": [
-          {
-            "description": "官网创业者案例提及MiniMax、PingCAP、群核科技等被投企业；此处记录官网展示的组合关系，不据此推断投资回报。",
-            "source_id": "yunqi_official_about"
-          },
-          {
-            "description": "官网列示投中、清科、甲子光年、界面新闻等在2025年给予的机构榜单认可；各榜单范围不同，按官网所引评选表述。",
-            "source_id": "yunqi_official_about"
-          },
-          {
-            "description": "融资来源记录：观壹智能 · 轮次未披露 · 2026-11-18 · 本轮参投 · 数亿元。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-67d4fce9cfc7ae67"
-          },
-          {
-            "description": "融资来源记录：智子光垣 · 种子轮 · 2026-11-03 · 本轮参投 · 数亿元。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-1b53637be8245762"
-          },
-          {
-            "description": "融资来源记录：索格智算 · 天使轮 · 2026-09-24 · 本轮参投 · 数千万元。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-83520370495890c1"
-          }
-        ],
-        "contacts": [
-          {
-            "kind": "website",
-            "label": "官方网站",
-            "value": "云启资本",
-            "url": "https://yunqi.vc/",
-            "source_id": "yunqi_official_home"
-          },
-          {
-            "kind": "phone",
-            "label": "公开联系电话",
-            "value": "021-64681818",
-            "url": "https://yunqi.vc/",
-            "source_id": "yunqi_official_home"
-          },
-          {
-            "kind": "email",
-            "label": "公开联系邮箱",
-            "value": "community@yunqi.vc",
-            "url": "https://yunqi.vc/",
-            "source_id": "yunqi_official_home"
-          }
-        ],
-        "sources": [
-          {
-            "source_id": "yunqi_official_about",
-            "source_url": "https://yunqi.vc/about",
-            "source_title": "云启资本-关于云启",
-            "source_content_hash": "b3195b09964fe8d900ff7b12103b4cb59df0d56a0c976319857420e49906692f",
-            "quote": "2014年成立；深耕人工智能10+年；布局应用与基础设施；持续探索前沿科技。",
-            "quote_hash": "37a376b947d58ea5e10b5eaf38a5f90578ed27900a92d580ca42091dcde66c3e"
-          },
-          {
-            "source_id": "yunqi_official_team",
-            "source_url": "https://yunqi.vc/team",
-            "source_title": "云启资本-团队",
-            "source_content_hash": "a07eac25bececcc643d7ed506e7712d920e698150ec71a0a422284e716efd789",
-            "quote": "毛丞宇 创始管理合伙人；黄榆镔 创始管理合伙人；陈昱 管理合伙人。",
-            "quote_hash": "77c4980fcb185aec896fe79ee940b1865cb22fc1e605fd4b4584dab3a95d963f"
-          },
-          {
-            "source_id": "yunqi_official_home",
-            "source_url": "https://yunqi.vc/",
-            "source_title": "云启资本",
-            "source_content_hash": "41f31257a19401135617f13be591a63bb57b33b0c7b2c56d5ad1c6d49d223063",
-            "quote": "021-64681818；community@yunqi.vc；上海 · 北京。",
-            "quote_hash": "af232b342a2eb27cfed34c138513122bd587c2c9f9eee0df32d2748d80cd24ac"
-          },
-          {
-            "source_id": "FISRC-67d4fce9cfc7ae67",
-            "source_url": "https://news.pedaily.cn/202611/572052.shtml",
-            "source_title": "观壹智能完成数亿元融资，加速生命智能基础模型研发",
-            "source_content_hash": "ea86a311a0f3b6910de6d2f2582e4884feb8550cb1151b30cd8d746f417364b3",
-            "quote": "由IDG资本领投，创世伙伴创投(CCV)、沄柏资本、交大菡源资产、云启资本跟投",
-            "quote_hash": "f8ba5d42360c7f864babf87804fadad4e2d49ae2ac7c689e30f26facab639025"
-          },
-          {
-            "source_id": "FISRC-1b53637be8245762",
-            "source_url": "https://news.pedaily.cn/202611/571283.shtml",
-            "source_title": "智子光垣完成数亿元种子轮融资，深耕光计算与芯片设计领域",
-            "source_content_hash": "5b6d4759a0a315447609d3c35b687beb1cb4e3a7f12e1d7cfe5cb57af27b0915",
-            "quote": "投资方包括海桐国际创新中心、云启资本、国泰海通、险峰长青、原子创投、同鑫资本和上海交通大学AI未来基金。",
-            "quote_hash": "52640585a86324ff9b26c889c128a4c0960ae2ed8fb06e6c857f8a2ee1a886b8"
-          },
-          {
-            "source_id": "FISRC-83520370495890c1",
-            "source_url": "https://elsewhere.news/zh/yunqipartners/yunqi-capital-backs-suoge-zhizhis-angel-round-to-accelerate-",
-            "source_title": "云启参投「索格智算」天使轮，加速 AI 新材料产业化落地｜云启伙伴",
-            "source_content_hash": "a6da33b4652ddb97df643bdae633246d28328ba87f01806a4ba2b0a1da8b556e",
-            "quote": "本轮由复星创富领投、南通产控思源人工智能先导基金、云启资本、中赢创投跟投，紫竹科投等老股东追加投资。",
-            "quote_hash": "5f0d0cd5b7bb119975962787a9a75decbb6aa99561bdfa941791e49e4a06fa7d"
-          }
-        ],
-        "last_verified_at": "2026-09-25",
-        "identity_status": "verified"
-      },
-      "activity_count": 10,
-      "portfolio_companies": [
-        {
-          "entity_id": "EN-9016c2842633a955",
-          "canonical_entity_id": "",
-          "name": "观壹智能"
-        },
-        {
-          "entity_id": "EN-670f7279903a5551",
-          "canonical_entity_id": "EN-670f7279903a5551",
-          "name": "幻码跃迁"
-        },
-        {
-          "entity_id": "EN-f1de3226b9e510ac",
-          "canonical_entity_id": "EN-f1de3226b9e510ac",
-          "name": "昆腾动力"
-        },
-        {
-          "entity_id": "EN-6965b510ec922ad4",
-          "canonical_entity_id": "",
-          "name": "瞬原科技"
-        },
-        {
-          "entity_id": "EN-37b24c76821f9ff1",
-          "canonical_entity_id": "EN-37b24c76821f9ff1",
-          "name": "索格智算"
-        },
-        {
-          "entity_id": "EN-e9458059073ecfc0",
-          "canonical_entity_id": "",
-          "name": "智子光垣"
-        }
-      ],
-      "latest_activities": [
-        {
-          "activity_id": "IA-31bceee7add7df86",
-          "funding_insight_id": "FI-7c9d6b176d1ad54e",
-          "event_ids": [
-            "EV-dc8755b16a5344ed"
-          ],
-          "company_entity_id": "EN-9016c2842633a955",
-          "company_canonical_entity_id": "",
-          "company_name": "观壹智能",
-          "round": "轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "轮次未披露",
-          "amount_original": "数亿元",
-          "amount_normalized": {
-            "currency": "CNY",
-            "value": null,
-            "min_value": 200000000,
-            "max_value": 900000000,
-            "unit": "base",
-            "status": "range",
-            "display_zh": "2 亿元–9 亿元"
-          },
-          "announced_at": "2026-11-18",
-          "market_region": "CN",
-          "china_market_match": true,
-          "disclosure_status": "partially_disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant"
-        },
-        {
-          "activity_id": "IA-f799e74fde633773",
-          "funding_insight_id": "FI-81f3d9d913f1c2e9",
-          "event_ids": [
-            "EV-d5633a878500d130"
-          ],
-          "company_entity_id": "EN-e9458059073ecfc0",
-          "company_canonical_entity_id": "",
-          "company_name": "智子光垣",
-          "round": "种子轮",
-          "round_code": "seed",
-          "round_original": "种子轮",
-          "amount_original": "数亿元",
-          "amount_normalized": {
-            "currency": "CNY",
-            "value": null,
-            "min_value": 200000000,
-            "max_value": 900000000,
-            "unit": "base",
-            "status": "range",
-            "display_zh": "2 亿元–9 亿元"
-          },
-          "announced_at": "2026-11-03",
-          "market_region": "CN",
-          "china_market_match": true,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant"
-        },
-        {
-          "activity_id": "IA-f565b79098f23e9d",
-          "funding_insight_id": "FI-24c290b9676c9f6e",
-          "event_ids": [
-            "EV-e9c3669ece63cf7f"
-          ],
-          "company_entity_id": "EN-37b24c76821f9ff1",
-          "company_canonical_entity_id": "EN-37b24c76821f9ff1",
-          "company_name": "索格智算",
-          "round": "天使轮",
-          "round_code": "angel",
-          "round_original": "天使轮",
-          "amount_original": "数千万元",
-          "amount_normalized": {
-            "currency": "CNY",
-            "value": null,
-            "min_value": 20000000,
-            "max_value": 90000000,
-            "unit": "base",
-            "status": "range",
-            "display_zh": "2000 万元–9000 万元"
-          },
-          "announced_at": "2026-09-24",
-          "market_region": "CN",
-          "china_market_match": true,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant"
-        }
-      ]
     },
     {
       "id": "INV-93f1a68c693363",
@@ -789950,6 +790425,234 @@
       }
     },
     {
+      "id": "INV-0c546585b63232",
+      "name": "百度风投",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 2,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 2,
+      "market_regions": [
+        "CN",
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 1,
+      "china_market_company_count": 1,
+      "first_disclosed_at": "2026-06-26",
+      "latest_disclosed_at": "2026-12-30",
+      "role_counts": {
+        "participant": 2
+      },
+      "round_codes": [
+        "angel",
+        "undisclosed"
+      ],
+      "public_profile": {
+        "summary": "“百度风投”与融资库中的“BV百度风投”指向同一官方风险投资机构，官网名称为BV百度风投（Baidu Ventures）。该融资来源标签仍单独保留；档案按官网披露的AI早期投资策略、组合与联系方式整理。",
+        "facts": [
+          {
+            "field": "founded",
+            "label": "设立时间",
+            "value": "2017 年由百度集团发起设立；现以独立风险投资机构身份运营。",
+            "source_id": "bv_about"
+          },
+          {
+            "field": "investment_stage",
+            "label": "投资阶段",
+            "value": [
+              "早期",
+              "创业第一天"
+            ],
+            "source_id": "bv_about"
+          },
+          {
+            "field": "focus_sectors",
+            "label": "重点领域",
+            "value": [
+              "AIGC",
+              "具身智能",
+              "自动驾驶",
+              "先进计算",
+              "生命科学"
+            ],
+            "source_id": "bv_about"
+          },
+          {
+            "field": "fund_structure",
+            "label": "基金结构",
+            "value": "管理多支美元及人民币基金（官网未披露当前规模）",
+            "source_id": "bv_about"
+          },
+          {
+            "field": "portfolio_count",
+            "label": "累计投资企业",
+            "value": "全球 200 余家（机构官网自述）",
+            "source_id": "bv_about"
+          },
+          {
+            "field": "headquarters",
+            "label": "官网列示地址",
+            "value": "北京市海淀区科学院南路 2 号融科资讯中心 C 座",
+            "source_id": "bv_about"
+          }
+        ],
+        "milestones": [
+          {
+            "date": "2017",
+            "description": "由百度集团发起设立，成为专注人工智能的独立风险投资机构。",
+            "source_id": "bv_about"
+          }
+        ],
+        "track_record": [
+          {
+            "description": "BV 官网展示跨 AIGC、具身智能、自动驾驶、先进计算及生命科学领域的投资案例，并自述累计投资企业超过 200 家；该数字为机构自报口径。",
+            "source_id": "bv_about"
+          },
+          {
+            "description": "融资来源记录：广东省焕元生物科技有限责任公司（Foundry BioSciences） · 轮次未披露 · 2026-12-30 · 本轮参投 · 千万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-d23c8ee6d6927895"
+          },
+          {
+            "description": "融资来源记录：欧拉万象 · 天使轮 · 2026-06-26 · 本轮参投 · 超过亿元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-aad97c1f07ceb5c6"
+          }
+        ],
+        "contacts": [
+          {
+            "kind": "website",
+            "label": "BV百度风投官网",
+            "value": "BV百度风投",
+            "url": "https://www.baidu-venture.com/bv/",
+            "source_id": "bv_about"
+          },
+          {
+            "kind": "application",
+            "label": "商业计划书投递",
+            "value": "bp@baidu-ventures.com",
+            "url": "https://www.baidu-venture.com/bv/",
+            "source_id": "bv_about"
+          },
+          {
+            "kind": "email",
+            "label": "人才招聘联系",
+            "value": "hr@baidu-ventures.com",
+            "url": "https://www.baidu-venture.com/bv/",
+            "source_id": "bv_about"
+          }
+        ],
+        "coverage_status": "researched",
+        "coverage_note": "百度风投与BV百度风投由官方名称及官网核实为同一机构；本库保留不同融资来源的原始标签，未改写历史来源。投资组合数量为机构自述口径。",
+        "sources": [
+          {
+            "source_id": "bv_about",
+            "source_url": "https://www.baidu-venture.com/bv/",
+            "source_title": "关于BV_百度集团发起的独立风险投资机构",
+            "source_content_hash": "530711d532083b7f",
+            "quote": "BV百度风投是由百度集团于 2017 年发起设立的独立风险投资机构。机构创立伊始便聚焦人工智能，投资方向覆盖 AIGC、具身智能、自动驾驶、先进计算、生命科学等领域。旗下管理多支双币基金，全球累计投资 200 余家企业。商业计划书投递 bp@baidu-ventures.com，简历投递 hr@baidu-ventures.com。",
+            "quote_hash": "530711d532083b7fad610c3dba95897713fa15d88d7a4e814f46e0bc20130d20"
+          },
+          {
+            "source_id": "FISRC-d23c8ee6d6927895",
+            "source_url": "https://news.pedaily.cn/202612/573855.shtml",
+            "source_title": "Foundry Bio完成新一轮千万美元级融资，布局 AI 蛋白质设计与长寿科学",
+            "source_content_hash": "ba6c1a58dac6f9c9ebd4645ccaeba80a21b00e487aec6d664f0c40120aba1e56",
+            "quote": "由云启资本领投，百度风投、医疗专业基金、产业资本及老股东共同跟投。",
+            "quote_hash": "d9565cca3b8819f0635bf6674b0aad3e4382eafcf9f8e72a2633eb24b1f9ac97"
+          },
+          {
+            "source_id": "FISRC-aad97c1f07ceb5c6",
+            "source_url": "https://www.sohu.com/a/1041806074_120109837",
+            "source_title": "成立3个月家庭具身智能企业欧拉万象获第三轮融资",
+            "source_content_hash": "2af3607d3a79e574",
+            "quote": "本轮融资由某产业资本、慕华科创、百度风投、玖兆投资、聚合资本联合投资，老股东持续跟投。",
+            "quote_hash": "c339f97068fae4fed428375d7d7d2247ab186257c87a3dc89b1ef9e256c737f3"
+          }
+        ],
+        "last_verified_at": "2026-09-26",
+        "profile_type": "organization",
+        "identity_status": "verified"
+      },
+      "activity_count": 2,
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-9b1b09cba3095d9a",
+          "canonical_entity_id": "",
+          "name": "广东省焕元生物科技有限责任公司（Foundry BioSciences）"
+        },
+        {
+          "entity_id": "EN-f0a77f08b0db14ab",
+          "canonical_entity_id": "EN-f0a77f08b0db14ab",
+          "name": "欧拉万象"
+        }
+      ],
+      "latest_activities": [
+        {
+          "activity_id": "IA-eec98586cfa9b017",
+          "funding_insight_id": "FI-a8dc7c8c0d085132",
+          "event_ids": [
+            "EV-35fc0e1d41b5060b"
+          ],
+          "company_entity_id": "EN-9b1b09cba3095d9a",
+          "company_canonical_entity_id": "",
+          "company_name": "广东省焕元生物科技有限责任公司（Foundry BioSciences）",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "千万美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 10000000,
+            "min_value": 10000000,
+            "max_value": 10000000,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "千万美元"
+          },
+          "announced_at": "2026-12-30",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        },
+        {
+          "activity_id": "IA-78fd5c116bd879dc",
+          "funding_insight_id": "FI-2a47fffabd6bfe6b",
+          "event_ids": [
+            "EV-88158ddf272e4731"
+          ],
+          "company_entity_id": "EN-f0a77f08b0db14ab",
+          "company_canonical_entity_id": "EN-f0a77f08b0db14ab",
+          "company_name": "欧拉万象",
+          "round": "天使轮",
+          "round_code": "angel",
+          "round_original": "天使轮",
+          "amount_original": "超过亿元",
+          "amount_normalized": {
+            "currency": "CNY",
+            "value": 100000000,
+            "min_value": 100000000,
+            "max_value": null,
+            "unit": "base",
+            "status": "lower_bound",
+            "display_zh": "超过 1 亿元"
+          },
+          "announced_at": "2026-06-26",
+          "market_region": "CN",
+          "china_market_match": true,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        }
+      ]
+    },
+    {
       "id": "INV-5f11621793a5be",
       "name": "拙朴投资",
       "aliases": [],
@@ -861243,23 +861946,25 @@
       "classification_confidence": "unverified",
       "collection_status": "evidence_backed",
       "current_round_count": 2,
-      "historical_or_ambiguous_count": 0,
+      "historical_or_ambiguous_count": 1,
       "portfolio_company_count": 1,
       "market_regions": [
-        "CN"
+        "CN",
+        "GLOBAL"
       ],
       "china_market_activity_count": 2,
       "china_market_company_count": 1,
       "first_disclosed_at": "2026-04-02",
       "latest_disclosed_at": "2026-06-30",
       "role_counts": {
+        "historical_or_ambiguous": 1,
         "participant": 2
       },
       "round_codes": [
         "series_a",
         "series_a_plus"
       ],
-      "activity_count": 2,
+      "activity_count": 3,
       "portfolio_companies": [
         {
           "entity_id": "EN-7753b0382f29e6a8",
@@ -861327,8 +862032,42 @@
           "scope": "current_round",
           "role": "本轮参投",
           "role_code": "participant"
+        },
+        {
+          "activity_id": "IA-00f3ec90c9348541",
+          "funding_insight_id": "FI-a8dc7c8c0d085132",
+          "event_ids": [
+            "EV-35fc0e1d41b5060b"
+          ],
+          "company_entity_id": "EN-9b1b09cba3095d9a",
+          "company_canonical_entity_id": "",
+          "company_name": "广东省焕元生物科技有限责任公司（Foundry BioSciences）",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "Pre-Seed 轮参投",
+          "role_code": "historical_or_ambiguous"
         }
       ],
+      "translations": {
+        "zh-CN": {
+          "latest_activities[2].role": {
+            "text": "Pre-Seed 轮参投",
+            "source_hash": "f5cb988c26f629ab8de6db933918a11722e78ee826e2af40ebf57b1b01cc710d",
+            "provider": "deepseek",
+            "model": "deepseek-v4-flash",
+            "translated_at": "2026-10-02T00:56:00.495Z",
+            "status": "translated"
+          }
+        }
+      },
       "public_profile": {
         "profile_type": "unverified",
         "identity_status": "pending_verification",
@@ -861345,6 +862084,10 @@
           {
             "description": "融资来源记录：耀速科技（Xellar Biosystems） · A轮 · 2026-04-02 · 本轮参投 · 超2亿元人民币。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-5dbca4d3b6550c7f"
+          },
+          {
+            "description": "融资来源记录：广东省焕元生物科技有限责任公司（Foundry BioSciences） · 历史轮次未披露 · Pre-Seed 轮参投。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-c1dd8bd72e9ee7bb"
           }
         ],
         "contacts": [],
@@ -861364,6 +862107,14 @@
             "source_content_hash": "83f7880e936b9d539c680c33d7c524450bc8c17a97caf9468f077fc6c97eab62",
             "quote": "本轮融资由国寿股权独家领投，老股东晶泰科技、雅亿资本、君联资本持续加码。",
             "quote_hash": "0c14b8843933f41cc84f45cbaf90abc591001d889abe47c8f6e6323f14015b83"
+          },
+          {
+            "source_id": "FISRC-c1dd8bd72e9ee7bb",
+            "source_url": "https://www.xtalpi.com/%E6%99%B6%E6%B3%B0%E7%A7%91%E6%8A%80%E6%8A%95%E8%B5%84mit%E9%A1%B6%E5%B0%96%E5%9B%A2%E9%98%9Ffoundry-bio%EF%BC%8C%E7%94%9F%E6%88%90%E5%BC%8Fai%E9%87%8D%E5%A1%91%E4%B8%87%E4%BA%BF%E6%8A%97%E8%A1%B0",
+            "source_title": "晶泰科技投资MIT顶尖团队Foundry Bio，生成式AI重塑万亿抗衰市场",
+            "source_content_hash": "1fd9eb0450b12eec",
+            "quote": "本轮融资总额数千万人民币，由晶泰科技领投，Taihill Venture、雅亿资本等多家专业投资机构联合参与。",
+            "quote_hash": "95bcd459c605bfc5a69b525522556e99e03ae81a37f14745c21595263648bbba"
           }
         ],
         "last_verified_at": "2026-09-28"
@@ -878210,6 +878961,99 @@
             "status": "translated"
           }
         }
+      }
+    },
+    {
+      "id": "INV-f2eace4b795fa4",
+      "name": "紫金港投资",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "unverified_investor",
+      "investor_kind_label": "投资方（类型待核验）",
+      "classification_confidence": "unverified",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-29",
+      "latest_disclosed_at": "2026-12-29",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "seed"
+      ],
+      "activity_count": 1,
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-db8159a33f9230e7",
+          "canonical_entity_id": "",
+          "name": "赛砥英科（Ragentile Intelligence Labs）"
+        }
+      ],
+      "latest_activities": [
+        {
+          "activity_id": "IA-ee2f010ec807cf7e",
+          "funding_insight_id": "FI-83a607b295400e04",
+          "event_ids": [
+            "EV-a0d5712065586714"
+          ],
+          "company_entity_id": "EN-db8159a33f9230e7",
+          "company_canonical_entity_id": "",
+          "company_name": "赛砥英科（Ragentile Intelligence Labs）",
+          "round": "种子轮",
+          "round_code": "seed",
+          "round_original": "种子轮",
+          "amount_original": "千万美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 10000000,
+            "min_value": 10000000,
+            "max_value": 10000000,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "千万美元"
+          },
+          "announced_at": "2026-12-29",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "unverified",
+        "identity_status": "pending_verification",
+        "coverage_status": "identity_unverified",
+        "coverage_note": "目前只有融资披露中的参投记录；投资方的组织类型、法律主体及完整背景尚未独立核验。该档案仅展示可追溯活动，不代表已确认的机构档案。",
+        "summary": "紫金港投资 当前按“主体类型待核验的投资者名称”收录。最新融资披露记录日期为 2026-12-29；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：赛砥英科（Ragentile Intelligence Labs） · 种子轮 · 2026-12-29 · 本轮参投 · 千万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-2bd32a4637a26704"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-2bd32a4637a26704",
+            "source_url": "https://www.cyzone.cn/article/858768.html",
+            "source_title": "融资丨赛砥英科完成千万美元级种子轮融资",
+            "source_content_hash": "c5a484a71a3bfefb0ceee202065b5256a4ddc2493e8f311763520595fbcfd311",
+            "quote": "由星连资本、紫金港投资联合投资，华兴资本担任长期独家财务顾问。",
+            "quote_hash": "45e2ffdee4259ed8396b1384150181e89f845887cc5eedd2c5c7f3fcb5d03d97"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
       }
     },
     {
@@ -1078158,185 +1079002,6 @@
       }
     },
     {
-      "id": "INV-0c546585b63232",
-      "name": "百度风投",
-      "aliases": [],
-      "canonical_entity_id": null,
-      "investor_kind": "investment_institution",
-      "investor_kind_label": "投资机构",
-      "classification_confidence": "evidence_bounded",
-      "collection_status": "evidence_backed",
-      "current_round_count": 1,
-      "historical_or_ambiguous_count": 0,
-      "portfolio_company_count": 1,
-      "market_regions": [
-        "CN"
-      ],
-      "china_market_activity_count": 1,
-      "china_market_company_count": 1,
-      "first_disclosed_at": "2026-06-26",
-      "latest_disclosed_at": "2026-06-26",
-      "role_counts": {
-        "participant": 1
-      },
-      "round_codes": [
-        "angel"
-      ],
-      "public_profile": {
-        "summary": "“百度风投”与融资库中的“BV百度风投”指向同一官方风险投资机构，官网名称为BV百度风投（Baidu Ventures）。该融资来源标签仍单独保留；档案按官网披露的AI早期投资策略、组合与联系方式整理。",
-        "facts": [
-          {
-            "field": "founded",
-            "label": "设立时间",
-            "value": "2017 年由百度集团发起设立；现以独立风险投资机构身份运营。",
-            "source_id": "bv_about"
-          },
-          {
-            "field": "investment_stage",
-            "label": "投资阶段",
-            "value": [
-              "早期",
-              "创业第一天"
-            ],
-            "source_id": "bv_about"
-          },
-          {
-            "field": "focus_sectors",
-            "label": "重点领域",
-            "value": [
-              "AIGC",
-              "具身智能",
-              "自动驾驶",
-              "先进计算",
-              "生命科学"
-            ],
-            "source_id": "bv_about"
-          },
-          {
-            "field": "fund_structure",
-            "label": "基金结构",
-            "value": "管理多支美元及人民币基金（官网未披露当前规模）",
-            "source_id": "bv_about"
-          },
-          {
-            "field": "portfolio_count",
-            "label": "累计投资企业",
-            "value": "全球 200 余家（机构官网自述）",
-            "source_id": "bv_about"
-          },
-          {
-            "field": "headquarters",
-            "label": "官网列示地址",
-            "value": "北京市海淀区科学院南路 2 号融科资讯中心 C 座",
-            "source_id": "bv_about"
-          }
-        ],
-        "milestones": [
-          {
-            "date": "2017",
-            "description": "由百度集团发起设立，成为专注人工智能的独立风险投资机构。",
-            "source_id": "bv_about"
-          }
-        ],
-        "track_record": [
-          {
-            "description": "BV 官网展示跨 AIGC、具身智能、自动驾驶、先进计算及生命科学领域的投资案例，并自述累计投资企业超过 200 家；该数字为机构自报口径。",
-            "source_id": "bv_about"
-          },
-          {
-            "description": "融资来源记录：欧拉万象 · 天使轮 · 2026-06-26 · 本轮参投 · 超过亿元。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-aad97c1f07ceb5c6"
-          }
-        ],
-        "contacts": [
-          {
-            "kind": "website",
-            "label": "BV百度风投官网",
-            "value": "BV百度风投",
-            "url": "https://www.baidu-venture.com/bv/",
-            "source_id": "bv_about"
-          },
-          {
-            "kind": "application",
-            "label": "商业计划书投递",
-            "value": "bp@baidu-ventures.com",
-            "url": "https://www.baidu-venture.com/bv/",
-            "source_id": "bv_about"
-          },
-          {
-            "kind": "email",
-            "label": "人才招聘联系",
-            "value": "hr@baidu-ventures.com",
-            "url": "https://www.baidu-venture.com/bv/",
-            "source_id": "bv_about"
-          }
-        ],
-        "coverage_status": "researched",
-        "coverage_note": "百度风投与BV百度风投由官方名称及官网核实为同一机构；本库保留不同融资来源的原始标签，未改写历史来源。投资组合数量为机构自述口径。",
-        "sources": [
-          {
-            "source_id": "bv_about",
-            "source_url": "https://www.baidu-venture.com/bv/",
-            "source_title": "关于BV_百度集团发起的独立风险投资机构",
-            "source_content_hash": "530711d532083b7f",
-            "quote": "BV百度风投是由百度集团于 2017 年发起设立的独立风险投资机构。机构创立伊始便聚焦人工智能，投资方向覆盖 AIGC、具身智能、自动驾驶、先进计算、生命科学等领域。旗下管理多支双币基金，全球累计投资 200 余家企业。商业计划书投递 bp@baidu-ventures.com，简历投递 hr@baidu-ventures.com。",
-            "quote_hash": "530711d532083b7fad610c3dba95897713fa15d88d7a4e814f46e0bc20130d20"
-          },
-          {
-            "source_id": "FISRC-aad97c1f07ceb5c6",
-            "source_url": "https://www.sohu.com/a/1041806074_120109837",
-            "source_title": "成立3个月家庭具身智能企业欧拉万象获第三轮融资",
-            "source_content_hash": "2af3607d3a79e574",
-            "quote": "本轮融资由某产业资本、慕华科创、百度风投、玖兆投资、聚合资本联合投资，老股东持续跟投。",
-            "quote_hash": "c339f97068fae4fed428375d7d7d2247ab186257c87a3dc89b1ef9e256c737f3"
-          }
-        ],
-        "last_verified_at": "2026-09-26",
-        "profile_type": "organization",
-        "identity_status": "verified"
-      },
-      "activity_count": 1,
-      "portfolio_companies": [
-        {
-          "entity_id": "EN-f0a77f08b0db14ab",
-          "canonical_entity_id": "EN-f0a77f08b0db14ab",
-          "name": "欧拉万象"
-        }
-      ],
-      "latest_activities": [
-        {
-          "activity_id": "IA-78fd5c116bd879dc",
-          "funding_insight_id": "FI-2a47fffabd6bfe6b",
-          "event_ids": [
-            "EV-88158ddf272e4731"
-          ],
-          "company_entity_id": "EN-f0a77f08b0db14ab",
-          "company_canonical_entity_id": "EN-f0a77f08b0db14ab",
-          "company_name": "欧拉万象",
-          "round": "天使轮",
-          "round_code": "angel",
-          "round_original": "天使轮",
-          "amount_original": "超过亿元",
-          "amount_normalized": {
-            "currency": "CNY",
-            "value": 100000000,
-            "min_value": 100000000,
-            "max_value": null,
-            "unit": "base",
-            "status": "lower_bound",
-            "display_zh": "超过 1 亿元"
-          },
-          "announced_at": "2026-06-26",
-          "market_region": "CN",
-          "china_market_match": true,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant"
-        }
-      ]
-    },
-    {
       "id": "INV-12b29d928d7bf2",
       "name": "玖兆投资",
       "aliases": [],
@@ -1130883,7 +1131548,7 @@
       "classification_confidence": "unverified",
       "collection_status": "evidence_backed",
       "current_round_count": 1,
-      "historical_or_ambiguous_count": 3,
+      "historical_or_ambiguous_count": 4,
       "portfolio_company_count": 1,
       "market_regions": [
         "CN",
@@ -1130894,7 +1131559,7 @@
       "first_disclosed_at": "2026-04-02",
       "latest_disclosed_at": "2026-04-02",
       "role_counts": {
-        "historical_or_ambiguous": 3,
+        "historical_or_ambiguous": 4,
         "participant": 1
       },
       "round_codes": [
@@ -1130931,8 +1131596,8 @@
             "source_id": "FISRC-57de475f4ec2ac5a"
           },
           {
-            "description": "融资来源记录：希格生科 · 历史轮次未披露 · A轮联合投资方。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-d22402f224ce64fb"
+            "description": "融资来源记录：广东省焕元生物科技有限责任公司（Foundry BioSciences） · 历史轮次未披露 · Pre-Seed 轮领投。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-c1dd8bd72e9ee7bb"
           }
         ],
         "contacts": [],
@@ -1130970,12 +1131635,12 @@
             "quote_hash": "8789bd1eed49fe6256fa3c9423529cd18c841cfcd34c39e890d67b6a67fb455d"
           },
           {
-            "source_id": "FISRC-d22402f224ce64fb",
-            "source_url": "https://www.nbd.com.cn/articles/2026-01-14/4219325.html",
-            "source_title": "希格生科完成8000万元 A轮融资",
-            "source_content_hash": "7016e65d8decaa73",
-            "quote": "本轮融资由晶泰科技、松禾资本、智生协同、天图雅亿资本以及蓝海资本联合投资",
-            "quote_hash": "991a1e17bc3f1384dd4503a58e6b17aa117cbb819932369f203e0e8a5da770a5"
+            "source_id": "FISRC-c1dd8bd72e9ee7bb",
+            "source_url": "https://www.xtalpi.com/%E6%99%B6%E6%B3%B0%E7%A7%91%E6%8A%80%E6%8A%95%E8%B5%84mit%E9%A1%B6%E5%B0%96%E5%9B%A2%E9%98%9Ffoundry-bio%EF%BC%8C%E7%94%9F%E6%88%90%E5%BC%8Fai%E9%87%8D%E5%A1%91%E4%B8%87%E4%BA%BF%E6%8A%97%E8%A1%B0",
+            "source_title": "晶泰科技投资MIT顶尖团队Foundry Bio，生成式AI重塑万亿抗衰市场",
+            "source_content_hash": "1fd9eb0450b12eec",
+            "quote": "本轮融资总额数千万人民币，由晶泰科技领投，Taihill Venture、雅亿资本等多家专业投资机构联合参与。",
+            "quote_hash": "95bcd459c605bfc5a69b525522556e99e03ae81a37f14745c21595263648bbba"
           }
         ],
         "last_verified_at": "2026-10-03",
@@ -1130984,7 +1131649,7 @@
         "education": [],
         "experience_summary": ""
       },
-      "activity_count": 4,
+      "activity_count": 5,
       "portfolio_companies": [
         {
           "entity_id": "EN-7753b0382f29e6a8",
@@ -1131046,28 +1131711,40 @@
           "role_code": "historical_or_ambiguous"
         },
         {
-          "activity_id": "IA-2f71dc457c68186a",
-          "funding_insight_id": "FI-7138d99fd221db57",
+          "activity_id": "IA-72401113d1acf05a",
+          "funding_insight_id": "FI-a8dc7c8c0d085132",
           "event_ids": [
-            "EV-98a40e2dde1ffec0"
+            "EV-35fc0e1d41b5060b"
           ],
-          "company_entity_id": "EN-5c73e6772ef081be",
+          "company_entity_id": "EN-9b1b09cba3095d9a",
           "company_canonical_entity_id": "",
-          "company_name": "希格生科",
+          "company_name": "广东省焕元生物科技有限责任公司（Foundry BioSciences）",
           "round": "历史轮次未披露",
           "round_code": "undisclosed",
           "round_original": "",
           "amount_original": "",
           "amount_normalized": null,
           "announced_at": "",
-          "market_region": "CN",
-          "china_market_match": true,
+          "market_region": "GLOBAL",
+          "china_market_match": false,
           "disclosure_status": "unknown",
           "scope": "historical_or_ambiguous",
-          "role": "A轮联合投资方",
+          "role": "Pre-Seed 轮领投",
           "role_code": "historical_or_ambiguous"
         }
-      ]
+      ],
+      "translations": {
+        "zh-CN": {
+          "latest_activities[2].role": {
+            "text": "Pre-Seed 轮领投",
+            "source_hash": "b679d7fa92689a42e5e3729978cbf6f81b503b4ff4fa9193c6a9694195d14b03",
+            "provider": "deepseek",
+            "model": "deepseek-v4-flash",
+            "translated_at": "2026-10-02T00:56:00.494Z",
+            "status": "translated"
+          }
+        }
+      }
     },
     {
       "id": "INV-eed3d6ae628915",
@@ -1271395,6 +1272072,95 @@
       }
     },
     {
+      "id": "INV-8f357ae0896550",
+      "name": "Taihill Venture",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 0,
+      "historical_or_ambiguous_count": 1,
+      "portfolio_company_count": 0,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "",
+      "latest_disclosed_at": "",
+      "role_counts": {
+        "historical_or_ambiguous": 1
+      },
+      "round_codes": [],
+      "activity_count": 1,
+      "portfolio_companies": [],
+      "latest_activities": [
+        {
+          "activity_id": "IA-fbb55de2e7949df4",
+          "funding_insight_id": "FI-a8dc7c8c0d085132",
+          "event_ids": [
+            "EV-35fc0e1d41b5060b"
+          ],
+          "company_entity_id": "EN-9b1b09cba3095d9a",
+          "company_canonical_entity_id": "",
+          "company_name": "广东省焕元生物科技有限责任公司（Foundry BioSciences）",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "Pre-Seed 轮参投",
+          "role_code": "historical_or_ambiguous"
+        }
+      ],
+      "translations": {
+        "zh-CN": {
+          "latest_activities[0].role": {
+            "text": "Pre-Seed 轮参投",
+            "source_hash": "f5cb988c26f629ab8de6db933918a11722e78ee826e2af40ebf57b1b01cc710d",
+            "provider": "deepseek",
+            "model": "deepseek-v4-flash",
+            "translated_at": "2026-10-02T00:56:00.495Z",
+            "status": "translated"
+          }
+        }
+      },
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "Taihill Venture 当前按“投资组织”收录。最新融资披露记录日期为 来源未披露日期；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：广东省焕元生物科技有限责任公司（Foundry BioSciences） · 历史轮次未披露 · Pre-Seed 轮参投。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-c1dd8bd72e9ee7bb"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-c1dd8bd72e9ee7bb",
+            "source_url": "https://www.xtalpi.com/%E6%99%B6%E6%B3%B0%E7%A7%91%E6%8A%80%E6%8A%95%E8%B5%84mit%E9%A1%B6%E5%B0%96%E5%9B%A2%E9%98%9Ffoundry-bio%EF%BC%8C%E7%94%9F%E6%88%90%E5%BC%8Fai%E9%87%8D%E5%A1%91%E4%B8%87%E4%BA%BF%E6%8A%97%E8%A1%B0",
+            "source_title": "晶泰科技投资MIT顶尖团队Foundry Bio，生成式AI重塑万亿抗衰市场",
+            "source_content_hash": "1fd9eb0450b12eec",
+            "quote": "本轮融资总额数千万人民币，由晶泰科技领投，Taihill Venture、雅亿资本等多家专业投资机构联合参与。",
+            "quote_hash": "95bcd459c605bfc5a69b525522556e99e03ae81a37f14745c21595263648bbba"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
       "id": "INV-5a3ac74b220594",
       "name": "TCP Venture Capital",
       "aliases": [],
@@ -1279699,6 +1280465,7 @@
         "EV-09b8a8e4ed03dd7f",
         "EV-419ddb2d5cfc799a",
         "EV-60366423eaa67216",
+        "EV-508c7b8df14f86c9",
         "EV-2a6efefa4e5ec631",
         "EV-8ae771f26c02f7c4",
         "EV-a1aea4a04b9e51c7",
@@ -1279820,7 +1280587,7 @@
       ],
       "hardwareIds": [],
       "firstSeen": "2025-09-16",
-      "lastSeen": "2026-10-07"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "TX-technology-tool_use",
@@ -1280276,6 +1281043,7 @@
         "EV-26439e34295a0519",
         "EV-843f0807558b3d10",
         "EV-cec68369662236fd",
+        "EV-508c7b8df14f86c9",
         "EV-f059fd80d668c6bc",
         "EV-e7b228c1b6b54c6a",
         "EV-ceae771867a66bb5",
@@ -1280348,6 +1281116,7 @@
         "EN-04bd675006a7a1ed",
         "EN-0a5667ab6d63725e",
         "EN-ad691fd49d3307e8",
+        "EN-7d3194f79e645c42",
         "EN-3b39ea849059759f",
         "EN-0ad1a6d446cfd5e2",
         "EN-3e14bbbb0445c2de",
@@ -1280371,7 +1281140,7 @@
         "HW-dca442211b264bbe"
       ],
       "firstSeen": "2026-01-12",
-      "lastSeen": "2026-11-03"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "TX-ai_market_category-infrastructure_compute",
@@ -1288173,6 +1288942,7 @@
         "EV-26439e34295a0519",
         "EV-843f0807558b3d10",
         "EV-cec68369662236fd",
+        "EV-508c7b8df14f86c9",
         "EV-1c0fe6f6090ce11c",
         "EV-24b55d8abde53c32",
         "EV-81937f2e4fa0f9fe",
@@ -1288398,6 +1289168,7 @@
         "EN-ad691fd49d3307e8",
         "EN-9a1a3ee1f50745c6",
         "EN-36dde5de93197cee",
+        "EN-7d3194f79e645c42",
         "EN-80666869d1c1b859",
         "EN-0899bccb1b028521",
         "EN-a84cd4bf5dd3e20f",
@@ -1288469,7 +1289240,7 @@
         "HW-dca442211b264bbe"
       ],
       "firstSeen": "2026-01-12",
-      "lastSeen": "2026-12-10"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "TX-industry-logistics_supply_chain",
@@ -1289478,6 +1290249,7 @@
       "typeLabel": "行业",
       "valueId": "healthcare_life_sciences",
       "eventIds": [
+        "EV-35fc0e1d41b5060b",
         "EV-616ec8637f30420e",
         "EV-207fefa8624326f9",
         "EV-36aa7553721c8699",
@@ -1289631,6 +1290403,7 @@
         "EV-edb1ddb3a091ada4"
       ],
       "entityIds": [
+        "EN-9b1b09cba3095d9a",
         "EN-51281074394ff4fd",
         "EN-9be3e3819b7b8158",
         "EN-61d8788bec8d013f",
@@ -1289780,7 +1290553,7 @@
         "HW-ceb55d9bc637c1d3"
       ],
       "firstSeen": "2026-01-20",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "TX-ai_market_subcategory-healthcare_life_sciences",
@@ -1290345,7 +1291118,7 @@
         "HW-25eea5677838fb54"
       ],
       "firstSeen": "2026-01-12",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "TX-use_case-knowledge_search",
@@ -1290924,7 +1291697,7 @@
         "HW-ef547aa78d8d0ade"
       ],
       "firstSeen": "2025-08-27",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "TX-technology-agentic_execution",
@@ -1294552,7 +1295325,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-25",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1294568,7 +1295341,7 @@
       "timeline": [
         {
           "id": "EV-3577025a8c470d78",
-          "dataDate": "2026-12-30",
+          "dataDate": "2026-12-31",
           "date": "2026-12-25",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1353282,7 +1354055,7 @@
         "EN-8989aada6eb4a4c3"
       ],
       "firstSeen": "2026-01-20",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "relationIds": [
         "REL2-dcc3f6e959d6073a",
         "REL2-e1d65aab90a4ab28"
@@ -1353321,7 +1354094,7 @@
       "timeline": [
         {
           "id": "EV-a81c14b6ff2edc8e",
-          "dataDate": "2026-12-30",
+          "dataDate": "2026-12-31",
           "date": "2026-12-29",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1354194,7 +1354967,7 @@
         "EN-7a3ecc54829211df"
       ],
       "firstSeen": "2026-07-09",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "relationIds": [
         "REL2-3e5f73b7e12f9938",
         "REL2-858caeaed3f475f7"
@@ -1354216,7 +1354989,7 @@
       "timeline": [
         {
           "id": "EV-a81c14b6ff2edc8e",
-          "dataDate": "2026-12-30",
+          "dataDate": "2026-12-31",
           "date": "2026-12-29",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1354388,6 +1355161,55 @@
           "entityIds": [
             "EN-2abf8289b2f2113f",
             "EN-91901356a63794df"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
+      "id": "EN-685aaa752deabb87",
+      "name": "麦麦科技",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-d00475fccf498e50"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-31",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-d00475fccf498e50"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-d00475fccf498e50",
+          "dataDate": "2026-12-31",
+          "date": "2026-12-29",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "completed",
+          "statusLabel": "已完成",
+          "title": "麦麦科技完成2.4亿元A轮融资，投后估值39亿元",
+          "displayTags": [],
+          "entityIds": [
+            "EN-685aaa752deabb87"
           ]
         }
       ],
@@ -1365637,6 +1366459,56 @@
       "viewpoints": []
     },
     {
+      "id": "EN-a68d3e7cd42d2125",
+      "name": "清研电子",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-f52257e306f03a2b"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-f52257e306f03a2b"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-f52257e306f03a2b",
+          "dataDate": "2026-12-31",
+          "date": "2026-12-30",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "completed",
+          "statusLabel": "已完成",
+          "title": "清研电子完成数亿元融资，宁德时代产投下注",
+          "displayTags": [],
+          "entityIds": [
+            "EN-2ae6a214ab0060d2",
+            "EN-a68d3e7cd42d2125"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
       "id": "EN-eddb3e851558ed80",
       "name": "清雁科技",
       "entityType": "organization_candidate",
@@ -1370217,6 +1371089,55 @@
           "entityIds": [
             "EN-f33058e80670aeb6",
             "EN-ca2325e126df04fc"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
+      "id": "EN-db8159a33f9230e7",
+      "name": "赛砥英科（Ragentile Intelligence Labs）",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-a0d5712065586714"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-31",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-a0d5712065586714"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-a0d5712065586714",
+          "dataDate": "2026-12-31",
+          "date": "2026-12-29",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "completed",
+          "statusLabel": "已完成",
+          "title": "融资丨赛砥英科完成千万美元级种子轮融资",
+          "displayTags": [],
+          "entityIds": [
+            "EN-db8159a33f9230e7"
           ]
         }
       ],
@@ -1379806,6 +1380727,55 @@
       "viewpoints": []
     },
     {
+      "id": "EN-a3fe795d8ff44abc",
+      "name": "首发| 八月瓜科技",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-b30731142cef2ff1"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-b30731142cef2ff1"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-b30731142cef2ff1",
+          "dataDate": "2026-12-31",
+          "date": "2026-12-30",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "pending_verification",
+          "statusLabel": "待核验",
+          "title": "八月瓜科技完成新一轮超亿元融资，国资开始重仓这条赛道",
+          "displayTags": [],
+          "entityIds": [
+            "EN-a3fe795d8ff44abc"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
       "id": "EN-51d5a6e541984fb9",
       "name": "首发| 蓝芯算力",
       "entityType": "organization_candidate",
@@ -1379947,6 +1380917,56 @@
           "displayTags": [],
           "entityIds": [
             "EN-00a0d57d007d59a2"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
+      "id": "EN-2ae6a214ab0060d2",
+      "name": "首发| 清研电子",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-f52257e306f03a2b"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-f52257e306f03a2b"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-f52257e306f03a2b",
+          "dataDate": "2026-12-31",
+          "date": "2026-12-30",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "completed",
+          "statusLabel": "已完成",
+          "title": "清研电子完成数亿元融资，宁德时代产投下注",
+          "displayTags": [],
+          "entityIds": [
+            "EN-2ae6a214ab0060d2",
+            "EN-a68d3e7cd42d2125"
           ]
         }
       ],
@@ -1393383,7 +1394403,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-29",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1393399,7 +1394419,7 @@
       "timeline": [
         {
           "id": "EV-866ba2a48583bd27",
-          "dataDate": "2026-12-30",
+          "dataDate": "2026-12-31",
           "date": "2026-12-29",
           "eventType": "financial_performance",
           "eventTypeLabel": "财务表现",
@@ -1393732,7 +1394752,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1393748,7 +1394768,7 @@
       "timeline": [
         {
           "id": "EV-0c14c89867a4da09",
-          "dataDate": "2026-12-30",
+          "dataDate": "2026-12-31",
           "date": "2026-12-24",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1411063,6 +1412083,55 @@
       "viewpoints": []
     },
     {
+      "id": "EN-ffdeac6408151d37",
+      "name": "烜翊数智",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-c1dc8c15cd9e4013"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-c1dc8c15cd9e4013"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-c1dc8c15cd9e4013",
+          "dataDate": "2026-12-31",
+          "date": "2026-12-30",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "completed",
+          "statusLabel": "已完成",
+          "title": "烜翊数智完成C+轮融资，持续深耕工业软件与AI",
+          "displayTags": [],
+          "entityIds": [
+            "EN-ffdeac6408151d37"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
       "id": "EN-caa9869fb445ffdb",
       "name": "炫佳科技",
       "entityType": "organization_candidate",
@@ -1419712,7 +1420781,7 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1419728,7 +1420797,7 @@
       "timeline": [
         {
           "id": "EV-616ec8637f30420e",
-          "dataDate": "2026-12-30",
+          "dataDate": "2026-12-31",
           "date": "2026-12-28",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1431892,7 +1432961,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-24",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1431908,7 +1432977,7 @@
       "timeline": [
         {
           "id": "EV-a40554e119c4a98e",
-          "dataDate": "2026-12-30",
+          "dataDate": "2026-12-31",
           "date": "2026-12-24",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1444187,7 +1445256,7 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-25",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [],
@@ -1444203,7 +1445272,7 @@
       "timeline": [
         {
           "id": "EV-7e1e7c350c43f5ae",
-          "dataDate": "2026-12-30",
+          "dataDate": "2026-12-31",
           "date": "2026-12-25",
           "eventType": "lawsuit_settlement",
           "eventTypeLabel": "诉讼与和解",
@@ -1452099,7 +1453168,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1452115,7 +1453184,7 @@
       "timeline": [
         {
           "id": "EV-616ec8637f30420e",
-          "dataDate": "2026-12-30",
+          "dataDate": "2026-12-31",
           "date": "2026-12-28",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1500682,6 +1501751,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-35fc0e1d41b5060b",
         "EV-2d8aac79925b9c97",
         "EV-7baf4ab86798fef5",
         "EV-23bba84b34c5834d",
@@ -1500721,12 +1501791,13 @@
         "EN-33ea25778e18d372"
       ],
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-11-13",
+      "lastSeen": "2026-12-31",
       "relationIds": [
         "REL2-0bf66d98de87a2bb"
       ],
       "groupedEventIds": {
         "fundingAcquisition": [
+          "EV-35fc0e1d41b5060b",
           "EV-2d8aac79925b9c97",
           "EV-7baf4ab86798fef5",
           "EV-23bba84b34c5834d",
@@ -1500765,6 +1501836,34 @@
         "other": []
       },
       "timeline": [
+        {
+          "id": "EV-35fc0e1d41b5060b",
+          "dataDate": "2026-12-31",
+          "date": "2026-12-30",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "completed",
+          "statusLabel": "已完成",
+          "title": "Foundry Bio完成新一轮千万美元级融资，布局 AI 蛋白质设计与长寿科学",
+          "displayTags": [
+            {
+              "dimensionId": "industry",
+              "dimensionName": "行业",
+              "id": "healthcare_life_sciences",
+              "name": "医疗与生命科学",
+              "entityIds": [
+                "EN-9b1b09cba3095d9a"
+              ],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            }
+          ],
+          "entityIds": [
+            "EN-9b1b09cba3095d9a",
+            "EN-a89151ba4b5ac0f2"
+          ]
+        },
         {
           "id": "EV-6460ad65cd850154",
           "dataDate": "2026-11-13",
@@ -1560250,6 +1561349,70 @@
           ],
           "entityIds": [
             "EN-5f5ed85925074c92"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
+      "id": "EN-9b1b09cba3095d9a",
+      "name": "Foundry Bio",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-35fc0e1d41b5060b"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-industry-healthcare_life_sciences"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-35fc0e1d41b5060b"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-35fc0e1d41b5060b",
+          "dataDate": "2026-12-31",
+          "date": "2026-12-30",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "completed",
+          "statusLabel": "已完成",
+          "title": "Foundry Bio完成新一轮千万美元级融资，布局 AI 蛋白质设计与长寿科学",
+          "displayTags": [
+            {
+              "dimensionId": "industry",
+              "dimensionName": "行业",
+              "id": "healthcare_life_sciences",
+              "name": "医疗与生命科学",
+              "entityIds": [
+                "EN-9b1b09cba3095d9a"
+              ],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            }
+          ],
+          "entityIds": [
+            "EN-9b1b09cba3095d9a",
+            "EN-a89151ba4b5ac0f2"
           ]
         }
       ],
@@ -1678056,6 +1679219,7 @@
         "EV-02b19ffbe883ee2e",
         "EV-8993e021ac17df4a",
         "EV-34929bdd016dc8d6",
+        "EV-89a85ba37ce093d8",
         "EV-4d5e3af14fb58c47",
         "EV-ce64ebf5ecf79378",
         "EV-08dcdb357ca0afc3",
@@ -1678193,7 +1679357,7 @@
         "EN-171fa23d27b5894b"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "relationIds": [
         "REL2-4d903d795699d1b0",
         "REL2-ee25fecc7314abd4",
@@ -1678570,6 +1679734,7 @@
           "EV-be69ef6fcae83890"
         ],
         "organizationPeople": [
+          "EV-89a85ba37ce093d8",
           "EV-08dcdb357ca0afc3",
           "EV-706bd95c90692397",
           "EV-8bba88d507b8dc62",
@@ -1678594,6 +1679759,21 @@
         ]
       },
       "timeline": [
+        {
+          "id": "EV-89a85ba37ce093d8",
+          "dataDate": "2026-12-31",
+          "date": "2026-12-30",
+          "eventType": "organization_people",
+          "eventTypeLabel": "组织与人员",
+          "eventGroup": "组织、政策与法律",
+          "status": "announced",
+          "statusLabel": "已公布",
+          "title": "英伟达资助了大量AI公司激增——如今可能让它们陷入困境",
+          "displayTags": [],
+          "entityIds": [
+            "EN-8d4321d936320802"
+          ]
+        },
         {
           "id": "EV-ce64ebf5ecf79378",
           "dataDate": "2026-12-30",
@@ -1695201,6 +1696381,7 @@
         "EV-ef1de880e4ef9f75",
         "EV-acdeebead5324344",
         "EV-68d5a02e5213b43c",
+        "EV-508c7b8df14f86c9",
         "EV-da26b43d3924136e",
         "EV-96b70ec91c60db68",
         "EV-2bb9ea947e9541c3",
@@ -1695721,12 +1696902,14 @@
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
         "TX-use_case-research_discovery",
+        "TX-use_case-physical_automation",
         "TX-technology-speech_audio",
         "TX-use_case-content_creation",
         "TX-technology-open_weights",
         "TX-industry-legal_services",
         "TX-target_user-business_user",
         "TX-target_user-developer",
+        "TX-product_form-robotic_system",
         "TX-target_user-researcher",
         "TX-target_user-consumer",
         "TX-industry-aerospace_defense",
@@ -1695776,7 +1696959,7 @@
         "EN-b9db1ff13ae8496e"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-30",
+      "lastSeen": "2026-12-31",
       "relationIds": [
         "REL2-59587a82f0b820bc",
         "REL2-39c721b66f466667",
@@ -1695963,6 +1697146,7 @@
           "EV-c5643983538c6513"
         ],
         "deployments": [
+          "EV-508c7b8df14f86c9",
           "EV-4d5e3af14fb58c47",
           "EV-5bd4ad184627c301",
           "EV-8fd2621317a8a577",
@@ -1696452,8 +1697636,57 @@
       },
       "timeline": [
         {
+          "id": "EV-508c7b8df14f86c9",
+          "dataDate": "2026-12-31",
+          "date": "2026-12-30",
+          "eventType": "deployment",
+          "eventTypeLabel": "部署",
+          "eventGroup": "部署与案例",
+          "status": "announced",
+          "statusLabel": "已公布",
+          "title": "OpenAI 押注的 1X NEO 机器人终于交付，但首批用户仅限团队亲友",
+          "displayTags": [
+            {
+              "dimensionId": "product_form",
+              "dimensionName": "产品形态",
+              "id": "robotic_system",
+              "name": "机器人系统",
+              "entityIds": [
+                "EN-7d3194f79e645c42"
+              ],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            },
+            {
+              "dimensionId": "use_case",
+              "dimensionName": "应用场景",
+              "id": "physical_automation",
+              "name": "物理自动化",
+              "entityIds": [
+                "EN-7d3194f79e645c42"
+              ],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            },
+            {
+              "dimensionId": "target_user",
+              "dimensionName": "目标用户",
+              "id": "consumer",
+              "name": "个人用户",
+              "entityIds": [
+                "EN-7d3194f79e645c42"
+              ],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            }
+          ],
+          "entityIds": [
+            "EN-7d3194f79e645c42"
+          ]
+        },
+        {
           "id": "EV-866ba2a48583bd27",
-          "dataDate": "2026-12-30",
+          "dataDate": "2026-12-31",
           "date": "2026-12-29",
           "eventType": "financial_performance",
           "eventTypeLabel": "财务表现",
@@ -1696469,7 +1697702,7 @@
         },
         {
           "id": "EV-8c18d1cb506173cc",
-          "dataDate": "2026-12-30",
+          "dataDate": "2026-12-31",
           "date": "2026-12-28",
           "eventType": "ipo_listing",
           "eventTypeLabel": "IPO 与上市",
@@ -1827018,7 +1828251,7 @@
     "coverage": {
       "startDate": "2017-09-07",
       "endDate": "2027-09-30",
-      "distinctDataDays": 215,
+      "distinctDataDays": 216,
       "dataBatchesByMonth": {
         "2026-05": 8,
         "2026-06": 30,
@@ -1827027,12 +1828260,12 @@
         "2026-09": 26,
         "2026-10": 31,
         "2026-11": 28,
-        "2026-12": 30
+        "2026-12": 31
       }
     },
     "counts": {
-      "entities": 4541,
-      "organizations": 3298,
+      "entities": 4548,
+      "organizations": 3305,
       "products": 1021,
       "people": 222,
       "taxonomyNodes": 113,
@@ -1842221,6 +1843454,79 @@
   ],
   "hardwareCatalog": [
     {
+      "id": "HWC-09a5c6ab3383a14f",
+      "snapshotKey": "09a5c6ab3383a14f",
+      "snapshotId": "HWS-07693e29a2bb55e1",
+      "eventId": "EV-508c7b8df14f86c9",
+      "eventIds": [
+        "EV-508c7b8df14f86c9",
+        "EV-470c66c0e334794e"
+      ],
+      "dataDate": "2026-12-31",
+      "date": "2026-12-31",
+      "title": "OpenAI",
+      "subject": "OpenAI",
+      "productNames": [],
+      "hardwareType": "robot",
+      "factTypes": [
+        "shipment_deployment",
+        "product"
+      ],
+      "latestValues": {
+        "shipment_deployment": {
+          "metric_value": "",
+          "unit": "",
+          "fact_ref": "HWF-ab105fb1f8b1f9b3"
+        }
+      },
+      "factCount": 1,
+      "snapshotCount": 2,
+      "changes": [
+        {
+          "date": "2026-12-31",
+          "previousDate": "2026-08-26",
+          "snapshotId": "HWS-07693e29a2bb55e1",
+          "previousSnapshotId": "HWS-15a4a3d853e6dc43",
+          "changedFacts": [
+            "shipment_deployment"
+          ]
+        }
+      ],
+      "capacityFacts": [],
+      "supplyFacts": [
+        {
+          "data_date": "2026-12-31",
+          "hardware_fact_id": "HWF-ab105fb1f8b1f9b3",
+          "fact_type": "shipment_deployment",
+          "observed_at": "2026-12-30",
+          "subject_entity_id": "EN-7d3194f79e645c42",
+          "subject_name": "OpenAI",
+          "product_entity_ids": [],
+          "product_names": [],
+          "component_type": "robot",
+          "metric_value": "",
+          "unit": "",
+          "source_quote": "获得 OpenAI 投资的人形机器人初创公司 1X 已开始交付其家用机器人 NEO，不过首批用户并非普通消费者，而是公司团队成员的亲友。",
+          "event_refs": [
+            "EV-508c7b8df14f86c9"
+          ],
+          "claim_ref": "CL-7ad8e20ffd6dc3b3",
+          "source_refs": [
+            "SA-01dc2fbb73ae87e1"
+          ],
+          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-31/hardware-facts.json"
+        }
+      ],
+      "specificationFacts": [],
+      "capexFacts": [],
+      "tags": [],
+      "sourceUrl": "https://www.ithome.com/1/050/017.htm",
+      "entityIds": [
+        "EN-7d3194f79e645c42",
+        "EN-8d4321d936320802"
+      ]
+    },
+    {
       "id": "HWC-05dc9b418e4d2645",
       "snapshotKey": "05dc9b418e4d2645",
       "snapshotId": "HWS-0aff96c7825e7c46",
@@ -1853208,67 +1854514,6 @@
       ]
     },
     {
-      "id": "HWC-09a5c6ab3383a14f",
-      "snapshotKey": "09a5c6ab3383a14f",
-      "snapshotId": "HWS-15a4a3d853e6dc43",
-      "eventId": "EV-470c66c0e334794e",
-      "eventIds": [
-        "EV-470c66c0e334794e"
-      ],
-      "dataDate": "2026-08-26",
-      "date": "2026-08-26",
-      "title": "OpenAI",
-      "subject": "OpenAI",
-      "productNames": [],
-      "hardwareType": "robot",
-      "factTypes": [
-        "product"
-      ],
-      "latestValues": {
-        "product": {
-          "metric_value": "",
-          "unit": "",
-          "fact_ref": "HWF-d3cd622a9718e3de"
-        }
-      },
-      "factCount": 1,
-      "snapshotCount": 1,
-      "changes": [],
-      "capacityFacts": [],
-      "supplyFacts": [],
-      "specificationFacts": [
-        {
-          "data_date": "2026-08-26",
-          "hardware_fact_id": "HWF-d3cd622a9718e3de",
-          "fact_type": "product",
-          "observed_at": "2026-08-26T01:24:47.000Z",
-          "subject_entity_id": "EN-7d3194f79e645c42",
-          "subject_name": "OpenAI",
-          "product_entity_ids": [],
-          "product_names": [],
-          "component_type": "robot",
-          "metric_value": "",
-          "unit": "",
-          "source_quote": "被辣椒狙击同一天，英伟达发布了Jetson Orin Nano 2机器人电脑。",
-          "event_refs": [
-            "EV-470c66c0e334794e"
-          ],
-          "claim_ref": "CL-00efc0ca74efdd9d",
-          "source_refs": [
-            "SA-d461f990f0705875"
-          ],
-          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-08-26/hardware-facts.json"
-        }
-      ],
-      "capexFacts": [],
-      "tags": [],
-      "sourceUrl": "https://qbitai.com/2026/08/479320.html",
-      "entityIds": [
-        "EN-7d3194f79e645c42",
-        "EN-8d4321d936320802"
-      ]
-    },
-    {
       "id": "HWC-a2db46289ea632cc",
       "snapshotKey": "a2db46289ea632cc",
       "snapshotId": "HWS-72984d35a77c8646",
@@ -1861003,10 +1862248,10 @@
   ],
   "monitoringFunnel": [
     {
-      "data_date": "2026-12-30",
-      "funnel_id": "LF-b00d48a24a8a45b1",
+      "data_date": "2026-12-31",
+      "funnel_id": "LF-efa2e96236ef86a8",
       "lens": "fde",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "monitoring_paths": [],
       "raw_documents": 0,
       "original_sources": 0,
@@ -1861020,32 +1862265,30 @@
         "observation_rate": 1,
         "event_conversion_rate": 1
       },
-      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-30/monitoring-funnel.json"
+      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-31/monitoring-funnel.json"
     },
     {
-      "data_date": "2026-12-30",
-      "funnel_id": "LF-1fe4e0b15a5faefa",
+      "data_date": "2026-12-31",
+      "funnel_id": "LF-a0c1dab6907eb9d3",
       "lens": "hardware",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "monitoring_paths": [],
-      "raw_documents": 15,
-      "original_sources": 15,
-      "valid_claims": 2,
-      "observations": 0,
-      "canonical_events": 2,
+      "raw_documents": 12,
+      "original_sources": 12,
+      "valid_claims": 3,
+      "observations": 1,
+      "canonical_events": 3,
       "blocker_counts": {
-        "no_source_bounded_claim": 2,
-        "event_not_ai_relevant": 8,
-        "cumulative_funding_total_not_single_round": 2,
-        "no_source_bounded_event": 1
+        "cumulative_funding_total_not_single_round": 1,
+        "event_not_ai_relevant": 8
       },
       "rates": {
         "original_source_rate": 1,
-        "valid_claim_rate": 0.13333333333333333,
-        "observation_rate": 0,
+        "valid_claim_rate": 0.25,
+        "observation_rate": 0.3333333333333333,
         "event_conversion_rate": 1
       },
-      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-30/monitoring-funnel.json"
+      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-31/monitoring-funnel.json"
     }
   ],
   "community": [

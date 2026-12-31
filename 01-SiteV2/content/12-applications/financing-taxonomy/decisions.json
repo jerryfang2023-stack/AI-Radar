@@ -45066,7 +45066,134 @@
       "provider": "deepseek",
       "model": "deepseek-flash",
       "generated_at": "2026-12-30T02:48:47.178Z"
+    },
+    "EV-a0d5712065586714": {
+      "id": "EV-a0d5712065586714",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "models",
+      "subsector_id": "general-models",
+      "product_form_id": "model-api",
+      "customer_ids": [],
+      "evidence_indices": [
+        1,
+        2
+      ],
+      "rationale": "公司以强化学习原生路线研发可持续进化的基础模型，属于基础模型赛道。",
+      "input_hash": "d1bbc31d445517127c04e4612dc603677b4021e481119d9c5cb246178e718d19",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-1b6526ab2103427a",
+          "quote": "公司以 RL-native（Reinforcement Learning-native，强化学习原生）为技术路线，研发可在真实环境中持续进化的基础模型，致力于让更多行业以更低的成本获得更强的模型能力。"
+        },
+        {
+          "source_id": "FISRC-2bd32a4637a26704",
+          "quote": "赛砥英科采用 RL-native 路线，即使用强化学习贯穿模型训练、推理到端侧部署各环节：模型在真实环境中反复交互，自主生成训练数据并获取可验证反馈；训练任务随模型能力变化动态调整，形成持续进化的闭环。"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-31T00:56:11.688Z"
+    },
+    "EV-35fc0e1d41b5060b": {
+      "id": "EV-35fc0e1d41b5060b",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "industry",
+      "subsector_id": "life-sciences",
+      "product_form_id": "",
+      "customer_ids": [],
+      "evidence_indices": [
+        0,
+        2,
+        4
+      ],
+      "rationale": "核心业务为基于生成式 AI 蛋白设计的抗衰药物与健康产品研发平台，属生命科学行业 AI。",
+      "input_hash": "f2107a3229b5179a5b7f048839de9c0f8b3fc1b54f8c3299b87d9baba0ef4e6a",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-d23c8ee6d6927895",
+          "quote": "广东省焕元生物科技有限责任公司（Foundry BioSciences，下称“Foundry Bio”） 由来自MIT、Princeton、Harvard 的顶 尖科学家创立，是一个基于生成式 AI 蛋白设计赋能抗衰产品与药物研发的技术平台。"
+        },
+        {
+          "source_id": "FISRC-d23c8ee6d6927895",
+          "quote": "依托自主研发的ProTEUS 平台，Foundry Bio 构建了从 AI 设计、实验验证到数据反馈的研发闭环，以目标功能为起点，加速具有特定功能的蛋白质与多肽的设计与开发。"
+        },
+        {
+          "source_id": "FISRC-d23c8ee6d6927895",
+          "quote": "核心业务包括AI 蛋白质计算、消费级健康产品、抗衰老药物及开放合作平台。"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-31T00:56:11.688Z"
+    },
+    "EV-f52257e306f03a2b": {
+      "id": "EV-f52257e306f03a2b",
+      "scope": "excluded",
+      "exclusion_reason": "not_ai_business",
+      "sector_id": "",
+      "subsector_id": "",
+      "product_form_id": "",
+      "customer_ids": [],
+      "evidence_indices": [
+        2,
+        4,
+        6
+      ],
+      "rationale": "主营干法超级电容、锂电干法电极与覆铜板材料，证据未显示 AI 业务。",
+      "input_hash": "f86960dc0c26f53bd8717977c11cee26cfc2691084e82785c1c093894f484e7f",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-50f9870d315b56ad",
+          "quote": "干法超级电容凭借高功率、快速响应和高频次循环等优势，已应用于电网调频等场景。"
+        },
+        {
+          "source_id": "FISRC-f8953a50e5abe128",
+          "quote": "清研电子基于粉体成膜技术的锂电干法电极具有多方面优势。"
+        },
+        {
+          "source_id": "FISRC-50f9870d315b56ad",
+          "quote": "目前，清研电子形成了以粉体成膜技术为核心，向超级电容、锂电干法、PTFE基高端覆铜板三大方向延伸的“一核三元”产业布局。"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-31T00:56:11.688Z"
+    },
+    "EV-d00475fccf498e50": {
+      "id": "EV-d00475fccf498e50",
+      "scope": "review",
+      "exclusion_reason": "",
+      "sector_id": "",
+      "subsector_id": "",
+      "product_form_id": "",
+      "customer_ids": [],
+      "evidence_indices": [
+        1,
+        2,
+        5
+      ],
+      "rationale": "同时交付作物生长垂类模型、智慧农业平台与农业特种机器人，主营边界不清需复核。",
+      "input_hash": "9eb0fa8ac5da6e7f4edfb942da543433e43e4d6a2186df6384cbd3e6e2ed9426",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-2b6ec66733f38ae9",
+          "quote": "麦麦科技集团总部位于北京中关村，2019年由李楠创立，聚焦“AI+农业”并自主研发作物生长垂类模型"
+        },
+        {
+          "source_id": "FISRC-10ac2e5698876528",
+          "quote": "麦麦科技自主研发了作物生长垂类模型，并将其与特种机器人结合，赋予机器人复杂农田环境感知、自主决策和精准执行能力。"
+        },
+        {
+          "source_id": "FISRC-75f71e049b4973c2",
+          "quote": "构建超级大脑·智慧农业大数据平台。该系统基于信息感知层、数据处理层和智能分析层的三层架构，对农业全域全产业链的数据进行收集、处理、加工、分析和应用"
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2026-12-31T00:56:11.688Z"
     }
   },
-  "generated_at": "2026-12-30T02:48:47.178Z"
+  "generated_at": "2026-12-31T00:56:11.688Z"
 }

@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-30",
-    "currentDate": "2026-12-30",
-    "eventCount": 4807,
+    "latestDataDate": "2026-12-31",
+    "currentDate": "2026-12-31",
+    "eventCount": 4815,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,23 +61,30 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 0,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
-      "CN"
+      "CN",
+      "GLOBAL"
     ],
     "china_market_activity_count": 1,
     "china_market_company_count": 1,
     "first_disclosed_at": "2026-06-26",
-    "latest_disclosed_at": "2026-06-26",
+    "latest_disclosed_at": "2026-12-30",
     "role_counts": {
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
-      "angel"
+      "angel",
+      "undisclosed"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-9b1b09cba3095d9a",
+        "canonical_entity_id": "",
+        "name": "广东省焕元生物科技有限责任公司（Foundry BioSciences）"
+      },
       {
         "entity_id": "EN-f0a77f08b0db14ab",
         "canonical_entity_id": "EN-f0a77f08b0db14ab",
@@ -85,6 +92,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-eec98586cfa9b017",
+        "funding_insight_id": "FI-a8dc7c8c0d085132",
+        "event_ids": [
+          "EV-35fc0e1d41b5060b"
+        ],
+        "company_entity_id": "EN-9b1b09cba3095d9a",
+        "company_canonical_entity_id": "",
+        "company_name": "广东省焕元生物科技有限责任公司（Foundry BioSciences）",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "千万美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 10000000,
+          "min_value": 10000000,
+          "max_value": 10000000,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "千万美元"
+        },
+        "announced_at": "2026-12-30",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-d23c8ee6d6927895",
+            "source_url": "https://news.pedaily.cn/202612/573855.shtml",
+            "source_title": "Foundry Bio完成新一轮千万美元级融资，布局 AI 蛋白质设计与长寿科学",
+            "source_content_hash": "ba6c1a58dac6f9c9ebd4645ccaeba80a21b00e487aec6d664f0c40120aba1e56",
+            "quote": "由云启资本领投，百度风投、医疗专业基金、产业资本及老股东共同跟投。",
+            "quote_hash": "d9565cca3b8819f0635bf6674b0aad3e4382eafcf9f8e72a2633eb24b1f9ac97"
+          }
+        ]
+      },
       {
         "activity_id": "IA-78fd5c116bd879dc",
         "funding_insight_id": "FI-2a47fffabd6bfe6b",
@@ -127,6 +174,14 @@
       }
     ],
     "evidence": [
+      {
+        "source_id": "FISRC-d23c8ee6d6927895",
+        "source_url": "https://news.pedaily.cn/202612/573855.shtml",
+        "source_title": "Foundry Bio完成新一轮千万美元级融资，布局 AI 蛋白质设计与长寿科学",
+        "source_content_hash": "ba6c1a58dac6f9c9ebd4645ccaeba80a21b00e487aec6d664f0c40120aba1e56",
+        "quote": "由云启资本领投，百度风投、医疗专业基金、产业资本及老股东共同跟投。",
+        "quote_hash": "d9565cca3b8819f0635bf6674b0aad3e4382eafcf9f8e72a2633eb24b1f9ac97"
+      },
       {
         "source_id": "FISRC-aad97c1f07ceb5c6",
         "source_url": "https://www.sohu.com/a/1041806074_120109837",
@@ -198,6 +253,10 @@
           "source_id": "bv_about"
         },
         {
+          "description": "融资来源记录：广东省焕元生物科技有限责任公司（Foundry BioSciences） · 轮次未披露 · 2026-12-30 · 本轮参投 · 千万美元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-d23c8ee6d6927895"
+        },
+        {
           "description": "融资来源记录：欧拉万象 · 天使轮 · 2026-06-26 · 本轮参投 · 超过亿元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-aad97c1f07ceb5c6"
         }
@@ -235,6 +294,14 @@
           "source_content_hash": "530711d532083b7f",
           "quote": "BV百度风投是由百度集团于 2017 年发起设立的独立风险投资机构。机构创立伊始便聚焦人工智能，投资方向覆盖 AIGC、具身智能、自动驾驶、先进计算、生命科学等领域。旗下管理多支双币基金，全球累计投资 200 余家企业。商业计划书投递 bp@baidu-ventures.com，简历投递 hr@baidu-ventures.com。",
           "quote_hash": "530711d532083b7fad610c3dba95897713fa15d88d7a4e814f46e0bc20130d20"
+        },
+        {
+          "source_id": "FISRC-d23c8ee6d6927895",
+          "source_url": "https://news.pedaily.cn/202612/573855.shtml",
+          "source_title": "Foundry Bio完成新一轮千万美元级融资，布局 AI 蛋白质设计与长寿科学",
+          "source_content_hash": "ba6c1a58dac6f9c9ebd4645ccaeba80a21b00e487aec6d664f0c40120aba1e56",
+          "quote": "由云启资本领投，百度风投、医疗专业基金、产业资本及老股东共同跟投。",
+          "quote_hash": "d9565cca3b8819f0635bf6674b0aad3e4382eafcf9f8e72a2633eb24b1f9ac97"
         },
         {
           "source_id": "FISRC-aad97c1f07ceb5c6",
