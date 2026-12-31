@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-30",
-    "currentDate": "2026-12-30",
-    "eventCount": 4807,
+    "latestDataDate": "2026-12-31",
+    "currentDate": "2026-12-31",
+    "eventCount": 4815,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -62,16 +62,18 @@
     "classification_confidence": "unverified",
     "collection_status": "evidence_backed",
     "current_round_count": 2,
-    "historical_or_ambiguous_count": 0,
+    "historical_or_ambiguous_count": 1,
     "portfolio_company_count": 1,
     "market_regions": [
-      "CN"
+      "CN",
+      "GLOBAL"
     ],
     "china_market_activity_count": 2,
     "china_market_company_count": 1,
     "first_disclosed_at": "2026-04-02",
     "latest_disclosed_at": "2026-06-30",
     "role_counts": {
+      "historical_or_ambiguous": 1,
       "participant": 2
     },
     "round_codes": [
@@ -165,6 +167,38 @@
             "quote_hash": "0c14b8843933f41cc84f45cbaf90abc591001d889abe47c8f6e6323f14015b83"
           }
         ]
+      },
+      {
+        "activity_id": "IA-00f3ec90c9348541",
+        "funding_insight_id": "FI-a8dc7c8c0d085132",
+        "event_ids": [
+          "EV-35fc0e1d41b5060b"
+        ],
+        "company_entity_id": "EN-9b1b09cba3095d9a",
+        "company_canonical_entity_id": "",
+        "company_name": "广东省焕元生物科技有限责任公司（Foundry BioSciences）",
+        "round": "历史轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "",
+        "amount_original": "",
+        "amount_normalized": null,
+        "announced_at": "",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "unknown",
+        "scope": "historical_or_ambiguous",
+        "role": "Pre-Seed 轮参投",
+        "role_code": "historical_or_ambiguous",
+        "evidence": [
+          {
+            "source_id": "FISRC-c1dd8bd72e9ee7bb",
+            "source_url": "https://www.xtalpi.com/%E6%99%B6%E6%B3%B0%E7%A7%91%E6%8A%80%E6%8A%95%E8%B5%84mit%E9%A1%B6%E5%B0%96%E5%9B%A2%E9%98%9Ffoundry-bio%EF%BC%8C%E7%94%9F%E6%88%90%E5%BC%8Fai%E9%87%8D%E5%A1%91%E4%B8%87%E4%BA%BF%E6%8A%97%E8%A1%B0",
+            "source_title": "晶泰科技投资MIT顶尖团队Foundry Bio，生成式AI重塑万亿抗衰市场",
+            "source_content_hash": "1fd9eb0450b12eec",
+            "quote": "本轮融资总额数千万人民币，由晶泰科技领投，Taihill Venture、雅亿资本等多家专业投资机构联合参与。",
+            "quote_hash": "95bcd459c605bfc5a69b525522556e99e03ae81a37f14745c21595263648bbba"
+          }
+        ]
       }
     ],
     "evidence": [
@@ -183,8 +217,28 @@
         "source_content_hash": "83f7880e936b9d539c680c33d7c524450bc8c17a97caf9468f077fc6c97eab62",
         "quote": "本轮融资由国寿股权独家领投，老股东晶泰科技、雅亿资本、君联资本持续加码。",
         "quote_hash": "0c14b8843933f41cc84f45cbaf90abc591001d889abe47c8f6e6323f14015b83"
+      },
+      {
+        "source_id": "FISRC-c1dd8bd72e9ee7bb",
+        "source_url": "https://www.xtalpi.com/%E6%99%B6%E6%B3%B0%E7%A7%91%E6%8A%80%E6%8A%95%E8%B5%84mit%E9%A1%B6%E5%B0%96%E5%9B%A2%E9%98%9Ffoundry-bio%EF%BC%8C%E7%94%9F%E6%88%90%E5%BC%8Fai%E9%87%8D%E5%A1%91%E4%B8%87%E4%BA%BF%E6%8A%97%E8%A1%B0",
+        "source_title": "晶泰科技投资MIT顶尖团队Foundry Bio，生成式AI重塑万亿抗衰市场",
+        "source_content_hash": "1fd9eb0450b12eec",
+        "quote": "本轮融资总额数千万人民币，由晶泰科技领投，Taihill Venture、雅亿资本等多家专业投资机构联合参与。",
+        "quote_hash": "95bcd459c605bfc5a69b525522556e99e03ae81a37f14745c21595263648bbba"
       }
     ],
+    "translations": {
+      "zh-CN": {
+        "activities[2].role": {
+          "text": "Pre-Seed 轮参投",
+          "source_hash": "f5cb988c26f629ab8de6db933918a11722e78ee826e2af40ebf57b1b01cc710d",
+          "provider": "deepseek",
+          "model": "deepseek-v4-flash",
+          "translated_at": "2026-10-02T00:56:00.495Z",
+          "status": "translated"
+        }
+      }
+    },
     "public_profile": {
       "profile_type": "unverified",
       "identity_status": "pending_verification",
@@ -201,6 +255,10 @@
         {
           "description": "融资来源记录：耀速科技（Xellar Biosystems） · A轮 · 2026-04-02 · 本轮参投 · 超2亿元人民币。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-5dbca4d3b6550c7f"
+        },
+        {
+          "description": "融资来源记录：广东省焕元生物科技有限责任公司（Foundry BioSciences） · 历史轮次未披露 · Pre-Seed 轮参投。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-c1dd8bd72e9ee7bb"
         }
       ],
       "contacts": [],
@@ -220,6 +278,14 @@
           "source_content_hash": "83f7880e936b9d539c680c33d7c524450bc8c17a97caf9468f077fc6c97eab62",
           "quote": "本轮融资由国寿股权独家领投，老股东晶泰科技、雅亿资本、君联资本持续加码。",
           "quote_hash": "0c14b8843933f41cc84f45cbaf90abc591001d889abe47c8f6e6323f14015b83"
+        },
+        {
+          "source_id": "FISRC-c1dd8bd72e9ee7bb",
+          "source_url": "https://www.xtalpi.com/%E6%99%B6%E6%B3%B0%E7%A7%91%E6%8A%80%E6%8A%95%E8%B5%84mit%E9%A1%B6%E5%B0%96%E5%9B%A2%E9%98%9Ffoundry-bio%EF%BC%8C%E7%94%9F%E6%88%90%E5%BC%8Fai%E9%87%8D%E5%A1%91%E4%B8%87%E4%BA%BF%E6%8A%97%E8%A1%B0",
+          "source_title": "晶泰科技投资MIT顶尖团队Foundry Bio，生成式AI重塑万亿抗衰市场",
+          "source_content_hash": "1fd9eb0450b12eec",
+          "quote": "本轮融资总额数千万人民币，由晶泰科技领投，Taihill Venture、雅亿资本等多家专业投资机构联合参与。",
+          "quote_hash": "95bcd459c605bfc5a69b525522556e99e03ae81a37f14745c21595263648bbba"
         }
       ],
       "last_verified_at": "2026-09-28"

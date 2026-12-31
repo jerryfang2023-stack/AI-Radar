@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-30",
-    "currentDate": "2026-12-30",
-    "eventCount": 4807,
+    "latestDataDate": "2026-12-31",
+    "currentDate": "2026-12-31",
+    "eventCount": 4815,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -130,6 +130,7 @@
       "EV-09b8a8e4ed03dd7f",
       "EV-419ddb2d5cfc799a",
       "EV-60366423eaa67216",
+      "EV-508c7b8df14f86c9",
       "EV-2a6efefa4e5ec631",
       "EV-8ae771f26c02f7c4",
       "EV-a1aea4a04b9e51c7",
@@ -251,7 +252,7 @@
     ],
     "hardwareIds": [],
     "firstSeen": "2025-09-16",
-    "lastSeen": "2026-10-07"
+    "lastSeen": "2026-12-31"
   },
   "events": [
     {
@@ -23603,6 +23604,154 @@
       "publisher": "Tech.eu"
     },
     {
+      "id": "EV-508c7b8df14f86c9",
+      "dataDate": "2026-12-31",
+      "date": "2026-12-30",
+      "updatedDate": "2026-12-30",
+      "eventType": "deployment",
+      "eventTypeLabel": "部署",
+      "eventGroup": "部署与案例",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "OpenAI 押注的 1X NEO 机器人终于交付，但首批用户仅限团队亲友",
+      "originalTitle": "",
+      "subject": "1X",
+      "action": "deployment",
+      "object": "NEO 家用机器人首批交付",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [
+          {
+            "dimensionId": "product_form",
+            "dimensionName": "产品形态",
+            "id": "robotic_system",
+            "name": "机器人系统",
+            "entityIds": [
+              "EN-7d3194f79e645c42"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "use_case": [
+          {
+            "dimensionId": "use_case",
+            "dimensionName": "应用场景",
+            "id": "physical_automation",
+            "name": "物理自动化",
+            "entityIds": [
+              "EN-7d3194f79e645c42"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": [
+          {
+            "dimensionId": "target_user",
+            "dimensionName": "目标用户",
+            "id": "consumer",
+            "name": "个人用户",
+            "entityIds": [
+              "EN-7d3194f79e645c42"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ]
+      },
+      "classifications": [
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "robotic_system",
+          "name": "机器人系统",
+          "entityIds": [
+            "EN-7d3194f79e645c42"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "physical_automation",
+          "name": "物理自动化",
+          "entityIds": [
+            "EN-7d3194f79e645c42"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "target_user",
+          "dimensionName": "目标用户",
+          "id": "consumer",
+          "name": "个人用户",
+          "entityIds": [
+            "EN-7d3194f79e645c42"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "product_form",
+          "dimensionName": "产品形态",
+          "id": "robotic_system",
+          "name": "机器人系统",
+          "entityIds": [
+            "EN-7d3194f79e645c42"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "use_case",
+          "dimensionName": "应用场景",
+          "id": "physical_automation",
+          "name": "物理自动化",
+          "entityIds": [
+            "EN-7d3194f79e645c42"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "target_user",
+          "dimensionName": "目标用户",
+          "id": "consumer",
+          "name": "个人用户",
+          "entityIds": [
+            "EN-7d3194f79e645c42"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-7d3194f79e645c42"
+      ],
+      "entityNames": [
+        "OpenAI"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.ithome.com/1/050/017.htm",
+      "publisher": "www.ithome.com"
+    },
+    {
       "id": "EV-2a6efefa4e5ec631",
       "dataDate": "2026-09-17",
       "date": "2026-09-16",
@@ -28597,6 +28746,7 @@
         "EV-ef1de880e4ef9f75",
         "EV-acdeebead5324344",
         "EV-68d5a02e5213b43c",
+        "EV-508c7b8df14f86c9",
         "EV-da26b43d3924136e",
         "EV-96b70ec91c60db68",
         "EV-2bb9ea947e9541c3",
@@ -29117,12 +29267,14 @@
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
         "TX-use_case-research_discovery",
+        "TX-use_case-physical_automation",
         "TX-technology-speech_audio",
         "TX-use_case-content_creation",
         "TX-technology-open_weights",
         "TX-industry-legal_services",
         "TX-target_user-business_user",
         "TX-target_user-developer",
+        "TX-product_form-robotic_system",
         "TX-target_user-researcher",
         "TX-target_user-consumer",
         "TX-industry-aerospace_defense",
@@ -29172,7 +29324,7 @@
         "EN-b9db1ff13ae8496e"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2026-12-31"
     },
     {
       "id": "EN-f0a77f08b0db14ab",
@@ -31603,6 +31755,79 @@
     }
   ],
   "hardwareCatalog": [
+    {
+      "id": "HWC-09a5c6ab3383a14f",
+      "snapshotKey": "09a5c6ab3383a14f",
+      "snapshotId": "HWS-07693e29a2bb55e1",
+      "eventId": "EV-508c7b8df14f86c9",
+      "eventIds": [
+        "EV-508c7b8df14f86c9",
+        "EV-470c66c0e334794e"
+      ],
+      "dataDate": "2026-12-31",
+      "date": "2026-12-31",
+      "title": "OpenAI",
+      "subject": "OpenAI",
+      "productNames": [],
+      "hardwareType": "robot",
+      "factTypes": [
+        "shipment_deployment",
+        "product"
+      ],
+      "latestValues": {
+        "shipment_deployment": {
+          "metric_value": "",
+          "unit": "",
+          "fact_ref": "HWF-ab105fb1f8b1f9b3"
+        }
+      },
+      "factCount": 1,
+      "snapshotCount": 2,
+      "changes": [
+        {
+          "date": "2026-12-31",
+          "previousDate": "2026-08-26",
+          "snapshotId": "HWS-07693e29a2bb55e1",
+          "previousSnapshotId": "HWS-15a4a3d853e6dc43",
+          "changedFacts": [
+            "shipment_deployment"
+          ]
+        }
+      ],
+      "capacityFacts": [],
+      "supplyFacts": [
+        {
+          "data_date": "2026-12-31",
+          "hardware_fact_id": "HWF-ab105fb1f8b1f9b3",
+          "fact_type": "shipment_deployment",
+          "observed_at": "2026-12-30",
+          "subject_entity_id": "EN-7d3194f79e645c42",
+          "subject_name": "OpenAI",
+          "product_entity_ids": [],
+          "product_names": [],
+          "component_type": "robot",
+          "metric_value": "",
+          "unit": "",
+          "source_quote": "获得 OpenAI 投资的人形机器人初创公司 1X 已开始交付其家用机器人 NEO，不过首批用户并非普通消费者，而是公司团队成员的亲友。",
+          "event_refs": [
+            "EV-508c7b8df14f86c9"
+          ],
+          "claim_ref": "CL-7ad8e20ffd6dc3b3",
+          "source_refs": [
+            "SA-01dc2fbb73ae87e1"
+          ],
+          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-31/hardware-facts.json"
+        }
+      ],
+      "specificationFacts": [],
+      "capexFacts": [],
+      "tags": [],
+      "sourceUrl": "https://www.ithome.com/1/050/017.htm",
+      "entityIds": [
+        "EN-7d3194f79e645c42",
+        "EN-8d4321d936320802"
+      ]
+    },
     {
       "id": "HWC-d6c55514529fd217",
       "snapshotKey": "d6c55514529fd217",

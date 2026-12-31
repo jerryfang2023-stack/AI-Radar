@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-30",
-    "currentDate": "2026-12-30",
-    "eventCount": 4807,
+    "latestDataDate": "2026-12-31",
+    "currentDate": "2026-12-31",
+    "eventCount": 4815,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -3766,6 +3766,79 @@
     }
   ],
   "hardwareCatalog": [
+    {
+      "id": "HWC-09a5c6ab3383a14f",
+      "snapshotKey": "09a5c6ab3383a14f",
+      "snapshotId": "HWS-07693e29a2bb55e1",
+      "eventId": "EV-508c7b8df14f86c9",
+      "eventIds": [
+        "EV-508c7b8df14f86c9",
+        "EV-470c66c0e334794e"
+      ],
+      "dataDate": "2026-12-31",
+      "date": "2026-12-31",
+      "title": "OpenAI",
+      "subject": "OpenAI",
+      "productNames": [],
+      "hardwareType": "robot",
+      "factTypes": [
+        "shipment_deployment",
+        "product"
+      ],
+      "latestValues": {
+        "shipment_deployment": {
+          "metric_value": "",
+          "unit": "",
+          "fact_ref": "HWF-ab105fb1f8b1f9b3"
+        }
+      },
+      "factCount": 1,
+      "snapshotCount": 2,
+      "changes": [
+        {
+          "date": "2026-12-31",
+          "previousDate": "2026-08-26",
+          "snapshotId": "HWS-07693e29a2bb55e1",
+          "previousSnapshotId": "HWS-15a4a3d853e6dc43",
+          "changedFacts": [
+            "shipment_deployment"
+          ]
+        }
+      ],
+      "capacityFacts": [],
+      "supplyFacts": [
+        {
+          "data_date": "2026-12-31",
+          "hardware_fact_id": "HWF-ab105fb1f8b1f9b3",
+          "fact_type": "shipment_deployment",
+          "observed_at": "2026-12-30",
+          "subject_entity_id": "EN-7d3194f79e645c42",
+          "subject_name": "OpenAI",
+          "product_entity_ids": [],
+          "product_names": [],
+          "component_type": "robot",
+          "metric_value": "",
+          "unit": "",
+          "source_quote": "获得 OpenAI 投资的人形机器人初创公司 1X 已开始交付其家用机器人 NEO，不过首批用户并非普通消费者，而是公司团队成员的亲友。",
+          "event_refs": [
+            "EV-508c7b8df14f86c9"
+          ],
+          "claim_ref": "CL-7ad8e20ffd6dc3b3",
+          "source_refs": [
+            "SA-01dc2fbb73ae87e1"
+          ],
+          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-31/hardware-facts.json"
+        }
+      ],
+      "specificationFacts": [],
+      "capexFacts": [],
+      "tags": [],
+      "sourceUrl": "https://www.ithome.com/1/050/017.htm",
+      "entityIds": [
+        "EN-7d3194f79e645c42",
+        "EN-8d4321d936320802"
+      ]
+    },
     {
       "id": "HWC-05dc9b418e4d2645",
       "snapshotKey": "05dc9b418e4d2645",
@@ -14754,67 +14827,6 @@
       ]
     },
     {
-      "id": "HWC-09a5c6ab3383a14f",
-      "snapshotKey": "09a5c6ab3383a14f",
-      "snapshotId": "HWS-15a4a3d853e6dc43",
-      "eventId": "EV-470c66c0e334794e",
-      "eventIds": [
-        "EV-470c66c0e334794e"
-      ],
-      "dataDate": "2026-08-26",
-      "date": "2026-08-26",
-      "title": "OpenAI",
-      "subject": "OpenAI",
-      "productNames": [],
-      "hardwareType": "robot",
-      "factTypes": [
-        "product"
-      ],
-      "latestValues": {
-        "product": {
-          "metric_value": "",
-          "unit": "",
-          "fact_ref": "HWF-d3cd622a9718e3de"
-        }
-      },
-      "factCount": 1,
-      "snapshotCount": 1,
-      "changes": [],
-      "capacityFacts": [],
-      "supplyFacts": [],
-      "specificationFacts": [
-        {
-          "data_date": "2026-08-26",
-          "hardware_fact_id": "HWF-d3cd622a9718e3de",
-          "fact_type": "product",
-          "observed_at": "2026-08-26T01:24:47.000Z",
-          "subject_entity_id": "EN-7d3194f79e645c42",
-          "subject_name": "OpenAI",
-          "product_entity_ids": [],
-          "product_names": [],
-          "component_type": "robot",
-          "metric_value": "",
-          "unit": "",
-          "source_quote": "被辣椒狙击同一天，英伟达发布了Jetson Orin Nano 2机器人电脑。",
-          "event_refs": [
-            "EV-470c66c0e334794e"
-          ],
-          "claim_ref": "CL-00efc0ca74efdd9d",
-          "source_refs": [
-            "SA-d461f990f0705875"
-          ],
-          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-08-26/hardware-facts.json"
-        }
-      ],
-      "capexFacts": [],
-      "tags": [],
-      "sourceUrl": "https://qbitai.com/2026/08/479320.html",
-      "entityIds": [
-        "EN-7d3194f79e645c42",
-        "EN-8d4321d936320802"
-      ]
-    },
-    {
       "id": "HWC-a2db46289ea632cc",
       "snapshotKey": "a2db46289ea632cc",
       "snapshotId": "HWS-72984d35a77c8646",
@@ -22549,29 +22561,27 @@
   ],
   "monitoringFunnel": [
     {
-      "data_date": "2026-12-30",
-      "funnel_id": "LF-1fe4e0b15a5faefa",
+      "data_date": "2026-12-31",
+      "funnel_id": "LF-a0c1dab6907eb9d3",
       "lens": "hardware",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "monitoring_paths": [],
-      "raw_documents": 15,
-      "original_sources": 15,
-      "valid_claims": 2,
-      "observations": 0,
-      "canonical_events": 2,
+      "raw_documents": 12,
+      "original_sources": 12,
+      "valid_claims": 3,
+      "observations": 1,
+      "canonical_events": 3,
       "blocker_counts": {
-        "no_source_bounded_claim": 2,
-        "event_not_ai_relevant": 8,
-        "cumulative_funding_total_not_single_round": 2,
-        "no_source_bounded_event": 1
+        "cumulative_funding_total_not_single_round": 1,
+        "event_not_ai_relevant": 8
       },
       "rates": {
         "original_source_rate": 1,
-        "valid_claim_rate": 0.13333333333333333,
-        "observation_rate": 0,
+        "valid_claim_rate": 0.25,
+        "observation_rate": 0.3333333333333333,
         "event_conversion_rate": 1
       },
-      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-30/monitoring-funnel.json"
+      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-31/monitoring-funnel.json"
     }
   ]
 }

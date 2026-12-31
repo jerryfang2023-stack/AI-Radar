@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-30",
-    "currentDate": "2026-12-30",
-    "eventCount": 4807,
+    "latestDataDate": "2026-12-31",
+    "currentDate": "2026-12-31",
+    "eventCount": 4815,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,18 +61,20 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 6,
+    "current_round_count": 7,
     "historical_or_ambiguous_count": 4,
-    "portfolio_company_count": 6,
+    "portfolio_company_count": 7,
     "market_regions": [
-      "CN"
+      "CN",
+      "GLOBAL"
     ],
     "china_market_activity_count": 6,
     "china_market_company_count": 6,
     "first_disclosed_at": "2026-07-14",
-    "latest_disclosed_at": "2026-11-18",
+    "latest_disclosed_at": "2026-12-30",
     "role_counts": {
       "historical_or_ambiguous": 4,
+      "lead": 1,
       "other_current_round": 1,
       "participant": 5
     },
@@ -87,6 +89,11 @@
         "entity_id": "EN-9016c2842633a955",
         "canonical_entity_id": "",
         "name": "观壹智能"
+      },
+      {
+        "entity_id": "EN-9b1b09cba3095d9a",
+        "canonical_entity_id": "",
+        "name": "广东省焕元生物科技有限责任公司（Foundry BioSciences）"
       },
       {
         "entity_id": "EN-670f7279903a5551",
@@ -115,6 +122,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-4a68c1d91eb00cdb",
+        "funding_insight_id": "FI-a8dc7c8c0d085132",
+        "event_ids": [
+          "EV-35fc0e1d41b5060b"
+        ],
+        "company_entity_id": "EN-9b1b09cba3095d9a",
+        "company_canonical_entity_id": "",
+        "company_name": "广东省焕元生物科技有限责任公司（Foundry BioSciences）",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "千万美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 10000000,
+          "min_value": 10000000,
+          "max_value": 10000000,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "千万美元"
+        },
+        "announced_at": "2026-12-30",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-d23c8ee6d6927895",
+            "source_url": "https://news.pedaily.cn/202612/573855.shtml",
+            "source_title": "Foundry Bio完成新一轮千万美元级融资，布局 AI 蛋白质设计与长寿科学",
+            "source_content_hash": "ba6c1a58dac6f9c9ebd4645ccaeba80a21b00e487aec6d664f0c40120aba1e56",
+            "quote": "由云启资本领投，百度风投、医疗专业基金、产业资本及老股东共同跟投。",
+            "quote_hash": "d9565cca3b8819f0635bf6674b0aad3e4382eafcf9f8e72a2633eb24b1f9ac97"
+          }
+        ]
+      },
       {
         "activity_id": "IA-31bceee7add7df86",
         "funding_insight_id": "FI-7c9d6b176d1ad54e",
@@ -488,6 +535,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-d23c8ee6d6927895",
+        "source_url": "https://news.pedaily.cn/202612/573855.shtml",
+        "source_title": "Foundry Bio完成新一轮千万美元级融资，布局 AI 蛋白质设计与长寿科学",
+        "source_content_hash": "ba6c1a58dac6f9c9ebd4645ccaeba80a21b00e487aec6d664f0c40120aba1e56",
+        "quote": "由云启资本领投，百度风投、医疗专业基金、产业资本及老股东共同跟投。",
+        "quote_hash": "d9565cca3b8819f0635bf6674b0aad3e4382eafcf9f8e72a2633eb24b1f9ac97"
+      },
+      {
         "source_id": "FISRC-67d4fce9cfc7ae67",
         "source_url": "https://news.pedaily.cn/202611/572052.shtml",
         "source_title": "观壹智能完成数亿元融资，加速生命智能基础模型研发",
@@ -648,16 +703,16 @@
           "source_id": "yunqi_official_about"
         },
         {
+          "description": "融资来源记录：广东省焕元生物科技有限责任公司（Foundry BioSciences） · 轮次未披露 · 2026-12-30 · 本轮领投 · 千万美元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-d23c8ee6d6927895"
+        },
+        {
           "description": "融资来源记录：观壹智能 · 轮次未披露 · 2026-11-18 · 本轮参投 · 数亿元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-67d4fce9cfc7ae67"
         },
         {
           "description": "融资来源记录：智子光垣 · 种子轮 · 2026-11-03 · 本轮参投 · 数亿元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-1b53637be8245762"
-        },
-        {
-          "description": "融资来源记录：索格智算 · 天使轮 · 2026-09-24 · 本轮参投 · 数千万元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-83520370495890c1"
         }
       ],
       "contacts": [
@@ -709,6 +764,14 @@
           "quote_hash": "af232b342a2eb27cfed34c138513122bd587c2c9f9eee0df32d2748d80cd24ac"
         },
         {
+          "source_id": "FISRC-d23c8ee6d6927895",
+          "source_url": "https://news.pedaily.cn/202612/573855.shtml",
+          "source_title": "Foundry Bio完成新一轮千万美元级融资，布局 AI 蛋白质设计与长寿科学",
+          "source_content_hash": "ba6c1a58dac6f9c9ebd4645ccaeba80a21b00e487aec6d664f0c40120aba1e56",
+          "quote": "由云启资本领投，百度风投、医疗专业基金、产业资本及老股东共同跟投。",
+          "quote_hash": "d9565cca3b8819f0635bf6674b0aad3e4382eafcf9f8e72a2633eb24b1f9ac97"
+        },
+        {
           "source_id": "FISRC-67d4fce9cfc7ae67",
           "source_url": "https://news.pedaily.cn/202611/572052.shtml",
           "source_title": "观壹智能完成数亿元融资，加速生命智能基础模型研发",
@@ -723,14 +786,6 @@
           "source_content_hash": "5b6d4759a0a315447609d3c35b687beb1cb4e3a7f12e1d7cfe5cb57af27b0915",
           "quote": "投资方包括海桐国际创新中心、云启资本、国泰海通、险峰长青、原子创投、同鑫资本和上海交通大学AI未来基金。",
           "quote_hash": "52640585a86324ff9b26c889c128a4c0960ae2ed8fb06e6c857f8a2ee1a886b8"
-        },
-        {
-          "source_id": "FISRC-83520370495890c1",
-          "source_url": "https://elsewhere.news/zh/yunqipartners/yunqi-capital-backs-suoge-zhizhis-angel-round-to-accelerate-",
-          "source_title": "云启参投「索格智算」天使轮，加速 AI 新材料产业化落地｜云启伙伴",
-          "source_content_hash": "a6da33b4652ddb97df643bdae633246d28328ba87f01806a4ba2b0a1da8b556e",
-          "quote": "本轮由复星创富领投、南通产控思源人工智能先导基金、云启资本、中赢创投跟投，紫竹科投等老股东追加投资。",
-          "quote_hash": "5f0d0cd5b7bb119975962787a9a75decbb6aa99561bdfa941791e49e4a06fa7d"
         }
       ],
       "last_verified_at": "2026-09-25",
