@@ -168,3 +168,20 @@ test('annual IPO and financing records are separate items, even when page counte
  assert.equal(check('Example raises $5 billion and sets new records in 2026', body).accepted, true);
  assert.equal(check('Largest funding round of 2026 for Example', body).accepted, true);
 });
+
+test('USD magnitude wording survives extraction without becoming an exact amount',()=>{
+ for(const amount of ['千万美元级','亿美元级别']){
+  const value=canonicalFundingEventAmount({...event,metrics:['千万美元']},[claim('示例科技完成'+amount+'种子轮融资。')]);
+  assert.equal(value,amount);
+  const normalized=normalizeFundingAmount(value);
+  assert.equal(normalized.status,'approximate');
+  assert.equal(normalized.currency,'USD');
+  assert.equal(normalized.value,amount.startsWith('千万')?1e7:1e8);
+  assert.equal(normalized.display_zh,amount);
+  assert.equal(normalized.min_value,null);
+  assert.equal(normalized.max_value,null);
+ }
+ assert.equal(normalizeFundingAmount('千万美元').status,'exact');
+ assert.equal(normalizeFundingAmount('数千万美元').status,'range');
+ assert.equal(normalizeFundingAmount('数千万美元级').status,'range');
+});

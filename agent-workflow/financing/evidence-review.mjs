@@ -40,6 +40,11 @@ export function applyFinancingEvidenceReview(input,registry={version:'FINANCING-
    const before=rollback?patch.after:patch.before,after=rollback?patch.before:patch.after;
    if(!same(c.financing[key],before)&&!same(c.financing[key],after))throw Error('review_precondition_changed:'+row.event_id+':'+key);
    if(!same(c.financing[key],after))changes.push({event_id:row.event_id,card_id:c.funding_insight_id,field:key,old_value:c.financing[key],new_value:after,reason:row.reason,reviewed_at:row.reviewed_at,source_ids:row.sources.filter(s=>s.purpose==='current_round').map(s=>s.source_id)});
+   if(key==='amount' && row.sync_disclosure_amount===true){
+    const matches=(c.financing.disclosures||[]).filter(d=>d.event_id===row.event_id);
+    if(matches.length!==1 || ![before,after].includes(matches[0].amount))throw Error('review_disclosure_precondition_changed:'+row.event_id);
+    matches[0].amount=after;
+   }
    c.financing[key]=structuredClone(after);
   }
   if(rollback){

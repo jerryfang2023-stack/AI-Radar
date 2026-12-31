@@ -253,7 +253,13 @@ export function normalizeFundingAmount(value = "") {
       display_zh: `${fundingAmountDisplay("CNY", minValue, "exact")}–${fundingAmountDisplay("CNY", maxValue, "exact")}`,
     };
   }
-  const fuzzyUsd = compact.match(/^(数)?(百万|千万|亿)美元$/u);
+  // “千万美元级” gives the scale, without exact proceeds or explicit bounds.
+  const usdScale = compact.match(/^(百万|千万|亿)美元级$/u);
+  if (usdScale) {
+    const value = usdScale[1] === "亿" ? 1e8 : usdScale[1] === "千万" ? 1e7 : 1e6;
+    return { currency: "USD", value, min_value: null, max_value: null, unit: "base", status: "approximate", display_zh: original };
+  }
+  const fuzzyUsd = compact.match(/^(数)?(百万|千万|亿)美元(?:级)?$/u);
   if (fuzzyUsd) {
     const scale = fuzzyUsd[2] === "亿" ? 1e8 : fuzzyUsd[2] === "百万" ? 1e6 : 1e7;
     return { currency: "USD", value: fuzzyUsd[1] ? null : scale, min_value: fuzzyUsd[1] ? 2 * scale : scale,
@@ -290,7 +296,7 @@ export function normalizeFundingAmount(value = "") {
 
 function fundingAmountMentions(value = "") {
   const text = clean(value).normalize("NFKC");
-  const pattern = /(?:(?<![\d.一二三四五六七八九十百千万数])(?:数)?(?:千万|亿)美元|(?<![\d.一二三四五六七八九十百千万数])(?:数)?(?:千万元|亿元|千万|亿)(?:级别|级)?(?:人民币)?|(?:超过|超|逾|至少|接近|将近|近|约)(?:千万元|亿元|千万|亿)(?:美元|美金|欧元|英镑|日元|人民币|元)?|(?:(?<![A-Za-z])(?:AU\$|A\$|CA\$|C\$)|[$€£¥￥])\s*\d[\d,]*(?:\.\d+)?\s*(?:万亿|千万|亿|万|trillion|billion|million|thousand|[TBMK])?(?:\s*\(CAD\))?|\d[\d,]*(?:\.\d+)?\s*(?:万亿|千万|亿|万|trillion|billion|million|thousand|[TBMK])?\s*(?:Australian\s+dollars?|Canadian\s+dollars?|加拿大元|加元|澳(?:大利亚)?元|美元|美金|人民币|元人民币|欧元|英镑|日元|元|AUD|CAD|USD|CNY|RMB|EUR|GBP|JPY))/giu;
+  const pattern = /(?:(?<![\d.一二三四五六七八九十百千万数])(?:数)?(?:千万|亿)美元(?:级别|级)?|(?<![\d.一二三四五六七八九十百千万数])(?:数)?(?:千万元|亿元|千万|亿)(?:级别|级)?(?:人民币)?|(?:超过|超|逾|至少|接近|将近|近|约)(?:千万元|亿元|千万|亿)(?:美元|美金|欧元|英镑|日元|人民币|元)?|(?:(?<![A-Za-z])(?:AU\$|A\$|CA\$|C\$)|[$€£¥￥])\s*\d[\d,]*(?:\.\d+)?\s*(?:万亿|千万|亿|万|trillion|billion|million|thousand|[TBMK])?(?:\s*\(CAD\))?|\d[\d,]*(?:\.\d+)?\s*(?:万亿|千万|亿|万|trillion|billion|million|thousand|[TBMK])?\s*(?:Australian\s+dollars?|Canadian\s+dollars?|加拿大元|加元|澳(?:大利亚)?元|美元|美金|人民币|元人民币|欧元|英镑|日元|元|AUD|CAD|USD|CNY|RMB|EUR|GBP|JPY))/giu;
   const rupees = /(?:₹|\bINR\s*|\bRs\.?\s+)\d[\d,]*(?:\.\d+)?\s*(?:crores?|cr\b|lakhs?|lacs?|million|billion|thousand|[MBK]\b)?/giu;
   const explicitCurrency = /\b(?:AUD|CAD|USD|EUR|GBP|CNY|RMB|JPY)\s*\d[\d,]*(?:\.\d+)?\s*(?:billion|million|thousand|[BMK])?|数(?:十|百)万(?:美元|美金)/giu;
   const ranges = [...text.matchAll(/(?<![\d.])\d[\d,]*(?:\.\d+)?\s*(?:万亿|千万|亿|万)?\s*元?\s*(?:至|到|[-–—~～])\s*\d[\d,]*(?:\.\d+)?\s*(?:万亿|千万|亿|万)\s*元(?:人民币)?/gu)];

@@ -57,3 +57,14 @@ test('missing, uncertain and conflicting values remain explicit and are never re
  const review=structuredClone(registry);review.entries[1].conflicts=[{field:'valuation',status:'unresolved',claims:[]}];
  assert.deepEqual(applyFinancingEvidenceReview(input,review).cards.find(c=>c.company.name==='Karta AI').financing.evidence_review.conflicts,review.entries[1].conflicts);
 });
+
+test('a reviewed amount correction can follow only its own disclosure and roll back',()=>{
+ const src={source_id:'source',source_url:'https://example.org/news',content_hash:'a'.repeat(64),purpose:'current_round',supports_fields:['amount']};
+ const cards=[{triggered_by_event_id:'new',research_sources:[src],financing:{amount:'千万美元',disclosures:['new','old'].map(event_id=>({event_id,amount:'千万美元'}))}}];
+ const reviews={version:'FINANCING-EVIDENCE-REVIEW-1',entries:[{event_id:'new',sources:[src],reviewed_at:'2026-12-31',reviewer:'test',reason:'verified',sync_disclosure_amount:true,financing_changes:{amount:{before:'千万美元',after:'千万美元级'}}}]};
+ const out=applyFinancingEvidenceReview(cards,reviews).cards;
+ assert.deepEqual(out[0].financing.disclosures.map(d=>d.amount),['千万美元级','千万美元']);
+ assert.deepEqual(applyFinancingEvidenceReview(out,reviews,{rollback:true}).cards[0].financing.disclosures,cards[0].financing.disclosures);
+ out[0].financing.disclosures[0].amount='其他金额';
+ assert.throws(()=>applyFinancingEvidenceReview(out,reviews),/precondition/);
+});
