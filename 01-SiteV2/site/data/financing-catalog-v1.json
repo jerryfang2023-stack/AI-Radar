@@ -10,7 +10,7 @@
     "latest_financing_date": "2026-12-30",
     "generated_at": "2026-12-31T00:53:19.705Z",
     "card_count": 830,
-    "china_market_card_count": 175,
+    "china_market_card_count": 176,
     "duplicate_rounds_removed": 32,
     "automatic_publication": true,
     "translation_registry": {
@@ -746,7 +746,7 @@
       "as_of_date": "2026-12-31",
       "company": {
         "entity_id": "EN-9b1b09cba3095d9a",
-        "name": "广东省焕元生物科技有限责任公司（Foundry BioSciences）",
+        "name": "Foundry Bio",
         "full_name": "广东省焕元生物科技有限责任公司（Foundry BioSciences）",
         "website": "www.foundrybio.ai",
         "summary": "Foundry BioSciences 是一个基于生成式 AI 蛋白设计赋能抗衰产品与药物研发的技术平台，由来自 MIT、Princeton、Harvard 的科学家创立，专注于开发具有高生物活性的全新蛋白质序列，应用于延缓衰老相关领域。",
@@ -815,7 +815,7 @@
       },
       "financing": {
         "round": "轮次未披露",
-        "amount": "千万美元",
+        "amount": "千万美元级",
         "total_raised": "",
         "announced_at": "2026-12-30",
         "investor_disclosure_status": "disclosed",
@@ -915,15 +915,15 @@
         ],
         "round_code": "undisclosed",
         "round_original": "轮次未披露",
-        "amount_original": "千万美元",
+        "amount_original": "千万美元级",
         "amount_normalized": {
           "currency": "USD",
           "value": 10000000,
-          "min_value": 10000000,
-          "max_value": 10000000,
+          "min_value": null,
+          "max_value": null,
           "unit": "base",
-          "status": "exact",
-          "display_zh": "千万美元"
+          "status": "approximate",
+          "display_zh": "千万美元级"
         },
         "total_raised_original": "",
         "total_raised_normalized": {
@@ -940,7 +940,7 @@
           {
             "event_id": "EV-35fc0e1d41b5060b",
             "round_original": "轮次未披露",
-            "amount": "千万美元",
+            "amount": "千万美元级",
             "announced_at": "2026-12-30",
             "evidence_refs": [
               {
@@ -981,15 +981,69 @@
             {
               "currency": "USD",
               "value": 10000000,
-              "min_value": null,
+              "min_value": 10000000,
               "max_value": null,
               "unit": "base",
               "round_count": 1,
-              "status": "exact",
-              "display_zh": "1000 万美元"
+              "status": "approximate",
+              "display_zh": "约 1000 万美元"
             }
           ],
           "historical_round_count": 1
+        },
+        "evidence_review": {
+          "reviewed_at": "2026-12-31T02:37:07.248794+00:00",
+          "correction_id": "usd-scale-EV-35fc0e1d41b5060b",
+          "reason": "本轮披露金额为千万美元级，具体金额未披露。",
+          "reason_en": "The reported amount is in the tens of millions of US dollars. No exact amount was disclosed.",
+          "first_public_disclosure": null,
+          "media_disclosures": [],
+          "conflicts": [],
+          "changes": [
+            {
+              "field": "amount",
+              "old_value": "千万美元",
+              "new_value": "千万美元级"
+            },
+            {
+              "field": "amount_original",
+              "old_value": "千万美元",
+              "new_value": "千万美元级"
+            },
+            {
+              "field": "amount_normalized",
+              "old_value": {
+                "currency": "USD",
+                "value": 10000000,
+                "min_value": 10000000,
+                "max_value": 10000000,
+                "unit": "base",
+                "status": "exact",
+                "display_zh": "千万美元"
+              },
+              "new_value": {
+                "currency": "USD",
+                "value": 10000000,
+                "min_value": null,
+                "max_value": null,
+                "unit": "base",
+                "status": "approximate",
+                "display_zh": "千万美元级"
+              }
+            }
+          ],
+          "field_sources": {
+            "amount": [
+              "FISRC-d23c8ee6d6927895"
+            ],
+            "currency": [
+              "FISRC-d23c8ee6d6927895"
+            ],
+            "round": [],
+            "investors": [],
+            "investor_roles": [],
+            "announced_at": []
+          }
         },
         "current_source_ids": [
           "FISRC-d23c8ee6d6927895",
@@ -1237,7 +1291,14 @@
           "content_hash": "ba6c1a58dac6f9c9ebd4645ccaeba80a21b00e487aec6d664f0c40120aba1e56",
           "source_artifact_id": "SA-f6c23f4920d174d3",
           "raw_id": "RAW-4d2a8a03dec243ad",
-          "purpose": "current_round"
+          "purpose": "current_round",
+          "supports_fields": [
+            "amount",
+            "currency"
+          ],
+          "verification_hash": "ba6c1a58dac6f9c9ebd4645ccaeba80a21b00e487aec6d664f0c40120aba1e56",
+          "source_quote": "Foundry Bio宣布完成千万美元级融资，由云启资本领投",
+          "quote_sha256": "39e62cc61c926333afd052957875af21d73a6cc2691765f23016897229de2aba"
         },
         {
           "source_id": "FISRC-44b56ed7d7ba4dda",
@@ -1336,15 +1397,15 @@
           "round": "轮次未披露",
           "round_code": "undisclosed",
           "round_original": "轮次未披露",
-          "amount_original": "千万美元",
+          "amount_original": "千万美元级",
           "amount_normalized": {
             "currency": "USD",
             "value": 10000000,
-            "min_value": 10000000,
-            "max_value": 10000000,
+            "min_value": null,
+            "max_value": null,
             "unit": "base",
-            "status": "exact",
-            "display_zh": "千万美元"
+            "status": "approximate",
+            "display_zh": "千万美元级"
           },
           "announced_at": "2026-12-30",
           "disclosure_status": "partially_disclosed",
@@ -1404,10 +1465,15 @@
         }
       ],
       "market_scope": {
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "china_market_basis": [],
-        "source_registry_ids": []
+        "market_region": "CN",
+        "china_market_match": true,
+        "china_market_basis": [
+          "reviewed_company_market:EV-35fc0e1d41b5060b"
+        ],
+        "source_registry_ids": [],
+        "market_review_event_ids": [
+          "EV-35fc0e1d41b5060b"
+        ]
       },
       "product_form": null,
       "market_category": {
@@ -1503,7 +1569,7 @@
       "as_of_date": "2026-12-31",
       "company": {
         "entity_id": "EN-db8159a33f9230e7",
-        "name": "赛砥英科（Ragentile Intelligence Labs）",
+        "name": "赛砥英科",
         "full_name": "赛砥英科（Ragentile Intelligence Labs）",
         "website": "",
         "summary": "聚焦强化学习的AI实验室，以RL-native（强化学习原生）为技术路线，研发可在真实环境中持续进化的基础模型，致力于让更多行业以更低的成本获得更强的模型能力。",
@@ -1533,7 +1599,7 @@
       },
       "financing": {
         "round": "种子轮",
-        "amount": "千万美元",
+        "amount": "千万美元级",
         "total_raised": "",
         "announced_at": "2026-12-29",
         "investor_disclosure_status": "disclosed",
@@ -1584,15 +1650,15 @@
         ],
         "round_code": "seed",
         "round_original": "种子轮",
-        "amount_original": "千万美元",
+        "amount_original": "千万美元级",
         "amount_normalized": {
           "currency": "USD",
           "value": 10000000,
-          "min_value": 10000000,
-          "max_value": 10000000,
+          "min_value": null,
+          "max_value": null,
           "unit": "base",
-          "status": "exact",
-          "display_zh": "千万美元"
+          "status": "approximate",
+          "display_zh": "千万美元级"
         },
         "total_raised_original": "",
         "total_raised_normalized": {
@@ -1609,7 +1675,7 @@
           {
             "event_id": "EV-a0d5712065586714",
             "round_original": "种子轮",
-            "amount": "千万美元",
+            "amount": "千万美元级",
             "announced_at": "2026-12-29",
             "evidence_refs": [
               {
@@ -1644,15 +1710,69 @@
             {
               "currency": "USD",
               "value": 10000000,
-              "min_value": null,
+              "min_value": 10000000,
               "max_value": null,
               "unit": "base",
               "round_count": 1,
-              "status": "exact",
-              "display_zh": "1000 万美元"
+              "status": "approximate",
+              "display_zh": "约 1000 万美元"
             }
           ],
           "historical_round_count": 1
+        },
+        "evidence_review": {
+          "reviewed_at": "2026-12-31T02:37:07.248794+00:00",
+          "correction_id": "usd-scale-EV-a0d5712065586714",
+          "reason": "本轮披露金额为千万美元级，具体金额未披露。",
+          "reason_en": "The reported amount is in the tens of millions of US dollars. No exact amount was disclosed.",
+          "first_public_disclosure": null,
+          "media_disclosures": [],
+          "conflicts": [],
+          "changes": [
+            {
+              "field": "amount",
+              "old_value": "千万美元",
+              "new_value": "千万美元级"
+            },
+            {
+              "field": "amount_original",
+              "old_value": "千万美元",
+              "new_value": "千万美元级"
+            },
+            {
+              "field": "amount_normalized",
+              "old_value": {
+                "currency": "USD",
+                "value": 10000000,
+                "min_value": 10000000,
+                "max_value": 10000000,
+                "unit": "base",
+                "status": "exact",
+                "display_zh": "千万美元"
+              },
+              "new_value": {
+                "currency": "USD",
+                "value": 10000000,
+                "min_value": null,
+                "max_value": null,
+                "unit": "base",
+                "status": "approximate",
+                "display_zh": "千万美元级"
+              }
+            }
+          ],
+          "field_sources": {
+            "amount": [
+              "FISRC-2bd32a4637a26704"
+            ],
+            "currency": [
+              "FISRC-2bd32a4637a26704"
+            ],
+            "round": [],
+            "investors": [],
+            "investor_roles": [],
+            "announced_at": []
+          }
         },
         "current_source_ids": [
           "FISRC-2bd32a4637a26704",
@@ -1823,7 +1943,14 @@
           "content_hash": "c5a484a71a3bfefb0ceee202065b5256a4ddc2493e8f311763520595fbcfd311",
           "source_artifact_id": "SA-deab2b91d1f9eb00",
           "raw_id": "RAW-98688d5673273c4b",
-          "purpose": "current_round"
+          "purpose": "current_round",
+          "supports_fields": [
+            "amount",
+            "currency"
+          ],
+          "verification_hash": "c5a484a71a3bfefb0ceee202065b5256a4ddc2493e8f311763520595fbcfd311",
+          "source_quote": "赛砥英科（Ragentile Intelligence Labs）完成千万美元级种子轮融资",
+          "quote_sha256": "1e43f7d4fb43c80001aaa4a5f2eddaef0c8d6051a2541e220eacc6d222a7dadc"
         },
         {
           "source_id": "FISRC-1b6526ab2103427a",
@@ -1904,15 +2031,15 @@
           "round": "种子轮",
           "round_code": "seed",
           "round_original": "种子轮",
-          "amount_original": "千万美元",
+          "amount_original": "千万美元级",
           "amount_normalized": {
             "currency": "USD",
             "value": 10000000,
-            "min_value": 10000000,
-            "max_value": 10000000,
+            "min_value": null,
+            "max_value": null,
             "unit": "base",
-            "status": "exact",
-            "display_zh": "千万美元"
+            "status": "approximate",
+            "display_zh": "千万美元级"
           },
           "announced_at": "2026-12-29",
           "disclosure_status": "disclosed",
@@ -773005,15 +773132,20 @@
       "subject_card_id": "FI-a8dc7c8c0d085132",
       "as_of_date": "2026-12-31",
       "market_scope": {
-        "market_region": "GLOBAL",
-        "china_market_match": false,
-        "china_market_basis": [],
-        "source_registry_ids": []
+        "market_region": "CN",
+        "china_market_match": true,
+        "china_market_basis": [
+          "reviewed_company_market:EV-35fc0e1d41b5060b"
+        ],
+        "source_registry_ids": [],
+        "market_review_event_ids": [
+          "EV-35fc0e1d41b5060b"
+        ]
       },
       "company": {
         "entity_id": "EN-9b1b09cba3095d9a",
         "application_entity_id": "EN-9b1b09cba3095d9a",
-        "name": "广东省焕元生物科技有限责任公司（Foundry BioSciences）",
+        "name": "Foundry Bio",
         "full_name": "广东省焕元生物科技有限责任公司（Foundry BioSciences）",
         "summary": "Foundry BioSciences 是一个基于生成式 AI 蛋白设计赋能抗衰产品与药物研发的技术平台，由来自 MIT、Princeton、Harvard 的科学家创立，专注于开发具有高生物活性的全新蛋白质序列，应用于延缓衰老相关领域。",
         "website": "www.foundrybio.ai",
@@ -773063,16 +773195,16 @@
         "round": "轮次未披露",
         "round_code": "undisclosed",
         "round_original": "轮次未披露",
-        "amount": "千万美元",
-        "amount_original": "千万美元",
+        "amount": "千万美元级",
+        "amount_original": "千万美元级",
         "amount_normalized": {
           "currency": "USD",
           "value": 10000000,
-          "min_value": 10000000,
-          "max_value": 10000000,
+          "min_value": null,
+          "max_value": null,
           "unit": "base",
-          "status": "exact",
-          "display_zh": "千万美元"
+          "status": "approximate",
+          "display_zh": "千万美元级"
         },
         "announced_at": "2026-12-30",
         "disclosure_status": "partially_disclosed",
@@ -773127,6 +773259,60 @@
             "quote_hash": "d5c1f62ebaee57d671c46a0c7f1847e1142109869beb6dd8ed4b46769775fc33"
           }
         ],
+        "evidence_review": {
+          "reviewed_at": "2026-12-31T02:37:07.248794+00:00",
+          "correction_id": "usd-scale-EV-35fc0e1d41b5060b",
+          "reason": "本轮披露金额为千万美元级，具体金额未披露。",
+          "reason_en": "The reported amount is in the tens of millions of US dollars. No exact amount was disclosed.",
+          "first_public_disclosure": null,
+          "media_disclosures": [],
+          "conflicts": [],
+          "changes": [
+            {
+              "field": "amount",
+              "old_value": "千万美元",
+              "new_value": "千万美元级"
+            },
+            {
+              "field": "amount_original",
+              "old_value": "千万美元",
+              "new_value": "千万美元级"
+            },
+            {
+              "field": "amount_normalized",
+              "old_value": {
+                "currency": "USD",
+                "value": 10000000,
+                "min_value": 10000000,
+                "max_value": 10000000,
+                "unit": "base",
+                "status": "exact",
+                "display_zh": "千万美元"
+              },
+              "new_value": {
+                "currency": "USD",
+                "value": 10000000,
+                "min_value": null,
+                "max_value": null,
+                "unit": "base",
+                "status": "approximate",
+                "display_zh": "千万美元级"
+              }
+            }
+          ],
+          "field_sources": {
+            "amount": [
+              "FISRC-d23c8ee6d6927895"
+            ],
+            "currency": [
+              "FISRC-d23c8ee6d6927895"
+            ],
+            "round": [],
+            "investors": [],
+            "investor_roles": [],
+            "announced_at": []
+          }
+        },
         "current_source_ids": [
           "FISRC-d23c8ee6d6927895",
           "FISRC-52d4fb7162855f8e"
@@ -773144,7 +773330,14 @@
           "content_hash": "ba6c1a58dac6f9c9ebd4645ccaeba80a21b00e487aec6d664f0c40120aba1e56",
           "source_artifact_id": "SA-f6c23f4920d174d3",
           "raw_id": "RAW-4d2a8a03dec243ad",
-          "purpose": "current_round"
+          "purpose": "current_round",
+          "supports_fields": [
+            "amount",
+            "currency"
+          ],
+          "verification_hash": "ba6c1a58dac6f9c9ebd4645ccaeba80a21b00e487aec6d664f0c40120aba1e56",
+          "source_quote": "Foundry Bio宣布完成千万美元级融资，由云启资本领投",
+          "quote_sha256": "39e62cc61c926333afd052957875af21d73a6cc2691765f23016897229de2aba"
         },
         {
           "source_id": "FISRC-44b56ed7d7ba4dda",
@@ -773256,7 +773449,7 @@
       "company": {
         "entity_id": "EN-db8159a33f9230e7",
         "application_entity_id": "EN-db8159a33f9230e7",
-        "name": "赛砥英科（Ragentile Intelligence Labs）",
+        "name": "赛砥英科",
         "full_name": "赛砥英科（Ragentile Intelligence Labs）",
         "summary": "聚焦强化学习的AI实验室，以RL-native（强化学习原生）为技术路线，研发可在真实环境中持续进化的基础模型，致力于让更多行业以更低的成本获得更强的模型能力。",
         "website": "",
@@ -773267,16 +773460,16 @@
         "round": "种子轮",
         "round_code": "seed",
         "round_original": "种子轮",
-        "amount": "千万美元",
-        "amount_original": "千万美元",
+        "amount": "千万美元级",
+        "amount_original": "千万美元级",
         "amount_normalized": {
           "currency": "USD",
           "value": 10000000,
-          "min_value": 10000000,
-          "max_value": 10000000,
+          "min_value": null,
+          "max_value": null,
           "unit": "base",
-          "status": "exact",
-          "display_zh": "千万美元"
+          "status": "approximate",
+          "display_zh": "千万美元级"
         },
         "announced_at": "2026-12-29",
         "disclosure_status": "disclosed",
@@ -773325,6 +773518,60 @@
             "quote_hash": "80e9f5377186a68c5471737c36fb0b74388a78c4a9b6537c724bed8223e60be5"
           }
         ],
+        "evidence_review": {
+          "reviewed_at": "2026-12-31T02:37:07.248794+00:00",
+          "correction_id": "usd-scale-EV-a0d5712065586714",
+          "reason": "本轮披露金额为千万美元级，具体金额未披露。",
+          "reason_en": "The reported amount is in the tens of millions of US dollars. No exact amount was disclosed.",
+          "first_public_disclosure": null,
+          "media_disclosures": [],
+          "conflicts": [],
+          "changes": [
+            {
+              "field": "amount",
+              "old_value": "千万美元",
+              "new_value": "千万美元级"
+            },
+            {
+              "field": "amount_original",
+              "old_value": "千万美元",
+              "new_value": "千万美元级"
+            },
+            {
+              "field": "amount_normalized",
+              "old_value": {
+                "currency": "USD",
+                "value": 10000000,
+                "min_value": 10000000,
+                "max_value": 10000000,
+                "unit": "base",
+                "status": "exact",
+                "display_zh": "千万美元"
+              },
+              "new_value": {
+                "currency": "USD",
+                "value": 10000000,
+                "min_value": null,
+                "max_value": null,
+                "unit": "base",
+                "status": "approximate",
+                "display_zh": "千万美元级"
+              }
+            }
+          ],
+          "field_sources": {
+            "amount": [
+              "FISRC-2bd32a4637a26704"
+            ],
+            "currency": [
+              "FISRC-2bd32a4637a26704"
+            ],
+            "round": [],
+            "investors": [],
+            "investor_roles": [],
+            "announced_at": []
+          }
+        },
         "current_source_ids": [
           "FISRC-2bd32a4637a26704",
           "FISRC-1b6526ab2103427a"
@@ -773342,7 +773589,14 @@
           "content_hash": "c5a484a71a3bfefb0ceee202065b5256a4ddc2493e8f311763520595fbcfd311",
           "source_artifact_id": "SA-deab2b91d1f9eb00",
           "raw_id": "RAW-98688d5673273c4b",
-          "purpose": "current_round"
+          "purpose": "current_round",
+          "supports_fields": [
+            "amount",
+            "currency"
+          ],
+          "verification_hash": "c5a484a71a3bfefb0ceee202065b5256a4ddc2493e8f311763520595fbcfd311",
+          "source_quote": "赛砥英科（Ragentile Intelligence Labs）完成千万美元级种子轮融资",
+          "quote_sha256": "1e43f7d4fb43c80001aaa4a5f2eddaef0c8d6051a2541e220eacc6d222a7dadc"
         },
         {
           "source_id": "FISRC-1b6526ab2103427a",
