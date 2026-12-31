@@ -1,6 +1,6 @@
 {
   "version": "FINANCING-EVIDENCE-REVIEW-1",
-  "reviewed_at": "2026-10-25T09:37:08.568Z",
+  "reviewed_at": "2026-12-31T02:37:07.248794+00:00",
   "entries": [
     {
       "id": "FER-20261025-cognitive-credit",
@@ -413,6 +413,158 @@
           "quote_hash": "7e7515016f428647690e0457efeab43d8c5f83b19b9138f5674519ab65a45a6c"
         }
       ]
+    },
+    {
+      "id": "usd-scale-EV-a0d5712065586714",
+      "event_id": "EV-a0d5712065586714",
+      "card_id": "FI-83a607b295400e04",
+      "reviewed_at": "2026-12-31T02:37:07.248794+00:00",
+      "reviewer": "Codex responsible original-source reviewer",
+      "reason": "融资原文明确披露金额量级，恢复被截断的“级”字并撤销精确金额标记，保留原轮次与投资方。",
+      "public_note": "本轮披露金额为千万美元级，具体金额未披露。",
+      "public_note_en": "The reported amount is in the tens of millions of US dollars. No exact amount was disclosed.",
+      "sync_disclosure_amount": true,
+      "financing_changes": {
+        "amount": {
+          "before": "千万美元",
+          "after": "千万美元级"
+        },
+        "amount_original": {
+          "before": "千万美元",
+          "after": "千万美元级"
+        },
+        "amount_normalized": {
+          "before": {
+            "currency": "USD",
+            "value": 10000000,
+            "min_value": 10000000,
+            "max_value": 10000000,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "千万美元"
+          },
+          "after": {
+            "currency": "USD",
+            "value": 10000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "approximate",
+            "display_zh": "千万美元级"
+          }
+        }
+      },
+      "sources": [
+        {
+          "source_id": "FISRC-2bd32a4637a26704",
+          "source_url": "https://www.cyzone.cn/article/858768.html",
+          "title": "融资丨赛砥英科完成千万美元级种子轮融资",
+          "publisher": "www.cyzone.cn",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2026-12-31T00:20:35.099Z",
+          "content_hash": "c5a484a71a3bfefb0ceee202065b5256a4ddc2493e8f311763520595fbcfd311",
+          "source_artifact_id": "SA-deab2b91d1f9eb00",
+          "raw_id": "RAW-98688d5673273c4b",
+          "previous": {
+            "source_id": "FISRC-2bd32a4637a26704",
+            "source_url": "https://www.cyzone.cn/article/858768.html",
+            "title": "融资丨赛砥英科完成千万美元级种子轮融资",
+            "publisher": "www.cyzone.cn",
+            "source_class": "canonical_event_source",
+            "capture_method": "data_center_v4_source_artifact",
+            "captured_at": "2026-12-31T00:20:35.099Z",
+            "content_hash": "c5a484a71a3bfefb0ceee202065b5256a4ddc2493e8f311763520595fbcfd311",
+            "source_artifact_id": "SA-deab2b91d1f9eb00",
+            "raw_id": "RAW-98688d5673273c4b"
+          },
+          "purpose": "current_round",
+          "supports_fields": [
+            "amount",
+            "currency"
+          ],
+          "verification_hash": "c5a484a71a3bfefb0ceee202065b5256a4ddc2493e8f311763520595fbcfd311",
+          "source_quote": "赛砥英科（Ragentile Intelligence Labs）完成千万美元级种子轮融资",
+          "quote_sha256": "1e43f7d4fb43c80001aaa4a5f2eddaef0c8d6051a2541e220eacc6d222a7dadc"
+        }
+      ],
+      "financing_evidence": []
+    },
+    {
+      "id": "usd-scale-EV-35fc0e1d41b5060b",
+      "event_id": "EV-35fc0e1d41b5060b",
+      "card_id": "FI-a8dc7c8c0d085132",
+      "reviewed_at": "2026-12-31T02:37:07.248794+00:00",
+      "reviewer": "Codex responsible original-source reviewer",
+      "reason": "融资原文明确披露金额量级，恢复被截断的“级”字并撤销精确金额标记，保留原轮次与投资方。",
+      "public_note": "本轮披露金额为千万美元级，具体金额未披露。",
+      "public_note_en": "The reported amount is in the tens of millions of US dollars. No exact amount was disclosed.",
+      "sync_disclosure_amount": true,
+      "financing_changes": {
+        "amount": {
+          "before": "千万美元",
+          "after": "千万美元级"
+        },
+        "amount_original": {
+          "before": "千万美元",
+          "after": "千万美元级"
+        },
+        "amount_normalized": {
+          "before": {
+            "currency": "USD",
+            "value": 10000000,
+            "min_value": 10000000,
+            "max_value": 10000000,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "千万美元"
+          },
+          "after": {
+            "currency": "USD",
+            "value": 10000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "approximate",
+            "display_zh": "千万美元级"
+          }
+        }
+      },
+      "sources": [
+        {
+          "source_id": "FISRC-d23c8ee6d6927895",
+          "source_url": "https://news.pedaily.cn/202612/573855.shtml",
+          "title": "Foundry Bio完成新一轮千万美元级融资，布局 AI 蛋白质设计与长寿科学",
+          "publisher": "news.pedaily.cn",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2026-12-31T00:20:25.483Z",
+          "content_hash": "ba6c1a58dac6f9c9ebd4645ccaeba80a21b00e487aec6d664f0c40120aba1e56",
+          "source_artifact_id": "SA-f6c23f4920d174d3",
+          "raw_id": "RAW-4d2a8a03dec243ad",
+          "previous": {
+            "source_id": "FISRC-d23c8ee6d6927895",
+            "source_url": "https://news.pedaily.cn/202612/573855.shtml",
+            "title": "Foundry Bio完成新一轮千万美元级融资，布局 AI 蛋白质设计与长寿科学",
+            "publisher": "news.pedaily.cn",
+            "source_class": "canonical_event_source",
+            "capture_method": "data_center_v4_source_artifact",
+            "captured_at": "2026-12-31T00:20:25.483Z",
+            "content_hash": "ba6c1a58dac6f9c9ebd4645ccaeba80a21b00e487aec6d664f0c40120aba1e56",
+            "source_artifact_id": "SA-f6c23f4920d174d3",
+            "raw_id": "RAW-4d2a8a03dec243ad"
+          },
+          "purpose": "current_round",
+          "supports_fields": [
+            "amount",
+            "currency"
+          ],
+          "verification_hash": "ba6c1a58dac6f9c9ebd4645ccaeba80a21b00e487aec6d664f0c40120aba1e56",
+          "source_quote": "Foundry Bio宣布完成千万美元级融资，由云启资本领投",
+          "quote_sha256": "39e62cc61c926333afd052957875af21d73a6cc2691765f23016897229de2aba"
+        }
+      ],
+      "financing_evidence": []
     }
   ]
 }
