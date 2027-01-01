@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-31",
-    "currentDate": "2026-12-31",
-    "eventCount": 4815,
+    "latestDataDate": "2027-01-01",
+    "currentDate": "2027-01-01",
+    "eventCount": 4821,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -156,8 +156,198 @@
   },
   "events": [
     {
+      "id": "EV-0f9df6e9e7b4cb66",
+      "dataDate": "2027-01-01",
+      "date": "2026-12-31",
+      "updatedDate": "2026-12-31",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "planned",
+      "statusLabel": "计划中",
+      "publicationStatus": "partial",
+      "title": "融资丨大象声科完成 B+ 轮融资，将加大端侧 AI 语音与智能助听产品研发投入",
+      "originalTitle": "",
+      "subject": "融资丨大象声科",
+      "action": "完成 B+ 轮融资",
+      "object": "，将加大端侧 AI 语音与智能助听产品研发投入",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "on_device",
+          "name": "端侧",
+          "entityIds": [
+            "EN-1f5181d2d166f622"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [
+          {
+            "dimensionId": "deployment_model",
+            "dimensionName": "部署形态",
+            "id": "edge_device",
+            "name": "边缘与端侧",
+            "entityIds": [
+              "EN-1f5181d2d166f622"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "on_device",
+          "name": "端侧",
+          "entityIds": [
+            "EN-1f5181d2d166f622"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "deployment_model",
+          "dimensionName": "部署形态",
+          "id": "edge_device",
+          "name": "边缘与端侧",
+          "entityIds": [
+            "EN-1f5181d2d166f622"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "on_device",
+          "name": "端侧",
+          "entityIds": [
+            "EN-1f5181d2d166f622"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "deployment_model",
+          "dimensionName": "部署形态",
+          "id": "edge_device",
+          "name": "边缘与端侧",
+          "entityIds": [
+            "EN-1f5181d2d166f622"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-1f5181d2d166f622"
+      ],
+      "entityNames": [
+        "融资丨大象声科"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-c62251b2f5f5e2db",
+          "subject": "融资丨大象声科",
+          "object": "，将加大端侧 AI 语音与智能助听产品研发投入",
+          "quote": "融资丨大象声科完成 B+ 轮融资，将加大端侧 AI 语音与智能助听产品研发投入"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-c0d75dc5589665f1",
+          "publisher": "www.cyzone.cn",
+          "url": "https://www.cyzone.cn/article/859138.html"
+        }
+      ],
+      "sourceUrl": "https://www.cyzone.cn/article/859138.html",
+      "publisher": "www.cyzone.cn",
+      "sourceExcerpt": "融资丨大象声科完成 B+ 轮融资，将加大端侧 AI 语音与智能助听产品研发投入"
+    },
+    {
+      "id": "EV-17260241142418eb",
+      "dataDate": "2027-01-01",
+      "date": "2026-12-30",
+      "updatedDate": "2026-12-30",
+      "eventType": "acquisition",
+      "eventTypeLabel": "并购",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "德国泵制造商 KSB 全资收购汉堡 AI 初创公司 ai-omatic",
+      "originalTitle": "German pump maker KSB takes full ownership of Hamburg-based AI startup ai-omatic",
+      "subject": "KSB",
+      "action": "acquisition",
+      "object": "ai-omatic solutions",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-e25b892ee92411df"
+      ],
+      "entityNames": [
+        "KSB"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-e228c3c61e20bb2c",
+          "subject": "KSB",
+          "object": "ai-omatic solutions",
+          "quote": "KSB, the Frankenthal-based pump and valve manufacturer, has acquired full ownership of ai-omatic solutions, a Hamburg-based AI startup working on predictive maintenance."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-126ae213f5953f57",
+          "publisher": "www.eu-startups.com",
+          "url": "https://www.eu-startups.com/2026/12/german-pump-maker-ksb-takes-full-control-of-hamburg-ai-startup-ai-omatic-to-advance-its-digital-monitoring-capabilities/"
+        }
+      ],
+      "sourceUrl": "https://www.eu-startups.com/2026/12/german-pump-maker-ksb-takes-full-control-of-hamburg-ai-startup-ai-omatic-to-advance-its-digital-monitoring-capabilities/",
+      "publisher": "www.eu-startups.com",
+      "sourceExcerpt": "KSB, the Frankenthal-based pump and valve manufacturer, has acquired full ownership of ai-omatic solutions, a Hamburg-based AI startup working on predictive maintenance."
+    },
+    {
       "id": "EV-35fc0e1d41b5060b",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-30",
       "updatedDate": "2026-12-30",
       "eventType": "funding",
@@ -236,7 +426,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-f69f0bf947588852",
+          "id": "CL-b2d4b7c70583670b",
           "subject": "Foundry Bio",
           "object": "，布局 AI 蛋白质设计与长寿科学",
           "quote": "投资界（ID：pedaily2012）12月30日消息，Foundry Bio宣布完成千万美元级融资，由云启资本领投，百度风投、医疗专业基金、产业资本及老股东共同跟投。"
@@ -255,7 +445,7 @@
     },
     {
       "id": "EV-b30731142cef2ff1",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-30",
       "updatedDate": "2026-12-30",
       "eventType": "funding",
@@ -283,7 +473,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-b2aefd0c85a8dd8f"
+          "CL-b7c03a8d44d98490"
         ]
       },
       "missingFields": [],
@@ -311,7 +501,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-b2aefd0c85a8dd8f",
+          "id": "CL-b7c03a8d44d98490",
           "subject": "首发| 八月瓜科技",
           "object": "，国资开始重仓这条赛道",
           "quote": "投资界获悉，国内“AI+知识产权数据”服务商八月瓜科技完成新一轮超亿元融资，由政府基金与产业基金共同参与。"
@@ -330,7 +520,7 @@
     },
     {
       "id": "EV-c1dc8c15cd9e4013",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-30",
       "updatedDate": "2026-12-30",
       "eventType": "funding",
@@ -371,7 +561,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-92605697519a0a9c",
+          "id": "CL-b48d704319e21c7b",
           "subject": "烜翊数智",
           "object": "，持续深耕工业软件与AI",
           "quote": "投资界（ID：pedaily2012）12月30日消息，烜翊数智宣布完成C+轮融资，本轮投资方是深创投旗下的红土崇实、闵金投以及虹桥镇旗下的大零号湾虹翊。"
@@ -389,8 +579,77 @@
       "sourceExcerpt": "投资界（ID：pedaily2012）12月30日消息，烜翊数智宣布完成C+轮融资，本轮投资方是深创投旗下的红土崇实、闵金投以及虹桥镇旗下的大零号湾虹翊。"
     },
     {
+      "id": "EV-da92d231354a0a7f",
+      "dataDate": "2027-01-01",
+      "date": "2026-12-30",
+      "updatedDate": "2026-12-30",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "disputed",
+      "statusLabel": "存在争议",
+      "publicationStatus": "disputed",
+      "title": "Dvar AI 融资 600 万美元 pre-seed 轮，用于构建 AI 部署工具",
+      "originalTitle": "Dvar AI raises $6M pre-seed to build AI deployment tools",
+      "subject": "Dvar AI",
+      "action": "raises",
+      "object": "$6M pre-seed to build AI deployment tools",
+      "metrics": [
+        "$6M",
+        "$43 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-013309ee68a6f757"
+      ],
+      "entityNames": [
+        "Dvar AI"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-76d2721c3137ffcf",
+          "subject": "Dvar AI",
+          "object": "$6M pre-seed to build AI deployment tools",
+          "quote": "News › Dvar AI raises $6M pre-seed to build AI deployment tools"
+        },
+        {
+          "id": "CL-ad0404db6af47be9",
+          "subject": "Dvar AI",
+          "object": "$6M pre-seed to build AI deployment tools",
+          "quote": "Dvar AI competes with Pipeshift and Simplismart, the latter of which is set to raise $43 million in a round led by Peak XV Partners."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-097b13e71780c226",
+          "publisher": "dealroom.co",
+          "url": "https://dealroom.co/news/185863-dvar-ai-raises-6m-pre-seed-to-build-ai-deployment-tools/"
+        }
+      ],
+      "sourceUrl": "https://dealroom.co/news/185863-dvar-ai-raises-6m-pre-seed-to-build-ai-deployment-tools/",
+      "publisher": "dealroom.co",
+      "sourceExcerpt": "News › Dvar AI raises $6M pre-seed to build AI deployment tools"
+    },
+    {
       "id": "EV-f52257e306f03a2b",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-30",
       "updatedDate": "2026-12-30",
       "eventType": "funding",
@@ -433,7 +692,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-001f71c3a44e20f5",
+          "id": "CL-b1d6c3fa14ce6486",
           "subject": "首发| 清研电子",
           "object": "，宁德时代产投下注",
           "quote": "投资界AI获悉，12月30日，粉体成膜技术平台型公司清研电子宣布连续完成A轮及A+轮数亿元融资。"
@@ -451,8 +710,74 @@
       "sourceExcerpt": "投资界AI获悉，12月30日，粉体成膜技术平台型公司清研电子宣布连续完成A轮及A+轮数亿元融资。"
     },
     {
+      "id": "EV-17e9f5163baaf397",
+      "dataDate": "2027-01-01",
+      "date": "2026-12-29",
+      "updatedDate": "2026-12-29",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+      "originalTitle": "",
+      "subject": "Tipsy Chat",
+      "action": "funding",
+      "object": "约3000万美元的融资",
+      "metrics": [
+        "3000万"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-03fa55afdec593a5",
+        "EN-3a7bd3e2360a3d29",
+        "EN-c47ba5fae66119cd"
+      ],
+      "entityNames": [
+        "Tipsy最近",
+        "Apple",
+        "Tipsy Chat"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-c242dc27113029c9",
+          "subject": "Tipsy Chat",
+          "object": "约3000万美元的融资",
+          "quote": "Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。"
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-a9345fdb2a1a4526",
+          "publisher": "tech.ifeng.com",
+          "url": "https://tech.ifeng.com/c/8zFJgH8uYQs"
+        }
+      ],
+      "sourceUrl": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+      "publisher": "tech.ifeng.com",
+      "sourceExcerpt": "Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。"
+    },
+    {
       "id": "EV-a0d5712065586714",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-29",
       "updatedDate": "2026-12-29",
       "eventType": "funding",
@@ -495,7 +820,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-e7de77de2a7f49e8",
+          "id": "CL-70b0b435eed23d9e",
           "subject": "赛砥英科（Ragentile Intelligence Labs）",
           "object": "千万美元级种子轮融资，由星连资本、紫金港投资联合投资",
           "quote": "近日，聚焦强化学习的 AI 实验室赛砥英科（Ragentile Intelligence Labs）完成千万美元级种子轮融资，由星连资本、紫金港投资联合投资，华兴资本担任长期独家财务顾问。"
@@ -503,7 +828,7 @@
       ],
       "sources": [
         {
-          "id": "SA-deab2b91d1f9eb00",
+          "id": "SA-c133de9f0a49c9ba",
           "publisher": "www.cyzone.cn",
           "url": "https://www.cyzone.cn/article/858768.html"
         }
@@ -514,7 +839,7 @@
     },
     {
       "id": "EV-a81c14b6ff2edc8e",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-29",
       "updatedDate": "2026-12-29",
       "eventType": "funding",
@@ -561,7 +886,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-e83070a350f4c882",
+          "id": "CL-c6d95da603ec1d5d",
           "subject": "蚂蚁灵波",
           "object": "，将加大具身原生基础模型研发投入",
           "quote": "投资界（ID：pedaily2012）12月29日消息，蚂蚁灵波科技宣布完成60亿元A轮融资，据悉，参与蚂蚁灵波A轮融资的投资机构超过20家，包括：中国电信人工智能基金、汇川产投、西子联合、鱼跃科技、航民股份、蓝思科技、长飞基金、杭州数据集团、西湖科创投等产业资本，以及深创投、君联资本、金石投资、北京机器人基金、浦东创投、春华资本、凯辉基金、上海国方创投、中信证券投资、前海方舟、复星锐正、长江创投等财务投资者，蚂蚁集团持续参投。"
@@ -649,7 +974,7 @@
     },
     {
       "id": "EV-616ec8637f30420e",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-28",
       "updatedDate": "2026-12-28",
       "eventType": "funding",
@@ -730,7 +1055,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-79d4310d164bb0a6",
+          "id": "CL-852b6a82f4af24ba",
           "subject": "原子流（深圳）科技有限公司",
           "object": "超千万元人民币融资",
           "quote": "近日，原子流完成超千万元人民币融资。本轮融资由丹麓资本领投，龙华资本、未来之光、乐普医疗等跟投。"
@@ -749,7 +1074,7 @@
     },
     {
       "id": "EV-3577025a8c470d78",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-25",
       "updatedDate": "2026-12-25",
       "eventType": "funding",
@@ -792,7 +1117,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-a3e95fd0f4519103",
+          "id": "CL-630b7f6423eb5b14",
           "subject": "「SiClink」曦涟科技",
           "object": "，为AI时代生产神经数据",
           "quote": "投资界（ID：pedaily2012）12月25日消息，曦涟科技完成超亿元新一轮融资，本轮融资由深创投、元璟资本、东方嘉富、锡创投、拙朴投资、兴证投资、清科控股共同投资，老股东高瓴创投、蓝驰创投持续加码。"
@@ -328767,7 +329092,7 @@
     },
     {
       "id": "EV-508c7b8df14f86c9",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-30",
       "updatedDate": "2026-12-30",
       "eventType": "deployment",
@@ -328912,7 +329237,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-7ad8e20ffd6dc3b3",
+          "id": "CL-69523045cc7afd1f",
           "subject": "1X",
           "object": "NEO 家用机器人首批交付",
           "quote": "获得 OpenAI 投资的人形机器人初创公司 1X 已开始交付其家用机器人 NEO，不过首批用户并非普通消费者，而是公司团队成员的亲友。"
@@ -388834,6 +389159,76 @@
       "sourceExcerpt": "Stellantis and Mistral AI Expand Their Collaboration to Accelerate Enterprise-Wide AI Adoption"
     },
     {
+      "id": "EV-5369ae807c5146df",
+      "dataDate": "2027-01-01",
+      "date": "2026-12-25",
+      "updatedDate": "2026-12-25",
+      "eventType": "pricing_change",
+      "eventTypeLabel": "定价变更",
+      "eventGroup": "模型、产品与服务",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "Friend 的 AI 吊坠现每月收费 999 美元，此前一次性收费 249 美元",
+      "originalTitle": "Friend's AI pendant now costs $999 a month, up from $249 once",
+      "subject": "Friend AI pendant",
+      "action": "pricing_change",
+      "object": "$999 per month subscription",
+      "metrics": [
+        "$999 ",
+        "$249. ",
+        "$199 "
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-da63ef6a55886fe6"
+      ],
+      "entityNames": [
+        "Friend AI pendant"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-85f800044269c2f7",
+          "subject": "Friend AI pendant",
+          "object": "$999 per month subscription",
+          "quote": "Friend has raised the price of its AI pendant to $999 a month. It used to cost a single payment of $249."
+        },
+        {
+          "id": "CL-a4c1d52758f4c36d",
+          "subject": "Friend chatbot web access",
+          "object": "$199 per month after 50 free messages",
+          "quote": "People who only want the chatbot can use it on the web. They get 50 free messages a month, then pay $199 a month."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-f3b33c4dfcd1c3f1",
+          "publisher": "www.fuel.ventures",
+          "url": "https://www.fuel.ventures/news/friend-ai-pendant-now-costs-999-a-month"
+        }
+      ],
+      "sourceUrl": "https://www.fuel.ventures/news/friend-ai-pendant-now-costs-999-a-month",
+      "publisher": "www.fuel.ventures",
+      "sourceExcerpt": "Friend has raised the price of its AI pendant to $999 a month. It used to cost a single payment of $249."
+    },
+    {
       "id": "EV-ddc886deaa5ad167",
       "dataDate": "2026-12-25",
       "date": "2026-12-23",
@@ -389621,9 +390016,7 @@
         {
           "name": "Vibe-coding",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -409102,9 +409495,7 @@
         {
           "name": "M8 Ultra",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -410330,9 +410721,7 @@
         {
           "name": "Reference Image",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -410759,7 +411148,7 @@
           "name": "Siri AI",
           "type": "模型",
           "ownerNames": [
-            "Apple"
+            "Google"
           ]
         }
       ],
@@ -411799,9 +412188,7 @@
         {
           "name": "Golden Gate 27",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -412304,7 +412691,7 @@
           "name": "Gemini",
           "type": "模型",
           "ownerNames": [
-            "Apple"
+            "Google"
           ]
         }
       ],
@@ -412996,9 +413383,7 @@
         {
           "name": "Siri AI",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -414303,9 +414688,7 @@
         {
           "name": "SimpleDesign",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -417466,23 +417849,17 @@
         {
           "name": "Siri Recap",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Live Recap",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Watch Series 12",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -417877,9 +418254,7 @@
         {
           "name": "Watch",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -418381,9 +418756,7 @@
         {
           "name": "Reference Image",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -432808,9 +433181,7 @@
         {
           "name": "Mac Studio",
           "type": "AI 硬件",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -437735,9 +438106,7 @@
         {
           "name": "OpenPods",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -440647,23 +441016,17 @@
         {
           "name": "Mac Studio",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         },
         {
           "name": "M5 Max",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         },
         {
           "name": "M5 Ultra",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -448266,14 +448629,14 @@
           "name": "Messages",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "OpenAI"
           ]
         },
         {
           "name": "Messages plug-in",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "OpenAI"
           ]
         }
       ],
@@ -457044,9 +457407,7 @@
         {
           "name": "屏幕感知",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -484797,9 +485158,7 @@
         {
           "name": "OpenWorker",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -515075,9 +515434,7 @@
         {
           "name": "Siri AI",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -516528,9 +516885,7 @@
         {
           "name": "Siri AI",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -535099,9 +535454,7 @@
         {
           "name": "Safari Technology Preview 247",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -535678,7 +536031,7 @@
           "name": "Gemini Spark",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "Google"
           ]
         }
       ],
@@ -541700,7 +542053,7 @@
           "name": "Xcode 26.6",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "Google"
           ]
         }
       ],
@@ -551270,9 +551623,7 @@
         {
           "name": "Siri",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -554299,9 +554650,7 @@
         {
           "name": "Xcode 27",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -561314,9 +561663,7 @@
         {
           "name": "Siri AI",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -562363,7 +562710,7 @@
           "name": "CoreAI",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "Alibaba"
           ]
         }
       ],
@@ -565787,9 +566134,7 @@
         {
           "name": "Siri",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -567508,9 +567853,7 @@
         {
           "name": "Siri AI",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -567592,9 +567935,7 @@
         {
           "name": "Beta 1",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -567804,16 +568145,12 @@
         {
           "name": "Beta 1",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Siri",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -568065,7 +568402,7 @@
           "name": "WWDC 2026",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "Intel"
           ]
         }
       ],
@@ -568157,7 +568494,7 @@
           "name": "Siri AI",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "Intel"
           ]
         }
       ],
@@ -568246,16 +568583,12 @@
         {
           "name": "Siri AI",
           "type": "模型",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Intelligence",
           "type": "模型",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -568403,9 +568736,7 @@
         {
           "name": "WWDC 2026",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -568610,16 +568941,12 @@
         {
           "name": "Xcode 27 Beta",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Core AI",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -568712,7 +569039,7 @@
           "name": "WWDC 2026",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "Intel"
           ]
         }
       ],
@@ -568917,7 +569244,7 @@
           "name": "Foundation",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "Anthropic"
           ]
         }
       ],
@@ -569072,9 +569399,7 @@
         {
           "name": "Siri AI",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "claims": [
@@ -583220,7 +583545,7 @@
     },
     {
       "id": "EV-89a85ba37ce093d8",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-30",
       "updatedDate": "2026-12-30",
       "eventType": "organization_people",
@@ -583261,10 +583586,10 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-d77be33a917ad542",
+          "id": "CL-7ad91fb62212f902",
           "subject": "Nvidia",
-          "object": "chief compliance officer",
-          "quote": "Huang is back now, of course, but his reinstatement has come with a new chief compliance officer."
+          "object": "Colette Kress",
+          "quote": "During the brief period Huang was out as CEO, he was replaced by CFO Colette Kress."
         }
       ],
       "sources": [
@@ -583276,11 +583601,11 @@
       ],
       "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
       "publisher": "www.theverge.com",
-      "sourceExcerpt": "Huang is back now, of course, but his reinstatement has come with a new chief compliance officer."
+      "sourceExcerpt": "During the brief period Huang was out as CEO, he was replaced by CFO Colette Kress."
     },
     {
       "id": "EV-866ba2a48583bd27",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-29",
       "updatedDate": "2026-12-29",
       "eventType": "financial_performance",
@@ -583328,19 +583653,19 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-617e01af49feece1",
+          "id": "CL-0fe997204cdb5ca3",
           "subject": "投资者认为，OpenAI 必须大幅提高",
           "object": "万亿美元潜在估值",
           "quote": "据知情人士透露，今年夏季年化营收达到 500 亿美元（现汇率约合 3,342.85 亿元人民币）后，OpenAI 的营收增速开始放缓，第四季度的表现也未达内部预期。"
         },
         {
-          "id": "CL-7148a131c1c09836",
+          "id": "CL-2de7fe351aeb08e3",
           "subject": "投资者认为，OpenAI 必须大幅提高",
           "object": "万亿美元潜在估值",
           "quote": "要兑现到 2030 年投入约 6,000 亿美元（现汇率约合 4.01 万亿元人民币）购买算力、建设基础设施的承诺，OpenAI 的营收还得大幅增长。"
         },
         {
-          "id": "CL-27502718dc4a4eda",
+          "id": "CL-63657978ab229d35",
           "subject": "投资者认为，OpenAI 必须大幅提高",
           "object": "万亿美元潜在估值",
           "quote": "“营收将是我们最重要的经营指标，提高效率也能带动营收增长。"
@@ -583348,7 +583673,7 @@
       ],
       "sources": [
         {
-          "id": "SA-0d142bb5cd110f92",
+          "id": "SA-559ad0a1cd33c2a7",
           "publisher": "www.ithome.com",
           "url": "https://www.ithome.com/1/048/825.htm"
         }
@@ -583358,8 +583683,70 @@
       "sourceExcerpt": "据知情人士透露，今年夏季年化营收达到 500 亿美元（现汇率约合 3,342.85 亿元人民币）后，OpenAI 的营收增速开始放缓，第四季度的表现也未达内部预期。"
     },
     {
+      "id": "EV-f6deff8abed50328",
+      "dataDate": "2027-01-01",
+      "date": "2026-12-29",
+      "updatedDate": "2026-12-29",
+      "eventType": "policy_regulation",
+      "eventTypeLabel": "政策监管",
+      "eventGroup": "组织、政策与法律",
+      "status": "withdrawn",
+      "statusLabel": "已撤回",
+      "publicationStatus": "withdrawn",
+      "title": "意大利因需求担忧撤回欧盟 AI 数据中心投标",
+      "originalTitle": "Italy Withdraws EU AI Data Center Bid Over Demand Concerns",
+      "subject": "Italy",
+      "action": "policy_regulation",
+      "object": "European Union funding bid for a major artificial intelligence data center",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-93ff074ca77b5f7e",
+        "EN-1706429cbf67f1c9"
+      ],
+      "entityNames": [
+        "Italy",
+        "European Union"
+      ],
+      "productName": "",
+      "products": [],
+      "claims": [
+        {
+          "id": "CL-eb3459ca9fecc501",
+          "subject": "Italy",
+          "object": "European Union funding bid for a major artificial intelligence data center",
+          "quote": "Italy is dropping a bid for European Union funding to build a major artificial intelligence data center due to concerns over whether there’s sufficient demand to justify the investment, according to people familiar with the matter."
+        }
+      ],
+      "sources": [
+        {
+          "id": "SA-e0e6eb6db4eddde9",
+          "publisher": "www.bloomberg.com",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns"
+        }
+      ],
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
+      "publisher": "www.bloomberg.com",
+      "sourceExcerpt": "Italy is dropping a bid for European Union funding to build a major artificial intelligence data center due to concerns over whether there’s sufficient demand to justify the investment, according to people familiar with the matter."
+    },
+    {
       "id": "EV-8c18d1cb506173cc",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-28",
       "updatedDate": "2026-12-28",
       "eventType": "ipo_listing",
@@ -583402,7 +583789,7 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-3cfab9d46101839b",
+          "id": "CL-04ea6c3189fb6651",
           "subject": "OpenAI",
           "object": "美国证券交易委员会（SEC）IPO注册文件草案",
           "quote": "该公司于今年 6 月 8 日宣布，已秘密向美国证券交易委员会（SEC）提交 IPO 注册文件草案。"
@@ -583421,7 +583808,7 @@
     },
     {
       "id": "EV-7e1e7c350c43f5ae",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-25",
       "updatedDate": "2026-12-25",
       "eventType": "lawsuit_settlement",
@@ -583533,19 +583920,19 @@
       "products": [],
       "claims": [
         {
-          "id": "CL-94e53c5fe0bb3427",
+          "id": "CL-419e0c9e90d6ad88",
           "subject": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民",
           "object": "，距离公寓楼仅 11 米",
           "quote": "由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能在住宅区域内建设）。"
         },
         {
-          "id": "CL-4c8c0f24aba9442b",
+          "id": "CL-88cb6ec45f5e3bf7",
           "subject": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民",
           "object": "，距离公寓楼仅 11 米",
           "quote": "目前，居民已就项目审批问题提起诉讼，要求将数据中心认定为工厂，而不是普通办公建筑。"
         },
         {
-          "id": "CL-79c2b4db6a9e4473",
+          "id": "CL-0150308ec3c85b1e",
           "subject": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民",
           "object": "，距离公寓楼仅 11 米",
           "quote": "诉讼对象包括项目审批机构 Japan ERI 以及印西市政府。"
@@ -641336,7 +641723,7 @@
         "EV-9718a3d74dae5446"
       ],
       "firstSeen": "2026-01-20",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "relatedEntityIds": [
         "EN-8989aada6eb4a4c3"
       ],
@@ -641370,7 +641757,7 @@
         "EV-d633676a4a7d89a3"
       ],
       "firstSeen": "2026-07-09",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "relatedEntityIds": [
         "EN-7a3ecc54829211df"
       ],
@@ -641535,10 +641922,10 @@
       "sourceType": "organization_candidate",
       "aliases": [],
       "tags": [
-        "软件开发",
-        "模型",
         "端侧",
         "边缘与端侧",
+        "软件开发",
+        "模型",
         "制造业"
       ],
       "eventIds": [
@@ -645353,13 +645740,14 @@
         "苹果"
       ],
       "tags": [
+        "端侧",
+        "边缘与端侧",
         "智能体",
         "模型",
-        "餐饮与酒店",
-        "端侧",
-        "边缘与端侧"
+        "餐饮与酒店"
       ],
       "eventIds": [
+        "EV-17e9f5163baaf397",
         "EV-a3de7b1a00fbf8a9",
         "EV-66f24f6db71cc011",
         "EV-56c0d1d5b0c07971",
@@ -645486,7 +645874,7 @@
         "EV-1b92b6c835ce240c"
       ],
       "firstSeen": "2026-03-12",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2027-01-01",
       "relatedEntityIds": [
         "EN-7d3194f79e645c42",
         "EN-e463d05a14e8697f",
@@ -645725,7 +646113,7 @@
         "EV-10ce9a2cc2400e4f"
       ],
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "relatedEntityIds": [
         "EN-33ea25778e18d372"
       ],
@@ -646290,11 +646678,11 @@
         "深度求索"
       ],
       "tags": [
+        "端侧",
+        "边缘与端侧",
         "具身智能",
         "智能体",
-        "软件开发",
-        "模型",
-        "科研与发现"
+        "软件开发"
       ],
       "eventIds": [
         "EV-aab8ed97f5bf814a",
@@ -646545,6 +646933,7 @@
         "EV-0ad3854d95038ea3",
         "EV-87528c24b38b6312",
         "EV-a9b7129f547eef64",
+        "EV-f6deff8abed50328",
         "EV-88a23844556ed7be",
         "EV-9703abcbede6968a",
         "EV-d7d649a3126aa663",
@@ -646553,7 +646942,7 @@
         "EV-c480dc8fac2afae0"
       ],
       "firstSeen": "2026-07-26",
-      "lastSeen": "2026-10-28",
+      "lastSeen": "2027-01-01",
       "relatedEntityIds": [],
       "relationIds": [],
       "type": "公司/机构",
@@ -646736,11 +647125,11 @@
         "谷歌"
       ],
       "tags": [
+        "端侧",
+        "边缘与端侧",
         "医疗与生命科学",
         "具身智能",
-        "金融服务",
-        "智能体",
-        "安全运营"
+        "金融服务"
       ],
       "eventIds": [
         "EV-aed0fab261e78e21",
@@ -647220,11 +647609,11 @@
         "谷歌DeepMind"
       ],
       "tags": [
+        "端侧",
+        "边缘与端侧",
         "具身智能",
         "智能体",
-        "安全运营",
-        "代码生成",
-        "软件开发"
+        "安全运营"
       ],
       "eventIds": [
         "EV-11328b5d1c9282f8",
@@ -648805,11 +649194,11 @@
         "英伟达"
       ],
       "tags": [
+        "端侧",
+        "边缘与端侧",
         "医疗与生命科学",
         "具身智能",
-        "金融服务",
-        "智能体",
-        "安全运营"
+        "金融服务"
       ],
       "eventIds": [
         "EV-539adb21726a8de9",
@@ -649157,7 +649546,7 @@
         "EV-0b49d637d7c07ce0"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "relatedEntityIds": [
         "EN-240389f4b730bad4",
         "EN-9fbf261b62c1d7c0",
@@ -649869,7 +650258,7 @@
         "EV-e8e47f4bb528e107"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "relatedEntityIds": [
         "EN-3a7bd3e2360a3d29",
         "EN-968e2d5b08687bf4",
@@ -650749,10 +651138,10 @@
         "三星"
       ],
       "tags": [
-        "模型",
-        "芯片与加速器",
         "端侧",
         "边缘与端侧",
+        "模型",
+        "芯片与加速器",
         "芯片"
       ],
       "eventIds": [
@@ -655271,9 +655660,9 @@
       "sourceType": "product_candidate",
       "aliases": [],
       "tags": [
-        "模型",
         "端侧",
-        "边缘与端侧"
+        "边缘与端侧",
+        "模型"
       ],
       "eventIds": [
         "EV-4e6dc3ec2b3f0bd6"
@@ -660643,9 +661032,9 @@
       "sourceType": "product_candidate",
       "aliases": [],
       "tags": [
-        "模型",
         "端侧",
-        "边缘与端侧"
+        "边缘与端侧",
+        "模型"
       ],
       "eventIds": [
         "EV-712bb6241160c4c5"
@@ -701467,7 +701856,7 @@
             "source_id": "PROFILE-ab135fdc03eef1e4d192"
           },
           {
-            "description": "融资来源记录：赛砥英科（Ragentile Intelligence Labs） · 种子轮 · 2026-12-29 · 本轮参投 · 千万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "description": "融资来源记录：赛砥英科（Ragentile Intelligence Labs） · 种子轮 · 2026-12-29 · 本轮参投 · 千万美元级。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-2bd32a4637a26704"
           },
           {
@@ -701592,7 +701981,7 @@
       ],
       "latest_activities": [
         {
-          "activity_id": "IA-e77128709ddae38f",
+          "activity_id": "IA-881fba4c49cdf539",
           "funding_insight_id": "FI-83a607b295400e04",
           "event_ids": [
             "EV-a0d5712065586714"
@@ -701603,15 +701992,15 @@
           "round": "种子轮",
           "round_code": "seed",
           "round_original": "种子轮",
-          "amount_original": "千万美元",
+          "amount_original": "千万美元级",
           "amount_normalized": {
             "currency": "USD",
             "value": 10000000,
-            "min_value": 10000000,
-            "max_value": 10000000,
+            "min_value": null,
+            "max_value": null,
             "unit": "base",
-            "status": "exact",
-            "display_zh": "千万美元"
+            "status": "approximate",
+            "display_zh": "千万美元级"
           },
           "announced_at": "2026-12-29",
           "market_region": "GLOBAL",
@@ -708204,11 +708593,10 @@
       "historical_or_ambiguous_count": 4,
       "portfolio_company_count": 7,
       "market_regions": [
-        "CN",
-        "GLOBAL"
+        "CN"
       ],
-      "china_market_activity_count": 6,
-      "china_market_company_count": 6,
+      "china_market_activity_count": 7,
+      "china_market_company_count": 7,
       "first_disclosed_at": "2026-07-14",
       "latest_disclosed_at": "2026-12-30",
       "role_counts": {
@@ -708303,7 +708691,7 @@
             "source_id": "yunqi_official_about"
           },
           {
-            "description": "融资来源记录：广东省焕元生物科技有限责任公司（Foundry BioSciences） · 轮次未披露 · 2026-12-30 · 本轮领投 · 千万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "description": "融资来源记录：广东省焕元生物科技有限责任公司（Foundry BioSciences） · 轮次未披露 · 2026-12-30 · 本轮领投 · 千万美元级。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-d23c8ee6d6927895"
           },
           {
@@ -708431,7 +708819,7 @@
       ],
       "latest_activities": [
         {
-          "activity_id": "IA-4a68c1d91eb00cdb",
+          "activity_id": "IA-89b72dcd8cc5387d",
           "funding_insight_id": "FI-a8dc7c8c0d085132",
           "event_ids": [
             "EV-35fc0e1d41b5060b"
@@ -708442,19 +708830,19 @@
           "round": "轮次未披露",
           "round_code": "undisclosed",
           "round_original": "轮次未披露",
-          "amount_original": "千万美元",
+          "amount_original": "千万美元级",
           "amount_normalized": {
             "currency": "USD",
             "value": 10000000,
-            "min_value": 10000000,
-            "max_value": 10000000,
+            "min_value": null,
+            "max_value": null,
             "unit": "base",
-            "status": "exact",
-            "display_zh": "千万美元"
+            "status": "approximate",
+            "display_zh": "千万美元级"
           },
           "announced_at": "2026-12-30",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
+          "market_region": "CN",
+          "china_market_match": true,
           "disclosure_status": "partially_disclosed",
           "scope": "current_round",
           "role": "本轮领投",
@@ -732351,6 +732739,302 @@
           }
         }
       }
+    },
+    {
+      "id": "INV-824ff6f71c152b",
+      "name": "五源资本",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 4,
+      "historical_or_ambiguous_count": 8,
+      "portfolio_company_count": 4,
+      "market_regions": [
+        "CN",
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 3,
+      "china_market_company_count": 3,
+      "first_disclosed_at": "2026-09-16",
+      "latest_disclosed_at": "2026-12-29",
+      "role_counts": {
+        "historical_or_ambiguous": 8,
+        "lead": 1,
+        "participant": 3
+      },
+      "round_codes": [
+        "multi_round",
+        "other",
+        "series_c",
+        "undisclosed"
+      ],
+      "public_profile": {
+        "summary": "五源资本（5Y Capital）官网将其定位为支持创业者的投资机构，并展示携程、小米、快手、微医、金山办公、地平线、小鹏汽车、小马智行等历史投资/陪伴案例；页面按“开始”年份标注相应企业与轮次，属于官网展示的品牌历史，不代表完整投资组合或基金回报。官网公开其在上海、北京、深圳和香港设有办公室；本次未找到可直接引用的公开募资/项目投递专用邮箱。",
+        "facts": [
+          {
+            "field": "investment_approach",
+            "label": "官网投资理念",
+            "value": "寻找、支持并激励创业者，为其提供精神与经营运作方面的支持。",
+            "source_id": "5y_about"
+          },
+          {
+            "field": "portfolio_examples",
+            "label": "官网展示历史投资案例",
+            "value": [
+              "携程（2000年A轮开始）",
+              "小米（2010年A轮开始）",
+              "快手（2011年天使轮开始）",
+              "微医（2012年A轮开始）",
+              "金山办公（2013年A轮开始）",
+              "地平线（2015年种子轮开始）",
+              "小鹏汽车（2017年A+轮开始）",
+              "小马智行（2018年B轮开始）"
+            ],
+            "source_id": "5y_home"
+          },
+          {
+            "field": "offices",
+            "label": "官网列示办公城市",
+            "value": [
+              "上海",
+              "北京",
+              "深圳",
+              "香港"
+            ],
+            "source_id": "5y_contact"
+          },
+          {
+            "field": "responsible_investment",
+            "label": "负责任投资倡议",
+            "value": "官网声明已加入联合国支持的负责任投资原则组织（UN PRI）。",
+            "source_id": "5y_contact"
+          }
+        ],
+        "milestones": [
+          {
+            "date": "2000",
+            "description": "官网将携程A轮列为其投资开始案例之一；此为机构官网历史展示口径。",
+            "source_id": "5y_home"
+          },
+          {
+            "date": "2010",
+            "description": "官网将小米A轮列为其投资开始案例之一；此为机构官网历史展示口径。",
+            "source_id": "5y_home"
+          },
+          {
+            "date": "2015",
+            "description": "官网将地平线种子轮列为其投资开始案例之一；此为机构官网历史展示口径。",
+            "source_id": "5y_home"
+          }
+        ],
+        "track_record": [
+          {
+            "description": "五源官网展示的历史案例包括携程、小米、快手、微医、金山办公、地平线、小鹏汽车和小马智行；这些是机构官网选择展示的投资/创业陪伴案例，不代表完整组合、退出倍数或基金净回报。",
+            "source_id": "5y_home"
+          },
+          {
+            "description": "融资来源记录：Tipsy Chat · 轮次未披露 · 2026-12-29 · 本轮领投 · 约3000万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-9fa478b965c35465"
+          },
+          {
+            "description": "融资来源记录：无涯智远 · 多轮融资 · 2026-11-19 · 本轮参投 · 数亿元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-386a3e96d1dd9d03"
+          },
+          {
+            "description": "融资来源记录：地瓜机器人 · C轮 · 2026-09-17 · 本轮跟投（原有投资机构继续追加投资） · 4亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-517ef1b31eac6dd3"
+          }
+        ],
+        "contacts": [
+          {
+            "kind": "website",
+            "label": "官方网站",
+            "value": "五源资本 / 5Y Capital",
+            "url": "https://www.5ycap.com/",
+            "source_id": "5y_home"
+          },
+          {
+            "kind": "address",
+            "label": "官网列示办公城市",
+            "value": "上海、北京、深圳、香港（官网未披露街道地址）",
+            "url": "https://www.5ycap.com/contact/",
+            "source_id": "5y_contact"
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "5y_about",
+            "source_url": "https://www.5ycap.com/about/",
+            "source_title": "关于我们｜五源资本",
+            "source_content_hash": "b28bf5ae2cbbc8c79c7da5cd420a6fbaf79073df5a5fc46412d89f0ed750ed9c",
+            "quote": "五源寻找、支持、激励孤独的创业者，为其提供从精神到所有经营运作的支持。",
+            "quote_hash": "7d5a0cbc6775047a5e65323bf1149192da68826a59c425e38648871df9d12c9e"
+          },
+          {
+            "source_id": "5y_home",
+            "source_url": "https://www.5ycap.com/",
+            "source_title": "五源资本官网首页",
+            "source_content_hash": "d1d07136710b73481e172f134c9bea07bfaea42dd0853a8e8709e64a2d576444",
+            "quote": "2000年A轮开始 梁建章 携程；2010年A轮开始 雷军 小米；2011年天使轮开始 宿华 快手；2012年A轮开始 廖杰远 微医；2013年A轮开始 章庆元 金山办公；2015年种子轮开始 余凯 地平线；2017年A+轮开始 何小鹏 小鹏汽车；2018年B轮开始 彭军 小马智行。",
+            "quote_hash": "0607a9a43b4cea45faaf820971a6541fe37bd81f8ec7067d14a9facafe8fd3b1"
+          },
+          {
+            "source_id": "5y_contact",
+            "source_url": "https://www.5ycap.com/contact/",
+            "source_title": "联系我们｜五源资本",
+            "source_content_hash": "741617bdc45a31a34a9ceeb59b28e7ece2a41d82481f4bd0f828cfb8785d6d8b",
+            "quote": "五源资本在上海、北京、深圳和香港都设有办公室。五源资本已加入UN PRI（联合国支持的负责任投资原则组织）。",
+            "quote_hash": "717d7cea204abf0cf2fe51edae10f609c79035ff4924f31b029a3cefc1bcfe1d"
+          },
+          {
+            "source_id": "FISRC-9fa478b965c35465",
+            "source_url": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+            "source_title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+            "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+            "quote": "据知情人士透露，Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。",
+            "quote_hash": "7afe03af4cef54adee2975cf8b245ee599e3ecad7bbdb942c63fac1ed9cf9655"
+          },
+          {
+            "source_id": "FISRC-386a3e96d1dd9d03",
+            "source_url": "https://news.pedaily.cn/202611/572108.shtml",
+            "source_title": "无涯智远（Norizon AI）完成数亿元天使轮、天使加轮融资，开创大模型参数持续学习新范式",
+            "source_content_hash": "2d0f08a254efe618e6c06106033fbf641e189f3706766778d7c850edf9c064be",
+            "quote": "投资方包括五源资本、红杉中国、联想之星、中关村科学城基金及戈壁创投等多家知名投资机构。",
+            "quote_hash": "857d8fda098cd95dde34df2f2d53042f9499719fbf19b1350677a5b3589d6913"
+          },
+          {
+            "source_id": "FISRC-517ef1b31eac6dd3",
+            "source_url": "https://finance.sina.com.cn/roll/2026-09-17/doc-iniscekc4127167.shtml",
+            "source_title": "地瓜机器人完成4亿美元C轮融资 软硬一体基础设施支撑具身智能产业落地_新浪财经_新浪网",
+            "source_content_hash": "ffc4d665dce6209d",
+            "quote": "高瓴创投、五源资本、线性资本、淡马锡旗下Vertex Growth等多家原有投资机构继续追加投资。",
+            "quote_hash": "2e695e67eb318bb202681426003226fdafc284ca308890dae2f0111b03fe308e"
+          }
+        ],
+        "coverage_status": "researched",
+        "coverage_note": "机构理念、历史案例、办公城市及UN PRI信息来自五源资本官网。官网直连页面有时返回反爬挑战，但保存的首次成功页面快照与官方搜索索引内容可交叉核对；未采信未经官网确认的规模、团队或回报数据，亦未补录未公开的地址/邮箱。",
+        "last_verified_at": "2026-09-25",
+        "profile_type": "organization",
+        "identity_status": "verified"
+      },
+      "activity_count": 12,
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-c5146e8a5659ab7e",
+          "canonical_entity_id": "",
+          "name": "地瓜机器人"
+        },
+        {
+          "entity_id": "EN-393c9ade80b59991",
+          "canonical_entity_id": "",
+          "name": "无涯智远"
+        },
+        {
+          "entity_id": "FICO-anew-labs",
+          "canonical_entity_id": "",
+          "name": "Anew Labs（新生实验室）"
+        },
+        {
+          "entity_id": "EN-03fa55afdec593a5",
+          "canonical_entity_id": "",
+          "name": "Tipsy Chat"
+        }
+      ],
+      "latest_activities": [
+        {
+          "activity_id": "IA-0a10c07ee5b9f265",
+          "funding_insight_id": "FI-818728be17eccbf8",
+          "event_ids": [
+            "EV-17e9f5163baaf397"
+          ],
+          "company_entity_id": "EN-03fa55afdec593a5",
+          "company_canonical_entity_id": "",
+          "company_name": "Tipsy Chat",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "约3000万美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 30000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "approximate",
+            "display_zh": "约 3000 万美元"
+          },
+          "announced_at": "2026-12-29",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮领投",
+          "role_code": "lead"
+        },
+        {
+          "activity_id": "IA-47163a5099f9ea14",
+          "funding_insight_id": "FI-aac4ece28b7640a6",
+          "event_ids": [
+            "EV-a151aeb22a93c5ee"
+          ],
+          "company_entity_id": "EN-393c9ade80b59991",
+          "company_canonical_entity_id": "",
+          "company_name": "无涯智远",
+          "round": "多轮融资",
+          "round_code": "multi_round",
+          "round_original": "多轮融资",
+          "amount_original": "数亿元",
+          "amount_normalized": {
+            "currency": "CNY",
+            "value": null,
+            "min_value": 200000000,
+            "max_value": 900000000,
+            "unit": "base",
+            "status": "range",
+            "display_zh": "2 亿元–9 亿元"
+          },
+          "announced_at": "2026-11-19",
+          "market_region": "CN",
+          "china_market_match": true,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        },
+        {
+          "activity_id": "IA-410981f9c47ba2ce",
+          "funding_insight_id": "FI-e9d633fa8c039673",
+          "event_ids": [
+            "EV-412f7ce21693dc13"
+          ],
+          "company_entity_id": "EN-c5146e8a5659ab7e",
+          "company_canonical_entity_id": "",
+          "company_name": "地瓜机器人",
+          "round": "C轮",
+          "round_code": "series_c",
+          "round_original": "C轮",
+          "amount_original": "4亿美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 400000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "4 亿美元"
+          },
+          "announced_at": "2026-09-17",
+          "market_region": "CN",
+          "china_market_match": true,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮跟投（原有投资机构继续追加投资）",
+          "role_code": "participant"
+        }
+      ]
     },
     {
       "id": "INV-9d1d8e447b1e09",
@@ -761511,298 +762195,6 @@
       }
     },
     {
-      "id": "INV-824ff6f71c152b",
-      "name": "五源资本",
-      "aliases": [],
-      "canonical_entity_id": null,
-      "investor_kind": "investment_institution",
-      "investor_kind_label": "投资机构",
-      "classification_confidence": "evidence_bounded",
-      "collection_status": "evidence_backed",
-      "current_round_count": 3,
-      "historical_or_ambiguous_count": 8,
-      "portfolio_company_count": 3,
-      "market_regions": [
-        "CN",
-        "GLOBAL"
-      ],
-      "china_market_activity_count": 3,
-      "china_market_company_count": 3,
-      "first_disclosed_at": "2026-09-16",
-      "latest_disclosed_at": "2026-11-19",
-      "role_counts": {
-        "historical_or_ambiguous": 8,
-        "participant": 3
-      },
-      "round_codes": [
-        "multi_round",
-        "other",
-        "series_c"
-      ],
-      "public_profile": {
-        "summary": "五源资本（5Y Capital）官网将其定位为支持创业者的投资机构，并展示携程、小米、快手、微医、金山办公、地平线、小鹏汽车、小马智行等历史投资/陪伴案例；页面按“开始”年份标注相应企业与轮次，属于官网展示的品牌历史，不代表完整投资组合或基金回报。官网公开其在上海、北京、深圳和香港设有办公室；本次未找到可直接引用的公开募资/项目投递专用邮箱。",
-        "facts": [
-          {
-            "field": "investment_approach",
-            "label": "官网投资理念",
-            "value": "寻找、支持并激励创业者，为其提供精神与经营运作方面的支持。",
-            "source_id": "5y_about"
-          },
-          {
-            "field": "portfolio_examples",
-            "label": "官网展示历史投资案例",
-            "value": [
-              "携程（2000年A轮开始）",
-              "小米（2010年A轮开始）",
-              "快手（2011年天使轮开始）",
-              "微医（2012年A轮开始）",
-              "金山办公（2013年A轮开始）",
-              "地平线（2015年种子轮开始）",
-              "小鹏汽车（2017年A+轮开始）",
-              "小马智行（2018年B轮开始）"
-            ],
-            "source_id": "5y_home"
-          },
-          {
-            "field": "offices",
-            "label": "官网列示办公城市",
-            "value": [
-              "上海",
-              "北京",
-              "深圳",
-              "香港"
-            ],
-            "source_id": "5y_contact"
-          },
-          {
-            "field": "responsible_investment",
-            "label": "负责任投资倡议",
-            "value": "官网声明已加入联合国支持的负责任投资原则组织（UN PRI）。",
-            "source_id": "5y_contact"
-          }
-        ],
-        "milestones": [
-          {
-            "date": "2000",
-            "description": "官网将携程A轮列为其投资开始案例之一；此为机构官网历史展示口径。",
-            "source_id": "5y_home"
-          },
-          {
-            "date": "2010",
-            "description": "官网将小米A轮列为其投资开始案例之一；此为机构官网历史展示口径。",
-            "source_id": "5y_home"
-          },
-          {
-            "date": "2015",
-            "description": "官网将地平线种子轮列为其投资开始案例之一；此为机构官网历史展示口径。",
-            "source_id": "5y_home"
-          }
-        ],
-        "track_record": [
-          {
-            "description": "五源官网展示的历史案例包括携程、小米、快手、微医、金山办公、地平线、小鹏汽车和小马智行；这些是机构官网选择展示的投资/创业陪伴案例，不代表完整组合、退出倍数或基金净回报。",
-            "source_id": "5y_home"
-          },
-          {
-            "description": "融资来源记录：无涯智远 · 多轮融资 · 2026-11-19 · 本轮参投 · 数亿元。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-386a3e96d1dd9d03"
-          },
-          {
-            "description": "融资来源记录：地瓜机器人 · C轮 · 2026-09-17 · 本轮跟投（原有投资机构继续追加投资） · 4亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-517ef1b31eac6dd3"
-          },
-          {
-            "description": "融资来源记录：Anew Labs（新生实验室） · 其他融资 · 2026-09-16 · 本轮参投 · 2.9亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-a2c9854f5230d423"
-          }
-        ],
-        "contacts": [
-          {
-            "kind": "website",
-            "label": "官方网站",
-            "value": "五源资本 / 5Y Capital",
-            "url": "https://www.5ycap.com/",
-            "source_id": "5y_home"
-          },
-          {
-            "kind": "address",
-            "label": "官网列示办公城市",
-            "value": "上海、北京、深圳、香港（官网未披露街道地址）",
-            "url": "https://www.5ycap.com/contact/",
-            "source_id": "5y_contact"
-          }
-        ],
-        "sources": [
-          {
-            "source_id": "5y_about",
-            "source_url": "https://www.5ycap.com/about/",
-            "source_title": "关于我们｜五源资本",
-            "source_content_hash": "b28bf5ae2cbbc8c79c7da5cd420a6fbaf79073df5a5fc46412d89f0ed750ed9c",
-            "quote": "五源寻找、支持、激励孤独的创业者，为其提供从精神到所有经营运作的支持。",
-            "quote_hash": "7d5a0cbc6775047a5e65323bf1149192da68826a59c425e38648871df9d12c9e"
-          },
-          {
-            "source_id": "5y_home",
-            "source_url": "https://www.5ycap.com/",
-            "source_title": "五源资本官网首页",
-            "source_content_hash": "d1d07136710b73481e172f134c9bea07bfaea42dd0853a8e8709e64a2d576444",
-            "quote": "2000年A轮开始 梁建章 携程；2010年A轮开始 雷军 小米；2011年天使轮开始 宿华 快手；2012年A轮开始 廖杰远 微医；2013年A轮开始 章庆元 金山办公；2015年种子轮开始 余凯 地平线；2017年A+轮开始 何小鹏 小鹏汽车；2018年B轮开始 彭军 小马智行。",
-            "quote_hash": "0607a9a43b4cea45faaf820971a6541fe37bd81f8ec7067d14a9facafe8fd3b1"
-          },
-          {
-            "source_id": "5y_contact",
-            "source_url": "https://www.5ycap.com/contact/",
-            "source_title": "联系我们｜五源资本",
-            "source_content_hash": "741617bdc45a31a34a9ceeb59b28e7ece2a41d82481f4bd0f828cfb8785d6d8b",
-            "quote": "五源资本在上海、北京、深圳和香港都设有办公室。五源资本已加入UN PRI（联合国支持的负责任投资原则组织）。",
-            "quote_hash": "717d7cea204abf0cf2fe51edae10f609c79035ff4924f31b029a3cefc1bcfe1d"
-          },
-          {
-            "source_id": "FISRC-386a3e96d1dd9d03",
-            "source_url": "https://news.pedaily.cn/202611/572108.shtml",
-            "source_title": "无涯智远（Norizon AI）完成数亿元天使轮、天使加轮融资，开创大模型参数持续学习新范式",
-            "source_content_hash": "2d0f08a254efe618e6c06106033fbf641e189f3706766778d7c850edf9c064be",
-            "quote": "投资方包括五源资本、红杉中国、联想之星、中关村科学城基金及戈壁创投等多家知名投资机构。",
-            "quote_hash": "857d8fda098cd95dde34df2f2d53042f9499719fbf19b1350677a5b3589d6913"
-          },
-          {
-            "source_id": "FISRC-517ef1b31eac6dd3",
-            "source_url": "https://finance.sina.com.cn/roll/2026-09-17/doc-iniscekc4127167.shtml",
-            "source_title": "地瓜机器人完成4亿美元C轮融资 软硬一体基础设施支撑具身智能产业落地_新浪财经_新浪网",
-            "source_content_hash": "ffc4d665dce6209d",
-            "quote": "高瓴创投、五源资本、线性资本、淡马锡旗下Vertex Growth等多家原有投资机构继续追加投资。",
-            "quote_hash": "2e695e67eb318bb202681426003226fdafc284ca308890dae2f0111b03fe308e"
-          },
-          {
-            "source_id": "FISRC-a2c9854f5230d423",
-            "source_url": "https://www.chinaventure.com.cn/news/111-20260921-393379.html",
-            "source_title": "张一鸣，又创造了一个100亿 首轮融资20亿元。 投中网 · 21小时前",
-            "source_content_hash": "2bb10add5e428ec5",
-            "quote": "涵盖了红杉中国、IDG资本、高瓴创投、五源资本、高榕创投、春华创投等头部投资机构",
-            "quote_hash": "b39561dd1ac0be7734491e6d8c5951e687ceff86f0fa6dbf11feced93e7c4b87"
-          }
-        ],
-        "coverage_status": "researched",
-        "coverage_note": "机构理念、历史案例、办公城市及UN PRI信息来自五源资本官网。官网直连页面有时返回反爬挑战，但保存的首次成功页面快照与官方搜索索引内容可交叉核对；未采信未经官网确认的规模、团队或回报数据，亦未补录未公开的地址/邮箱。",
-        "last_verified_at": "2026-09-25",
-        "profile_type": "organization",
-        "identity_status": "verified"
-      },
-      "activity_count": 11,
-      "portfolio_companies": [
-        {
-          "entity_id": "EN-c5146e8a5659ab7e",
-          "canonical_entity_id": "",
-          "name": "地瓜机器人"
-        },
-        {
-          "entity_id": "EN-393c9ade80b59991",
-          "canonical_entity_id": "",
-          "name": "无涯智远"
-        },
-        {
-          "entity_id": "FICO-anew-labs",
-          "canonical_entity_id": "",
-          "name": "Anew Labs（新生实验室）"
-        }
-      ],
-      "latest_activities": [
-        {
-          "activity_id": "IA-47163a5099f9ea14",
-          "funding_insight_id": "FI-aac4ece28b7640a6",
-          "event_ids": [
-            "EV-a151aeb22a93c5ee"
-          ],
-          "company_entity_id": "EN-393c9ade80b59991",
-          "company_canonical_entity_id": "",
-          "company_name": "无涯智远",
-          "round": "多轮融资",
-          "round_code": "multi_round",
-          "round_original": "多轮融资",
-          "amount_original": "数亿元",
-          "amount_normalized": {
-            "currency": "CNY",
-            "value": null,
-            "min_value": 200000000,
-            "max_value": 900000000,
-            "unit": "base",
-            "status": "range",
-            "display_zh": "2 亿元–9 亿元"
-          },
-          "announced_at": "2026-11-19",
-          "market_region": "CN",
-          "china_market_match": true,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant"
-        },
-        {
-          "activity_id": "IA-410981f9c47ba2ce",
-          "funding_insight_id": "FI-e9d633fa8c039673",
-          "event_ids": [
-            "EV-412f7ce21693dc13"
-          ],
-          "company_entity_id": "EN-c5146e8a5659ab7e",
-          "company_canonical_entity_id": "",
-          "company_name": "地瓜机器人",
-          "round": "C轮",
-          "round_code": "series_c",
-          "round_original": "C轮",
-          "amount_original": "4亿美元",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 400000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "4 亿美元"
-          },
-          "announced_at": "2026-09-17",
-          "market_region": "CN",
-          "china_market_match": true,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮跟投（原有投资机构继续追加投资）",
-          "role_code": "participant"
-        },
-        {
-          "activity_id": "IA-dd83083c13829e1e",
-          "funding_insight_id": "FI-e81dafc2defecb80",
-          "event_ids": [
-            "EV-4bc690025cbda146",
-            "EV-1043d78cc040ab30",
-            "EV-c96705c69e11c520",
-            "EV-91459f0d9446f471"
-          ],
-          "company_entity_id": "FICO-anew-labs",
-          "company_canonical_entity_id": "",
-          "company_name": "Anew Labs（新生实验室）",
-          "round": "其他融资",
-          "round_code": "other",
-          "round_original": "首轮独立融资",
-          "amount_original": "2.9亿美元",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 290000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "2.9 亿美元"
-          },
-          "announced_at": "2026-09-16",
-          "market_region": "CN",
-          "china_market_match": true,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant"
-        }
-      ]
-    },
-    {
       "id": "INV-1c95247b7424eb",
       "name": "Square Peg",
       "aliases": [
@@ -763854,17 +764246,18 @@
       "classification_confidence": "evidence_bounded",
       "collection_status": "evidence_backed",
       "current_round_count": 3,
-      "historical_or_ambiguous_count": 3,
+      "historical_or_ambiguous_count": 4,
       "portfolio_company_count": 3,
       "market_regions": [
-        "CN"
+        "CN",
+        "GLOBAL"
       ],
       "china_market_activity_count": 3,
       "china_market_company_count": 3,
       "first_disclosed_at": "2026-06-09",
       "latest_disclosed_at": "2026-11-17",
       "role_counts": {
-        "historical_or_ambiguous": 3,
+        "historical_or_ambiguous": 4,
         "lead": 1,
         "participant": 2
       },
@@ -764023,7 +764416,7 @@
         "coverage_status": "researched",
         "coverage_note": "本档案包含官网、本人公开资料或一手披露核验内容；详细来源和原文摘录见下方。"
       },
-      "activity_count": 6,
+      "activity_count": 7,
       "portfolio_companies": [
         {
           "entity_id": "EN-2d7f06eea6faf716",
@@ -790437,11 +790830,10 @@
       "historical_or_ambiguous_count": 0,
       "portfolio_company_count": 2,
       "market_regions": [
-        "CN",
-        "GLOBAL"
+        "CN"
       ],
-      "china_market_activity_count": 1,
-      "china_market_company_count": 1,
+      "china_market_activity_count": 2,
+      "china_market_company_count": 2,
       "first_disclosed_at": "2026-06-26",
       "latest_disclosed_at": "2026-12-30",
       "role_counts": {
@@ -790513,7 +790905,7 @@
             "source_id": "bv_about"
           },
           {
-            "description": "融资来源记录：广东省焕元生物科技有限责任公司（Foundry BioSciences） · 轮次未披露 · 2026-12-30 · 本轮参投 · 千万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "description": "融资来源记录：广东省焕元生物科技有限责任公司（Foundry BioSciences） · 轮次未披露 · 2026-12-30 · 本轮参投 · 千万美元级。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-d23c8ee6d6927895"
           },
           {
@@ -790591,7 +790983,7 @@
       ],
       "latest_activities": [
         {
-          "activity_id": "IA-eec98586cfa9b017",
+          "activity_id": "IA-671369e2f5a03a4d",
           "funding_insight_id": "FI-a8dc7c8c0d085132",
           "event_ids": [
             "EV-35fc0e1d41b5060b"
@@ -790602,19 +790994,19 @@
           "round": "轮次未披露",
           "round_code": "undisclosed",
           "round_original": "轮次未披露",
-          "amount_original": "千万美元",
+          "amount_original": "千万美元级",
           "amount_normalized": {
             "currency": "USD",
             "value": 10000000,
-            "min_value": 10000000,
-            "max_value": 10000000,
+            "min_value": null,
+            "max_value": null,
             "unit": "base",
-            "status": "exact",
-            "display_zh": "千万美元"
+            "status": "approximate",
+            "display_zh": "千万美元级"
           },
           "announced_at": "2026-12-30",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
+          "market_region": "CN",
+          "china_market_match": true,
           "disclosure_status": "partially_disclosed",
           "scope": "current_round",
           "role": "本轮参投",
@@ -861949,8 +862341,7 @@
       "historical_or_ambiguous_count": 1,
       "portfolio_company_count": 1,
       "market_regions": [
-        "CN",
-        "GLOBAL"
+        "CN"
       ],
       "china_market_activity_count": 2,
       "china_market_company_count": 1,
@@ -862048,8 +862439,8 @@
           "amount_original": "",
           "amount_normalized": null,
           "announced_at": "",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
+          "market_region": "CN",
+          "china_market_match": true,
           "disclosure_status": "unknown",
           "scope": "historical_or_ambiguous",
           "role": "Pre-Seed 轮参投",
@@ -878998,7 +879389,7 @@
       ],
       "latest_activities": [
         {
-          "activity_id": "IA-ee2f010ec807cf7e",
+          "activity_id": "IA-ac0158f30c7a741b",
           "funding_insight_id": "FI-83a607b295400e04",
           "event_ids": [
             "EV-a0d5712065586714"
@@ -879009,15 +879400,15 @@
           "round": "种子轮",
           "round_code": "seed",
           "round_original": "种子轮",
-          "amount_original": "千万美元",
+          "amount_original": "千万美元级",
           "amount_normalized": {
             "currency": "USD",
             "value": 10000000,
-            "min_value": 10000000,
-            "max_value": 10000000,
+            "min_value": null,
+            "max_value": null,
             "unit": "base",
-            "status": "exact",
-            "display_zh": "千万美元"
+            "status": "approximate",
+            "display_zh": "千万美元级"
           },
           "announced_at": "2026-12-29",
           "market_region": "GLOBAL",
@@ -879038,7 +879429,7 @@
         "milestones": [],
         "track_record": [
           {
-            "description": "融资来源记录：赛砥英科（Ragentile Intelligence Labs） · 种子轮 · 2026-12-29 · 本轮参投 · 千万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "description": "融资来源记录：赛砥英科（Ragentile Intelligence Labs） · 种子轮 · 2026-12-29 · 本轮参投 · 千万美元级。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-2bd32a4637a26704"
           }
         ],
@@ -879051,6 +879442,99 @@
             "source_content_hash": "c5a484a71a3bfefb0ceee202065b5256a4ddc2493e8f311763520595fbcfd311",
             "quote": "由星连资本、紫金港投资联合投资，华兴资本担任长期独家财务顾问。",
             "quote_hash": "45e2ffdee4259ed8396b1384150181e89f845887cc5eedd2c5c7f3fcb5d03d97"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-f57bc37dc78ac4",
+      "name": "Makers Fund",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-29",
+      "latest_disclosed_at": "2026-12-29",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "undisclosed"
+      ],
+      "activity_count": 1,
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-03fa55afdec593a5",
+          "canonical_entity_id": "",
+          "name": "Tipsy Chat"
+        }
+      ],
+      "latest_activities": [
+        {
+          "activity_id": "IA-005079807151cbf7",
+          "funding_insight_id": "FI-818728be17eccbf8",
+          "event_ids": [
+            "EV-17e9f5163baaf397"
+          ],
+          "company_entity_id": "EN-03fa55afdec593a5",
+          "company_canonical_entity_id": "",
+          "company_name": "Tipsy Chat",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "约3000万美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 30000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "approximate",
+            "display_zh": "约 3000 万美元"
+          },
+          "announced_at": "2026-12-29",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "Makers Fund 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-29；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Tipsy Chat · 轮次未披露 · 2026-12-29 · 本轮参投 · 约3000万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-9fa478b965c35465"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-9fa478b965c35465",
+            "source_url": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+            "source_title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+            "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+            "quote": "据知情人士透露，Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。",
+            "quote_hash": "7afe03af4cef54adee2975cf8b245ee599e3ecad7bbdb942c63fac1ed9cf9655"
           }
         ],
         "last_verified_at": "2026-10-06"
@@ -958793,17 +959277,18 @@
       "classification_confidence": "evidence_bounded",
       "collection_status": "evidence_backed",
       "current_round_count": 1,
-      "historical_or_ambiguous_count": 2,
+      "historical_or_ambiguous_count": 3,
       "portfolio_company_count": 1,
       "market_regions": [
-        "CN"
+        "CN",
+        "GLOBAL"
       ],
       "china_market_activity_count": 1,
       "china_market_company_count": 1,
       "first_disclosed_at": "2026-10-04",
       "latest_disclosed_at": "2026-10-04",
       "role_counts": {
-        "historical_or_ambiguous": 2,
+        "historical_or_ambiguous": 3,
         "participant": 1
       },
       "round_codes": [
@@ -958995,7 +959480,7 @@
         "coverage_note": "公司概况、AI技术栈和上市信息来自百度投资者关系官网；员工数标注官方统计日期。此档案描述百度公司，不替代BV百度风投档案，也不将融资新闻中“百度战投”名称擅自认定为独立基金。",
         "last_verified_at": "2026-09-26"
       },
-      "activity_count": 3,
+      "activity_count": 4,
       "portfolio_companies": [
         {
           "entity_id": "EN-d5cffd7a93040807",
@@ -1131725,8 +1132210,8 @@
           "amount_original": "",
           "amount_normalized": null,
           "announced_at": "",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
+          "market_region": "CN",
+          "china_market_match": true,
           "disclosure_status": "unknown",
           "scope": "historical_or_ambiguous",
           "role": "Pre-Seed 轮领投",
@@ -1191118,17 +1191603,18 @@
       "classification_confidence": "evidence_bounded",
       "collection_status": "evidence_backed",
       "current_round_count": 0,
-      "historical_or_ambiguous_count": 2,
+      "historical_or_ambiguous_count": 3,
       "portfolio_company_count": 0,
       "market_regions": [
-        "CN"
+        "CN",
+        "GLOBAL"
       ],
       "china_market_activity_count": 0,
       "china_market_company_count": 0,
       "first_disclosed_at": "",
       "latest_disclosed_at": "",
       "role_counts": {
-        "historical_or_ambiguous": 2
+        "historical_or_ambiguous": 3
       },
       "round_codes": [],
       "public_profile": {
@@ -1191192,6 +1191678,10 @@
           {
             "description": "融资来源记录：上海造父智能科技有限公司 · 历史轮次未披露 · 战略投资。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-fd74bfb93ef77cfc"
+          },
+          {
+            "description": "融资来源记录：Tipsy Chat · 历史轮次未披露 · 此前投资者。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-9fa478b965c35465"
           }
         ],
         "contacts": [
@@ -1191235,6 +1191725,14 @@
             "source_content_hash": "d2ea27041b7714fd",
             "quote": "去年9月，哈啰宣布Robotaxi业务获得阿里巴巴集团战略投资",
             "quote_hash": "f493f6541cdc6d166423c99c96f3d5eb8ad523cb65912ced84f263bbd6913de1"
+          },
+          {
+            "source_id": "FISRC-9fa478b965c35465",
+            "source_url": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+            "source_title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+            "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+            "quote": "据企业数据库天眼查显示，该公司此前的投资者包括阿里巴巴集团、百度和经纬创投。",
+            "quote_hash": "f694be46f513196de6800630a708a98874bfdd81801f9fe7ef6cae472fff61c6"
           }
         ],
         "last_verified_at": "2026-09-26",
@@ -1191243,7 +1191741,7 @@
         "coverage_note": "阿里巴巴创业者基金只作为集团旗下公开计划单独说明；具体交易归属须以单笔披露中的投资主体为准。",
         "identity_status": "verified"
       },
-      "activity_count": 2,
+      "activity_count": 3,
       "portfolio_companies": [],
       "latest_activities": [
         {
@@ -1191288,6 +1191786,28 @@
           "disclosure_status": "unknown",
           "scope": "historical_or_ambiguous",
           "role": "战略投资",
+          "role_code": "historical_or_ambiguous"
+        },
+        {
+          "activity_id": "IA-99111fb7a8083200",
+          "funding_insight_id": "FI-818728be17eccbf8",
+          "event_ids": [
+            "EV-17e9f5163baaf397"
+          ],
+          "company_entity_id": "EN-03fa55afdec593a5",
+          "company_canonical_entity_id": "",
+          "company_name": "Tipsy Chat",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "此前投资者",
           "role_code": "historical_or_ambiguous"
         }
       ],
@@ -1272084,7 +1272604,7 @@
       "historical_or_ambiguous_count": 1,
       "portfolio_company_count": 0,
       "market_regions": [
-        "GLOBAL"
+        "CN"
       ],
       "china_market_activity_count": 0,
       "china_market_company_count": 0,
@@ -1272112,8 +1272632,8 @@
           "amount_original": "",
           "amount_normalized": null,
           "announced_at": "",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
+          "market_region": "CN",
+          "china_market_match": true,
           "disclosure_status": "unknown",
           "scope": "historical_or_ambiguous",
           "role": "Pre-Seed 轮参投",
@@ -1279467,6 +1279987,7 @@
       "typeLabel": "部署形态",
       "valueId": "edge_device",
       "eventIds": [
+        "EV-0f9df6e9e7b4cb66",
         "EV-2f6569e5855d5cab",
         "EV-54ab11463d9844dc",
         "EV-9eca876903571bd3",
@@ -1279516,6 +1280037,7 @@
         "EV-f4876d2e1a20d87b"
       ],
       "entityIds": [
+        "EN-1f5181d2d166f622",
         "EN-5b7c592cfe4fd6c6",
         "EN-4c0c1abf2967ee08",
         "EN-910b1968535a180a",
@@ -1279558,7 +1280080,7 @@
       ],
       "hardwareIds": [],
       "firstSeen": "2026-01-06",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "TX-use_case-finance_accounting",
@@ -1279962,6 +1280484,7 @@
       "typeLabel": "技术",
       "valueId": "on_device",
       "eventIds": [
+        "EV-0f9df6e9e7b4cb66",
         "EV-2f6569e5855d5cab",
         "EV-54ab11463d9844dc",
         "EV-9eca876903571bd3",
@@ -1280013,6 +1280536,7 @@
         "EV-f4876d2e1a20d87b"
       ],
       "entityIds": [
+        "EN-1f5181d2d166f622",
         "EN-5b7c592cfe4fd6c6",
         "EN-4c0c1abf2967ee08",
         "EN-910b1968535a180a",
@@ -1280055,7 +1280579,7 @@
       ],
       "hardwareIds": [],
       "firstSeen": "2026-01-06",
-      "lastSeen": "2026-12-07"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "TX-technology-multimodal",
@@ -1280587,7 +1281111,7 @@
       ],
       "hardwareIds": [],
       "firstSeen": "2025-09-16",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "TX-technology-tool_use",
@@ -1281140,7 +1281664,7 @@
         "HW-dca442211b264bbe"
       ],
       "firstSeen": "2026-01-12",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "TX-ai_market_category-infrastructure_compute",
@@ -1289240,7 +1289764,7 @@
         "HW-dca442211b264bbe"
       ],
       "firstSeen": "2026-01-12",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "TX-industry-logistics_supply_chain",
@@ -1290553,7 +1291077,7 @@
         "HW-ceb55d9bc637c1d3"
       ],
       "firstSeen": "2026-01-20",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "TX-ai_market_subcategory-healthcare_life_sciences",
@@ -1291118,7 +1291642,7 @@
         "HW-25eea5677838fb54"
       ],
       "firstSeen": "2026-01-12",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "TX-use_case-knowledge_search",
@@ -1291697,7 +1292221,7 @@
         "HW-ef547aa78d8d0ade"
       ],
       "firstSeen": "2025-08-27",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "TX-technology-agentic_execution",
@@ -1295325,7 +1295849,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-25",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1295341,7 +1295865,7 @@
       "timeline": [
         {
           "id": "EV-3577025a8c470d78",
-          "dataDate": "2026-12-31",
+          "dataDate": "2027-01-01",
           "date": "2026-12-25",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1317619,9 +1318143,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-technology-on_device",
-        "TX-deployment_model-edge_device"
+        "TX-deployment_model-edge_device",
+        "TX-product_form-model"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-11-30",
@@ -1349681,9 +1350205,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-technology-on_device",
-        "TX-deployment_model-edge_device"
+        "TX-deployment_model-edge_device",
+        "TX-technology-agentic_execution"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-09-23",
@@ -1354055,7 +1354579,7 @@
         "EN-8989aada6eb4a4c3"
       ],
       "firstSeen": "2026-01-20",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "relationIds": [
         "REL2-dcc3f6e959d6073a",
         "REL2-e1d65aab90a4ab28"
@@ -1354094,7 +1354618,7 @@
       "timeline": [
         {
           "id": "EV-a81c14b6ff2edc8e",
-          "dataDate": "2026-12-31",
+          "dataDate": "2027-01-01",
           "date": "2026-12-29",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1354967,7 +1355491,7 @@
         "EN-7a3ecc54829211df"
       ],
       "firstSeen": "2026-07-09",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "relationIds": [
         "REL2-3e5f73b7e12f9938",
         "REL2-858caeaed3f475f7"
@@ -1354989,7 +1355513,7 @@
       "timeline": [
         {
           "id": "EV-a81c14b6ff2edc8e",
-          "dataDate": "2026-12-31",
+          "dataDate": "2027-01-01",
           "date": "2026-12-29",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1357414,10 +1357938,10 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-software_development",
-        "TX-product_form-model",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
+        "TX-use_case-software_development",
+        "TX-product_form-model",
         "TX-industry-manufacturing",
         "TX-use_case-content_creation",
         "TX-ai_market_category-infrastructure_compute",
@@ -1357668,9 +1358192,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-technology-on_device",
-        "TX-deployment_model-edge_device"
+        "TX-deployment_model-edge_device",
+        "TX-product_form-model"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-05-25",
@@ -1366475,7 +1366999,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-30",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1366491,7 +1367015,7 @@
       "timeline": [
         {
           "id": "EV-f52257e306f03a2b",
-          "dataDate": "2026-12-31",
+          "dataDate": "2027-01-01",
           "date": "2026-12-30",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1370060,6 +1370584,81 @@
       "viewpoints": []
     },
     {
+      "id": "EN-1f5181d2d166f622",
+      "name": "融资丨大象声科",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-0f9df6e9e7b4cb66"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-technology-on_device",
+        "TX-deployment_model-edge_device"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-0f9df6e9e7b4cb66"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-0f9df6e9e7b4cb66",
+          "dataDate": "2027-01-01",
+          "date": "2026-12-31",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "planned",
+          "statusLabel": "计划中",
+          "title": "融资丨大象声科完成 B+ 轮融资，将加大端侧 AI 语音与智能助听产品研发投入",
+          "displayTags": [
+            {
+              "dimensionId": "technology",
+              "dimensionName": "技术",
+              "id": "on_device",
+              "name": "端侧",
+              "entityIds": [
+                "EN-1f5181d2d166f622"
+              ],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            },
+            {
+              "dimensionId": "deployment_model",
+              "dimensionName": "部署形态",
+              "id": "edge_device",
+              "name": "边缘与端侧",
+              "entityIds": [
+                "EN-1f5181d2d166f622"
+              ],
+              "provenance": "claim_assertion",
+              "assertionId": ""
+            }
+          ],
+          "entityIds": [
+            "EN-1f5181d2d166f622"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
       "id": "EN-2b60b46911fc1640",
       "name": "如身机器人",
       "entityType": "organization_candidate",
@@ -1371111,7 +1371710,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-29",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1371127,7 +1371726,7 @@
       "timeline": [
         {
           "id": "EV-a0d5712065586714",
-          "dataDate": "2026-12-31",
+          "dataDate": "2027-01-01",
           "date": "2026-12-29",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1380743,7 +1381342,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-30",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1380759,7 +1381358,7 @@
       "timeline": [
         {
           "id": "EV-b30731142cef2ff1",
-          "dataDate": "2026-12-31",
+          "dataDate": "2027-01-01",
           "date": "2026-12-30",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1380939,7 +1381538,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-30",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1380955,7 +1381554,7 @@
       "timeline": [
         {
           "id": "EV-f52257e306f03a2b",
-          "dataDate": "2026-12-31",
+          "dataDate": "2027-01-01",
           "date": "2026-12-30",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1394403,7 +1395002,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-29",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1394419,7 +1395018,7 @@
       "timeline": [
         {
           "id": "EV-866ba2a48583bd27",
-          "dataDate": "2026-12-31",
+          "dataDate": "2027-01-01",
           "date": "2026-12-29",
           "eventType": "financial_performance",
           "eventTypeLabel": "财务表现",
@@ -1412099,7 +1412698,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-30",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1412115,7 +1412714,7 @@
       "timeline": [
         {
           "id": "EV-c1dc8c15cd9e4013",
-          "dataDate": "2026-12-31",
+          "dataDate": "2027-01-01",
           "date": "2026-12-30",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1417761,9 +1418360,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
+        "TX-product_form-model",
         "TX-technology-multimodal"
       ],
       "relatedEntityIds": [],
@@ -1420781,7 +1421380,7 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1420797,7 +1421396,7 @@
       "timeline": [
         {
           "id": "EV-616ec8637f30420e",
-          "dataDate": "2026-12-31",
+          "dataDate": "2027-01-01",
           "date": "2026-12-28",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1434573,9 +1435172,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-embodied_ai",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
+        "TX-technology-embodied_ai",
         "TX-technology-multimodal"
       ],
       "relatedEntityIds": [],
@@ -1444396,11 +1444995,11 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-on_device",
+        "TX-deployment_model-edge_device",
         "TX-industry-financial_services",
         "TX-technology-agentic_execution",
         "TX-product_form-model",
-        "TX-technology-on_device",
-        "TX-deployment_model-edge_device",
         "TX-technology-tool_use"
       ],
       "relatedEntityIds": [],
@@ -1445256,7 +1445855,7 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-25",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [],
@@ -1445272,7 +1445871,7 @@
       "timeline": [
         {
           "id": "EV-7e1e7c350c43f5ae",
-          "dataDate": "2026-12-31",
+          "dataDate": "2027-01-01",
           "date": "2026-12-25",
           "eventType": "lawsuit_settlement",
           "eventTypeLabel": "诉讼与和解",
@@ -1453168,7 +1453767,7 @@
       "classificationRefs": [],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-28",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1453184,7 +1453783,7 @@
       "timeline": [
         {
           "id": "EV-616ec8637f30420e",
-          "dataDate": "2026-12-31",
+          "dataDate": "2027-01-01",
           "date": "2026-12-28",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1487995,6 +1488594,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-17e9f5163baaf397",
         "EV-a3de7b1a00fbf8a9",
         "EV-66f24f6db71cc011",
         "EV-56c0d1d5b0c07971",
@@ -1488122,11 +1488722,11 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-on_device",
+        "TX-deployment_model-edge_device",
         "TX-technology-agentic_execution",
         "TX-product_form-model",
-        "TX-industry-food_hospitality",
-        "TX-technology-on_device",
-        "TX-deployment_model-edge_device"
+        "TX-industry-food_hospitality"
       ],
       "relatedEntityIds": [
         "EN-7d3194f79e645c42",
@@ -1488139,7 +1488739,7 @@
         "EN-45b5216872656eb3"
       ],
       "firstSeen": "2026-03-12",
-      "lastSeen": "2026-12-13",
+      "lastSeen": "2027-01-01",
       "relationIds": [
         "REL2-59587a82f0b820bc",
         "REL2-a3bd8b736cbfac80",
@@ -1488160,6 +1488760,7 @@
       ],
       "groupedEventIds": {
         "fundingAcquisition": [
+          "EV-17e9f5163baaf397",
           "EV-a3de7b1a00fbf8a9",
           "EV-d3c5eb69eb9d397a",
           "EV-545bef6ff60cf3b2",
@@ -1488299,6 +1488900,23 @@
         ]
       },
       "timeline": [
+        {
+          "id": "EV-17e9f5163baaf397",
+          "dataDate": "2027-01-01",
+          "date": "2026-12-29",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "completed",
+          "statusLabel": "已完成",
+          "title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+          "displayTags": [],
+          "entityIds": [
+            "EN-03fa55afdec593a5",
+            "EN-3a7bd3e2360a3d29",
+            "EN-c47ba5fae66119cd"
+          ]
+        },
         {
           "id": "EV-77e060005938aaf5",
           "dataDate": "2026-12-13",
@@ -1501791,7 +1502409,7 @@
         "EN-33ea25778e18d372"
       ],
       "firstSeen": "2026-02-14",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "relationIds": [
         "REL2-0bf66d98de87a2bb"
       ],
@@ -1501838,7 +1502456,7 @@
       "timeline": [
         {
           "id": "EV-35fc0e1d41b5060b",
-          "dataDate": "2026-12-31",
+          "dataDate": "2027-01-01",
           "date": "2026-12-30",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1529357,9 +1529975,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-technology-on_device",
-        "TX-deployment_model-edge_device"
+        "TX-deployment_model-edge_device",
+        "TX-product_form-model"
       ],
       "relatedEntityIds": [
         "EN-3a7bd3e2360a3d29"
@@ -1537293,13 +1537911,13 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-on_device",
+        "TX-deployment_model-edge_device",
         "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-use_case-software_development",
         "TX-product_form-model",
         "TX-use_case-research_discovery",
-        "TX-technology-on_device",
-        "TX-deployment_model-edge_device",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-developer",
         "TX-target_user-researcher",
@@ -1545434,6 +1546052,55 @@
       "viewpoints": []
     },
     {
+      "id": "EN-013309ee68a6f757",
+      "name": "Dvar AI",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-da92d231354a0a7f"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2027-01-01",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-da92d231354a0a7f"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-da92d231354a0a7f",
+          "dataDate": "2027-01-01",
+          "date": "2026-12-30",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "disputed",
+          "statusLabel": "存在争议",
+          "title": "Dvar AI 融资 600 万美元 pre-seed 轮，用于构建 AI 部署工具",
+          "displayTags": [],
+          "entityIds": [
+            "EN-013309ee68a6f757"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
       "id": "EN-fe596100f029516c",
       "name": "DXC",
       "entityType": "organization_candidate",
@@ -1552040,6 +1552707,7 @@
         "EV-0ad3854d95038ea3",
         "EV-87528c24b38b6312",
         "EV-a9b7129f547eef64",
+        "EV-f6deff8abed50328",
         "EV-88a23844556ed7be",
         "EV-9703abcbede6968a",
         "EV-d7d649a3126aa663",
@@ -1552054,7 +1552722,7 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-07-26",
-      "lastSeen": "2026-10-28",
+      "lastSeen": "2027-01-01",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1552073,6 +1552741,7 @@
         "hardware": [],
         "organizationPeople": [],
         "other": [
+          "EV-f6deff8abed50328",
           "EV-88a23844556ed7be",
           "EV-d7d649a3126aa663",
           "EV-daa95c194cced8db",
@@ -1552080,6 +1552749,22 @@
         ]
       },
       "timeline": [
+        {
+          "id": "EV-f6deff8abed50328",
+          "dataDate": "2027-01-01",
+          "date": "2026-12-29",
+          "eventType": "policy_regulation",
+          "eventTypeLabel": "政策监管",
+          "eventGroup": "组织、政策与法律",
+          "status": "withdrawn",
+          "statusLabel": "已撤回",
+          "title": "意大利因需求担忧撤回欧盟 AI 数据中心投标",
+          "displayTags": [],
+          "entityIds": [
+            "EN-93ff074ca77b5f7e",
+            "EN-1706429cbf67f1c9"
+          ]
+        },
         {
           "id": "EV-6c199dc14b6e6a12",
           "dataDate": "2026-10-28",
@@ -1561373,7 +1562058,7 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-12-30",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "relationIds": [],
       "groupedEventIds": {
         "fundingAcquisition": [
@@ -1561389,7 +1562074,7 @@
       "timeline": [
         {
           "id": "EV-35fc0e1d41b5060b",
-          "dataDate": "2026-12-31",
+          "dataDate": "2027-01-01",
           "date": "2026-12-30",
           "eventType": "funding",
           "eventTypeLabel": "融资",
@@ -1562422,6 +1563107,55 @@
       "viewpoints": []
     },
     {
+      "id": "EN-da63ef6a55886fe6",
+      "name": "Friend AI pendant",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-5369ae807c5146df"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2027-01-01",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [
+          "EV-5369ae807c5146df"
+        ],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-5369ae807c5146df",
+          "dataDate": "2027-01-01",
+          "date": "2026-12-25",
+          "eventType": "pricing_change",
+          "eventTypeLabel": "定价变更",
+          "eventGroup": "模型、产品与服务",
+          "status": "announced",
+          "statusLabel": "已公布",
+          "title": "Friend 的 AI 吊坠现每月收费 999 美元，此前一次性收费 249 美元",
+          "displayTags": [],
+          "entityIds": [
+            "EN-da63ef6a55886fe6"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
       "id": "EN-d40dcb418e8e68d4",
       "name": "Friend re",
       "entityType": "organization_candidate",
@@ -1562486,10 +1563220,10 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
-        "TX-product_form-ai_infrastructure_software",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
+        "TX-product_form-chip_accelerator",
+        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
         "TX-target_user-developer",
@@ -1574200,6 +1574934,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-on_device",
+        "TX-deployment_model-edge_device",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-embodied_ai",
         "TX-industry-financial_services",
@@ -1574212,8 +1574948,6 @@
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
         "TX-use_case-research_discovery",
-        "TX-technology-on_device",
-        "TX-deployment_model-edge_device",
         "TX-industry-manufacturing",
         "TX-technology-speech_audio",
         "TX-use_case-content_creation",
@@ -1585344,6 +1586078,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-on_device",
+        "TX-deployment_model-edge_device",
         "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
@@ -1585354,8 +1586090,6 @@
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
         "TX-use_case-research_discovery",
-        "TX-technology-on_device",
-        "TX-deployment_model-edge_device",
         "TX-use_case-physical_automation",
         "TX-technology-speech_audio",
         "TX-industry-aerospace_defense",
@@ -1603449,11 +1604183,11 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-on_device",
+        "TX-deployment_model-edge_device",
         "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-product_form-end_user_application",
-        "TX-technology-on_device",
-        "TX-deployment_model-edge_device",
         "TX-use_case-physical_automation"
       ],
       "relatedEntityIds": [],
@@ -1619944,6 +1620678,56 @@
       "viewpoints": []
     },
     {
+      "id": "EN-93ff074ca77b5f7e",
+      "name": "Italy",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-f6deff8abed50328"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2027-01-01",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": [
+          "EV-f6deff8abed50328"
+        ]
+      },
+      "timeline": [
+        {
+          "id": "EV-f6deff8abed50328",
+          "dataDate": "2027-01-01",
+          "date": "2026-12-29",
+          "eventType": "policy_regulation",
+          "eventTypeLabel": "政策监管",
+          "eventGroup": "组织、政策与法律",
+          "status": "withdrawn",
+          "statusLabel": "已撤回",
+          "title": "意大利因需求担忧撤回欧盟 AI 数据中心投标",
+          "displayTags": [],
+          "entityIds": [
+            "EN-93ff074ca77b5f7e",
+            "EN-1706429cbf67f1c9"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
       "id": "EN-56fe8718df013aec",
       "name": "Italy-based Netsec",
       "entityType": "organization_candidate",
@@ -1626769,6 +1627553,55 @@
       "viewpoints": []
     },
     {
+      "id": "EN-e25b892ee92411df",
+      "name": "KSB",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-17260241142418eb"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-30",
+      "lastSeen": "2027-01-01",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-17260241142418eb"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-17260241142418eb",
+          "dataDate": "2027-01-01",
+          "date": "2026-12-30",
+          "eventType": "acquisition",
+          "eventTypeLabel": "并购",
+          "eventGroup": "融资与并购",
+          "status": "announced",
+          "statusLabel": "已公布",
+          "title": "德国泵制造商 KSB 全资收购汉堡 AI 初创公司 ai-omatic",
+          "displayTags": [],
+          "entityIds": [
+            "EN-e25b892ee92411df"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
       "id": "EN-99d3fd0fa8fe115e",
       "name": "KT",
       "entityType": "organization_candidate",
@@ -1630489,10 +1631322,10 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
-        "TX-product_form-chip_accelerator",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
+        "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-technology-multimodal",
         "TX-technology-vision_language"
       ],
@@ -1679273,6 +1680106,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-on_device",
+        "TX-deployment_model-edge_device",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-embodied_ai",
         "TX-industry-financial_services",
@@ -1679288,8 +1680123,6 @@
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
         "TX-use_case-research_discovery",
-        "TX-technology-on_device",
-        "TX-deployment_model-edge_device",
         "TX-use_case-physical_automation",
         "TX-industry-manufacturing",
         "TX-technology-speech_audio",
@@ -1679357,7 +1680190,7 @@
         "EN-171fa23d27b5894b"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "relationIds": [
         "REL2-4d903d795699d1b0",
         "REL2-ee25fecc7314abd4",
@@ -1679761,7 +1680594,7 @@
       "timeline": [
         {
           "id": "EV-89a85ba37ce093d8",
-          "dataDate": "2026-12-31",
+          "dataDate": "2027-01-01",
           "date": "2026-12-30",
           "eventType": "organization_people",
           "eventTypeLabel": "组织与人员",
@@ -1696959,7 +1697792,7 @@
         "EN-b9db1ff13ae8496e"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-31",
+      "lastSeen": "2027-01-01",
       "relationIds": [
         "REL2-59587a82f0b820bc",
         "REL2-39c721b66f466667",
@@ -1697637,7 +1698470,7 @@
       "timeline": [
         {
           "id": "EV-508c7b8df14f86c9",
-          "dataDate": "2026-12-31",
+          "dataDate": "2027-01-01",
           "date": "2026-12-30",
           "eventType": "deployment",
           "eventTypeLabel": "部署",
@@ -1697686,7 +1698519,7 @@
         },
         {
           "id": "EV-866ba2a48583bd27",
-          "dataDate": "2026-12-31",
+          "dataDate": "2027-01-01",
           "date": "2026-12-29",
           "eventType": "financial_performance",
           "eventTypeLabel": "财务表现",
@@ -1697702,7 +1698535,7 @@
         },
         {
           "id": "EV-8c18d1cb506173cc",
-          "dataDate": "2026-12-31",
+          "dataDate": "2027-01-01",
           "date": "2026-12-28",
           "eventType": "ipo_listing",
           "eventTypeLabel": "IPO 与上市",
@@ -1730922,13 +1731755,13 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-on_device",
+        "TX-deployment_model-edge_device",
         "TX-industry-healthcare_life_sciences",
         "TX-industry-financial_services",
         "TX-technology-agentic_execution",
         "TX-product_form-model",
         "TX-product_form-chip_accelerator",
-        "TX-technology-on_device",
-        "TX-deployment_model-edge_device",
         "TX-technology-open_weights",
         "TX-deployment_model-cloud",
         "TX-industry-government_public_sector",
@@ -1737788,9 +1738621,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
+        "TX-product_form-chip_accelerator",
         "TX-industry-automotive_transportation"
       ],
       "relatedEntityIds": [],
@@ -1754943,10 +1755776,10 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
-        "TX-product_form-chip_accelerator",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
+        "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-ai_market_application-chips",
         "TX-ai_market_category-infrastructure_compute",
         "TX-ai_market_subcategory-hardware_computing",
@@ -1777318,9 +1778151,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-technology-on_device",
-        "TX-deployment_model-edge_device"
+        "TX-deployment_model-edge_device",
+        "TX-product_form-model"
       ],
       "relatedEntityIds": [
         "EN-2c348893efb2316e"
@@ -1792193,6 +1793026,108 @@
       "viewpoints": []
     },
     {
+      "id": "EN-c47ba5fae66119cd",
+      "name": "Tipsy Chat",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-17e9f5163baaf397"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2027-01-01",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-17e9f5163baaf397"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-17e9f5163baaf397",
+          "dataDate": "2027-01-01",
+          "date": "2026-12-29",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "completed",
+          "statusLabel": "已完成",
+          "title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+          "displayTags": [],
+          "entityIds": [
+            "EN-03fa55afdec593a5",
+            "EN-3a7bd3e2360a3d29",
+            "EN-c47ba5fae66119cd"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
+      "id": "EN-03fa55afdec593a5",
+      "name": "Tipsy最近",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-17e9f5163baaf397"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2027-01-01",
+      "relationIds": [],
+      "groupedEventIds": {
+        "fundingAcquisition": [
+          "EV-17e9f5163baaf397"
+        ],
+        "deployments": [],
+        "partnerships": [],
+        "productsServices": [],
+        "hardware": [],
+        "organizationPeople": [],
+        "other": []
+      },
+      "timeline": [
+        {
+          "id": "EV-17e9f5163baaf397",
+          "dataDate": "2027-01-01",
+          "date": "2026-12-29",
+          "eventType": "funding",
+          "eventTypeLabel": "融资",
+          "eventGroup": "融资与并购",
+          "status": "completed",
+          "statusLabel": "已完成",
+          "title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+          "displayTags": [],
+          "entityIds": [
+            "EN-03fa55afdec593a5",
+            "EN-3a7bd3e2360a3d29",
+            "EN-c47ba5fae66119cd"
+          ]
+        }
+      ],
+      "viewpoints": []
+    },
+    {
       "id": "EN-dc03dbf371f9732e",
       "name": "TKMS",
       "entityType": "organization_candidate",
@@ -1806441,10 +1807376,10 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
-        "TX-product_form-model",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
+        "TX-technology-agentic_execution",
+        "TX-product_form-model",
         "TX-technology-multimodal"
       ],
       "relatedEntityIds": [],
@@ -1828251,7 +1829186,7 @@
     "coverage": {
       "startDate": "2017-09-07",
       "endDate": "2027-09-30",
-      "distinctDataDays": 216,
+      "distinctDataDays": 217,
       "dataBatchesByMonth": {
         "2026-05": 8,
         "2026-06": 30,
@@ -1828260,12 +1829195,13 @@
         "2026-09": 26,
         "2026-10": 31,
         "2026-11": 28,
-        "2026-12": 31
+        "2026-12": 31,
+        "2027-01": 1
       }
     },
     "counts": {
-      "entities": 4548,
-      "organizations": 3305,
+      "entities": 4555,
+      "organizations": 3312,
       "products": 1021,
       "people": 222,
       "taxonomyNodes": 113,
@@ -1843456,14 +1844392,14 @@
     {
       "id": "HWC-09a5c6ab3383a14f",
       "snapshotKey": "09a5c6ab3383a14f",
-      "snapshotId": "HWS-07693e29a2bb55e1",
+      "snapshotId": "HWS-0511ef103efb2eb2",
       "eventId": "EV-508c7b8df14f86c9",
       "eventIds": [
         "EV-508c7b8df14f86c9",
         "EV-470c66c0e334794e"
       ],
-      "dataDate": "2026-12-31",
-      "date": "2026-12-31",
+      "dataDate": "2027-01-01",
+      "date": "2027-01-01",
       "title": "OpenAI",
       "subject": "OpenAI",
       "productNames": [],
@@ -1843476,12 +1844412,21 @@
         "shipment_deployment": {
           "metric_value": "",
           "unit": "",
-          "fact_ref": "HWF-ab105fb1f8b1f9b3"
+          "fact_ref": "HWF-a49edb14fb7fba70"
         }
       },
       "factCount": 1,
-      "snapshotCount": 2,
+      "snapshotCount": 3,
       "changes": [
+        {
+          "date": "2027-01-01",
+          "previousDate": "2026-12-31",
+          "snapshotId": "HWS-0511ef103efb2eb2",
+          "previousSnapshotId": "HWS-07693e29a2bb55e1",
+          "changedFacts": [
+            "shipment_deployment"
+          ]
+        },
         {
           "date": "2026-12-31",
           "previousDate": "2026-08-26",
@@ -1843495,8 +1844440,8 @@
       "capacityFacts": [],
       "supplyFacts": [
         {
-          "data_date": "2026-12-31",
-          "hardware_fact_id": "HWF-ab105fb1f8b1f9b3",
+          "data_date": "2027-01-01",
+          "hardware_fact_id": "HWF-a49edb14fb7fba70",
           "fact_type": "shipment_deployment",
           "observed_at": "2026-12-30",
           "subject_entity_id": "EN-7d3194f79e645c42",
@@ -1843510,11 +1844455,11 @@
           "event_refs": [
             "EV-508c7b8df14f86c9"
           ],
-          "claim_ref": "CL-7ad8e20ffd6dc3b3",
+          "claim_ref": "CL-69523045cc7afd1f",
           "source_refs": [
             "SA-01dc2fbb73ae87e1"
           ],
-          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-31/hardware-facts.json"
+          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2027-01-01/hardware-facts.json"
         }
       ],
       "specificationFacts": [],
@@ -1862248,10 +1863193,10 @@
   ],
   "monitoringFunnel": [
     {
-      "data_date": "2026-12-31",
-      "funnel_id": "LF-efa2e96236ef86a8",
+      "data_date": "2027-01-01",
+      "funnel_id": "LF-b07c4c0ce2eea901",
       "lens": "fde",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "monitoring_paths": [],
       "raw_documents": 0,
       "original_sources": 0,
@@ -1862265,30 +1863210,31 @@
         "observation_rate": 1,
         "event_conversion_rate": 1
       },
-      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-31/monitoring-funnel.json"
+      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2027-01-01/monitoring-funnel.json"
     },
     {
-      "data_date": "2026-12-31",
-      "funnel_id": "LF-a0c1dab6907eb9d3",
+      "data_date": "2027-01-01",
+      "funnel_id": "LF-9842cb31e6954f59",
       "lens": "hardware",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "monitoring_paths": [],
-      "raw_documents": 12,
-      "original_sources": 12,
+      "raw_documents": 14,
+      "original_sources": 14,
       "valid_claims": 3,
       "observations": 1,
       "canonical_events": 3,
       "blocker_counts": {
-        "cumulative_funding_total_not_single_round": 1,
-        "event_not_ai_relevant": 8
+        "multi_event_roundup_not_single_event_source": 2,
+        "event_not_ai_relevant": 8,
+        "no_source_bounded_event": 1
       },
       "rates": {
         "original_source_rate": 1,
-        "valid_claim_rate": 0.25,
+        "valid_claim_rate": 0.21428571428571427,
         "observation_rate": 0.3333333333333333,
         "event_conversion_rate": 1
       },
-      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-31/monitoring-funnel.json"
+      "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2027-01-01/monitoring-funnel.json"
     }
   ],
   "community": [

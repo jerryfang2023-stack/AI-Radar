@@ -1,11 +1,11 @@
 {
   "meta": {
     "schema_version": "INVESTMENT-INSTITUTION-V1.0",
-    "generated_at": "2026-12-31T00:53:19.705Z",
+    "generated_at": "2027-01-01T02:49:49.565Z",
     "source_contract": "FUNDING-INSIGHT-V1.3",
-    "institution_count": 3944,
-    "evidence_backed_count": 3944,
-    "current_round_activity_count": 5447,
+    "institution_count": 3945,
+    "evidence_backed_count": 3945,
+    "current_round_activity_count": 5449,
     "individual_investor_count": 222,
     "boundary": "融资应用证据投影，不自动写入 Data Center V4 规范实体或 RELATION-V2.1"
   },
@@ -56517,7 +56517,7 @@
       ],
       "activities": [
         {
-          "activity_id": "IA-e77128709ddae38f",
+          "activity_id": "IA-881fba4c49cdf539",
           "funding_insight_id": "FI-83a607b295400e04",
           "event_ids": [
             "EV-a0d5712065586714"
@@ -56528,15 +56528,15 @@
           "round": "种子轮",
           "round_code": "seed",
           "round_original": "种子轮",
-          "amount_original": "千万美元",
+          "amount_original": "千万美元级",
           "amount_normalized": {
             "currency": "USD",
             "value": 10000000,
-            "min_value": 10000000,
-            "max_value": 10000000,
+            "min_value": null,
+            "max_value": null,
             "unit": "base",
-            "status": "exact",
-            "display_zh": "千万美元"
+            "status": "approximate",
+            "display_zh": "千万美元级"
           },
           "announced_at": "2026-12-29",
           "market_region": "GLOBAL",
@@ -57154,7 +57154,7 @@
             "source_id": "PROFILE-ab135fdc03eef1e4d192"
           },
           {
-            "description": "融资来源记录：赛砥英科（Ragentile Intelligence Labs） · 种子轮 · 2026-12-29 · 本轮参投 · 千万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "description": "融资来源记录：赛砥英科（Ragentile Intelligence Labs） · 种子轮 · 2026-12-29 · 本轮参投 · 千万美元级。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-2bd32a4637a26704"
           },
           {
@@ -72547,11 +72547,10 @@
       "historical_or_ambiguous_count": 4,
       "portfolio_company_count": 7,
       "market_regions": [
-        "CN",
-        "GLOBAL"
+        "CN"
       ],
-      "china_market_activity_count": 6,
-      "china_market_company_count": 6,
+      "china_market_activity_count": 7,
+      "china_market_company_count": 7,
       "first_disclosed_at": "2026-07-14",
       "latest_disclosed_at": "2026-12-30",
       "role_counts": {
@@ -72605,7 +72604,7 @@
       ],
       "activities": [
         {
-          "activity_id": "IA-4a68c1d91eb00cdb",
+          "activity_id": "IA-89b72dcd8cc5387d",
           "funding_insight_id": "FI-a8dc7c8c0d085132",
           "event_ids": [
             "EV-35fc0e1d41b5060b"
@@ -72616,19 +72615,19 @@
           "round": "轮次未披露",
           "round_code": "undisclosed",
           "round_original": "轮次未披露",
-          "amount_original": "千万美元",
+          "amount_original": "千万美元级",
           "amount_normalized": {
             "currency": "USD",
             "value": 10000000,
-            "min_value": 10000000,
-            "max_value": 10000000,
+            "min_value": null,
+            "max_value": null,
             "unit": "base",
-            "status": "exact",
-            "display_zh": "千万美元"
+            "status": "approximate",
+            "display_zh": "千万美元级"
           },
           "announced_at": "2026-12-30",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
+          "market_region": "CN",
+          "china_market_match": true,
           "disclosure_status": "partially_disclosed",
           "scope": "current_round",
           "role": "本轮领投",
@@ -73185,7 +73184,7 @@
             "source_id": "yunqi_official_about"
           },
           {
-            "description": "融资来源记录：广东省焕元生物科技有限责任公司（Foundry BioSciences） · 轮次未披露 · 2026-12-30 · 本轮领投 · 千万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "description": "融资来源记录：广东省焕元生物科技有限责任公司（Foundry BioSciences） · 轮次未披露 · 2026-12-30 · 本轮领投 · 千万美元级。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-d23c8ee6d6927895"
           },
           {
@@ -118241,6 +118240,729 @@
       }
     },
     {
+      "id": "INV-824ff6f71c152b",
+      "name": "五源资本",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 4,
+      "historical_or_ambiguous_count": 8,
+      "portfolio_company_count": 4,
+      "market_regions": [
+        "CN",
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 3,
+      "china_market_company_count": 3,
+      "first_disclosed_at": "2026-09-16",
+      "latest_disclosed_at": "2026-12-29",
+      "role_counts": {
+        "historical_or_ambiguous": 8,
+        "lead": 1,
+        "participant": 3
+      },
+      "round_codes": [
+        "multi_round",
+        "other",
+        "series_c",
+        "undisclosed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-c5146e8a5659ab7e",
+          "canonical_entity_id": "",
+          "name": "地瓜机器人"
+        },
+        {
+          "entity_id": "EN-393c9ade80b59991",
+          "canonical_entity_id": "",
+          "name": "无涯智远"
+        },
+        {
+          "entity_id": "FICO-anew-labs",
+          "canonical_entity_id": "",
+          "name": "Anew Labs（新生实验室）"
+        },
+        {
+          "entity_id": "EN-03fa55afdec593a5",
+          "canonical_entity_id": "",
+          "name": "Tipsy Chat"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-0a10c07ee5b9f265",
+          "funding_insight_id": "FI-818728be17eccbf8",
+          "event_ids": [
+            "EV-17e9f5163baaf397"
+          ],
+          "company_entity_id": "EN-03fa55afdec593a5",
+          "company_canonical_entity_id": "",
+          "company_name": "Tipsy Chat",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "约3000万美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 30000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "approximate",
+            "display_zh": "约 3000 万美元"
+          },
+          "announced_at": "2026-12-29",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮领投",
+          "role_code": "lead",
+          "evidence": [
+            {
+              "source_id": "FISRC-9fa478b965c35465",
+              "source_url": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+              "source_title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+              "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+              "quote": "据知情人士透露，Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。",
+              "quote_hash": "7afe03af4cef54adee2975cf8b245ee599e3ecad7bbdb942c63fac1ed9cf9655"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-47163a5099f9ea14",
+          "funding_insight_id": "FI-aac4ece28b7640a6",
+          "event_ids": [
+            "EV-a151aeb22a93c5ee"
+          ],
+          "company_entity_id": "EN-393c9ade80b59991",
+          "company_canonical_entity_id": "",
+          "company_name": "无涯智远",
+          "round": "多轮融资",
+          "round_code": "multi_round",
+          "round_original": "多轮融资",
+          "amount_original": "数亿元",
+          "amount_normalized": {
+            "currency": "CNY",
+            "value": null,
+            "min_value": 200000000,
+            "max_value": 900000000,
+            "unit": "base",
+            "status": "range",
+            "display_zh": "2 亿元–9 亿元"
+          },
+          "announced_at": "2026-11-19",
+          "market_region": "CN",
+          "china_market_match": true,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-386a3e96d1dd9d03",
+              "source_url": "https://news.pedaily.cn/202611/572108.shtml",
+              "source_title": "无涯智远（Norizon AI）完成数亿元天使轮、天使加轮融资，开创大模型参数持续学习新范式",
+              "source_content_hash": "2d0f08a254efe618e6c06106033fbf641e189f3706766778d7c850edf9c064be",
+              "quote": "投资方包括五源资本、红杉中国、联想之星、中关村科学城基金及戈壁创投等多家知名投资机构。",
+              "quote_hash": "857d8fda098cd95dde34df2f2d53042f9499719fbf19b1350677a5b3589d6913"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-410981f9c47ba2ce",
+          "funding_insight_id": "FI-e9d633fa8c039673",
+          "event_ids": [
+            "EV-412f7ce21693dc13"
+          ],
+          "company_entity_id": "EN-c5146e8a5659ab7e",
+          "company_canonical_entity_id": "",
+          "company_name": "地瓜机器人",
+          "round": "C轮",
+          "round_code": "series_c",
+          "round_original": "C轮",
+          "amount_original": "4亿美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 400000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "4 亿美元"
+          },
+          "announced_at": "2026-09-17",
+          "market_region": "CN",
+          "china_market_match": true,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮跟投（原有投资机构继续追加投资）",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-517ef1b31eac6dd3",
+              "source_url": "https://finance.sina.com.cn/roll/2026-09-17/doc-iniscekc4127167.shtml",
+              "source_title": "地瓜机器人完成4亿美元C轮融资 软硬一体基础设施支撑具身智能产业落地_新浪财经_新浪网",
+              "source_content_hash": "ffc4d665dce6209d",
+              "quote": "高瓴创投、五源资本、线性资本、淡马锡旗下Vertex Growth等多家原有投资机构继续追加投资。",
+              "quote_hash": "2e695e67eb318bb202681426003226fdafc284ca308890dae2f0111b03fe308e"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-dd83083c13829e1e",
+          "funding_insight_id": "FI-e81dafc2defecb80",
+          "event_ids": [
+            "EV-4bc690025cbda146",
+            "EV-1043d78cc040ab30",
+            "EV-c96705c69e11c520",
+            "EV-91459f0d9446f471"
+          ],
+          "company_entity_id": "FICO-anew-labs",
+          "company_canonical_entity_id": "",
+          "company_name": "Anew Labs（新生实验室）",
+          "round": "其他融资",
+          "round_code": "other",
+          "round_original": "首轮独立融资",
+          "amount_original": "2.9亿美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 290000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "2.9 亿美元"
+          },
+          "announced_at": "2026-09-16",
+          "market_region": "CN",
+          "china_market_match": true,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-a2c9854f5230d423",
+              "source_url": "https://www.chinaventure.com.cn/news/111-20260921-393379.html",
+              "source_title": "张一鸣，又创造了一个100亿 首轮融资20亿元。 投中网 · 21小时前",
+              "source_content_hash": "2bb10add5e428ec5",
+              "quote": "涵盖了红杉中国、IDG资本、高瓴创投、五源资本、高榕创投、春华创投等头部投资机构",
+              "quote_hash": "b39561dd1ac0be7734491e6d8c5951e687ceff86f0fa6dbf11feced93e7c4b87"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-a52056f92d65f2c8",
+          "funding_insight_id": "FI-ead03f18fb1f8e46",
+          "event_ids": [
+            "EV-fe4e2cdf3f2a5075"
+          ],
+          "company_entity_id": "EN-48901d83aaf2d3df",
+          "company_canonical_entity_id": "",
+          "company_name": "柏垠生物",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "CN",
+          "china_market_match": true,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "现有股东",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-c853fbb5ce244b00",
+              "source_url": "https://news.pedaily.cn/202610/570645.shtml",
+              "source_title": "创新AI原生生物材料企业柏垠生物完成超2亿元A轮系列融资",
+              "source_content_hash": "16f5e7a14cc87e79d3f91a0541c233abad021af94a1ac47b1978934d4327fdbd",
+              "quote": "现有股东五源资本合伙人井绪天表示",
+              "quote_hash": "a84dbf6de5e7afb714cd79071b0c315fec8313bc8350fa8f8ba9403a2b1bd021"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-6f80a5fd45910c60",
+          "funding_insight_id": "FI-c3bce60cc6406ae5",
+          "event_ids": [
+            "EV-e6a4e0785ebb268a"
+          ],
+          "company_entity_id": "EN-be8f311b8bb47e9c",
+          "company_canonical_entity_id": "",
+          "company_name": "华深智药",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "CN",
+          "china_market_match": true,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "A轮投资方",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-972ef11d09af7ec8",
+              "source_url": "https://vc.pedaily.cn/company/205217.html",
+              "source_title": "华深智药完成7.87亿美元B轮融资",
+              "source_content_hash": "7a5d62c400db7b6b8c647dad353abbfc6cb0bb7ebf6b31b70a895674725e71e3",
+              "quote": "A轮融资：金额 近5亿人民币 ，投资方为五源资本、高榕创投、Neumann Advisors、襄禾资本、高瓴创投、清智资本",
+              "quote_hash": "49e975ab0c8bd1e87a8fc18d6354e5d517499da3608a91fdf0fbb5dd193fcd3b"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-71ba7655c2d07f6d",
+          "funding_insight_id": "FI-376e2c4f48fd2a60",
+          "event_ids": [
+            "EV-8c9c82321c9254d7"
+          ],
+          "company_entity_id": "EN-22f5eb5f2bfabefd",
+          "company_canonical_entity_id": "",
+          "company_name": "矩阵起源（MatrixOrigin）",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "历史轮次投资方",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-903aa25f932bc468",
+              "source_url": "https://elsewhere.news/zh/5ycapital/matrixorigina-5y-news",
+              "source_title": "矩阵起源（MatrixOrigin）完成超千万美元A轮融资 | 5Y News",
+              "source_content_hash": "c60b3444d1bfa8b9383a52bfb9abb3314bd6d87f0305e809c176acb10b77dd78",
+              "quote": "在本轮融资之前，矩阵起源已先后获得五源资本、险峰K2VC、钟鼎资本、微光创投、源来资本、世纪互联等知名机构投资。",
+              "quote_hash": "8340bbf3684ac1e8af04abae524c10ef9f744c6b9811c57192ae101b63d57b90"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-ac521b198cd1501d",
+          "funding_insight_id": "FI-2a47fffabd6bfe6b",
+          "event_ids": [
+            "EV-88158ddf272e4731"
+          ],
+          "company_entity_id": "EN-f0a77f08b0db14ab",
+          "company_canonical_entity_id": "EN-f0a77f08b0db14ab",
+          "company_name": "欧拉万象",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "CN",
+          "china_market_match": true,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "历史轮次投资方",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-aad97c1f07ceb5c6",
+              "source_url": "https://www.sohu.com/a/1041806074_120109837",
+              "source_title": "成立3个月家庭具身智能企业欧拉万象获第三轮融资",
+              "source_content_hash": "2af3607d3a79e574",
+              "quote": "这是欧拉万象继获得招商局创投、高瓴创投、五源资本等机构密集加持后，再次迎来市场化与产业资本的重磅加注。",
+              "quote_hash": "8edd3a415182b0bb5eb87fd118477bebb65363f5f2881869f694d2ce5cdfd1b0"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-3337a1c604cc5d6d",
+          "funding_insight_id": "FI-2314c7e986050f44",
+          "event_ids": [
+            "EV-efa6687b5276a437"
+          ],
+          "company_entity_id": "EN-4ee3af3ba716dc0b",
+          "company_canonical_entity_id": "",
+          "company_name": "芯星元",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "CN",
+          "china_market_match": true,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "天使轮独家投资方，并参与Pre-A轮",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-288ab3952018ee22",
+              "source_url": "https://finance.sina.com.cn/tech/roll/2026-11-17/doc-iniyyzyp2330772.shtml",
+              "source_title": "NovaSilicon完成近亿元Pre-A+轮融资",
+              "source_content_hash": "c94480bb83de1231",
+              "quote": "五源资本是NovaSilicon天使轮的独家投资方，并参与了其Pre-A轮融资",
+              "quote_hash": "d2dee2f63cae69787612baf4b25305e31f43d8e7c81bda92334e57b965a453e4"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-8718fffbf6189ad1",
+          "funding_insight_id": "FI-53612bad1f698300",
+          "event_ids": [
+            "EV-25d8a47fbc3c0fbb"
+          ],
+          "company_entity_id": "EN-b5251b35f15bedc4",
+          "company_canonical_entity_id": "EN-b5251b35f15bedc4",
+          "company_name": "Moonshot AI",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "CN",
+          "china_market_match": true,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "2026年前两个月连续三轮融资老股东持续加码",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-773362f4e07cd598",
+              "source_url": "https://news.pedaily.cn/202607/566986.shtml",
+              "source_title": "月之暗面完成超35亿美元F轮融资",
+              "source_content_hash": "4d700156140038e7",
+              "quote": "今年前两个月，公司还连续完成5亿、7亿、7亿美元三轮融资，估值从100亿美元攀升至180亿美元，阿里、腾讯、五源资本等老股东持续加码。",
+              "quote_hash": "1b04f6348a3383cbbcda8ce26c8dbd8a0f223287a55894621d0ba47dce291306"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-a4afa7c18be76050",
+          "funding_insight_id": "FI-f5103149f04ea6ed",
+          "event_ids": [
+            "EV-c5d7d88d1aef8edb"
+          ],
+          "company_entity_id": "EN-b5251b35f15bedc4",
+          "company_canonical_entity_id": "EN-b5251b35f15bedc4",
+          "company_name": "Moonshot AI",
+          "round": "C轮",
+          "round_code": "series_c",
+          "round_original": "C轮（前序）参投",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "CN",
+          "china_market_match": true,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "C轮（前序）参投",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-5d82f5dc9fc96ce5",
+              "source_url": "https://www.163.com/tech/article/KI4BQ4UN00098IEO.html",
+              "source_title": "月之暗面完成5亿美元C轮融资|c轮融资|现金|定西_网易科技",
+              "source_content_hash": "eeb091dd8db852e6",
+              "quote": "2025年10月C轮（前序），数亿美元，传闻腾讯领投，五源资本等参与（未完全披露）",
+              "quote_hash": "0f1a23bea6549c6379f1f0909c7f8ecc0fcbab3a9c07ab3e7a454158c18bf75a"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-2c6b23845ab3de3e",
+          "funding_insight_id": "FI-74076c9ab29354a8",
+          "event_ids": [
+            "EV-df37e9341b5c7f04",
+            "EV-794f0a86004da0c9"
+          ],
+          "company_entity_id": "EN-2c348893efb2316e",
+          "company_canonical_entity_id": "EN-2c348893efb2316e",
+          "company_name": "StepFun",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "CN",
+          "china_market_match": true,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "B轮战略和财务投资人",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-6c9e96fcafd6e74f",
+              "source_url": "https://m.cls.cn/detail/2269386",
+              "source_title": "印奇出任董事长！阶跃星辰超50亿融资刷新大模型赛道纪录 将加码“AI+终端”",
+              "source_content_hash": "473fdcfe679ea03a",
+              "quote": "战略和财务投资人包括腾讯投资、五源资本、启明创投等",
+              "quote_hash": "0716f8fdcb21c48dedae939c758cad70235bb48f83d5fcf06593d24a159e7484"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-9fa478b965c35465",
+          "source_url": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+          "source_title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+          "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+          "quote": "据知情人士透露，Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。",
+          "quote_hash": "7afe03af4cef54adee2975cf8b245ee599e3ecad7bbdb942c63fac1ed9cf9655"
+        },
+        {
+          "source_id": "FISRC-386a3e96d1dd9d03",
+          "source_url": "https://news.pedaily.cn/202611/572108.shtml",
+          "source_title": "无涯智远（Norizon AI）完成数亿元天使轮、天使加轮融资，开创大模型参数持续学习新范式",
+          "source_content_hash": "2d0f08a254efe618e6c06106033fbf641e189f3706766778d7c850edf9c064be",
+          "quote": "投资方包括五源资本、红杉中国、联想之星、中关村科学城基金及戈壁创投等多家知名投资机构。",
+          "quote_hash": "857d8fda098cd95dde34df2f2d53042f9499719fbf19b1350677a5b3589d6913"
+        },
+        {
+          "source_id": "FISRC-517ef1b31eac6dd3",
+          "source_url": "https://finance.sina.com.cn/roll/2026-09-17/doc-iniscekc4127167.shtml",
+          "source_title": "地瓜机器人完成4亿美元C轮融资 软硬一体基础设施支撑具身智能产业落地_新浪财经_新浪网",
+          "source_content_hash": "ffc4d665dce6209d",
+          "quote": "高瓴创投、五源资本、线性资本、淡马锡旗下Vertex Growth等多家原有投资机构继续追加投资。",
+          "quote_hash": "2e695e67eb318bb202681426003226fdafc284ca308890dae2f0111b03fe308e"
+        },
+        {
+          "source_id": "FISRC-a2c9854f5230d423",
+          "source_url": "https://www.chinaventure.com.cn/news/111-20260921-393379.html",
+          "source_title": "张一鸣，又创造了一个100亿 首轮融资20亿元。 投中网 · 21小时前",
+          "source_content_hash": "2bb10add5e428ec5",
+          "quote": "涵盖了红杉中国、IDG资本、高瓴创投、五源资本、高榕创投、春华创投等头部投资机构",
+          "quote_hash": "b39561dd1ac0be7734491e6d8c5951e687ceff86f0fa6dbf11feced93e7c4b87"
+        },
+        {
+          "source_id": "FISRC-c853fbb5ce244b00",
+          "source_url": "https://news.pedaily.cn/202610/570645.shtml",
+          "source_title": "创新AI原生生物材料企业柏垠生物完成超2亿元A轮系列融资",
+          "source_content_hash": "16f5e7a14cc87e79d3f91a0541c233abad021af94a1ac47b1978934d4327fdbd",
+          "quote": "现有股东五源资本合伙人井绪天表示",
+          "quote_hash": "a84dbf6de5e7afb714cd79071b0c315fec8313bc8350fa8f8ba9403a2b1bd021"
+        },
+        {
+          "source_id": "FISRC-972ef11d09af7ec8",
+          "source_url": "https://vc.pedaily.cn/company/205217.html",
+          "source_title": "华深智药完成7.87亿美元B轮融资",
+          "source_content_hash": "7a5d62c400db7b6b8c647dad353abbfc6cb0bb7ebf6b31b70a895674725e71e3",
+          "quote": "A轮融资：金额 近5亿人民币 ，投资方为五源资本、高榕创投、Neumann Advisors、襄禾资本、高瓴创投、清智资本",
+          "quote_hash": "49e975ab0c8bd1e87a8fc18d6354e5d517499da3608a91fdf0fbb5dd193fcd3b"
+        },
+        {
+          "source_id": "FISRC-903aa25f932bc468",
+          "source_url": "https://elsewhere.news/zh/5ycapital/matrixorigina-5y-news",
+          "source_title": "矩阵起源（MatrixOrigin）完成超千万美元A轮融资 | 5Y News",
+          "source_content_hash": "c60b3444d1bfa8b9383a52bfb9abb3314bd6d87f0305e809c176acb10b77dd78",
+          "quote": "在本轮融资之前，矩阵起源已先后获得五源资本、险峰K2VC、钟鼎资本、微光创投、源来资本、世纪互联等知名机构投资。",
+          "quote_hash": "8340bbf3684ac1e8af04abae524c10ef9f744c6b9811c57192ae101b63d57b90"
+        },
+        {
+          "source_id": "FISRC-aad97c1f07ceb5c6",
+          "source_url": "https://www.sohu.com/a/1041806074_120109837",
+          "source_title": "成立3个月家庭具身智能企业欧拉万象获第三轮融资",
+          "source_content_hash": "2af3607d3a79e574",
+          "quote": "这是欧拉万象继获得招商局创投、高瓴创投、五源资本等机构密集加持后，再次迎来市场化与产业资本的重磅加注。",
+          "quote_hash": "8edd3a415182b0bb5eb87fd118477bebb65363f5f2881869f694d2ce5cdfd1b0"
+        },
+        {
+          "source_id": "FISRC-288ab3952018ee22",
+          "source_url": "https://finance.sina.com.cn/tech/roll/2026-11-17/doc-iniyyzyp2330772.shtml",
+          "source_title": "NovaSilicon完成近亿元Pre-A+轮融资",
+          "source_content_hash": "c94480bb83de1231",
+          "quote": "五源资本是NovaSilicon天使轮的独家投资方，并参与了其Pre-A轮融资",
+          "quote_hash": "d2dee2f63cae69787612baf4b25305e31f43d8e7c81bda92334e57b965a453e4"
+        },
+        {
+          "source_id": "FISRC-773362f4e07cd598",
+          "source_url": "https://news.pedaily.cn/202607/566986.shtml",
+          "source_title": "月之暗面完成超35亿美元F轮融资",
+          "source_content_hash": "4d700156140038e7",
+          "quote": "今年前两个月，公司还连续完成5亿、7亿、7亿美元三轮融资，估值从100亿美元攀升至180亿美元，阿里、腾讯、五源资本等老股东持续加码。",
+          "quote_hash": "1b04f6348a3383cbbcda8ce26c8dbd8a0f223287a55894621d0ba47dce291306"
+        },
+        {
+          "source_id": "FISRC-5d82f5dc9fc96ce5",
+          "source_url": "https://www.163.com/tech/article/KI4BQ4UN00098IEO.html",
+          "source_title": "月之暗面完成5亿美元C轮融资|c轮融资|现金|定西_网易科技",
+          "source_content_hash": "eeb091dd8db852e6",
+          "quote": "2025年10月C轮（前序），数亿美元，传闻腾讯领投，五源资本等参与（未完全披露）",
+          "quote_hash": "0f1a23bea6549c6379f1f0909c7f8ecc0fcbab3a9c07ab3e7a454158c18bf75a"
+        },
+        {
+          "source_id": "FISRC-6c9e96fcafd6e74f",
+          "source_url": "https://m.cls.cn/detail/2269386",
+          "source_title": "印奇出任董事长！阶跃星辰超50亿融资刷新大模型赛道纪录 将加码“AI+终端”",
+          "source_content_hash": "473fdcfe679ea03a",
+          "quote": "战略和财务投资人包括腾讯投资、五源资本、启明创投等",
+          "quote_hash": "0716f8fdcb21c48dedae939c758cad70235bb48f83d5fcf06593d24a159e7484"
+        }
+      ],
+      "public_profile": {
+        "summary": "五源资本（5Y Capital）官网将其定位为支持创业者的投资机构，并展示携程、小米、快手、微医、金山办公、地平线、小鹏汽车、小马智行等历史投资/陪伴案例；页面按“开始”年份标注相应企业与轮次，属于官网展示的品牌历史，不代表完整投资组合或基金回报。官网公开其在上海、北京、深圳和香港设有办公室；本次未找到可直接引用的公开募资/项目投递专用邮箱。",
+        "facts": [
+          {
+            "field": "investment_approach",
+            "label": "官网投资理念",
+            "value": "寻找、支持并激励创业者，为其提供精神与经营运作方面的支持。",
+            "source_id": "5y_about"
+          },
+          {
+            "field": "portfolio_examples",
+            "label": "官网展示历史投资案例",
+            "value": [
+              "携程（2000年A轮开始）",
+              "小米（2010年A轮开始）",
+              "快手（2011年天使轮开始）",
+              "微医（2012年A轮开始）",
+              "金山办公（2013年A轮开始）",
+              "地平线（2015年种子轮开始）",
+              "小鹏汽车（2017年A+轮开始）",
+              "小马智行（2018年B轮开始）"
+            ],
+            "source_id": "5y_home"
+          },
+          {
+            "field": "offices",
+            "label": "官网列示办公城市",
+            "value": [
+              "上海",
+              "北京",
+              "深圳",
+              "香港"
+            ],
+            "source_id": "5y_contact"
+          },
+          {
+            "field": "responsible_investment",
+            "label": "负责任投资倡议",
+            "value": "官网声明已加入联合国支持的负责任投资原则组织（UN PRI）。",
+            "source_id": "5y_contact"
+          }
+        ],
+        "milestones": [
+          {
+            "date": "2000",
+            "description": "官网将携程A轮列为其投资开始案例之一；此为机构官网历史展示口径。",
+            "source_id": "5y_home"
+          },
+          {
+            "date": "2010",
+            "description": "官网将小米A轮列为其投资开始案例之一；此为机构官网历史展示口径。",
+            "source_id": "5y_home"
+          },
+          {
+            "date": "2015",
+            "description": "官网将地平线种子轮列为其投资开始案例之一；此为机构官网历史展示口径。",
+            "source_id": "5y_home"
+          }
+        ],
+        "track_record": [
+          {
+            "description": "五源官网展示的历史案例包括携程、小米、快手、微医、金山办公、地平线、小鹏汽车和小马智行；这些是机构官网选择展示的投资/创业陪伴案例，不代表完整组合、退出倍数或基金净回报。",
+            "source_id": "5y_home"
+          },
+          {
+            "description": "融资来源记录：Tipsy Chat · 轮次未披露 · 2026-12-29 · 本轮领投 · 约3000万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-9fa478b965c35465"
+          },
+          {
+            "description": "融资来源记录：无涯智远 · 多轮融资 · 2026-11-19 · 本轮参投 · 数亿元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-386a3e96d1dd9d03"
+          },
+          {
+            "description": "融资来源记录：地瓜机器人 · C轮 · 2026-09-17 · 本轮跟投（原有投资机构继续追加投资） · 4亿美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-517ef1b31eac6dd3"
+          }
+        ],
+        "contacts": [
+          {
+            "kind": "website",
+            "label": "官方网站",
+            "value": "五源资本 / 5Y Capital",
+            "url": "https://www.5ycap.com/",
+            "source_id": "5y_home"
+          },
+          {
+            "kind": "address",
+            "label": "官网列示办公城市",
+            "value": "上海、北京、深圳、香港（官网未披露街道地址）",
+            "url": "https://www.5ycap.com/contact/",
+            "source_id": "5y_contact"
+          }
+        ],
+        "sources": [
+          {
+            "source_id": "5y_about",
+            "source_url": "https://www.5ycap.com/about/",
+            "source_title": "关于我们｜五源资本",
+            "source_content_hash": "b28bf5ae2cbbc8c79c7da5cd420a6fbaf79073df5a5fc46412d89f0ed750ed9c",
+            "quote": "五源寻找、支持、激励孤独的创业者，为其提供从精神到所有经营运作的支持。",
+            "quote_hash": "7d5a0cbc6775047a5e65323bf1149192da68826a59c425e38648871df9d12c9e"
+          },
+          {
+            "source_id": "5y_home",
+            "source_url": "https://www.5ycap.com/",
+            "source_title": "五源资本官网首页",
+            "source_content_hash": "d1d07136710b73481e172f134c9bea07bfaea42dd0853a8e8709e64a2d576444",
+            "quote": "2000年A轮开始 梁建章 携程；2010年A轮开始 雷军 小米；2011年天使轮开始 宿华 快手；2012年A轮开始 廖杰远 微医；2013年A轮开始 章庆元 金山办公；2015年种子轮开始 余凯 地平线；2017年A+轮开始 何小鹏 小鹏汽车；2018年B轮开始 彭军 小马智行。",
+            "quote_hash": "0607a9a43b4cea45faaf820971a6541fe37bd81f8ec7067d14a9facafe8fd3b1"
+          },
+          {
+            "source_id": "5y_contact",
+            "source_url": "https://www.5ycap.com/contact/",
+            "source_title": "联系我们｜五源资本",
+            "source_content_hash": "741617bdc45a31a34a9ceeb59b28e7ece2a41d82481f4bd0f828cfb8785d6d8b",
+            "quote": "五源资本在上海、北京、深圳和香港都设有办公室。五源资本已加入UN PRI（联合国支持的负责任投资原则组织）。",
+            "quote_hash": "717d7cea204abf0cf2fe51edae10f609c79035ff4924f31b029a3cefc1bcfe1d"
+          },
+          {
+            "source_id": "FISRC-9fa478b965c35465",
+            "source_url": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+            "source_title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+            "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+            "quote": "据知情人士透露，Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。",
+            "quote_hash": "7afe03af4cef54adee2975cf8b245ee599e3ecad7bbdb942c63fac1ed9cf9655"
+          },
+          {
+            "source_id": "FISRC-386a3e96d1dd9d03",
+            "source_url": "https://news.pedaily.cn/202611/572108.shtml",
+            "source_title": "无涯智远（Norizon AI）完成数亿元天使轮、天使加轮融资，开创大模型参数持续学习新范式",
+            "source_content_hash": "2d0f08a254efe618e6c06106033fbf641e189f3706766778d7c850edf9c064be",
+            "quote": "投资方包括五源资本、红杉中国、联想之星、中关村科学城基金及戈壁创投等多家知名投资机构。",
+            "quote_hash": "857d8fda098cd95dde34df2f2d53042f9499719fbf19b1350677a5b3589d6913"
+          },
+          {
+            "source_id": "FISRC-517ef1b31eac6dd3",
+            "source_url": "https://finance.sina.com.cn/roll/2026-09-17/doc-iniscekc4127167.shtml",
+            "source_title": "地瓜机器人完成4亿美元C轮融资 软硬一体基础设施支撑具身智能产业落地_新浪财经_新浪网",
+            "source_content_hash": "ffc4d665dce6209d",
+            "quote": "高瓴创投、五源资本、线性资本、淡马锡旗下Vertex Growth等多家原有投资机构继续追加投资。",
+            "quote_hash": "2e695e67eb318bb202681426003226fdafc284ca308890dae2f0111b03fe308e"
+          }
+        ],
+        "coverage_status": "researched",
+        "coverage_note": "机构理念、历史案例、办公城市及UN PRI信息来自五源资本官网。官网直连页面有时返回反爬挑战，但保存的首次成功页面快照与官方搜索索引内容可交叉核对；未采信未经官网确认的规模、团队或回报数据，亦未补录未公开的地址/邮箱。",
+        "last_verified_at": "2026-09-25",
+        "profile_type": "organization",
+        "identity_status": "verified"
+      }
+    },
+    {
       "id": "INV-9d1d8e447b1e09",
       "name": "东方嘉富",
       "aliases": [],
@@ -162507,674 +163229,6 @@
       }
     },
     {
-      "id": "INV-824ff6f71c152b",
-      "name": "五源资本",
-      "aliases": [],
-      "canonical_entity_id": null,
-      "investor_kind": "investment_institution",
-      "investor_kind_label": "投资机构",
-      "classification_confidence": "evidence_bounded",
-      "collection_status": "evidence_backed",
-      "current_round_count": 3,
-      "historical_or_ambiguous_count": 8,
-      "portfolio_company_count": 3,
-      "market_regions": [
-        "CN",
-        "GLOBAL"
-      ],
-      "china_market_activity_count": 3,
-      "china_market_company_count": 3,
-      "first_disclosed_at": "2026-09-16",
-      "latest_disclosed_at": "2026-11-19",
-      "role_counts": {
-        "historical_or_ambiguous": 8,
-        "participant": 3
-      },
-      "round_codes": [
-        "multi_round",
-        "other",
-        "series_c"
-      ],
-      "portfolio_companies": [
-        {
-          "entity_id": "EN-c5146e8a5659ab7e",
-          "canonical_entity_id": "",
-          "name": "地瓜机器人"
-        },
-        {
-          "entity_id": "EN-393c9ade80b59991",
-          "canonical_entity_id": "",
-          "name": "无涯智远"
-        },
-        {
-          "entity_id": "FICO-anew-labs",
-          "canonical_entity_id": "",
-          "name": "Anew Labs（新生实验室）"
-        }
-      ],
-      "activities": [
-        {
-          "activity_id": "IA-47163a5099f9ea14",
-          "funding_insight_id": "FI-aac4ece28b7640a6",
-          "event_ids": [
-            "EV-a151aeb22a93c5ee"
-          ],
-          "company_entity_id": "EN-393c9ade80b59991",
-          "company_canonical_entity_id": "",
-          "company_name": "无涯智远",
-          "round": "多轮融资",
-          "round_code": "multi_round",
-          "round_original": "多轮融资",
-          "amount_original": "数亿元",
-          "amount_normalized": {
-            "currency": "CNY",
-            "value": null,
-            "min_value": 200000000,
-            "max_value": 900000000,
-            "unit": "base",
-            "status": "range",
-            "display_zh": "2 亿元–9 亿元"
-          },
-          "announced_at": "2026-11-19",
-          "market_region": "CN",
-          "china_market_match": true,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant",
-          "evidence": [
-            {
-              "source_id": "FISRC-386a3e96d1dd9d03",
-              "source_url": "https://news.pedaily.cn/202611/572108.shtml",
-              "source_title": "无涯智远（Norizon AI）完成数亿元天使轮、天使加轮融资，开创大模型参数持续学习新范式",
-              "source_content_hash": "2d0f08a254efe618e6c06106033fbf641e189f3706766778d7c850edf9c064be",
-              "quote": "投资方包括五源资本、红杉中国、联想之星、中关村科学城基金及戈壁创投等多家知名投资机构。",
-              "quote_hash": "857d8fda098cd95dde34df2f2d53042f9499719fbf19b1350677a5b3589d6913"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-410981f9c47ba2ce",
-          "funding_insight_id": "FI-e9d633fa8c039673",
-          "event_ids": [
-            "EV-412f7ce21693dc13"
-          ],
-          "company_entity_id": "EN-c5146e8a5659ab7e",
-          "company_canonical_entity_id": "",
-          "company_name": "地瓜机器人",
-          "round": "C轮",
-          "round_code": "series_c",
-          "round_original": "C轮",
-          "amount_original": "4亿美元",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 400000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "4 亿美元"
-          },
-          "announced_at": "2026-09-17",
-          "market_region": "CN",
-          "china_market_match": true,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮跟投（原有投资机构继续追加投资）",
-          "role_code": "participant",
-          "evidence": [
-            {
-              "source_id": "FISRC-517ef1b31eac6dd3",
-              "source_url": "https://finance.sina.com.cn/roll/2026-09-17/doc-iniscekc4127167.shtml",
-              "source_title": "地瓜机器人完成4亿美元C轮融资 软硬一体基础设施支撑具身智能产业落地_新浪财经_新浪网",
-              "source_content_hash": "ffc4d665dce6209d",
-              "quote": "高瓴创投、五源资本、线性资本、淡马锡旗下Vertex Growth等多家原有投资机构继续追加投资。",
-              "quote_hash": "2e695e67eb318bb202681426003226fdafc284ca308890dae2f0111b03fe308e"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-dd83083c13829e1e",
-          "funding_insight_id": "FI-e81dafc2defecb80",
-          "event_ids": [
-            "EV-4bc690025cbda146",
-            "EV-1043d78cc040ab30",
-            "EV-c96705c69e11c520",
-            "EV-91459f0d9446f471"
-          ],
-          "company_entity_id": "FICO-anew-labs",
-          "company_canonical_entity_id": "",
-          "company_name": "Anew Labs（新生实验室）",
-          "round": "其他融资",
-          "round_code": "other",
-          "round_original": "首轮独立融资",
-          "amount_original": "2.9亿美元",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 290000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "2.9 亿美元"
-          },
-          "announced_at": "2026-09-16",
-          "market_region": "CN",
-          "china_market_match": true,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant",
-          "evidence": [
-            {
-              "source_id": "FISRC-a2c9854f5230d423",
-              "source_url": "https://www.chinaventure.com.cn/news/111-20260921-393379.html",
-              "source_title": "张一鸣，又创造了一个100亿 首轮融资20亿元。 投中网 · 21小时前",
-              "source_content_hash": "2bb10add5e428ec5",
-              "quote": "涵盖了红杉中国、IDG资本、高瓴创投、五源资本、高榕创投、春华创投等头部投资机构",
-              "quote_hash": "b39561dd1ac0be7734491e6d8c5951e687ceff86f0fa6dbf11feced93e7c4b87"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-a52056f92d65f2c8",
-          "funding_insight_id": "FI-ead03f18fb1f8e46",
-          "event_ids": [
-            "EV-fe4e2cdf3f2a5075"
-          ],
-          "company_entity_id": "EN-48901d83aaf2d3df",
-          "company_canonical_entity_id": "",
-          "company_name": "柏垠生物",
-          "round": "历史轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "",
-          "amount_original": "",
-          "amount_normalized": null,
-          "announced_at": "",
-          "market_region": "CN",
-          "china_market_match": true,
-          "disclosure_status": "unknown",
-          "scope": "historical_or_ambiguous",
-          "role": "现有股东",
-          "role_code": "historical_or_ambiguous",
-          "evidence": [
-            {
-              "source_id": "FISRC-c853fbb5ce244b00",
-              "source_url": "https://news.pedaily.cn/202610/570645.shtml",
-              "source_title": "创新AI原生生物材料企业柏垠生物完成超2亿元A轮系列融资",
-              "source_content_hash": "16f5e7a14cc87e79d3f91a0541c233abad021af94a1ac47b1978934d4327fdbd",
-              "quote": "现有股东五源资本合伙人井绪天表示",
-              "quote_hash": "a84dbf6de5e7afb714cd79071b0c315fec8313bc8350fa8f8ba9403a2b1bd021"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-6f80a5fd45910c60",
-          "funding_insight_id": "FI-c3bce60cc6406ae5",
-          "event_ids": [
-            "EV-e6a4e0785ebb268a"
-          ],
-          "company_entity_id": "EN-be8f311b8bb47e9c",
-          "company_canonical_entity_id": "",
-          "company_name": "华深智药",
-          "round": "历史轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "",
-          "amount_original": "",
-          "amount_normalized": null,
-          "announced_at": "",
-          "market_region": "CN",
-          "china_market_match": true,
-          "disclosure_status": "unknown",
-          "scope": "historical_or_ambiguous",
-          "role": "A轮投资方",
-          "role_code": "historical_or_ambiguous",
-          "evidence": [
-            {
-              "source_id": "FISRC-972ef11d09af7ec8",
-              "source_url": "https://vc.pedaily.cn/company/205217.html",
-              "source_title": "华深智药完成7.87亿美元B轮融资",
-              "source_content_hash": "7a5d62c400db7b6b8c647dad353abbfc6cb0bb7ebf6b31b70a895674725e71e3",
-              "quote": "A轮融资：金额 近5亿人民币 ，投资方为五源资本、高榕创投、Neumann Advisors、襄禾资本、高瓴创投、清智资本",
-              "quote_hash": "49e975ab0c8bd1e87a8fc18d6354e5d517499da3608a91fdf0fbb5dd193fcd3b"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-71ba7655c2d07f6d",
-          "funding_insight_id": "FI-376e2c4f48fd2a60",
-          "event_ids": [
-            "EV-8c9c82321c9254d7"
-          ],
-          "company_entity_id": "EN-22f5eb5f2bfabefd",
-          "company_canonical_entity_id": "",
-          "company_name": "矩阵起源（MatrixOrigin）",
-          "round": "历史轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "",
-          "amount_original": "",
-          "amount_normalized": null,
-          "announced_at": "",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "unknown",
-          "scope": "historical_or_ambiguous",
-          "role": "历史轮次投资方",
-          "role_code": "historical_or_ambiguous",
-          "evidence": [
-            {
-              "source_id": "FISRC-903aa25f932bc468",
-              "source_url": "https://elsewhere.news/zh/5ycapital/matrixorigina-5y-news",
-              "source_title": "矩阵起源（MatrixOrigin）完成超千万美元A轮融资 | 5Y News",
-              "source_content_hash": "c60b3444d1bfa8b9383a52bfb9abb3314bd6d87f0305e809c176acb10b77dd78",
-              "quote": "在本轮融资之前，矩阵起源已先后获得五源资本、险峰K2VC、钟鼎资本、微光创投、源来资本、世纪互联等知名机构投资。",
-              "quote_hash": "8340bbf3684ac1e8af04abae524c10ef9f744c6b9811c57192ae101b63d57b90"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-ac521b198cd1501d",
-          "funding_insight_id": "FI-2a47fffabd6bfe6b",
-          "event_ids": [
-            "EV-88158ddf272e4731"
-          ],
-          "company_entity_id": "EN-f0a77f08b0db14ab",
-          "company_canonical_entity_id": "EN-f0a77f08b0db14ab",
-          "company_name": "欧拉万象",
-          "round": "历史轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "",
-          "amount_original": "",
-          "amount_normalized": null,
-          "announced_at": "",
-          "market_region": "CN",
-          "china_market_match": true,
-          "disclosure_status": "unknown",
-          "scope": "historical_or_ambiguous",
-          "role": "历史轮次投资方",
-          "role_code": "historical_or_ambiguous",
-          "evidence": [
-            {
-              "source_id": "FISRC-aad97c1f07ceb5c6",
-              "source_url": "https://www.sohu.com/a/1041806074_120109837",
-              "source_title": "成立3个月家庭具身智能企业欧拉万象获第三轮融资",
-              "source_content_hash": "2af3607d3a79e574",
-              "quote": "这是欧拉万象继获得招商局创投、高瓴创投、五源资本等机构密集加持后，再次迎来市场化与产业资本的重磅加注。",
-              "quote_hash": "8edd3a415182b0bb5eb87fd118477bebb65363f5f2881869f694d2ce5cdfd1b0"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-3337a1c604cc5d6d",
-          "funding_insight_id": "FI-2314c7e986050f44",
-          "event_ids": [
-            "EV-efa6687b5276a437"
-          ],
-          "company_entity_id": "EN-4ee3af3ba716dc0b",
-          "company_canonical_entity_id": "",
-          "company_name": "芯星元",
-          "round": "历史轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "",
-          "amount_original": "",
-          "amount_normalized": null,
-          "announced_at": "",
-          "market_region": "CN",
-          "china_market_match": true,
-          "disclosure_status": "unknown",
-          "scope": "historical_or_ambiguous",
-          "role": "天使轮独家投资方，并参与Pre-A轮",
-          "role_code": "historical_or_ambiguous",
-          "evidence": [
-            {
-              "source_id": "FISRC-288ab3952018ee22",
-              "source_url": "https://finance.sina.com.cn/tech/roll/2026-11-17/doc-iniyyzyp2330772.shtml",
-              "source_title": "NovaSilicon完成近亿元Pre-A+轮融资",
-              "source_content_hash": "c94480bb83de1231",
-              "quote": "五源资本是NovaSilicon天使轮的独家投资方，并参与了其Pre-A轮融资",
-              "quote_hash": "d2dee2f63cae69787612baf4b25305e31f43d8e7c81bda92334e57b965a453e4"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-8718fffbf6189ad1",
-          "funding_insight_id": "FI-53612bad1f698300",
-          "event_ids": [
-            "EV-25d8a47fbc3c0fbb"
-          ],
-          "company_entity_id": "EN-b5251b35f15bedc4",
-          "company_canonical_entity_id": "EN-b5251b35f15bedc4",
-          "company_name": "Moonshot AI",
-          "round": "历史轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "",
-          "amount_original": "",
-          "amount_normalized": null,
-          "announced_at": "",
-          "market_region": "CN",
-          "china_market_match": true,
-          "disclosure_status": "unknown",
-          "scope": "historical_or_ambiguous",
-          "role": "2026年前两个月连续三轮融资老股东持续加码",
-          "role_code": "historical_or_ambiguous",
-          "evidence": [
-            {
-              "source_id": "FISRC-773362f4e07cd598",
-              "source_url": "https://news.pedaily.cn/202607/566986.shtml",
-              "source_title": "月之暗面完成超35亿美元F轮融资",
-              "source_content_hash": "4d700156140038e7",
-              "quote": "今年前两个月，公司还连续完成5亿、7亿、7亿美元三轮融资，估值从100亿美元攀升至180亿美元，阿里、腾讯、五源资本等老股东持续加码。",
-              "quote_hash": "1b04f6348a3383cbbcda8ce26c8dbd8a0f223287a55894621d0ba47dce291306"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-a4afa7c18be76050",
-          "funding_insight_id": "FI-f5103149f04ea6ed",
-          "event_ids": [
-            "EV-c5d7d88d1aef8edb"
-          ],
-          "company_entity_id": "EN-b5251b35f15bedc4",
-          "company_canonical_entity_id": "EN-b5251b35f15bedc4",
-          "company_name": "Moonshot AI",
-          "round": "C轮",
-          "round_code": "series_c",
-          "round_original": "C轮（前序）参投",
-          "amount_original": "",
-          "amount_normalized": null,
-          "announced_at": "",
-          "market_region": "CN",
-          "china_market_match": true,
-          "disclosure_status": "unknown",
-          "scope": "historical_or_ambiguous",
-          "role": "C轮（前序）参投",
-          "role_code": "historical_or_ambiguous",
-          "evidence": [
-            {
-              "source_id": "FISRC-5d82f5dc9fc96ce5",
-              "source_url": "https://www.163.com/tech/article/KI4BQ4UN00098IEO.html",
-              "source_title": "月之暗面完成5亿美元C轮融资|c轮融资|现金|定西_网易科技",
-              "source_content_hash": "eeb091dd8db852e6",
-              "quote": "2025年10月C轮（前序），数亿美元，传闻腾讯领投，五源资本等参与（未完全披露）",
-              "quote_hash": "0f1a23bea6549c6379f1f0909c7f8ecc0fcbab3a9c07ab3e7a454158c18bf75a"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-2c6b23845ab3de3e",
-          "funding_insight_id": "FI-74076c9ab29354a8",
-          "event_ids": [
-            "EV-df37e9341b5c7f04",
-            "EV-794f0a86004da0c9"
-          ],
-          "company_entity_id": "EN-2c348893efb2316e",
-          "company_canonical_entity_id": "EN-2c348893efb2316e",
-          "company_name": "StepFun",
-          "round": "历史轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "",
-          "amount_original": "",
-          "amount_normalized": null,
-          "announced_at": "",
-          "market_region": "CN",
-          "china_market_match": true,
-          "disclosure_status": "unknown",
-          "scope": "historical_or_ambiguous",
-          "role": "B轮战略和财务投资人",
-          "role_code": "historical_or_ambiguous",
-          "evidence": [
-            {
-              "source_id": "FISRC-6c9e96fcafd6e74f",
-              "source_url": "https://m.cls.cn/detail/2269386",
-              "source_title": "印奇出任董事长！阶跃星辰超50亿融资刷新大模型赛道纪录 将加码“AI+终端”",
-              "source_content_hash": "473fdcfe679ea03a",
-              "quote": "战略和财务投资人包括腾讯投资、五源资本、启明创投等",
-              "quote_hash": "0716f8fdcb21c48dedae939c758cad70235bb48f83d5fcf06593d24a159e7484"
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "source_id": "FISRC-386a3e96d1dd9d03",
-          "source_url": "https://news.pedaily.cn/202611/572108.shtml",
-          "source_title": "无涯智远（Norizon AI）完成数亿元天使轮、天使加轮融资，开创大模型参数持续学习新范式",
-          "source_content_hash": "2d0f08a254efe618e6c06106033fbf641e189f3706766778d7c850edf9c064be",
-          "quote": "投资方包括五源资本、红杉中国、联想之星、中关村科学城基金及戈壁创投等多家知名投资机构。",
-          "quote_hash": "857d8fda098cd95dde34df2f2d53042f9499719fbf19b1350677a5b3589d6913"
-        },
-        {
-          "source_id": "FISRC-517ef1b31eac6dd3",
-          "source_url": "https://finance.sina.com.cn/roll/2026-09-17/doc-iniscekc4127167.shtml",
-          "source_title": "地瓜机器人完成4亿美元C轮融资 软硬一体基础设施支撑具身智能产业落地_新浪财经_新浪网",
-          "source_content_hash": "ffc4d665dce6209d",
-          "quote": "高瓴创投、五源资本、线性资本、淡马锡旗下Vertex Growth等多家原有投资机构继续追加投资。",
-          "quote_hash": "2e695e67eb318bb202681426003226fdafc284ca308890dae2f0111b03fe308e"
-        },
-        {
-          "source_id": "FISRC-a2c9854f5230d423",
-          "source_url": "https://www.chinaventure.com.cn/news/111-20260921-393379.html",
-          "source_title": "张一鸣，又创造了一个100亿 首轮融资20亿元。 投中网 · 21小时前",
-          "source_content_hash": "2bb10add5e428ec5",
-          "quote": "涵盖了红杉中国、IDG资本、高瓴创投、五源资本、高榕创投、春华创投等头部投资机构",
-          "quote_hash": "b39561dd1ac0be7734491e6d8c5951e687ceff86f0fa6dbf11feced93e7c4b87"
-        },
-        {
-          "source_id": "FISRC-c853fbb5ce244b00",
-          "source_url": "https://news.pedaily.cn/202610/570645.shtml",
-          "source_title": "创新AI原生生物材料企业柏垠生物完成超2亿元A轮系列融资",
-          "source_content_hash": "16f5e7a14cc87e79d3f91a0541c233abad021af94a1ac47b1978934d4327fdbd",
-          "quote": "现有股东五源资本合伙人井绪天表示",
-          "quote_hash": "a84dbf6de5e7afb714cd79071b0c315fec8313bc8350fa8f8ba9403a2b1bd021"
-        },
-        {
-          "source_id": "FISRC-972ef11d09af7ec8",
-          "source_url": "https://vc.pedaily.cn/company/205217.html",
-          "source_title": "华深智药完成7.87亿美元B轮融资",
-          "source_content_hash": "7a5d62c400db7b6b8c647dad353abbfc6cb0bb7ebf6b31b70a895674725e71e3",
-          "quote": "A轮融资：金额 近5亿人民币 ，投资方为五源资本、高榕创投、Neumann Advisors、襄禾资本、高瓴创投、清智资本",
-          "quote_hash": "49e975ab0c8bd1e87a8fc18d6354e5d517499da3608a91fdf0fbb5dd193fcd3b"
-        },
-        {
-          "source_id": "FISRC-903aa25f932bc468",
-          "source_url": "https://elsewhere.news/zh/5ycapital/matrixorigina-5y-news",
-          "source_title": "矩阵起源（MatrixOrigin）完成超千万美元A轮融资 | 5Y News",
-          "source_content_hash": "c60b3444d1bfa8b9383a52bfb9abb3314bd6d87f0305e809c176acb10b77dd78",
-          "quote": "在本轮融资之前，矩阵起源已先后获得五源资本、险峰K2VC、钟鼎资本、微光创投、源来资本、世纪互联等知名机构投资。",
-          "quote_hash": "8340bbf3684ac1e8af04abae524c10ef9f744c6b9811c57192ae101b63d57b90"
-        },
-        {
-          "source_id": "FISRC-aad97c1f07ceb5c6",
-          "source_url": "https://www.sohu.com/a/1041806074_120109837",
-          "source_title": "成立3个月家庭具身智能企业欧拉万象获第三轮融资",
-          "source_content_hash": "2af3607d3a79e574",
-          "quote": "这是欧拉万象继获得招商局创投、高瓴创投、五源资本等机构密集加持后，再次迎来市场化与产业资本的重磅加注。",
-          "quote_hash": "8edd3a415182b0bb5eb87fd118477bebb65363f5f2881869f694d2ce5cdfd1b0"
-        },
-        {
-          "source_id": "FISRC-288ab3952018ee22",
-          "source_url": "https://finance.sina.com.cn/tech/roll/2026-11-17/doc-iniyyzyp2330772.shtml",
-          "source_title": "NovaSilicon完成近亿元Pre-A+轮融资",
-          "source_content_hash": "c94480bb83de1231",
-          "quote": "五源资本是NovaSilicon天使轮的独家投资方，并参与了其Pre-A轮融资",
-          "quote_hash": "d2dee2f63cae69787612baf4b25305e31f43d8e7c81bda92334e57b965a453e4"
-        },
-        {
-          "source_id": "FISRC-773362f4e07cd598",
-          "source_url": "https://news.pedaily.cn/202607/566986.shtml",
-          "source_title": "月之暗面完成超35亿美元F轮融资",
-          "source_content_hash": "4d700156140038e7",
-          "quote": "今年前两个月，公司还连续完成5亿、7亿、7亿美元三轮融资，估值从100亿美元攀升至180亿美元，阿里、腾讯、五源资本等老股东持续加码。",
-          "quote_hash": "1b04f6348a3383cbbcda8ce26c8dbd8a0f223287a55894621d0ba47dce291306"
-        },
-        {
-          "source_id": "FISRC-5d82f5dc9fc96ce5",
-          "source_url": "https://www.163.com/tech/article/KI4BQ4UN00098IEO.html",
-          "source_title": "月之暗面完成5亿美元C轮融资|c轮融资|现金|定西_网易科技",
-          "source_content_hash": "eeb091dd8db852e6",
-          "quote": "2025年10月C轮（前序），数亿美元，传闻腾讯领投，五源资本等参与（未完全披露）",
-          "quote_hash": "0f1a23bea6549c6379f1f0909c7f8ecc0fcbab3a9c07ab3e7a454158c18bf75a"
-        },
-        {
-          "source_id": "FISRC-6c9e96fcafd6e74f",
-          "source_url": "https://m.cls.cn/detail/2269386",
-          "source_title": "印奇出任董事长！阶跃星辰超50亿融资刷新大模型赛道纪录 将加码“AI+终端”",
-          "source_content_hash": "473fdcfe679ea03a",
-          "quote": "战略和财务投资人包括腾讯投资、五源资本、启明创投等",
-          "quote_hash": "0716f8fdcb21c48dedae939c758cad70235bb48f83d5fcf06593d24a159e7484"
-        }
-      ],
-      "public_profile": {
-        "summary": "五源资本（5Y Capital）官网将其定位为支持创业者的投资机构，并展示携程、小米、快手、微医、金山办公、地平线、小鹏汽车、小马智行等历史投资/陪伴案例；页面按“开始”年份标注相应企业与轮次，属于官网展示的品牌历史，不代表完整投资组合或基金回报。官网公开其在上海、北京、深圳和香港设有办公室；本次未找到可直接引用的公开募资/项目投递专用邮箱。",
-        "facts": [
-          {
-            "field": "investment_approach",
-            "label": "官网投资理念",
-            "value": "寻找、支持并激励创业者，为其提供精神与经营运作方面的支持。",
-            "source_id": "5y_about"
-          },
-          {
-            "field": "portfolio_examples",
-            "label": "官网展示历史投资案例",
-            "value": [
-              "携程（2000年A轮开始）",
-              "小米（2010年A轮开始）",
-              "快手（2011年天使轮开始）",
-              "微医（2012年A轮开始）",
-              "金山办公（2013年A轮开始）",
-              "地平线（2015年种子轮开始）",
-              "小鹏汽车（2017年A+轮开始）",
-              "小马智行（2018年B轮开始）"
-            ],
-            "source_id": "5y_home"
-          },
-          {
-            "field": "offices",
-            "label": "官网列示办公城市",
-            "value": [
-              "上海",
-              "北京",
-              "深圳",
-              "香港"
-            ],
-            "source_id": "5y_contact"
-          },
-          {
-            "field": "responsible_investment",
-            "label": "负责任投资倡议",
-            "value": "官网声明已加入联合国支持的负责任投资原则组织（UN PRI）。",
-            "source_id": "5y_contact"
-          }
-        ],
-        "milestones": [
-          {
-            "date": "2000",
-            "description": "官网将携程A轮列为其投资开始案例之一；此为机构官网历史展示口径。",
-            "source_id": "5y_home"
-          },
-          {
-            "date": "2010",
-            "description": "官网将小米A轮列为其投资开始案例之一；此为机构官网历史展示口径。",
-            "source_id": "5y_home"
-          },
-          {
-            "date": "2015",
-            "description": "官网将地平线种子轮列为其投资开始案例之一；此为机构官网历史展示口径。",
-            "source_id": "5y_home"
-          }
-        ],
-        "track_record": [
-          {
-            "description": "五源官网展示的历史案例包括携程、小米、快手、微医、金山办公、地平线、小鹏汽车和小马智行；这些是机构官网选择展示的投资/创业陪伴案例，不代表完整组合、退出倍数或基金净回报。",
-            "source_id": "5y_home"
-          },
-          {
-            "description": "融资来源记录：无涯智远 · 多轮融资 · 2026-11-19 · 本轮参投 · 数亿元。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-386a3e96d1dd9d03"
-          },
-          {
-            "description": "融资来源记录：地瓜机器人 · C轮 · 2026-09-17 · 本轮跟投（原有投资机构继续追加投资） · 4亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-517ef1b31eac6dd3"
-          },
-          {
-            "description": "融资来源记录：Anew Labs（新生实验室） · 其他融资 · 2026-09-16 · 本轮参投 · 2.9亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-a2c9854f5230d423"
-          }
-        ],
-        "contacts": [
-          {
-            "kind": "website",
-            "label": "官方网站",
-            "value": "五源资本 / 5Y Capital",
-            "url": "https://www.5ycap.com/",
-            "source_id": "5y_home"
-          },
-          {
-            "kind": "address",
-            "label": "官网列示办公城市",
-            "value": "上海、北京、深圳、香港（官网未披露街道地址）",
-            "url": "https://www.5ycap.com/contact/",
-            "source_id": "5y_contact"
-          }
-        ],
-        "sources": [
-          {
-            "source_id": "5y_about",
-            "source_url": "https://www.5ycap.com/about/",
-            "source_title": "关于我们｜五源资本",
-            "source_content_hash": "b28bf5ae2cbbc8c79c7da5cd420a6fbaf79073df5a5fc46412d89f0ed750ed9c",
-            "quote": "五源寻找、支持、激励孤独的创业者，为其提供从精神到所有经营运作的支持。",
-            "quote_hash": "7d5a0cbc6775047a5e65323bf1149192da68826a59c425e38648871df9d12c9e"
-          },
-          {
-            "source_id": "5y_home",
-            "source_url": "https://www.5ycap.com/",
-            "source_title": "五源资本官网首页",
-            "source_content_hash": "d1d07136710b73481e172f134c9bea07bfaea42dd0853a8e8709e64a2d576444",
-            "quote": "2000年A轮开始 梁建章 携程；2010年A轮开始 雷军 小米；2011年天使轮开始 宿华 快手；2012年A轮开始 廖杰远 微医；2013年A轮开始 章庆元 金山办公；2015年种子轮开始 余凯 地平线；2017年A+轮开始 何小鹏 小鹏汽车；2018年B轮开始 彭军 小马智行。",
-            "quote_hash": "0607a9a43b4cea45faaf820971a6541fe37bd81f8ec7067d14a9facafe8fd3b1"
-          },
-          {
-            "source_id": "5y_contact",
-            "source_url": "https://www.5ycap.com/contact/",
-            "source_title": "联系我们｜五源资本",
-            "source_content_hash": "741617bdc45a31a34a9ceeb59b28e7ece2a41d82481f4bd0f828cfb8785d6d8b",
-            "quote": "五源资本在上海、北京、深圳和香港都设有办公室。五源资本已加入UN PRI（联合国支持的负责任投资原则组织）。",
-            "quote_hash": "717d7cea204abf0cf2fe51edae10f609c79035ff4924f31b029a3cefc1bcfe1d"
-          },
-          {
-            "source_id": "FISRC-386a3e96d1dd9d03",
-            "source_url": "https://news.pedaily.cn/202611/572108.shtml",
-            "source_title": "无涯智远（Norizon AI）完成数亿元天使轮、天使加轮融资，开创大模型参数持续学习新范式",
-            "source_content_hash": "2d0f08a254efe618e6c06106033fbf641e189f3706766778d7c850edf9c064be",
-            "quote": "投资方包括五源资本、红杉中国、联想之星、中关村科学城基金及戈壁创投等多家知名投资机构。",
-            "quote_hash": "857d8fda098cd95dde34df2f2d53042f9499719fbf19b1350677a5b3589d6913"
-          },
-          {
-            "source_id": "FISRC-517ef1b31eac6dd3",
-            "source_url": "https://finance.sina.com.cn/roll/2026-09-17/doc-iniscekc4127167.shtml",
-            "source_title": "地瓜机器人完成4亿美元C轮融资 软硬一体基础设施支撑具身智能产业落地_新浪财经_新浪网",
-            "source_content_hash": "ffc4d665dce6209d",
-            "quote": "高瓴创投、五源资本、线性资本、淡马锡旗下Vertex Growth等多家原有投资机构继续追加投资。",
-            "quote_hash": "2e695e67eb318bb202681426003226fdafc284ca308890dae2f0111b03fe308e"
-          },
-          {
-            "source_id": "FISRC-a2c9854f5230d423",
-            "source_url": "https://www.chinaventure.com.cn/news/111-20260921-393379.html",
-            "source_title": "张一鸣，又创造了一个100亿 首轮融资20亿元。 投中网 · 21小时前",
-            "source_content_hash": "2bb10add5e428ec5",
-            "quote": "涵盖了红杉中国、IDG资本、高瓴创投、五源资本、高榕创投、春华创投等头部投资机构",
-            "quote_hash": "b39561dd1ac0be7734491e6d8c5951e687ceff86f0fa6dbf11feced93e7c4b87"
-          }
-        ],
-        "coverage_status": "researched",
-        "coverage_note": "机构理念、历史案例、办公城市及UN PRI信息来自五源资本官网。官网直连页面有时返回反爬挑战，但保存的首次成功页面快照与官方搜索索引内容可交叉核对；未采信未经官网确认的规模、团队或回报数据，亦未补录未公开的地址/邮箱。",
-        "last_verified_at": "2026-09-25",
-        "profile_type": "organization",
-        "identity_status": "verified"
-      }
-    },
-    {
       "id": "INV-1c95247b7424eb",
       "name": "Square Peg",
       "aliases": [
@@ -165782,17 +165836,18 @@
       "classification_confidence": "evidence_bounded",
       "collection_status": "evidence_backed",
       "current_round_count": 3,
-      "historical_or_ambiguous_count": 3,
+      "historical_or_ambiguous_count": 4,
       "portfolio_company_count": 3,
       "market_regions": [
-        "CN"
+        "CN",
+        "GLOBAL"
       ],
       "china_market_activity_count": 3,
       "china_market_company_count": 3,
       "first_disclosed_at": "2026-06-09",
       "latest_disclosed_at": "2026-11-17",
       "role_counts": {
-        "historical_or_ambiguous": 3,
+        "historical_or_ambiguous": 4,
         "lead": 1,
         "participant": 2
       },
@@ -166043,6 +166098,38 @@
               "quote_hash": "580844b4428583dd997e9b444d0af1853fb745851c2aaafb7e737d58c10c62d0"
             }
           ]
+        },
+        {
+          "activity_id": "IA-a4e1a1aae8eb5286",
+          "funding_insight_id": "FI-818728be17eccbf8",
+          "event_ids": [
+            "EV-17e9f5163baaf397"
+          ],
+          "company_entity_id": "EN-03fa55afdec593a5",
+          "company_canonical_entity_id": "",
+          "company_name": "Tipsy Chat",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "此前投资者",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-9fa478b965c35465",
+              "source_url": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+              "source_title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+              "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+              "quote": "据企业数据库天眼查显示，该公司此前的投资者包括阿里巴巴集团、百度和经纬创投。",
+              "quote_hash": "f694be46f513196de6800630a708a98874bfdd81801f9fe7ef6cae472fff61c6"
+            }
+          ]
         }
       ],
       "evidence": [
@@ -166101,6 +166188,14 @@
           "source_content_hash": "cd3cadd497747101",
           "quote": "老股东昆仑资本，源码资本，北极光创投，经纬创投持续加码",
           "quote_hash": "580844b4428583dd997e9b444d0af1853fb745851c2aaafb7e737d58c10c62d0"
+        },
+        {
+          "source_id": "FISRC-9fa478b965c35465",
+          "source_url": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+          "source_title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+          "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+          "quote": "据企业数据库天眼查显示，该公司此前的投资者包括阿里巴巴集团、百度和经纬创投。",
+          "quote_hash": "f694be46f513196de6800630a708a98874bfdd81801f9fe7ef6cae472fff61c6"
         }
       ],
       "public_profile": {
@@ -202191,11 +202286,10 @@
       "historical_or_ambiguous_count": 0,
       "portfolio_company_count": 2,
       "market_regions": [
-        "CN",
-        "GLOBAL"
+        "CN"
       ],
-      "china_market_activity_count": 1,
-      "china_market_company_count": 1,
+      "china_market_activity_count": 2,
+      "china_market_company_count": 2,
       "first_disclosed_at": "2026-06-26",
       "latest_disclosed_at": "2026-12-30",
       "role_counts": {
@@ -202219,7 +202313,7 @@
       ],
       "activities": [
         {
-          "activity_id": "IA-eec98586cfa9b017",
+          "activity_id": "IA-671369e2f5a03a4d",
           "funding_insight_id": "FI-a8dc7c8c0d085132",
           "event_ids": [
             "EV-35fc0e1d41b5060b"
@@ -202230,19 +202324,19 @@
           "round": "轮次未披露",
           "round_code": "undisclosed",
           "round_original": "轮次未披露",
-          "amount_original": "千万美元",
+          "amount_original": "千万美元级",
           "amount_normalized": {
             "currency": "USD",
             "value": 10000000,
-            "min_value": 10000000,
-            "max_value": 10000000,
+            "min_value": null,
+            "max_value": null,
             "unit": "base",
-            "status": "exact",
-            "display_zh": "千万美元"
+            "status": "approximate",
+            "display_zh": "千万美元级"
           },
           "announced_at": "2026-12-30",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
+          "market_region": "CN",
+          "china_market_match": true,
           "disclosure_status": "partially_disclosed",
           "scope": "current_round",
           "role": "本轮参投",
@@ -202379,7 +202473,7 @@
             "source_id": "bv_about"
           },
           {
-            "description": "融资来源记录：广东省焕元生物科技有限责任公司（Foundry BioSciences） · 轮次未披露 · 2026-12-30 · 本轮参投 · 千万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "description": "融资来源记录：广东省焕元生物科技有限责任公司（Foundry BioSciences） · 轮次未披露 · 2026-12-30 · 本轮参投 · 千万美元级。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-d23c8ee6d6927895"
           },
           {
@@ -288429,8 +288523,7 @@
       "historical_or_ambiguous_count": 1,
       "portfolio_company_count": 1,
       "market_regions": [
-        "CN",
-        "GLOBAL"
+        "CN"
       ],
       "china_market_activity_count": 2,
       "china_market_company_count": 1,
@@ -288547,8 +288640,8 @@
           "amount_original": "",
           "amount_normalized": null,
           "announced_at": "",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
+          "market_region": "CN",
+          "china_market_match": true,
           "disclosure_status": "unknown",
           "scope": "historical_or_ambiguous",
           "role": "Pre-Seed 轮参投",
@@ -309663,7 +309756,7 @@
       ],
       "activities": [
         {
-          "activity_id": "IA-ee2f010ec807cf7e",
+          "activity_id": "IA-ac0158f30c7a741b",
           "funding_insight_id": "FI-83a607b295400e04",
           "event_ids": [
             "EV-a0d5712065586714"
@@ -309674,15 +309767,15 @@
           "round": "种子轮",
           "round_code": "seed",
           "round_original": "种子轮",
-          "amount_original": "千万美元",
+          "amount_original": "千万美元级",
           "amount_normalized": {
             "currency": "USD",
             "value": 10000000,
-            "min_value": 10000000,
-            "max_value": 10000000,
+            "min_value": null,
+            "max_value": null,
             "unit": "base",
-            "status": "exact",
-            "display_zh": "千万美元"
+            "status": "approximate",
+            "display_zh": "千万美元级"
           },
           "announced_at": "2026-12-29",
           "market_region": "GLOBAL",
@@ -309723,7 +309816,7 @@
         "milestones": [],
         "track_record": [
           {
-            "description": "融资来源记录：赛砥英科（Ragentile Intelligence Labs） · 种子轮 · 2026-12-29 · 本轮参投 · 千万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "description": "融资来源记录：赛砥英科（Ragentile Intelligence Labs） · 种子轮 · 2026-12-29 · 本轮参投 · 千万美元级。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-2bd32a4637a26704"
           }
         ],
@@ -309736,6 +309829,118 @@
             "source_content_hash": "c5a484a71a3bfefb0ceee202065b5256a4ddc2493e8f311763520595fbcfd311",
             "quote": "由星连资本、紫金港投资联合投资，华兴资本担任长期独家财务顾问。",
             "quote_hash": "45e2ffdee4259ed8396b1384150181e89f845887cc5eedd2c5c7f3fcb5d03d97"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-f57bc37dc78ac4",
+      "name": "Makers Fund",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-29",
+      "latest_disclosed_at": "2026-12-29",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "undisclosed"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-03fa55afdec593a5",
+          "canonical_entity_id": "",
+          "name": "Tipsy Chat"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-005079807151cbf7",
+          "funding_insight_id": "FI-818728be17eccbf8",
+          "event_ids": [
+            "EV-17e9f5163baaf397"
+          ],
+          "company_entity_id": "EN-03fa55afdec593a5",
+          "company_canonical_entity_id": "",
+          "company_name": "Tipsy Chat",
+          "round": "轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "轮次未披露",
+          "amount_original": "约3000万美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 30000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "approximate",
+            "display_zh": "约 3000 万美元"
+          },
+          "announced_at": "2026-12-29",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "partially_disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-9fa478b965c35465",
+              "source_url": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+              "source_title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+              "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+              "quote": "据知情人士透露，Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。",
+              "quote_hash": "7afe03af4cef54adee2975cf8b245ee599e3ecad7bbdb942c63fac1ed9cf9655"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-9fa478b965c35465",
+          "source_url": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+          "source_title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+          "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+          "quote": "据知情人士透露，Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。",
+          "quote_hash": "7afe03af4cef54adee2975cf8b245ee599e3ecad7bbdb942c63fac1ed9cf9655"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "Makers Fund 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-29；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Tipsy Chat · 轮次未披露 · 2026-12-29 · 本轮参投 · 约3000万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-9fa478b965c35465"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-9fa478b965c35465",
+            "source_url": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+            "source_title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+            "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+            "quote": "据知情人士透露，Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。",
+            "quote_hash": "7afe03af4cef54adee2975cf8b245ee599e3ecad7bbdb942c63fac1ed9cf9655"
           }
         ],
         "last_verified_at": "2026-10-06"
@@ -406333,17 +406538,18 @@
       "classification_confidence": "evidence_bounded",
       "collection_status": "evidence_backed",
       "current_round_count": 1,
-      "historical_or_ambiguous_count": 2,
+      "historical_or_ambiguous_count": 3,
       "portfolio_company_count": 1,
       "market_regions": [
-        "CN"
+        "CN",
+        "GLOBAL"
       ],
       "china_market_activity_count": 1,
       "china_market_company_count": 1,
       "first_disclosed_at": "2026-10-04",
       "latest_disclosed_at": "2026-10-04",
       "role_counts": {
-        "historical_or_ambiguous": 2,
+        "historical_or_ambiguous": 3,
         "participant": 1
       },
       "round_codes": [
@@ -406460,6 +406666,38 @@
               "quote_hash": "5838c5af42c09dfd74a2b6534fd65b82678314880b4881423006371a77cb44bf"
             }
           ]
+        },
+        {
+          "activity_id": "IA-226964eaac8224a9",
+          "funding_insight_id": "FI-818728be17eccbf8",
+          "event_ids": [
+            "EV-17e9f5163baaf397"
+          ],
+          "company_entity_id": "EN-03fa55afdec593a5",
+          "company_canonical_entity_id": "",
+          "company_name": "Tipsy Chat",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "此前投资者",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-9fa478b965c35465",
+              "source_url": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+              "source_title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+              "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+              "quote": "据企业数据库天眼查显示，该公司此前的投资者包括阿里巴巴集团、百度和经纬创投。",
+              "quote_hash": "f694be46f513196de6800630a708a98874bfdd81801f9fe7ef6cae472fff61c6"
+            }
+          ]
         }
       ],
       "evidence": [
@@ -406486,6 +406724,14 @@
           "source_content_hash": "56a87e89ab6a1ab2",
           "quote": "with support from major investors, including Chinese tech giant Baidu, Zhipu AI, and Sequoia China",
           "quote_hash": "5838c5af42c09dfd74a2b6534fd65b82678314880b4881423006371a77cb44bf"
+        },
+        {
+          "source_id": "FISRC-9fa478b965c35465",
+          "source_url": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+          "source_title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+          "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+          "quote": "据企业数据库天眼查显示，该公司此前的投资者包括阿里巴巴集团、百度和经纬创投。",
+          "quote_hash": "f694be46f513196de6800630a708a98874bfdd81801f9fe7ef6cae472fff61c6"
         }
       ],
       "public_profile": {
@@ -597443,8 +597689,8 @@
           "amount_original": "",
           "amount_normalized": null,
           "announced_at": "",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
+          "market_region": "CN",
+          "china_market_match": true,
           "disclosure_status": "unknown",
           "scope": "historical_or_ambiguous",
           "role": "Pre-Seed 轮领投",
@@ -663932,17 +664178,18 @@
       "classification_confidence": "evidence_bounded",
       "collection_status": "evidence_backed",
       "current_round_count": 0,
-      "historical_or_ambiguous_count": 2,
+      "historical_or_ambiguous_count": 3,
       "portfolio_company_count": 0,
       "market_regions": [
-        "CN"
+        "CN",
+        "GLOBAL"
       ],
       "china_market_activity_count": 0,
       "china_market_company_count": 0,
       "first_disclosed_at": "",
       "latest_disclosed_at": "",
       "role_counts": {
-        "historical_or_ambiguous": 2
+        "historical_or_ambiguous": 3
       },
       "round_codes": [],
       "portfolio_companies": [],
@@ -664010,6 +664257,38 @@
               "quote_hash": "f493f6541cdc6d166423c99c96f3d5eb8ad523cb65912ced84f263bbd6913de1"
             }
           ]
+        },
+        {
+          "activity_id": "IA-99111fb7a8083200",
+          "funding_insight_id": "FI-818728be17eccbf8",
+          "event_ids": [
+            "EV-17e9f5163baaf397"
+          ],
+          "company_entity_id": "EN-03fa55afdec593a5",
+          "company_canonical_entity_id": "",
+          "company_name": "Tipsy Chat",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "此前投资者",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-9fa478b965c35465",
+              "source_url": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+              "source_title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+              "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+              "quote": "据企业数据库天眼查显示，该公司此前的投资者包括阿里巴巴集团、百度和经纬创投。",
+              "quote_hash": "f694be46f513196de6800630a708a98874bfdd81801f9fe7ef6cae472fff61c6"
+            }
+          ]
         }
       ],
       "evidence": [
@@ -664028,6 +664307,14 @@
           "source_content_hash": "d2ea27041b7714fd",
           "quote": "去年9月，哈啰宣布Robotaxi业务获得阿里巴巴集团战略投资",
           "quote_hash": "f493f6541cdc6d166423c99c96f3d5eb8ad523cb65912ced84f263bbd6913de1"
+        },
+        {
+          "source_id": "FISRC-9fa478b965c35465",
+          "source_url": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+          "source_title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+          "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+          "quote": "据企业数据库天眼查显示，该公司此前的投资者包括阿里巴巴集团、百度和经纬创投。",
+          "quote_hash": "f694be46f513196de6800630a708a98874bfdd81801f9fe7ef6cae472fff61c6"
         }
       ],
       "public_profile": {
@@ -664091,6 +664378,10 @@
           {
             "description": "融资来源记录：上海造父智能科技有限公司 · 历史轮次未披露 · 战略投资。这是本库收录的披露案例，不代表完整投资组合。",
             "source_id": "FISRC-fd74bfb93ef77cfc"
+          },
+          {
+            "description": "融资来源记录：Tipsy Chat · 历史轮次未披露 · 此前投资者。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-9fa478b965c35465"
           }
         ],
         "contacts": [
@@ -664134,6 +664425,14 @@
             "source_content_hash": "d2ea27041b7714fd",
             "quote": "去年9月，哈啰宣布Robotaxi业务获得阿里巴巴集团战略投资",
             "quote_hash": "f493f6541cdc6d166423c99c96f3d5eb8ad523cb65912ced84f263bbd6913de1"
+          },
+          {
+            "source_id": "FISRC-9fa478b965c35465",
+            "source_url": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+            "source_title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+            "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+            "quote": "据企业数据库天眼查显示，该公司此前的投资者包括阿里巴巴集团、百度和经纬创投。",
+            "quote_hash": "f694be46f513196de6800630a708a98874bfdd81801f9fe7ef6cae472fff61c6"
           }
         ],
         "last_verified_at": "2026-09-26",
@@ -755008,7 +755307,7 @@
       "historical_or_ambiguous_count": 1,
       "portfolio_company_count": 0,
       "market_regions": [
-        "GLOBAL"
+        "CN"
       ],
       "china_market_activity_count": 0,
       "china_market_company_count": 0,
@@ -755035,8 +755334,8 @@
           "amount_original": "",
           "amount_normalized": null,
           "announced_at": "",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
+          "market_region": "CN",
+          "china_market_match": true,
           "disclosure_status": "unknown",
           "scope": "historical_or_ambiguous",
           "role": "Pre-Seed 轮参投",

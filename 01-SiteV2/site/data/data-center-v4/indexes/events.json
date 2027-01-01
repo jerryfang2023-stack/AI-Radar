@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-31",
-    "currentDate": "2026-12-31",
-    "eventCount": 4815,
+    "latestDataDate": "2027-01-01",
+    "currentDate": "2027-01-01",
+    "eventCount": 4821,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -156,8 +156,166 @@
   },
   "events": [
     {
+      "id": "EV-0f9df6e9e7b4cb66",
+      "dataDate": "2027-01-01",
+      "date": "2026-12-31",
+      "updatedDate": "2026-12-31",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "planned",
+      "statusLabel": "计划中",
+      "publicationStatus": "partial",
+      "title": "融资丨大象声科完成 B+ 轮融资，将加大端侧 AI 语音与智能助听产品研发投入",
+      "originalTitle": "",
+      "subject": "融资丨大象声科",
+      "action": "完成 B+ 轮融资",
+      "object": "，将加大端侧 AI 语音与智能助听产品研发投入",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "on_device",
+          "name": "端侧",
+          "entityIds": [
+            "EN-1f5181d2d166f622"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [
+          {
+            "dimensionId": "deployment_model",
+            "dimensionName": "部署形态",
+            "id": "edge_device",
+            "name": "边缘与端侧",
+            "entityIds": [
+              "EN-1f5181d2d166f622"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "on_device",
+          "name": "端侧",
+          "entityIds": [
+            "EN-1f5181d2d166f622"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "deployment_model",
+          "dimensionName": "部署形态",
+          "id": "edge_device",
+          "name": "边缘与端侧",
+          "entityIds": [
+            "EN-1f5181d2d166f622"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "on_device",
+          "name": "端侧",
+          "entityIds": [
+            "EN-1f5181d2d166f622"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "deployment_model",
+          "dimensionName": "部署形态",
+          "id": "edge_device",
+          "name": "边缘与端侧",
+          "entityIds": [
+            "EN-1f5181d2d166f622"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-1f5181d2d166f622"
+      ],
+      "entityNames": [
+        "融资丨大象声科"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.cyzone.cn/article/859138.html",
+      "publisher": "www.cyzone.cn"
+    },
+    {
+      "id": "EV-17260241142418eb",
+      "dataDate": "2027-01-01",
+      "date": "2026-12-30",
+      "updatedDate": "2026-12-30",
+      "eventType": "acquisition",
+      "eventTypeLabel": "并购",
+      "eventGroup": "融资与并购",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "德国泵制造商 KSB 全资收购汉堡 AI 初创公司 ai-omatic",
+      "originalTitle": "German pump maker KSB takes full ownership of Hamburg-based AI startup ai-omatic",
+      "subject": "KSB",
+      "action": "acquisition",
+      "object": "ai-omatic solutions",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-e25b892ee92411df"
+      ],
+      "entityNames": [
+        "KSB"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.eu-startups.com/2026/12/german-pump-maker-ksb-takes-full-control-of-hamburg-ai-startup-ai-omatic-to-advance-its-digital-monitoring-capabilities/",
+      "publisher": "www.eu-startups.com"
+    },
+    {
       "id": "EV-35fc0e1d41b5060b",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-30",
       "updatedDate": "2026-12-30",
       "eventType": "funding",
@@ -239,7 +397,7 @@
     },
     {
       "id": "EV-b30731142cef2ff1",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-30",
       "updatedDate": "2026-12-30",
       "eventType": "funding",
@@ -267,7 +425,7 @@
         ],
         "source_registry_ids": [],
         "claim_refs": [
-          "CL-b2aefd0c85a8dd8f"
+          "CL-b7c03a8d44d98490"
         ]
       },
       "missingFields": [],
@@ -298,7 +456,7 @@
     },
     {
       "id": "EV-c1dc8c15cd9e4013",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-30",
       "updatedDate": "2026-12-30",
       "eventType": "funding",
@@ -341,8 +499,55 @@
       "publisher": "news.pedaily.cn"
     },
     {
+      "id": "EV-da92d231354a0a7f",
+      "dataDate": "2027-01-01",
+      "date": "2026-12-30",
+      "updatedDate": "2026-12-30",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "disputed",
+      "statusLabel": "存在争议",
+      "publicationStatus": "disputed",
+      "title": "Dvar AI 融资 600 万美元 pre-seed 轮，用于构建 AI 部署工具",
+      "originalTitle": "Dvar AI raises $6M pre-seed to build AI deployment tools",
+      "subject": "Dvar AI",
+      "action": "raises",
+      "object": "$6M pre-seed to build AI deployment tools",
+      "metrics": [
+        "$6M",
+        "$43 million"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-013309ee68a6f757"
+      ],
+      "entityNames": [
+        "Dvar AI"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://dealroom.co/news/185863-dvar-ai-raises-6m-pre-seed-to-build-ai-deployment-tools/",
+      "publisher": "dealroom.co"
+    },
+    {
       "id": "EV-f52257e306f03a2b",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-30",
       "updatedDate": "2026-12-30",
       "eventType": "funding",
@@ -387,8 +592,58 @@
       "publisher": "news.pedaily.cn"
     },
     {
+      "id": "EV-17e9f5163baaf397",
+      "dataDate": "2027-01-01",
+      "date": "2026-12-29",
+      "updatedDate": "2026-12-29",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "completed",
+      "statusLabel": "已完成",
+      "publicationStatus": "verified",
+      "title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+      "originalTitle": "",
+      "subject": "Tipsy Chat",
+      "action": "funding",
+      "object": "约3000万美元的融资",
+      "metrics": [
+        "3000万"
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-03fa55afdec593a5",
+        "EN-3a7bd3e2360a3d29",
+        "EN-c47ba5fae66119cd"
+      ],
+      "entityNames": [
+        "Tipsy最近",
+        "Apple",
+        "Tipsy Chat"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+      "publisher": "tech.ifeng.com"
+    },
+    {
       "id": "EV-a0d5712065586714",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-29",
       "updatedDate": "2026-12-29",
       "eventType": "funding",
@@ -434,7 +689,7 @@
     },
     {
       "id": "EV-a81c14b6ff2edc8e",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-29",
       "updatedDate": "2026-12-29",
       "eventType": "funding",
@@ -531,7 +786,7 @@
     },
     {
       "id": "EV-616ec8637f30420e",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-28",
       "updatedDate": "2026-12-28",
       "eventType": "funding",
@@ -615,7 +870,7 @@
     },
     {
       "id": "EV-3577025a8c470d78",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-25",
       "updatedDate": "2026-12-25",
       "eventType": "funding",
@@ -284718,7 +284973,7 @@
     },
     {
       "id": "EV-508c7b8df14f86c9",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-30",
       "updatedDate": "2026-12-30",
       "eventType": "deployment",
@@ -329596,6 +329851,54 @@
       "publisher": "markets.ft.com"
     },
     {
+      "id": "EV-5369ae807c5146df",
+      "dataDate": "2027-01-01",
+      "date": "2026-12-25",
+      "updatedDate": "2026-12-25",
+      "eventType": "pricing_change",
+      "eventTypeLabel": "定价变更",
+      "eventGroup": "模型、产品与服务",
+      "status": "announced",
+      "statusLabel": "已公布",
+      "publicationStatus": "verified",
+      "title": "Friend 的 AI 吊坠现每月收费 999 美元，此前一次性收费 249 美元",
+      "originalTitle": "Friend's AI pendant now costs $999 a month, up from $249 once",
+      "subject": "Friend AI pendant",
+      "action": "pricing_change",
+      "object": "$999 per month subscription",
+      "metrics": [
+        "$999 ",
+        "$249. ",
+        "$199 "
+      ],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-da63ef6a55886fe6"
+      ],
+      "entityNames": [
+        "Friend AI pendant"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.fuel.ventures/news/friend-ai-pendant-now-costs-999-a-month",
+      "publisher": "www.fuel.ventures"
+    },
+    {
       "id": "EV-ddc886deaa5ad167",
       "dataDate": "2026-12-25",
       "date": "2026-12-23",
@@ -330235,9 +330538,7 @@
         {
           "name": "Vibe-coding",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
@@ -344849,9 +345150,7 @@
         {
           "name": "M8 Ultra",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://arstechnica.com/ai/2026/09/apple-reportedly-building-server-packed-with-m-series-ultra-chips-for-ai",
@@ -345765,9 +346064,7 @@
         {
           "name": "Reference Image",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/1/002/971.htm",
@@ -346112,7 +346409,7 @@
           "name": "Siri AI",
           "type": "模型",
           "ownerNames": [
-            "Apple"
+            "Google"
           ]
         }
       ],
@@ -346908,9 +347205,7 @@
         {
           "name": "Golden Gate 27",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://arstechnica.com/apple/2026/09/apple-releases-ios-27-macos-golden-gate-27-with-siri-ai-and-liquid-glass-refinements",
@@ -347299,7 +347594,7 @@
           "name": "Gemini",
           "type": "模型",
           "ownerNames": [
-            "Apple"
+            "Google"
           ]
         }
       ],
@@ -347819,9 +348114,7 @@
         {
           "name": "Siri AI",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/1/001/921.htm",
@@ -348846,9 +349139,7 @@
         {
           "name": "SimpleDesign",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/1/001/521.htm",
@@ -351289,23 +351580,17 @@
         {
           "name": "Siri Recap",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Live Recap",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Watch Series 12",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/1/000/559.htm",
@@ -351560,9 +351845,7 @@
         {
           "name": "Watch",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://techcrunch.com/2026/09/09/apple-watchs-new-ai-features-are-normalizing-the-idea-that-technology-is-always-listening",
@@ -351918,9 +352201,7 @@
         {
           "name": "Reference Image",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://theverge.com/tech/992766/apple-iphone-18-pro-reference-image",
@@ -362801,9 +363082,7 @@
         {
           "name": "Mac Studio",
           "type": "AI 硬件",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://macrumors.com/2026/08/30/apple-unexpected-mac-mini-and-studio-demand",
@@ -366688,9 +366967,7 @@
         {
           "name": "OpenPods",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/994/911.htm",
@@ -368900,23 +369177,17 @@
         {
           "name": "Mac Studio",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         },
         {
           "name": "M5 Max",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         },
         {
           "name": "M5 Ultra",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://apple.com/gn/newsroom/2026/08/apple-introduces-mac-studio-with-m5-max-and-m5-ultra",
@@ -374633,14 +374904,14 @@
           "name": "Messages",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "OpenAI"
           ]
         },
         {
           "name": "Messages plug-in",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "OpenAI"
           ]
         }
       ],
@@ -381031,9 +381302,7 @@
         {
           "name": "屏幕感知",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/989/022.htm",
@@ -402297,9 +402566,7 @@
         {
           "name": "OpenWorker",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/981/493.htm",
@@ -425226,9 +425493,7 @@
         {
           "name": "Siri AI",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://techcrunch.com/2026/07/14/apple-opens-its-new-siri-ai-to-everyone-with-the-ios-27-public-beta",
@@ -426271,9 +426536,7 @@
         {
           "name": "Siri AI",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://theverge.com/tech/964714/siri-ai-public-beta-preview-ios-27-hands-on",
@@ -440219,9 +440482,7 @@
         {
           "name": "Safari Technology Preview 247",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/971/411.htm",
@@ -440652,7 +440913,7 @@
           "name": "Gemini Spark",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "Google"
           ]
         }
       ],
@@ -445242,7 +445503,7 @@
           "name": "Xcode 26.6",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "Google"
           ]
         }
       ],
@@ -452355,9 +452616,7 @@
         {
           "name": "Siri",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/966/454.htm",
@@ -454676,9 +454935,7 @@
         {
           "name": "Xcode 27",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/965/734.htm",
@@ -460094,9 +460351,7 @@
         {
           "name": "Siri AI",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/963/722.htm",
@@ -460867,7 +461122,7 @@
           "name": "CoreAI",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "Alibaba"
           ]
         }
       ],
@@ -463509,9 +463764,7 @@
         {
           "name": "Siri",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/962/169.htm",
@@ -464798,9 +465051,7 @@
         {
           "name": "Siri AI",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/961/675.htm",
@@ -464854,9 +465105,7 @@
         {
           "name": "Beta 1",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/961/686.htm",
@@ -464998,16 +465247,12 @@
         {
           "name": "Beta 1",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Siri",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/961/685.htm",
@@ -465163,7 +465408,7 @@
           "name": "WWDC 2026",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "Intel"
           ]
         }
       ],
@@ -465221,7 +465466,7 @@
           "name": "Siri AI",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "Intel"
           ]
         }
       ],
@@ -465276,16 +465521,12 @@
         {
           "name": "Siri AI",
           "type": "模型",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Intelligence",
           "type": "模型",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/961/691.htm",
@@ -465383,9 +465624,7 @@
         {
           "name": "WWDC 2026",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://theverge.com/tech/945693/apple-wwdc-2026-biggest-announcements-ios-27",
@@ -465556,16 +465795,12 @@
         {
           "name": "Xcode 27 Beta",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         },
         {
           "name": "Core AI",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/961/694.htm",
@@ -465624,7 +465859,7 @@
           "name": "WWDC 2026",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "Intel"
           ]
         }
       ],
@@ -465795,7 +466030,7 @@
           "name": "Foundation",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "Anthropic"
           ]
         }
       ],
@@ -465894,9 +466129,7 @@
         {
           "name": "Siri AI",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/961/669.htm",
@@ -476923,7 +477156,7 @@
     },
     {
       "id": "EV-89a85ba37ce093d8",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-30",
       "updatedDate": "2026-12-30",
       "eventType": "organization_people",
@@ -476967,7 +477200,7 @@
     },
     {
       "id": "EV-866ba2a48583bd27",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-29",
       "updatedDate": "2026-12-29",
       "eventType": "financial_performance",
@@ -477017,8 +477250,54 @@
       "publisher": "www.ithome.com"
     },
     {
+      "id": "EV-f6deff8abed50328",
+      "dataDate": "2027-01-01",
+      "date": "2026-12-29",
+      "updatedDate": "2026-12-29",
+      "eventType": "policy_regulation",
+      "eventTypeLabel": "政策监管",
+      "eventGroup": "组织、政策与法律",
+      "status": "withdrawn",
+      "statusLabel": "已撤回",
+      "publicationStatus": "withdrawn",
+      "title": "意大利因需求担忧撤回欧盟 AI 数据中心投标",
+      "originalTitle": "Italy Withdraws EU AI Data Center Bid Over Demand Concerns",
+      "subject": "Italy",
+      "action": "policy_regulation",
+      "object": "European Union funding bid for a major artificial intelligence data center",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [],
+        "target_user": []
+      },
+      "classifications": [],
+      "displayTags": [],
+      "entityIds": [
+        "EN-93ff074ca77b5f7e",
+        "EN-1706429cbf67f1c9"
+      ],
+      "entityNames": [
+        "Italy",
+        "European Union"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns",
+      "publisher": "www.bloomberg.com"
+    },
+    {
       "id": "EV-8c18d1cb506173cc",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-28",
       "updatedDate": "2026-12-28",
       "eventType": "ipo_listing",
@@ -477064,7 +477343,7 @@
     },
     {
       "id": "EV-7e1e7c350c43f5ae",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-25",
       "updatedDate": "2026-12-25",
       "eventType": "lawsuit_settlement",

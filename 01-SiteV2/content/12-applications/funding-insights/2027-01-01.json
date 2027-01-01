@@ -1,0 +1,659 @@
+{
+  "meta": {
+    "schema_version": "FUNDING-INSIGHT-V1.3",
+    "date": "2027-01-01",
+    "generated_at": "2027-01-01T02:49:49.565Z",
+    "trigger": "accepted_financing_event_research",
+    "research_provider": "search-gateway+direct-original+deepseek",
+    "model": "deepseek-flash",
+    "human_review_required": false,
+    "auto_publish_gate": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1",
+    "counts": {
+      "funding_events": 7,
+      "auto_published": 1,
+      "blocked": 1,
+      "pending": 0,
+      "deduplicated": 5,
+      "deferred_for_evidence": 1
+    }
+  },
+  "cards": [
+    {
+      "schema_version": "FUNDING-INSIGHT-V1.3",
+      "funding_insight_id": "FI-94aebf067a057afc",
+      "triggered_by_event_id": "EV-17e9f5163baaf397",
+      "as_of_date": "2027-01-01",
+      "company": {
+        "entity_id": "EN-03fa55afdec593a5",
+        "name": "Tipsy Chat",
+        "full_name": "Tipsy Chat",
+        "website": "",
+        "summary": "成立两年的中国AI陪伴应用，允许用户与AI生成的虚拟角色互动，并向用户收费以解锁更多故事和角色。公司在北京和上海雇有数百人的团队，但不服务中国大陆市场。",
+        "headquarters": "",
+        "founders": [],
+        "team_size": {
+          "value": "数百人",
+          "observed_at": "2026-12-29",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-9fa478b965c35465",
+              "quote": "尽管Tipsy在北京和上海雇有数百人的团队，但它并不服务中国大陆市场。",
+              "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+              "quote_hash": "7af4670828c5b7a1adbe24cca16509495a806ed9b37960071880c5626d7a3e48"
+            }
+          ]
+        },
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-9fa478b965c35465",
+            "quote": "成立两年的中国AI陪伴应用Tipsy Chat在一轮融资中估值翻倍至超过10亿美元",
+            "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+            "quote_hash": "3a42e68ff5cdd4baf248e770bc38a168aa49f29f5ea19782e258813a7edab8e6"
+          },
+          {
+            "source_id": "FISRC-9fa478b965c35465",
+            "quote": "Tipsy允许用户与AI生成的虚拟角色互动，并向用户收费以解锁更多故事和角色。",
+            "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+            "quote_hash": "7bab50bbaa13fad7cf39008664d11ad69ea60e3ac1754856f2eb6df86879a1bc"
+          }
+        ],
+        "application_entity_id": "EN-03fa55afdec593a5",
+        "canonical_entity_consistent": false
+      },
+      "financing": {
+        "round": "轮次未披露",
+        "amount": "约3000万美元",
+        "total_raised": "",
+        "announced_at": "2026-12-29",
+        "investor_disclosure_status": "disclosed",
+        "investors": [
+          {
+            "name": "五源资本",
+            "role": "本轮领投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-9fa478b965c35465",
+                "quote": "据知情人士透露，Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。",
+                "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+                "quote_hash": "7afe03af4cef54adee2975cf8b245ee599e3ecad7bbdb942c63fac1ed9cf9655"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Makers Fund",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-9fa478b965c35465",
+                "quote": "据知情人士透露，Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。",
+                "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+                "quote_hash": "7afe03af4cef54adee2975cf8b245ee599e3ecad7bbdb942c63fac1ed9cf9655"
+              }
+            ],
+            "entity_id": null
+          }
+        ],
+        "other_round_investors": [
+          {
+            "name": "阿里巴巴集团",
+            "role": "此前投资者",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-9fa478b965c35465",
+                "quote": "据企业数据库天眼查显示，该公司此前的投资者包括阿里巴巴集团、百度和经纬创投。",
+                "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+                "quote_hash": "f694be46f513196de6800630a708a98874bfdd81801f9fe7ef6cae472fff61c6"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "百度",
+            "role": "此前投资者",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-9fa478b965c35465",
+                "quote": "据企业数据库天眼查显示，该公司此前的投资者包括阿里巴巴集团、百度和经纬创投。",
+                "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+                "quote_hash": "f694be46f513196de6800630a708a98874bfdd81801f9fe7ef6cae472fff61c6"
+              }
+            ],
+            "entity_id": "EN-a89151ba4b5ac0f2"
+          },
+          {
+            "name": "经纬创投",
+            "role": "此前投资者",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-9fa478b965c35465",
+                "quote": "据企业数据库天眼查显示，该公司此前的投资者包括阿里巴巴集团、百度和经纬创投。",
+                "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+                "quote_hash": "f694be46f513196de6800630a708a98874bfdd81801f9fe7ef6cae472fff61c6"
+              }
+            ],
+            "entity_id": null
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-9fa478b965c35465",
+            "quote": "Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。",
+            "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+            "quote_hash": "f003fef598ec85d7863fc91c0ad2ce8e7246198edf0eea8b718463d9c1bc2686"
+          },
+          {
+            "source_id": "FISRC-9fa478b965c35465",
+            "quote": "据知情人士透露，Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。",
+            "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+            "quote_hash": "7afe03af4cef54adee2975cf8b245ee599e3ecad7bbdb942c63fac1ed9cf9655"
+          },
+          {
+            "source_id": "FISRC-9fa478b965c35465",
+            "quote": "成立两年的中国AI陪伴应用Tipsy Chat在一轮融资中估值翻倍至超过10亿美元",
+            "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+            "quote_hash": "3a42e68ff5cdd4baf248e770bc38a168aa49f29f5ea19782e258813a7edab8e6"
+          }
+        ],
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "约3000万美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 30000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "approximate",
+          "display_zh": "约 3000 万美元"
+        },
+        "total_raised_original": "",
+        "total_raised_normalized": {
+          "currency": "",
+          "value": null,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "undisclosed",
+          "display_zh": ""
+        },
+        "risk_markers": [],
+        "disclosures": [
+          {
+            "event_id": "EV-17e9f5163baaf397",
+            "round_original": "轮次未披露",
+            "amount": "约3000万美元",
+            "announced_at": "2026-12-29",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-9fa478b965c35465",
+                "quote": "Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。",
+                "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+                "quote_hash": "f003fef598ec85d7863fc91c0ad2ce8e7246198edf0eea8b718463d9c1bc2686"
+              },
+              {
+                "source_id": "FISRC-9fa478b965c35465",
+                "quote": "据知情人士透露，Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。",
+                "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+                "quote_hash": "7afe03af4cef54adee2975cf8b245ee599e3ecad7bbdb942c63fac1ed9cf9655"
+              },
+              {
+                "source_id": "FISRC-9fa478b965c35465",
+                "quote": "成立两年的中国AI陪伴应用Tipsy Chat在一轮融资中估值翻倍至超过10亿美元",
+                "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+                "quote_hash": "3a42e68ff5cdd4baf248e770bc38a168aa49f29f5ea19782e258813a7edab8e6"
+              }
+            ]
+          }
+        ],
+        "disclosure_status": "partially_disclosed"
+      },
+      "products": [
+        {
+          "name": "Tipsy Chat",
+          "description": "AI陪伴应用，允许用户与AI生成的虚拟角色互动，并向用户收费以解锁更多故事和角色。",
+          "target_customers": "海外用户（不服务中国大陆市场）",
+          "features": [
+            "与AI生成的虚拟角色互动",
+            "付费解锁更多故事和角色",
+            "可通过安卓手机和网页浏览器使用"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-9fa478b965c35465",
+              "quote": "Tipsy允许用户与AI生成的虚拟角色互动，并向用户收费以解锁更多故事和角色。",
+              "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+              "quote_hash": "7bab50bbaa13fad7cf39008664d11ad69ea60e3ac1754856f2eb6df86879a1bc"
+            },
+            {
+              "source_id": "FISRC-9fa478b965c35465",
+              "quote": "目前，用户仍可通过安卓手机和网页浏览器使用这项服务。",
+              "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+              "quote_hash": "288753ee7f85c5e71f29f837cc4c9d54480267d728a6448a55c597717461a699"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "customers": [],
+      "comparisons": [
+        {
+          "name": "PolyBuzz",
+          "product": "PolyBuzz",
+          "scenario": "AI陪伴应用",
+          "target_customer": "",
+          "funding_summary": "",
+          "core_difference": "来源仅将PolyBuzz列为Tipsy的竞争对手，未披露两者在功能、客户或商业路径上的具体差异。",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-9fa478b965c35465",
+              "quote": "Tipsy所处的是一个规模较小但增长迅速的细分市场，其竞争对手包括PolyBuzz。",
+              "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+              "quote_hash": "b7e587d9dd6e0aab7462d669daaaa5779e84407171efbebafc1d40fcb7ea090f"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "metrics": [
+        {
+          "label": "本轮融资金额",
+          "value": "约3000万美元",
+          "observed_at": "2026-12-29",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-9fa478b965c35465",
+              "quote": "据知情人士透露，Tipsy最近完成了一轮约3000万美元的融资",
+              "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+              "quote_hash": "27a8f91b94bb9fba10d798ff24448b49d311baa499d441e1ab1c6cb5dc6d4368"
+            }
+          ]
+        },
+        {
+          "label": "本轮融资后估值",
+          "value": "超过10亿美元",
+          "observed_at": "2026-12-29",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-9fa478b965c35465",
+              "quote": "成立两年的中国AI陪伴应用Tipsy Chat在一轮融资中估值翻倍至超过10亿美元",
+              "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+              "quote_hash": "3a42e68ff5cdd4baf248e770bc38a168aa49f29f5ea19782e258813a7edab8e6"
+            }
+          ]
+        },
+        {
+          "label": "团队规模",
+          "value": "数百人（北京和上海）",
+          "observed_at": "2026-12-29",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-9fa478b965c35465",
+              "quote": "尽管Tipsy在北京和上海雇有数百人的团队，但它并不服务中国大陆市场。",
+              "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+              "quote_hash": "7af4670828c5b7a1adbe24cca16509495a806ed9b37960071880c5626d7a3e48"
+            }
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "speaker": "知情人士",
+          "quote": "据知情人士透露，Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-9fa478b965c35465",
+              "quote": "据知情人士透露，Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。",
+              "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+              "quote_hash": "7afe03af4cef54adee2975cf8b245ee599e3ecad7bbdb942c63fac1ed9cf9655"
+            }
+          ]
+        },
+        {
+          "speaker": "知情人士",
+          "quote": "据知情人士透露，Tipsy因涉及带有性暗示的内容而受到审查，于10月从美国等主要市场的苹果应用商店下架。",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-9fa478b965c35465",
+              "quote": "据知情人士透露，Tipsy因涉及带有性暗示的内容而受到审查，于10月从美国等主要市场的苹果应用商店下架。",
+              "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+              "quote_hash": "487a9774b80983fe3243c707142a877af76ebabbf2d4fd15805fbdeca863cd3f"
+            }
+          ]
+        },
+        {
+          "speaker": "m.sohu.com",
+          "quote": "据知情人士透露，Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-dcb58747225a9e40",
+              "quote": "据知情人士透露，Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。",
+              "source_content_hash": "4bb475972129b80f",
+              "quote_hash": "7afe03af4cef54adee2975cf8b245ee599e3ecad7bbdb942c63fac1ed9cf9655"
+            }
+          ]
+        }
+      ],
+      "analysis": {
+        "investment_rationale": [],
+        "capital_judgment": "本轮资本押注的核心变量是AI陪伴应用能否持续产生用户付费收入，以及内容合规风险能否被控制。来源已验证的信号包括：本轮约3000万美元融资后估值翻倍至超过10亿美元，产品向用户收费以解锁更多故事和角色，且用户仍可通过安卓手机和网页浏览器使用服务。证据边界在于：融资金额与估值均来自知情人士，公司、五源资本和Makers Fund均未置评；来源未披露收入、付费用户数或留存数据，也未说明苹果应用商店下架对收入的实际影响，因此无法验证估值所依赖的收入规模与增长持续性。",
+        "validated_signals": [
+          "本轮完成约3000万美元融资，估值翻倍至超过10亿美元（据知情人士）",
+          "产品向用户收费以解锁更多故事和角色",
+          "用户仍可通过安卓手机和网页浏览器使用服务",
+          "公司在北京和上海雇有数百人的团队"
+        ],
+        "risks": [
+          "因涉及带有性暗示的内容受到审查，于10月从美国等主要市场的苹果应用商店下架，iOS渠道收入与获客可能受损",
+          "融资金额、估值及下架原因均来自知情人士，公司及投资方未置评，关键数据未经公司确认",
+          "来源未披露收入、付费用户数或留存数据，估值所依赖的收入规模与增长持续性无法验证"
+        ],
+        "related_direction_id": "",
+        "taxonomy_version": "TAG-V4.1",
+        "product_form_id": "end_user_application",
+        "market_category_id": "enterprise_applications",
+        "market_subcategory_id": "marketing",
+        "market_application_id": "",
+        "use_case_ids": [
+          "content_creation"
+        ],
+        "industry_ids": [],
+        "target_user_ids": [
+          "consumer"
+        ],
+        "sector": "AI虚拟角色陪伴与互动娱乐应用",
+        "investment_thesis": {
+          "statement": "本轮资本押注的核心变量是AI陪伴应用能否持续产生用户付费收入，以及内容合规风险能否被控制。来源已验证的信号包括：本轮约3000万美元融资后估值翻倍至超过10亿美元，产品向用户收费以解锁更多故事和角色，且用户仍可通过安卓手机和网页浏览器使用服务。证据边界在于：融资金额与估值均来自知情人士，公司、五源资本和Makers Fund均未置评；来源未披露收入、付费用户数或留存数据，也未说明苹果应用商店下架对收入的实际影响，因此无法验证估值所依赖的收入规模与增长持续性。",
+          "evidence_signals": [
+            "本轮完成约3000万美元融资，估值翻倍至超过10亿美元（据知情人士）",
+            "产品向用户收费以解锁更多故事和角色",
+            "用户仍可通过安卓手机和网页浏览器使用服务",
+            "公司在北京和上海雇有数百人的团队"
+          ],
+          "risks": [
+            "因涉及带有性暗示的内容受到审查，于10月从美国等主要市场的苹果应用商店下架，iOS渠道收入与获客可能受损",
+            "融资金额、估值及下架原因均来自知情人士，公司及投资方未置评，关键数据未经公司确认",
+            "来源未披露收入、付费用户数或留存数据，估值所依赖的收入规模与增长持续性无法验证"
+          ],
+          "institutional_rationale_status": "not_disclosed"
+        }
+      },
+      "entity_links": [
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "Tipsy Chat",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "五源资本",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Makers Fund",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_other_round",
+          "target_kind": "organization",
+          "research_name": "阿里巴巴集团",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_other_round",
+          "target_kind": "organization",
+          "research_name": "百度",
+          "canonical_entity_id": "EN-a89151ba4b5ac0f2",
+          "canonical_name": "Baidu"
+        },
+        {
+          "relation_type": "invested_in_other_round",
+          "target_kind": "organization",
+          "research_name": "经纬创投",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "compared_with",
+          "target_kind": "organization",
+          "research_name": "PolyBuzz",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        }
+      ],
+      "funding_history": [],
+      "research_sources": [
+        {
+          "source_id": "FISRC-9fa478b965c35465",
+          "source_url": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+          "title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+          "publisher": "tech.ifeng.com",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2027-01-01T00:19:12.477Z",
+          "content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+          "source_artifact_id": "SA-a9345fdb2a1a4526",
+          "raw_id": "RAW-10dea8f354cd03bf"
+        },
+        {
+          "source_id": "FISRC-dcb58747225a9e40",
+          "source_url": "https://m.sohu.com/a/1121303587_639898?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+          "title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+          "publisher": "m.sohu.com",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2027-01-01T02:49:32.310Z",
+          "content_hash": "4bb475972129b80f",
+          "source_artifact_id": null,
+          "raw_id": null
+        }
+      ],
+      "model_provenance": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "attempts": 1,
+        "prompt_version": "FUNDING-INSIGHT-DEEPSEEK-V1.8",
+        "generated_at": "2027-01-01T02:49:49.229Z"
+      },
+      "auto_publish_gate": {
+        "passed": true,
+        "problems": [],
+        "gate_version": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1"
+      },
+      "publication_status": "auto_published",
+      "published_at": "2027-01-01T02:49:49.229Z",
+      "customer_research": {
+        "status": "no_verified_customer_found",
+        "verified_customer_count": 0,
+        "searched_source_count": 2
+      },
+      "entity_link_coverage": {
+        "products": {
+          "linked": 0,
+          "total": 1,
+          "unresolved_names": [
+            "Tipsy Chat"
+          ]
+        },
+        "founders": {
+          "linked": 0,
+          "total": 0,
+          "unresolved_names": []
+        }
+      },
+      "source_event_ids": [
+        "EV-17e9f5163baaf397"
+      ],
+      "aggregation": {
+        "key": "EN-03fa55afdec593a5|undisclosed",
+        "event_count": 1,
+        "strategy": "company_and_normalized_round"
+      }
+    }
+  ],
+  "queue": [
+    {
+      "event_id": "EV-17e9f5163baaf397",
+      "company_name": "Tipsy最近",
+      "status": "auto_published",
+      "problems": [],
+      "queries": [
+        "\"Tipsy最近\" 2026 融资 投资方",
+        "\"Tipsy最近\" 官网 产品 服务",
+        "\"Tipsy最近\" 投资机构 融资用途",
+        "\"Tipsy最近\" 客户 创始人 总部"
+      ],
+      "attempts": [
+        {
+          "provider": "anysearch",
+          "query": "\"Tipsy最近\" 2026 融资 投资方",
+          "status": "completed",
+          "count": 3
+        },
+        {
+          "provider": "tavily",
+          "query": "\"Tipsy最近\" 2026 融资 投资方",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "planner",
+          "query": "\"Tipsy最近\" 约3000万美元 融资 领投 跟投",
+          "status": "skipped",
+          "reason": "accepted_originals_cover_gap"
+        },
+        {
+          "provider": "anysearch",
+          "query": "\"Tipsy最近\" 官网 产品 服务",
+          "status": "completed",
+          "count": 5
+        },
+        {
+          "provider": "tavily",
+          "query": "\"Tipsy最近\" 官网 产品 服务",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "anysearch",
+          "query": "\"Tipsy最近\" 投资机构 融资用途",
+          "status": "completed",
+          "count": 3
+        },
+        {
+          "provider": "tavily",
+          "query": "\"Tipsy最近\" 投资机构 融资用途",
+          "status": "completed",
+          "count": 8
+        },
+        {
+          "provider": "planner",
+          "query": "\"Tipsy最近\" 2026 本轮融资 公告",
+          "status": "skipped",
+          "reason": "accepted_originals_cover_gap"
+        },
+        {
+          "provider": "anysearch",
+          "query": "\"Tipsy最近\" 客户 创始人 总部",
+          "status": "completed",
+          "count": 8
+        }
+      ],
+      "updated_at": "2027-01-01T02:49:49.344Z"
+    },
+    {
+      "event_id": "EV-3577025a8c470d78",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2027-01-01T02:49:49.344Z"
+    },
+    {
+      "event_id": "EV-616ec8637f30420e",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2027-01-01T02:49:49.344Z"
+    },
+    {
+      "event_id": "EV-f52257e306f03a2b",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2027-01-01T02:49:49.344Z"
+    },
+    {
+      "event_id": "EV-35fc0e1d41b5060b",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2027-01-01T02:49:49.344Z"
+    },
+    {
+      "event_id": "EV-b30731142cef2ff1",
+      "company_name": "",
+      "status": "blocked",
+      "problems": [
+        "subject_company_unresolved"
+      ],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2027-01-01T02:49:49.344Z",
+      "deferral": {
+        "version": "FINANCING-RESEARCH-DEFERRAL-1",
+        "event_id": "EV-b30731142cef2ff1",
+        "status": "pending_verification",
+        "reason": "subject_company_unresolved",
+        "sources": [
+          {
+            "raw_id": "RAW-2399025b9a7f2e47",
+            "source_ref": "SA-e6b77ad41fa11f7f",
+            "content_hash": "3be94088f40d44da47f498012ea5d4d636f7a1b15f2e0b8ce039bf524330a5da",
+            "source_url": "https://news.pedaily.cn/202612/573846.shtml"
+          }
+        ],
+        "input_hash": "b86f9a13a1f344845891572df3943a270d240aa2336b916cb69fb5d2c00890f1",
+        "isolation": "new_candidate_only",
+        "entity_binding": "18a4481299226ea064f00ce3f62d07abcf624662418d4d7609f1ff3239a0e4ce",
+        "claim_refs": [
+          "CL-b7c03a8d44d98490"
+        ],
+        "evidence_quotes": [
+          {
+            "claim_id": "CL-b7c03a8d44d98490",
+            "raw_id": "RAW-2399025b9a7f2e47",
+            "quote": "投资界获悉，国内“AI+知识产权数据”服务商八月瓜科技完成新一轮超亿元融资，由政府基金与产业基金共同参与。",
+            "quote_hash": "9ad5c1855a4722ad1a97f090bdcc71f1fbf22abc9f41caddefcaca63e49b7ee8"
+          }
+        ],
+        "next_action": "responsible_review_of_candidate_identity_amount_and_round",
+        "fact_approval": false
+      }
+    },
+    {
+      "event_id": "EV-a0d5712065586714",
+      "company_name": "",
+      "status": "deduplicated",
+      "problems": [],
+      "queries": [],
+      "attempts": [],
+      "updated_at": "2027-01-01T02:49:49.344Z"
+    }
+  ]
+}

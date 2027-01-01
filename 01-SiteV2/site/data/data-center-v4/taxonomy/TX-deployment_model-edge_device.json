@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-31",
-    "currentDate": "2026-12-31",
-    "eventCount": 4815,
+    "latestDataDate": "2027-01-01",
+    "currentDate": "2027-01-01",
+    "eventCount": 4821,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -59,6 +59,7 @@
     "typeLabel": "部署形态",
     "valueId": "edge_device",
     "eventIds": [
+      "EV-0f9df6e9e7b4cb66",
       "EV-2f6569e5855d5cab",
       "EV-54ab11463d9844dc",
       "EV-9eca876903571bd3",
@@ -108,6 +109,7 @@
       "EV-f4876d2e1a20d87b"
     ],
     "entityIds": [
+      "EN-1f5181d2d166f622",
       "EN-5b7c592cfe4fd6c6",
       "EN-4c0c1abf2967ee08",
       "EN-910b1968535a180a",
@@ -150,9 +152,123 @@
     ],
     "hardwareIds": [],
     "firstSeen": "2026-01-06",
-    "lastSeen": "2026-12-07"
+    "lastSeen": "2027-01-01"
   },
   "events": [
+    {
+      "id": "EV-0f9df6e9e7b4cb66",
+      "dataDate": "2027-01-01",
+      "date": "2026-12-31",
+      "updatedDate": "2026-12-31",
+      "eventType": "funding",
+      "eventTypeLabel": "融资",
+      "eventGroup": "融资与并购",
+      "status": "planned",
+      "statusLabel": "计划中",
+      "publicationStatus": "partial",
+      "title": "融资丨大象声科完成 B+ 轮融资，将加大端侧 AI 语音与智能助听产品研发投入",
+      "originalTitle": "",
+      "subject": "融资丨大象声科",
+      "action": "完成 B+ 轮融资",
+      "object": "，将加大端侧 AI 语音与智能助听产品研发投入",
+      "metrics": [],
+      "locations": [],
+      "missingFields": [],
+      "conflicts": [],
+      "tags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "on_device",
+          "name": "端侧",
+          "entityIds": [
+            "EN-1f5181d2d166f622"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "facets": {
+        "ai_market_category": [],
+        "ai_market_subcategory": [],
+        "ai_market_application": [],
+        "product_form": [],
+        "use_case": [],
+        "industry": [],
+        "deployment_model": [
+          {
+            "dimensionId": "deployment_model",
+            "dimensionName": "部署形态",
+            "id": "edge_device",
+            "name": "边缘与端侧",
+            "entityIds": [
+              "EN-1f5181d2d166f622"
+            ],
+            "provenance": "claim_assertion",
+            "assertionId": ""
+          }
+        ],
+        "target_user": []
+      },
+      "classifications": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "on_device",
+          "name": "端侧",
+          "entityIds": [
+            "EN-1f5181d2d166f622"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "deployment_model",
+          "dimensionName": "部署形态",
+          "id": "edge_device",
+          "name": "边缘与端侧",
+          "entityIds": [
+            "EN-1f5181d2d166f622"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "displayTags": [
+        {
+          "dimensionId": "technology",
+          "dimensionName": "技术",
+          "id": "on_device",
+          "name": "端侧",
+          "entityIds": [
+            "EN-1f5181d2d166f622"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        },
+        {
+          "dimensionId": "deployment_model",
+          "dimensionName": "部署形态",
+          "id": "edge_device",
+          "name": "边缘与端侧",
+          "entityIds": [
+            "EN-1f5181d2d166f622"
+          ],
+          "provenance": "claim_assertion",
+          "assertionId": ""
+        }
+      ],
+      "entityIds": [
+        "EN-1f5181d2d166f622"
+      ],
+      "entityNames": [
+        "融资丨大象声科"
+      ],
+      "productName": "",
+      "products": [],
+      "sourceUrl": "https://www.cyzone.cn/article/859138.html",
+      "publisher": "www.cyzone.cn"
+    },
     {
       "id": "EV-2f6569e5855d5cab",
       "dataDate": "2026-12-07",
@@ -6413,9 +6529,7 @@
         {
           "name": "Siri AI",
           "type": "产品/服务",
-          "ownerNames": [
-            "Apple"
-          ]
+          "ownerNames": []
         }
       ],
       "sourceUrl": "https://ithome.com/0/963/722.htm",
@@ -6612,7 +6726,7 @@
           "name": "CoreAI",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "Alibaba"
           ]
         }
       ],
@@ -6783,7 +6897,7 @@
           "name": "Foundation",
           "type": "产品/服务",
           "ownerNames": [
-            "Apple"
+            "Anthropic"
           ]
         }
       ],
@@ -8232,6 +8346,28 @@
   ],
   "entities": [
     {
+      "id": "EN-1f5181d2d166f622",
+      "name": "融资丨大象声科",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "candidate",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-0f9df6e9e7b4cb66"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-technology-on_device",
+        "TX-deployment_model-edge_device"
+      ],
+      "relatedEntityIds": [],
+      "firstSeen": "2026-12-31",
+      "lastSeen": "2027-01-01"
+    },
+    {
       "id": "EN-5b7c592cfe4fd6c6",
       "name": "端侧AI公司影微创新",
       "entityType": "organization_candidate",
@@ -8246,9 +8382,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-technology-on_device",
-        "TX-deployment_model-edge_device"
+        "TX-deployment_model-edge_device",
+        "TX-product_form-model"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-11-30",
@@ -8336,10 +8472,10 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
-        "TX-product_form-chip_accelerator",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
+        "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-technology-multimodal",
         "TX-technology-vision_language"
       ],
@@ -8430,10 +8566,10 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
-        "TX-product_form-ai_infrastructure_software",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
+        "TX-product_form-chip_accelerator",
+        "TX-product_form-ai_infrastructure_software",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-business_user",
         "TX-target_user-developer",
@@ -8503,10 +8639,10 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
-        "TX-product_form-model",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
+        "TX-technology-agentic_execution",
+        "TX-product_form-model",
         "TX-technology-multimodal"
       ],
       "relatedEntityIds": [],
@@ -8528,9 +8664,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-chip_accelerator",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
+        "TX-product_form-chip_accelerator",
         "TX-industry-automotive_transportation"
       ],
       "relatedEntityIds": [],
@@ -8552,9 +8688,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-agentic_execution",
         "TX-technology-on_device",
-        "TX-deployment_model-edge_device"
+        "TX-deployment_model-edge_device",
+        "TX-technology-agentic_execution"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-09-23",
@@ -8575,9 +8711,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-technology-embodied_ai",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
+        "TX-technology-embodied_ai",
         "TX-technology-multimodal"
       ],
       "relatedEntityIds": [],
@@ -8646,10 +8782,10 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
-        "TX-product_form-chip_accelerator",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
+        "TX-product_form-model",
+        "TX-product_form-chip_accelerator",
         "TX-ai_market_application-chips",
         "TX-ai_market_category-infrastructure_compute",
         "TX-ai_market_subcategory-hardware_computing",
@@ -8680,9 +8816,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
+        "TX-product_form-model",
         "TX-technology-multimodal"
       ],
       "relatedEntityIds": [],
@@ -8761,11 +8897,11 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-on_device",
+        "TX-deployment_model-edge_device",
         "TX-industry-financial_services",
         "TX-technology-agentic_execution",
         "TX-product_form-model",
-        "TX-technology-on_device",
-        "TX-deployment_model-edge_device",
         "TX-technology-tool_use"
       ],
       "relatedEntityIds": [],
@@ -8841,11 +8977,11 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-on_device",
+        "TX-deployment_model-edge_device",
         "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-product_form-end_user_application",
-        "TX-technology-on_device",
-        "TX-deployment_model-edge_device",
         "TX-use_case-physical_automation"
       ],
       "relatedEntityIds": [],
@@ -8867,13 +9003,13 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-on_device",
+        "TX-deployment_model-edge_device",
         "TX-industry-healthcare_life_sciences",
         "TX-industry-financial_services",
         "TX-technology-agentic_execution",
         "TX-product_form-model",
         "TX-product_form-chip_accelerator",
-        "TX-technology-on_device",
-        "TX-deployment_model-edge_device",
         "TX-technology-open_weights",
         "TX-deployment_model-cloud",
         "TX-industry-government_public_sector",
@@ -8969,6 +9105,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-on_device",
+        "TX-deployment_model-edge_device",
         "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-use_case-security_operations",
@@ -8979,8 +9117,6 @@
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
         "TX-use_case-research_discovery",
-        "TX-technology-on_device",
-        "TX-deployment_model-edge_device",
         "TX-use_case-physical_automation",
         "TX-technology-speech_audio",
         "TX-industry-aerospace_defense",
@@ -9041,10 +9177,10 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-use_case-software_development",
-        "TX-product_form-model",
         "TX-technology-on_device",
         "TX-deployment_model-edge_device",
+        "TX-use_case-software_development",
+        "TX-product_form-model",
         "TX-industry-manufacturing",
         "TX-use_case-content_creation",
         "TX-ai_market_category-infrastructure_compute",
@@ -9407,6 +9543,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-on_device",
+        "TX-deployment_model-edge_device",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-embodied_ai",
         "TX-industry-financial_services",
@@ -9419,8 +9557,6 @@
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
         "TX-use_case-research_discovery",
-        "TX-technology-on_device",
-        "TX-deployment_model-edge_device",
         "TX-industry-manufacturing",
         "TX-technology-speech_audio",
         "TX-use_case-content_creation",
@@ -9484,9 +9620,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-technology-on_device",
-        "TX-deployment_model-edge_device"
+        "TX-deployment_model-edge_device",
+        "TX-product_form-model"
       ],
       "relatedEntityIds": [
         "EN-2c348893efb2316e"
@@ -9531,6 +9667,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-17e9f5163baaf397",
         "EV-a3de7b1a00fbf8a9",
         "EV-66f24f6db71cc011",
         "EV-56c0d1d5b0c07971",
@@ -9658,11 +9795,11 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-on_device",
+        "TX-deployment_model-edge_device",
         "TX-technology-agentic_execution",
         "TX-product_form-model",
-        "TX-industry-food_hospitality",
-        "TX-technology-on_device",
-        "TX-deployment_model-edge_device"
+        "TX-industry-food_hospitality"
       ],
       "relatedEntityIds": [
         "EN-7d3194f79e645c42",
@@ -9675,7 +9812,7 @@
         "EN-45b5216872656eb3"
       ],
       "firstSeen": "2026-03-12",
-      "lastSeen": "2026-12-13"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "EN-dd920a8cd166f486",
@@ -9692,9 +9829,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-technology-on_device",
-        "TX-deployment_model-edge_device"
+        "TX-deployment_model-edge_device",
+        "TX-product_form-model"
       ],
       "relatedEntityIds": [
         "EN-3a7bd3e2360a3d29"
@@ -10061,6 +10198,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-on_device",
+        "TX-deployment_model-edge_device",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-embodied_ai",
         "TX-industry-financial_services",
@@ -10076,8 +10215,6 @@
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
         "TX-use_case-research_discovery",
-        "TX-technology-on_device",
-        "TX-deployment_model-edge_device",
         "TX-use_case-physical_automation",
         "TX-industry-manufacturing",
         "TX-technology-speech_audio",
@@ -10145,7 +10282,7 @@
         "EN-171fa23d27b5894b"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "EN-c3ce0cc92b48bbd6",
@@ -10162,9 +10299,9 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
-        "TX-product_form-model",
         "TX-technology-on_device",
-        "TX-deployment_model-edge_device"
+        "TX-deployment_model-edge_device",
+        "TX-product_form-model"
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-05-25",
@@ -10271,13 +10408,13 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-on_device",
+        "TX-deployment_model-edge_device",
         "TX-technology-embodied_ai",
         "TX-technology-agentic_execution",
         "TX-use_case-software_development",
         "TX-product_form-model",
         "TX-use_case-research_discovery",
-        "TX-technology-on_device",
-        "TX-deployment_model-edge_device",
         "TX-ai_market_category-infrastructure_compute",
         "TX-target_user-developer",
         "TX-target_user-researcher",
