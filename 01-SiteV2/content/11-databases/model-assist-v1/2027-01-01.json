@@ -1,0 +1,80 @@
+{
+  "schema_version": "MODEL-ASSIST-V1.0",
+  "generated_at": "2027-01-01T00:47:01.059Z",
+  "data_date": "2027-01-01",
+  "prompt_version": "model-assist-2026-07-18.2",
+  "source_count": 101,
+  "candidates": [
+    {
+      "candidate_id": "MAC-9f2ce829fc9c2fd3",
+      "task_type": "qa_repair",
+      "asset_id": "QA-responsible-20270101-Tipsy-Chat",
+      "raw_id": "RAW-10dea8f354cd03bf",
+      "source_ref": "SA-a9345fdb2a1a4526",
+      "source_hash": "c1371fa7e1b22013",
+      "provider": "manual_review",
+      "model": "Codex",
+      "prompt_version": "model-assist-2026-07-18.2",
+      "status": "accepted",
+      "proposal": {
+        "action": "extract_claim",
+        "quote": "Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。",
+        "reason": "融资额与估值分别披露，采用正文明确的本轮融资额。",
+        "claims": [
+          {
+            "event_type": "funding",
+            "subject": "Tipsy Chat",
+            "object": "约3000万美元的融资",
+            "evidence_index": 0
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "quote": "Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。",
+          "start": 111,
+          "end": 163
+        },
+        {
+          "quote": "Tipsy允许用户与AI生成的虚拟角色互动",
+          "start": 163,
+          "end": 184
+        },
+        {
+          "quote": "中国AI陪伴应用Tipsy Chat",
+          "start": 41,
+          "end": 59
+        }
+      ],
+      "review": {
+        "decision": "accept",
+        "reviewer": "Codex responsible financing reviewer",
+        "reviewed_at": "2027-01-01T02:36:59.626Z",
+        "note": "本轮融资金额以正文明确披露的约3000万美元为准，标题的超过10亿美元属于估值，AI陪伴应用由正文另行确认。"
+      },
+      "generated_at": "2027-01-01T02:36:59.626Z",
+      "gate_results": [
+        {
+          "gate": "source_hash",
+          "status": "passed",
+          "detail": "source hash matches"
+        },
+        {
+          "gate": "exact_source_span",
+          "status": "passed",
+          "detail": "all quotes match exact spans"
+        },
+        {
+          "gate": "protected_facts",
+          "status": "passed",
+          "detail": "all proposal numbers occur in evidence"
+        },
+        {
+          "gate": "task_contract",
+          "status": "passed",
+          "detail": "task contract passed"
+        }
+      ]
+    }
+  ]
+}
