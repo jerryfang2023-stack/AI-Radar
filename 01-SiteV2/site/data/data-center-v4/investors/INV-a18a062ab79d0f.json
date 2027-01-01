@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-31",
-    "currentDate": "2026-12-31",
-    "eventCount": 4815,
+    "latestDataDate": "2027-01-01",
+    "currentDate": "2027-01-01",
+    "eventCount": 4821,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -62,17 +62,18 @@
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
     "current_round_count": 3,
-    "historical_or_ambiguous_count": 3,
+    "historical_or_ambiguous_count": 4,
     "portfolio_company_count": 3,
     "market_regions": [
-      "CN"
+      "CN",
+      "GLOBAL"
     ],
     "china_market_activity_count": 3,
     "china_market_company_count": 3,
     "first_disclosed_at": "2026-06-09",
     "latest_disclosed_at": "2026-11-17",
     "role_counts": {
-      "historical_or_ambiguous": 3,
+      "historical_or_ambiguous": 4,
       "lead": 1,
       "participant": 2
     },
@@ -323,6 +324,38 @@
             "quote_hash": "580844b4428583dd997e9b444d0af1853fb745851c2aaafb7e737d58c10c62d0"
           }
         ]
+      },
+      {
+        "activity_id": "IA-a4e1a1aae8eb5286",
+        "funding_insight_id": "FI-818728be17eccbf8",
+        "event_ids": [
+          "EV-17e9f5163baaf397"
+        ],
+        "company_entity_id": "EN-03fa55afdec593a5",
+        "company_canonical_entity_id": "",
+        "company_name": "Tipsy Chat",
+        "round": "历史轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "",
+        "amount_original": "",
+        "amount_normalized": null,
+        "announced_at": "",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "unknown",
+        "scope": "historical_or_ambiguous",
+        "role": "此前投资者",
+        "role_code": "historical_or_ambiguous",
+        "evidence": [
+          {
+            "source_id": "FISRC-9fa478b965c35465",
+            "source_url": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+            "source_title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+            "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+            "quote": "据企业数据库天眼查显示，该公司此前的投资者包括阿里巴巴集团、百度和经纬创投。",
+            "quote_hash": "f694be46f513196de6800630a708a98874bfdd81801f9fe7ef6cae472fff61c6"
+          }
+        ]
       }
     ],
     "evidence": [
@@ -381,6 +414,14 @@
         "source_content_hash": "cd3cadd497747101",
         "quote": "老股东昆仑资本，源码资本，北极光创投，经纬创投持续加码",
         "quote_hash": "580844b4428583dd997e9b444d0af1853fb745851c2aaafb7e737d58c10c62d0"
+      },
+      {
+        "source_id": "FISRC-9fa478b965c35465",
+        "source_url": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+        "source_title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+        "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+        "quote": "据企业数据库天眼查显示，该公司此前的投资者包括阿里巴巴集团、百度和经纬创投。",
+        "quote_hash": "f694be46f513196de6800630a708a98874bfdd81801f9fe7ef6cae472fff61c6"
       }
     ],
     "public_profile": {

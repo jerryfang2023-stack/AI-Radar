@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-31",
-    "currentDate": "2026-12-31",
-    "eventCount": 4815,
+    "latestDataDate": "2027-01-01",
+    "currentDate": "2027-01-01",
+    "eventCount": 4821,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -233,7 +233,7 @@
       "HW-dca442211b264bbe"
     ],
     "firstSeen": "2026-01-12",
-    "lastSeen": "2026-12-31"
+    "lastSeen": "2027-01-01"
   },
   "events": [
     {
@@ -23372,7 +23372,7 @@
     },
     {
       "id": "EV-508c7b8df14f86c9",
-      "dataDate": "2026-12-31",
+      "dataDate": "2027-01-01",
       "date": "2026-12-30",
       "updatedDate": "2026-12-30",
       "eventType": "deployment",
@@ -27948,7 +27948,7 @@
         "EN-b9db1ff13ae8496e"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "EN-3b39ea849059759f",
@@ -28591,6 +28591,8 @@
       ],
       "viewpointIds": [],
       "classificationRefs": [
+        "TX-technology-on_device",
+        "TX-deployment_model-edge_device",
         "TX-industry-healthcare_life_sciences",
         "TX-technology-embodied_ai",
         "TX-industry-financial_services",
@@ -28606,8 +28608,6 @@
         "TX-product_form-enterprise_software_platform",
         "TX-industry-media_entertainment",
         "TX-use_case-research_discovery",
-        "TX-technology-on_device",
-        "TX-deployment_model-edge_device",
         "TX-use_case-physical_automation",
         "TX-industry-manufacturing",
         "TX-technology-speech_audio",
@@ -28675,7 +28675,7 @@
         "EN-171fa23d27b5894b"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2026-12-31"
+      "lastSeen": "2027-01-01"
     },
     {
       "id": "EN-0d049cd1e9f619f9",
@@ -28932,14 +28932,14 @@
     {
       "id": "HWC-09a5c6ab3383a14f",
       "snapshotKey": "09a5c6ab3383a14f",
-      "snapshotId": "HWS-07693e29a2bb55e1",
+      "snapshotId": "HWS-0511ef103efb2eb2",
       "eventId": "EV-508c7b8df14f86c9",
       "eventIds": [
         "EV-508c7b8df14f86c9",
         "EV-470c66c0e334794e"
       ],
-      "dataDate": "2026-12-31",
-      "date": "2026-12-31",
+      "dataDate": "2027-01-01",
+      "date": "2027-01-01",
       "title": "OpenAI",
       "subject": "OpenAI",
       "productNames": [],
@@ -28952,12 +28952,21 @@
         "shipment_deployment": {
           "metric_value": "",
           "unit": "",
-          "fact_ref": "HWF-ab105fb1f8b1f9b3"
+          "fact_ref": "HWF-a49edb14fb7fba70"
         }
       },
       "factCount": 1,
-      "snapshotCount": 2,
+      "snapshotCount": 3,
       "changes": [
+        {
+          "date": "2027-01-01",
+          "previousDate": "2026-12-31",
+          "snapshotId": "HWS-0511ef103efb2eb2",
+          "previousSnapshotId": "HWS-07693e29a2bb55e1",
+          "changedFacts": [
+            "shipment_deployment"
+          ]
+        },
         {
           "date": "2026-12-31",
           "previousDate": "2026-08-26",
@@ -28971,8 +28980,8 @@
       "capacityFacts": [],
       "supplyFacts": [
         {
-          "data_date": "2026-12-31",
-          "hardware_fact_id": "HWF-ab105fb1f8b1f9b3",
+          "data_date": "2027-01-01",
+          "hardware_fact_id": "HWF-a49edb14fb7fba70",
           "fact_type": "shipment_deployment",
           "observed_at": "2026-12-30",
           "subject_entity_id": "EN-7d3194f79e645c42",
@@ -28986,11 +28995,11 @@
           "event_refs": [
             "EV-508c7b8df14f86c9"
           ],
-          "claim_ref": "CL-7ad8e20ffd6dc3b3",
+          "claim_ref": "CL-69523045cc7afd1f",
           "source_refs": [
             "SA-01dc2fbb73ae87e1"
           ],
-          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-12-31/hardware-facts.json"
+          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2027-01-01/hardware-facts.json"
         }
       ],
       "specificationFacts": [],

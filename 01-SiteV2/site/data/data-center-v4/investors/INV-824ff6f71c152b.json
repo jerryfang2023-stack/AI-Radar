@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2026-12-31",
-    "currentDate": "2026-12-31",
-    "eventCount": 4815,
+    "latestDataDate": "2027-01-01",
+    "currentDate": "2027-01-01",
+    "eventCount": 4821,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,9 +61,9 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 3,
+    "current_round_count": 4,
     "historical_or_ambiguous_count": 8,
-    "portfolio_company_count": 3,
+    "portfolio_company_count": 4,
     "market_regions": [
       "CN",
       "GLOBAL"
@@ -71,15 +71,17 @@
     "china_market_activity_count": 3,
     "china_market_company_count": 3,
     "first_disclosed_at": "2026-09-16",
-    "latest_disclosed_at": "2026-11-19",
+    "latest_disclosed_at": "2026-12-29",
     "role_counts": {
       "historical_or_ambiguous": 8,
+      "lead": 1,
       "participant": 3
     },
     "round_codes": [
       "multi_round",
       "other",
-      "series_c"
+      "series_c",
+      "undisclosed"
     ],
     "portfolio_companies": [
       {
@@ -96,9 +98,54 @@
         "entity_id": "FICO-anew-labs",
         "canonical_entity_id": "",
         "name": "Anew Labs（新生实验室）"
+      },
+      {
+        "entity_id": "EN-03fa55afdec593a5",
+        "canonical_entity_id": "",
+        "name": "Tipsy Chat"
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-0a10c07ee5b9f265",
+        "funding_insight_id": "FI-818728be17eccbf8",
+        "event_ids": [
+          "EV-17e9f5163baaf397"
+        ],
+        "company_entity_id": "EN-03fa55afdec593a5",
+        "company_canonical_entity_id": "",
+        "company_name": "Tipsy Chat",
+        "round": "轮次未披露",
+        "round_code": "undisclosed",
+        "round_original": "轮次未披露",
+        "amount_original": "约3000万美元",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 30000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "approximate",
+          "display_zh": "约 3000 万美元"
+        },
+        "announced_at": "2026-12-29",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "partially_disclosed",
+        "scope": "current_round",
+        "role": "本轮领投",
+        "role_code": "lead",
+        "evidence": [
+          {
+            "source_id": "FISRC-9fa478b965c35465",
+            "source_url": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+            "source_title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+            "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+            "quote": "据知情人士透露，Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。",
+            "quote_hash": "7afe03af4cef54adee2975cf8b245ee599e3ecad7bbdb942c63fac1ed9cf9655"
+          }
+        ]
+      },
       {
         "activity_id": "IA-47163a5099f9ea14",
         "funding_insight_id": "FI-aac4ece28b7640a6",
@@ -482,6 +529,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-9fa478b965c35465",
+        "source_url": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+        "source_title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+        "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+        "quote": "据知情人士透露，Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。",
+        "quote_hash": "7afe03af4cef54adee2975cf8b245ee599e3ecad7bbdb942c63fac1ed9cf9655"
+      },
+      {
         "source_id": "FISRC-386a3e96d1dd9d03",
         "source_url": "https://news.pedaily.cn/202611/572108.shtml",
         "source_title": "无涯智远（Norizon AI）完成数亿元天使轮、天使加轮融资，开创大模型参数持续学习新范式",
@@ -635,16 +690,16 @@
           "source_id": "5y_home"
         },
         {
+          "description": "融资来源记录：Tipsy Chat · 轮次未披露 · 2026-12-29 · 本轮领投 · 约3000万美元。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-9fa478b965c35465"
+        },
+        {
           "description": "融资来源记录：无涯智远 · 多轮融资 · 2026-11-19 · 本轮参投 · 数亿元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-386a3e96d1dd9d03"
         },
         {
           "description": "融资来源记录：地瓜机器人 · C轮 · 2026-09-17 · 本轮跟投（原有投资机构继续追加投资） · 4亿美元。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-517ef1b31eac6dd3"
-        },
-        {
-          "description": "融资来源记录：Anew Labs（新生实验室） · 其他融资 · 2026-09-16 · 本轮参投 · 2.9亿美元。这是本库收录的披露案例，不代表完整投资组合。",
-          "source_id": "FISRC-a2c9854f5230d423"
         }
       ],
       "contacts": [
@@ -689,6 +744,14 @@
           "quote_hash": "717d7cea204abf0cf2fe51edae10f609c79035ff4924f31b029a3cefc1bcfe1d"
         },
         {
+          "source_id": "FISRC-9fa478b965c35465",
+          "source_url": "https://tech.ifeng.com/c/8zFJgH8uYQs",
+          "source_title": "被苹果下架后，AI陪伴应用Tipsy Chat融资估值超10亿美元",
+          "source_content_hash": "c1371fa7e1b2201323f2a991bec10579a911afdd530954eba7142fab5f1150c0",
+          "quote": "据知情人士透露，Tipsy最近完成了一轮约3000万美元的融资，由五源资本领投，硅谷投资机构Makers Fund跟投。",
+          "quote_hash": "7afe03af4cef54adee2975cf8b245ee599e3ecad7bbdb942c63fac1ed9cf9655"
+        },
+        {
           "source_id": "FISRC-386a3e96d1dd9d03",
           "source_url": "https://news.pedaily.cn/202611/572108.shtml",
           "source_title": "无涯智远（Norizon AI）完成数亿元天使轮、天使加轮融资，开创大模型参数持续学习新范式",
@@ -703,14 +766,6 @@
           "source_content_hash": "ffc4d665dce6209d",
           "quote": "高瓴创投、五源资本、线性资本、淡马锡旗下Vertex Growth等多家原有投资机构继续追加投资。",
           "quote_hash": "2e695e67eb318bb202681426003226fdafc284ca308890dae2f0111b03fe308e"
-        },
-        {
-          "source_id": "FISRC-a2c9854f5230d423",
-          "source_url": "https://www.chinaventure.com.cn/news/111-20260921-393379.html",
-          "source_title": "张一鸣，又创造了一个100亿 首轮融资20亿元。 投中网 · 21小时前",
-          "source_content_hash": "2bb10add5e428ec5",
-          "quote": "涵盖了红杉中国、IDG资本、高瓴创投、五源资本、高榕创投、春华创投等头部投资机构",
-          "quote_hash": "b39561dd1ac0be7734491e6d8c5951e687ceff86f0fa6dbf11feced93e7c4b87"
         }
       ],
       "coverage_status": "researched",

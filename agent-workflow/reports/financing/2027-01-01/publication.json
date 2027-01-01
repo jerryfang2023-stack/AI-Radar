@@ -1,0 +1,32 @@
+{
+  "verification": {
+    "version": "FINANCING-VERIFICATION-1",
+    "status": "completed",
+    "counts": {
+      "total": 1953,
+      "verified": 0,
+      "excluded": 36,
+      "reviewed": 0,
+      "pending": 1917
+    },
+    "ledger": "verification.json",
+    "deferred_research": [
+      {
+        "event_id": "EV-b30731142cef2ff1",
+        "reason": "subject_company_unresolved",
+        "input_hash": "b86f9a13a1f344845891572df3943a270d240aa2336b916cb69fb5d2c00890f1"
+      }
+    ]
+  },
+  "version": "FINANCING-MONITOR-1",
+  "date": "2027-01-01",
+  "status": "ready_for_review",
+  "counts": {
+    "leads": 443,
+    "accepted_originals": 92,
+    "pending": 223,
+    "excluded": 128
+  },
+  "next": "merge_pages_portal_and_live_parity",
+  "generated_at": "2027-01-01T02:53:17.286Z"
+}

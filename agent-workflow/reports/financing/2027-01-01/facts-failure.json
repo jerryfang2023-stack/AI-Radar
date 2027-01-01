@@ -1,0 +1,43 @@
+{
+  "date": "2027-01-01",
+  "stage": "facts",
+  "command": "backfill-source-title-translations.mjs",
+  "exit_status": 1,
+  "error_code": null,
+  "failure_kind": "execution",
+  "problems": [],
+  "model": {
+    "selected_jobs": 88,
+    "completed": 88,
+    "failures": []
+  },
+  "translation": {
+    "unresolved": 1,
+    "blocking_unresolved": 1,
+    "failures": [
+      {
+        "raw_id": "RAW-152526981f3e58e0",
+        "title": "Friend's AI pendant now costs $999 a month, up from $249 once",
+        "method": "title_translation_generator_failed",
+        "failures": [
+          {
+            "provider": "deepseek",
+            "reason": "title_facts_or_quality_rejected",
+            "model": "deepseek-flash",
+            "model_pass": 1,
+            "translated_title": "Friend 的 AI 吊坠现每月收费 $999，此前为 $249",
+            "attempt": 1
+          },
+          {
+            "provider": "deepseek",
+            "reason": "title_facts_or_quality_rejected",
+            "attempt": 1,
+            "model": "deepseek-flash",
+            "model_pass": 2,
+            "translated_title": "Friend 的 AI 吊坠现每月收费 $999，此前为 $249"
+          }
+        ]
+      }
+    ]
+  }
+}
