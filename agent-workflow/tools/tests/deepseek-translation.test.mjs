@@ -411,3 +411,14 @@ test('qualified Canadian-dollar financing titles retain currency and reject USD 
   assert.equal(generatedTitleTranslationLooksUsable('Acme raises A$8 million in Series A funding', 'Acme完成800万加元A轮融资', {requirePublicTitle:true}), false);
   assert.equal(generatedTitleTranslationLooksUsable('Acme raises $8 million in Series A funding', 'Acme完成800万加元A轮融资', {requirePublicTitle:true}), false);
 });
+
+test("a monthly rate must stay bound to the same price in a Chinese title", () => {
+  const title = "An AI pendant now costs $999 a month, up from $249 once";
+  const zh = "AI 吊坠现每月收费 999 美元，此前一次性收费 249 美元";
+  assert.equal(sourceTitleFactsPreserved(title, zh), true);
+  assert.equal(sourceTitleFactsPreserved(title, zh.replace("每月", "每年")), false);
+  assert.equal(sourceTitleFactsPreserved(title, zh.replace("999", "998")), false);
+  assert.equal(sourceTitleFactsPreserved(title, "AI 吊坠每月收费 249 美元，此前一次性收费 999 美元"), false);
+  assert.equal(sourceTitleFactsPreserved(title, zh.replace("每月", "每两个月")), false);
+  assert.equal(sourceTitleFactsPreserved("AI sales reached $999 in a month", "AI 销售额每月达到 999 美元"), false);
+});

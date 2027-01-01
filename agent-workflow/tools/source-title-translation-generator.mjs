@@ -280,6 +280,7 @@ export function sourceTitleFactsPreserved(sourceTitle = "", translation = "") {
   if (sourceAmounts.length !== targetAmounts.length) return false;
 
   const unusedTargetAmounts = [...targetAmounts];
+  let implicitMonthlyUnits = 0;
   for (const sourceAmount of sourceAmounts) {
     const matchIndex = unusedTargetAmounts.findIndex((targetAmount) => {
       const yenSymbolIsAmbiguous = /¥/u.test(sourceAmount.raw)
@@ -288,11 +289,19 @@ export function sourceTitleFactsPreserved(sourceTitle = "", translation = "") {
       return currencyMatches && sameNumericValue(sourceAmount.value, targetAmount.value);
     });
     if (matchIndex === -1) return false;
+    // "a month" contributes one duration unit. Count 每月 only when
+    // attached to the matching price, never for a separate amount or date.
+    const matched = unusedTargetAmounts[matchIndex];
+    if (sourceAmount.currency && /^\s+a\s+month\b/iu.test(source.slice(sourceAmount.end))
+      && /每月\s*(?:收费|收取|支付|需付|需支付|仅需|为)?\s*$/u.test(target.slice(0, matched.start))) {
+      implicitMonthlyUnits += 1;
+    }
     unusedTargetAmounts.splice(matchIndex, 1);
   }
 
   const sourceNumbers = comparableNumericFacts(source, sourceAmounts);
   const targetNumbers = comparableNumericFacts(target, targetAmounts);
+  for (let n = 0; n < implicitMonthlyUnits; n += 1) targetNumbers.push("1");
   const normalizeNumbers = (items) => items.map((item) => item.replace(/,/gu, "")).sort();
   return JSON.stringify(normalizeNumbers(sourceNumbers)) === JSON.stringify(normalizeNumbers(targetNumbers));
 }
