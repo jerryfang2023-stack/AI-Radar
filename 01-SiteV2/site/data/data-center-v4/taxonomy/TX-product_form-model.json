@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2027-01-01",
-    "currentDate": "2027-01-01",
-    "eventCount": 4821,
+    "latestDataDate": "2027-01-02",
+    "currentDate": "2027-01-02",
+    "eventCount": 4827,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -80,7 +80,6 @@
       "EV-c96705c69e11c520",
       "EV-e8790e3d950ce1c7",
       "EV-cdcdea720885d037",
-      "EV-6b668e4655192209",
       "EV-657176fd0dff6209",
       "EV-a3de7b1a00fbf8a9",
       "EV-1c7050585c7f4791",
@@ -502,7 +501,6 @@
       "EN-bc06be2cba2b2f2c",
       "EN-fc67129ea8fe8366",
       "EN-572e31f55b6ac1b1",
-      "EN-7f871cbf905f6e0c",
       "EN-336ab1deb42d6284",
       "EN-0d0dd4bc07420a2c",
       "EN-f8223ea5a9c41813",
@@ -676,6 +674,7 @@
       "EN-6849cf65695e6e77",
       "EN-74be4cbf48e647b2",
       "EN-04468f769adbb15b",
+      "EN-7f871cbf905f6e0c",
       "EN-2ee49ef51a776e2c",
       "EN-a89151ba4b5ac0f2",
       "EN-febedfcafee9d610",
@@ -3324,119 +3323,6 @@
       "products": [],
       "sourceUrl": "https://techcrunch.com/2026/10/08/popular-ai-leaderboard-arena-nearly-doubles-valuation-to-3-1b-valuation-in-10-months/",
       "publisher": "techcrunch.com"
-    },
-    {
-      "id": "EV-6b668e4655192209",
-      "dataDate": "2026-10-14",
-      "date": "2026-10-07",
-      "updatedDate": "2026-10-07",
-      "eventType": "acquisition",
-      "eventTypeLabel": "并购",
-      "eventGroup": "融资与并购",
-      "status": "announced",
-      "statusLabel": "已公布",
-      "publicationStatus": "verified",
-      "title": "北美 Q3 初创企业融资下降，AI 巨头关注公开市场",
-      "originalTitle": "North America’s Startup Funding Falls In Q3 As AI Giants Eye The Public Markets",
-      "subject": "Nvidia",
-      "action": "acquisition",
-      "object": "Hugging Face",
-      "metrics": [
-        "$12.93 billion",
-        "$8.2 billion",
-        "$7.5 billion"
-      ],
-      "locations": [],
-      "missingFields": [],
-      "conflicts": [],
-      "tags": [],
-      "facets": {
-        "ai_market_category": [],
-        "ai_market_subcategory": [],
-        "ai_market_application": [],
-        "product_form": [
-          {
-            "dimensionId": "product_form",
-            "dimensionName": "产品形态",
-            "id": "model",
-            "name": "模型",
-            "entityIds": [],
-            "provenance": "claim_assertion",
-            "assertionId": ""
-          },
-          {
-            "dimensionId": "product_form",
-            "dimensionName": "产品形态",
-            "id": "model",
-            "name": "模型",
-            "entityIds": [
-              "EN-7f871cbf905f6e0c"
-            ],
-            "provenance": "claim_assertion",
-            "assertionId": ""
-          }
-        ],
-        "use_case": [],
-        "industry": [],
-        "deployment_model": [],
-        "target_user": []
-      },
-      "classifications": [
-        {
-          "dimensionId": "product_form",
-          "dimensionName": "产品形态",
-          "id": "model",
-          "name": "模型",
-          "entityIds": [],
-          "provenance": "claim_assertion",
-          "assertionId": ""
-        },
-        {
-          "dimensionId": "product_form",
-          "dimensionName": "产品形态",
-          "id": "model",
-          "name": "模型",
-          "entityIds": [
-            "EN-7f871cbf905f6e0c"
-          ],
-          "provenance": "claim_assertion",
-          "assertionId": ""
-        }
-      ],
-      "displayTags": [
-        {
-          "dimensionId": "product_form",
-          "dimensionName": "产品形态",
-          "id": "model",
-          "name": "模型",
-          "entityIds": [],
-          "provenance": "claim_assertion",
-          "assertionId": ""
-        },
-        {
-          "dimensionId": "product_form",
-          "dimensionName": "产品形态",
-          "id": "model",
-          "name": "模型",
-          "entityIds": [
-            "EN-7f871cbf905f6e0c"
-          ],
-          "provenance": "claim_assertion",
-          "assertionId": ""
-        }
-      ],
-      "entityIds": [
-        "EN-8d4321d936320802",
-        "EN-7f871cbf905f6e0c"
-      ],
-      "entityNames": [
-        "NVIDIA",
-        "OpenRouter"
-      ],
-      "productName": "",
-      "products": [],
-      "sourceUrl": "https://news.crunchbase.com/venture/q3-2026-north-america-startup-funding-falls-ai-exits-data/",
-      "publisher": "news.crunchbase.com"
     },
     {
       "id": "EV-657176fd0dff6209",
@@ -48488,7 +48374,9 @@
         {
           "name": "Kumo Tabular",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "sourceUrl": "https://marktechpost.com/2026/09/30/nvidia-releases-kumo-tabular",
@@ -48700,7 +48588,9 @@
         {
           "name": "Nemotron 3 Diarization",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "sourceUrl": "https://the-decoder.com/nvidia-drops-a-free-100m-parameter-model-that-identifies-up-to-eight-speakers-in-real-time",
@@ -53630,12 +53520,16 @@
         {
           "name": "Jetson Orin Nano 2",
           "type": "AI 硬件",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Jetson Orin Nano",
           "type": "AI 硬件",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "sourceUrl": "https://artificialintelligence-news.com/news/nvidia-jetson-orin-nano-2-physical-ai-to-drones-and-robots",
@@ -56611,17 +56505,23 @@
         {
           "name": "AI GPU Cluster Powered",
           "type": "AI 硬件",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "H200 GPUs",
           "type": "AI 硬件",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Master Group",
           "type": "AI 硬件",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "sourceUrl": "https://propakistani.pk/2026/08/12/master-groups-indus-cloud-launches-pakistans-first-cisco-ai-gpu-cluster-powered-by-nvidia-h200-gpus",
@@ -58530,12 +58430,16 @@
         {
           "name": "Alpamayo 2",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Alpamayo 2 Super",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/alpamayo-2-super-open-model-now-available",
@@ -63417,14 +63321,14 @@
           "name": "SiliconANGLE",
           "type": "模型",
           "ownerNames": [
-            "Intel"
+            "NVIDIA"
           ]
         },
         {
           "name": "Cosmos 3 Edge",
           "type": "模型",
           "ownerNames": [
-            "Intel"
+            "NVIDIA"
           ]
         }
       ],
@@ -65257,14 +65161,14 @@
           "name": "Nemotron-Labs-Audex-30B-A3B",
           "type": "产品/服务",
           "ownerNames": [
-            "Intel"
+            "NVIDIA"
           ]
         },
         {
           "name": "Audex",
           "type": "产品/服务",
           "ownerNames": [
-            "Intel"
+            "NVIDIA"
           ]
         }
       ],
@@ -65727,12 +65631,16 @@
         {
           "name": "Advance Autonomous Vehicle Ecosystem",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         },
         {
           "name": "Releases New AI",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/autonomous-vehicle-ecosystem-ai-models-developer-tools",
@@ -65856,7 +65764,9 @@
         {
           "name": "Nemotron-Labs-TwoTower",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "sourceUrl": "https://ithome.com/0/972/162.htm",
@@ -70788,14 +70698,14 @@
           "name": "Blackwell",
           "type": "产品/服务",
           "ownerNames": [
-            "Intel"
+            "NVIDIA"
           ]
         },
         {
           "name": "Open Source",
           "type": "产品/服务",
           "ownerNames": [
-            "Intel"
+            "NVIDIA"
           ]
         }
       ],
@@ -71132,7 +71042,9 @@
         {
           "name": "NemoClaw",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "sourceUrl": "https://blogs.nvidia.com/blog/industrial-software-leaders-secure-autonomous-ai-engineers-nemoclaw",
@@ -71458,7 +71370,9 @@
         {
           "name": "Cosmos 3",
           "type": "模型",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "sourceUrl": "https://ithome.com/0/958/103.htm",
@@ -72389,21 +72303,21 @@
           "name": "RTX PRO 6000",
           "type": "AI 硬件",
           "ownerNames": [
-            "Intel"
+            "NVIDIA"
           ]
         },
         {
           "name": "H200 NVL",
           "type": "AI 硬件",
           "ownerNames": [
-            "Intel"
+            "NVIDIA"
           ]
         },
         {
           "name": "Optimized Systems Supporting",
           "type": "AI 硬件",
           "ownerNames": [
-            "Intel"
+            "NVIDIA"
           ]
         }
       ],
@@ -76535,64 +76449,6 @@
       "lastSeen": "2026-10-15"
     },
     {
-      "id": "EN-7f871cbf905f6e0c",
-      "name": "OpenRouter",
-      "entityType": "organization_candidate",
-      "typeLabel": "公司与机构",
-      "aliases": [],
-      "verificationStatus": "verified",
-      "datasetScopes": [
-        "canonical"
-      ],
-      "eventIds": [
-        "EV-6b668e4655192209",
-        "EV-72c91001092a54bd",
-        "EV-532031a0c390a2e3",
-        "EV-4f6e481c90ff0e3c",
-        "EV-40fd274ae86434b8",
-        "EV-3c145705d72a5e57",
-        "EV-9d665270d4feb97e",
-        "EV-b73d931bd6adb78d",
-        "EV-ef8e1093f14efc90",
-        "EV-26cb5a38518a8eb0",
-        "EV-276f0a1577748558",
-        "EV-55e7c286e95be405",
-        "EV-cf6e7a2edad82c6f",
-        "EV-0e84a2f49d765ce3",
-        "EV-d85ea5150230ee56",
-        "EV-be0ef85ed5f05179",
-        "EV-d56a4707a2456970",
-        "EV-a474530ccf6cd872",
-        "EV-eb3b431d4ce98ec5",
-        "EV-1b3dde71d5e25f54",
-        "EV-85ea6e0ef8bda162",
-        "EV-110d0ab135a08889",
-        "EV-b33e250220b91f9c",
-        "EV-5ebbe581dba0caf4",
-        "EV-96198b8644eb94d9",
-        "EV-caec65aef89d3b4a",
-        "EV-ab3586268ebfab38",
-        "EV-5085da61040c388b",
-        "EV-0263827d2d81f641",
-        "EV-86537be17d50ff20"
-      ],
-      "viewpointIds": [],
-      "classificationRefs": [
-        "TX-use_case-software_development",
-        "TX-product_form-model",
-        "TX-ai_market_category-infrastructure_compute",
-        "TX-target_user-developer",
-        "TX-ai_market_subcategory-development_deployment",
-        "TX-product_form-model_api_service",
-        "TX-ai_market_application-model_deployment"
-      ],
-      "relatedEntityIds": [
-        "EN-779965438dd9e7a7"
-      ],
-      "firstSeen": "2026-05-28",
-      "lastSeen": "2026-12-06"
-    },
-    {
       "id": "EN-336ab1deb42d6284",
       "name": "Stability AI",
       "entityType": "organization_candidate",
@@ -77364,6 +77220,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-6b668e4655192209",
         "EV-539adb21726a8de9",
         "EV-77f790b4daa1a2c8",
         "EV-a3a24523e3cec646",
@@ -77384,7 +77241,6 @@
         "EV-65154e5eb49c218b",
         "EV-89cbf15ddbd98a05",
         "EV-7c8a2573ab3781e9",
-        "EV-6b668e4655192209",
         "EV-ab0d2f95a9a76c3e",
         "EV-3a4ba26375b45669",
         "EV-a3de7b1a00fbf8a9",
@@ -77794,7 +77650,7 @@
         "EN-171fa23d27b5894b"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "EN-7dd2a89f628d7525",
@@ -78319,6 +78175,8 @@
         "EV-8115dd18f2812a29",
         "EV-cf496e0f8a56ca97",
         "EV-8cb5b0ed18c7cdd8",
+        "EV-bd7d64f9f9e3ff95",
+        "EV-01919434ae70b0db",
         "EV-4d5e3af14fb58c47",
         "EV-ce64ebf5ecf79378",
         "EV-98d17a188b67f023",
@@ -78551,7 +78409,7 @@
         "EN-da20c5952dba19d8"
       ],
       "firstSeen": "2025-09-04",
-      "lastSeen": "2026-12-30"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "EN-d4ae6a7547092a6f",
@@ -82198,7 +82056,7 @@
         "EN-b9db1ff13ae8496e"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "EN-22152786a70738a1",
@@ -84152,6 +84010,63 @@
       "lastSeen": "2026-08-09"
     },
     {
+      "id": "EN-7f871cbf905f6e0c",
+      "name": "OpenRouter",
+      "entityType": "organization_candidate",
+      "typeLabel": "公司与机构",
+      "aliases": [],
+      "verificationStatus": "verified",
+      "datasetScopes": [
+        "canonical"
+      ],
+      "eventIds": [
+        "EV-72c91001092a54bd",
+        "EV-532031a0c390a2e3",
+        "EV-4f6e481c90ff0e3c",
+        "EV-40fd274ae86434b8",
+        "EV-3c145705d72a5e57",
+        "EV-9d665270d4feb97e",
+        "EV-b73d931bd6adb78d",
+        "EV-ef8e1093f14efc90",
+        "EV-26cb5a38518a8eb0",
+        "EV-276f0a1577748558",
+        "EV-55e7c286e95be405",
+        "EV-cf6e7a2edad82c6f",
+        "EV-0e84a2f49d765ce3",
+        "EV-d85ea5150230ee56",
+        "EV-be0ef85ed5f05179",
+        "EV-d56a4707a2456970",
+        "EV-a474530ccf6cd872",
+        "EV-eb3b431d4ce98ec5",
+        "EV-1b3dde71d5e25f54",
+        "EV-85ea6e0ef8bda162",
+        "EV-110d0ab135a08889",
+        "EV-b33e250220b91f9c",
+        "EV-5ebbe581dba0caf4",
+        "EV-96198b8644eb94d9",
+        "EV-caec65aef89d3b4a",
+        "EV-ab3586268ebfab38",
+        "EV-5085da61040c388b",
+        "EV-0263827d2d81f641",
+        "EV-86537be17d50ff20"
+      ],
+      "viewpointIds": [],
+      "classificationRefs": [
+        "TX-use_case-software_development",
+        "TX-product_form-model",
+        "TX-ai_market_category-infrastructure_compute",
+        "TX-target_user-developer",
+        "TX-ai_market_subcategory-development_deployment",
+        "TX-product_form-model_api_service",
+        "TX-ai_market_application-model_deployment"
+      ],
+      "relatedEntityIds": [
+        "EN-779965438dd9e7a7"
+      ],
+      "firstSeen": "2026-05-28",
+      "lastSeen": "2026-12-06"
+    },
+    {
       "id": "EN-2ee49ef51a776e2c",
       "name": "OpenAI goes full China",
       "entityType": "organization_candidate",
@@ -84225,7 +84140,7 @@
         "EN-33ea25778e18d372"
       ],
       "firstSeen": "2026-02-14",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "EN-febedfcafee9d610",
@@ -84296,7 +84211,7 @@
         "EN-8989aada6eb4a4c3"
       ],
       "firstSeen": "2026-01-20",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "EN-0f553f48551aef83",
@@ -84518,6 +84433,7 @@
         "EV-ed58c2c69290ee4c",
         "EV-631197767a45d34c",
         "EV-d53cd33e8f541a65",
+        "EV-bd7d64f9f9e3ff95",
         "EV-36defc1d19f0ce5d",
         "EV-e50dd2bea0180d59",
         "EV-95875c6cc15e6b29",
@@ -84545,7 +84461,7 @@
         "EN-24caf10fe9bfb1c5"
       ],
       "firstSeen": "2026-01-06",
-      "lastSeen": "2026-10-02"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "EN-165753d8649b9122",
@@ -84756,6 +84672,8 @@
         "EV-8a91e14f37d32b4d",
         "EV-31782f0824ae1db1",
         "EV-3c51bcb5e99d2b68",
+        "EV-bd7d64f9f9e3ff95",
+        "EV-01919434ae70b0db",
         "EV-01f2b125844de734",
         "EV-5ed60b6f14a05b3e",
         "EV-7a1e31407a718ba8",
@@ -84794,7 +84712,7 @@
         "EN-6fcba5d96a4fadfd"
       ],
       "firstSeen": "2026-02-17",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "EN-cd6362472aea60ef",
@@ -86003,7 +85921,7 @@
       ],
       "relatedEntityIds": [],
       "firstSeen": "2026-07-26",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "EN-af84cfb6c1bb0e98",
@@ -88632,155 +88550,6 @@
       "sourceUrl": "https://ithome.com/0/996/745.htm",
       "entityIds": [
         "EN-b81c8201acfc7639"
-      ]
-    },
-    {
-      "id": "HWC-5a30e015d5d12a96",
-      "snapshotKey": "5a30e015d5d12a96",
-      "snapshotId": "HWS-f7c37a70f9fd91da",
-      "eventId": "EV-4f6e481c90ff0e3c",
-      "eventIds": [
-        "EV-4f6e481c90ff0e3c",
-        "EV-6b668e4655192209",
-        "EV-467539fe176a470e"
-      ],
-      "dataDate": "2026-08-31",
-      "date": "2026-08-31",
-      "title": "NVIDIA",
-      "subject": "NVIDIA",
-      "productNames": [],
-      "hardwareType": "semiconductor",
-      "factTypes": [
-        "specification",
-        "product"
-      ],
-      "latestValues": {
-        "specification": {
-          "metric_value": "6",
-          "unit": "$billion",
-          "fact_ref": "HWF-e1b40db6ee472c4b"
-        }
-      },
-      "factCount": 1,
-      "snapshotCount": 7,
-      "changes": [
-        {
-          "date": "2026-08-31",
-          "previousDate": "2026-08-30",
-          "snapshotId": "HWS-f7c37a70f9fd91da",
-          "previousSnapshotId": "HWS-1f8365423dfd5027",
-          "changedFacts": [
-            "specification"
-          ]
-        },
-        {
-          "date": "2026-08-30",
-          "previousDate": "2026-08-27",
-          "snapshotId": "HWS-1f8365423dfd5027",
-          "previousSnapshotId": "HWS-c8f5584d4abcba56",
-          "changedFacts": [
-            "specification"
-          ]
-        },
-        {
-          "date": "2026-08-27",
-          "previousDate": "2026-08-07",
-          "snapshotId": "HWS-c8f5584d4abcba56",
-          "previousSnapshotId": "HWS-62a40b6eb4a8749f",
-          "changedFacts": [
-            "specification"
-          ]
-        },
-        {
-          "date": "2026-08-07",
-          "previousDate": "2026-08-06",
-          "snapshotId": "HWS-62a40b6eb4a8749f",
-          "previousSnapshotId": "HWS-df26b5fa3a51a04d",
-          "changedFacts": [
-            "product"
-          ]
-        },
-        {
-          "date": "2026-08-06",
-          "previousDate": "2026-08-05",
-          "snapshotId": "HWS-df26b5fa3a51a04d",
-          "previousSnapshotId": "HWS-84ba3d86778ff712",
-          "changedFacts": [
-            "product"
-          ]
-        },
-        {
-          "date": "2026-08-05",
-          "previousDate": "2026-08-04",
-          "snapshotId": "HWS-84ba3d86778ff712",
-          "previousSnapshotId": "HWS-6228f201a75148c3",
-          "changedFacts": [
-            "product"
-          ]
-        }
-      ],
-      "capacityFacts": [],
-      "supplyFacts": [],
-      "specificationFacts": [
-        {
-          "data_date": "2026-08-31",
-          "hardware_fact_id": "HWF-e1b40db6ee472c4b",
-          "fact_type": "specification",
-          "observed_at": "2026-08-28T00:00:00.000Z",
-          "subject_entity_id": "EN-8d4321d936320802",
-          "subject_name": "NVIDIA",
-          "product_entity_ids": [],
-          "product_names": [],
-          "component_type": "semiconductor",
-          "metric_value": "6",
-          "unit": "$billion",
-          "source_quote": "Rumors of that deal come after Nvidia struck a $6 billion agreement with Poolside, an open-weight model builder, that will see most of its employees move to the chip-making giant. And two weeks ago, Stripe acquired OpenRouter, the top provider of open-weight models to businesses, for more than $7 billion.",
-          "event_refs": [
-            "EV-4f6e481c90ff0e3c"
-          ],
-          "claim_ref": "CL-3a6032ca4f7dc802",
-          "source_refs": [
-            "SA-7c73d6eda40d6b43"
-          ],
-          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2026-08-31/hardware-facts.json"
-        }
-      ],
-      "capexFacts": [],
-      "tags": [
-        {
-          "dimensionId": "technology",
-          "dimensionName": "技术",
-          "id": "open_weights",
-          "name": "开放权重",
-          "entityIds": [],
-          "provenance": "claim_assertion",
-          "assertionId": ""
-        },
-        {
-          "dimensionId": "technology",
-          "dimensionName": "技术",
-          "id": "open_weights",
-          "name": "开放权重",
-          "entityIds": [
-            "EN-8d4321d936320802"
-          ],
-          "provenance": "claim_assertion",
-          "assertionId": ""
-        },
-        {
-          "dimensionId": "technology",
-          "dimensionName": "技术",
-          "id": "open_weights",
-          "name": "开放权重",
-          "entityIds": [],
-          "provenance": "claim_assertion",
-          "assertionId": ""
-        }
-      ],
-      "sourceUrl": "https://techcrunch.com/2026/08/28/open-weight-ai-companies-are-the-valleys-hottest-acquisition-targets",
-      "entityIds": [
-        "EN-8d4321d936320802",
-        "EN-7f871cbf905f6e0c"
       ]
     },
     {

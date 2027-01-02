@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2027-01-01",
-    "currentDate": "2027-01-01",
-    "eventCount": 4821,
+    "latestDataDate": "2027-01-02",
+    "currentDate": "2027-01-02",
+    "eventCount": 4827,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -233,7 +233,7 @@
       "HW-dca442211b264bbe"
     ],
     "firstSeen": "2026-01-12",
-    "lastSeen": "2027-01-01"
+    "lastSeen": "2027-01-02"
   },
   "events": [
     {
@@ -23372,7 +23372,7 @@
     },
     {
       "id": "EV-508c7b8df14f86c9",
-      "dataDate": "2027-01-01",
+      "dataDate": "2027-01-02",
       "date": "2026-12-30",
       "updatedDate": "2026-12-30",
       "eventType": "deployment",
@@ -25288,7 +25288,9 @@
         {
           "name": "Halos for Robotics",
           "type": "产品/服务",
-          "ownerNames": []
+          "ownerNames": [
+            "NVIDIA"
+          ]
         }
       ],
       "sourceUrl": "https://ithome.com/0/967/212.htm",
@@ -26686,6 +26688,8 @@
         "EV-8a91e14f37d32b4d",
         "EV-31782f0824ae1db1",
         "EV-3c51bcb5e99d2b68",
+        "EV-bd7d64f9f9e3ff95",
+        "EV-01919434ae70b0db",
         "EV-01f2b125844de734",
         "EV-5ed60b6f14a05b3e",
         "EV-7a1e31407a718ba8",
@@ -26724,7 +26728,7 @@
         "EN-6fcba5d96a4fadfd"
       ],
       "firstSeen": "2026-02-17",
-      "lastSeen": "2026-12-11"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "EN-1032f7a4df33f629",
@@ -27948,7 +27952,7 @@
         "EN-b9db1ff13ae8496e"
       ],
       "firstSeen": "2022-10-01",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "EN-3b39ea849059759f",
@@ -28245,6 +28249,7 @@
         "canonical"
       ],
       "eventIds": [
+        "EV-6b668e4655192209",
         "EV-539adb21726a8de9",
         "EV-77f790b4daa1a2c8",
         "EV-a3a24523e3cec646",
@@ -28265,7 +28270,6 @@
         "EV-65154e5eb49c218b",
         "EV-89cbf15ddbd98a05",
         "EV-7c8a2573ab3781e9",
-        "EV-6b668e4655192209",
         "EV-ab0d2f95a9a76c3e",
         "EV-3a4ba26375b45669",
         "EV-a3de7b1a00fbf8a9",
@@ -28675,7 +28679,7 @@
         "EN-171fa23d27b5894b"
       ],
       "firstSeen": "2025-03-18",
-      "lastSeen": "2027-01-01"
+      "lastSeen": "2027-01-02"
     },
     {
       "id": "EN-0d049cd1e9f619f9",
@@ -28932,14 +28936,14 @@
     {
       "id": "HWC-09a5c6ab3383a14f",
       "snapshotKey": "09a5c6ab3383a14f",
-      "snapshotId": "HWS-0511ef103efb2eb2",
+      "snapshotId": "HWS-5ca202f4053783cc",
       "eventId": "EV-508c7b8df14f86c9",
       "eventIds": [
         "EV-508c7b8df14f86c9",
         "EV-470c66c0e334794e"
       ],
-      "dataDate": "2027-01-01",
-      "date": "2027-01-01",
+      "dataDate": "2027-01-02",
+      "date": "2027-01-02",
       "title": "OpenAI",
       "subject": "OpenAI",
       "productNames": [],
@@ -28952,12 +28956,21 @@
         "shipment_deployment": {
           "metric_value": "",
           "unit": "",
-          "fact_ref": "HWF-a49edb14fb7fba70"
+          "fact_ref": "HWF-153280089fc0afb7"
         }
       },
       "factCount": 1,
-      "snapshotCount": 3,
+      "snapshotCount": 4,
       "changes": [
+        {
+          "date": "2027-01-02",
+          "previousDate": "2027-01-01",
+          "snapshotId": "HWS-5ca202f4053783cc",
+          "previousSnapshotId": "HWS-0511ef103efb2eb2",
+          "changedFacts": [
+            "shipment_deployment"
+          ]
+        },
         {
           "date": "2027-01-01",
           "previousDate": "2026-12-31",
@@ -28980,8 +28993,8 @@
       "capacityFacts": [],
       "supplyFacts": [
         {
-          "data_date": "2027-01-01",
-          "hardware_fact_id": "HWF-a49edb14fb7fba70",
+          "data_date": "2027-01-02",
+          "hardware_fact_id": "HWF-153280089fc0afb7",
           "fact_type": "shipment_deployment",
           "observed_at": "2026-12-30",
           "subject_entity_id": "EN-7d3194f79e645c42",
@@ -28995,11 +29008,11 @@
           "event_refs": [
             "EV-508c7b8df14f86c9"
           ],
-          "claim_ref": "CL-69523045cc7afd1f",
+          "claim_ref": "CL-092602789087386e",
           "source_refs": [
             "SA-01dc2fbb73ae87e1"
           ],
-          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2027-01-01/hardware-facts.json"
+          "bundle_path": "01-SiteV2/content/11-databases/data-center-v4/2027-01-02/hardware-facts.json"
         }
       ],
       "specificationFacts": [],

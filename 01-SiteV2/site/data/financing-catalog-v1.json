@@ -5,17 +5,17 @@
     "site_version": "SITE-V4.6.1-research-retirement",
     "column_version": "FUNDING-INSIGHT-V1.5.0-china-market",
     "taxonomy_version": "AI-FUNDING-TAGS-1.0",
-    "latest_date": "2027-01-01",
-    "last_checked_date": "2027-01-01",
+    "latest_date": "2027-01-02",
+    "last_checked_date": "2027-01-02",
     "latest_financing_date": "2026-12-30",
-    "generated_at": "2027-01-01T02:49:49.565Z",
-    "card_count": 831,
+    "generated_at": "2027-01-02T00:52:20.948Z",
+    "card_count": 833,
     "china_market_card_count": 176,
     "duplicate_rounds_removed": 32,
     "automatic_publication": true,
     "translation_registry": {
       "schema_version": "PUBLIC-ZH-TRANSLATION-V1.0",
-      "generated_at": "2027-01-01T02:50:48.729Z"
+      "generated_at": "2027-01-02T00:53:41.453Z"
     },
     "market_category_framework": {
       "name": "观澜 AI 融资分类",
@@ -35,11 +35,11 @@
         }
       ]
     },
-    "event_count": 886,
+    "event_count": 888,
     "aggregation_strategy": "reviewed_funding_subject",
     "scope": "all_ai_financing_except_embodied_and_robotics",
     "excluded_count": 115,
-    "pending_classification_count": 26,
+    "pending_classification_count": 27,
     "pending_publication_count": 71
   },
   "taxonomy": {
@@ -1560,6 +1560,614 @@
       },
       "source_card_ids": [
         "FI-a8dc7c8c0d085132"
+      ]
+    },
+    {
+      "schema_version": "FUNDING-INSIGHT-V1.3",
+      "funding_insight_id": "FI-fcaa129367de61c8",
+      "triggered_by_event_id": "EV-8c050326ade534f3",
+      "as_of_date": "2027-01-02",
+      "company": {
+        "entity_id": "EN-777afcc699708475",
+        "name": "Sharon AI Holdings Inc.",
+        "full_name": "Sharon AI Holdings Inc.",
+        "website": "www.sharonai.com",
+        "summary": "Sharon AI 是一家在澳大利亚和新西兰运营的全球 Neocloud，通过 AI Factory 平台及托管合作伙伴提供可信的主权 AI 基础设施，支持从模型训练到推理和智能体 AI 的算力需求。",
+        "headquarters": "德克萨斯州奥斯汀",
+        "founders": [
+          {
+            "name": "James Manning",
+            "role": "联合创始人兼首席执行官",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-e42866c8f4ea0d68",
+                "quote": "said James Manning, Co-Founder and Chief Executive Officer of Sharon AI.",
+                "source_content_hash": "8e8a6a1b720e2edfbdb306990dd827786cd7fedc9057779b08930a9a59724813",
+                "quote_hash": "f1954060fc6054ac9629393c09aee43d63d470eded058120225b0db602d4b041"
+              }
+            ],
+            "entity_id": null
+          }
+        ],
+        "team_size": {
+          "value": "",
+          "observed_at": "",
+          "evidence_refs": []
+        },
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-e42866c8f4ea0d68",
+            "quote": "Sharon AI Holdings Inc. (NASDAQ: SHAZ) (\"Sharon AI\" or the \"Company\"), a global Neocloud with Australian and New Zealand operations delivering trusted AI infrastructure",
+            "source_content_hash": "8e8a6a1b720e2edfbdb306990dd827786cd7fedc9057779b08930a9a59724813",
+            "quote_hash": "8b9fdaff758b64b94bce5f95d6e6400365715d4451c2cb92fc3be65173bf0fe0"
+          },
+          {
+            "source_id": "FISRC-782fd93e844a113c",
+            "quote": "Sharon AI (NASDAQ: SHAZ) is a leading Australian neocloud expanding access to artificial intelligence through trusted, secure and sovereign AI infrastructure.",
+            "source_content_hash": "9fd597807e12c48a",
+            "quote_hash": "5e44b5079c4a6edb92e48b71347801a0b976401e1e53b09e0051d2b6f0377c69"
+          }
+        ],
+        "application_entity_id": "EN-777afcc699708475",
+        "canonical_entity_consistent": false
+      },
+      "financing": {
+        "round": "战略融资",
+        "amount": "$330 million",
+        "total_raised": "",
+        "announced_at": "2026-12-30",
+        "investor_disclosure_status": "disclosed",
+        "investors": [
+          {
+            "name": "Oaktree Capital Management, L.P.",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-e42866c8f4ea0d68",
+                "quote": "Funds and accounts managed by Oaktree Capital Management, L.P. (\"Oaktree\"), including funds and accounts within Oaktree's Value Opportunities investment strategy, anchor the financing alongside other existing institutional investors",
+                "source_content_hash": "8e8a6a1b720e2edfbdb306990dd827786cd7fedc9057779b08930a9a59724813",
+                "quote_hash": "bb41765998dc14cf1ac2046d2532a57f7b083c25776355fd14921b87c52195bf"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-b1218bea285ce2"
+          }
+        ],
+        "other_round_investors": [],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-e42866c8f4ea0d68",
+            "quote": "today announced that it has entered into a securities purchase agreement for a US$330 million strategic financing.",
+            "source_content_hash": "8e8a6a1b720e2edfbdb306990dd827786cd7fedc9057779b08930a9a59724813",
+            "quote_hash": "91fc4793ebe94899c0ce1bcda8df608bddf5b1d308203be9951fcc972eb0333a"
+          }
+        ],
+        "round_code": "strategic",
+        "round_original": "战略融资",
+        "amount_original": "$330 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 330000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "3.3 亿美元"
+        },
+        "total_raised_original": "",
+        "total_raised_normalized": {
+          "currency": "",
+          "value": null,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "undisclosed",
+          "display_zh": ""
+        },
+        "risk_markers": [],
+        "disclosures": [
+          {
+            "event_id": "EV-8c050326ade534f3",
+            "round_original": "战略融资",
+            "amount": "$330 million",
+            "announced_at": "2026-12-30",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-e42866c8f4ea0d68",
+                "quote": "today announced that it has entered into a securities purchase agreement for a US$330 million strategic financing.",
+                "source_content_hash": "8e8a6a1b720e2edfbdb306990dd827786cd7fedc9057779b08930a9a59724813",
+                "quote_hash": "91fc4793ebe94899c0ce1bcda8df608bddf5b1d308203be9951fcc972eb0333a"
+              }
+            ]
+          }
+        ],
+        "disclosure_status": "disclosed",
+        "cumulative_amount": {
+          "original": "",
+          "normalized": {
+            "currency": "",
+            "value": null,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "undisclosed",
+            "display_zh": ""
+          },
+          "basis": "known_rounds_only",
+          "known_round_totals": [
+            {
+              "currency": "USD",
+              "value": 330000000,
+              "min_value": null,
+              "max_value": null,
+              "unit": "base",
+              "round_count": 1,
+              "status": "exact",
+              "display_zh": "3.3 亿美元"
+            }
+          ],
+          "historical_round_count": 1
+        },
+        "current_source_ids": [
+          "FISRC-e42866c8f4ea0d68"
+        ]
+      },
+      "products": [
+        {
+          "name": "AI Factory 平台",
+          "description": "通过 AI Factory 平台及托管合作伙伴提供可扩展的主权 AI 基础设施，支持组织构建、训练和运行 AI，覆盖模型训练、推理及智能体 AI。",
+          "target_customers": "全球组织，包括 AI 平台、企业和政府机构",
+          "features": [
+            "主权 AI 基础设施",
+            "覆盖模型训练到推理和智能体 AI",
+            "依托托管合作伙伴扩展算力"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-e42866c8f4ea0d68",
+              "quote": "With its AI Factory platform and world-class ecosystem of technology and co-location partners, Sharon AI expands access to the scalable capabilities organizations need to build, train and run AI, from model training through to inference and agentic AI.",
+              "source_content_hash": "8e8a6a1b720e2edfbdb306990dd827786cd7fedc9057779b08930a9a59724813",
+              "quote_hash": "ecb358d0128418daa85d8719796d57b0cf284d35b2761a45e31b857cdf3d6330"
+            }
+          ],
+          "entity_id": null
+        },
+        {
+          "name": "AI 云服务",
+          "description": "在澳大利亚的 AI 基础设施上部署云计算解决方案，提供 GPU 算力云服务。",
+          "target_customers": "全球 AI 平台、企业及政府机构",
+          "features": [
+            "五年期云计算服务协议",
+            "部署 NVIDIA Blackwell Ultra B300 GPU",
+            "在澳大利亚提供主权 AI 算力"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-782fd93e844a113c",
+              "quote": "Sharon AI expects to deploy cloud computing solutions across its AI infrastructure in Australia.",
+              "source_content_hash": "9fd597807e12c48a",
+              "quote_hash": "34d27b7f2ec7715d3e87cee661a12bf00938353cb0922a533d761dafc9f0be53"
+            },
+            {
+              "source_id": "FISRC-782fd93e844a113c",
+              "quote": "The initial deployment under this agreement is expected to utilize 2,048 NVIDIA Blackwell Ultra B300 GPUs.",
+              "source_content_hash": "9fd597807e12c48a",
+              "quote_hash": "41bf807a542b79acb7faddec7f69ad93d2fa7b5af7120d8528203f991b1912a7"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "customers": [
+        {
+          "name": "全球人工智能平台（未具名）",
+          "industry": "",
+          "use_case": "五年期云计算服务协议，在澳大利亚 AI 基础设施上部署云计算解决方案",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-782fd93e844a113c",
+              "quote": "it has entered into a five-year cloud computing service agreement with a global artificial intelligence (\"AI\") platform. The agreement has a total contract value of US$373 million over its five-year term.",
+              "source_content_hash": "9fd597807e12c48a",
+              "quote_hash": "bd585dd3982684b150362d8f8f5b7cc344b6686d94decd61114cc93a6f54ef57"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "comparisons": [],
+      "metrics": [
+        {
+          "label": "本轮战略融资金额",
+          "value": "US$330 million",
+          "observed_at": "2026-12-30",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-e42866c8f4ea0d68",
+              "quote": "it has entered into a securities purchase agreement for a US$330 million strategic financing.",
+              "source_content_hash": "8e8a6a1b720e2edfbdb306990dd827786cd7fedc9057779b08930a9a59724813",
+              "quote_hash": "b0f57a35d5de170b50393b46182eb995d569ccb683fd00e5f960ddca2511f326"
+            }
+          ]
+        },
+        {
+          "label": "对 Barry AI 可转换优先票据投资额",
+          "value": "US$100 million",
+          "observed_at": "2026-12-30",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-e42866c8f4ea0d68",
+              "quote": "Sharon AI has agreed to purchase US$100 million of convertible senior notes from Stark Focus Group, Inc.",
+              "source_content_hash": "8e8a6a1b720e2edfbdb306990dd827786cd7fedc9057779b08930a9a59724813",
+              "quote_hash": "77b492b876ffae8425df84b01167c0c5e4324645d512b08e959de654df390cba"
+            }
+          ]
+        },
+        {
+          "label": "五年期 AI 云服务协议总合同价值",
+          "value": "US$373 million",
+          "observed_at": "2026-08-04",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-782fd93e844a113c",
+              "quote": "The agreement has a total contract value of US$373 million over its five-year term.",
+              "source_content_hash": "9fd597807e12c48a",
+              "quote_hash": "8460d29bdc5f3e82073cc041cfc67669f1781df9d76a368907c0fb6eb7e430cb"
+            }
+          ]
+        },
+        {
+          "label": "已签约终端客户容量",
+          "value": "120MW",
+          "observed_at": "2026-08-04",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-782fd93e844a113c",
+              "quote": "Sharon AI's total AI Factory capacity remains at 132 megawatts (MW) but has now contracted a total of 120MW to end customers.",
+              "source_content_hash": "9fd597807e12c48a",
+              "quote_hash": "16562e4ca4568130fd176efa2e8c63d0c366e562b81fb6788a9fbee23a124426"
+            }
+          ]
+        },
+        {
+          "label": "AI Factory 平台 GPU 升级目标",
+          "value": "从 62,000 升级至 64,000 块 NVIDIA GPU（2027 年中）",
+          "observed_at": "2026-08-04",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-782fd93e844a113c",
+              "quote": "The Company will upgrade from 62,000 to 64,000 NVIDIA GPUs across its AI Factory platform by mid-2027.",
+              "source_content_hash": "9fd597807e12c48a",
+              "quote_hash": "2d1b548aa62abd24e781fb0956195c1a5f4f2f755d26ede5233efcf0666cdf73"
+            }
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "speaker": "James Manning",
+          "quote": "We are grateful to our investors for their continued support. With this financing, we look forward to accelerating the equipment orders and deployment for the first 80 MW at Albury",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-e42866c8f4ea0d68",
+              "quote": "We are grateful to our investors for their continued support. With this financing, we look forward to accelerating the equipment orders and deployment for the first 80 MW at Albury",
+              "source_content_hash": "8e8a6a1b720e2edfbdb306990dd827786cd7fedc9057779b08930a9a59724813",
+              "quote_hash": "699ec656fdff2189810855aea55046b26d6002ddfb814e917b131c96ae7a499c"
+            }
+          ]
+        },
+        {
+          "speaker": "James Manning",
+          "quote": "Demand for GPU compute continues to outpace supply, and we are accelerating deployments across Australia and New Zealand.",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-e42866c8f4ea0d68",
+              "quote": "Demand for GPU compute continues to outpace supply, and we are accelerating deployments across Australia and New Zealand.",
+              "source_content_hash": "8e8a6a1b720e2edfbdb306990dd827786cd7fedc9057779b08930a9a59724813",
+              "quote_hash": "9d960b7f4598ea68fcd9a4a44eb6d46463d6981e24ab3d326909eaf5032987a2"
+            }
+          ]
+        }
+      ],
+      "analysis": {
+        "investment_rationale": [],
+        "capital_judgment": "本轮 3.3 亿美元战略融资的核心变量是 Sharon AI 能否在 Albury Technology Park 首个 80 MW 项目上完成长周期设备采购与部署，并将已签约的 GPU 算力容量转化为收入。已验证信号包括：公司已签署五年期、总合同价值 3.73 亿美元的 AI 云服务协议，AI Factory 平台已签约 120MW 终端客户容量，并计划在 2027 年中将 GPU 规模从 62,000 块升级至 64,000 块。证据边界在于：本轮融资预计 2027 年 1 月初交割，尚需满足惯例交割条件；Albury 首个 80 MW 数据中心容量预计 2027 年下半年才可投入服务；公司未披露累计融资总额，且 2027 年约 184 MW 可售 GPU 容量及收入爬坡均为前瞻性表述，尚未验证。",
+        "validated_signals": [
+          "已签署五年期 AI 云服务协议，总合同价值 3.73 亿美元，预计 2027 年第一季度开始确认收入",
+          "AI Factory 平台总容量 132MW，其中已签约终端客户容量 120MW",
+          "计划在 2027 年中将 AI Factory 平台 GPU 规模从 62,000 块升级至 64,000 块 NVIDIA GPU",
+          "已同意以 1 亿美元购买 Barry AI 的可转换优先票据，该金额计入 Barry AI 当日宣布的 1.8 亿美元初始融资"
+        ],
+        "risks": [
+          "本轮融资预计 2027 年 1 月初交割，尚需满足惯例交割条件，资金到位存在不确定性",
+          "Albury 首个 80 MW 数据中心容量预计 2027 年下半年才可投入服务，设备采购、建设与电力供应可能延迟",
+          "2027 年约 184 MW 可售 GPU 容量、收入爬坡及 2027 年中 64,000 块 GPU 部署目标均为前瞻性表述，尚未验证",
+          "公司未披露累计融资总额，且本轮融资依赖 Barry AI 自行融资建设设施，合作方执行情况影响项目进度"
+        ],
+        "sector": "AI 云与算力服务",
+        "investment_thesis": {
+          "statement": "本轮 3.3 亿美元战略融资的核心变量是 Sharon AI 能否在 Albury Technology Park 首个 80 MW 项目上完成长周期设备采购与部署，并将已签约的 GPU 算力容量转化为收入。已验证信号包括：公司已签署五年期、总合同价值 3.73 亿美元的 AI 云服务协议，AI Factory 平台已签约 120MW 终端客户容量，并计划在 2027 年中将 GPU 规模从 62,000 块升级至 64,000 块。证据边界在于：本轮融资预计 2027 年 1 月初交割，尚需满足惯例交割条件；Albury 首个 80 MW 数据中心容量预计 2027 年下半年才可投入服务；公司未披露累计融资总额，且 2027 年约 184 MW 可售 GPU 容量及收入爬坡均为前瞻性表述，尚未验证。",
+          "evidence_signals": [
+            "已签署五年期 AI 云服务协议，总合同价值 3.73 亿美元，预计 2027 年第一季度开始确认收入",
+            "AI Factory 平台总容量 132MW，其中已签约终端客户容量 120MW",
+            "计划在 2027 年中将 AI Factory 平台 GPU 规模从 62,000 块升级至 64,000 块 NVIDIA GPU",
+            "已同意以 1 亿美元购买 Barry AI 的可转换优先票据，该金额计入 Barry AI 当日宣布的 1.8 亿美元初始融资"
+          ],
+          "risks": [
+            "本轮融资预计 2027 年 1 月初交割，尚需满足惯例交割条件，资金到位存在不确定性",
+            "Albury 首个 80 MW 数据中心容量预计 2027 年下半年才可投入服务，设备采购、建设与电力供应可能延迟",
+            "2027 年约 184 MW 可售 GPU 容量、收入爬坡及 2027 年中 64,000 块 GPU 部署目标均为前瞻性表述，尚未验证",
+            "公司未披露累计融资总额，且本轮融资依赖 Barry AI 自行融资建设设施，合作方执行情况影响项目进度"
+          ],
+          "institutional_rationale_status": "not_disclosed"
+        }
+      },
+      "entity_links": [
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "AI Factory 平台",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "AI 云服务",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "founded_by",
+          "target_kind": "person",
+          "research_name": "James Manning",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Oaktree Capital Management, L.P.",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "public_customer_case",
+          "target_kind": "organization",
+          "research_name": "全球人工智能平台（未具名）",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        }
+      ],
+      "funding_history": [
+        {
+          "event_id": "EV-8c050326ade534f3",
+          "date": "2026-12-30",
+          "title": "Sharon AI 宣布为 Albury Technology Park 首个 80 MW 项目完成超额认购的 3.3 亿美元战略融资",
+          "amount": "$330 million",
+          "source_refs": [
+            "SA-1ad0414f5989f9b4"
+          ]
+        }
+      ],
+      "research_sources": [
+        {
+          "source_id": "FISRC-e42866c8f4ea0d68",
+          "source_url": "https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html",
+          "title": "Sharon AI 宣布为 Albury Technology Park 首个 80 MW 项目完成超额认购的 3.3 亿美元战略融资",
+          "publisher": "www.prnewswire.com",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2027-01-02T00:21:01.025Z",
+          "content_hash": "8e8a6a1b720e2edfbdb306990dd827786cd7fedc9057779b08930a9a59724813",
+          "source_artifact_id": "SA-1ad0414f5989f9b4",
+          "raw_id": "RAW-1d669eebbdb95c99",
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-782fd93e844a113c",
+          "source_url": "https://www.finanznachrichten.de/nachrichten-2026-08/69210456-sharon-ai-holdings-inc-sharon-ai-announces-us-dollar-373m-five-year-ai-cloud-service-agreement-008.htm",
+          "title": "Sharon AI Holdings Inc.: Sharon AI Announces US$373m Five-Year AI Cloud Service Agreement",
+          "publisher": "finanznachrichten.de",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2027-01-02T00:51:46.643Z",
+          "content_hash": "9fd597807e12c48a",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "unverified"
+        }
+      ],
+      "model_provenance": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "attempts": 2,
+        "prompt_version": "FUNDING-INSIGHT-DEEPSEEK-V1.8",
+        "generated_at": "2027-01-02T00:52:08.944Z"
+      },
+      "auto_publish_gate": {
+        "passed": true,
+        "problems": [],
+        "gate_version": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1"
+      },
+      "publication_status": "auto_published",
+      "published_at": "2027-01-02T00:52:08.944Z",
+      "customer_research": {
+        "status": "verified_customers_found",
+        "verified_customer_count": 1,
+        "searched_source_count": 2
+      },
+      "entity_link_coverage": {
+        "products": {
+          "linked": 0,
+          "total": 2,
+          "unresolved_names": [
+            "AI Factory 平台",
+            "AI 云服务"
+          ]
+        },
+        "founders": {
+          "linked": 0,
+          "total": 1,
+          "unresolved_names": [
+            "James Manning"
+          ]
+        }
+      },
+      "source_event_ids": [
+        "EV-8c050326ade534f3"
+      ],
+      "aggregation": {
+        "key": "EN-777afcc699708475|strategic|USD:exact:330000000:::|2026-12-30",
+        "event_count": 1,
+        "strategy": "reviewed_funding_subject",
+        "subject_id": "EN-777afcc699708475",
+        "source_card_count": 1
+      },
+      "historical_rounds": [
+        {
+          "funding_insight_id": "FI-fcaa129367de61c8",
+          "event_ids": [
+            "EV-8c050326ade534f3"
+          ],
+          "round": "战略融资",
+          "round_code": "strategic",
+          "round_original": "战略融资",
+          "amount_original": "$330 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 330000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "3.3 亿美元"
+          },
+          "announced_at": "2026-12-30",
+          "disclosure_status": "disclosed",
+          "is_summary": false,
+          "counts_toward_known_total": true,
+          "is_current": true,
+          "investors": [
+            {
+              "name": "Oaktree Capital Management, L.P.",
+              "role": "本轮参投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-e42866c8f4ea0d68",
+                  "quote": "Funds and accounts managed by Oaktree Capital Management, L.P. (\"Oaktree\"), including funds and accounts within Oaktree's Value Opportunities investment strategy, anchor the financing alongside other existing institutional investors",
+                  "source_content_hash": "8e8a6a1b720e2edfbdb306990dd827786cd7fedc9057779b08930a9a59724813",
+                  "quote_hash": "bb41765998dc14cf1ac2046d2532a57f7b083c25776355fd14921b87c52195bf"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-b1218bea285ce2"
+            }
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-e42866c8f4ea0d68",
+              "quote": "today announced that it has entered into a securities purchase agreement for a US$330 million strategic financing.",
+              "source_content_hash": "8e8a6a1b720e2edfbdb306990dd827786cd7fedc9057779b08930a9a59724813",
+              "quote_hash": "91fc4793ebe94899c0ce1bcda8df608bddf5b1d308203be9951fcc972eb0333a"
+            }
+          ]
+        }
+      ],
+      "market_scope": {
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "china_market_basis": [],
+        "source_registry_ids": []
+      },
+      "product_form": {
+        "id": "compute",
+        "name": "算力服务",
+        "dimension": "financing_product_form"
+      },
+      "market_category": {
+        "id": "compute",
+        "name": "AI 算力与芯片",
+        "dimension": "financing_sector"
+      },
+      "market_subcategory": {
+        "id": "compute-cloud",
+        "name": "AI 云与算力服务",
+        "dimension": "financing_subsector"
+      },
+      "market_application": null,
+      "links": {
+        "company": "",
+        "relation_map": "",
+        "funding_event": "data-center.html?view=events&detail=event&id=EV-8c050326ade534f3"
+      },
+      "translations": {
+        "zh-CN": {
+          "company.headquarters": {
+            "text": "德克萨斯州奥斯汀",
+            "source_hash": "517ca0346abb52f0f56a3d2c29b336063ce82a8c87039a51e0d78606f7adbd62",
+            "provider": "deepseek",
+            "model": "deepseek-v4-flash",
+            "translated_at": "2026-08-14T07:17:30.471Z",
+            "status": "translated"
+          },
+          "products[1].features[1]": {
+            "text": "部署 NVIDIA Blackwell Ultra B300 GPU",
+            "source_hash": "db2a87e896751d4c2f3d9d479f28f5eb97dce2de1a39b25fed91e28492ff3bcd",
+            "provider": "deepseek",
+            "model": "deepseek-flash",
+            "translated_at": "2027-01-02T00:53:41.453Z",
+            "status": "translated"
+          },
+          "metrics[4].label": {
+            "text": "AI Factory 平台 GPU 升级目标",
+            "source_hash": "eb34584d731c5ad545d6a3b7a283c73e2f8f78b0175cc5356793a7c4a51221a4",
+            "provider": "deepseek",
+            "model": "deepseek-flash",
+            "translated_at": "2027-01-02T00:53:41.453Z",
+            "status": "translated"
+          }
+        }
+      },
+      "financing_tags": {
+        "version": "AI-FUNDING-TAGS-1.0",
+        "scope": "included",
+        "status": "classified",
+        "sector": {
+          "id": "compute",
+          "name": "AI 算力与芯片"
+        },
+        "subsector": {
+          "id": "compute-cloud",
+          "name": "AI 云与算力服务"
+        },
+        "product_form": {
+          "id": "compute",
+          "name": "算力服务"
+        },
+        "customers": [
+          {
+            "id": "business",
+            "name": "企业"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-e42866c8f4ea0d68",
+            "quote": "Sharon AI Holdings Inc. (NASDAQ: SHAZ) (\"Sharon AI\" or the \"Company\"), a global Neocloud with Australian and New Zealand operations delivering trusted AI infrastructure"
+          },
+          {
+            "source_id": "FISRC-e42866c8f4ea0d68",
+            "quote": "With its AI Factory platform and world-class ecosystem of technology and co-location partners, Sharon AI expands access to the scalable capabilities organizations need to build, train and run AI, from model training through to inference and agentic AI."
+          },
+          {
+            "source_id": "FISRC-782fd93e844a113c",
+            "quote": "Sharon AI expects to deploy cloud computing solutions across its AI infrastructure in Australia."
+          }
+        ],
+        "rationale": "Sharon AI 以 Neocloud 与 AI Factory 平台向企业提供训练到推理的 AI 云算力服务。"
+      },
+      "source_card_ids": [
+        "FI-fcaa129367de61c8"
       ]
     },
     {
@@ -3448,6 +4056,807 @@
       },
       "source_card_ids": [
         "FI-0b92240ae6aa74d5"
+      ]
+    },
+    {
+      "schema_version": "FUNDING-INSIGHT-V1.3",
+      "funding_insight_id": "FI-6a36d79878984ce7",
+      "triggered_by_event_id": "EV-5d97eb5d1c335627",
+      "as_of_date": "2027-01-02",
+      "company": {
+        "entity_id": "EN-7b398c310869c4b8",
+        "name": "Plaud",
+        "full_name": "Plaud",
+        "website": "plaud.ai",
+        "summary": "Plaud 开发 AI 语音记录硬件及配套软件，用于采集面对面交谈、电话和会议内容，并转化为可搜索的转录、摘要和结构化信息。",
+        "headquarters": "美国加利福尼亚州旧金山",
+        "founders": [
+          {
+            "name": "Nathan Xu",
+            "role": "创始人",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-0d8f6985063b14bd",
+                "quote": "founded by serial entrepreneur Nathan Xu and manufacturing expert Charles Liu",
+                "source_content_hash": "adb5df3c04e20f8c481478c5a4fefb795fb37910720fd945e36e87e357979f95",
+                "quote_hash": "26d85d7c5a194b9870eaacccef4d5379988dabfeee760532214270c5b487caf6"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Charles Liu",
+            "role": "创始人",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-0d8f6985063b14bd",
+                "quote": "founded by serial entrepreneur Nathan Xu and manufacturing expert Charles Liu",
+                "source_content_hash": "adb5df3c04e20f8c481478c5a4fefb795fb37910720fd945e36e87e357979f95",
+                "quote_hash": "26d85d7c5a194b9870eaacccef4d5379988dabfeee760532214270c5b487caf6"
+              }
+            ],
+            "entity_id": null
+          }
+        ],
+        "team_size": {
+          "value": "242",
+          "observed_at": "2026-12",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-908448152dcc7541",
+              "quote": "Employees\n242",
+              "source_content_hash": "c705b4c7110f3ac2",
+              "quote_hash": "c96b766d9ecd7926e4b4f68f7687b68da5ff357fe58f7ac5e9808763f4ce3894"
+            }
+          ]
+        },
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-3acc2687a642ba2f",
+            "quote": "San Francisco-based AI hardware startup Plaud has raised $73 million in Series A financing at a valuation exceeding $1 billion",
+            "source_content_hash": "ae70c55bea5f2158",
+            "quote_hash": "aaef437dee289cc83009b2a81bb310f7f1f535efce35df7f25e43da3bfe48b03"
+          },
+          {
+            "source_id": "FISRC-0d8f6985063b14bd",
+            "quote": "Plaud, a company specializing in AI-powered voice recording hardware, has successfully closed a $73 million Series A funding round.",
+            "source_content_hash": "adb5df3c04e20f8c481478c5a4fefb795fb37910720fd945e36e87e357979f95",
+            "quote_hash": "dc5ff13598d8ce32280baf05c8ea43f09a22b5dd4d4c54bf619a7e6b4bd4eb03"
+          }
+        ],
+        "application_entity_id": "EN-7b398c310869c4b8",
+        "canonical_entity_consistent": false
+      },
+      "financing": {
+        "round": "A轮",
+        "amount": "$73.0M",
+        "total_raised": "",
+        "announced_at": "2026-12-26",
+        "investor_disclosure_status": "disclosed",
+        "investors": [
+          {
+            "name": "Vertex Ventures",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-3acc2687a642ba2f",
+                "quote": "Investors include Vertex Ventures and Carbide Ventures.",
+                "source_content_hash": "ae70c55bea5f2158",
+                "quote_hash": "a954f14f490dba6a4831094e2bbdc315f2cef41bab97eec77abdb9a039d2c60a"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-674b00913fdd8d"
+          },
+          {
+            "name": "Carbide Ventures",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-3acc2687a642ba2f",
+                "quote": "Investors include Vertex Ventures and Carbide Ventures.",
+                "source_content_hash": "ae70c55bea5f2158",
+                "quote_hash": "a954f14f490dba6a4831094e2bbdc315f2cef41bab97eec77abdb9a039d2c60a"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-5c10e752282070"
+          }
+        ],
+        "other_round_investors": [],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-0d8f6985063b14bd",
+            "quote": "Plaud raised $73.0M (Series A) from Vertex Ventures, Carbide Ventures.",
+            "source_content_hash": "adb5df3c04e20f8c481478c5a4fefb795fb37910720fd945e36e87e357979f95",
+            "quote_hash": "da3e90085a64946aeaac99842db0003ca895820748c288b6eedcf55fb7c24c3e"
+          },
+          {
+            "source_id": "FISRC-3acc2687a642ba2f",
+            "quote": "Plaud has raised $73 million in Series A financing at a valuation exceeding $1 billion",
+            "source_content_hash": "ae70c55bea5f2158",
+            "quote_hash": "0f11f23c61c3d3ca87236159b3571bc8dc6f91b91f68c9350a30b2ec94aab81b"
+          }
+        ],
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount_original": "$73.0M",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 73000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "7300 万美元"
+        },
+        "total_raised_original": "",
+        "total_raised_normalized": {
+          "currency": "",
+          "value": null,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "undisclosed",
+          "display_zh": ""
+        },
+        "risk_markers": [],
+        "disclosures": [
+          {
+            "event_id": "EV-5d97eb5d1c335627",
+            "round_original": "A轮",
+            "amount": "$73.0M",
+            "announced_at": "2026-12-26",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-0d8f6985063b14bd",
+                "quote": "Plaud raised $73.0M (Series A) from Vertex Ventures, Carbide Ventures.",
+                "source_content_hash": "adb5df3c04e20f8c481478c5a4fefb795fb37910720fd945e36e87e357979f95",
+                "quote_hash": "da3e90085a64946aeaac99842db0003ca895820748c288b6eedcf55fb7c24c3e"
+              },
+              {
+                "source_id": "FISRC-3acc2687a642ba2f",
+                "quote": "Plaud has raised $73 million in Series A financing at a valuation exceeding $1 billion",
+                "source_content_hash": "ae70c55bea5f2158",
+                "quote_hash": "0f11f23c61c3d3ca87236159b3571bc8dc6f91b91f68c9350a30b2ec94aab81b"
+              }
+            ]
+          }
+        ],
+        "disclosure_status": "disclosed",
+        "cumulative_amount": {
+          "original": "",
+          "normalized": {
+            "currency": "",
+            "value": null,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "undisclosed",
+            "display_zh": ""
+          },
+          "basis": "known_rounds_only",
+          "known_round_totals": [
+            {
+              "currency": "USD",
+              "value": 73000000,
+              "min_value": null,
+              "max_value": null,
+              "unit": "base",
+              "round_count": 1,
+              "status": "exact",
+              "display_zh": "7300 万美元"
+            }
+          ],
+          "historical_round_count": 1
+        },
+        "current_source_ids": [
+          "FISRC-0d8f6985063b14bd",
+          "FISRC-3acc2687a642ba2f"
+        ]
+      },
+      "products": [
+        {
+          "name": "Plaud Note / Note Pro",
+          "description": "信用卡大小的录音设备，用于记录电话和会议，并接入同一套应用完成转录与摘要。",
+          "target_customers": "需要记录会议和电话的专业人士",
+          "features": [
+            "3 mm 信用卡大小",
+            "记录电话和会议",
+            "支持 112 种语言转录",
+            "与手机、网页和桌面端同一应用配合"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-366a4852f8ef4b57",
+              "quote": "The range runs from the 3 mm, credit card-sized Plaud Note and Note Pro, which record calls and meetings",
+              "source_content_hash": "4882c9753874cb3f",
+              "quote_hash": "7e4be86fe4032670c0db86198ebf9247906809e4bd843f273fdcf6e6da4cbd48"
+            },
+            {
+              "source_id": "FISRC-366a4852f8ef4b57",
+              "quote": "Every Plaud transcribes in 112 languages and works with the same app on phone, web and desktop.",
+              "source_content_hash": "4882c9753874cb3f",
+              "quote_hash": "3a3a1e0d745f6f07023c61c6207d5b1f8ae86cd3c5a17e7a0353d1a7e877baf2"
+            }
+          ],
+          "entity_id": null
+        },
+        {
+          "name": "Plaud 软件工作流",
+          "description": "与录音硬件配套的应用，将采集的音频转化为可搜索的转录、摘要和结构化信息，并支持导出与工作流工具。",
+          "target_customers": "使用 Plaud 录音设备的专业人士和企业客户",
+          "features": [
+            "转录",
+            "说话人识别",
+            "摘要",
+            "搜索与 AI 提问",
+            "导出与工作流工具"
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-8838f382248872ad",
+              "quote": "PLAUD combines dedicated recording hardware with transcription, speaker identification, summaries, search, AI questioning, export and workflow tools.",
+              "source_content_hash": "67d799e8116d582b",
+              "quote_hash": "3b6b3d47534992dcb4346ddeb4e20a939869f87546ca536792e84904edd1ef7d"
+            },
+            {
+              "source_id": "FISRC-3acc2687a642ba2f",
+              "quote": "Plaud develops recording devices that capture spoken conversations and convert them into searchable transcripts, summaries and structured information.",
+              "source_content_hash": "ae70c55bea5f2158",
+              "quote_hash": "b563738f531b71829cd1840b11dce2711e4cf53e8a425a0d45ef0eebddedc67a"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "customers": [
+        {
+          "name": "超过 8,000 家企业客户",
+          "industry": "以中小企业为主",
+          "use_case": "使用 Plaud 设备记录并整理业务交谈",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-0d8f6985063b14bd",
+              "quote": "The company also serves over 8,000 business clients, primarily small to medium-sized enterprises",
+              "source_content_hash": "adb5df3c04e20f8c481478c5a4fefb795fb37910720fd945e36e87e357979f95",
+              "quote_hash": "c089c47f696859eb245615da5ea7816a3f7864cf94856bf92cc183114751b798"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "comparisons": [
+        {
+          "name": "Otter.ai",
+          "product": "Otter.ai 转录与摘要软件",
+          "scenario": "会议转录和摘要",
+          "target_customer": "需要会议记录的专业人士",
+          "funding_summary": "",
+          "core_difference": "Plaud 以专用硬件采集面对面交谈，Otter.ai 是纯软件方案，无需额外硬件即可提供转录和摘要。",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-3acc2687a642ba2f",
+              "quote": "Plaud competes in a market where software-only alternatives can deliver similar transcription and summarization capabilities without requiring additional hardware.",
+              "source_content_hash": "ae70c55bea5f2158",
+              "quote_hash": "6f56175d286c3766c3a6e4b09a541f6feff75b8c4b22236b2045245932beda3c"
+            },
+            {
+              "source_id": "FISRC-0d8f6985063b14bd",
+              "quote": "software solutions from Otter.ai and Granola have also secured substantial funding",
+              "source_content_hash": "adb5df3c04e20f8c481478c5a4fefb795fb37910720fd945e36e87e357979f95",
+              "quote_hash": "ad748530559c31363318bd244cfb9c2a53ff1317615c2ddc08fee2e4354bfacf"
+            }
+          ],
+          "entity_id": null
+        },
+        {
+          "name": "Granola",
+          "product": "Granola 转录与摘要软件",
+          "scenario": "会议转录和摘要",
+          "target_customer": "需要会议记录的专业人士",
+          "funding_summary": "",
+          "core_difference": "Plaud 通过专用硬件采集面对面交谈，Granola 属于纯软件方案。",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-3acc2687a642ba2f",
+              "quote": "Plaud competes in a market where software-only alternatives can deliver similar transcription and summarization capabilities without requiring additional hardware.",
+              "source_content_hash": "ae70c55bea5f2158",
+              "quote_hash": "6f56175d286c3766c3a6e4b09a541f6feff75b8c4b22236b2045245932beda3c"
+            },
+            {
+              "source_id": "FISRC-0d8f6985063b14bd",
+              "quote": "software solutions from Otter.ai and Granola have also secured substantial funding",
+              "source_content_hash": "adb5df3c04e20f8c481478c5a4fefb795fb37910720fd945e36e87e357979f95",
+              "quote_hash": "ad748530559c31363318bd244cfb9c2a53ff1317615c2ddc08fee2e4354bfacf"
+            }
+          ],
+          "entity_id": null
+        },
+        {
+          "name": "Pocket",
+          "product": "手机安装式录音设备",
+          "scenario": "语音采集",
+          "target_customer": "需要记录交谈的用户",
+          "funding_summary": "",
+          "core_difference": "Pocket 提供手机安装式设备，Plaud 提供卡片式、可穿戴和耳机形态的专用录音硬件。",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-0d8f6985063b14bd",
+              "quote": "Competitors like Pocket offer similar phone-mounted devices",
+              "source_content_hash": "adb5df3c04e20f8c481478c5a4fefb795fb37910720fd945e36e87e357979f95",
+              "quote_hash": "4090d6997325e677025776ce6e30dcb52d66107195ff9eb2329de4f337037ed5"
+            },
+            {
+              "source_id": "FISRC-0d8f6985063b14bd",
+              "quote": "The company's product suite, including the card-like Plaud Note, the wearable NotePin, and the Plaud One earbuds",
+              "source_content_hash": "adb5df3c04e20f8c481478c5a4fefb795fb37910720fd945e36e87e357979f95",
+              "quote_hash": "4d43ccfab665b211b3971c5c594d981322f44529be2b920832430a644792894b"
+            }
+          ],
+          "entity_id": null
+        }
+      ],
+      "metrics": [
+        {
+          "label": "用户数",
+          "value": "超过 300 万",
+          "observed_at": "2026-12",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-0d8f6985063b14bd",
+              "quote": "Plaud reports a substantial user base, exceeding 3 million individuals",
+              "source_content_hash": "adb5df3c04e20f8c481478c5a4fefb795fb37910720fd945e36e87e357979f95",
+              "quote_hash": "6ce1245680f3b9a59d1bdecd30e5edb52ffc0a33c647a48f964c69a1ecd6794e"
+            }
+          ]
+        },
+        {
+          "label": "企业客户数",
+          "value": "超过 8,000",
+          "observed_at": "2026-12",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-0d8f6985063b14bd",
+              "quote": "The company also serves over 8,000 business clients",
+              "source_content_hash": "adb5df3c04e20f8c481478c5a4fefb795fb37910720fd945e36e87e357979f95",
+              "quote_hash": "15dbfcead576039d8715a5ba5f81848ba31df11e8aeec6529028d29d0c23364a"
+            }
+          ]
+        },
+        {
+          "label": "2024 年收入（未经审计）",
+          "value": "约 7,000 万美元",
+          "observed_at": "2024",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-0d8f6985063b14bd",
+              "quote": "Unaudited figures reveal revenue climbing from approximately $70 million in 2024 to $280 million in 2025",
+              "source_content_hash": "adb5df3c04e20f8c481478c5a4fefb795fb37910720fd945e36e87e357979f95",
+              "quote_hash": "317c1689e1782c64cb6a281979d9835effe5281be8b6c85076e1f6e10fd15eb8"
+            }
+          ]
+        },
+        {
+          "label": "2025 年收入（未经审计）",
+          "value": "约 2.8 亿美元",
+          "observed_at": "2025",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-0d8f6985063b14bd",
+              "quote": "Unaudited figures reveal revenue climbing from approximately $70 million in 2024 to $280 million in 2025",
+              "source_content_hash": "adb5df3c04e20f8c481478c5a4fefb795fb37910720fd945e36e87e357979f95",
+              "quote_hash": "317c1689e1782c64cb6a281979d9835effe5281be8b6c85076e1f6e10fd15eb8"
+            }
+          ]
+        },
+        {
+          "label": "本轮估值",
+          "value": "超过 10 亿美元",
+          "observed_at": "2026-12",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-3acc2687a642ba2f",
+              "quote": "Plaud has raised $73 million in Series A financing at a valuation exceeding $1 billion",
+              "source_content_hash": "ae70c55bea5f2158",
+              "quote_hash": "0f11f23c61c3d3ca87236159b3571bc8dc6f91b91f68c9350a30b2ec94aab81b"
+            }
+          ]
+        }
+      ],
+      "quotes": [
+        {
+          "speaker": "Nathan Xu",
+          "quote": "Plaud has raised $73 million in Series A financing at a valuation exceeding $1 billion",
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-3acc2687a642ba2f",
+              "quote": "Plaud has raised $73 million in Series A financing at a valuation exceeding $1 billion",
+              "source_content_hash": "ae70c55bea5f2158",
+              "quote_hash": "0f11f23c61c3d3ca87236159b3571bc8dc6f91b91f68c9350a30b2ec94aab81b"
+            }
+          ]
+        }
+      ],
+      "analysis": {
+        "investment_rationale": [],
+        "capital_judgment": "本轮资本押注的核心变量是：专用录音硬件能否在纯软件转录方案之外形成持续使用和订阅收入。已验证信号包括超过 300 万用户、超过 8,000 家企业客户，以及未经审计的 2024 至 2025 年收入增长；本轮以超过 10 亿美元估值完成 7,300 万美元融资。证据边界在于：2026 年约 5.6 亿美元销售是公司预测而非独立验证收入，硬件销售占收入约三分之二，订阅业务的留存和规模尚未披露，且录音同意与隐私接受度仍是商业约束。",
+        "validated_signals": [
+          "Plaud 报告用户数超过 300 万",
+          "Plaud 服务超过 8,000 家企业客户，主要为中小企业",
+          "未经审计收入从 2024 年约 7,000 万美元增至 2025 年约 2.8 亿美元",
+          "本轮 Series A 融资 7,300 万美元，估值超过 10 亿美元"
+        ],
+        "risks": [
+          "2026 年约 5.6 亿美元销售是公司预测，不是独立验证的年度收入或订阅 ARR",
+          "硬件销售约占收入三分之二，订阅服务的持续付费与留存尚未披露",
+          "纯软件方案无需额外硬件即可提供转录和摘要，专用设备需证明携带和购买的必要性",
+          "录音同意、隐私和社会接受度仍是商业挑战"
+        ],
+        "sector": "AI 耳机与录音穿戴",
+        "investment_thesis": {
+          "statement": "本轮资本押注的核心变量是：专用录音硬件能否在纯软件转录方案之外形成持续使用和订阅收入。已验证信号包括超过 300 万用户、超过 8,000 家企业客户，以及未经审计的 2024 至 2025 年收入增长；本轮以超过 10 亿美元估值完成 7,300 万美元融资。证据边界在于：2026 年约 5.6 亿美元销售是公司预测而非独立验证收入，硬件销售占收入约三分之二，订阅业务的留存和规模尚未披露，且录音同意与隐私接受度仍是商业约束。",
+          "evidence_signals": [
+            "Plaud 报告用户数超过 300 万",
+            "Plaud 服务超过 8,000 家企业客户，主要为中小企业",
+            "未经审计收入从 2024 年约 7,000 万美元增至 2025 年约 2.8 亿美元",
+            "本轮 Series A 融资 7,300 万美元，估值超过 10 亿美元"
+          ],
+          "risks": [
+            "2026 年约 5.6 亿美元销售是公司预测，不是独立验证的年度收入或订阅 ARR",
+            "硬件销售约占收入三分之二，订阅服务的持续付费与留存尚未披露",
+            "纯软件方案无需额外硬件即可提供转录和摘要，专用设备需证明携带和购买的必要性",
+            "录音同意、隐私和社会接受度仍是商业挑战"
+          ],
+          "institutional_rationale_status": "not_disclosed"
+        }
+      },
+      "entity_links": [
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "Plaud Note / Note Pro",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "product_of",
+          "target_kind": "product",
+          "research_name": "Plaud 软件工作流",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "founded_by",
+          "target_kind": "person",
+          "research_name": "Nathan Xu",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "founded_by",
+          "target_kind": "person",
+          "research_name": "Charles Liu",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Vertex Ventures",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "invested_in_round",
+          "target_kind": "organization",
+          "research_name": "Carbide Ventures",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "public_customer_case",
+          "target_kind": "organization",
+          "research_name": "超过 8,000 家企业客户",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "compared_with",
+          "target_kind": "organization",
+          "research_name": "Otter.ai",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "compared_with",
+          "target_kind": "organization",
+          "research_name": "Granola",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        },
+        {
+          "relation_type": "compared_with",
+          "target_kind": "organization",
+          "research_name": "Pocket",
+          "canonical_entity_id": null,
+          "canonical_name": ""
+        }
+      ],
+      "funding_history": [
+        {
+          "event_id": "EV-5d97eb5d1c335627",
+          "date": "2026-12-26",
+          "title": "Plaud 为 AI 语音采集设备获得 7300 万美元融资",
+          "amount": "$73.0M",
+          "source_refs": [
+            "SA-b96a02cedcf71589"
+          ]
+        }
+      ],
+      "research_sources": [
+        {
+          "source_id": "FISRC-0d8f6985063b14bd",
+          "source_url": "https://inforcapital.com/news/ai-recorder-maker-plaud-raises-73m-in-series-a-funding/",
+          "title": "Plaud 为 AI 语音采集设备获得 7300 万美元融资",
+          "publisher": "inforcapital.com",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2027-01-02T00:21:17.794Z",
+          "content_hash": "adb5df3c04e20f8c481478c5a4fefb795fb37910720fd945e36e87e357979f95",
+          "source_artifact_id": "SA-b96a02cedcf71589",
+          "raw_id": "RAW-eadc310f138f703d",
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-3acc2687a642ba2f",
+          "source_url": "https://techstartups.com/2026/12/22/startup-funding-news-today-december-22-2026-mujin-plaud-earendil-intalight-quantivly-more",
+          "title": "Startup Funding News Today, December 22, 2026: Mujin, Plaud, Earendil, Intalight, Quantivly &#038; More",
+          "publisher": "techstartups.com",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2027-01-02T00:51:46.599Z",
+          "content_hash": "ae70c55bea5f2158",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-908448152dcc7541",
+          "source_url": "https://quantlogix.ai/private-company/plaud",
+          "title": "Plaud Valuation 2027 — $1.0B · Stock Status | QuantLogix",
+          "publisher": "quantlogix.ai",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2027-01-02T00:51:47.390Z",
+          "content_hash": "c705b4c7110f3ac2",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "unverified"
+        },
+        {
+          "source_id": "FISRC-366a4852f8ef4b57",
+          "source_url": "https://plaud.se/en/products?sorting=bestseller",
+          "title": "PLAUD products in the Nordics | AI voice recorder",
+          "publisher": "plaud.se",
+          "source_class": "official_candidate",
+          "capture_method": "direct_fetch",
+          "captured_at": "2027-01-02T00:51:49.089Z",
+          "content_hash": "4882c9753874cb3f",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "unverified"
+        },
+        {
+          "source_id": "FISRC-8838f382248872ad",
+          "source_url": "https://www.linkedin.com/pulse/what-plaud-shows-ai-hardware-dedicated-device-must-earn-peter-lin-pwdwc",
+          "title": "Almost every AI hardware founder faces the same uncomfortable question: Why does this need to be a separate device? The user already carries a smartphone. The phone already has microphones.",
+          "publisher": "linkedin.com",
+          "source_class": "secondary",
+          "capture_method": "direct_fetch",
+          "captured_at": "2027-01-02T00:51:52.026Z",
+          "content_hash": "67d799e8116d582b",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "unverified"
+        }
+      ],
+      "model_provenance": {
+        "provider": "deepseek",
+        "model": "deepseek-flash",
+        "attempts": 1,
+        "prompt_version": "FUNDING-INSIGHT-DEEPSEEK-V1.8",
+        "generated_at": "2027-01-02T00:52:01.539Z"
+      },
+      "auto_publish_gate": {
+        "passed": true,
+        "problems": [],
+        "gate_version": "FUNDING-INSIGHT-AUTO-PUBLISH-GATE-V1.1"
+      },
+      "publication_status": "auto_published",
+      "published_at": "2027-01-02T00:52:01.539Z",
+      "customer_research": {
+        "status": "verified_customers_found",
+        "verified_customer_count": 1,
+        "searched_source_count": 5
+      },
+      "entity_link_coverage": {
+        "products": {
+          "linked": 0,
+          "total": 2,
+          "unresolved_names": [
+            "Plaud Note / Note Pro",
+            "Plaud 软件工作流"
+          ]
+        },
+        "founders": {
+          "linked": 0,
+          "total": 2,
+          "unresolved_names": [
+            "Charles Liu",
+            "Nathan Xu"
+          ]
+        }
+      },
+      "source_event_ids": [
+        "EV-5d97eb5d1c335627"
+      ],
+      "aggregation": {
+        "key": "EN-7b398c310869c4b8|series_a|USD:exact:73000000:::|2026-12-26",
+        "event_count": 1,
+        "strategy": "reviewed_funding_subject",
+        "subject_id": "EN-7b398c310869c4b8",
+        "source_card_count": 1
+      },
+      "historical_rounds": [
+        {
+          "funding_insight_id": "FI-6a36d79878984ce7",
+          "event_ids": [
+            "EV-5d97eb5d1c335627"
+          ],
+          "round": "A轮",
+          "round_code": "series_a",
+          "round_original": "A轮",
+          "amount_original": "$73.0M",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 73000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "7300 万美元"
+          },
+          "announced_at": "2026-12-26",
+          "disclosure_status": "disclosed",
+          "is_summary": false,
+          "counts_toward_known_total": true,
+          "is_current": true,
+          "investors": [
+            {
+              "name": "Vertex Ventures",
+              "role": "本轮参投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-3acc2687a642ba2f",
+                  "quote": "Investors include Vertex Ventures and Carbide Ventures.",
+                  "source_content_hash": "ae70c55bea5f2158",
+                  "quote_hash": "a954f14f490dba6a4831094e2bbdc315f2cef41bab97eec77abdb9a039d2c60a"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-674b00913fdd8d"
+            },
+            {
+              "name": "Carbide Ventures",
+              "role": "本轮参投",
+              "evidence_refs": [
+                {
+                  "source_id": "FISRC-3acc2687a642ba2f",
+                  "quote": "Investors include Vertex Ventures and Carbide Ventures.",
+                  "source_content_hash": "ae70c55bea5f2158",
+                  "quote_hash": "a954f14f490dba6a4831094e2bbdc315f2cef41bab97eec77abdb9a039d2c60a"
+                }
+              ],
+              "entity_id": null,
+              "institution_id": "INV-5c10e752282070"
+            }
+          ],
+          "evidence_refs": [
+            {
+              "source_id": "FISRC-0d8f6985063b14bd",
+              "quote": "Plaud raised $73.0M (Series A) from Vertex Ventures, Carbide Ventures.",
+              "source_content_hash": "adb5df3c04e20f8c481478c5a4fefb795fb37910720fd945e36e87e357979f95",
+              "quote_hash": "da3e90085a64946aeaac99842db0003ca895820748c288b6eedcf55fb7c24c3e"
+            },
+            {
+              "source_id": "FISRC-3acc2687a642ba2f",
+              "quote": "Plaud has raised $73 million in Series A financing at a valuation exceeding $1 billion",
+              "source_content_hash": "ae70c55bea5f2158",
+              "quote_hash": "0f11f23c61c3d3ca87236159b3571bc8dc6f91b91f68c9350a30b2ec94aab81b"
+            }
+          ]
+        }
+      ],
+      "market_scope": {
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "china_market_basis": [],
+        "source_registry_ids": []
+      },
+      "product_form": {
+        "id": "consumer-device",
+        "name": "消费 AI 终端",
+        "dimension": "financing_product_form"
+      },
+      "market_category": {
+        "id": "consumer-devices",
+        "name": "消费 AI 硬件",
+        "dimension": "financing_sector"
+      },
+      "market_subcategory": {
+        "id": "audio-wearables",
+        "name": "AI 耳机与录音穿戴",
+        "dimension": "financing_subsector"
+      },
+      "market_application": null,
+      "links": {
+        "company": "",
+        "relation_map": "",
+        "funding_event": "data-center.html?view=events&detail=event&id=EV-5d97eb5d1c335627"
+      },
+      "translations": {
+        "zh-CN": {
+          "company.headquarters": {
+            "text": "美国加利福尼亚州旧金山",
+            "source_hash": "11d711dc63fd956704a419e0dd2337e310faf145d483b84980ee3d3507a99772",
+            "provider": "deepseek",
+            "model": "deepseek-v4-flash",
+            "translated_at": "2026-08-14T07:17:41.643Z",
+            "status": "translated"
+          }
+        }
+      },
+      "financing_tags": {
+        "version": "AI-FUNDING-TAGS-1.0",
+        "scope": "included",
+        "status": "classified",
+        "sector": {
+          "id": "consumer-devices",
+          "name": "消费 AI 硬件"
+        },
+        "subsector": {
+          "id": "audio-wearables",
+          "name": "AI 耳机与录音穿戴"
+        },
+        "product_form": {
+          "id": "consumer-device",
+          "name": "消费 AI 终端"
+        },
+        "customers": [
+          {
+            "id": "consumer",
+            "name": "个人消费者"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-0d8f6985063b14bd",
+            "quote": "Plaud, a company specializing in AI-powered voice recording hardware, has successfully closed a $73 million Series A funding round."
+          },
+          {
+            "source_id": "FISRC-366a4852f8ef4b57",
+            "quote": "The range runs from the 3 mm, credit card-sized Plaud Note and Note Pro, which record calls and meetings"
+          },
+          {
+            "source_id": "FISRC-8838f382248872ad",
+            "quote": "PLAUD combines dedicated recording hardware with transcription, speaker identification, summaries, search, AI questioning, export and workflow tools."
+          }
+        ],
+        "rationale": "Plaud 主营面向个人的 AI 录音硬件（Note/Note Pro）并配套转录与摘要软件。"
+      },
+      "source_card_ids": [
+        "FI-6a36d79878984ce7"
       ]
     },
     {
@@ -774082,6 +775491,180 @@
       ]
     },
     {
+      "funding_insight_id": "FI-fcaa129367de61c8",
+      "triggered_by_event_id": "EV-8c050326ade534f3",
+      "source_event_ids": [
+        "EV-8c050326ade534f3"
+      ],
+      "subject_card_id": "FI-fcaa129367de61c8",
+      "as_of_date": "2027-01-02",
+      "market_scope": {
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "china_market_basis": [],
+        "source_registry_ids": []
+      },
+      "company": {
+        "entity_id": "EN-777afcc699708475",
+        "application_entity_id": "EN-777afcc699708475",
+        "name": "Sharon AI Holdings Inc.",
+        "full_name": "Sharon AI Holdings Inc.",
+        "summary": "Sharon AI 是一家在澳大利亚和新西兰运营的全球 Neocloud，通过 AI Factory 平台及托管合作伙伴提供可信的主权 AI 基础设施，支持从模型训练到推理和智能体 AI 的算力需求。",
+        "website": "www.sharonai.com",
+        "headquarters": "德克萨斯州奥斯汀",
+        "founders": [
+          {
+            "name": "James Manning",
+            "role": "联合创始人兼首席执行官",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-e42866c8f4ea0d68",
+                "quote": "said James Manning, Co-Founder and Chief Executive Officer of Sharon AI.",
+                "source_content_hash": "8e8a6a1b720e2edfbdb306990dd827786cd7fedc9057779b08930a9a59724813",
+                "quote_hash": "f1954060fc6054ac9629393c09aee43d63d470eded058120225b0db602d4b041"
+              }
+            ],
+            "entity_id": null
+          }
+        ]
+      },
+      "financing": {
+        "round": "战略融资",
+        "round_code": "strategic",
+        "round_original": "战略融资",
+        "amount": "$330 million",
+        "amount_original": "$330 million",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 330000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "3.3 亿美元"
+        },
+        "announced_at": "2026-12-30",
+        "disclosure_status": "disclosed",
+        "investor_disclosure_status": "disclosed",
+        "investors": [
+          {
+            "name": "Oaktree Capital Management, L.P.",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-e42866c8f4ea0d68",
+                "quote": "Funds and accounts managed by Oaktree Capital Management, L.P. (\"Oaktree\"), including funds and accounts within Oaktree's Value Opportunities investment strategy, anchor the financing alongside other existing institutional investors",
+                "source_content_hash": "8e8a6a1b720e2edfbdb306990dd827786cd7fedc9057779b08930a9a59724813",
+                "quote_hash": "bb41765998dc14cf1ac2046d2532a57f7b083c25776355fd14921b87c52195bf"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-b1218bea285ce2"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-e42866c8f4ea0d68",
+            "quote": "today announced that it has entered into a securities purchase agreement for a US$330 million strategic financing.",
+            "source_content_hash": "8e8a6a1b720e2edfbdb306990dd827786cd7fedc9057779b08930a9a59724813",
+            "quote_hash": "91fc4793ebe94899c0ce1bcda8df608bddf5b1d308203be9951fcc972eb0333a"
+          }
+        ],
+        "current_source_ids": [
+          "FISRC-e42866c8f4ea0d68"
+        ]
+      },
+      "research_sources": [
+        {
+          "source_id": "FISRC-e42866c8f4ea0d68",
+          "source_url": "https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html",
+          "title": "Sharon AI 宣布为 Albury Technology Park 首个 80 MW 项目完成超额认购的 3.3 亿美元战略融资",
+          "publisher": "www.prnewswire.com",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2027-01-02T00:21:01.025Z",
+          "content_hash": "8e8a6a1b720e2edfbdb306990dd827786cd7fedc9057779b08930a9a59724813",
+          "source_artifact_id": "SA-1ad0414f5989f9b4",
+          "raw_id": "RAW-1d669eebbdb95c99",
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-782fd93e844a113c",
+          "source_url": "https://www.finanznachrichten.de/nachrichten-2026-08/69210456-sharon-ai-holdings-inc-sharon-ai-announces-us-dollar-373m-five-year-ai-cloud-service-agreement-008.htm",
+          "title": "Sharon AI Holdings Inc.: Sharon AI Announces US$373m Five-Year AI Cloud Service Agreement",
+          "publisher": "finanznachrichten.de",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2027-01-02T00:51:46.643Z",
+          "content_hash": "9fd597807e12c48a",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "unverified"
+        }
+      ],
+      "financing_tags": {
+        "version": "AI-FUNDING-TAGS-1.0",
+        "scope": "included",
+        "status": "classified",
+        "sector": {
+          "id": "compute",
+          "name": "AI 算力与芯片"
+        },
+        "subsector": {
+          "id": "compute-cloud",
+          "name": "AI 云与算力服务"
+        },
+        "product_form": {
+          "id": "compute",
+          "name": "算力服务"
+        },
+        "customers": [
+          {
+            "id": "business",
+            "name": "企业"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-e42866c8f4ea0d68",
+            "quote": "Sharon AI Holdings Inc. (NASDAQ: SHAZ) (\"Sharon AI\" or the \"Company\"), a global Neocloud with Australian and New Zealand operations delivering trusted AI infrastructure"
+          },
+          {
+            "source_id": "FISRC-e42866c8f4ea0d68",
+            "quote": "With its AI Factory platform and world-class ecosystem of technology and co-location partners, Sharon AI expands access to the scalable capabilities organizations need to build, train and run AI, from model training through to inference and agentic AI."
+          },
+          {
+            "source_id": "FISRC-782fd93e844a113c",
+            "quote": "Sharon AI expects to deploy cloud computing solutions across its AI infrastructure in Australia."
+          }
+        ],
+        "rationale": "Sharon AI 以 Neocloud 与 AI Factory 平台向企业提供训练到推理的 AI 云算力服务。"
+      },
+      "market_category": {
+        "id": "compute",
+        "name": "AI 算力与芯片",
+        "dimension": "financing_sector"
+      },
+      "market_subcategory": {
+        "id": "compute-cloud",
+        "name": "AI 云与算力服务",
+        "dimension": "financing_subsector"
+      },
+      "product_form": {
+        "id": "compute",
+        "name": "算力服务",
+        "dimension": "financing_product_form"
+      },
+      "products": [
+        {
+          "name": "AI Factory 平台"
+        },
+        {
+          "name": "AI 云服务"
+        }
+      ]
+    },
+    {
       "funding_insight_id": "FI-818728be17eccbf8",
       "triggered_by_event_id": "EV-17e9f5163baaf397",
       "source_event_ids": [
@@ -774711,6 +776294,253 @@
         },
         {
           "name": "量子化学计算智能体"
+        }
+      ]
+    },
+    {
+      "funding_insight_id": "FI-6a36d79878984ce7",
+      "triggered_by_event_id": "EV-5d97eb5d1c335627",
+      "source_event_ids": [
+        "EV-5d97eb5d1c335627"
+      ],
+      "subject_card_id": "FI-6a36d79878984ce7",
+      "as_of_date": "2027-01-02",
+      "market_scope": {
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "china_market_basis": [],
+        "source_registry_ids": []
+      },
+      "company": {
+        "entity_id": "EN-7b398c310869c4b8",
+        "application_entity_id": "EN-7b398c310869c4b8",
+        "name": "Plaud",
+        "full_name": "Plaud",
+        "summary": "Plaud 开发 AI 语音记录硬件及配套软件，用于采集面对面交谈、电话和会议内容，并转化为可搜索的转录、摘要和结构化信息。",
+        "website": "plaud.ai",
+        "headquarters": "美国加利福尼亚州旧金山",
+        "founders": [
+          {
+            "name": "Nathan Xu",
+            "role": "创始人",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-0d8f6985063b14bd",
+                "quote": "founded by serial entrepreneur Nathan Xu and manufacturing expert Charles Liu",
+                "source_content_hash": "adb5df3c04e20f8c481478c5a4fefb795fb37910720fd945e36e87e357979f95",
+                "quote_hash": "26d85d7c5a194b9870eaacccef4d5379988dabfeee760532214270c5b487caf6"
+              }
+            ],
+            "entity_id": null
+          },
+          {
+            "name": "Charles Liu",
+            "role": "创始人",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-0d8f6985063b14bd",
+                "quote": "founded by serial entrepreneur Nathan Xu and manufacturing expert Charles Liu",
+                "source_content_hash": "adb5df3c04e20f8c481478c5a4fefb795fb37910720fd945e36e87e357979f95",
+                "quote_hash": "26d85d7c5a194b9870eaacccef4d5379988dabfeee760532214270c5b487caf6"
+              }
+            ],
+            "entity_id": null
+          }
+        ]
+      },
+      "financing": {
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount": "$73.0M",
+        "amount_original": "$73.0M",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 73000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "7300 万美元"
+        },
+        "announced_at": "2026-12-26",
+        "disclosure_status": "disclosed",
+        "investor_disclosure_status": "disclosed",
+        "investors": [
+          {
+            "name": "Vertex Ventures",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-3acc2687a642ba2f",
+                "quote": "Investors include Vertex Ventures and Carbide Ventures.",
+                "source_content_hash": "ae70c55bea5f2158",
+                "quote_hash": "a954f14f490dba6a4831094e2bbdc315f2cef41bab97eec77abdb9a039d2c60a"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-674b00913fdd8d"
+          },
+          {
+            "name": "Carbide Ventures",
+            "role": "本轮参投",
+            "evidence_refs": [
+              {
+                "source_id": "FISRC-3acc2687a642ba2f",
+                "quote": "Investors include Vertex Ventures and Carbide Ventures.",
+                "source_content_hash": "ae70c55bea5f2158",
+                "quote_hash": "a954f14f490dba6a4831094e2bbdc315f2cef41bab97eec77abdb9a039d2c60a"
+              }
+            ],
+            "entity_id": null,
+            "institution_id": "INV-5c10e752282070"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-0d8f6985063b14bd",
+            "quote": "Plaud raised $73.0M (Series A) from Vertex Ventures, Carbide Ventures.",
+            "source_content_hash": "adb5df3c04e20f8c481478c5a4fefb795fb37910720fd945e36e87e357979f95",
+            "quote_hash": "da3e90085a64946aeaac99842db0003ca895820748c288b6eedcf55fb7c24c3e"
+          },
+          {
+            "source_id": "FISRC-3acc2687a642ba2f",
+            "quote": "Plaud has raised $73 million in Series A financing at a valuation exceeding $1 billion",
+            "source_content_hash": "ae70c55bea5f2158",
+            "quote_hash": "0f11f23c61c3d3ca87236159b3571bc8dc6f91b91f68c9350a30b2ec94aab81b"
+          }
+        ],
+        "current_source_ids": [
+          "FISRC-0d8f6985063b14bd",
+          "FISRC-3acc2687a642ba2f"
+        ]
+      },
+      "research_sources": [
+        {
+          "source_id": "FISRC-0d8f6985063b14bd",
+          "source_url": "https://inforcapital.com/news/ai-recorder-maker-plaud-raises-73m-in-series-a-funding/",
+          "title": "Plaud 为 AI 语音采集设备获得 7300 万美元融资",
+          "publisher": "inforcapital.com",
+          "source_class": "canonical_event_source",
+          "capture_method": "data_center_v4_source_artifact",
+          "captured_at": "2027-01-02T00:21:17.794Z",
+          "content_hash": "adb5df3c04e20f8c481478c5a4fefb795fb37910720fd945e36e87e357979f95",
+          "source_artifact_id": "SA-b96a02cedcf71589",
+          "raw_id": "RAW-eadc310f138f703d",
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-3acc2687a642ba2f",
+          "source_url": "https://techstartups.com/2026/12/22/startup-funding-news-today-december-22-2026-mujin-plaud-earendil-intalight-quantivly-more",
+          "title": "Startup Funding News Today, December 22, 2026: Mujin, Plaud, Earendil, Intalight, Quantivly &#038; More",
+          "publisher": "techstartups.com",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2027-01-02T00:51:46.599Z",
+          "content_hash": "ae70c55bea5f2158",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "current_round"
+        },
+        {
+          "source_id": "FISRC-908448152dcc7541",
+          "source_url": "https://quantlogix.ai/private-company/plaud",
+          "title": "Plaud Valuation 2027 — $1.0B · Stock Status | QuantLogix",
+          "publisher": "quantlogix.ai",
+          "source_class": "independent",
+          "capture_method": "direct_fetch",
+          "captured_at": "2027-01-02T00:51:47.390Z",
+          "content_hash": "c705b4c7110f3ac2",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "unverified"
+        },
+        {
+          "source_id": "FISRC-366a4852f8ef4b57",
+          "source_url": "https://plaud.se/en/products?sorting=bestseller",
+          "title": "PLAUD products in the Nordics | AI voice recorder",
+          "publisher": "plaud.se",
+          "source_class": "official_candidate",
+          "capture_method": "direct_fetch",
+          "captured_at": "2027-01-02T00:51:49.089Z",
+          "content_hash": "4882c9753874cb3f",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "unverified"
+        },
+        {
+          "source_id": "FISRC-8838f382248872ad",
+          "source_url": "https://www.linkedin.com/pulse/what-plaud-shows-ai-hardware-dedicated-device-must-earn-peter-lin-pwdwc",
+          "title": "Almost every AI hardware founder faces the same uncomfortable question: Why does this need to be a separate device? The user already carries a smartphone. The phone already has microphones.",
+          "publisher": "linkedin.com",
+          "source_class": "secondary",
+          "capture_method": "direct_fetch",
+          "captured_at": "2027-01-02T00:51:52.026Z",
+          "content_hash": "67d799e8116d582b",
+          "source_artifact_id": null,
+          "raw_id": null,
+          "purpose": "unverified"
+        }
+      ],
+      "financing_tags": {
+        "version": "AI-FUNDING-TAGS-1.0",
+        "scope": "included",
+        "status": "classified",
+        "sector": {
+          "id": "consumer-devices",
+          "name": "消费 AI 硬件"
+        },
+        "subsector": {
+          "id": "audio-wearables",
+          "name": "AI 耳机与录音穿戴"
+        },
+        "product_form": {
+          "id": "consumer-device",
+          "name": "消费 AI 终端"
+        },
+        "customers": [
+          {
+            "id": "consumer",
+            "name": "个人消费者"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "source_id": "FISRC-0d8f6985063b14bd",
+            "quote": "Plaud, a company specializing in AI-powered voice recording hardware, has successfully closed a $73 million Series A funding round."
+          },
+          {
+            "source_id": "FISRC-366a4852f8ef4b57",
+            "quote": "The range runs from the 3 mm, credit card-sized Plaud Note and Note Pro, which record calls and meetings"
+          },
+          {
+            "source_id": "FISRC-8838f382248872ad",
+            "quote": "PLAUD combines dedicated recording hardware with transcription, speaker identification, summaries, search, AI questioning, export and workflow tools."
+          }
+        ],
+        "rationale": "Plaud 主营面向个人的 AI 录音硬件（Note/Note Pro）并配套转录与摘要软件。"
+      },
+      "market_category": {
+        "id": "consumer-devices",
+        "name": "消费 AI 硬件",
+        "dimension": "financing_sector"
+      },
+      "market_subcategory": {
+        "id": "audio-wearables",
+        "name": "AI 耳机与录音穿戴",
+        "dimension": "financing_subsector"
+      },
+      "product_form": {
+        "id": "consumer-device",
+        "name": "消费 AI 终端",
+        "dimension": "financing_product_form"
+      },
+      "products": [
+        {
+          "name": "Plaud Note / Note Pro"
+        },
+        {
+          "name": "Plaud 软件工作流"
         }
       ]
     },
@@ -1021209,6 +1023039,11 @@
       }
     ],
     "pending": [
+      {
+        "event_id": "EV-87d0a95930746134",
+        "company": "Indian startups",
+        "reason": "该条目是印度初创企业融资的年度汇总口径，并非单一公司的主营产品，无法判定其 AI 业务范围。"
+      },
       {
         "event_id": "EV-d00475fccf498e50",
         "company": "麦麦科技",
