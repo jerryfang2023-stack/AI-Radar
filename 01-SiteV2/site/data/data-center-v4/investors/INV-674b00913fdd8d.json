@@ -6,9 +6,9 @@
     "relationshipVersion": "RELATION-V2.1",
     "taxonomyVersion": "TAG-V4.1",
     "generatedAt": "2026-12-08T03:13:17.521Z",
-    "latestDataDate": "2027-01-01",
-    "currentDate": "2027-01-01",
-    "eventCount": 4821,
+    "latestDataDate": "2027-01-02",
+    "currentDate": "2027-01-02",
+    "eventCount": 4827,
     "quarantinedEventCount": 39,
     "quarantinedEventIds": [
       "EV-38588f56157b5c3e",
@@ -61,24 +61,30 @@
     "investor_kind_label": "投资机构",
     "classification_confidence": "evidence_bounded",
     "collection_status": "evidence_backed",
-    "current_round_count": 1,
+    "current_round_count": 2,
     "historical_or_ambiguous_count": 1,
-    "portfolio_company_count": 1,
+    "portfolio_company_count": 2,
     "market_regions": [
       "GLOBAL"
     ],
     "china_market_activity_count": 0,
     "china_market_company_count": 0,
     "first_disclosed_at": "2026-08-03",
-    "latest_disclosed_at": "2026-08-03",
+    "latest_disclosed_at": "2026-12-26",
     "role_counts": {
       "historical_or_ambiguous": 1,
-      "participant": 1
+      "participant": 2
     },
     "round_codes": [
+      "series_a",
       "series_c"
     ],
     "portfolio_companies": [
+      {
+        "entity_id": "EN-7b398c310869c4b8",
+        "canonical_entity_id": "",
+        "name": "Plaud"
+      },
       {
         "entity_id": "EN-d5dee8daa2eb5cc5",
         "canonical_entity_id": "",
@@ -86,6 +92,46 @@
       }
     ],
     "activities": [
+      {
+        "activity_id": "IA-61d4f89dfaed3d58",
+        "funding_insight_id": "FI-6a36d79878984ce7",
+        "event_ids": [
+          "EV-5d97eb5d1c335627"
+        ],
+        "company_entity_id": "EN-7b398c310869c4b8",
+        "company_canonical_entity_id": "",
+        "company_name": "Plaud",
+        "round": "A轮",
+        "round_code": "series_a",
+        "round_original": "A轮",
+        "amount_original": "$73.0M",
+        "amount_normalized": {
+          "currency": "USD",
+          "value": 73000000,
+          "min_value": null,
+          "max_value": null,
+          "unit": "base",
+          "status": "exact",
+          "display_zh": "7300 万美元"
+        },
+        "announced_at": "2026-12-26",
+        "market_region": "GLOBAL",
+        "china_market_match": false,
+        "disclosure_status": "disclosed",
+        "scope": "current_round",
+        "role": "本轮参投",
+        "role_code": "participant",
+        "evidence": [
+          {
+            "source_id": "FISRC-3acc2687a642ba2f",
+            "source_url": "https://techstartups.com/2026/12/22/startup-funding-news-today-december-22-2026-mujin-plaud-earendil-intalight-quantivly-more",
+            "source_title": "Startup Funding News Today, December 22, 2026: Mujin, Plaud, Earendil, Intalight, Quantivly &#038; More",
+            "source_content_hash": "ae70c55bea5f2158",
+            "quote": "Investors include Vertex Ventures and Carbide Ventures.",
+            "quote_hash": "a954f14f490dba6a4831094e2bbdc315f2cef41bab97eec77abdb9a039d2c60a"
+          }
+        ]
+      },
       {
         "activity_id": "IA-3fb99819bcdfd676",
         "funding_insight_id": "FI-2ce1994709f52a05",
@@ -161,6 +207,14 @@
     ],
     "evidence": [
       {
+        "source_id": "FISRC-3acc2687a642ba2f",
+        "source_url": "https://techstartups.com/2026/12/22/startup-funding-news-today-december-22-2026-mujin-plaud-earendil-intalight-quantivly-more",
+        "source_title": "Startup Funding News Today, December 22, 2026: Mujin, Plaud, Earendil, Intalight, Quantivly &#038; More",
+        "source_content_hash": "ae70c55bea5f2158",
+        "quote": "Investors include Vertex Ventures and Carbide Ventures.",
+        "quote_hash": "a954f14f490dba6a4831094e2bbdc315f2cef41bab97eec77abdb9a039d2c60a"
+      },
+      {
         "source_id": "FISRC-7bf361b38b905ca3",
         "source_url": "https://zenity.io/company-overview/newsroom/company-news/zenity-raises-125-million-to-secure-the-era-of-1-billion-ai-agents",
         "source_title": "Zenity 融资1.25亿美元，为十亿AI智能体时代提供安全保障",
@@ -198,6 +252,10 @@
           "source_id": "PROFILE-e536e22ce688ec856001"
         },
         {
+          "description": "融资来源记录：Plaud · A轮 · 2026-12-26 · 本轮参投 · $73.0M。这是本库收录的披露案例，不代表完整投资组合。",
+          "source_id": "FISRC-3acc2687a642ba2f"
+        },
+        {
           "description": "融资来源记录：Zenity · C轮 · 2026-08-03 · 本轮参投 · $125 Million。这是本库收录的披露案例，不代表完整投资组合。",
           "source_id": "FISRC-7bf361b38b905ca3"
         },
@@ -223,6 +281,14 @@
           "source_content_hash": "f12c393bf1f501486af9d3a5294a102750521ffae5585c5cccd256046766eeca",
           "quote": "Vertex Ventures Israel has backed Zenity since its Series A.",
           "quote_hash": "2eb4fe25ca1c461d7e44c8c3c3a9dba195f19c7c271ac71f55162624a42275fc"
+        },
+        {
+          "source_id": "FISRC-3acc2687a642ba2f",
+          "source_url": "https://techstartups.com/2026/12/22/startup-funding-news-today-december-22-2026-mujin-plaud-earendil-intalight-quantivly-more",
+          "source_title": "Startup Funding News Today, December 22, 2026: Mujin, Plaud, Earendil, Intalight, Quantivly &#038; More",
+          "source_content_hash": "ae70c55bea5f2158",
+          "quote": "Investors include Vertex Ventures and Carbide Ventures.",
+          "quote_hash": "a954f14f490dba6a4831094e2bbdc315f2cef41bab97eec77abdb9a039d2c60a"
         },
         {
           "source_id": "FISRC-7bf361b38b905ca3",

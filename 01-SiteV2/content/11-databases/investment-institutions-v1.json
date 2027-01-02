@@ -1,11 +1,11 @@
 {
   "meta": {
     "schema_version": "INVESTMENT-INSTITUTION-V1.0",
-    "generated_at": "2027-01-01T02:49:49.565Z",
+    "generated_at": "2027-01-02T00:52:20.948Z",
     "source_contract": "FUNDING-INSIGHT-V1.3",
-    "institution_count": 3945,
-    "evidence_backed_count": 3945,
-    "current_round_activity_count": 5449,
+    "institution_count": 3946,
+    "evidence_backed_count": 3946,
+    "current_round_activity_count": 5452,
     "individual_investor_count": 222,
     "boundary": "融资应用证据投影，不自动写入 Data Center V4 规范实体或 RELATION-V2.1"
   },
@@ -202538,6 +202538,445 @@
       }
     },
     {
+      "id": "INV-5c10e752282070",
+      "name": "Carbide Ventures",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 2,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 2,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-23",
+      "latest_disclosed_at": "2026-12-26",
+      "role_counts": {
+        "participant": 2
+      },
+      "round_codes": [
+        "series_a"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-7b398c310869c4b8",
+          "canonical_entity_id": "",
+          "name": "Plaud"
+        },
+        {
+          "entity_id": "EN-1f023c9480bff372",
+          "canonical_entity_id": "",
+          "name": "Plaud.AI"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-597187a74e471a8b",
+          "funding_insight_id": "FI-6a36d79878984ce7",
+          "event_ids": [
+            "EV-5d97eb5d1c335627"
+          ],
+          "company_entity_id": "EN-7b398c310869c4b8",
+          "company_canonical_entity_id": "",
+          "company_name": "Plaud",
+          "round": "A轮",
+          "round_code": "series_a",
+          "round_original": "A轮",
+          "amount_original": "$73.0M",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 73000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "7300 万美元"
+          },
+          "announced_at": "2026-12-26",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-3acc2687a642ba2f",
+              "source_url": "https://techstartups.com/2026/12/22/startup-funding-news-today-december-22-2026-mujin-plaud-earendil-intalight-quantivly-more",
+              "source_title": "Startup Funding News Today, December 22, 2026: Mujin, Plaud, Earendil, Intalight, Quantivly &#038; More",
+              "source_content_hash": "ae70c55bea5f2158",
+              "quote": "Investors include Vertex Ventures and Carbide Ventures.",
+              "quote_hash": "a954f14f490dba6a4831094e2bbdc315f2cef41bab97eec77abdb9a039d2c60a"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-75b6ec548ccf1e02",
+          "funding_insight_id": "FI-1dfe10d94a96f0b8",
+          "event_ids": [
+            "EV-3ab3cb7ee0c20635"
+          ],
+          "company_entity_id": "EN-1f023c9480bff372",
+          "company_canonical_entity_id": "",
+          "company_name": "Plaud.AI",
+          "round": "A轮",
+          "round_code": "series_a",
+          "round_original": "A轮",
+          "amount_original": "7300万美元",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 73000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "7300 万美元"
+          },
+          "announced_at": "2026-12-23",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-be6a382d28bde550",
+              "source_url": "https://www.google.com/goto?url=CAESYgHEIkXXGwpL4kI7aAxwOWQu7R0sfi_4TQ6TPZ0TAN7lMpXtzOXFxA_NCFWAQny46PEc8SByHVKYNwIK2L_JWT2Fpg_VTj1Nz7DJwxCW17dK-5fyaFP_nKj_v9eLEmEBxgNH&gsessionid=hmR8gP6KxyeHJgyNXPamq6BxNIImvKamtB90Zxmd63EvS07u3BgKAQ",
+              "source_title": "Plaud.AI完成7300万美元A轮融资 估值超10亿美元_大风号",
+              "source_content_hash": "cbf708fa53878245375d1396b3af2c665d64f6d08f481245322a03ef76d75bb8",
+              "quote": "公司已完成7300万美元A轮融资，投资方包括祥峰投资Vertex Ventures和Carbide Ventures",
+              "quote_hash": "5f685cc85957632424348eb58f0d0bd3f872931e148d5f3566d5073d790e6669"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-3acc2687a642ba2f",
+          "source_url": "https://techstartups.com/2026/12/22/startup-funding-news-today-december-22-2026-mujin-plaud-earendil-intalight-quantivly-more",
+          "source_title": "Startup Funding News Today, December 22, 2026: Mujin, Plaud, Earendil, Intalight, Quantivly &#038; More",
+          "source_content_hash": "ae70c55bea5f2158",
+          "quote": "Investors include Vertex Ventures and Carbide Ventures.",
+          "quote_hash": "a954f14f490dba6a4831094e2bbdc315f2cef41bab97eec77abdb9a039d2c60a"
+        },
+        {
+          "source_id": "FISRC-be6a382d28bde550",
+          "source_url": "https://www.google.com/goto?url=CAESYgHEIkXXGwpL4kI7aAxwOWQu7R0sfi_4TQ6TPZ0TAN7lMpXtzOXFxA_NCFWAQny46PEc8SByHVKYNwIK2L_JWT2Fpg_VTj1Nz7DJwxCW17dK-5fyaFP_nKj_v9eLEmEBxgNH&gsessionid=hmR8gP6KxyeHJgyNXPamq6BxNIImvKamtB90Zxmd63EvS07u3BgKAQ",
+          "source_title": "Plaud.AI完成7300万美元A轮融资 估值超10亿美元_大风号",
+          "source_content_hash": "cbf708fa53878245375d1396b3af2c665d64f6d08f481245322a03ef76d75bb8",
+          "quote": "公司已完成7300万美元A轮融资，投资方包括祥峰投资Vertex Ventures和Carbide Ventures",
+          "quote_hash": "5f685cc85957632424348eb58f0d0bd3f872931e148d5f3566d5073d790e6669"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "Carbide Ventures 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-26；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Plaud · A轮 · 2026-12-26 · 本轮参投 · $73.0M。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-3acc2687a642ba2f"
+          },
+          {
+            "description": "融资来源记录：Plaud.AI · A轮 · 2026-12-23 · 本轮参投 · 7300万美元。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-be6a382d28bde550"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-3acc2687a642ba2f",
+            "source_url": "https://techstartups.com/2026/12/22/startup-funding-news-today-december-22-2026-mujin-plaud-earendil-intalight-quantivly-more",
+            "source_title": "Startup Funding News Today, December 22, 2026: Mujin, Plaud, Earendil, Intalight, Quantivly &#038; More",
+            "source_content_hash": "ae70c55bea5f2158",
+            "quote": "Investors include Vertex Ventures and Carbide Ventures.",
+            "quote_hash": "a954f14f490dba6a4831094e2bbdc315f2cef41bab97eec77abdb9a039d2c60a"
+          },
+          {
+            "source_id": "FISRC-be6a382d28bde550",
+            "source_url": "https://www.google.com/goto?url=CAESYgHEIkXXGwpL4kI7aAxwOWQu7R0sfi_4TQ6TPZ0TAN7lMpXtzOXFxA_NCFWAQny46PEc8SByHVKYNwIK2L_JWT2Fpg_VTj1Nz7DJwxCW17dK-5fyaFP_nKj_v9eLEmEBxgNH&gsessionid=hmR8gP6KxyeHJgyNXPamq6BxNIImvKamtB90Zxmd63EvS07u3BgKAQ",
+            "source_title": "Plaud.AI完成7300万美元A轮融资 估值超10亿美元_大风号",
+            "source_content_hash": "cbf708fa53878245375d1396b3af2c665d64f6d08f481245322a03ef76d75bb8",
+            "quote": "公司已完成7300万美元A轮融资，投资方包括祥峰投资Vertex Ventures和Carbide Ventures",
+            "quote_hash": "5f685cc85957632424348eb58f0d0bd3f872931e148d5f3566d5073d790e6669"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
+      "id": "INV-674b00913fdd8d",
+      "name": "Vertex Ventures",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 2,
+      "historical_or_ambiguous_count": 1,
+      "portfolio_company_count": 2,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-08-03",
+      "latest_disclosed_at": "2026-12-26",
+      "role_counts": {
+        "historical_or_ambiguous": 1,
+        "participant": 2
+      },
+      "round_codes": [
+        "series_a",
+        "series_c"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-7b398c310869c4b8",
+          "canonical_entity_id": "",
+          "name": "Plaud"
+        },
+        {
+          "entity_id": "EN-d5dee8daa2eb5cc5",
+          "canonical_entity_id": "",
+          "name": "Zenity"
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-61d4f89dfaed3d58",
+          "funding_insight_id": "FI-6a36d79878984ce7",
+          "event_ids": [
+            "EV-5d97eb5d1c335627"
+          ],
+          "company_entity_id": "EN-7b398c310869c4b8",
+          "company_canonical_entity_id": "",
+          "company_name": "Plaud",
+          "round": "A轮",
+          "round_code": "series_a",
+          "round_original": "A轮",
+          "amount_original": "$73.0M",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 73000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "7300 万美元"
+          },
+          "announced_at": "2026-12-26",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-3acc2687a642ba2f",
+              "source_url": "https://techstartups.com/2026/12/22/startup-funding-news-today-december-22-2026-mujin-plaud-earendil-intalight-quantivly-more",
+              "source_title": "Startup Funding News Today, December 22, 2026: Mujin, Plaud, Earendil, Intalight, Quantivly &#038; More",
+              "source_content_hash": "ae70c55bea5f2158",
+              "quote": "Investors include Vertex Ventures and Carbide Ventures.",
+              "quote_hash": "a954f14f490dba6a4831094e2bbdc315f2cef41bab97eec77abdb9a039d2c60a"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-3fb99819bcdfd676",
+          "funding_insight_id": "FI-2ce1994709f52a05",
+          "event_ids": [
+            "EV-f36f5f7b24b2bfde"
+          ],
+          "company_entity_id": "EN-d5dee8daa2eb5cc5",
+          "company_canonical_entity_id": "",
+          "company_name": "Zenity",
+          "round": "C轮",
+          "round_code": "series_c",
+          "round_original": "C轮",
+          "amount_original": "$125 Million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 125000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "1.25 亿美元"
+          },
+          "announced_at": "2026-08-03",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-7bf361b38b905ca3",
+              "source_url": "https://zenity.io/company-overview/newsroom/company-news/zenity-raises-125-million-to-secure-the-era-of-1-billion-ai-agents",
+              "source_title": "Zenity 融资1.25亿美元，为十亿AI智能体时代提供安全保障",
+              "source_content_hash": "1335412447baff3bb277c848e9b44b65104b5c73a088edea02c4483b70164744",
+              "quote": "alongside existing investors Vertex Ventures, Third Point Ventures, DTCP and Intel Capital",
+              "quote_hash": "3f04ae6390a8470ee7784d445965e2efd5568199fcb106ebc6ca971196da7664"
+            }
+          ]
+        },
+        {
+          "activity_id": "IA-540411b50aae2a72",
+          "funding_insight_id": "FI-3e6cc07696a6e9e0",
+          "event_ids": [
+            "EV-18554a19b342911e"
+          ],
+          "company_entity_id": "EN-1360aaacd76daa34",
+          "company_canonical_entity_id": "",
+          "company_name": "OLIX Computing Ltd.",
+          "round": "历史轮次未披露",
+          "round_code": "undisclosed",
+          "round_original": "",
+          "amount_original": "",
+          "amount_normalized": null,
+          "announced_at": "",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "unknown",
+          "scope": "historical_or_ambiguous",
+          "role": "历史轮次投资方",
+          "role_code": "historical_or_ambiguous",
+          "evidence": [
+            {
+              "source_id": "FISRC-b8ac45c45da22b49",
+              "source_url": "https://siliconangle.com/2026/02/11/photonic-ai-chip-startup-olix-nabs-220m-investment/",
+              "source_title": "光子AI芯片初创公司OLIX获得2.2亿美元投资",
+              "source_content_hash": "48033349283b73c285686033b79c23c21dc36495571664c01e0ddfd34bd2dab3",
+              "quote": "The company previously raised an undisclosed amount of funding from Plural, Vertex Ventures, LocalGlobe and Entrepreneurs First.",
+              "quote_hash": "d40641b698e2fe5a5d8acdc9e6f890f4c2be6865312d99aa85c5e18e6972b91d"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-3acc2687a642ba2f",
+          "source_url": "https://techstartups.com/2026/12/22/startup-funding-news-today-december-22-2026-mujin-plaud-earendil-intalight-quantivly-more",
+          "source_title": "Startup Funding News Today, December 22, 2026: Mujin, Plaud, Earendil, Intalight, Quantivly &#038; More",
+          "source_content_hash": "ae70c55bea5f2158",
+          "quote": "Investors include Vertex Ventures and Carbide Ventures.",
+          "quote_hash": "a954f14f490dba6a4831094e2bbdc315f2cef41bab97eec77abdb9a039d2c60a"
+        },
+        {
+          "source_id": "FISRC-7bf361b38b905ca3",
+          "source_url": "https://zenity.io/company-overview/newsroom/company-news/zenity-raises-125-million-to-secure-the-era-of-1-billion-ai-agents",
+          "source_title": "Zenity 融资1.25亿美元，为十亿AI智能体时代提供安全保障",
+          "source_content_hash": "1335412447baff3bb277c848e9b44b65104b5c73a088edea02c4483b70164744",
+          "quote": "alongside existing investors Vertex Ventures, Third Point Ventures, DTCP and Intel Capital",
+          "quote_hash": "3f04ae6390a8470ee7784d445965e2efd5568199fcb106ebc6ca971196da7664"
+        },
+        {
+          "source_id": "FISRC-b8ac45c45da22b49",
+          "source_url": "https://siliconangle.com/2026/02/11/photonic-ai-chip-startup-olix-nabs-220m-investment/",
+          "source_title": "光子AI芯片初创公司OLIX获得2.2亿美元投资",
+          "source_content_hash": "48033349283b73c285686033b79c23c21dc36495571664c01e0ddfd34bd2dab3",
+          "quote": "The company previously raised an undisclosed amount of funding from Plural, Vertex Ventures, LocalGlobe and Entrepreneurs First.",
+          "quote_hash": "d40641b698e2fe5a5d8acdc9e6f890f4c2be6865312d99aa85c5e18e6972b91d"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "researched",
+        "coverage_note": "Vertex Holdings 将 Vertex 描述为由独立管理基金组成的全球 VC 平台；Zenity 案例明确指向 Vertex Ventures Israel。平台及其区域基金不视为同一法律实体，单个分支案例不代表整个平台的完整组合。",
+        "summary": "Vertex Holdings 官网将 Vertex 描述为由独立管理基金组成的全球 VC 平台。其关于 Zenity 的官方报道特别指出，Vertex Ventures Israel 自 Zenity Series A 起持续支持该公司；本档案把该案例保留在明确的区域分支名下。",
+        "facts": [
+          {
+            "field": "network_structure",
+            "label": "全球网络结构（Vertex Holdings 自述）",
+            "value": "Vertex Holdings 称其全球 VC 平台由独立管理的基金组成，分别投资科技与医疗健康企业；这描述的是平台结构，不意味着各区域基金由单一实体管理。",
+            "source_id": "PROFILE-ee17285e6fe82853a560"
+          }
+        ],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "Vertex Holdings 官方报道指出，Vertex Ventures Israel 自 Zenity 的 Series A 起支持该公司。",
+            "source_id": "PROFILE-e536e22ce688ec856001"
+          },
+          {
+            "description": "融资来源记录：Plaud · A轮 · 2026-12-26 · 本轮参投 · $73.0M。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-3acc2687a642ba2f"
+          },
+          {
+            "description": "融资来源记录：Zenity · C轮 · 2026-08-03 · 本轮参投 · $125 Million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-7bf361b38b905ca3"
+          },
+          {
+            "description": "融资来源记录：OLIX Computing Ltd. · 历史轮次未披露 · 历史轮次投资方。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-b8ac45c45da22b49"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "PROFILE-ee17285e6fe82853a560",
+            "source_url": "https://vertexholdings.com/",
+            "source_title": "Vertex Holdings | Leading Global VC | Vertex Holdings",
+            "source_content_hash": "9aa19e414f76df5aef9e86594c878901cc7cb54d3ced75c3dbded0d794476cb0",
+            "quote": "Today, Vertex is established as a global VC platform, where a network of separate and independently managed VC funds makes dedicated investments in technology and healthcare companies from around the world.",
+            "quote_hash": "831b95151256f6aa122c30455e8a1372479fff16ce7fd7ed9a58d92256c07ac6"
+          },
+          {
+            "source_id": "PROFILE-e536e22ce688ec856001",
+            "source_url": "https://vertexholdings.com/news/zenity-raises-us-125-million-to-secure-the-agentic-era/",
+            "source_title": "Zenity Raises US$125 Million to Secure the Agentic Era | Vertex Holdings",
+            "source_content_hash": "f12c393bf1f501486af9d3a5294a102750521ffae5585c5cccd256046766eeca",
+            "quote": "Vertex Ventures Israel has backed Zenity since its Series A.",
+            "quote_hash": "2eb4fe25ca1c461d7e44c8c3c3a9dba195f19c7c271ac71f55162624a42275fc"
+          },
+          {
+            "source_id": "FISRC-3acc2687a642ba2f",
+            "source_url": "https://techstartups.com/2026/12/22/startup-funding-news-today-december-22-2026-mujin-plaud-earendil-intalight-quantivly-more",
+            "source_title": "Startup Funding News Today, December 22, 2026: Mujin, Plaud, Earendil, Intalight, Quantivly &#038; More",
+            "source_content_hash": "ae70c55bea5f2158",
+            "quote": "Investors include Vertex Ventures and Carbide Ventures.",
+            "quote_hash": "a954f14f490dba6a4831094e2bbdc315f2cef41bab97eec77abdb9a039d2c60a"
+          },
+          {
+            "source_id": "FISRC-7bf361b38b905ca3",
+            "source_url": "https://zenity.io/company-overview/newsroom/company-news/zenity-raises-125-million-to-secure-the-era-of-1-billion-ai-agents",
+            "source_title": "Zenity 融资1.25亿美元，为十亿AI智能体时代提供安全保障",
+            "source_content_hash": "1335412447baff3bb277c848e9b44b65104b5c73a088edea02c4483b70164744",
+            "quote": "alongside existing investors Vertex Ventures, Third Point Ventures, DTCP and Intel Capital",
+            "quote_hash": "3f04ae6390a8470ee7784d445965e2efd5568199fcb106ebc6ca971196da7664"
+          },
+          {
+            "source_id": "FISRC-b8ac45c45da22b49",
+            "source_url": "https://siliconangle.com/2026/02/11/photonic-ai-chip-startup-olix-nabs-220m-investment/",
+            "source_title": "光子AI芯片初创公司OLIX获得2.2亿美元投资",
+            "source_content_hash": "48033349283b73c285686033b79c23c21dc36495571664c01e0ddfd34bd2dab3",
+            "quote": "The company previously raised an undisclosed amount of funding from Plural, Vertex Ventures, LocalGlobe and Entrepreneurs First.",
+            "quote_hash": "d40641b698e2fe5a5d8acdc9e6f890f4c2be6865312d99aa85c5e18e6972b91d"
+          }
+        ],
+        "current_roles": [],
+        "career": [],
+        "education": [],
+        "experience_summary": "",
+        "last_verified_at": "2026-10-04"
+      }
+    },
+    {
       "id": "INV-5f11621793a5be",
       "name": "拙朴投资",
       "aliases": [],
@@ -309723,6 +310162,118 @@
       }
     },
     {
+      "id": "INV-b1218bea285ce2",
+      "name": "Oaktree Capital Management, L.P.",
+      "aliases": [],
+      "canonical_entity_id": null,
+      "investor_kind": "investment_institution",
+      "investor_kind_label": "投资机构",
+      "classification_confidence": "evidence_bounded",
+      "collection_status": "evidence_backed",
+      "current_round_count": 1,
+      "historical_or_ambiguous_count": 0,
+      "portfolio_company_count": 1,
+      "market_regions": [
+        "GLOBAL"
+      ],
+      "china_market_activity_count": 0,
+      "china_market_company_count": 0,
+      "first_disclosed_at": "2026-12-30",
+      "latest_disclosed_at": "2026-12-30",
+      "role_counts": {
+        "participant": 1
+      },
+      "round_codes": [
+        "strategic"
+      ],
+      "portfolio_companies": [
+        {
+          "entity_id": "EN-777afcc699708475",
+          "canonical_entity_id": "",
+          "name": "Sharon AI Holdings Inc."
+        }
+      ],
+      "activities": [
+        {
+          "activity_id": "IA-f8d771f88b5e9795",
+          "funding_insight_id": "FI-fcaa129367de61c8",
+          "event_ids": [
+            "EV-8c050326ade534f3"
+          ],
+          "company_entity_id": "EN-777afcc699708475",
+          "company_canonical_entity_id": "",
+          "company_name": "Sharon AI Holdings Inc.",
+          "round": "战略融资",
+          "round_code": "strategic",
+          "round_original": "战略融资",
+          "amount_original": "$330 million",
+          "amount_normalized": {
+            "currency": "USD",
+            "value": 330000000,
+            "min_value": null,
+            "max_value": null,
+            "unit": "base",
+            "status": "exact",
+            "display_zh": "3.3 亿美元"
+          },
+          "announced_at": "2026-12-30",
+          "market_region": "GLOBAL",
+          "china_market_match": false,
+          "disclosure_status": "disclosed",
+          "scope": "current_round",
+          "role": "本轮参投",
+          "role_code": "participant",
+          "evidence": [
+            {
+              "source_id": "FISRC-e42866c8f4ea0d68",
+              "source_url": "https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html",
+              "source_title": "Sharon AI 宣布为 Albury Technology Park 首个 80 MW 项目完成超额认购的 3.3 亿美元战略融资",
+              "source_content_hash": "8e8a6a1b720e2edfbdb306990dd827786cd7fedc9057779b08930a9a59724813",
+              "quote": "Funds and accounts managed by Oaktree Capital Management, L.P. (\"Oaktree\"), including funds and accounts within Oaktree's Value Opportunities investment strategy, anchor the financing alongside other existing institutional investors",
+              "quote_hash": "bb41765998dc14cf1ac2046d2532a57f7b083c25776355fd14921b87c52195bf"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "FISRC-e42866c8f4ea0d68",
+          "source_url": "https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html",
+          "source_title": "Sharon AI 宣布为 Albury Technology Park 首个 80 MW 项目完成超额认购的 3.3 亿美元战略融资",
+          "source_content_hash": "8e8a6a1b720e2edfbdb306990dd827786cd7fedc9057779b08930a9a59724813",
+          "quote": "Funds and accounts managed by Oaktree Capital Management, L.P. (\"Oaktree\"), including funds and accounts within Oaktree's Value Opportunities investment strategy, anchor the financing alongside other existing institutional investors",
+          "quote_hash": "bb41765998dc14cf1ac2046d2532a57f7b083c25776355fd14921b87c52195bf"
+        }
+      ],
+      "public_profile": {
+        "profile_type": "organization",
+        "identity_status": "verified",
+        "coverage_status": "activity_only",
+        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
+        "summary": "Oaktree Capital Management, L.P. 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-30；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
+        "facts": [],
+        "milestones": [],
+        "track_record": [
+          {
+            "description": "融资来源记录：Sharon AI Holdings Inc. · 战略融资 · 2026-12-30 · 本轮参投 · $330 million。这是本库收录的披露案例，不代表完整投资组合。",
+            "source_id": "FISRC-e42866c8f4ea0d68"
+          }
+        ],
+        "contacts": [],
+        "sources": [
+          {
+            "source_id": "FISRC-e42866c8f4ea0d68",
+            "source_url": "https://www.prnewswire.com/news-releases/sharon-ai-announces-oversubscribed-us330-million-strategic-financing-for-the-first-80-mw-at-the-albury-technology-park-302976348.html",
+            "source_title": "Sharon AI 宣布为 Albury Technology Park 首个 80 MW 项目完成超额认购的 3.3 亿美元战略融资",
+            "source_content_hash": "8e8a6a1b720e2edfbdb306990dd827786cd7fedc9057779b08930a9a59724813",
+            "quote": "Funds and accounts managed by Oaktree Capital Management, L.P. (\"Oaktree\"), including funds and accounts within Oaktree's Value Opportunities investment strategy, anchor the financing alongside other existing institutional investors",
+            "quote_hash": "bb41765998dc14cf1ac2046d2532a57f7b083c25776355fd14921b87c52195bf"
+          }
+        ],
+        "last_verified_at": "2026-10-06"
+      }
+    },
+    {
       "id": "INV-f2eace4b795fa4",
       "name": "紫金港投资",
       "aliases": [],
@@ -310946,118 +311497,6 @@
         "coverage_status": "activity_only",
         "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
         "summary": "祥峰投资Vertex Ventures 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-23；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
-        "facts": [],
-        "milestones": [],
-        "track_record": [
-          {
-            "description": "融资来源记录：Plaud.AI · A轮 · 2026-12-23 · 本轮参投 · 7300万美元。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-be6a382d28bde550"
-          }
-        ],
-        "contacts": [],
-        "sources": [
-          {
-            "source_id": "FISRC-be6a382d28bde550",
-            "source_url": "https://www.google.com/goto?url=CAESYgHEIkXXGwpL4kI7aAxwOWQu7R0sfi_4TQ6TPZ0TAN7lMpXtzOXFxA_NCFWAQny46PEc8SByHVKYNwIK2L_JWT2Fpg_VTj1Nz7DJwxCW17dK-5fyaFP_nKj_v9eLEmEBxgNH&gsessionid=hmR8gP6KxyeHJgyNXPamq6BxNIImvKamtB90Zxmd63EvS07u3BgKAQ",
-            "source_title": "Plaud.AI完成7300万美元A轮融资 估值超10亿美元_大风号",
-            "source_content_hash": "cbf708fa53878245375d1396b3af2c665d64f6d08f481245322a03ef76d75bb8",
-            "quote": "公司已完成7300万美元A轮融资，投资方包括祥峰投资Vertex Ventures和Carbide Ventures",
-            "quote_hash": "5f685cc85957632424348eb58f0d0bd3f872931e148d5f3566d5073d790e6669"
-          }
-        ],
-        "last_verified_at": "2026-10-06"
-      }
-    },
-    {
-      "id": "INV-5c10e752282070",
-      "name": "Carbide Ventures",
-      "aliases": [],
-      "canonical_entity_id": null,
-      "investor_kind": "investment_institution",
-      "investor_kind_label": "投资机构",
-      "classification_confidence": "evidence_bounded",
-      "collection_status": "evidence_backed",
-      "current_round_count": 1,
-      "historical_or_ambiguous_count": 0,
-      "portfolio_company_count": 1,
-      "market_regions": [
-        "GLOBAL"
-      ],
-      "china_market_activity_count": 0,
-      "china_market_company_count": 0,
-      "first_disclosed_at": "2026-12-23",
-      "latest_disclosed_at": "2026-12-23",
-      "role_counts": {
-        "participant": 1
-      },
-      "round_codes": [
-        "series_a"
-      ],
-      "portfolio_companies": [
-        {
-          "entity_id": "EN-1f023c9480bff372",
-          "canonical_entity_id": "",
-          "name": "Plaud.AI"
-        }
-      ],
-      "activities": [
-        {
-          "activity_id": "IA-75b6ec548ccf1e02",
-          "funding_insight_id": "FI-1dfe10d94a96f0b8",
-          "event_ids": [
-            "EV-3ab3cb7ee0c20635"
-          ],
-          "company_entity_id": "EN-1f023c9480bff372",
-          "company_canonical_entity_id": "",
-          "company_name": "Plaud.AI",
-          "round": "A轮",
-          "round_code": "series_a",
-          "round_original": "A轮",
-          "amount_original": "7300万美元",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 73000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "7300 万美元"
-          },
-          "announced_at": "2026-12-23",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant",
-          "evidence": [
-            {
-              "source_id": "FISRC-be6a382d28bde550",
-              "source_url": "https://www.google.com/goto?url=CAESYgHEIkXXGwpL4kI7aAxwOWQu7R0sfi_4TQ6TPZ0TAN7lMpXtzOXFxA_NCFWAQny46PEc8SByHVKYNwIK2L_JWT2Fpg_VTj1Nz7DJwxCW17dK-5fyaFP_nKj_v9eLEmEBxgNH&gsessionid=hmR8gP6KxyeHJgyNXPamq6BxNIImvKamtB90Zxmd63EvS07u3BgKAQ",
-              "source_title": "Plaud.AI完成7300万美元A轮融资 估值超10亿美元_大风号",
-              "source_content_hash": "cbf708fa53878245375d1396b3af2c665d64f6d08f481245322a03ef76d75bb8",
-              "quote": "公司已完成7300万美元A轮融资，投资方包括祥峰投资Vertex Ventures和Carbide Ventures",
-              "quote_hash": "5f685cc85957632424348eb58f0d0bd3f872931e148d5f3566d5073d790e6669"
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "source_id": "FISRC-be6a382d28bde550",
-          "source_url": "https://www.google.com/goto?url=CAESYgHEIkXXGwpL4kI7aAxwOWQu7R0sfi_4TQ6TPZ0TAN7lMpXtzOXFxA_NCFWAQny46PEc8SByHVKYNwIK2L_JWT2Fpg_VTj1Nz7DJwxCW17dK-5fyaFP_nKj_v9eLEmEBxgNH&gsessionid=hmR8gP6KxyeHJgyNXPamq6BxNIImvKamtB90Zxmd63EvS07u3BgKAQ",
-          "source_title": "Plaud.AI完成7300万美元A轮融资 估值超10亿美元_大风号",
-          "source_content_hash": "cbf708fa53878245375d1396b3af2c665d64f6d08f481245322a03ef76d75bb8",
-          "quote": "公司已完成7300万美元A轮融资，投资方包括祥峰投资Vertex Ventures和Carbide Ventures",
-          "quote_hash": "5f685cc85957632424348eb58f0d0bd3f872931e148d5f3566d5073d790e6669"
-        }
-      ],
-      "public_profile": {
-        "profile_type": "organization",
-        "identity_status": "verified",
-        "coverage_status": "activity_only",
-        "coverage_note": "当前档案由融资披露证据建立，仅展示可追溯的参投案例；机构背景、现任团队、公开业绩口径与联系方式仍需独立的一手资料核验。",
-        "summary": "Carbide Ventures 当前按“投资组织”收录。最新融资披露记录日期为 2026-12-23；以下为本库可追溯的参投案例，不代表完整履历、机构业绩或完整投资组合。",
         "facts": [],
         "milestones": [],
         "track_record": [
@@ -494841,202 +495280,6 @@
           }
         ],
         "last_verified_at": "2026-10-02"
-      }
-    },
-    {
-      "id": "INV-674b00913fdd8d",
-      "name": "Vertex Ventures",
-      "aliases": [],
-      "canonical_entity_id": null,
-      "investor_kind": "investment_institution",
-      "investor_kind_label": "投资机构",
-      "classification_confidence": "evidence_bounded",
-      "collection_status": "evidence_backed",
-      "current_round_count": 1,
-      "historical_or_ambiguous_count": 1,
-      "portfolio_company_count": 1,
-      "market_regions": [
-        "GLOBAL"
-      ],
-      "china_market_activity_count": 0,
-      "china_market_company_count": 0,
-      "first_disclosed_at": "2026-08-03",
-      "latest_disclosed_at": "2026-08-03",
-      "role_counts": {
-        "historical_or_ambiguous": 1,
-        "participant": 1
-      },
-      "round_codes": [
-        "series_c"
-      ],
-      "portfolio_companies": [
-        {
-          "entity_id": "EN-d5dee8daa2eb5cc5",
-          "canonical_entity_id": "",
-          "name": "Zenity"
-        }
-      ],
-      "activities": [
-        {
-          "activity_id": "IA-3fb99819bcdfd676",
-          "funding_insight_id": "FI-2ce1994709f52a05",
-          "event_ids": [
-            "EV-f36f5f7b24b2bfde"
-          ],
-          "company_entity_id": "EN-d5dee8daa2eb5cc5",
-          "company_canonical_entity_id": "",
-          "company_name": "Zenity",
-          "round": "C轮",
-          "round_code": "series_c",
-          "round_original": "C轮",
-          "amount_original": "$125 Million",
-          "amount_normalized": {
-            "currency": "USD",
-            "value": 125000000,
-            "min_value": null,
-            "max_value": null,
-            "unit": "base",
-            "status": "exact",
-            "display_zh": "1.25 亿美元"
-          },
-          "announced_at": "2026-08-03",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "disclosed",
-          "scope": "current_round",
-          "role": "本轮参投",
-          "role_code": "participant",
-          "evidence": [
-            {
-              "source_id": "FISRC-7bf361b38b905ca3",
-              "source_url": "https://zenity.io/company-overview/newsroom/company-news/zenity-raises-125-million-to-secure-the-era-of-1-billion-ai-agents",
-              "source_title": "Zenity 融资1.25亿美元，为十亿AI智能体时代提供安全保障",
-              "source_content_hash": "1335412447baff3bb277c848e9b44b65104b5c73a088edea02c4483b70164744",
-              "quote": "alongside existing investors Vertex Ventures, Third Point Ventures, DTCP and Intel Capital",
-              "quote_hash": "3f04ae6390a8470ee7784d445965e2efd5568199fcb106ebc6ca971196da7664"
-            }
-          ]
-        },
-        {
-          "activity_id": "IA-540411b50aae2a72",
-          "funding_insight_id": "FI-3e6cc07696a6e9e0",
-          "event_ids": [
-            "EV-18554a19b342911e"
-          ],
-          "company_entity_id": "EN-1360aaacd76daa34",
-          "company_canonical_entity_id": "",
-          "company_name": "OLIX Computing Ltd.",
-          "round": "历史轮次未披露",
-          "round_code": "undisclosed",
-          "round_original": "",
-          "amount_original": "",
-          "amount_normalized": null,
-          "announced_at": "",
-          "market_region": "GLOBAL",
-          "china_market_match": false,
-          "disclosure_status": "unknown",
-          "scope": "historical_or_ambiguous",
-          "role": "历史轮次投资方",
-          "role_code": "historical_or_ambiguous",
-          "evidence": [
-            {
-              "source_id": "FISRC-b8ac45c45da22b49",
-              "source_url": "https://siliconangle.com/2026/02/11/photonic-ai-chip-startup-olix-nabs-220m-investment/",
-              "source_title": "光子AI芯片初创公司OLIX获得2.2亿美元投资",
-              "source_content_hash": "48033349283b73c285686033b79c23c21dc36495571664c01e0ddfd34bd2dab3",
-              "quote": "The company previously raised an undisclosed amount of funding from Plural, Vertex Ventures, LocalGlobe and Entrepreneurs First.",
-              "quote_hash": "d40641b698e2fe5a5d8acdc9e6f890f4c2be6865312d99aa85c5e18e6972b91d"
-            }
-          ]
-        }
-      ],
-      "evidence": [
-        {
-          "source_id": "FISRC-7bf361b38b905ca3",
-          "source_url": "https://zenity.io/company-overview/newsroom/company-news/zenity-raises-125-million-to-secure-the-era-of-1-billion-ai-agents",
-          "source_title": "Zenity 融资1.25亿美元，为十亿AI智能体时代提供安全保障",
-          "source_content_hash": "1335412447baff3bb277c848e9b44b65104b5c73a088edea02c4483b70164744",
-          "quote": "alongside existing investors Vertex Ventures, Third Point Ventures, DTCP and Intel Capital",
-          "quote_hash": "3f04ae6390a8470ee7784d445965e2efd5568199fcb106ebc6ca971196da7664"
-        },
-        {
-          "source_id": "FISRC-b8ac45c45da22b49",
-          "source_url": "https://siliconangle.com/2026/02/11/photonic-ai-chip-startup-olix-nabs-220m-investment/",
-          "source_title": "光子AI芯片初创公司OLIX获得2.2亿美元投资",
-          "source_content_hash": "48033349283b73c285686033b79c23c21dc36495571664c01e0ddfd34bd2dab3",
-          "quote": "The company previously raised an undisclosed amount of funding from Plural, Vertex Ventures, LocalGlobe and Entrepreneurs First.",
-          "quote_hash": "d40641b698e2fe5a5d8acdc9e6f890f4c2be6865312d99aa85c5e18e6972b91d"
-        }
-      ],
-      "public_profile": {
-        "profile_type": "organization",
-        "identity_status": "verified",
-        "coverage_status": "researched",
-        "coverage_note": "Vertex Holdings 将 Vertex 描述为由独立管理基金组成的全球 VC 平台；Zenity 案例明确指向 Vertex Ventures Israel。平台及其区域基金不视为同一法律实体，单个分支案例不代表整个平台的完整组合。",
-        "summary": "Vertex Holdings 官网将 Vertex 描述为由独立管理基金组成的全球 VC 平台。其关于 Zenity 的官方报道特别指出，Vertex Ventures Israel 自 Zenity Series A 起持续支持该公司；本档案把该案例保留在明确的区域分支名下。",
-        "facts": [
-          {
-            "field": "network_structure",
-            "label": "全球网络结构（Vertex Holdings 自述）",
-            "value": "Vertex Holdings 称其全球 VC 平台由独立管理的基金组成，分别投资科技与医疗健康企业；这描述的是平台结构，不意味着各区域基金由单一实体管理。",
-            "source_id": "PROFILE-ee17285e6fe82853a560"
-          }
-        ],
-        "milestones": [],
-        "track_record": [
-          {
-            "description": "Vertex Holdings 官方报道指出，Vertex Ventures Israel 自 Zenity 的 Series A 起支持该公司。",
-            "source_id": "PROFILE-e536e22ce688ec856001"
-          },
-          {
-            "description": "融资来源记录：Zenity · C轮 · 2026-08-03 · 本轮参投 · $125 Million。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-7bf361b38b905ca3"
-          },
-          {
-            "description": "融资来源记录：OLIX Computing Ltd. · 历史轮次未披露 · 历史轮次投资方。这是本库收录的披露案例，不代表完整投资组合。",
-            "source_id": "FISRC-b8ac45c45da22b49"
-          }
-        ],
-        "contacts": [],
-        "sources": [
-          {
-            "source_id": "PROFILE-ee17285e6fe82853a560",
-            "source_url": "https://vertexholdings.com/",
-            "source_title": "Vertex Holdings | Leading Global VC | Vertex Holdings",
-            "source_content_hash": "9aa19e414f76df5aef9e86594c878901cc7cb54d3ced75c3dbded0d794476cb0",
-            "quote": "Today, Vertex is established as a global VC platform, where a network of separate and independently managed VC funds makes dedicated investments in technology and healthcare companies from around the world.",
-            "quote_hash": "831b95151256f6aa122c30455e8a1372479fff16ce7fd7ed9a58d92256c07ac6"
-          },
-          {
-            "source_id": "PROFILE-e536e22ce688ec856001",
-            "source_url": "https://vertexholdings.com/news/zenity-raises-us-125-million-to-secure-the-agentic-era/",
-            "source_title": "Zenity Raises US$125 Million to Secure the Agentic Era | Vertex Holdings",
-            "source_content_hash": "f12c393bf1f501486af9d3a5294a102750521ffae5585c5cccd256046766eeca",
-            "quote": "Vertex Ventures Israel has backed Zenity since its Series A.",
-            "quote_hash": "2eb4fe25ca1c461d7e44c8c3c3a9dba195f19c7c271ac71f55162624a42275fc"
-          },
-          {
-            "source_id": "FISRC-7bf361b38b905ca3",
-            "source_url": "https://zenity.io/company-overview/newsroom/company-news/zenity-raises-125-million-to-secure-the-era-of-1-billion-ai-agents",
-            "source_title": "Zenity 融资1.25亿美元，为十亿AI智能体时代提供安全保障",
-            "source_content_hash": "1335412447baff3bb277c848e9b44b65104b5c73a088edea02c4483b70164744",
-            "quote": "alongside existing investors Vertex Ventures, Third Point Ventures, DTCP and Intel Capital",
-            "quote_hash": "3f04ae6390a8470ee7784d445965e2efd5568199fcb106ebc6ca971196da7664"
-          },
-          {
-            "source_id": "FISRC-b8ac45c45da22b49",
-            "source_url": "https://siliconangle.com/2026/02/11/photonic-ai-chip-startup-olix-nabs-220m-investment/",
-            "source_title": "光子AI芯片初创公司OLIX获得2.2亿美元投资",
-            "source_content_hash": "48033349283b73c285686033b79c23c21dc36495571664c01e0ddfd34bd2dab3",
-            "quote": "The company previously raised an undisclosed amount of funding from Plural, Vertex Ventures, LocalGlobe and Entrepreneurs First.",
-            "quote_hash": "d40641b698e2fe5a5d8acdc9e6f890f4c2be6865312d99aa85c5e18e6972b91d"
-          }
-        ],
-        "current_roles": [],
-        "career": [],
-        "education": [],
-        "experience_summary": "",
-        "last_verified_at": "2026-10-04"
       }
     },
     {

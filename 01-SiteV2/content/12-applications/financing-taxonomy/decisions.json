@@ -45228,7 +45228,105 @@
       "provider": "deepseek",
       "model": "deepseek-flash",
       "generated_at": "2027-01-01T02:51:45.411Z"
+    },
+    "EV-87d0a95930746134": {
+      "id": "EV-87d0a95930746134",
+      "scope": "review",
+      "exclusion_reason": "",
+      "sector_id": "",
+      "subsector_id": "",
+      "product_form_id": "",
+      "customer_ids": [],
+      "evidence_indices": [
+        0,
+        2
+      ],
+      "rationale": "该条目是印度初创企业融资的年度汇总口径，并非单一公司的主营产品，无法判定其 AI 业务范围。",
+      "input_hash": "e5ec12a945604e5d6e73b393a6530059afefe5696e27894169e85e2859c42cfc",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-31029f44061e7b9e",
+          "quote": "Indian startups raised $12.9 billion in 2026, largely unchanged from the $13 billion raised in 2025."
+        },
+        {
+          "source_id": "FISRC-31029f44061e7b9e",
+          "quote": "AI startups raised $3.12 billion across 191 deals, accounting for 24.18% of the total capital raised."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2027-01-02T00:54:58.294Z"
+    },
+    "EV-8c050326ade534f3": {
+      "id": "EV-8c050326ade534f3",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "compute",
+      "subsector_id": "compute-cloud",
+      "product_form_id": "compute",
+      "customer_ids": [
+        "business"
+      ],
+      "evidence_indices": [
+        0,
+        2,
+        3
+      ],
+      "rationale": "Sharon AI 以 Neocloud 与 AI Factory 平台向企业提供训练到推理的 AI 云算力服务。",
+      "input_hash": "fae13911cdc4780f6839994bd99d9289029181413d141fc6468c7d9aa0ba09de",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-e42866c8f4ea0d68",
+          "quote": "Sharon AI Holdings Inc. (NASDAQ: SHAZ) (\"Sharon AI\" or the \"Company\"), a global Neocloud with Australian and New Zealand operations delivering trusted AI infrastructure"
+        },
+        {
+          "source_id": "FISRC-e42866c8f4ea0d68",
+          "quote": "With its AI Factory platform and world-class ecosystem of technology and co-location partners, Sharon AI expands access to the scalable capabilities organizations need to build, train and run AI, from model training through to inference and agentic AI."
+        },
+        {
+          "source_id": "FISRC-782fd93e844a113c",
+          "quote": "Sharon AI expects to deploy cloud computing solutions across its AI infrastructure in Australia."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2027-01-02T00:54:58.294Z"
+    },
+    "EV-5d97eb5d1c335627": {
+      "id": "EV-5d97eb5d1c335627",
+      "scope": "included",
+      "exclusion_reason": "",
+      "sector_id": "consumer-devices",
+      "subsector_id": "audio-wearables",
+      "product_form_id": "consumer-device",
+      "customer_ids": [
+        "consumer"
+      ],
+      "evidence_indices": [
+        1,
+        2,
+        4
+      ],
+      "rationale": "Plaud 主营面向个人的 AI 录音硬件（Note/Note Pro）并配套转录与摘要软件。",
+      "input_hash": "175cbd7c1e33ee1f2b9aef0ea703373625b17dd6e88febc6da857d102f33e69a",
+      "evidence_refs": [
+        {
+          "source_id": "FISRC-0d8f6985063b14bd",
+          "quote": "Plaud, a company specializing in AI-powered voice recording hardware, has successfully closed a $73 million Series A funding round."
+        },
+        {
+          "source_id": "FISRC-366a4852f8ef4b57",
+          "quote": "The range runs from the 3 mm, credit card-sized Plaud Note and Note Pro, which record calls and meetings"
+        },
+        {
+          "source_id": "FISRC-8838f382248872ad",
+          "quote": "PLAUD combines dedicated recording hardware with transcription, speaker identification, summaries, search, AI questioning, export and workflow tools."
+        }
+      ],
+      "provider": "deepseek",
+      "model": "deepseek-flash",
+      "generated_at": "2027-01-02T00:54:58.294Z"
     }
   },
-  "generated_at": "2027-01-01T02:51:45.411Z"
+  "generated_at": "2027-01-02T00:54:58.295Z"
 }
